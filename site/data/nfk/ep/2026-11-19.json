@@ -19,7 +19,31 @@
      "But nobody wanted to throw it away."
     ]
    ],
-   "zh": "芬蘭一座停車場下方，竟然藏著古老的船隻！船上陳舊的木頭除了丟掉之外，是不是還能再利用?"
+   "zh": "芬蘭一座停車場下方，竟然藏著古老的船隻！船上陳舊的木頭除了丟掉之外，是不是還能再利用?",
+   "t": [
+    [
+     20.72,
+     25.15,
+     27.93,
+     31.43,
+     34.07,
+     38.61,
+     41.07,
+     44.23
+    ]
+   ],
+   "e": [
+    [
+     24.98,
+     27.38,
+     31.43,
+     33.8,
+     38.14,
+     40.92,
+     44.22,
+     47.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +57,29 @@
      "Maybe the scientists could get them from this wood."
     ]
    ],
-   "zh": "科學家可以從紙張和舊衣服中抽出又長又細的纖維，他們想到或許可以用這些老木材試試看。他們會成功嗎？"
+   "zh": "科學家可以從紙張和舊衣服中抽出又長又細的纖維，他們想到或許可以用這些老木材試試看。他們會成功嗎？",
+   "t": [
+    [
+     60.27,
+     66.77,
+     69.47,
+     73.39,
+     75.95,
+     83.75,
+     88.41
+    ]
+   ],
+   "e": [
+    [
+     66.5,
+     69.08,
+     73.22,
+     75.95,
+     83.02,
+     87.96,
+     92.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +94,31 @@
      "But they were soft and beautiful!"
     ]
    ],
-   "zh": "經過一番努力後，科學家成功了！他們用這些纖維做成紗線，織成兩件柔軟又漂亮的洋裝。只要有心，老物品也能重獲新生，還能減少浪費、幫助地球！"
+   "zh": "經過一番努力後，科學家成功了！他們用這些纖維做成紗線，織成兩件柔軟又漂亮的洋裝。只要有心，老物品也能重獲新生，還能減少浪費、幫助地球！",
+   "t": [
+    [
+     109.33,
+     113.21,
+     116.99,
+     120.41,
+     122.99,
+     129.05,
+     130.99,
+     134.55
+    ]
+   ],
+   "e": [
+    [
+     113.08,
+     116.66,
+     120.02,
+     122.66,
+     128.6,
+     130.99,
+     134.36,
+     138.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +127,19 @@
      "Let's make more new things from old things to help the Earth!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     159.83,
+     164.41
+    ]
+   ],
+   "e": [
+    [
+     164.41,
+     170.64
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -75,7 +157,8 @@
       "en": "Thanks! And guess what? It’s made from wood!",
       "zh": "謝謝! 你知道嗎，這是木頭做的。"
      }
-    ]
+    ],
+    "t": 177.89
    },
    {
     "word": "soft",
@@ -93,7 +176,8 @@
       "en": "into clothes.",
       "zh": "做成衣服。"
      }
-    ]
+    ],
+    "t": 194.63
    },
    {
     "word": "thing",
@@ -107,7 +191,8 @@
       "en": "No. Now you can make all kinds of things from wood.",
       "zh": "不，你現在可以用木頭做各種東西。"
      }
-    ]
+    ],
+    "t": 214.35
    },
    {
     "word": "save",
@@ -125,7 +210,8 @@
       "en": "",
       "zh": "今天你學到哪些單字? dress洋裝    soft柔軟的    thing東西    save保留"
      }
-    ]
+    ],
+    "t": 230.03
    }
   ]
  },
@@ -137,7 +223,8 @@
     "Under a parking lot",
     "In the sea"
    ],
-   "a": 1
+   "a": 1,
+   "t": 251.68
   },
   {
    "q": "What did the scientists know how to do?",
@@ -146,7 +233,8 @@
     "Get fibers from old clothes",
     "Get fibers from people"
    ],
-   "a": 1
+   "a": 1,
+   "t": 273.33
   },
   {
    "q": "What did the scientists make?",
@@ -155,9 +243,11 @@
     "A big machine",
     "New ships"
    ],
-   "a": 0
+   "a": 0,
+   "t": 287.89
   }
  ],
  "rssTitle": "Beautiful New Clothes from an Old Ship",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261118NK.mp3"
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261118NK.mp3",
+ "aligned": 0.889
 }

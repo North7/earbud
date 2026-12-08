@@ -1,0 +1,223 @@
+{
+ "date": "2024-11-25",
+ "title": "Scientists Think Mars Has Lots of Water",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94796891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-22%2F46cb3098-b3ca-f9c5-fee2-bbb265f16b0b.mp3",
+ "dur": 325,
+ "zh": "水非常重要，沒有水就沒有生命，在火星上也是。",
+ "en": "Water is important for life. On Earth, there is no life with no water. That is the same for other planets too, like Mars.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Water is important for life.",
+     "On Earth, there is no life with no water.",
+     "That"
+    ],
+    [
+     "is the same for other planets too, like Mars."
+    ]
+   ],
+   "zh": "水非常重要，沒有水就沒有生命，在火星上也是。"
+  },
+  {
+   "paras": [
+    [
+     "Scientists think Mars had lots of water billions of years ago.",
+     "Then all the"
+    ],
+    [
+     "water on Mars went away.",
+     "Where did it go?",
+     "Maybe some water went into space."
+    ],
+    [
+     "But where did most of it go?",
+     "No one knows."
+    ]
+   ],
+   "zh": "科學者認為火星在幾十億年前有水，但之後水慢慢消失了，是跑到太空了嗎?沒有人知道。"
+  },
+  {
+   "paras": [
+    [
+     "But now scientists think there is lots of water there.",
+     "What?",
+     "Mars is very"
+    ],
+    [
+     "dry!",
+     "It has cracks!",
+     "Where is the water?"
+    ]
+   ],
+   "zh": "但科學家說，那裡現在還是有很多水，火星這麼乾，還有很多裂縫，怎麼可能有水?"
+  },
+  {
+   "paras": [
+    [
+     "Scientists think the water went down into the cracks.",
+     "They think the water is"
+    ],
+    [
+     "deep in Mars now.",
+     "They think it is 10 or 20 kilometers deep!"
+    ]
+   ],
+   "zh": "科學家認為水應該在裂縫深處，在火星地底 10 到 20 公里深!"
+  },
+  {
+   "paras": [
+    [
+     "Scientists think there is lots of water.",
+     "It can make an ocean.",
+     "It can cover"
+    ],
+    [
+     "all of Mars.",
+     "It can be one or two kilometers deep.",
+     "But it's deep in Mars."
+    ]
+   ],
+   "zh": "科學家認為那些水足夠變成 1到2 公里深的海洋，覆蓋整個火星，只是現在在地底下。"
+  },
+  {
+   "paras": [
+    [
+     "Is there life on Mars?",
+     "No one knows.",
+     "Maybe we will find life there one day."
+    ],
+    [
+     "But it will be very hard.",
+     "The water is a long, long way down!"
+    ]
+   ],
+   "zh": "火星上有生命嗎?也許哦! 不過因為水在很深的地方，可能很難找到生命，"
+  },
+  {
+   "paras": [
+    [
+     "What will life on Mars be like?",
+     "Hmmmmm …"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "火星上的水，可能躲藏在很深的地底下。",
+  "items": [
+   {
+    "word": "scientist",
+    "zh": "科學家",
+    "ex": [
+     {
+      "en": "Why are scientists so interested in Mars?",
+      "zh": "為什麼科學家對火星那麼有興趣? I"
+     },
+     {
+      "en": "guess they want to move there.",
+      "zh": "我猜他們想搬去那裏。"
+     },
+     {
+      "en": "To live on Mars?",
+      "zh": "去住在火星嗎?"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "是啊。"
+     }
+    ]
+   },
+   {
+    "word": "think",
+    "zh": "認為",
+    "ex": [
+     {
+      "en": "That's not a good idea, is it?",
+      "zh": "那不是個好主意吧?"
+     },
+     {
+      "en": "Probably not.",
+      "zh": "也許不是。"
+     },
+     {
+      "en": "Do you think they can make it?",
+      "zh": "你覺得他們會成功嗎?"
+     },
+     {
+      "en": "Maybe. There's water on Mars.",
+      "zh": "也許可以，火星上有水。"
+     }
+    ]
+   },
+   {
+    "word": "space",
+    "zh": "太空",
+    "ex": [
+     {
+      "en": "But almost no oxygen.",
+      "zh": "但是幾乎沒有氧氣。"
+     },
+     {
+      "en": "They can wear space suits.",
+      "zh": "他們可以穿太空衣。"
+     }
+    ]
+   },
+   {
+    "word": "can",
+    "zh": "可以或是能夠",
+    "ex": [
+     {
+      "en": "They can also stay indoors watching TV.",
+      "zh": "他們也可以待在室內看電視。"
+     },
+     {
+      "en": "At least that's what they do in the movies.",
+      "zh": "至少電影上是那樣。"
+     },
+     {
+      "en": "",
+      "zh": "我們一起來讀單字。"
+     },
+     {
+      "en": "scientist",
+      "zh": "科學家 think認為 space太空 can可以或是能夠"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do scientists think Mars had billions of years ago?",
+   "opts": [
+    "Lots of water",
+    "Lots of planets",
+    "Lots of cracks"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Where do scientists think the water on Mars went into?",
+   "opts": [
+    "Space",
+    "Oceans",
+    "Cracks"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why will it be hard to find life on Mars?",
+   "opts": [
+    "It will be a long way down.",
+    "The water is hot.",
+    "Mars is too cold."
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Scientists Think Mars Has Lots of Water"
+}

@@ -1,0 +1,106 @@
+{
+ "date": "2024-11-21",
+ "title": "As Glaciers Melt, Submarine Looks at Mud Piles",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94790390/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-22%2F469a1d18-0619-51da-22a9-369f2e5a786e.mp3",
+ "dur": 317,
+ "zh": "在冰島，因為氣候快速變遷，巨大的冰川正在融化。",
+ "en": "In Greenland, big, slow ice rivers are melting. These are glaciers. Climate change is melting them.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In Greenland, big, slow ice rivers are melting.",
+     "These are glaciers.",
+     "Climate change is melting them."
+    ]
+   ],
+   "zh": "在冰島，因為氣候快速變遷，巨大的冰川正在融化。"
+  },
+  {
+   "paras": [
+    [
+     "Water from melting glaciers makes oceans rise.",
+     "Rising oceans can flood cities near them!",
+     "One billion people live in these cities!"
+    ]
+   ],
+   "zh": "融化的冰川讓海平面升高，可能會淹沒海邊的城市！有十億個人住在這些城市裡。"
+  },
+  {
+   "paras": [
+    [
+     "Scientists are studying piles in front of glaciers.",
+     "They are made of mud and rocks.",
+     "Maybe they keep warm ocean water away from glaciers.",
+     "Maybe they make glaciers melt more slowly!"
+    ]
+   ],
+   "zh": "科學家正在研究冰川前的堆積物，它們是由泥土和岩石組成。也許能把溫暖的海水擋在冰川外面，讓冰川融化得慢一點!"
+  },
+  {
+   "paras": [
+    [
+     "But it’s too dangerous for people to go to the piles!",
+     "Big pieces of ice can fall!",
+     "So scientists sent a robot submarine.",
+     "They moved it with a video game controller!"
+    ]
+   ],
+   "zh": "但是，親自調查那些堆積物很危險，隨時會有冰塊掉落！所以科學家們派了一艘機器潛水艇，並用遙控器控制！"
+  },
+  {
+   "paras": [
+    [
+     "The scientists got information about the piles!",
+     "Maybe it will help them make glaciers melt more slowly.",
+     "Maybe one day walls will be put in front of glaciers!"
+    ]
+   ],
+   "zh": "科學家現在更加了解那些堆積物，也許有一天，冰川前面會有一道高牆來保護它們!"
+  },
+  {
+   "paras": [
+    [
+     "Then the oceans will rise more slowly.",
+     "Cities will have more time to become safe from floods!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家想要更了解冰河，希望減緩它的融解速度。ice 冰。Have you ever seen glaciers?你有看過冰河嗎?Yeah, in Iceland. 有，在冰島。What are they like? 它們是什麼樣子?More like a big, long piece of dirty ice. 比較像一塊很大很長的，髒髒的冰塊。slowly 慢的。So it doesn’t look like a river? 所以看起來不像河流?No, not at all.一點也不像。It moves so slowly you’d think it just stays there.它移動得很慢，慢到你以為它就待在那裏。made of 做成。Did you touch it? 你有碰到它嗎?Yeah, it’s cold. 有，是冷的。After all, it’s made of ice. 它畢竟是由冰塊組成的。melt 融化。Does a glacier melt in summer time? 夏天的時候冰河會不會融化?I believe it does, but not much.我想會，但是融的不多。你想要拜訪冰河嗎?ice冰    slowly慢的    made of做成    melt融化",
+  "items": []
+ },
+ "quiz": [
+  {
+   "q": "What happens when glaciers melt?",
+   "opts": [
+    "Rivers get dry",
+    "Oceans rise",
+    "Rain falls"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did scientists use to study the piles?",
+   "opts": [
+    "A helicopter",
+    "A microscope",
+    "A submarine"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do the piles do for the glacier?",
+   "opts": [
+    "Keep warm water away",
+    "Bring warm water to it",
+    "Make the glacier bigger"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "As Glaciers Melt, Submarine Looks at Mud Piles"
+}

@@ -1,0 +1,216 @@
+{
+ "date": "2024-11-29",
+ "title": "Electric YouBikes Are Here!",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95080809/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-28%2Fb6592f4d-875a-1dad-5785-68274b4ac147.mp3",
+ "dur": 313,
+ "zh": "YouBike 是共享腳踏車，它們不只便宜又超方便，是大家的最愛!",
+ "en": "YouBikes are shared bicycles. They are great! They are cheap and easy to use. They are easy to find!",
+ "story": [
+  {
+   "paras": [
+    [
+     "YouBikes are shared bicycles.",
+     "They are great!",
+     "They are cheap and easy to use."
+    ],
+    [
+     "They are easy to find!"
+    ]
+   ],
+   "zh": "YouBike 是共享腳踏車，它們不只便宜又超方便，是大家的最愛!"
+  },
+  {
+   "paras": [
+    [
+     "YouBikes are better now.",
+     "Some YouBikes are e-bikes.",
+     "E-bikes are electric"
+    ],
+    [
+     "bikes.",
+     "They have motors."
+    ]
+   ],
+   "zh": "現在，有一些 YouBike 升級了，變成 E-bike ，也就是電動腳踏車。"
+  },
+  {
+   "paras": [
+    [
+     "YouBike e-bikes are on the streets now.",
+     "They are in many cities, from Taipei"
+    ],
+    [
+     "to Pingtung!",
+     "YouBikes with no motors are yellow.",
+     "YouBike e-bikes are orange."
+    ],
+    [
+     "They are heavier than the yellow bikes.",
+     "That's because they have a motor and"
+    ],
+    [
+     "a battery."
+    ]
+   ],
+   "zh": "E-bike 現在從台北到屏東都有! 它們是橘色的，因為它們有電池跟馬達，所以比一般YouBike 還要重。"
+  },
+  {
+   "paras": [
+    [
+     "The e-bikes need help.",
+     "People have to push the pedals with their feet.",
+     "That's"
+    ],
+    [
+     "okay.",
+     "Pedaling a bike is good exercise.",
+     "But the e-bikes make pedaling easier."
+    ],
+    [
+     "That's great on windy days.",
+     "It's great when you are riding up a hill too!"
+    ]
+   ],
+   "zh": "E-bike 還是需要人們踩踏板，不過變得更輕鬆，在騎上坡或是風大的時候都很好用!"
+  },
+  {
+   "paras": [
+    [
+     "The YouBike e-bikes can't go as fast as cars or scooters.",
+     "They can go up to"
+    ],
+    [
+     "twenty kilometers an hour.",
+     "But then the electric power stops!",
+     "That's okay."
+    ],
+    [
+     "Twenty kilometers an hour is fast on a bike!"
+    ]
+   ],
+   "zh": "E-bike 沒辦法像機車一樣快，騎到時速 20公里後，電池就會停止運作，不過還是比一般腳踏車快多了!"
+  },
+  {
+   "paras": [
+    [
+     "Riding a YouBike e-bike is cheap and easy.",
+     "And it's good exercise!",
+     "Let's go!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "電動腳踏車很好騎，吸引越來越多使用者。",
+  "items": [
+   {
+    "word": "ride",
+    "zh": "騎",
+    "ex": [
+     {
+      "en": "Hey, you look happy!",
+      "zh": "你看起來很開心!"
+     },
+     {
+      "en": "Going somewhere fun?",
+      "zh": "要去哪裡玩嗎?"
+     },
+     {
+      "en": "Yeah, I'm riding to the Riverside Park.",
+      "zh": "對，我要騎到河濱公園。"
+     }
+    ]
+   },
+   {
+    "word": "windy",
+    "zh": "多風的",
+    "ex": [
+     {
+      "en": "Isn't it too windy there now?",
+      "zh": "那裡現在會不會風太大?"
+     },
+     {
+      "en": "It should be okay.",
+      "zh": "應該還好。"
+     },
+     {
+      "en": "This coat is windproof.",
+      "zh": "這件外套是防風的。"
+     }
+    ]
+   },
+   {
+    "word": "use",
+    "zh": "使用",
+    "ex": [
+     {
+      "en": "I really wish I could join you.",
+      "zh": "我真希望能跟你一起。"
+     },
+     {
+      "en": "But I've never used a YouBike before.",
+      "zh": "但是我從來沒用過YouBike。"
+     }
+    ]
+   },
+   {
+    "word": "easy",
+    "zh": "容易的",
+    "ex": [
+     {
+      "en": "Oh, it's super easy!",
+      "zh": "超簡單的。"
+     },
+     {
+      "en": "You just swipe your Easy Card…",
+      "zh": "你只要刷一下悠遊卡，"
+     },
+     {
+      "en": "get the bike out and off you go.",
+      "zh": "把腳踏車拿出來就可以騎走了!"
+     },
+     {
+      "en": "Do you ride a bike to school every day?",
+      "zh": "我們來讀今天的單字。"
+     },
+     {
+      "en": "ride",
+      "zh": "騎 windy多風的 use使用 easy容易的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What color are the electric YouBikes?",
+   "opts": [
+    "Yellow",
+    "Red",
+    "Orange"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What makes orange YouBikes heavier than yellow YouBikes?",
+   "opts": [
+    "The motor",
+    "The pedals",
+    "E-bikes"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What makes the electric power stop on YouBikes?",
+   "opts": [
+    "Going up a hill",
+    "Going too fast",
+    "Riding on windy days"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Electric YouBikes Are Here!"
+}

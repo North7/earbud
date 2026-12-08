@@ -1,0 +1,221 @@
+{
+ "date": "2024-11-27",
+ "title": "Taiwan to Stop Dolphin Shows",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94979473/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-26%2Ffa28c7b0-0396-f36d-eaef-871736cf677d.mp3",
+ "dur": 311,
+ "zh": "你喜歡看海豚表演特技嗎?牠們會玩球、跳躍，甚至用尾巴在水面上走!",
+ "en": "Do you like to watch dolphin shows? Dolphins jump together! They play with balls! They walk on water! Yes, they walk on water... with their tails! Dolphins do many tricks in shows!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Do you like to watch dolphin shows?",
+     "Dolphins jump together!",
+     "They play with"
+    ],
+    [
+     "balls!",
+     "They walk on water!",
+     "Yes, they walk on water... with their tails!"
+    ],
+    [
+     "Dolphins do many tricks in shows!"
+    ]
+   ],
+   "zh": "你喜歡看海豚表演特技嗎?牠們會玩球、跳躍，甚至用尾巴在水面上走!"
+  },
+  {
+   "paras": [
+    [
+     "Many people like watching dolphin shows.",
+     "They think the shows are exciting"
+    ],
+    [
+     "and fun."
+    ]
+   ],
+   "zh": "很多人超愛看海豚秀，覺得那些表演非常有趣!"
+  },
+  {
+   "paras": [
+    [
+     "But some people don't like them.",
+     "They think making dolphins do tricks isn't"
+    ],
+    [
+     "good.",
+     "They say doing tricks can hurt dolphins.",
+     "Dolphins in the ocean don't do"
+    ],
+    [
+     "these tricks."
+    ]
+   ],
+   "zh": "但也有人認為，讓海豚表演會傷害牠們，畢竟牠們不是生來就會這些特技。"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan protects dolphins and many other ocean animals.",
+     "They are protected"
+    ],
+    [
+     "because there aren't many of these animals."
+    ]
+   ],
+   "zh": "台灣努力保護海豚跟其他海洋生物，因為牠們數量不多。"
+  },
+  {
+   "paras": [
+    [
+     "Now Taiwan has a new rule for protected animals.",
+     "They cannot be in shows."
+    ],
+    [
+     "Soon, dolphin shows will stop in Taiwan!",
+     "So places that have dolphin shows"
+    ],
+    [
+     "are changing."
+    ]
+   ],
+   "zh": "現在新的規定禁止保育類動物公開表演，所以海豚秀將會退出台灣!"
+  },
+  {
+   "paras": [
+    [
+     "One place will help dolphins.",
+     "It will also teach people about dolphins and"
+    ],
+    [
+     "other ocean animals.",
+     "At another place, people are learning about dolphins'"
+    ],
+    [
+     "bodies and their lives in the ocean."
+    ]
+   ],
+   "zh": "有興趣的小朋友，也可以到台灣一些地方，學習關於海豚的身體結構，以及牠們在海洋生活的知識。"
+  },
+  {
+   "paras": [
+    [
+     "People will learn more about dolphins.",
+     "And they'll learn dolphins are"
+    ],
+    [
+     "exciting and fun - with no tricks!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "海豚聰明又可愛，但是牠們數量不多了，需要保護。",
+  "items": [
+   {
+    "word": "learn",
+    "zh": "學習",
+    "ex": [
+     {
+      "en": "Don't you just love dolphins?",
+      "zh": "你會不會很愛海豚?"
+     },
+     {
+      "en": "They can learn so many tricks!",
+      "zh": "牠們能學好多種把戲!"
+     },
+     {
+      "en": "Yeah, and they always have a big smile.",
+      "zh": "而且他們總是有笑容。"
+     }
+    ]
+   },
+   {
+    "word": "jump",
+    "zh": "跳",
+    "ex": [
+     {
+      "en": "I once saw a dolphin show.",
+      "zh": "我有一次看海豚秀。"
+     },
+     {
+      "en": "The dolphin jumped up and kissed the trainer!",
+      "zh": "海豚跳起來親親教練!"
+     },
+     {
+      "en": "That's cute!",
+      "zh": "真可愛!"
+     }
+    ]
+   },
+   {
+    "word": "protect",
+    "zh": "保護",
+    "ex": [
+     {
+      "en": "Too bad there will be no such shows in the future.",
+      "zh": "真可惜以後沒有這種表演了。"
+     },
+     {
+      "en": "Well, it's a good thing to protect the animals.",
+      "zh": "保護那些動物是好事。"
+     }
+    ]
+   },
+   {
+    "word": "hurt",
+    "zh": "傷害或是受傷",
+    "ex": [
+     {
+      "en": "They sometimes got hurt doing the tricks.",
+      "zh": "牠們表演把戲有時候會受傷。"
+     },
+     {
+      "en": "I guess you're right.",
+      "zh": "我想你說對了。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字你學會了嗎?"
+     },
+     {
+      "en": "learn",
+      "zh": "學習 jump跳 protect保護 hurt傷害或是受傷"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do dolphins do in shows?",
+   "opts": [
+    "Sing songs",
+    "Do tricks",
+    "Save people"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do many people like about dolphin shows?",
+   "opts": [
+    "They're bad.",
+    "They're slow.",
+    "They're exciting."
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why will dolphin shows stop in Taiwan?",
+   "opts": [
+    "Dolphins are protected.",
+    "Dolphins are old.",
+    "Dolphins are hurt."
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Taiwan to Stop Dolphin Shows"
+}
