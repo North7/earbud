@@ -33,7 +33,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
     try { VEC[show] = await loadVec(env, url, show); } catch { return json({ error: "unknown show" }, {}, 404); }
   }
   // 快取鍵帶上向量檔的版本：每天多了新集數，舊的快取自然不用
-  const key = new Request(`${url.origin}/api/search?show=${show}&t=3&v=${encodeURIComponent(VEC[show].v)}&q=${encodeURIComponent(q.toLowerCase())}`);
+  const key = new Request(`${url.origin}/api/search?show=${show}&t=4&v=${encodeURIComponent(VEC[show].v)}&q=${encodeURIComponent(q.toLowerCase())}`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
