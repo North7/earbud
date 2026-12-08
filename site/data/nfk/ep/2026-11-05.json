@@ -18,7 +18,29 @@
      "Dogs can understand the feelings we show on our faces!"
     ]
    ],
-   "zh": "你有養狗狗嗎？你的狗狗會陪你玩嗎？科學家居然發現，狗狗通人性，能讀懂我們的心情好壞！"
+   "zh": "你有養狗狗嗎？你的狗狗會陪你玩嗎？科學家居然發現，狗狗通人性，能讀懂我們的心情好壞！",
+   "t": [
+    [
+     18.98,
+     23.46,
+     25.8,
+     27.84,
+     32.34,
+     35.6,
+     40.34
+    ]
+   ],
+   "e": [
+    [
+     22.15,
+     25.37,
+     27.84,
+     31.63,
+     35.27,
+     40.15,
+     45.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +55,31 @@
      "This part makes dogs feel good."
     ]
    ],
-   "zh": "科學家給狗狗看各種表情的照片，你覺得狗狗有辦法分辨出人類的情緒嗎？"
+   "zh": "科學家給狗狗看各種表情的照片，你覺得狗狗有辦法分辨出人類的情緒嗎？",
+   "t": [
+    [
+     57.84,
+     62.16,
+     66.9,
+     71.12,
+     74.84,
+     81.08,
+     88.68,
+     96.48
+    ]
+   ],
+   "e": [
+    [
+     61.75,
+     66.01,
+     70.45,
+     74.25,
+     81.08,
+     87.95,
+     95.75,
+     99.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,27 @@
      "They can smell us!"
     ]
    ],
-   "zh": "結果發現，看到不同表情，狗狗的腦袋會有不同的反應。其實，科學家已經證實狗狗有很多方法知道主人的心情，也許在未來我們會發現更多！"
+   "zh": "結果發現，看到不同表情，狗狗的腦袋會有不同的反應。其實，科學家已經證實狗狗有很多方法知道主人的心情，也許在未來我們會發現更多！",
+   "t": [
+    [
+     108.1,
+     118.42,
+     124.14,
+     129.86,
+     133.44,
+     136.7
+    ]
+   ],
+   "e": [
+    [
+     117.85,
+     124.14,
+     129.86,
+     133.01,
+     135.97,
+     138.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +120,17 @@
      "We have a lot more to learn about what dogs can do!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.72
+    ]
+   ],
+   "e": [
+    [
+     168.37
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -72,7 +148,8 @@
       "en": "You brought his favorite toy.",
       "zh": "你帶了牠最喜歡的玩具。"
      }
-    ]
+    ],
+    "t": 173.58
    },
    {
     "word": "sad",
@@ -86,7 +163,8 @@
       "en": "I can stay longer today.",
       "zh": "我今天可以待久一點。"
      }
-    ]
+    ],
+    "t": 188.48
    },
    {
     "word": "scared",
@@ -100,7 +178,8 @@
       "en": "Yes. Let’s close the window.",
       "zh": "對，我們把窗戶關起來吧。"
      }
-    ]
+    ],
+    "t": 200.9
    },
    {
     "word": "face",
@@ -118,7 +197,8 @@
       "en": "",
       "zh": "今天的單字是：happy 開心、高興   sad 難過   scared 害怕的   face 臉"
      }
-    ]
+    ],
+    "t": 214.5
    }
   ]
  },
@@ -130,7 +210,8 @@
     "Dogs’ eyes",
     "Dogs’ brains"
    ],
-   "a": 2
+   "a": 2,
+   "t": 247.26
   },
   {
    "q": "Where did the scientists put the dogs?",
@@ -139,7 +220,8 @@
     "In a big box",
     "In some pictures"
    ],
-   "a": 0
+   "a": 0,
+   "t": 258.72
   },
   {
    "q": "What happened when the dogs saw a happy face?",
@@ -148,9 +230,11 @@
     "All parts of their brains worked more.",
     "A part of their brains worked more."
    ],
-   "a": 2
+   "a": 2,
+   "t": 270.07
   }
  ],
  "rssTitle": "Dogs Can Understand Feelings on Our Faces",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261104NK.mp3"
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261104NK.mp3",
+ "aligned": 0.919
 }

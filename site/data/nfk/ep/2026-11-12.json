@@ -18,7 +18,29 @@
      "They make them look good again!"
     ]
    ],
-   "zh": "你會洗你舊的填充玩偶嗎？美國有一對母女不但收留舊的填充玩偶，還會把他們清洗乾淨。"
+   "zh": "你會洗你舊的填充玩偶嗎？美國有一對母女不但收留舊的填充玩偶，還會把他們清洗乾淨。",
+   "t": [
+    [
+     18.37,
+     26.55,
+     30.07,
+     33.47,
+     36.79,
+     41.67,
+     44.27
+    ]
+   ],
+   "e": [
+    [
+     26.36,
+     29.68,
+     33.28,
+     35.96,
+     40.94,
+     44.04,
+     46.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +57,35 @@
      "They help the kids feel better."
     ]
    ],
-   "zh": "這名12歲的女孩想要安慰在災害中失去一切的孩子，於是把整理好的玩偶送給他們，讓玩偶陪伴他們。"
+   "zh": "這名12歲的女孩想要安慰在災害中失去一切的孩子，於是把整理好的玩偶送給他們，讓玩偶陪伴他們。",
+   "t": [
+    [
+     57.87,
+     62.45,
+     68.35,
+     70.47,
+     74.41,
+     79.29,
+     82.33,
+     86.51,
+     92.83,
+     97.81
+    ]
+   ],
+   "e": [
+    [
+     62.3,
+     67.7,
+     70.47,
+     74.1,
+     78.84,
+     82.0,
+     85.94,
+     92.28,
+     97.54,
+     100.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,31 @@
      "She hopes kids will hear her story and try to help people too!"
     ]
    ],
-   "zh": "這個小女孩今年送出了114隻填充玩偶，她希望把消息傳出去，讓更多人也來幫忙！你會怎麼幫助其他人呢？"
+   "zh": "這個小女孩今年送出了114隻填充玩偶，她希望把消息傳出去，讓更多人也來幫忙！你會怎麼幫助其他人呢？",
+   "t": [
+    [
+     114.67,
+     120.67,
+     121.89
+    ],
+    [
+     127.23,
+     131.19,
+     134.25
+    ]
+   ],
+   "e": [
+    [
+     120.4,
+     121.36,
+     127.0
+    ],
+    [
+     130.82,
+     134.12,
+     139.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +132,17 @@
      "Will you help?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.62
+    ]
+   ],
+   "e": [
+    [
+     166.99
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -76,7 +160,8 @@
       "en": "Sure, they are gifts from family and friends.",
       "zh": "當然，是家人跟朋友給我的禮物。"
      }
-    ]
+    ],
+    "t": 166.99
    },
    {
     "word": "throw away",
@@ -90,7 +175,8 @@
       "en": "Yeah, I don’t want to throw any of them away.",
       "zh": "對，我一個都不想扔掉。"
      }
-    ]
+    ],
+    "t": 179.29
    },
    {
     "word": "feel",
@@ -104,7 +190,8 @@
       "en": "Isn’t it great? I feel safe with them around.",
       "zh": "可不是很棒? 有他們在我覺得很安全。"
      }
-    ]
+    ],
+    "t": 194.45
    },
    {
     "word": "fix",
@@ -126,7 +213,8 @@
       "en": "family",
       "zh": "家人    throw away扔掉    feel感覺    fix修理"
      }
-    ]
+    ],
+    "t": 211.83
    }
   ]
  },
@@ -138,7 +226,8 @@
     "12 years old",
     "14 years old"
    ],
-   "a": 1
+   "a": 1,
+   "t": 246.09
   },
   {
    "q": "What did the girl learn this year?",
@@ -147,7 +236,8 @@
     "Her mom can fix stuffed animals.",
     "Kids can lose all their toys in disasters."
    ],
-   "a": 2
+   "a": 2,
+   "t": 259.0
   },
   {
    "q": "Why does the girl fix stuffed animals now?",
@@ -156,9 +246,11 @@
     "To get more toys",
     "To sell to kids"
    ],
-   "a": 0
+   "a": 0,
+   "t": 276.15
   }
  ],
  "rssTitle": "Girl Fixes Stuffed Animals to Help Kids",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261111NK.mp3"
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261111NK.mp3",
+ "aligned": 0.912
 }
