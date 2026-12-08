@@ -1,0 +1,218 @@
+{
+ "date": "2026-09-30",
+ "title": "Metal Is Bad for Bees",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126483516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-29%2F53633244-69d7-dd64-14ba-936f67275dd9.mp3",
+ "dur": 363,
+ "zh": "蜜蜂在花朵之間飛來飛去傳遞花粉，幫助蔬菜水果生長，是很重要的昆蟲！",
+ "en": "Bees are important for nature. They fly from flower to flower. They get a yellow powder called p-p-p-pollen! The bees also bring pollen to flowers. This helps many fruits and vegetables grow. So bees are important for us too!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Bees are important for nature.",
+     "They fly from flower to flower.",
+     "They get a"
+    ],
+    [
+     "yellow powder called p-p-p-pollen!",
+     "The bees also bring pollen to flowers."
+    ],
+    [
+     "This helps many fruits and vegetables grow.",
+     "So bees are important for us too!"
+    ]
+   ],
+   "zh": "蜜蜂在花朵之間飛來飛去傳遞花粉，幫助蔬菜水果生長，是很重要的昆蟲！"
+  },
+  {
+   "paras": [
+    [
+     "But bees have a problem.",
+     "Pollen can also have metal in it!",
+     "The metal is too"
+    ],
+    [
+     "small to see.",
+     "It comes from factories, farms, and cars.",
+     "It is in the air, the"
+    ],
+    [
+     "water, and the ground."
+    ]
+   ],
+   "zh": "但是花粉可能遭到重金屬汙染，這些微小的重金屬多半來自工廠，空氣跟水裡也會有。"
+  },
+  {
+   "paras": [
+    [
+     "Scientists studied metal and bees.",
+     "They used honeybees and bumblebees."
+    ],
+    [
+     "Bumblebees had MUCH more metal in their pollen and on their bodies!"
+    ]
+   ],
+   "zh": "科學家研究蜜蜂和熊蜂後發現，熊蜂採到的花粉，和身上的重金屬含量，比蜜蜂高！"
+  },
+  {
+   "paras": [
+    [
+     "Why?",
+     "Honeybees fly far.",
+     "They find many kinds of flowers.",
+     "Maybe some have"
+    ],
+    [
+     "metal in their pollen.",
+     "But others do not.",
+     "Bumblebees do not fly far.",
+     "They"
+    ],
+    [
+     "find fewer kinds of flowers.",
+     "If one kind has metal, they get a lot of metal."
+    ],
+    [
+     "Bumblebees also live in the ground.",
+     "If the ground has metal, they get metal."
+    ],
+    [
+     "They have more hair too.",
+     "It picks up more metal…"
+    ]
+   ],
+   "zh": "這是因為熊蜂的飛行範圍比較小，採花種類少。只要一種花帶有重金屬，濃度就會很高。而且熊蜂的窩在地下，泥土中也有重金屬。"
+  },
+  {
+   "paras": [
+    [
+     "Metal does not kill bumblebees.",
+     "But it is very bad for them.",
+     "They can forget"
+    ],
+    [
+     "how to find flowers or how to take care of baby bees!"
+    ]
+   ],
+   "zh": "重金屬不會殺死熊蜂，但是對身體有害。大家可以多多種花，幫忙守護熊蜂！"
+  },
+  {
+   "paras": [
+    [
+     "Bees need pollen to live.",
+     "Pollen with metal is better than no pollen.",
+     "So"
+    ],
+    [
+     "scientists say we can plant flowers for bees.",
+     "Bees help us.",
+     "Let's help them"
+    ],
+    [
+     "too!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "熊蜂需要人類協助，以免遭受太多重金屬汙染。",
+  "items": [
+   {
+    "word": "flower",
+    "zh": "花朵",
+    "ex": [
+     {
+      "en": "I love being out in nature.",
+      "zh": "我喜歡待在大自然中。Look at all these flowers! 你看這麼多花!"
+     },
+     {
+      "en": "Do you grow anything at home?",
+      "zh": "你會不會在家裡種什麼?"
+     }
+    ]
+   },
+   {
+    "word": "vegetable",
+    "zh": "蔬菜",
+    "ex": [
+     {
+      "en": "I tried to grow vegetables once.",
+      "zh": "我曾經試過種蔬菜。But I forgot they needed air and"
+     },
+     {
+      "en": "water.",
+      "zh": "我忘了它們需要空氣跟水。"
+     }
+    ]
+   },
+   {
+    "word": "fruit",
+    "zh": "水果",
+    "ex": [
+     {
+      "en": "The cucumbers were as small as my finger,",
+      "zh": "小黃瓜跟我的手指一樣小，and the fruit trees all"
+     },
+     {
+      "en": "died.",
+      "zh": "果樹全部死了。"
+     }
+    ]
+   },
+   {
+    "word": "plant",
+    "zh": "種植",
+    "ex": [
+     {
+      "en": "Did you plant them indoors?",
+      "zh": "你把它們種在室內喔?"
+     },
+     {
+      "en": "Yeah, I thought they would enjoy the air conditioning.",
+      "zh": "對啊，我以為他們會喜歡吹冷氣。"
+     },
+     {
+      "en": "Well, at least you were comfortable!",
+      "zh": "至少你滿舒服的!"
+     },
+     {
+      "en": "",
+      "zh": "你常常看到蜜蜂嗎? 來跟我讀單字。flower花朵 vegetable蔬菜 fruit水果 plant種植"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why are bees important?",
+   "opts": [
+    "They get metal.",
+    "They help fruit grow.",
+    "They eat other bugs."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why do bumblebees have more metal than honeybees?",
+   "opts": [
+    "They fly faster.",
+    "They find fewer kinds of flowers.",
+    "They live in trees."
+   ],
+   "a": 1
+  },
+  {
+   "q": "How can we help bees?",
+   "opts": [
+    "Plant flowers",
+    "Eat less honey",
+    "Take care of baby bees"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Metal Is Bad for Bees",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260929NK.mp3"
+}

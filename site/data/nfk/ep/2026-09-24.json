@@ -1,0 +1,229 @@
+{
+ "date": "2026-09-24",
+ "title": "Time Capsule for a Big Birthday",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126179984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F1c0a03f2-63ff-87ab-7fb4-5356dd5204d4.mp3",
+ "dur": 341,
+ "zh": "今年夏天，美國用煙火，飛行特技等等，盛大慶祝建國250周年!",
+ "en": "The U.S. had a big birthday this summer. It is now two hundred fifty years old! There were lots of parties. Fireworks went off! Cool planes flew in airshows!",
+ "story": [
+  {
+   "paras": [
+    [
+     "The U.S. had a big birthday this summer.",
+     "It is now two hundred fifty years"
+    ],
+    [
+     "old!",
+     "There were lots of parties.",
+     "Fireworks went off!",
+     "Cool planes flew in"
+    ],
+    [
+     "airshows!"
+    ]
+   ],
+   "zh": "今年夏天，美國用煙火，飛行特技等等，盛大慶祝建國250周年!"
+  },
+  {
+   "paras": [
+    [
+     "The U.S. made a time capsule too.",
+     "A time capsule holds things for a long"
+    ],
+    [
+     "time.",
+     "This one is strong.",
+     "It will hold things for two hundred fifty years!"
+    ],
+    [
+     "When it is opened, the U.S. will be five hundred years old!",
+     "That is far in"
+    ],
+    [
+     "the future!"
+    ]
+   ],
+   "zh": "美國政府還埋下一個時間膠囊，裡面裝了許多東西，將在美國500周年時開啟。"
+  },
+  {
+   "paras": [
+    [
+     "The fifty U.S. states gave things to put in the time capsule.",
+     "Many states"
+    ],
+    [
+     "gave coins.",
+     "These coins are NOT money for two hundred fifty years from now!"
+    ],
+    [
+     "They show important pictures of the state or the U.S."
+    ],
+    [
+     "Some states gave other things.",
+     "One gave a bone.",
+     "It is from an endangered"
+    ],
+    [
+     "whale.",
+     "The state hopes these whales will be living far in the future!",
+     "One"
+    ],
+    [
+     "state is famous for computers.",
+     "It gave a computer chip.",
+     "One state gave a"
+    ],
+    [
+     "diamond!",
+     "It has a park with diamonds.",
+     "When people find one, they can keep it!"
+    ]
+   ],
+   "zh": "那些東西包括各州政府提供的紀念品，有硬幣、鯨魚骨頭標本，還有晶片和鑽石！"
+  },
+  {
+   "paras": [
+    [
+     "The biggest library in the U.S. gave notecards from kids.",
+     "These kids wrote"
+    ],
+    [
+     "what they want kids in the future to know."
+    ]
+   ],
+   "zh": "美國國會圖書館則收集了兒童寫的留言卡，上面寫著要對未來小孩說的話。"
+  },
+  {
+   "paras": [
+    [
+     "Time capsules tell people in the future about us now.",
+     "What would you put in a"
+    ],
+    [
+     "time capsule?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這個埋在地下的時間膠囊，要過兩百五十年才會打開。",
+  "items": [
+   {
+    "word": "time",
+    "zh": "時間",
+    "ex": [
+     {
+      "en": "What can represent our time?",
+      "zh": "什麼可以代表我們的時代?"
+     },
+     {
+      "en": "What do you mean?",
+      "zh": "你是指什麼?"
+     },
+     {
+      "en": "If you want to show aliens who we are,",
+      "zh": "如果你要給外星人看我們是誰，what would you show?"
+     },
+     {
+      "en": "",
+      "zh": "你會展示什麼?"
+     },
+     {
+      "en": "Wow, that's deep.",
+      "zh": "哇，好深奧喔!"
+     }
+    ]
+   },
+   {
+    "word": "picture",
+    "zh": "圖畫",
+    "ex": [
+     {
+      "en": "I'd show pictures.",
+      "zh": "我會給他們看圖片。"
+     },
+     {
+      "en": "Pictures of what?",
+      "zh": "什麼東西的圖片呢?"
+     },
+     {
+      "en": "People and my city.",
+      "zh": "人群跟城市。"
+     }
+    ]
+   },
+   {
+    "word": "future",
+    "zh": "未來",
+    "ex": [
+     {
+      "en": "Okay, that would be interesting.",
+      "zh": "那應該很有趣。"
+     },
+     {
+      "en": "What do you think they’d show us?",
+      "zh": "你覺得外星人會給我們看啥?"
+     },
+     {
+      "en": "Probably something from the future.",
+      "zh": "可能是未來的東西。"
+     }
+    ]
+   },
+   {
+    "word": "year",
+    "zh": "年",
+    "ex": [
+     {
+      "en": "A future for us, but not for them?",
+      "zh": "對我們來說是未來，對他們不是?"
+     },
+     {
+      "en": "Yeah. Maybe they are already two hundred years ahead of us.",
+      "zh": "對，他們也許比我們先進兩百年。"
+     },
+     {
+      "en": "",
+      "zh": "你對外星人有怎樣的想像?"
+     },
+     {
+      "en": "time",
+      "zh": "時間 picture圖畫 future未來 year年"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How old will the U.S. be when the time capsule is opened?",
+   "opts": [
+    "50 years old",
+    "250 years old",
+    "500 years old"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did many states give to put in the time capsule?",
+   "opts": [
+    "Coins",
+    "Chips",
+    "Bones"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the biggest library in the U.S. give?",
+   "opts": [
+    "Pictures of kids",
+    "Notecards from kids",
+    "Books for kids"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Time Capsule for a Big Birthday",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260923NK.mp3"
+}

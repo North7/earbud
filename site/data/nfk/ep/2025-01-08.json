@@ -1,0 +1,216 @@
+{
+ "date": "2025-01-08",
+ "title": "Student Finds Old City",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96714977/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-7%2F2bf96b27-2940-2f2d-720b-b5f1ba9e228c.mp3",
+ "dur": 320,
+ "zh": "哇！這裡有好多樹木！左看右看都是高大的樹，我們走在森林裡，對吧?",
+ "en": "Wow! There are so many trees here! Look to your left! Trees! Look to your right! There are more trees! We are in a forest, right?",
+ "story": [
+  {
+   "paras": [
+    [
+     "Wow!",
+     "There are so many trees here!",
+     "Look to your left!",
+     "Trees!",
+     "Look to your"
+    ],
+    [
+     "right!",
+     "There are more trees!",
+     "We are in a forest, right?"
+    ]
+   ],
+   "zh": "哇！這裡有好多樹木！左看右看都是高大的樹，我們走在森林裡，對吧?"
+  },
+  {
+   "paras": [
+    [
+     "Well, yes.",
+     "But we are also in a very old city.",
+     "Many people lived in this city"
+    ],
+    [
+     "a thousand years ago."
+    ]
+   ],
+   "zh": "其實這裡曾經是一座非常古老的城市，大約一千年前，還住了很多人。"
+  },
+  {
+   "paras": [
+    [
+     "Scientists say the city needed more water.",
+     "So people went to live in other"
+    ],
+    [
+     "places.",
+     "Then one day, there were no more people here.",
+     "More and more trees"
+    ],
+    [
+     "grew.",
+     "Leaves fell from the trees.",
+     "Many years later, the city was under a"
+    ],
+    [
+     "forest!",
+     "Nobody could see it.",
+     "Everybody forgot this city."
+    ]
+   ],
+   "zh": "科學家說這個城市很缺水，所以越來越多人搬家，直到有一天，全部的人都離開了，城市長滿了樹，變成森林，再也沒有人記得這裡的歷史。"
+  },
+  {
+   "paras": [
+    [
+     "Then a student found the city!",
+     "No, he wasn't walking around.",
+     "He was sitting"
+    ],
+    [
+     "at his desk.",
+     "He saw some pictures of the forest.",
+     "He studied them.",
+     "He found"
+    ],
+    [
+     "the city in the pictures!"
+    ]
+   ],
+   "zh": "直到最近，一個學生找到了這座老城市！他完全沒有出門，只是研究那座森林的照片，就發現裡面有一座城市！"
+  },
+  {
+   "paras": [
+    [
+     "This city is in Mexico.",
+     "It's about half the size of Taipei.",
+     "It has almost"
+    ],
+    [
+     "seven thousand buildings.",
+     "There's a pool, a big place to play games with"
+    ],
+    [
+     "balls, and more!"
+    ]
+   ],
+   "zh": "這座城市在墨西哥，大概是台北的一半大，裡面保存了 7000棟老建築，還有游泳池、古老球場等等，非常珍貴。"
+  },
+  {
+   "paras": [
+    [
+     "There are many things in the world to find!",
+     "Maybe one day you will find"
+    ],
+    [
+     "something!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這名考古學學生利用科技，穿透熱帶樹林，找到墨西哥的古老城市。",
+  "items": [
+   {
+    "word": "fall",
+    "zh": "落下",
+    "ex": [
+     {
+      "en": "Look at all the leaves falling!",
+      "zh": "你看那些葉子掉下來。Isn't it pretty?"
+     },
+     {
+      "en": "",
+      "zh": "不是很美嗎?"
+     },
+     {
+      "en": "Yeah, so colorful.",
+      "zh": "是啊，好多種顏色。"
+     }
+    ]
+   },
+   {
+    "word": "everybody",
+    "zh": "每個人",
+    "ex": [
+     {
+      "en": "I think everybody should visit the mountains.",
+      "zh": "我認為每個人都應該拜訪山林。"
+     },
+     {
+      "en": "They would feel happy by enjoying nature.",
+      "zh": "欣賞大自然就會很快樂。"
+     }
+    ]
+   },
+   {
+    "word": "right",
+    "zh": "右邊",
+    "ex": [
+     {
+      "en": "Oh, look to the right!",
+      "zh": "你看右邊! That tree looks very old. 那棵樹看起來好老。"
+     },
+     {
+      "en": "And very big, too. It must be a ginkgo tree.",
+      "zh": "並且也好大，一定是銀杏。"
+     }
+    ]
+   },
+   {
+    "word": "grow",
+    "zh": "種植",
+    "ex": [
+     {
+      "en": "I have to find a way to grow a ginkgo tree.",
+      "zh": "我得找到辦法來種銀杏。"
+     },
+     {
+      "en": "In your garden?",
+      "zh": "種在你的花園裡嗎? I hope you do. 我希望你找到。"
+     },
+     {
+      "en": "Do you like walking in a forest?",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "fall",
+      "zh": "落下 everybody每個人 right右邊 grow種植"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How did the student find the city?",
+   "opts": [
+    "He walked around.",
+    "He looked at pictures.",
+    "He asked people."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is the city?",
+   "opts": [
+    "Mexico",
+    "Malaysia",
+    "Myanmar"
+   ],
+   "a": 0
+  },
+  {
+   "q": "About how many buildings were found?",
+   "opts": [
+    "Seventy",
+    "Seven hundred",
+    "Seven thousand"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Student Finds Old City",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250107NK.mp3"
+}

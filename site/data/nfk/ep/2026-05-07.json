@@ -1,0 +1,210 @@
+{
+ "date": "2026-05-07",
+ "title": "Taiwan's Last Ferry Paddled by Hand",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119573192/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-6%2F668130cf-113c-2f38-3036-ab65398520ad.mp3",
+ "dur": 330,
+ "zh": "新店溪位於新北市，很多人每天上學、上班都要過這條河。有些人開車，也有人選擇搭渡船到對岸。",
+ "en": "The Xindian River is in New Taipei. People cross this river every day. They go to school. They go to work. Many people drive on a bridge. But some ride the ferry.",
+ "story": [
+  {
+   "paras": [
+    [
+     "The Xindian River is in New Taipei.",
+     "People cross this river every day.",
+     "They go to school.",
+     "They go to work.",
+     "Many people drive on a bridge.",
+     "But some ride the ferry."
+    ]
+   ],
+   "zh": "新店溪位於新北市，很多人每天上學、上班都要過這條河。有些人開車，也有人選擇搭渡船到對岸。"
+  },
+  {
+   "paras": [
+    [
+     "This ferry is a small wooden boat.",
+     "The ferryman stands at the back.",
+     "He moves the ferry with a long paddle.",
+     "One end is in his hands.",
+     "The other is in the water."
+    ]
+   ],
+   "zh": "新店溪的渡船是一艘小木船。船夫站在船尾，用一支長長的槳來划船，一端在船夫的手裡，另一端在水裡。"
+  },
+  {
+   "paras": [
+    [
+     "People get on the ferry.",
+     "They sit.",
+     "Then the ferryman paddles.",
+     "The ride is five or six minutes."
+    ]
+   ],
+   "zh": "乘客上船坐好後，船夫就開始划槳。整趟旅程大約只需要五、六分鐘。"
+  },
+  {
+   "paras": [
+    [
+     "There were nine ferries a long time ago.",
+     "Then bridges were built.",
+     "This ferry is Taiwan's last ferry paddled by hand!",
+     "The ferryman wants it to keep going.",
+     "But his job is hard."
+    ]
+   ],
+   "zh": "很久以前，這裡一共有九艘渡船。大橋落成之後乘客減少，這艘船成為台灣最後一艘用人力划的渡船！船夫希望繼續下去，但這份工作很辛苦。"
+  },
+  {
+   "paras": [
+    [
+     "The ferryman starts at six in the morning.",
+     "He stops at seven at night!",
+     "He works seven days a week!",
+     "He gets a one-day holiday every year.",
+     "Summers are hot.",
+     "Winters are windy.",
+     "No one wants his job!"
+    ]
+   ],
+   "zh": "船夫每天早上六點開始工作，到晚上七點才休息。一週工作七天，每年只放一天假。夏天很熱，冬天風很大，所以沒有人想要這個工作。"
+  },
+  {
+   "paras": [
+    [
+     "Now tourists ride the ferry too.",
+     "Riding the ferry costs thirty Taiwan dollars.",
+     "Kids under six ride for free!"
+    ]
+   ],
+   "zh": "現在很多觀光客會來搭這艘船。船票是三十元台幣，六歲以下的小朋友免費！"
+  },
+  {
+   "paras": [
+    [
+     "This summer, take a ride with the ferryman!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "用人力划的渡船就快絕跡了，最後一艘在新店。",
+  "items": [
+   {
+    "word": "river",
+    "zh": "河流",
+    "ex": [
+     {
+      "en": "The best biking trails in Taipei are along the river.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "台北最好的自行車道都在河邊。"
+     },
+     {
+      "en": "Oh, like the Tamsui River?",
+      "zh": "像淡水河嗎?"
+     },
+     {
+      "en": "Yeah, and the Keelung River too.",
+      "zh": "對，還有基隆河。"
+     }
+    ]
+   },
+   {
+    "word": "summer",
+    "zh": "夏天",
+    "ex": [
+     {
+      "en": "A long time ago, my dad and I used to ride there together,",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "很久以前我爸爸會跟我一起騎車，"
+     },
+     {
+      "en": "enjoying the summer breeze.",
+      "zh": "享受夏日涼風。"
+     }
+    ]
+   },
+   {
+    "word": "windy",
+    "zh": "颳風的",
+    "ex": [
+     {
+      "en": "What about in winter?",
+      "zh": "冬天呢?"
+     },
+     {
+      "en": "We wouldn't go then.",
+      "zh": "我們冬天不會去。"
+     },
+     {
+      "en": "It gets too windy.",
+      "zh": "風太大了。"
+     }
+    ]
+   },
+   {
+    "word": "drive",
+    "zh": "駕駛",
+    "ex": [
+     {
+      "en": "Do you still go biking?",
+      "zh": "你現在還騎車嗎?"
+     },
+     {
+      "en": "Not anymore.",
+      "zh": "不騎了。"
+     },
+     {
+      "en": "I drive now… same breeze, no effort.",
+      "zh": "我現在開車，一樣的涼風，卻不需要用力。"
+     },
+     {
+      "en": "",
+      "zh": "你對河流認識多少？"
+     },
+     {
+      "en": "river",
+      "zh": "河流    summer夏天    windy颳風的    drive駕駛"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How does the ferryman move the ferry?",
+   "opts": [
+    "With a motor",
+    "With a paddle",
+    "With a rope"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How long is the ferry ride?",
+   "opts": [
+    "5 minutes",
+    "9 minutes",
+    "30 minutes"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many days a week does the ferryman work?",
+   "opts": [
+    "3 days",
+    "5 days",
+    "7 days"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Taiwan's Last Ferry Paddled by Hand",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260506NK.mp3"
+}

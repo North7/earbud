@@ -1,0 +1,225 @@
+{
+ "date": "2026-04-13",
+ "title": "The Last Elephant in the Forest",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118243476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-10%2F7505e01b-5f9b-b363-3c8b-946f99a7d4b9.mp3",
+ "dur": 324,
+ "zh": "在南非的森林裡住著一頭大象。很久以前，森林裡有很多大象，但如今只剩下她。",
+ "en": "In South Africa, an elephant lives in a forest. Long ago, the forest was full of elephants. Now she is the last elephant there.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In South Africa, an elephant lives in a forest.",
+     "Long ago, the forest was full"
+    ],
+    [
+     "of elephants.",
+     "Now she is the last elephant there."
+    ]
+   ],
+   "zh": "在南非的森林裡住著一頭大象。很久以前，森林裡有很多大象，但如今只剩下她。"
+  },
+  {
+   "paras": [
+    [
+     "Elephants like to be with other elephants.",
+     "People say this elephant is lonely."
+    ]
+   ],
+   "zh": "大象是群居動物，喜歡和同伴相處。這隻大象很孤單！"
+  },
+  {
+   "paras": [
+    [
+     "Elephants can live for a long time.",
+     "This elephant is about fifty years old."
+    ],
+    [
+     "She might be alone for twenty more years!"
+    ]
+   ],
+   "zh": "雖然她已經五十歲了，不過大象壽命很長，這頭大象可能還要再孤單的活上二十年！"
+  },
+  {
+   "paras": [
+    [
+     "A group had a plan.",
+     "They planned to bring three elephants to the forest.",
+     "The"
+    ],
+    [
+     "cost was more than nine million Taiwan dollars.",
+     "The group had this money.",
+     "The"
+    ],
+    [
+     "three elephants were ready!"
+    ]
+   ],
+   "zh": "一個愛動物組織想幫忙，他們計畫帶三頭大象到這片森林陪伴孤單的大象，總費用超過九百萬台幣！錢和大象都準備就緒。"
+  },
+  {
+   "paras": [
+    [
+     "South Africa checked the plan.",
+     "It took a long time.",
+     "The group waited and"
+    ],
+    [
+     "waited.",
+     "But the three elephants could not wait.",
+     "There was another forest for"
+    ],
+    [
+     "them.",
+     "So the group stopped the plan."
+    ]
+   ],
+   "zh": "但是南非政府審查這個計畫花了很久時間，大家等了又等，那三隻大象等不下去了，他們去了另外一座森林，原本的計畫也叫停。"
+  },
+  {
+   "paras": [
+    [
+     "The last elephant in this forest keeps walking alone every day.",
+     "But many"
+    ],
+    [
+     "people care about her.",
+     "They hope other elephants will come to be with her one"
+    ],
+    [
+     "day."
+    ]
+   ],
+   "zh": "人們好希望有一天會有其他的大象來陪她。"
+  },
+  {
+   "paras": [
+    [
+     "They hope this forest can be full of elephants again!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "孤獨的大象需要同伴，人類似乎幫不了忙。",
+  "items": [
+   {
+    "word": "full of",
+    "zh": "滿滿的",
+    "ex": [
+     {
+      "en": "Wow, this place is full of people today!",
+      "zh": "哇，今天這裡都是人!"
+     },
+     {
+      "en": "You don't like crowds?",
+      "zh": "你是不喜歡人多?"
+     },
+     {
+      "en": "No, I'm okay.",
+      "zh": "不會，我還好。"
+     }
+    ]
+   },
+   {
+    "word": "alone",
+    "zh": "單獨的",
+    "ex": [
+     {
+      "en": "They make me feel less alone.",
+      "zh": "他們讓我覺得沒那麼孤單。"
+     },
+     {
+      "en": "You've got your family around you all the time!",
+      "zh": "你有家人總是圍繞著你!"
+     },
+     {
+      "en": "Not all the time.",
+      "zh": "並沒有總是。"
+     }
+    ]
+   },
+   {
+    "word": "wait",
+    "zh": "等待",
+    "ex": [
+     {
+      "en": "Fair enough.",
+      "zh": "那倒是。"
+     },
+     {
+      "en": "So what do you want to do here?",
+      "zh": "所以你在這兒想做什麼?"
+     },
+     {
+      "en": "If you don't mind waiting, we can line up for that donut shop.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "要是你不介意等，我們可以去排那家甜甜圈。"
+     }
+    ]
+   },
+   {
+    "word": "take",
+    "zh": "花時間",
+    "ex": [
+     {
+      "en": "Fine. But if it takes more than 30 minutes, you're buying.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "好，但是假如超過三十分鐘，由你付錢。"
+     },
+     {
+      "en": "It's a deal.",
+      "zh": "就這麼辦。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了嗎?"
+     },
+     {
+      "en": "full of",
+      "zh": "滿滿的 alone單獨的 wait等待 take花時間"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many elephants are in this forest?",
+   "opts": [
+    "One elephant",
+    "Three elephants",
+    "Nine elephants"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Why did the group stop their plan?",
+   "opts": [
+    "Three elephants could not wait",
+    "One elephant could not wait",
+    "The group had no money"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do people hope for?",
+   "opts": [
+    "No more elephants",
+    "Three baby elephants",
+    "A forest full of elephants"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "The Last Elephant in the Forest",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260410NK.mp3"
+}

@@ -1,0 +1,215 @@
+{
+ "date": "2026-03-20",
+ "title": "Taiwanese Workers Make New Home in America",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117166534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-19%2F97b11360-e274-7f01-8610-840f40bdf26d.mp3",
+ "dur": 311,
+ "zh": "台灣一家大公司在美國設立了工廠，一千多名台灣的員工於是帶著家人移居美國。",
+ "en": "A Taiwanese company is building factories in America. The company needs about one thousand of its Taiwanese workers to work there. So the workers went to America with their families.",
+ "story": [
+  {
+   "paras": [
+    [
+     "A Taiwanese company is building factories in America.",
+     "The company needs about"
+    ],
+    [
+     "one thousand of its Taiwanese workers to work there.",
+     "So the workers went to"
+    ],
+    [
+     "America with their families."
+    ]
+   ],
+   "zh": "台灣一家大公司在美國設立了工廠，一千多名台灣的員工於是帶著家人移居美國。"
+  },
+  {
+   "paras": [
+    [
+     "Many of these families live near each other.",
+     "Their apartment building has a"
+    ],
+    [
+     "big swimming pool!",
+     "It has a place to exercise!"
+    ]
+   ],
+   "zh": "他們住得都很近，附近有游泳池，還有地方做運動!"
+  },
+  {
+   "paras": [
+    [
+     "Families do things with other families.",
+     "The city did not have many Chinese"
+    ],
+    [
+     "restaurants.",
+     "So people learned how to cook together.",
+     "Now they can make the"
+    ],
+    [
+     "food they eat in Taiwan!"
+    ]
+   ],
+   "zh": "台灣家庭彼此幫忙，當地沒什麼中式餐廳，所以他們一起學做台灣料理，這樣至少可以吃到家鄉味。"
+  },
+  {
+   "paras": [
+    [
+     "Families also go to playgrounds with other families.",
+     "Sometimes they meet at"
+    ],
+    [
+     "one family's home.",
+     "The kids play and the adults talk."
+    ]
+   ],
+   "zh": "大家還會約好一起去遊樂場，也舉行家庭聚會，小孩玩耍，大人聊天。"
+  },
+  {
+   "paras": [
+    [
+     "The Taiwanese workers and their families are changing their part of the city."
+    ],
+    [
+     "It is a little like Taiwan now.",
+     "There are more Chinese restaurants.",
+     "There are"
+    ],
+    [
+     "boba shops!",
+     "Other businesses have Mandarin speakers."
+    ]
+   ],
+   "zh": "這些台灣員工改變了當地的樣貌，那個城市現在有點像台灣，甚至還有賣珍珠奶茶!有一些商店雇用會講國語的店員。"
+  },
+  {
+   "paras": [
+    [
+     "Families are buying houses there.",
+     "This American city is their new home!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "為了工作，一大群台灣的公司員工遠赴美國開始新生活。",
+  "items": [
+   {
+    "word": "city",
+    "zh": "城市",
+    "ex": [
+     {
+      "en": "I heard you're leaving the city next month.",
+      "zh": "聽說你下個月要離開了。"
+     },
+     {
+      "en": "I am. My company is sending some workers to Kaohsiung.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "沒錯，我的公司要送一些員工去高雄。"
+     }
+    ]
+   },
+   {
+    "word": "family",
+    "zh": "家人",
+    "ex": [
+     {
+      "en": "For how long?",
+      "zh": "去多久呢?"
+     },
+     {
+      "en": "About a year, I think.",
+      "zh": "我想大概一年吧。"
+     },
+     {
+      "en": "How does your family feel about it?",
+      "zh": "你的家人覺得如何?"
+     },
+     {
+      "en": "They're not very happy.",
+      "zh": "他們不大開心。"
+     }
+    ]
+   },
+   {
+    "word": "live",
+    "zh": "居住",
+    "ex": [
+     {
+      "en": "But I like the idea of living in another place for a while.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "可是我喜歡這個主意，住別的地方一段時間。"
+     },
+     {
+      "en": "True! Kaohsiung has great weather and amazing food.",
+      "zh": "真的!"
+     },
+     {
+      "en": "",
+      "zh": "高雄天氣好，東西好吃。"
+     }
+    ]
+   },
+   {
+    "word": "house",
+    "zh": "房子",
+    "ex": [
+     {
+      "en": "Yeah, I may even buy a house there,",
+      "zh": "我甚至可能買房子，"
+     },
+     {
+      "en": "make Kaohsiung my second home.",
+      "zh": "讓高雄成為我第二個家。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字每天都用的到。"
+     },
+     {
+      "en": "city",
+      "zh": "城市 family家人 live居住 house房子"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who do the Taiwanese workers work for?",
+   "opts": [
+    "A Japanese company",
+    "An American company",
+    "A Taiwanese company"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did people learn how to do together?",
+   "opts": [
+    "Cook",
+    "Clean",
+    "Eat"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What does the city have now?",
+   "opts": [
+    "Mandarin schools",
+    "Boba shops",
+    "Taiwanese supermarkets"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Taiwanese Workers Make New Home in America",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260319NK.mp3"
+}

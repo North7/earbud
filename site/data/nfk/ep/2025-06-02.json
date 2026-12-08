@@ -1,0 +1,220 @@
+{
+ "date": "2025-06-02",
+ "title": "More Moons For a Planet With Many Moons",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103372207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-29%2F26033303-3efb-17ac-a459-ec285a319c55.mp3",
+ "dur": 330,
+ "zh": "地球只有一個月亮，但只要不斷繞著行星，又不是星星的物體就叫月亮，所以外太空裡有很多顆。",
+ "en": "Everyone knows Earth has one moon. That's why it's called 'the moon'. It goes around our planet. People have gone to the moon in rockets. How do we know something is a moon? It goes around and around a planet or something that isn't a star.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Everyone knows Earth has one moon.",
+     "That's why it's called 'the moon'.",
+     "It goes"
+    ],
+    [
+     "around our planet.",
+     "People have gone to the moon in rockets.",
+     "How do we know"
+    ],
+    [
+     "something is a moon?",
+     "It goes around and around a planet or something that"
+    ],
+    [
+     "isn't a star."
+    ]
+   ],
+   "zh": "地球只有一個月亮，但只要不斷繞著行星，又不是星星的物體就叫月亮，所以外太空裡有很多顆。"
+  },
+  {
+   "paras": [
+    [
+     "Some planets have many moons.",
+     "Which has the most?",
+     "The biggest planet has 95"
+    ],
+    [
+     "moons.",
+     "But Saturn has more."
+    ]
+   ],
+   "zh": "有一些行星有很多顆月亮，最大的行星有 95 顆，但土星有更多!"
+  },
+  {
+   "paras": [
+    [
+     "You know Saturn.",
+     "It has rings around it.",
+     "It has 146 moons.",
+     "But wait!"
+    ],
+    [
+     "Scientists found it has 128 more moons!",
+     "So Saturn has 274 moons.",
+     "And maybe"
+    ],
+    [
+     "there are more!"
+    ]
+   ],
+   "zh": "土星的土星環很有名，但你知道它有 274 顆月亮嗎? 科學家說可能還有更多!"
+  },
+  {
+   "paras": [
+    [
+     "Saturn's biggest moon is more than 5,000 kilometers wide.",
+     "Earth's moon is"
+    ],
+    [
+     "3,474 kilometers wide.",
+     "Saturn's moon is bigger!",
+     "It's bigger than the planet"
+    ],
+    [
+     "next to the Sun too!"
+    ]
+   ],
+   "zh": "土星最大的月亮 5000 公里寬，比地球還要大顆，也比太陽旁邊的行星大!"
+  },
+  {
+   "paras": [
+    [
+     "Saturn's biggest moon and one of its smaller moons have water!",
+     "The smaller"
+    ],
+    [
+     "moon shoots water into space!",
+     "Scientists want to study these moons more."
+    ]
+   ],
+   "zh": "那顆大月亮和另一顆小月亮都有水，小月亮還會噴水到太空，現在科學家正在研究中。"
+  },
+  {
+   "paras": [
+    [
+     "Saturn's moons are cool!",
+     "And there's a lot to find out about them!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家發現土星有兩百多顆月球繞著它轉，有夠熱鬧。",
+  "items": [
+   {
+    "word": "planet",
+    "zh": "行星",
+    "ex": [
+     {
+      "en": "Hey, look at that bright star!",
+      "zh": "你看那顆好亮的星星!"
+     },
+     {
+      "en": "That's actually not a star.",
+      "zh": "它其實不是恆星。"
+     },
+     {
+      "en": "It's a planet.",
+      "zh": "而是行星。"
+     },
+     {
+      "en": "How do you know?",
+      "zh": "你怎麼知道?"
+     }
+    ]
+   },
+   {
+    "word": "star",
+    "zh": "恆星",
+    "ex": [
+     {
+      "en": "Take a closer look. Is it twinkling?",
+      "zh": "你仔細看。它有在閃爍嗎?"
+     },
+     {
+      "en": "No.",
+      "zh": "沒有。"
+     },
+     {
+      "en": "That's because it's much closer to Earth.",
+      "zh": "那是因為它離地球近很多。"
+     },
+     {
+      "en": "Stars are very far away.",
+      "zh": "恆星距離非常遠。"
+     }
+    ]
+   },
+   {
+    "word": "study",
+    "zh": "研究",
+    "ex": [
+     {
+      "en": "Have you studied space and stars?",
+      "zh": "你研究過太空跟星星?"
+     },
+     {
+      "en": "Well, that's about all I know about stars.",
+      "zh": "我知道的也就只有那樣。"
+     }
+    ]
+   },
+   {
+    "word": "next to",
+    "zh": "在旁邊",
+    "ex": [
+     {
+      "en": "So what's that planet next to the sun?",
+      "zh": "所以那顆太陽旁邊的行星是什麼呢?"
+     },
+     {
+      "en": "It's Venus.",
+      "zh": "那是金星。"
+     },
+     {
+      "en": "Do you know any of the planets?",
+      "zh": ""
+     },
+     {
+      "en": "planet",
+      "zh": "行星 star恆星 study研究 next to在旁邊"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which planet has the most moons?",
+   "opts": [
+    "Saturn",
+    "The largest planet",
+    "Earth"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many moons does that planet have?",
+   "opts": [
+    "95",
+    "128",
+    "274"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How big is that planet's biggest moon?",
+   "opts": [
+    "The same as Earth's moon",
+    "Bigger than Earth's moon",
+    "Smaller than Earth's moon"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "More Moons For a Planet With Many Moons",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250529NK.mp3"
+}

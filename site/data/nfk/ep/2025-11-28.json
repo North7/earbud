@@ -1,0 +1,216 @@
+{
+ "date": "2025-11-28",
+ "title": "The Old Music Player",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111785777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-27%2Fe3568324-f6c7-72d7-5ec0-c3a394a4aeaf.mp3",
+ "dur": 323,
+ "zh": "噓??仔細聽！音樂是從哪裡傳出來的呢？阿，原來是從留聲機傳出來的！",
+ "en": "Shhh… listen. Where is that beautiful music coming from? Oh! It is from a music player!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Shhh… listen.",
+     "Where is that beautiful music coming from?",
+     "Oh!",
+     "It is from a"
+    ],
+    [
+     "music player!"
+    ]
+   ],
+   "zh": "噓??仔細聽！音樂是從哪裡傳出來的呢？阿，原來是從留聲機傳出來的！"
+  },
+  {
+   "paras": [
+    [
+     "About one hundred thirty years ago, a very important man went to Germany.",
+     "He"
+    ],
+    [
+     "got a new music player there.",
+     "Then he took it to his palace in Indonesia!"
+    ]
+   ],
+   "zh": "一百三十年前，一位有錢有勢的男人去了德國。他在德國找到這台留聲機後，帶回他在印尼的宮殿！"
+  },
+  {
+   "paras": [
+    [
+     "This music player plays music with metal plates.",
+     "They are almost one meter"
+    ],
+    [
+     "wide!",
+     "These round plates have music on them.",
+     "One plate has Beethoven's music!"
+    ],
+    [
+     "One plate has Mozart's!"
+    ]
+   ],
+   "zh": "留聲機要用一公尺寬的圓形大鐵片才能放音樂！音樂被保存在這些鐵片上，有貝多芬，還有莫札特的！"
+  },
+  {
+   "paras": [
+    [
+     "The music player does not use electricity.",
+     "So how does it play music?",
+     "Well,"
+    ],
+    [
+     "you have to help it.",
+     "First, put one of the metal plates onto the music"
+    ],
+    [
+     "player.",
+     "Be careful!",
+     "One plate is five kilograms!"
+    ]
+   ],
+   "zh": "留聲機不需要靠電力就能運作。想放音樂的話，要先把一片鐵片放到留聲機上。小心喔，鐵片很重！"
+  },
+  {
+   "paras": [
+    [
+     "The music player has a handle.",
+     "Turn the handle many times!",
+     "That makes the"
+    ],
+    [
+     "plate move.",
+     "And then beautiful music comes out!"
+    ]
+   ],
+   "zh": "接下來，要轉動留聲機的握把，讓鐵片開始旋轉。這樣子就能聽到美妙的音樂了！"
+  },
+  {
+   "paras": [
+    [
+     "The music player is very old now.",
+     "It plays music when important people come"
+    ],
+    [
+     "to the palace.",
+     "But it is mostly quiet."
+    ]
+   ],
+   "zh": "只有重要的人物來到宮殿的時候才會放音樂。留聲機很老舊了，為了好好保存，不能太頻繁的使用！"
+  },
+  {
+   "paras": [
+    [
+     "That way, this music player can play music for many more years!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "現在已經沒有人用留聲機了，它以前是很稀罕的。",
+  "items": [
+   {
+    "word": "careful",
+    "zh": "小心的",
+    "ex": [
+     {
+      "en": "Be careful of my old music player!",
+      "zh": "小心我的舊音樂播放器。"
+     },
+     {
+      "en": "They don't make those any more.",
+      "zh": "他們現在已經不做那些東西了。"
+     }
+    ]
+   },
+   {
+    "word": "old",
+    "zh": "老的",
+    "ex": [
+     {
+      "en": "Why do you still keep it?",
+      "zh": "你為什麼還留著它?"
+     },
+     {
+      "en": "I like old stuff.",
+      "zh": "我喜歡老東西。"
+     },
+     {
+      "en": "Besides, it works well.",
+      "zh": "何況它很好用呢。"
+     }
+    ]
+   },
+   {
+    "word": "quiet",
+    "zh": "安靜的",
+    "ex": [
+     {
+      "en": "Yeah, sometimes I wish I still had my old guitar.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對啊，有時候我希望我的舊吉他還在。"
+     },
+     {
+      "en": "It's too quiet here.",
+      "zh": "這裡太安靜了。"
+     }
+    ]
+   },
+   {
+    "word": "play",
+    "zh": "玩樂器",
+    "ex": [
+     {
+      "en": "You? Playing the guitar?!",
+      "zh": "你...彈吉他?!"
+     },
+     {
+      "en": "Well, I never said it would be good music.",
+      "zh": "我可沒說會很好聽。"
+     },
+     {
+      "en": "",
+      "zh": "今天你學到哪些單字?"
+     },
+     {
+      "en": "careful",
+      "zh": "小心的 old老的 quiet安靜的 play玩樂器"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the music player?",
+   "opts": [
+    "A palace in Indonesia",
+    "A palace in Germany",
+    "A palace in India"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What are the plates made of?",
+   "opts": [
+    "Paper",
+    "Metal",
+    "Wood"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do you turn many times on this music player?",
+   "opts": [
+    "The plate",
+    "The handle",
+    "Electricity"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "The Old Music Player",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251127NK.mp3"
+}

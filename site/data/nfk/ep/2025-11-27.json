@@ -1,0 +1,225 @@
+{
+ "date": "2025-11-27",
+ "title": "Play Street Brings Kids Outside",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111731464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-26%2F074d5836-161e-57c2-3244-c1366e2750bf.mp3",
+ "dur": 322,
+ "zh": "在大街上玩很危險，但是在英國，有一條街可以讓小朋友安全的玩耍！",
+ "en": "Can you run and play on the street? Noooooo... It is too dangerous! But on one street in England, kids played on the street! And it was safe!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Can you run and play on the street?",
+     "Noooooo...",
+     "It is too dangerous!",
+     "But on"
+    ],
+    [
+     "one street in England, kids played on the street!",
+     "And it was safe!"
+    ]
+   ],
+   "zh": "在大街上玩很危險，但是在英國，有一條街可以讓小朋友安全的玩耍！"
+  },
+  {
+   "paras": [
+    [
+     "On one Saturday, no cars drove on this street for a few hours!",
+     "The street was"
+    ],
+    [
+     "a big playground!",
+     "People called it a play street!"
+    ]
+   ],
+   "zh": "在某個星期六，這條街上好幾個小時都沒有車子開過來！整條街變成大遊樂場！人們叫它「遊戲街」！"
+  },
+  {
+   "paras": [
+    [
+     "Kids came outside to play.",
+     "They ran!",
+     "They danced!",
+     "They talked loudly!",
+     "They"
+    ],
+    [
+     "laughed!",
+     "The kids had lots of fun.",
+     "They played games!",
+     "They rode their bikes!"
+    ],
+    [
+     "They made new friends!"
+    ]
+   ],
+   "zh": "小朋友們在街上跑啊跑，跳啊跳，大聲地談天說笑！他們騎腳踏車，認識新朋友！"
+  },
+  {
+   "paras": [
+    [
+     "Moms and dads loved the play street.",
+     "They did not have to worry about their"
+    ],
+    [
+     "kids.",
+     "Some people watched the kids.",
+     "They kept the kids safe.",
+     "People with no"
+    ],
+    [
+     "kids had a good time too.",
+     "They talked with other people on the street."
+    ]
+   ],
+   "zh": "家長也很喜歡遊戲街。有人會負責照顧小朋友，所以家長不用擔心小朋友的安全！沒有小孩的人也可以在街上跟別人開心的聊天。"
+  },
+  {
+   "paras": [
+    [
+     "The play street is one mom's idea.",
+     "She says kids need to play outside more."
+    ],
+    [
+     "They do not watch videos outside.",
+     "They do not play online games outside."
+    ]
+   ],
+   "zh": "遊戲街是一位媽媽提議的。她說小朋友需要多在戶外玩！"
+  },
+  {
+   "paras": [
+    [
+     "This mom talked to her city.",
+     "The city liked her idea.",
+     "It made the play street"
+    ],
+    [
+     "for the kids!"
+    ]
+   ],
+   "zh": "市政府聽了這個媽媽的提議後覺得非常好。因此，他們決定施行遊戲街這個計畫，讓小朋友盡情玩耍！"
+  },
+  {
+   "paras": [
+    [
+     "Do you want to have a play street too?",
+     "Talk to your city!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這個城市把整條街道封起來，讓大人小孩盡情玩耍。",
+  "items": [
+   {
+    "word": "on the street",
+    "zh": "在街上",
+    "ex": [
+     {
+      "en": "Will you close the window, please?",
+      "zh": "可以請你關上窗子嗎? It's getting really"
+     },
+     {
+      "en": "noisy.",
+      "zh": "真的很吵耶。"
+     },
+     {
+      "en": "It's just kids playing on the street.",
+      "zh": "只是小孩在街上玩罷了。"
+     }
+    ]
+   },
+   {
+    "word": "fun",
+    "zh": "樂趣",
+    "ex": [
+     {
+      "en": "They are too loud!",
+      "zh": "他們太大聲了!"
+     },
+     {
+      "en": "They're having fun!",
+      "zh": "他們可開心了!"
+     },
+     {
+      "en": "Look, they're riding their bikes!",
+      "zh": "你看，他們在騎腳踏車!"
+     }
+    ]
+   },
+   {
+    "word": "outside",
+    "zh": "外面",
+    "ex": [
+     {
+      "en": "We should go outside, too.",
+      "zh": "我們也應該出門。"
+     },
+     {
+      "en": "How about going shopping?",
+      "zh": "去購物如何?"
+     },
+     {
+      "en": "Shopping is still inside.",
+      "zh": "購物還是在室內。"
+     }
+    ]
+   },
+   {
+    "word": "idea",
+    "zh": "主意",
+    "ex": [
+     {
+      "en": "But we need to go out before going in, right?",
+      "zh": "但是我們要先出門才進門，對吧?"
+     },
+     {
+      "en": "Hey, I like your idea!",
+      "zh": "我喜歡你的主意!"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很有趣。"
+     },
+     {
+      "en": "on the street",
+      "zh": "在街上 fun樂趣 outside外面 idea主意"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What country was the play street in?",
+   "opts": [
+    "Egypt",
+    "Ecuador",
+    "England"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long were there no cars driving on this street?",
+   "opts": [
+    "A few hours",
+    "A few days",
+    "A few weeks"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Whose idea was the play street?",
+   "opts": [
+    "A kid's",
+    "A mom's",
+    "A dad's"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Play Street Brings Kids Outside",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251126NK.mp3"
+}

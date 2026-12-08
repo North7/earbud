@@ -1,0 +1,213 @@
+{
+ "date": "2025-11-10",
+ "title": "Turtle Found Five Kilometers From Home",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110834671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-7%2F09cad0b3-5c98-e856-a6ab-bfec25d449e9.mp3",
+ "dur": 321,
+ "zh": "有一家人在他們的花園裡養了一隻烏龜。有一天，烏龜不見了！大家怎麼找都找不到他！",
+ "en": "A family had a turtle. She lived in their garden. But one day, they could not find her! They looked everywhere in the garden. They looked again and again!",
+ "story": [
+  {
+   "paras": [
+    [
+     "A family had a turtle.",
+     "She lived in their garden.",
+     "But one day, they could not"
+    ],
+    [
+     "find her!",
+     "They looked everywhere in the garden.",
+     "They looked again and again!"
+    ]
+   ],
+   "zh": "有一家人在他們的花園裡養了一隻烏龜。有一天，烏龜不見了！大家怎麼找都找不到他！"
+  },
+  {
+   "paras": [
+    [
+     "Was the turtle somewhere in the garden?",
+     "Or did she run away from home?",
+     "Days"
+    ],
+    [
+     "went by.",
+     "Then a month went by.",
+     "They were sad.",
+     "Would they see her again?"
+    ]
+   ],
+   "zh": "烏龜離家出走了嗎？過了整整一個月，烏龜還是沒有出現。所有人都很難過，因為他們也許再也見不到他們的烏龜了。"
+  },
+  {
+   "paras": [
+    [
+     "Five kilometers away, a young girl was walking in a field.",
+     "She almost stepped"
+    ],
+    [
+     "on a turtle!",
+     "She was worried.",
+     "Maybe the turtle was not safe there.",
+     "The girl"
+    ],
+    [
+     "put the turtle in her T-shirt!",
+     "Then she went to a store."
+    ]
+   ],
+   "zh": "在五公里外的一片草皮上，一個小女孩差一點踩到一隻烏龜！他擔心烏龜在野外會受傷，所以把烏龜用衣服包起來，交給附近的店家保管。"
+  },
+  {
+   "paras": [
+    [
+     "The store owner took a picture of the turtle.",
+     "Then he put the picture online."
+    ],
+    [
+     "Four hours later, the family saw it!",
+     "The turtle was their turtle!",
+     "They were"
+    ],
+    [
+     "very happy.",
+     "They went to the store."
+    ]
+   ],
+   "zh": "店長拍了烏龜的照片後，上傳到網路上。不久後，那一家人就看到烏龜的照片！那就是他們走失的烏龜！他們迫不急待想把烏龜帶回家。"
+  },
+  {
+   "paras": [
+    [
+     "This small, slow turtle walked a long, long, way!",
+     "She crossed fields.",
+     "She"
+    ],
+    [
+     "crossed roads.",
+     "She crossed a small river!",
+     "And she stayed safe!"
+    ]
+   ],
+   "zh": "這隻小烏龜走了好遠好遠。他跨越了草原、馬路、還有一條小溪。幸好他沒有受傷！"
+  },
+  {
+   "paras": [
+    [
+     "The turtle is back in her garden.",
+     "Now the family wants to find the young girl"
+    ],
+    [
+     "and say \"thank you!\""
+    ]
+   ],
+   "zh": "現在，烏龜安全回家了！"
+  }
+ ],
+ "vocab": {
+  "intro": "烏龜雖然走得慢，但是也可以走很遠。",
+  "items": [
+   {
+    "word": "run away",
+    "zh": "跑掉",
+    "ex": [
+     {
+      "en": "My dog ran away again last night.",
+      "zh": "我的狗昨晚又跑走了。"
+     },
+     {
+      "en": "Again?",
+      "zh": "又一次?"
+     },
+     {
+      "en": "Did you scare him?",
+      "zh": "你把他嚇跑了?"
+     },
+     {
+      "en": "No, he loved me!",
+      "zh": "才不是，他超愛我的。"
+     }
+    ]
+   },
+   {
+    "word": "a long way",
+    "zh": "很長的路",
+    "ex": [
+     {
+      "en": "Anyway, a policeman called me today,",
+      "zh": "不管怎樣警察今天打電話給我，"
+     },
+     {
+      "en": "saying the dog is in Beitou.",
+      "zh": "說我的狗在北投。"
+     },
+     {
+      "en": "That's a long way from home!",
+      "zh": "那離你家很遠呢!"
+     }
+    ]
+   },
+   {
+    "word": "cross",
+    "zh": "越過",
+    "ex": [
+     {
+      "en": "Yeah, he had to cross many streets to get there.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對啊，他得過好多條馬路才能到那裏。"
+     }
+    ]
+   },
+   {
+    "word": "picture",
+    "zh": "照片",
+    "ex": [
+     {
+      "en": "How did the police know it's yours?",
+      "zh": "警察怎麼知道是你的狗?"
+     },
+     {
+      "en": "I posted his picture online.",
+      "zh": "我把他的照片po上網。"
+     },
+     {
+      "en": "Smart!",
+      "zh": "真聰明!"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How long was the turtle away from home?",
+   "opts": [
+    "One day",
+    "One week",
+    "One month"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who found the turtle?",
+   "opts": [
+    "The family",
+    "A store owner",
+    "A young girl"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where was the turtle found?",
+   "opts": [
+    "In a field",
+    "On a road",
+    "In a small river"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Turtle Found Five Kilometers From Home",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251107NK.mp3"
+}

@@ -1,0 +1,225 @@
+{
+ "date": "2026-01-07",
+ "title": "Power Bank Fire Safety from Experts",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113576717/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-6%2Ff78d19e4-738a-0353-fb17-c0dcb7283874.mp3",
+ "dur": 325,
+ "zh": "很多人一整天都在滑手機，所以他們的手機需要時常充電！",
+ "en": "Many people use their phones a lot. They use them all day. Sometimes their phones need more power.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Many people use their phones a lot.",
+     "They use them all day.",
+     "Sometimes their"
+    ],
+    [
+     "phones need more power."
+    ]
+   ],
+   "zh": "很多人一整天都在滑手機，所以他們的手機需要時常充電！"
+  },
+  {
+   "paras": [
+    [
+     "So some people use power banks.",
+     "Power banks give their phones power.",
+     "But"
+    ],
+    [
+     "sometimes power banks catch on fire!"
+    ]
+   ],
+   "zh": "有一些人會用行動電源幫手機充電。但行動電源有時候會起火，造成危險。"
+  },
+  {
+   "paras": [
+    [
+     "Be careful when a power bank is very hot.",
+     "Be very careful when it has smoke"
+    ],
+    [
+     "or a burning smell.",
+     "Do not touch the power bank!",
+     "Find a grownup fast!",
+     "Your"
+    ],
+    [
+     "mom, your dad, or a teacher!"
+    ]
+   ],
+   "zh": "行動電源假如變得很燙，就要提高警覺。要是有冒煙或燒焦的氣味，就更要小心喔！這個時候千萬不要去碰行動電源！應該要馬上告訴大人，像是爸爸、媽媽或老師。"
+  },
+  {
+   "paras": [
+    [
+     "But maybe the grownup does not know what to do!",
+     "Tell them what experts say."
+    ],
+    [
+     "They say do not use a fire extinguisher.",
+     "It will make more smoke!"
+    ]
+   ],
+   "zh": "如果大人也不知道該怎麼辦，你可以告訴他們專家的建議。專家說不要用滅火器，因為這樣會讓行動電源產生更多煙。"
+  },
+  {
+   "paras": [
+    [
+     "Experts say to take a smoking or burning power bank outside fast!",
+     "Then put it"
+    ],
+    [
+     "into water.",
+     "The water will bubble.",
+     "Experts say to keep the power bank in the"
+    ],
+    [
+     "water for a week.",
+     "Wait for no more bubbles."
+    ]
+   ],
+   "zh": "專家說要趕快把冒煙或起火的行動電源拿到室外，然後泡進水裡。之後，水會開始冒泡。專家說要把行動電源泡在水裡一個星期，或是到完全沒有泡泡為止。"
+  },
+  {
+   "paras": [
+    [
+     "Then experts say to give the burned power bank to a sanitation worker.",
+     "The"
+    ],
+    [
+     "worker can safely throw it away."
+    ]
+   ],
+   "zh": "最後，要把燒壞的行動電源交給清潔隊，讓他們安全的處理掉！"
+  },
+  {
+   "paras": [
+    [
+     "Power banks are helpful.",
+     "But when a power bank has smoke or a burning smell,"
+    ],
+    [
+     "tell a grownup fast!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "行動電源用起來很方便，卻有起火燃燒的風險。",
+  "items": [
+   {
+    "word": "fire",
+    "zh": "火",
+    "ex": [
+     {
+      "en": "Hi, it’s Nancy. I’m going to be late.",
+      "zh": "嗨，我是南西，我會遲到。"
+     },
+     {
+      "en": "Did something happen?",
+      "zh": "出了什麼事嗎?"
+     },
+     {
+      "en": "Yeah, our train stopped because of a fire.",
+      "zh": "對，我們的火車停了，因為火災。"
+     }
+    ]
+   },
+   {
+    "word": "power",
+    "zh": "電力",
+    "ex": [
+     {
+      "en": "A fire? Are you okay?",
+      "zh": "火災? 你還好嗎?"
+     },
+     {
+      "en": "I’m fine.",
+      "zh": "我很好。"
+     },
+     {
+      "en": "But they’ve cut off the power so we’re stuck here.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "但是他們切斷了電源，所以我們卡在這裡。"
+     }
+    ]
+   },
+   {
+    "word": "burn",
+    "zh": "燃燒",
+    "ex": [
+     {
+      "en": "Oh my god! Is the train still burning?",
+      "zh": "天哪，火車還在燒嗎?"
+     },
+     {
+      "en": "No no, just smoke.",
+      "zh": "只有冒煙。"
+     }
+    ]
+   },
+   {
+    "word": "careful",
+    "zh": "小心的",
+    "ex": [
+     {
+      "en": "We’re all safe.",
+      "zh": "我們都很安全。"
+     },
+     {
+      "en": "Good. Now you be careful, okay?",
+      "zh": "很好，你要小心喔。"
+     },
+     {
+      "en": "Okay. Bye.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "來一起複習今天的單字。"
+     },
+     {
+      "en": "fire",
+      "zh": "火 power電力 burn燃燒 careful小心的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where do experts say to take a smoking power bank?",
+   "opts": [
+    "Inside",
+    "Outside",
+    "To a grownup"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do experts say to use for a smoking power bank?",
+   "opts": [
+    "Water",
+    "Smoke",
+    "A fire extinguisher"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can a sanitation worker do with a burned power bank?",
+   "opts": [
+    "Find a teacher",
+    "Catch on fire",
+    "Safely throw it away"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Power Bank Fire Safety from Experts",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260106NK.mp3"
+}

@@ -1,0 +1,205 @@
+{
+ "date": "2026-10-02",
+ "title": "An Inside Night Market Open During the Day",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126619887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F9112a3af-49e6-34de-d719-c80e91d44257.mp3",
+ "dur": 327,
+ "zh": "",
+ "en": "Do you like night markets? They are loud. They have a lot of people. But they also have a lot of tasty food. You can have popcorn chicken, egg cake, and much more! There is food everywhere you go at night markets!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Do you like night markets?",
+     "They are loud.",
+     "They have a lot of people.",
+     "But they"
+    ],
+    [
+     "also have a lot of tasty food.",
+     "You can have popcorn chicken, egg cake, and"
+    ],
+    [
+     "much more!",
+     "There is food everywhere you go at night markets!"
+    ],
+    [
+     "Taoyuan Airport is the biggest airport in Taiwan.",
+     "It is loud too.",
+     "It also has"
+    ],
+    [
+     "a lot of people.",
+     "About seventy thousand people get on planes here every day!"
+    ],
+    [
+     "Many of them are from other countries.",
+     "They love visiting Taiwan.",
+     "And they"
+    ],
+    [
+     "love Taiwan's night markets!"
+    ],
+    [
+     "Now there is a night market inside this airport.",
+     "It is open during the day"
+    ],
+    [
+     "too.",
+     "People can go to it and then get on their plane!",
+     "It makes waiting at the"
+    ],
+    [
+     "airport fun!"
+    ],
+    [
+     "But wait…how can a night market be inside an airport?",
+     "Night markets are"
+    ],
+    [
+     "outside.",
+     "And they are open at night.",
+     "They are not open during the day!"
+    ],
+    [
+     "Well, this night market is not a real one.",
+     "But people have a good time there!"
+    ],
+    [
+     "They take pictures with a very big chicken leg, grilled corn, or bubble tea."
+    ],
+    [
+     "But they cannot eat or drink them.",
+     "These are also not real!",
+     "But people CAN"
+    ],
+    [
+     "eat a real egg cake... for free!"
+    ],
+    [
+     "This night market has games too.",
+     "One game has pictures of some night market"
+    ],
+    [
+     "foods.",
+     "It shows people where they can buy these foods in the airport.",
+     "People"
+    ],
+    [
+     "can also make art about night markets... for free!"
+    ],
+    [
+     "This fun night market ends on the eighteenth.",
+     "It is making people leave"
+    ],
+    [
+     "Taiwan with a big smile!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "夜市熱鬧非凡，台灣人喜歡，也吸引眾多外國遊客。",
+  "items": [
+   {
+    "word": "plane",
+    "zh": "飛機",
+    "ex": [
+     {
+      "en": "I can't believe you're getting on that plane and just leaving!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我不敢相信你就那樣上飛機走了!"
+     },
+     {
+      "en": "Hey, I'm coming back next month!",
+      "zh": "我下個月就回來了!"
+     }
+    ]
+   },
+   {
+    "word": "at night",
+    "zh": "在晚上",
+    "ex": [
+     {
+      "en": "I know, but who would hang out with me at night?",
+      "zh": "我知道，但是誰來晚上陪我玩?"
+     },
+     {
+      "en": "Come on, you can go to the night market by yourself.",
+      "zh": "少來，你可以自己去逛夜市啊。"
+     }
+    ]
+   },
+   {
+    "word": "fun",
+    "zh": "好玩的",
+    "ex": [
+     {
+      "en": "It’s no fun without you!",
+      "zh": "沒有妳不好玩!"
+     },
+     {
+      "en": "You’re right.",
+      "zh": "你說得對。We eat too much and laugh too loud.我們吃太多，笑得太大聲。"
+     }
+    ]
+   },
+   {
+    "word": "eat",
+    "zh": "吃，drink 喝",
+    "ex": [
+     {
+      "en": "So will you come back next week?",
+      "zh": "所以你會下星期回來嗎? We can eat and drink together"
+     },
+     {
+      "en": "again.",
+      "zh": "我們又可以一起吃吃喝喝。"
+     },
+     {
+      "en": "Maybe.",
+      "zh": "也許吧。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很簡單plane飛機 at night在晚上 fun好玩的 eat吃 drink喝"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is this night market?",
+   "opts": [
+    "Inside an airport",
+    "Inside a plane",
+    "Outside an airport"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can people eat at this night market?",
+   "opts": [
+    "An egg cake",
+    "A chicken leg",
+    "Grilled corn"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can people make at this night market?",
+   "opts": [
+    "Books",
+    "Food",
+    "Art"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "An Inside Night Market Open During the Day",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261001NK.mp3"
+}

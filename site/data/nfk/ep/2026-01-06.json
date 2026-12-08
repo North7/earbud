@@ -1,0 +1,217 @@
+{
+ "date": "2026-01-06",
+ "title": "Camping on Greenland's Ice",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113518339/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-5%2Fc186041c-bc2b-9fcb-cf66-e4e6d052c7df.mp3",
+ "dur": 333,
+ "zh": "陸地上的冰原是厚厚的大冰塊構成的！",
+ "en": "Ice sheets are very big and thick ice. They are not in an ocean. They are on land.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Ice sheets are very big and thick ice.",
+     "They are not in an ocean.",
+     "They are on"
+    ],
+    [
+     "land."
+    ]
+   ],
+   "zh": "陸地上的冰原是厚厚的大冰塊構成的！"
+  },
+  {
+   "paras": [
+    [
+     "The Earth has two ice sheets.",
+     "The bigger one is in Antarctica.",
+     "The smaller"
+    ],
+    [
+     "one is in Greenland."
+    ]
+   ],
+   "zh": "地球上有兩大冰原，最大的冰原在南極洲，另一個比較小的則在格陵蘭。"
+  },
+  {
+   "paras": [
+    [
+     "Greenland's ice sheet is the size of 47 Taiwans!",
+     "It is three kilometers thick"
+    ],
+    [
+     "in some places!"
+    ]
+   ],
+   "zh": "格陵蘭冰原有 47 個台灣那麼大。有些地方甚至有三公里那麼厚！"
+  },
+  {
+   "paras": [
+    [
+     "A man went camping with some people on Greenland's ice sheet.",
+     "The ice has"
+    ],
+    [
+     "lots of big, deep cracks.",
+     "No one wanted to fall into a crack!",
+     "Sometimes the"
+    ],
+    [
+     "group used a rope for safety.",
+     "They walked together very carefully!"
+    ]
+   ],
+   "zh": "有一名男子跟夥伴一起到格陵蘭冰原露營。冰上有很多又深又大的裂縫，大家都很怕掉進去。他們都抓著繩子，小心翼翼往前走。"
+  },
+  {
+   "paras": [
+    [
+     "The man also helped pull a very heavy sled.",
+     "Food, tents, and camping things"
+    ],
+    [
+     "were on it.",
+     "They fell off a lot!"
+    ]
+   ],
+   "zh": "這名男子還要幫忙拉很重的雪橇，上面裝滿食物、帳篷跟露營用具。雪橇上的東西還常常會掉下來！"
+  },
+  {
+   "paras": [
+    [
+     "The man tried swimming in icy water.",
+     "He had fun!"
+    ]
+   ],
+   "zh": "他甚至還跑到冰水裡游泳。雖然很冷，但他覺得很好玩！"
+  },
+  {
+   "paras": [
+    [
+     "But the man also saw that this ice sheet is getting smaller.",
+     "Scientists say"
+    ],
+    [
+     "150 million liters of its ice become water every minute!",
+     "They say it is"
+    ],
+    [
+     "because the Earth is getting warmer.",
+     "This water makes our oceans higher."
+    ]
+   ],
+   "zh": "他也發現冰原正在慢慢變小。科學家說，每一分鐘就有一億五千萬公升的冰融化成水。地球暖化讓冰原融化，也讓海平面慢慢升高。"
+  },
+  {
+   "paras": [
+    [
+     "Let's take care of the Earth and try to keep the ice sheets!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "在格陵蘭厚厚的冰塊上露營，是非常特別的經驗。",
+  "items": [
+   {
+    "word": "icy",
+    "zh": "冰冷的",
+    "ex": [
+     {
+      "en": "Is it a good idea to go camping in this weather?",
+      "zh": "這種天氣去露營是好主意嗎?"
+     },
+     {
+      "en": "Of course! It's only fun when it's icy cold.",
+      "zh": "當然，要冰冷天氣才好玩。"
+     }
+    ]
+   },
+   {
+    "word": "thick",
+    "zh": "厚厚的",
+    "ex": [
+     {
+      "en": "Otherwise, the snow just melts as soon as it hits the ground.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "要不然雪一碰到地面就化了。"
+     },
+     {
+      "en": "If you want to see thick snow,",
+      "zh": "你要是想看厚厚的雪，you'll have to go higher."
+     },
+     {
+      "en": "",
+      "zh": "就得去更高的地方。"
+     }
+    ]
+   },
+   {
+    "word": "tent",
+    "zh": "帳篷",
+    "ex": [
+     {
+      "en": "But the road could be closed.",
+      "zh": "但是道路可能會封閉。"
+     },
+     {
+      "en": "Then you can set up your tent on the roadside.",
+      "zh": "那你們就可以在路邊搭帳篷了。"
+     }
+    ]
+   },
+   {
+    "word": "lots of",
+    "zh": "很多的",
+    "ex": [
+     {
+      "en": "Hey, you're right!",
+      "zh": "你說得對! That would be lots of fun! 那會超好玩的。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡露營嗎? 來讀單字。"
+     },
+     {
+      "en": "icy",
+      "zh": "冰冷的 thick厚厚的 tent帳篷 lots of很多的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where did the man go camping?",
+   "opts": [
+    "Antarctica",
+    "Greenland",
+    "Iceland"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the group use for safety?",
+   "opts": [
+    "A rope",
+    "A crack",
+    "Ice sheets"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What was on the sled?",
+   "opts": [
+    "Icy water",
+    "A scientist",
+    "Food"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Camping on Greenland's Ice",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260105NK.mp3"
+}

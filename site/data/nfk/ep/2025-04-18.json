@@ -1,0 +1,219 @@
+{
+ "date": "2025-04-18",
+ "title": "World Masters Games Coming to Taiwan",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101407217/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-17%2Fa863ab01-0a02-5c29-9e4c-822c23151a84.mp3",
+ "dur": 330,
+ "zh": "世界壯年運動會規模很大，四年舉辦一次，今年第一次辦在亞洲，就在台灣!",
+ "en": "Let the games begin! This year, the World Masters Games will be in Taiwan! It's the world's biggest event with many sports. It's every four years. And this is the first time it's in Asia!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Let the games begin!",
+     "This year, the World Masters Games will be in Taiwan!"
+    ],
+    [
+     "It's the world's biggest event with many sports.",
+     "It's every four years.",
+     "And"
+    ],
+    [
+     "this is the first time it's in Asia!"
+    ]
+   ],
+   "zh": "世界壯年運動會規模很大，四年舉辦一次，今年第一次辦在亞洲，就在台灣!"
+  },
+  {
+   "paras": [
+    [
+     "This event has 35 sports.",
+     "Some are team sports, like baseball, basketball,"
+    ],
+    [
+     "soccer, and volleyball.",
+     "Some are for one or two athletes, like golf, judo,"
+    ],
+    [
+     "karate, sailing, surfing, and table tennis.",
+     "They will be played in six"
+    ],
+    [
+     "cities, in 69 places!"
+    ]
+   ],
+   "zh": "總共有 35種運動，有籃球、足球、排球等團體運動，也有高爾夫、柔道、空手道、帆船、衝浪和桌球等運動，總共在6 個城市 69 個場地進行!"
+  },
+  {
+   "paras": [
+    [
+     "Almost 26,000 athletes will come.",
+     "More than 6,000 athletes will come from"
+    ],
+    [
+     "other countries."
+    ]
+   ],
+   "zh": "大概 2 萬 6 千個運動員報名，其中 6 千多個是國際運動員。"
+  },
+  {
+   "paras": [
+    [
+     "Most athletes are 30 years old or older.",
+     "The oldest is a badminton player"
+    ],
+    [
+     "from Taiwan.",
+     "He's 103 years old!",
+     "He fits the motto for this year's games:"
+    ],
+    [
+     "\"Sports beyond age, life without limits.\""
+    ]
+   ],
+   "zh": "大部分選手超過 30 歲，年紀最大的是 103歲的台灣羽球員，正好符合比賽口號：「壯年來運動，人生無極限！」"
+  },
+  {
+   "paras": [
+    [
+     "Athletes don't play for a country.",
+     "They play for themselves.",
+     "They can make"
+    ],
+    [
+     "teams with athletes from other countries too."
+    ]
+   ],
+   "zh": "這些運動員不代表國家，而是以自己的名義參賽，他們也可以和各地的運動員組隊。"
+  },
+  {
+   "paras": [
+    [
+     "The World Masters Games is from May 17th to May 30th.",
+     "It's coming soon!",
+     "And"
+    ],
+    [
+     "we can go watch the games for free!",
+     "Let's cheer for the athletes!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "世界壯年運動會即將在台北市跟新北市展開，邀請大家去觀賽。",
+  "items": [
+   {
+    "word": "table tennis",
+    "zh": "桌球",
+    "ex": [
+     {
+      "en": "I tried table tennis last weekend.",
+      "zh": "我上週末嘗試打桌球。"
+     },
+     {
+      "en": "How did it go?",
+      "zh": "結果怎麼樣?"
+     },
+     {
+      "en": "I hit my face twice.",
+      "zh": "我打到自己的臉兩次。"
+     },
+     {
+      "en": "That's impressive.",
+      "zh": "這滿厲害的。"
+     }
+    ]
+   },
+   {
+    "word": "athlete",
+    "zh": "運動員",
+    "ex": [
+     {
+      "en": "I thought I was a natural athlete.",
+      "zh": "我以為我是天生的運動員。"
+     },
+     {
+      "en": "You are pretty good at other sports.",
+      "zh": "其他的運動你是很行。"
+     },
+     {
+      "en": "Didn't you play soccer in college?",
+      "zh": "你大學時不是踢足球?"
+     }
+    ]
+   },
+   {
+    "word": "team",
+    "zh": "團隊",
+    "ex": [
+     {
+      "en": "Yeah, I like team sports.",
+      "zh": "對，我喜歡團隊運動。"
+     },
+     {
+      "en": "At least I have my teammates to blame.",
+      "zh": "至少有隊友可以怪罪。"
+     }
+    ]
+   },
+   {
+    "word": "basketball",
+    "zh": "籃球",
+    "ex": [
+     {
+      "en": "Truly a sportswoman!",
+      "zh": "真有運動員精神!"
+     },
+     {
+      "en": "Indeed.",
+      "zh": "確實是。"
+     },
+     {
+      "en": "And I still play basketball sometimes.",
+      "zh": "我有時候還打籃球。"
+     },
+     {
+      "en": "What sport do you play?",
+      "zh": ""
+     },
+     {
+      "en": "table tennis",
+      "zh": "桌球 athlete運動員 team團隊 basketball籃球"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How often is the World Masters Games held?",
+   "opts": [
+    "Every four years",
+    "Every six years",
+    "Every 30 years"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many cities will the World Masters Games be in?",
+   "opts": [
+    "One",
+    "Three",
+    "Six"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How old are most athletes?",
+   "opts": [
+    "13 years old or older",
+    "30 years old or older",
+    "103 years old"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "World Masters Games Coming to Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250417NK.mp3"
+}

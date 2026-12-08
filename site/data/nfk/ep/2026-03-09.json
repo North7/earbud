@@ -1,0 +1,221 @@
+{
+ "date": "2026-03-09",
+ "title": "Man Rides Wooden Bike Down the UK",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116488932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-6%2F640af4b7-5d3a-3267-e734-0992a25dee92.mp3",
+ "dur": 320,
+ "zh": "一名來自衣索比亞的男子現在居住在英國。他覺得很無聊，很想家，所以他學會騎腳踏車後，決定試著做一點不一樣的事情。",
+ "en": "A man from Ethiopia lives in England. He was bored. He missed his family. So he tried something new. He learned how to ride a bike.",
+ "story": [
+  {
+   "paras": [
+    [
+     "A man from Ethiopia lives in England.",
+     "He was bored.",
+     "He missed his family.",
+     "So"
+    ],
+    [
+     "he tried something new.",
+     "He learned how to ride a bike."
+    ]
+   ],
+   "zh": "一名來自衣索比亞的男子現在居住在英國。他覺得很無聊，很想家，所以他學會騎腳踏車後，決定試著做一點不一樣的事情。"
+  },
+  {
+   "paras": [
+    [
+     "The man wanted to make a bike from wood.",
+     "He used strong wood.",
+     "He recycled a"
+    ],
+    [
+     "flip-flop.",
+     "He made the brake with it!"
+    ]
+   ],
+   "zh": "他想用木頭做一台腳踏車！他選了很結實的木頭，還用舊拖鞋做成煞車。"
+  },
+  {
+   "paras": [
+    [
+     "A friend had an idea.",
+     "The man could ride his bike from the north to the south"
+    ],
+    [
+     "of the UK!",
+     "That is like riding down three and a half Taiwans!"
+    ]
+   ],
+   "zh": "朋友給了他建議，這名男子騎著木頭腳踏車從英國最北邊一路騎到最南邊！這段距離差不多有3.5個台灣那麼長。"
+  },
+  {
+   "paras": [
+    [
+     "It was hard.",
+     "The wind and rain were cold.",
+     "Sometimes he did not have food."
+    ]
+   ],
+   "zh": "這趟旅程十分艱難，天氣又冷又濕，有時候甚至要餓肚子。"
+  },
+  {
+   "paras": [
+    [
+     "But it was great too.",
+     "Many nice new friends gave the man food and a place to"
+    ],
+    [
+     "stay.",
+     "He stayed in homes, garages, barns, and cars!",
+     "Some people sent him"
+    ],
+    [
+     "money for a hotel room!"
+    ]
+   ],
+   "zh": "不過，這段旅程也有很棒的地方。他在路上認識了很多新朋友，這些好心的人請他吃飯，還提供地方給他住。也有人直接給他錢，讓他住旅館！"
+  },
+  {
+   "paras": [
+    [
+     "The wooden bike looked funny.",
+     "But people liked it.",
+     "Sometimes it broke.",
+     "People"
+    ],
+    [
+     "helped him fix it."
+    ]
+   ],
+   "zh": "這台木頭腳踏車看起來奇形怪狀，但大家都很喜歡它。有時候腳踏車壞了，路人也會幫忙修理。"
+  },
+  {
+   "paras": [
+    [
+     "After a few months, the man came to the south of the UK.",
+     "Friends met him with"
+    ],
+    [
+     "food and music.",
+     "He is happy now."
+    ],
+    [
+     "He has a new family of friends in the UK!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這名衣索匹亞人不但自製腳踏車，還從英國最北騎到最南邊。",
+  "items": [
+   {
+    "word": "recycled",
+    "zh": "回收的",
+    "ex": [
+     {
+      "en": "Hey, have you seen that funny wooden bike outside?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你看到外面那輛怪怪的木頭腳踏車嗎?"
+     },
+     {
+      "en": "Yes! My friend gave it to me.",
+      "zh": "有啊，是我朋友送我的。"
+     },
+     {
+      "en": "It's made from recycled wood.",
+      "zh": "用回收的木頭做的。"
+     }
+    ]
+   },
+   {
+    "word": "brake",
+    "zh": "煞車",
+    "ex": [
+     {
+      "en": "Did you actually ride it?",
+      "zh": "你有真的騎它嗎?"
+     },
+     {
+      "en": "Of course. The brake works well, so it's safe.",
+      "zh": "當然，它的煞車很管用，很安全。"
+     }
+    ]
+   },
+   {
+    "word": "learn",
+    "zh": "學習",
+    "ex": [
+     {
+      "en": "Where did your friend get the idea?",
+      "zh": "你的朋友怎麼想到這個主意?"
+     },
+     {
+      "en": "Of making a wooden bike?",
+      "zh": "做腳踏車嗎?"
+     },
+     {
+      "en": "He said he learned it from his family.",
+      "zh": "他說跟家人學的。"
+     }
+    ]
+   },
+   {
+    "word": "family",
+    "zh": "家人",
+    "ex": [
+     {
+      "en": "Sounds cool.",
+      "zh": "好酷喔。"
+     },
+     {
+      "en": "A family that makes things out of wood.",
+      "zh": "會做木頭東西的家庭。"
+     },
+     {
+      "en": "",
+      "zh": "你呢? 愛不愛騎腳踏車?"
+     },
+     {
+      "en": "recycled",
+      "zh": "回收的 brake煞車 learn學習 family家人"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What did the man learn?",
+   "opts": [
+    "How to ride a bike",
+    "How to use flip-flops",
+    "How to miss his family"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Where in the UK did the man ride?",
+   "opts": [
+    "From east to west",
+    "From south to north",
+    "From north to south"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who helped the man on his ride?",
+   "opts": [
+    "Taiwan",
+    "New friends",
+    "His mom"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Man Rides Wooden Bike Down the UK",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260306NK.mp3"
+}

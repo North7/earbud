@@ -1,0 +1,218 @@
+{
+ "date": "2025-06-09",
+ "title": "Taiwan's Roadside Banquets",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103752727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-6%2F423984a3-ad34-be35-9ab0-7de482f6a700.mp3",
+ "dur": 319,
+ "zh": "你看過一群人在路邊吃大餐嗎?台灣慶祝新生兒或喜宴時會舉辦，那叫做辦桌。",
+ "en": "Have you seen big groups eat beautiful meals on a road? These are roadside banquets. People have them for new babies, weddings, and other events.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Have you seen big groups eat beautiful meals on a road?",
+     "These are roadside"
+    ],
+    [
+     "banquets.",
+     "People have them for new babies, weddings, and other events."
+    ]
+   ],
+   "zh": "你看過一群人在路邊吃大餐嗎?台灣慶祝新生兒或喜宴時會舉辦，那叫做辦桌。"
+  },
+  {
+   "paras": [
+    [
+     "Long ago, everyone helped.",
+     "People brought food.",
+     "Chefs cooked it.",
+     "People"
+    ],
+    [
+     "brought chairs and tables too.",
+     "Kids helped set them up.",
+     "It was a fun way to"
+    ],
+    [
+     "join a group!"
+    ]
+   ],
+   "zh": "以前參加辦桌的人要自己準備食物跟桌椅，大人小孩一起來幫忙。"
+  },
+  {
+   "paras": [
+    [
+     "Now, chefs and their helpers bring everything.",
+     "They do everything.",
+     "They make"
+    ],
+    [
+     "many Taiwanese dishes.",
+     "They cut vegetables into flowers for the tables."
+    ],
+    [
+     "People come to eat, talk, and make new friends."
+    ]
+   ],
+   "zh": "現在廚師會處理一切，準備台式料理，布置場地，大家只要負責吃飯聊天!"
+  },
+  {
+   "paras": [
+    [
+     "But there are fewer roadside banquets now.",
+     "It's hot outside!",
+     "More banquets"
+    ],
+    [
+     "are at restaurants or hotels.",
+     "Some people say roadside banquets will go away"
+    ],
+    [
+     "soon."
+    ]
+   ],
+   "zh": "但是天氣越來越熱，大家喜歡到飯店或餐廳聚餐，辦桌會不會消失呢?"
+  },
+  {
+   "paras": [
+    [
+     "But one Taiwanese chef wants other countries to have these banquets.",
+     "She has"
+    ],
+    [
+     "a restaurant in the U.S.",
+     "It has roadside banquet food.",
+     "She says people know"
+    ],
+    [
+     "about stinky tofu and beef noodles.",
+     "But Taiwan has much more to eat!"
+    ]
+   ],
+   "zh": "一位台灣大廚不想看它消失，她在美國一家中餐廳製作辦桌料理，告訴大家台灣不是只有臭豆腐跟牛肉麵!"
+  },
+  {
+   "paras": [
+    [
+     "Would you like to go to one of these banquets?",
+     "You'll eat delicious Taiwanese"
+    ],
+    [
+     "food and make new friends!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "台灣早年碰到喜慶或是宮廟活動，常常請大廚和助手來辦桌，菜色豐盛。",
+  "items": [
+   {
+    "word": "wedding",
+    "zh": "婚禮",
+    "ex": [
+     {
+      "en": "I've been invited to a wedding banquet.",
+      "zh": "我收到喝喜酒的邀請。"
+     },
+     {
+      "en": "That'll be fun!",
+      "zh": "會很好玩喔。"
+     },
+     {
+      "en": "The food is usually amazing.",
+      "zh": "食物通常很棒!"
+     },
+     {
+      "en": "I hope so.",
+      "zh": "我也希望。"
+     }
+    ]
+   },
+   {
+    "word": "dish",
+    "zh": "一道菜",
+    "ex": [
+     {
+      "en": "You'll probably get 10 dishes,",
+      "zh": "很可能有十道菜，"
+     },
+     {
+      "en": "stuff like chicken soup and Buddha Jumps Over the Wall.",
+      "zh": "例如雞湯跟佛跳牆。"
+     },
+     {
+      "en": "That sounds more like a kung fu movie than a dish!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "聽起來更像功夫電影而不是菜名。"
+     }
+    ]
+   },
+   {
+    "word": "restaurant",
+    "zh": "餐廳",
+    "ex": [
+     {
+      "en": "I know, right? But it's very delicious.",
+      "zh": "我知道，不過它很好吃。"
+     },
+     {
+      "en": "Do you know which restaurant it's at?",
+      "zh": "你知道喜酒在哪家餐廳嗎?"
+     }
+    ]
+   },
+   {
+    "word": "hotel",
+    "zh": "旅館",
+    "ex": [
+     {
+      "en": "I think it's in a 5-star hotel.",
+      "zh": "我想在一家五星級飯店裡。"
+     },
+     {
+      "en": "",
+      "zh": "你有喝過喜酒嗎? 來讀單字。"
+     },
+     {
+      "en": "wedding",
+      "zh": "婚禮 dish一道菜 restaurant餐廳 hotel旅館"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What are meals eaten by a big group on a road called?",
+   "opts": [
+    "Roadside banquets",
+    "Side road banquets",
+    "Restaurant banquets"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Long ago, who helped at these banquets?",
+   "opts": [
+    "New babies",
+    "Hotel workers",
+    "Everyone"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do people who go to these banquets do now?",
+   "opts": [
+    "Cook everything",
+    "Cut vegetables into flowers",
+    "Eat and talk"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Taiwan's Roadside Banquets",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250606NK.mp3"
+}

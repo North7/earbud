@@ -1,0 +1,226 @@
+{
+ "date": "2025-11-17",
+ "title": "Taxi Driver Surprises Man",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111173019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-14%2Ffa4d753a-2273-1bc4-12fa-89eaf5d61743.mp3",
+ "dur": 316,
+ "zh": "你有在台灣搭過計程車嗎？很多計程車司機都會知道當地好吃的餐廳在哪裡！",
+ "en": "TAXI! Have you taken a taxi in Taiwan? Many taxi drivers here know great places to eat!",
+ "story": [
+  {
+   "paras": [
+    [
+     "TAXI!"
+    ],
+    [
+     "Have you taken a taxi in Taiwan?",
+     "Many taxi drivers here know great places to"
+    ],
+    [
+     "eat!"
+    ]
+   ],
+   "zh": "你有在台灣搭過計程車嗎？很多計程車司機都會知道當地好吃的餐廳在哪裡！"
+  },
+  {
+   "paras": [
+    [
+     "One day, a man got in a taxi.",
+     "The taxi driver and the man talked.",
+     "The man"
+    ],
+    [
+     "said he did not pay for long taxi rides.",
+     "Someone else paid for him.",
+     "This man"
+    ],
+    [
+     "also said he had lots of online money."
+    ]
+   ],
+   "zh": "有天，有一位男子坐上計程車。他和司機說他坐長途計程車不用自己付錢，也有很多虛擬貨幣。"
+  },
+  {
+   "paras": [
+    [
+     "The taxi driver thought the man was a scammer.",
+     "Scammers try to get money from"
+    ],
+    [
+     "people.",
+     "Sometimes scammers tell people, \"Let's meet and be friends.\"",
+     "Then"
+    ],
+    [
+     "they ask for money."
+    ]
+   ],
+   "zh": "司機懷疑這一位乘客是騙別人錢的詐欺犯。"
+  },
+  {
+   "paras": [
+    [
+     "The taxi driver quietly picked up his phone.",
+     "He texted someone.",
+     "Then he"
+    ],
+    [
+     "talked more with the man.",
+     "The taxi driver said he knew about a good fish soup"
+    ],
+    [
+     "place."
+    ]
+   ],
+   "zh": "司機偷偷傳簡訊給別人後，繼續跟那名可疑的乘客聊天，並向他推薦了一間魚湯店。"
+  },
+  {
+   "paras": [
+    [
+     "The taxi driver and the man went to the fish soup place.",
+     "But someone else"
+    ],
+    [
+     "went too: a police officer!",
+     "The taxi driver had texted the police!"
+    ]
+   ],
+   "zh": "司機跟乘客一起到魚湯店吃飯。突然之間，警察出現了！原來司機偷偷聯繫了警察！"
+  },
+  {
+   "paras": [
+    [
+     "The police wanted to ask the man questions.",
+     "They thought the man was a"
+    ],
+    [
+     "scammer too."
+    ],
+    [
+     "The police are trying hard to find scammers.",
+     "This taxi driver tried to help"
+    ],
+    [
+     "them.",
+     "What a surprise!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "計程車司機抓到了涉入詐騙案的乘客。",
+  "items": [
+   {
+    "word": "taxi",
+    "zh": "計程車",
+    "ex": [
+     {
+      "en": "Hey, did you see my phone?",
+      "zh": "你有沒有看到我的手機"
+     },
+     {
+      "en": "I think I left it in the taxi!",
+      "zh": "我想我把它留在計程車裡了。"
+     },
+     {
+      "en": "Oh no, check your bag and pockets!",
+      "zh": "糟糕了，檢查一下你的包包和口袋。"
+     }
+    ]
+   },
+   {
+    "word": "let's",
+    "zh": "讓我們來",
+    "ex": [
+     {
+      "en": "I did. I can't find it anywhere.",
+      "zh": "我看過了，都找不到。"
+     },
+     {
+      "en": "The taxi driver seems like a nice guy.",
+      "zh": "計程車司機好像人不錯。"
+     },
+     {
+      "en": "Let's call him.",
+      "zh": "我們來打電話給他吧。"
+     }
+    ]
+   },
+   {
+    "word": "place",
+    "zh": "地方。(按鍵聲音)",
+    "ex": [
+     {
+      "en": "Hello, I just took …..(",
+      "zh": "淡出)"
+     },
+     {
+      "en": "The driver said he'll come back to this place to return the phone.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "司機說他會回到這裡還給我。"
+     }
+    ]
+   },
+   {
+    "word": "police officer",
+    "zh": "警察",
+    "ex": [
+     {
+      "en": "So nice!",
+      "zh": "真好!"
+     },
+     {
+      "en": "Yeah, I was worried that I might need a police officer to help.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對啊，我本來還在擔心可能需要警察幫忙。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了嗎?"
+     },
+     {
+      "en": "taxi",
+      "zh": "計程車 let's讓我們來 place地方 police officer警察"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What did the taxi driver tell the man about?",
+   "opts": [
+    "Fried rice",
+    "Fish soup",
+    "Fruit juice"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who did the taxi driver text?",
+   "opts": [
+    "The man",
+    "The police",
+    "A scammer"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the police want to do?",
+   "opts": [
+    "Ask the man questions",
+    "Have dinner with the man",
+    "Ask the man for money"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Taxi Driver Surprises Man",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251114NK.mp3"
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2025-11-20",
+ "title": "A New Cool Animal in Australia",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111403646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-19%2F302e5700-7561-5aec-361f-c2476835e6e6.mp3",
+ "dur": 333,
+ "zh": "澳洲有很多有趣的生物。現在，有人發現了新的物種！",
+ "en": "Australia has many cool animals. One is new to us. It is very cool!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Australia has many cool animals.",
+     "One is new to us.",
+     "It is very cool!"
+    ]
+   ],
+   "zh": "澳洲有很多有趣的生物。現在，有人發現了新的物種！"
+  },
+  {
+   "paras": [
+    [
+     "Some people were in a forest on a mountain.",
+     "They saw a tree branch with legs!"
+    ],
+    [
+     "But it was not a branch.",
+     "It was a giant stick insect!"
+    ]
+   ],
+   "zh": "有一群登山客在山上發現了一根長了腳的樹枝！但那其實是一隻巨大的竹節蟲！"
+  },
+  {
+   "paras": [
+    [
+     "The people took pictures.",
+     "They put the pictures online.",
+     "That is where"
+    ],
+    [
+     "scientists first saw this insect.",
+     "They were excited!",
+     "Australia has giant"
+    ],
+    [
+     "stick insects.",
+     "But this is a new kind!"
+    ]
+   ],
+   "zh": "那群登山客把竹節蟲的照片傳到網路上。科學家看到照片後非常興奮！澳洲有很多大的竹節蟲，但他們第一次見到這個品種！"
+  },
+  {
+   "paras": [
+    [
+     "This giant stick insect is the heaviest insect in Australia.",
+     "It is forty-four"
+    ],
+    [
+     "grams.",
+     "That is as heavy as a golf ball!",
+     "Wow!"
+    ]
+   ],
+   "zh": "這隻巨大的竹節蟲是澳洲最重的昆蟲。牠重達44克，跟一顆高爾夫球一樣重！"
+  },
+  {
+   "paras": [
+    [
+     "This insect is also very long.",
+     "Look from your teacher's elbow to the end of"
+    ],
+    [
+     "your teacher's longest finger.",
+     "That is as long as the insect!",
+     "Whoa!"
+    ]
+   ],
+   "zh": "這隻昆蟲也很長。牠有一個大人的手肘到指尖那麼長！"
+  },
+  {
+   "paras": [
+    [
+     "Scientists want to find out more about this insect.",
+     "It is very big.",
+     "But it is"
+    ],
+    [
+     "very hard to find.",
+     "It lives at the top of tall trees.",
+     "The trees are on"
+    ],
+    [
+     "mountains!"
+    ]
+   ],
+   "zh": "科學家想深入研究這種大昆蟲，但這種竹節蟲很難找。他們住在山區的大樹上！"
+  },
+  {
+   "paras": [
+    [
+     "Scientists also want to find more insects.",
+     "There are many, many kinds of"
+    ],
+    [
+     "insects we don't know about.",
+     "They are hard to find too!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "澳洲發現特大號的竹節蟲，以前沒有記錄過。",
+  "items": [
+   {
+    "word": "heaviest",
+    "zh": "最重的",
+    "ex": [
+     {
+      "en": "Why is your backpack so heavy?",
+      "zh": "你的背包怎麼這麼重?"
+     },
+     {
+      "en": "Oh, this is not even the heaviest.",
+      "zh": "這還不是最重的呢。"
+     }
+    ]
+   },
+   {
+    "word": "insect",
+    "zh": "昆蟲",
+    "ex": [
+     {
+      "en": "The one I use when looking for insects,",
+      "zh": "我去找昆蟲時用的背包,"
+     },
+     {
+      "en": "that's the heavy one.",
+      "zh": "那個才重。"
+     },
+     {
+      "en": "But insects are very light.",
+      "zh": "但是昆蟲很輕。"
+     },
+     {
+      "en": "True.",
+      "zh": "沒錯。"
+     }
+    ]
+   },
+   {
+    "word": "tree branch",
+    "zh": "樹枝",
+    "ex": [
+     {
+      "en": "But I also need to bring back stones and tree branches.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "可是我得把石頭跟樹枝帶回來。"
+     },
+     {
+      "en": "Because you want to build them a home?",
+      "zh": "因為你要替牠們建一個家? Yeah.是的。"
+     }
+    ]
+   },
+   {
+    "word": "forest",
+    "zh": "森林",
+    "ex": [
+     {
+      "en": "I study them for a while,",
+      "zh": "我研究牠們一陣子，"
+     },
+     {
+      "en": "and then send them back to the forest.",
+      "zh": "然後把牠們放回森林。"
+     },
+     {
+      "en": "Do you like insects?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "heaviest",
+      "zh": "最重的 insect昆蟲 tree branch樹枝 forest森林"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does the giant stick insect look like?",
+   "opts": [
+    "A leaf",
+    "A branch",
+    "A flower"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where did scientists first see the giant stick insect?",
+   "opts": [
+    "Online",
+    "In a forest",
+    "On an elbow"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How heavy is this giant stick insect?",
+   "opts": [
+    "Forty-four grams",
+    "Forty-four kilograms",
+    "Forty-four liters"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "A New Cool Animal in Australia",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251119NK.mp3"
+}

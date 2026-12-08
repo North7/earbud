@@ -1,0 +1,214 @@
+{
+ "date": "2026-09-28",
+ "title": "A Neighborhood for People",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126282467/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-25%2Fafb2348f-5180-2a45-7957-b07f26714f83.mp3",
+ "dur": 351,
+ "zh": "很久以前，有一名男子在歐洲小鎮旅遊，發現當地路上沒有汽車，對行人非常友善。",
+ "en": "Long ago, a man went to old towns in Europe. He saw the towns were made for people. People walked everywhere. They did not need cars.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Long ago, a man went to old towns in Europe.",
+     "He saw the towns were made for"
+    ],
+    [
+     "people.",
+     "People walked everywhere.",
+     "They did not need cars."
+    ]
+   ],
+   "zh": "很久以前，有一名男子在歐洲小鎮旅遊，發現當地路上沒有汽車，對行人非常友善。"
+  },
+  {
+   "paras": [
+    [
+     "The man wanted a neighborhood like that.",
+     "A neighborhood is a part of a town"
+    ],
+    [
+     "or city.",
+     "People live there.",
+     "The man built one in a hot, dry city in the U.S."
+    ],
+    [
+     "The city gets hotter than Taiwan!",
+     "But the man built small white buildings."
+    ],
+    [
+     "They are close together.",
+     "They keep the hot sunlight out.",
+     "The air gets cooler!"
+    ]
+   ],
+   "zh": "他很欣賞那樣的環境，於是在乾燥炎熱的美國西南部，建造了一個無車住宅區，房屋都漆成白色，讓室內更涼快！"
+  },
+  {
+   "paras": [
+    [
+     "People living in this neighborhood walk.",
+     "They cannot have cars.",
+     "There are no"
+    ],
+    [
+     "streets.",
+     "There are more than three kilometers of walking paths.",
+     "These have"
+    ],
+    [
+     "colorful art and flowers on both sides."
+    ],
+    [
+     "People can walk to many shops.",
+     "They can buy food, clothes, books, and more."
+    ],
+    [
+     "They can buy boba tea!",
+     "They can walk to big and small spaces outside to sit"
+    ],
+    [
+     "and relax."
+    ]
+   ],
+   "zh": "這個住宅區沒有汽車也沒有馬路，但是有長長的步道，居民可以走去商店、餐廳，或在戶外的休憩空間放鬆心情。"
+  },
+  {
+   "paras": [
+    [
+     "When people are outside, they see their neighbors.",
+     "Neighbors are the people"
+    ],
+    [
+     "living in the... neighborhood!",
+     "They talk and become friends."
+    ]
+   ],
+   "zh": "居民在戶外活動時，會常常跟鄰居互動，成為好朋友。"
+  },
+  {
+   "paras": [
+    [
+     "When people need to go to school or work, they ride a bike or take a train."
+    ],
+    [
+     "Or they rent a car for one hour or longer.",
+     "Not having a car is easy here!"
+    ]
+   ],
+   "zh": "如果居民需要通勤，可以騎腳踏車或搭火車，也可以租車，生活還是很方便！"
+  },
+  {
+   "paras": [
+    [
+     "What a nice place to live!",
+     "Neighborhoods can be for people, not cars!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這個住宅區沒有汽車，但是大部分地方可以用腳走到。",
+  "items": [
+   {
+    "word": "dry",
+    "zh": "乾燥的",
+    "ex": [
+     {
+      "en": "It’s so hot and dry today!",
+      "zh": "今天又熱又乾!"
+     },
+     {
+      "en": "I know. But when I was a kid, I loved weather like this!",
+      "zh": "確實，可是我小時候超喜歡這種天氣!"
+     }
+    ]
+   },
+   {
+    "word": "outside",
+    "zh": "在外面",
+    "ex": [
+     {
+      "en": "I went swimming, ate spicy food,",
+      "zh": "我去游泳，吃辣的東西，and stayed outside all"
+     },
+     {
+      "en": "day.",
+      "zh": "整天都待在外面。"
+     }
+    ]
+   },
+   {
+    "word": "space",
+    "zh": "空間",
+    "ex": [
+     {
+      "en": "Yeah, there were more trees and open spaces back then.",
+      "zh": "對，那時候樹比較多，也比較多開放空間。"
+     },
+     {
+      "en": "And sunlight wasn’t a problem at all.",
+      "zh": "而且太陽根本不是問題。"
+     }
+    ]
+   },
+   {
+    "word": "everywhere",
+    "zh": "到處",
+    "ex": [
+     {
+      "en": "Now you worry about getting sunburned...",
+      "zh": "現在都會擔心曬傷了，and carry an umbrella"
+     },
+     {
+      "en": "everywhere!",
+      "zh": "而且到哪裡都帶著傘!"
+     },
+     {
+      "en": "Me too! I’m always looking for shade.",
+      "zh": "我也是，總是在找遮陰的地方。"
+     },
+     {
+      "en": "",
+      "zh": "你可記住了今天的單字?"
+     },
+     {
+      "en": "dry",
+      "zh": "乾燥的 outside在外面 space空間 everywhere到處"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is this neighborhood?",
+   "opts": [
+    "Europe",
+    "The U.S.",
+    "Taiwan"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why does the neighborhood feel cooler?",
+   "opts": [
+    "The buildings keep the hot sunlight out.",
+    "It is in a sunny city.",
+    "People walk."
+   ],
+   "a": 0
+  },
+  {
+   "q": "How do people get to the shops in the neighborhood?",
+   "opts": [
+    "They take the train.",
+    "They walk.",
+    "They drive a car."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "A Neighborhood for People",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260925NK.mp3"
+}

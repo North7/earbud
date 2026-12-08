@@ -1,0 +1,225 @@
+{
+ "date": "2025-09-04",
+ "title": "Mercury's Diamonds",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/107743536/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-3%2F727bce62-66be-8f42-a689-122573aba61a.mp3",
+ "dur": 325,
+ "zh": "太空看起來空蕩蕩的，有些什麼東西呢? 有行星、衛星、恆星等等。會有外星人嗎?還是鑽石?",
+ "en": "Space looks empty! What's out there? Well, there are planets, moons, stars, and more. Are there aliens? Hmmmm ... Are there diamonds? Yes, you heard that right: diamonds!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Space looks empty!",
+     "What's out there?",
+     "Well, there are planets, moons, stars,"
+    ],
+    [
+     "and more.",
+     "Are there aliens?",
+     "Hmmmm ..."
+    ],
+    [
+     "Are there diamonds?",
+     "Yes, you heard that right: diamonds!"
+    ]
+   ],
+   "zh": "太空看起來空蕩蕩的，有些什麼東西呢?有行星、衛星、恆星等等。會有外星人嗎?還是鑽石?"
+  },
+  {
+   "paras": [
+    [
+     "Scientists are studying Mercury.",
+     "Mercury is the closest planet to the sun.",
+     "It"
+    ],
+    [
+     "has a lot of carbon.",
+     "It's gray because of carbon.",
+     "There's carbon inside"
+    ],
+    [
+     "Mercury too."
+    ]
+   ],
+   "zh": "科學家研究離太陽最近的水星，發現它有很多碳，地底下也有，所以水星是灰色的。"
+  },
+  {
+   "paras": [
+    [
+     "What happens when carbon is pressed very hard in a very hot place?",
+     "Diamonds"
+    ],
+    [
+     "are made!"
+    ]
+   ],
+   "zh": "碳在溫度極高的地方被緊緊擠壓，會發生什麼事? 會變成鑽石。"
+  },
+  {
+   "paras": [
+    [
+     "Billions of years ago, Mercury was very hot.",
+     "The carbon inside Mercury was"
+    ],
+    [
+     "pressed very hard.",
+     "So scientists think maybe diamonds were made.",
+     "They think"
+    ],
+    [
+     "the diamonds are in a layer."
+    ]
+   ],
+   "zh": "幾十億年前，水星的溫度非常高，碳又在高壓狀態。科學家認為水星的一個地層裡面可能蘊藏了很多鑽石。"
+  },
+  {
+   "paras": [
+    [
+     "The diamond layer is very thick.",
+     "Scientists think it is fifteen to eighteen"
+    ],
+    [
+     "kilometers thick!",
+     "That's a lot of diamonds!",
+     "But don't get too excited!",
+     "We"
+    ],
+    [
+     "can't wear these diamonds."
+    ]
+   ],
+   "zh": "鑽石層非常厚，科學家認為大約有15到18公里的厚度，那可是很多很多的鑽石哦。但是先別高興，我們沒辦法佩戴這些鑽石。"
+  },
+  {
+   "paras": [
+    [
+     "These diamonds are five hundred kilometers deep down inside Mercury.",
+     "We can't"
+    ],
+    [
+     "get them."
+    ]
+   ],
+   "zh": "因為這些鑽石埋在水星地底下深達500公里，我們拿不到。"
+  },
+  {
+   "paras": [
+    [
+     "Learning about Mercury's diamonds helps scientists learn about other planets."
+    ],
+    [
+     "What more will they find?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "水星上也許有數不清的鑽石，但是距離地球人太遙遠了",
+  "items": [
+   {
+    "word": "wear",
+    "zh": "穿戴",
+    "ex": [
+     {
+      "en": "That's a beautiful ring!",
+      "zh": "好漂亮的戒指!"
+     },
+     {
+      "en": "This is the first time I see you wearing it.",
+      "zh": "這是我第一次看你戴。"
+     },
+     {
+      "en": "Yeah, it's from my boyfriend.",
+      "zh": "是啊，我男朋友送的。"
+     }
+    ]
+   },
+   {
+    "word": "excited",
+    "zh": "興奮的",
+    "ex": [
+     {
+      "en": "A diamond ring from him?!",
+      "zh": "他送鑽戒?!"
+     },
+     {
+      "en": "Yeah, I got very excited when he gave it to me.",
+      "zh": "對啊，他送我時我好興奮呢!"
+     }
+    ]
+   },
+   {
+    "word": "think",
+    "zh": "想",
+    "ex": [
+     {
+      "en": "So did he propose?",
+      "zh": "所以他有求婚嗎?"
+     },
+     {
+      "en": "Not yet.",
+      "zh": "還沒有。"
+     },
+     {
+      "en": "What's he waiting for?",
+      "zh": "他在等什麼?"
+     },
+     {
+      "en": "I think he wants to buy a house first.",
+      "zh": "我想他要先買房子。"
+     }
+    ]
+   },
+   {
+    "word": "carbon",
+    "zh": "碳",
+    "ex": [
+     {
+      "en": "Well, a diamond is a diamond.",
+      "zh": "鑽石總是鑽石。"
+     },
+     {
+      "en": "Yeah, although it's just hard-pressed carbon.",
+      "zh": "對，雖然它只是被用力擠壓的碳。"
+     },
+     {
+      "en": "",
+      "zh": "請注意，來一起讀今天的單字。wear穿戴 excited興奮的 think想 carbon碳"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What is Mercury closest to?",
+   "opts": [
+    "The earth",
+    "The sun",
+    "Mars"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What are diamonds made from?",
+   "opts": [
+    "Stars",
+    "Air",
+    "Carbon"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why can't we get the diamonds inside Mercury?",
+   "opts": [
+    "They're fifty centimeters deep.",
+    "They're fifteen meters deep.",
+    "They're five hundred kilometers deep."
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Mercury's Diamonds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250903NK.mp3"
+}

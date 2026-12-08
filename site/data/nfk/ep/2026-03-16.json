@@ -1,0 +1,229 @@
+{
+ "date": "2026-03-16",
+ "title": "Working Together to Catch Salmon",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116862132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2F8d0103c1-91d7-a0eb-8be0-fde2d02b7c83.mp3",
+ "dur": 328,
+ "zh": "海豚在靠近加拿大的太平洋中，成群結隊地尋找食物。",
+ "en": "In the Pacific Ocean near Canada, dolphins swim. They swim in groups. They hunt for food.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In the Pacific Ocean near Canada, dolphins swim.",
+     "They swim in groups.",
+     "They"
+    ],
+    [
+     "hunt for food."
+    ]
+   ],
+   "zh": "海豚在靠近加拿大的太平洋中，成群結隊地尋找食物。"
+  },
+  {
+   "paras": [
+    [
+     "These dolphins are good at finding salmon.",
+     "But they cannot catch salmon."
+    ],
+    [
+     "Salmon are too big for them.",
+     "The dolphins are about two and a half meters"
+    ],
+    [
+     "long.",
+     "Salmon are about one meter long!"
+    ]
+   ],
+   "zh": "海豚很會找鮭魚，要吞下鮭魚卻有困難，因為海豚的身體沒有比鮭魚大多少。"
+  },
+  {
+   "paras": [
+    [
+     "Orcas swim nearby.",
+     "They are dolphins too.",
+     "But they are very big.",
+     "They are"
+    ],
+    [
+     "seven or eight meters long!",
+     "They are fast and strong."
+    ]
+   ],
+   "zh": "虎鯨也是一種海豚，身體卻大很多，有七八公尺長，不但強壯，而且行動敏捷。"
+  },
+  {
+   "paras": [
+    [
+     "These orcas eat lots of salmon.",
+     "And, they are very good at hunting for"
+    ],
+    [
+     "salmon.",
+     "But scientists say these orcas and dolphins hunt for salmon together!"
+    ],
+    [
+     "The dolphins swim in front.",
+     "They find a salmon.",
+     "Then the orcas swim in front."
+    ],
+    [
+     "They catch it!",
+     "Hunting is easier together."
+    ]
+   ],
+   "zh": "虎鯨擅長追捕鮭魚，也吃很多鮭魚。科學家注意到虎鯨跟海豚會合作，海豚游在前面，發現獵物之後虎鯨跟著捕捉。"
+  },
+  {
+   "paras": [
+    [
+     "The orcas eat first.",
+     "Pieces of the salmon fall.",
+     "The dolphins eat these"
+    ],
+    [
+     "pieces.",
+     "The orcas let the dolphins stay and eat."
+    ]
+   ],
+   "zh": "虎鯨狼吞虎嚥時，魚的碎片會落在海裡，海豚就可以享用了。"
+  },
+  {
+   "paras": [
+    [
+     "Scientists are surprised.",
+     "Orcas do not share their food.",
+     "But these orcas"
+    ],
+    [
+     "share their food with these dolphins!"
+    ]
+   ],
+   "zh": "科學家很驚訝，因為虎鯨平常不會分享食物，這些虎鯨卻願意讓海豚共餐。"
+  },
+  {
+   "paras": [
+    [
+     "Hm …",
+     "Maybe these orcas can eat more salmon this way!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家發現，有些虎鯨和海豚會合作獵取食物!",
+  "items": [
+   {
+    "word": "ocean",
+    "zh": "海洋",
+    "ex": [
+     {
+      "en": "I dreamed of swimming with dolphins in the ocean!",
+      "zh": "我夢見跟海豚在海裡游泳!"
+     },
+     {
+      "en": "That's a cool dream!",
+      "zh": "好酷的夢!"
+     },
+     {
+      "en": "Isn't it wonderful?",
+      "zh": "可不是很奇妙!"
+     },
+     {
+      "en": "I didn't want to wake up.",
+      "zh": "我都不想醒來。"
+     }
+    ]
+   },
+   {
+    "word": "swim",
+    "zh": "游泳",
+    "ex": [
+     {
+      "en": "You swam with sea turtles before.",
+      "zh": "你以前跟海龜一起游泳過。"
+     },
+     {
+      "en": "I did. In the Galapagos.",
+      "zh": "對，在加拉巴哥群島。"
+     },
+     {
+      "en": "They were in front of me and behind me.",
+      "zh": "牠們在我前面跟後面。"
+     }
+    ]
+   },
+   {
+    "word": "surprised",
+    "zh": "驚訝的",
+    "ex": [
+     {
+      "en": "I was very surprised to see them.",
+      "zh": "我看到牠們好驚訝!"
+     },
+     {
+      "en": "They were not afraid of me at all!",
+      "zh": "牠們完全不怕我!"
+     }
+    ]
+   },
+   {
+    "word": "maybe",
+    "zh": "也許",
+    "ex": [
+     {
+      "en": "Maybe they wanted to be friends.",
+      "zh": "也許牠們想做朋友。"
+     },
+     {
+      "en": "Or maybe they were trying to find out if they could eat me.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "或許也想知道，能不能把我吃掉。"
+     },
+     {
+      "en": "",
+      "zh": "你有沒有在海裡游泳過?"
+     },
+     {
+      "en": "ocean",
+      "zh": "海洋 swim游泳 surprised驚訝的 maybe也許"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why can't the dolphins catch salmon?",
+   "opts": [
+    "Salmon are too big.",
+    "The dolphins are too slow.",
+    "Orcas eat a lot of salmon."
+   ],
+   "a": 0
+  },
+  {
+   "q": "When hunting together, which swim in front first?",
+   "opts": [
+    "Orcas",
+    "Salmon",
+    "Dolphins"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why are scientists surprised?",
+   "opts": [
+    "These dolphins eat salmon.",
+    "These orcas share their food.",
+    "Salmon are one meter long."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Working Together to Catch Salmon",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260313NK.mp3"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "nfk",
+    "name": "News for Kids",
+    "by": "ICRT",
+    "tag": "國小英文新聞",
+    "desc": "週一到週五早上更新，一集約 5 分鐘：一則新聞、4 個單字、3 題小測驗。",
+    "rss": "https://anchor.fm/s/fbf5f338/podcast/rss",
+    "home": "https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96",
+    "link": "https://www.icrt.com.tw/news_lunchbox.php?s_date={d}&e_date={d}&mlevel1=7&mlevel2=96&mlevel3=",
+    "copyright": "ICRT（台北國際社區廣播電台）",
+    "transcript": {"type": "icrt-lunchbox", "section": "News for Kids 文字檔"}
+  }
+]

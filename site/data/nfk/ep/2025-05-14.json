@@ -1,0 +1,222 @@
+{
+ "date": "2025-05-14",
+ "title": "Making Music With Vegetables",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102590178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-13%2Fa3a51371-9a42-a450-973b-b531272cb534.mp3",
+ "dur": 332,
+ "zh": "買蔬菜的時間到囉! 這些蔬菜不是用來吃的，而是當作樂器演奏!",
+ "en": "We need to buy vegetables! But it isn't time to eat. It's time to make music! Yes, vegetables can make music!",
+ "story": [
+  {
+   "paras": [
+    [
+     "We need to buy vegetables!",
+     "But it isn't time to eat.",
+     "It's time to make music!"
+    ],
+    [
+     "Yes, vegetables can make music!"
+    ]
+   ],
+   "zh": "買蔬菜的時間到囉! 這些蔬菜不是用來吃的，而是當作樂器演奏!"
+  },
+  {
+   "paras": [
+    [
+     "In Austria, an orchestra plays music with vegetables.",
+     "It's the Vegetable"
+    ],
+    [
+     "Orchestra!",
+     "It wants to show we can make music from anything!"
+    ]
+   ],
+   "zh": "奧地利有個蔬菜管弦樂團，他們想告訴大家音樂隨手可得，用蔬菜瓜果都可以。"
+  },
+  {
+   "paras": [
+    [
+     "This orchestra has been making music for 27 years.",
+     "It has played 344 shows!"
+    ],
+    [
+     "That's a world record for the most shows by a vegetable orchestra!"
+    ]
+   ],
+   "zh": "他們已經有二十七年歷史，總共表演了344次。這是世界上蔬菜管弦樂團表演次數最多的團體。"
+  },
+  {
+   "paras": [
+    [
+     "What do the musicians play?",
+     "They play carrot recorders, cucumber saxophones,"
+    ],
+    [
+     "radish bass flutes, leek violins, and more."
+    ]
+   ],
+   "zh": "他們用些什麼東西當樂器呢?胡蘿蔔，小黃瓜，白蘿蔔，韭菜都可以做成笛子，薩克斯風，或是小提琴等等。"
+  },
+  {
+   "paras": [
+    [
+     "The musicians make new instruments for each show.",
+     "That means every show"
+    ],
+    [
+     "sounds different."
+    ]
+   ],
+   "zh": "這些音樂家為每一場表演從頭製作樂器，這也讓每一場表演都不一樣。"
+  },
+  {
+   "paras": [
+    [
+     "Sometimes the instruments break.",
+     "But the show goes on!"
+    ]
+   ],
+   "zh": "有時候蔬菜樂器甚至突然斷裂，但是表演還是得繼續下去!"
+  },
+  {
+   "paras": [
+    [
+     "For some people, the best part of the show is at the end.",
+     "That's when"
+    ],
+    [
+     "everyone can have vegetable soup!",
+     "Making the instruments makes lots of small"
+    ],
+    [
+     "vegetable pieces too.",
+     "They go in the soup!"
+    ]
+   ],
+   "zh": "很多觀眾最喜歡表演的最後階段，因為那時候大家都可以得到一碗熱騰騰的蔬菜湯。"
+  },
+  {
+   "paras": [
+    [
+     "A vegetable show with vegetable soup sounds great!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "蔬菜管弦樂團的表演非常特別。",
+  "items": [
+   {
+    "word": "violin",
+    "zh": "小提琴",
+    "ex": [
+     {
+      "en": "What's that noise?",
+      "zh": "那是什麼噪音?"
+     },
+     {
+      "en": "It's my daughter learning to play violin.",
+      "zh": "是我女兒在學小提琴。"
+     },
+     {
+      "en": "I'm sorry, but it's awful!",
+      "zh": "真抱歉，但是好難聽。"
+     },
+     {
+      "en": "I agree.",
+      "zh": "我同意。"
+     }
+    ]
+   },
+   {
+    "word": "musician",
+    "zh": "音樂家",
+    "ex": [
+     {
+      "en": "But, hey, every great musician started off like that.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "但是每個偉大的音樂家都是那樣開始的。"
+     },
+     {
+      "en": "So that's what you want her to be?",
+      "zh": "所以你想要她成為那樣?"
+     }
+    ]
+   },
+   {
+    "word": "anything",
+    "zh": "任何事",
+    "ex": [
+     {
+      "en": "No, she can do anything she wants.",
+      "zh": "不是，她可以做任何她想做的事。"
+     },
+     {
+      "en": "Yeah, if she happens to love music, that would be nice.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對啊，假如她恰好喜歡音樂也很好。"
+     }
+    ]
+   },
+   {
+    "word": "end",
+    "zh": "結尾或是最終",
+    "ex": [
+     {
+      "en": "Well, in the end, at least it's not drums.",
+      "zh": "至少到頭來她不是學打鼓。"
+     },
+     {
+      "en": "Indeed!",
+      "zh": "確實是。"
+     },
+     {
+      "en": "",
+      "zh": "來跟我一起讀單字。"
+     },
+     {
+      "en": "violin",
+      "zh": "小提琴 musician音樂家 anything任何事 end結尾或是最終"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What country is the orchestra in?",
+   "opts": [
+    "Argentina",
+    "Australia",
+    "Austria"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which world record does the orchestra have?",
+   "opts": [
+    "The most shows by a vegetable orchestra",
+    "The oldest vegetable orchestra",
+    "The best vegetable instruments"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can people do at the end of a show?",
+   "opts": [
+    "Eat instruments",
+    "Make music",
+    "Have soup"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Making Music With Vegetables",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250513NK.mp3"
+}

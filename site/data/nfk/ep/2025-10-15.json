@@ -1,0 +1,236 @@
+{
+ "date": "2025-10-15",
+ "title": "Robots Use AI to Play Soccer",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109654660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-14%2Fd5a46018-dea4-afa0-7bb2-2dd0df4c83a0.mp3",
+ "dur": 310,
+ "zh": "足球場上有六個機器人，它們是足球選手！",
+ "en": "This summer, six robots ran to a soccer field. They looked like people. They were soccer players!",
+ "story": [
+  {
+   "paras": [
+    [
+     "This summer, six robots ran to a soccer field.",
+     "They looked like people.",
+     "They"
+    ],
+    [
+     "were soccer players!"
+    ]
+   ],
+   "zh": "足球場上有六個機器人，它們是足球選手！"
+  },
+  {
+   "paras": [
+    [
+     "Each team had three robots.",
+     "One team wore red shirts.",
+     "The other team wore"
+    ],
+    [
+     "blue shirts."
+    ]
+   ],
+   "zh": "每一隊都有三個機器人，一隊穿著紅色球衣，另一隊穿藍色。"
+  },
+  {
+   "paras": [
+    [
+     "The whistle blew!",
+     "The robots started to play!",
+     "They ran by themselves.",
+     "People"
+    ],
+    [
+     "did not help them.",
+     "The robots used AI to play.",
+     "Each team had their own AI."
+    ]
+   ],
+   "zh": "哨聲一響，機器人足球賽就開始了！它們靠著AI自己跑起來，不需要任何人幫忙。"
+  },
+  {
+   "paras": [
+    [
+     "One robot kicked the ball.",
+     "One passed the ball to another robot.",
+     "One robot"
+    ],
+    [
+     "fell down!",
+     "But it got up!"
+    ]
+   ],
+   "zh": "一個機器人踢球，另一個傳球，還有一個機器人跌倒後馬上爬起來！"
+  },
+  {
+   "paras": [
+    [
+     "Another robot fell down.",
+     "But it did not get up!",
+     "Two people put it on a"
+    ],
+    [
+     "stretcher.",
+     "Then they carried it away."
+    ]
+   ],
+   "zh": "又有一個機器人跌倒了，但他站不起來！兩個人把它搬上擔架，移到場外。"
+  },
+  {
+   "paras": [
+    [
+     "Then, one robot made a big kick.",
+     "GOAL!",
+     "The other team did not give up.",
+     "They"
+    ],
+    [
+     "played hard."
+    ]
+   ],
+   "zh": "機器人大力一踢，機器人進球了！它的對手沒有放棄，繼續努力比賽。"
+  },
+  {
+   "paras": [
+    [
+     "The blue team made a goal!",
+     "The red team scored a goal!",
+     "The score went up and"
+    ],
+    [
+     "up!"
+    ],
+    [
+     "In the end, the blue team had three points.",
+     "The red team had five points.",
+     "The"
+    ],
+    [
+     "red team won!",
+     "Everyone loved watching the game!"
+    ]
+   ],
+   "zh": "比賽結束，藍隊三分，紅隊五分，紅隊獲勝！真是一場精彩的比賽！"
+  },
+  {
+   "paras": [
+    [
+     "Robots playing sports is new and fun.",
+     "Maybe one day robots can play sports"
+    ],
+    [
+     "with you!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "足球運動很激烈，機器人玩得有模有樣。",
+  "items": [
+   {
+    "word": "get up",
+    "zh": "爬起來",
+    "ex": [
+     {
+      "en": "A soccer game?",
+      "zh": "足球比賽嗎?"
+     },
+     {
+      "en": "Yeah, Germany versus Brazil.",
+      "zh": "對，德國對巴西。"
+     },
+     {
+      "en": "Wow, this should be a good one!",
+      "zh": "那應該很精采。"
+     },
+     {
+      "en": "It is. Look how fast that player got up!",
+      "zh": "是很棒，你看那個球員一下子就爬起來了!"
+     }
+    ]
+   },
+   {
+    "word": "kick",
+    "zh": "踢",
+    "ex": [
+     {
+      "en": "Yeah, he's really playing hard.",
+      "zh": "對啊，他很拚呢。"
+     },
+     {
+      "en": "Hey, just kick the ball, man!",
+      "zh": "直接踢球啊!"
+     }
+    ]
+   },
+   {
+    "word": "team",
+    "zh": "隊伍",
+    "ex": [
+     {
+      "en": "And they scored!",
+      "zh": "他們得分了!"
+     },
+     {
+      "en": "What a great team!",
+      "zh": "厲害的球隊!"
+     }
+    ]
+   },
+   {
+    "word": "pass",
+    "zh": "傳遞",
+    "ex": [
+     {
+      "en": "Did you see how he passed the ball?",
+      "zh": "你有沒有看到他怎麼傳球?"
+     },
+     {
+      "en": "I did. He's just amazing.",
+      "zh": "看到了，他很驚人。"
+     },
+     {
+      "en": "",
+      "zh": "請跟我讀今天的單字。"
+     },
+     {
+      "en": "get up",
+      "zh": "起來 kick踢 team隊伍 pass傳遞"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What sport did the robots play?",
+   "opts": [
+    "Kickball",
+    "Hockey",
+    "Soccer"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many robots played in the game?",
+   "opts": [
+    "Three robots",
+    "Six robots",
+    "Twenty-two robots"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the robots use to play the sport?",
+   "opts": [
+    "AI",
+    "People",
+    "A stretcher"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Robots Use AI to Play Soccer",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251014NK.mp3"
+}

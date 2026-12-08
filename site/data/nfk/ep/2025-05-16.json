@@ -1,0 +1,218 @@
+{
+ "date": "2025-05-16",
+ "title": "Laugh in This Museum",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102701006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-15%2Feab2f322-dcf3-d910-7315-7f9927a633a3.mp3",
+ "dur": 314,
+ "zh": "星期天是國際博物館日!博物館帶給我們很多新知識，克羅埃西亞有個歡笑博物館!",
+ "en": "Sunday is International Museum Day. Museums show us many things. In Croatia, one museum is about laughter!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Sunday is International Museum Day.",
+     "Museums show us many things.",
+     "In Croatia,"
+    ],
+    [
+     "one museum is about laughter!"
+    ]
+   ],
+   "zh": "星期天是國際博物館日!博物館帶給我們很多新知識，克羅埃西亞有個歡笑博物館!"
+  },
+  {
+   "paras": [
+    [
+     "Some people say, \"Laughter is the best medicine.\"",
+     "It can make you feel good!"
+    ]
+   ],
+   "zh": "歡笑是最好的良藥，可以治癒不順利，帶來好心情，對我們很重要!"
+  },
+  {
+   "paras": [
+    [
+     "The museum wants to show this.",
+     "Kids laugh here.",
+     "Grown-ups laugh too!"
+    ]
+   ],
+   "zh": "這個博物館想告訴我們歡笑的重要，在博物館裡，大人小孩會一同歡笑。"
+  },
+  {
+   "paras": [
+    [
+     "When you go inside, air blows on you and your worries go away!",
+     "You go into a"
+    ],
+    [
+     "big washing machine.",
+     "You go around and around, and then you slide down!",
+     "White"
+    ],
+    [
+     "balls are all around you!",
+     "You can jump and play with them!"
+    ]
+   ],
+   "zh": "一走進館裡，一陣風會把你的煩惱吹到遠遠地，再來你會走進一個大洗衣機，順著圈圈溜~~下球池玩耍!"
+  },
+  {
+   "paras": [
+    [
+     "You can laugh at rubber chickens singing songs!",
+     "You can learn about what"
+    ],
+    [
+     "makes people laugh!"
+    ]
+   ],
+   "zh": "博物館裡的橡膠雞唱歌也很好笑！你可以了解什麼東西會讓人笑！"
+  },
+  {
+   "paras": [
+    [
+     "Telling jokes makes people laugh.",
+     "Slapstick makes people laugh too.",
+     "With"
+    ],
+    [
+     "slapstick, people do silly things.",
+     "Maybe you have seen a clown slipping on a"
+    ],
+    [
+     "banana.",
+     "That's slapstick!",
+     "At the museum, you can do slapstick with sumo"
+    ],
+    [
+     "wrestling!"
+    ],
+    [
+     "Slapstick"
+    ]
+   ],
+   "zh": "是滑稽喜劇，演員表演無厘頭的事情來搞笑，像是踩到香蕉皮跌倒，在博物館裡，你可以穿上相撲裝跟朋友撞來撞去!"
+  },
+  {
+   "paras": [
+    [
+     "What makes you laugh?",
+     "Whatever it is, laughter is good for you.",
+     "Maybe it is"
+    ],
+    [
+     "the best medicine!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "讓人發笑的博物館，你會不會也想去參觀?",
+  "items": [
+   {
+    "word": "go away",
+    "zh": "走開",
+    "ex": [
+     {
+      "en": "I've found a new way to make my worries go away.",
+      "zh": "我找到新辦法趕走我的憂慮。"
+     },
+     {
+      "en": "Don't tell me it's singing.",
+      "zh": "別告訴我是唱歌。"
+     },
+     {
+      "en": "No, but singing does help.",
+      "zh": "不是，不過唱歌是有幫助。"
+     }
+    ]
+   },
+   {
+    "word": "joke",
+    "zh": "笑話",
+    "ex": [
+     {
+      "en": "Then what is it?",
+      "zh": "那是什麼?"
+     },
+     {
+      "en": "Telling myself a joke every morning.",
+      "zh": "每天早上跟我自己講個笑話。"
+     },
+     {
+      "en": "That actually sounds funny.",
+      "zh": "聽起來是很好笑。"
+     }
+    ]
+   },
+   {
+    "word": "laughter",
+    "zh": "歡笑",
+    "ex": [
+     {
+      "en": "Right? A little laughter can change your day.",
+      "zh": "是吧?"
+     },
+     {
+      "en": "",
+      "zh": "一點歡笑就可以改變一整天。"
+     }
+    ]
+   },
+   {
+    "word": "laugh",
+    "zh": "笑",
+    "ex": [
+     {
+      "en": "I find it hard to laugh at my own jokes.",
+      "zh": "我覺得笑自己講的笑話有點難。"
+     },
+     {
+      "en": "That's not a problem.",
+      "zh": "那不是問題。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很有趣。"
+     },
+     {
+      "en": "go away",
+      "zh": "走開 joke笑話 laughter歡笑 laugh笑"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why do some people say laughter is medicine?",
+   "opts": [
+    "It makes people feel sick.",
+    "It makes people feel good.",
+    "It makes people feel strong."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who likes going to the museum about laughter?",
+   "opts": [
+    "Only kids",
+    "Only grown-ups",
+    "Both kids and grown-ups"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What happens with slapstick?",
+   "opts": [
+    "People tell jokes.",
+    "People do silly things.",
+    "People get angry."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Laugh in This Museum",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250515NK.mp3"
+}

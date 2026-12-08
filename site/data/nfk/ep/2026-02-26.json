@@ -1,0 +1,210 @@
+{
+ "date": "2026-02-26",
+ "title": "Playful Dog Goes to Basketball Game",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116016031/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-25%2F6219a0d3-e43f-c0e4-bd16-57593ae172a8.mp3",
+ "dur": 312,
+ "zh": "打籃球時，球員在場上拍球、傳球、投球，努力讓球射進籃框。球一進去，觀眾就歡呼。",
+ "en": "In basketball, players are on a court. They bounce the ball. They throw it. They want the ball to go into the basket. When it does, the crowd cheers!",
+ "story": [
+  {
+   "paras": [
+    [
+     "In basketball, players are on a court.",
+     "They bounce the ball.",
+     "They throw it."
+    ],
+    [
+     "They want the ball to go into the basket.",
+     "When it does, the crowd cheers!"
+    ]
+   ],
+   "zh": "打籃球時，球員在場上拍球、傳球、投球，努力讓球射進籃框。球一進去，觀眾就歡呼。"
+  },
+  {
+   "paras": [
+    [
+     "A university in Yunlin had a basketball game.",
+     "But then a black dog ran onto"
+    ],
+    [
+     "the court.",
+     "It wanted to play!"
+    ]
+   ],
+   "zh": "雲林一所大學舉辦了一場籃球賽。比賽進行到一半，一隻黑狗突然跑進球場，想一起玩球！"
+  },
+  {
+   "paras": [
+    [
+     "People cannot bring their pets to games.",
+     "Whose dog was it?",
+     "No one knew.",
+     "How"
+    ],
+    [
+     "did the dog get in?",
+     "No one knew.",
+     "The dog was a surprise!"
+    ]
+   ],
+   "zh": "比賽時，寵物是禁止入場的。但是沒有人知道狗主人是誰，也不知道牠怎麼跑進來的。這隻狗是個意外的驚喜！"
+  },
+  {
+   "paras": [
+    [
+     "The black dog ran to a player.",
+     "It chewed on the player's right shoe.",
+     "And then"
+    ],
+    [
+     "it chewed on his left shoe!",
+     "It jumped onto the player.",
+     "The crowd laughed at"
+    ],
+    [
+     "the playful dog."
+    ]
+   ],
+   "zh": "這隻頑皮的黑狗跑到一名球員身邊，咬他右腳的球鞋，接著又咬他左邊的鞋，還跳到他身上。觀眾看到這一幕全都笑了。"
+  },
+  {
+   "paras": [
+    [
+     "The player tried to move away from the dog.",
+     "But the dog wanted to chew the"
+    ],
+    [
+     "player's shoes more!",
+     "The player stood and stood.",
+     "Then the DJ playing music at"
+    ],
+    [
+     "the game saved him.",
+     "The DJ took the excited dog off the court.",
+     "A coach took"
+    ],
+    [
+     "care of the dog, and the game started again."
+    ]
+   ],
+   "zh": "球員想把黑狗趕開，但是牠緊咬不放。最後，負責播音樂的 DJ救了球員，把興奮的狗帶離球場。後來換教練接手照顧狗狗，比賽才繼續進行。"
+  },
+  {
+   "paras": [
+    [
+     "No one was mad at the playful black dog.",
+     "It made them smile!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "喜歡粉紅色球鞋的狗，讓籃球比賽多了笑料。",
+  "items": [
+   {
+    "word": "player",
+    "zh": "球員",
+    "ex": [
+     {
+      "en": "Hey, want to play ball tonight?",
+      "zh": "你今晚想打球嗎?"
+     },
+     {
+      "en": "Not really. I'm tired.",
+      "zh": "不大想，我累了。"
+     },
+     {
+      "en": "But we need one more player.",
+      "zh": "但是我們還需要一個球員。"
+     }
+    ]
+   },
+   {
+    "word": "left",
+    "zh": "，right 左邊，右邊",
+    "ex": [
+     {
+      "en": "Okay, but don't throw the ball at my face again!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "好吧，但是不要又把球扔到我的臉。"
+     },
+     {
+      "en": "I didn't last time.",
+      "zh": "我上次也沒有。You ran right into it! 是你剛好撞上的!"
+     },
+     {
+      "en": "Because you yelled \"Left!\" and pointed right.",
+      "zh": "因為你叫左邊，卻手指右邊。"
+     }
+    ]
+   },
+   {
+    "word": "jump",
+    "zh": "跳",
+    "ex": [
+     {
+      "en": "Come on! No one jumps as high as you do!",
+      "zh": "來啦，沒有人像你跳那麼高! Alright,"
+     },
+     {
+      "en": "but no jumping tonight.",
+      "zh": "好，但是今晚不跳。"
+     }
+    ]
+   },
+   {
+    "word": "cheer",
+    "zh": "歡呼",
+    "ex": [
+     {
+      "en": "So what are you going to do?",
+      "zh": "那你要做什麼?"
+     },
+     {
+      "en": "I'll just cheer you on.",
+      "zh": "我只替你們加油。"
+     },
+     {
+      "en": "player",
+      "zh": "球員 left，right左邊，右邊 jump跳 cheer歡呼"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where was the basketball game?",
+   "opts": [
+    "At an elementary school",
+    "At a high school",
+    "At a university"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the dog chew?",
+   "opts": [
+    "A basketball",
+    "A player's shoes",
+    "A player's cap"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who took the dog away?",
+   "opts": [
+    "A coach",
+    "A player",
+    "A DJ"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Playful Dog Goes to Basketball Game",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260225NK.mp3"
+}

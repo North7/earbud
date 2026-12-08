@@ -1,0 +1,235 @@
+{
+ "date": "2026-05-29",
+ "title": "Pingtung’s Park of Playgrounds",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120671903/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2F16ad4f19-db70-7bf5-bdf5-31a5db638f3a.mp3",
+ "dur": 326,
+ "zh": "公園裡有沙坑，有攀爬架跟益智遊戲！小朋友跑來跑去，有的盪鞦韆盪得好高。",
+ "en": "It has sand and stairs. It has metal bars and puzzles. Happy kids are running around. Some are swinging up in the air! What is this place? It is a playground!",
+ "story": [
+  {
+   "paras": [
+    [
+     "It has sand and stairs.",
+     "It has metal bars and puzzles.",
+     "Happy kids are running"
+    ],
+    [
+     "around.",
+     "Some are swinging up in the air!",
+     "What is this place?",
+     "It is a"
+    ],
+    [
+     "playground!"
+    ]
+   ],
+   "zh": "公園裡有沙坑，有攀爬架跟益智遊戲！小朋友跑來跑去，有的盪鞦韆盪得好高。"
+  },
+  {
+   "paras": [
+    [
+     "In Pingtung, Balu Park has opened.",
+     "It is more than fifty thousand square"
+    ],
+    [
+     "meters.",
+     "It cost almost one hundred twenty million Taiwan dollars!"
+    ]
+   ],
+   "zh": "這是屏東最新開的巴轆公園，面積一萬五千坪，建造經費一億兩千萬台幣。"
+  },
+  {
+   "paras": [
+    [
+     "The park has fun playgrounds!",
+     "In one, kids can climb on a jungle gym.",
+     "It has"
+    ],
+    [
+     "three big slides.",
+     "Kids and adults can slide on them!"
+    ]
+   ],
+   "zh": "公園裡有很多好玩的遊樂設施！其中一區有給小朋友玩的大型攀爬架，還有三個大人小孩都能溜的特大溜滑梯！"
+  },
+  {
+   "paras": [
+    [
+     "The park has swings, a very big sandbox, and a roller-skating rink!",
+     "It has a"
+    ],
+    [
+     "fitness area, walking paths, and a pond.",
+     "Wow!",
+     "There are so many things there!"
+    ]
+   ],
+   "zh": "除了鞦韆、超大沙坑跟直排輪場，健身區、步道跟池塘也都一應俱全。"
+  },
+  {
+   "paras": [
+    [
+     "People of all ages can enjoy Balu Park.",
+     "Bring your mom and dad.",
+     "Bring your"
+    ],
+    [
+     "grandma and grandpa!",
+     "It is a good place for people with disabilities too."
+    ]
+   ],
+   "zh": "不管幾歲的人都可以去巴轆公園玩得很開心。你可以帶爸爸媽媽，阿公阿嬤一起去，這裡對身心障礙者也很友善！"
+  },
+  {
+   "paras": [
+    [
+     "This park was a factory before.",
+     "Now it is a healthy place.",
+     "You can play,"
+    ],
+    [
+     "exercise, or go for a relaxing walk."
+    ]
+   ],
+   "zh": "巴轆公園的地點曾經是工廠，現在變成了健康快樂的公園。快來玩耍、運動，或散步吧！"
+  },
+  {
+   "paras": [
+    [
+     "So, get out of your house!",
+     "Move your body!",
+     "Enjoy some sunshine.",
+     "Have fun at"
+    ],
+    [
+     "Balu Park!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "屏東這個新的遊樂場，是孩童的快樂園地。",
+  "items": [
+   {
+    "word": "swing",
+    "zh": "鞦韆",
+    "ex": [
+     {
+      "en": "I can’t resist the swing.",
+      "zh": "我抵抗不了鞦韆的誘惑。"
+     },
+     {
+      "en": "Is it really that fun?",
+      "zh": "真有那麼好玩?"
+     },
+     {
+      "en": "Very much so!",
+      "zh": "非常好玩!"
+     },
+     {
+      "en": "Once you start swinging, it feels like being a kid again.",
+      "zh": "你開始盪鞦韆就覺得回到了童年"
+     },
+     {
+      "en": "",
+      "zh": "。"
+     }
+    ]
+   },
+   {
+    "word": "slide",
+    "zh": "滑梯",
+    "ex": [
+     {
+      "en": "All your worries are gone.",
+      "zh": "無憂無慮。"
+     },
+     {
+      "en": "You just want to go higher.",
+      "zh": "只想盪得更高。"
+     },
+     {
+      "en": "I prefer the slide.",
+      "zh": "我比較喜歡溜滑梯。"
+     },
+     {
+      "en": "Going down a slide feels so good!",
+      "zh": "往下溜好痛快!"
+     }
+    ]
+   },
+   {
+    "word": "kid",
+    "zh": "兒童",
+    "ex": [
+     {
+      "en": "Come to think of it, I didn’t play enough as a kid.",
+      "zh": "回想起來我小時候玩得不夠。"
+     }
+    ]
+   },
+   {
+    "word": "playground",
+    "zh": "遊樂場",
+    "ex": [
+     {
+      "en": "Well, we can hang out at a playground every weekend.",
+      "zh": "我們可以每個周末都去遊樂場玩。"
+     },
+     {
+      "en": "To make up for lost time?",
+      "zh": "彌補失去的時光嗎?"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "對。"
+     },
+     {
+      "en": "Are you having fun?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "來讀單字。"
+     },
+     {
+      "en": "swing",
+      "zh": "鞦韆 slide滑梯 kid兒童 playground遊樂場"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who can slide on the slides?",
+   "opts": [
+    "Kids can, but adults cannot",
+    "Adults can, but kids cannot",
+    "Kids and adults can"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What can kids climb on?",
+   "opts": [
+    "A jungle gym",
+    "A pond",
+    "A sandbox"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What was the park before?",
+   "opts": [
+    "A factory",
+    "A farm",
+    "A playground"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Pingtung’s Park of Playgrounds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260528NK.mp3"
+}

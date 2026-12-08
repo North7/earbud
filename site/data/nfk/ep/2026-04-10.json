@@ -1,0 +1,225 @@
+{
+ "date": "2026-04-10",
+ "title": "A Man and His Umbrella",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118181575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-9%2F2ec29ddc-707f-73aa-570b-cd630abd4e74.mp3",
+ "dur": 309,
+ "zh": "一名男子撐著傘走過宜蘭的街道。",
+ "en": "A man walked down a street in Yilan. He was holding an umbrella over his head.",
+ "story": [
+  {
+   "paras": [
+    [
+     "A man walked down a street in Yilan.",
+     "He was holding an umbrella over his head."
+    ]
+   ],
+   "zh": "一名男子撐著傘走過宜蘭的街道。"
+  },
+  {
+   "paras": [
+    [
+     "Was it starting to rain?",
+     "No, there were no clouds in the sky.",
+     "Was the"
+    ],
+    [
+     "umbrella a sun umbrella?",
+     "Well, it was a sunny day…"
+    ]
+   ],
+   "zh": "當天並沒有下雨，是個大晴天。所以那把傘是陽傘嗎?"
+  },
+  {
+   "paras": [
+    [
+     "People looked at the umbrella.",
+     "Then they looked again!",
+     "There was something"
+    ],
+    [
+     "different about this umbrella.",
+     "It had a handle.",
+     "It had a pole.",
+     "It had ribs."
+    ],
+    [
+     "But there was no cloth covering the umbrella.",
+     "So it was not a sun umbrella."
+    ]
+   ],
+   "zh": "那把傘吸引了許多人的注意。它有傘骨，有傘柄，可是上面沒有傘布! 這是怎麼回事?"
+  },
+  {
+   "paras": [
+    [
+     "The man was carrying an umbrella on his arm too.",
+     "That umbrella had cloth on"
+    ],
+    [
+     "it.",
+     "But he did not use it.",
+     "He kept holding up the umbrella with no cloth."
+    ]
+   ],
+   "zh": "男子的手臂上掛著一把有傘布的傘，卻沒有用。他撐的傘只有骨架。"
+  },
+  {
+   "paras": [
+    [
+     "One person said this umbrella was cool.",
+     "Another person said maybe the man was"
+    ],
+    [
+     "holding up air."
+    ]
+   ],
+   "zh": "有人覺得他的傘很酷，也有人說他撐著空氣。"
+  },
+  {
+   "paras": [
+    [
+     "No one knew why the man was holding up this umbrella.",
+     "But everyone was kind."
+    ],
+    [
+     "They did not laugh.",
+     "They did not point a finger at him.",
+     "They let him be"
+    ],
+    [
+     "himself."
+    ]
+   ],
+   "zh": "大家都不懂他為什麼要用那把傘，但是沒有嘲笑他，只是默默的看著他走過去。"
+  },
+  {
+   "paras": [
+    [
+     "Why was the man holding up an umbrella with no cover?",
+     "What do you think?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "男子撐的傘，頂多只有裝飾作用。還是他在表演?",
+  "items": [
+   {
+    "word": "street",
+    "zh": "街道",
+    "ex": [
+     {
+      "en": "Going out for a walk?",
+      "zh": "出去散步?"
+     },
+     {
+      "en": "Yeah. There’s a new coffee shop down the street.",
+      "zh": "對，街上新開了一家咖啡館。"
+     },
+     {
+      "en": "I want to check it out.",
+      "zh": "我要去看看。"
+     }
+    ]
+   },
+   {
+    "word": "sunny",
+    "zh": "晴朗的",
+    "ex": [
+     {
+      "en": "You’d better take an umbrella with you.",
+      "zh": "你最好帶把傘。"
+     },
+     {
+      "en": "But it’s sunny outside.",
+      "zh": "可是外面有太陽。"
+     },
+     {
+      "en": "For now. Just wait–it’ll rain.",
+      "zh": "現在有，等下就會下雨。"
+     }
+    ]
+   },
+   {
+    "word": "cover",
+    "zh": "遮住",
+    "ex": [
+     {
+      "en": "Did Google tell you that?",
+      "zh": "谷歌跟你說的?"
+     },
+     {
+      "en": "No, my nose did.",
+      "zh": "不是，我的鼻子說的。"
+     },
+     {
+      "en": "No worries, I’ve got a hoodie. It’ll cover me.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "不擔心，我有連身帽，會遮住我。"
+     }
+    ]
+   },
+   {
+    "word": "carry",
+    "zh": "攜帶",
+    "ex": [
+     {
+      "en": "You just hate carrying an umbrella.",
+      "zh": "你就是討厭帶傘。"
+     },
+     {
+      "en": "Exactly.",
+      "zh": "正是。"
+     },
+     {
+      "en": "Do you take an umbrella when you go out?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "來一起讀今天的單字。"
+     },
+     {
+      "en": "street",
+      "zh": "街道 sunny晴朗的 cover遮住 carry攜帶"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where was the man walking?",
+   "opts": [
+    "Keelung",
+    "Taipei",
+    "Yilan"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How was the weather that day?",
+   "opts": [
+    "It was rainy.",
+    "It was cloudy.",
+    "It was sunny."
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many umbrellas did the man have?",
+   "opts": [
+    "One umbrella",
+    "Two umbrellas",
+    "Three umbrellas"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "A Man and His Umbrella",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260409NK.mp3"
+}

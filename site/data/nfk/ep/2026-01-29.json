@@ -1,0 +1,212 @@
+{
+ "date": "2026-01-29",
+ "title": "Singapore Has Too Much Trash Ash",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114704568/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-28%2F460f8d91-1f9a-eec2-023d-59299107ecbd.mp3",
+ "dur": 328,
+ "zh": "垃圾問題讓很多國家頭痛，新加坡也不例外。新加坡是個小國家，卻有六百萬人口，實在沒有地方放垃圾。",
+ "en": "Every country has too much trash. Singapore does too. Singapore is very small. Fifty-two Singapores can go into Taiwan! And it has more than six million people. There is almost no space for trash!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Every country has too much trash.",
+     "Singapore does too.",
+     "Singapore is very"
+    ],
+    [
+     "small.",
+     "Fifty-two Singapores can go into Taiwan!",
+     "And it has more than six"
+    ],
+    [
+     "million people.",
+     "There is almost no space for trash!"
+    ]
+   ],
+   "zh": "垃圾問題讓很多國家頭痛，新加坡也不例外。新加坡是個小國家，卻有六百萬人口，實在沒有地方放垃圾。"
+  },
+  {
+   "paras": [
+    [
+     "Many countries burn trash to make electricity.",
+     "Singapore does this with four"
+    ],
+    [
+     "plants.",
+     "It is number five in the world!",
+     "Four countries make more electricity"
+    ],
+    [
+     "with trash.",
+     "But they do this with many more plants."
+    ]
+   ],
+   "zh": "有一些國家用焚燒垃圾來發電，新加坡就有四座這樣的焚化爐，並且很有效率，雖然數量比別的國家少，發電量卻很高。"
+  },
+  {
+   "paras": [
+    [
+     "Burning makes trash smaller.",
+     "In Singapore, nineteen million kilograms of"
+    ],
+    [
+     "trash becomes two million kilograms of ash each day."
+    ]
+   ],
+   "zh": "焚化垃圾可以讓它的體積大為縮減，新加坡每天一千九百萬公斤的垃圾焚化之後，只剩下兩百萬公斤的灰。"
+  },
+  {
+   "paras": [
+    [
+     "Countries put trash and ash into landfills.",
+     "Singapore has one landfill.",
+     "It is"
+    ],
+    [
+     "for ash.",
+     "But it will be full in nine years.",
+     "Now Singapore wants to find ways"
+    ],
+    [
+     "to use ash."
+    ]
+   ],
+   "zh": "也有的國家用掩埋法來處理垃圾跟灰燼，新加坡也這樣做，不過它只有一個掩埋場，再過九年就要滿了。它必須想別的辦法來處理垃圾焚化之後產生的灰。"
+  },
+  {
+   "paras": [
+    [
+     "But Singapore has more and more trash every year.",
+     "Experts say its people and"
+    ],
+    [
+     "companies need to make less trash.",
+     "That can help a lot."
+    ]
+   ],
+   "zh": "專家說勸導人們減少垃圾的數量也是一個可行的辦法。"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan makes electricity from trash too.",
+     "But we also make too much trash.",
+     "Our"
+    ],
+    [
+     "landfills are also getting full.",
+     "Let's all make less trash!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "新加坡正在努力想辦法，解決越來越嚴重的垃圾問題。",
+  "items": [
+   {
+    "word": "less",
+    "zh": "較少的",
+    "ex": [
+     {
+      "en": "The newspaper says we have much less trash these days.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "報紙說我們現在的垃圾比以前少很多。"
+     },
+     {
+      "en": "Really? Compared to 100 years ago?",
+      "zh": "真的嗎，跟一百年前比嗎?"
+     },
+     {
+      "en": "People are trying to cut waste.",
+      "zh": "大家在減少廢物。"
+     }
+    ]
+   },
+   {
+    "word": "country",
+    "zh": "國家",
+    "ex": [
+     {
+      "en": "But look at all those fast-fashion stores.",
+      "zh": "但是妳看那些快時尚商店。"
+     },
+     {
+      "en": "They are in many countries,",
+      "zh": "好多國家都有，and people just buy things and"
+     },
+     {
+      "en": "throw them away.",
+      "zh": "大家就一直買，然後扔掉。"
+     }
+    ]
+   },
+   {
+    "word": "kilogram",
+    "zh": "公斤",
+    "ex": [
+     {
+      "en": "Didn't you just buy 9 shirts yesterday?",
+      "zh": "你不是昨天才買九件襯衫?"
+     },
+     {
+      "en": "Hey, I gained 7 kilograms!",
+      "zh": "我胖了七公斤! What can I do? 能怎麼辦?"
+     }
+    ]
+   },
+   {
+    "word": "need",
+    "zh": "需要",
+    "ex": [
+     {
+      "en": "All you need to do is cut down on French fries and ice cream.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你只需要少吃薯條跟冰淇淋就可以了。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字很有用喔。less較少的 country國家 kilogram公斤 need需要"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many plants burn trash to make electricity in Singapore?",
+   "opts": [
+    "Four plants",
+    "Five plants",
+    "Fifty-two plants"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What does Singapore put in its landfill?",
+   "opts": [
+    "Trash",
+    "Ash",
+    "Space"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do experts say people and companies need to do?",
+   "opts": [
+    "Make more trash",
+    "Make less trash",
+    "Burn trash"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Singapore Has Too Much Trash",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260128NK.mp3"
+}

@@ -1,0 +1,217 @@
+{
+ "date": "2026-02-23",
+ "title": "AI Machine Wins Cooking Contest",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/115773820/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-20%2F67c5b563-4ff1-fd6c-044d-4484d587f2bb.mp3",
+ "dur": 326,
+ "zh": "AI 可以完成很多事情，比如說創作音樂，也可以很快回答問題，甚至還能烹飪。",
+ "en": "AI is amazing! It can do so much. It can make music. It can find answers fast. It can make good food!",
+ "story": [
+  {
+   "paras": [
+    [
+     "AI is amazing!",
+     "It can do so much.",
+     "It can make music.",
+     "It can find answers"
+    ],
+    [
+     "fast.",
+     "It can make good food!"
+    ]
+   ],
+   "zh": "AI 可以完成很多事情，比如說創作音樂，也可以很快回答問題，甚至還能烹飪。"
+  },
+  {
+   "paras": [
+    [
+     "In Taichung, a university had a cooking contest.",
+     "A chef and an AI cooking"
+    ],
+    [
+     "machine were in the contest.",
+     "They made Hakka stir-fry.",
+     "It has pork, squid,"
+    ],
+    [
+     "and celery."
+    ]
+   ],
+   "zh": "一所台中的大學舉辦了一場廚師競賽。一位真人廚師還有一台會燒菜的 AI機器比賽做客家小炒，裡面有豬肉、魷魚跟芹菜。"
+  },
+  {
+   "paras": [
+    [
+     "The chef made the dish in six minutes.",
+     "Some people took care of the AI"
+    ],
+    [
+     "machine.",
+     "It told them when to put the pork, squid, and celery in it.",
+     "The"
+    ],
+    [
+     "machine made the dish in four minutes!"
+    ]
+   ],
+   "zh": "廚師花了六分鐘做好客家小炒。AI機器由幾個人操作，機器會告訴他們什麼時候放豬肉、魷魚跟芹菜。結果機器只花了四分鐘就完成這道菜了！"
+  },
+  {
+   "paras": [
+    [
+     "Thirteen students tasted the dishes.",
+     "They did not know which dish the chef"
+    ],
+    [
+     "made or which dish the AI machine made.",
+     "Six people liked the chef's dish"
+    ],
+    [
+     "more.",
+     "But seven people liked the AI machine's dish more.",
+     "The machine won!"
+    ]
+   ],
+   "zh": "有十三位學生來當評審，他們不知道這兩盤菜是誰做的。有六個人喜歡廚師做的菜，但是有七個人比較喜歡AI 機器做的，AI 機器贏了！"
+  },
+  {
+   "paras": [
+    [
+     "In Taiwan, many restaurants need more workers.",
+     "Some restaurants may get AI"
+    ],
+    [
+     "machines to help with cooking.",
+     "The machines cook fast.",
+     "They do not need to"
+    ],
+    [
+     "rest.",
+     "And the food they make tastes good."
+    ]
+   ],
+   "zh": "台灣很多餐廳都缺人手，因此有一些餐廳也許會用 AI機器來幫忙。這些機器不用休息，而且煮菜又快又好吃！"
+  },
+  {
+   "paras": [
+    [
+     "Maybe you will eat food made by an AI machine soon!",
+     "Will you know a machine"
+    ],
+    [
+     "made it?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "人工智慧做菜雖然需要真人操作，但是不用花腦筋。",
+  "items": [
+   {
+    "word": "do",
+    "zh": "做",
+    "ex": [
+     {
+      "en": "I'm so tired.",
+      "zh": "我好累。I wish I had an AI helper at home."
+     },
+     {
+      "en": "",
+      "zh": "我好希望家裡有個人工智慧幫手。"
+     },
+     {
+      "en": "To do everything for you?",
+      "zh": "幫你做所有家事?"
+     },
+     {
+      "en": "Not everything.",
+      "zh": "不用做所有事。Just buy groceries, cook and clean."
+     },
+     {
+      "en": "",
+      "zh": "只要買菜煮飯打掃。"
+     },
+     {
+      "en": "2) amazing",
+      "zh": "很棒的。"
+     },
+     {
+      "en": "So a chef and a vacuum cleaner in one machine.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "所以就是一台機器裡面有大廚跟吸塵器。"
+     },
+     {
+      "en": "Yeah, wouldn't that be amazing!",
+      "zh": "對啊，那不是很棒嗎?"
+     },
+     {
+      "en": "3) machine",
+      "zh": "機器。"
+     },
+     {
+      "en": "I'd like a machine that can drive me around.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我想要一部機器是可以載著我到處逛。"
+     },
+     {
+      "en": "Like a taxi?",
+      "zh": "就像計程車?"
+     },
+     {
+      "en": "Yeah, it also plays my favorite music.",
+      "zh": "對，還可以放我最喜歡的音樂。"
+     },
+     {
+      "en": "4) rest",
+      "zh": "休息。"
+     },
+     {
+      "en": "And I can just rest.",
+      "zh": "我只休息就對了。"
+     },
+     {
+      "en": "",
+      "zh": "你想要AI幫你讀英文單字嗎? do做 amazing很棒的 machine機器 rest休息"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where was the contest?",
+   "opts": [
+    "At a hotel",
+    "At a university",
+    "At a restaurant"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What is in Hakka stir-fry?",
+   "opts": [
+    "Pork",
+    "Beef",
+    "Chicken"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many people liked the AI machine's dish more?",
+   "opts": [
+    "6",
+    "7",
+    "13"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "AI Machine Wins Cooking Contest",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260220NK.mp3"
+}

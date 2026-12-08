@@ -1,0 +1,147 @@
+{
+ "date": "2026-05-11",
+ "title": "These Very Small Robots Swim and Dance",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119686601/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-8%2F20f92f6d-2baf-01cb-77c3-824667a43c4a.mp3",
+ "dur": 324,
+ "zh": "美國的科學家發明了一種微小的機器人，小到連肉眼都很難看見！",
+ "en": "Scientists in the U.S. made a very small robot. How small is it? Well, it's hard to see!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Scientists in the U.S. made a very small robot.",
+     "How small is it?",
+     "Well, it's"
+    ],
+    [
+     "hard to see!"
+    ]
+   ],
+   "zh": "美國的科學家發明了一種微小的機器人，小到連肉眼都很難看見！"
+  },
+  {
+   "paras": [
+    [
+     "This robot gets power from the sun.",
+     "It has a motor inside.",
+     "But the motor is"
+    ],
+    [
+     "very, very small.",
+     "It cannot push the robot in water."
+    ]
+   ],
+   "zh": "這種小機器人用太陽能發電。機器人裡面有馬達，但馬達太小了，沒辦法在水中推動機器人！"
+  },
+  {
+   "paras": [
+    [
+     "But the robot can swim!",
+     "It makes electricity.",
+     "It sends the electricity into"
+    ],
+    [
+     "the water.",
+     "That makes the water move.",
+     "The moving water pushes the robot!"
+    ]
+   ],
+   "zh": "即便如此，機器人仍然會游泳！它自己發電，把電力送到水裡，流動的水會推著機器人前進。"
+  },
+  {
+   "paras": [
+    [
+     "The robot can do many things.",
+     "It has a computer inside!",
+     "It can move by"
+    ],
+    [
+     "itself.",
+     "It does not need anyone to make it move."
+    ]
+   ],
+   "zh": "這個小不點能做很多事情。它有一個微型電腦，還可以自己移動，不需要人操作。"
+  },
+  {
+   "paras": [
+    [
+     "The robot can find how hot or cold water is.",
+     "It can tell people.",
+     "But the"
+    ],
+    [
+     "robot does not say words.",
+     "It does not write words.",
+     "It dances in the water!"
+    ]
+   ],
+   "zh": "它也會測量水溫並回報這些資訊。但它不會寫字，也不會說話，所以用跳舞來表達！"
+  },
+  {
+   "paras": [
+    [
+     "The scientists watch the robot dance.",
+     "The dance tells them how hot or cold"
+    ],
+    [
+     "the water is.",
+     "Other dances tell them other things."
+    ]
+   ],
+   "zh": "科學家看到機器人的舞蹈就知道水溫的高低。它的跳舞動作都有不同的含意。"
+  },
+  {
+   "paras": [
+    [
+     "Does this robot cost a lot?",
+     "Well, three of them cost one Taiwan dollar!",
+     "What?!"
+    ]
+   ],
+   "zh": "這種機器人會不會很貴？其實，三台這種微型機器人只要一塊錢台幣！"
+  },
+  {
+   "paras": [
+    [
+     "One day a robot like this may do things inside you to help you!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "微型機器人雖然小到幾乎看不見，卻能做很多事。1) swim 游泳。The sun is so hot today! 今天太陽好熱!Yeah, perfect weather for swimming. 是游泳的好天氣!Is your swimming pool outside? 你的游泳池在室外?It is. 是的。2) sun 太陽。And the water is kept warm by solar power. 太陽能讓池水保溫。So the sun does all the work for you? 所以太陽替你做所有工作?Pretty much! 差不多。3) by itself 它自己。It heats the water by itself. 太陽能系統自己把水弄熱。Wow, that's cool! 好酷喔!No, that's warm. 不對，是溫暖。4) cost 花費。Cool idea, warm water. 很酷的主意，溫暖的池水。Exactly. 正是。And it doesn't cost much. 而且沒花多少錢。Do you swim in summertime?swim游泳 sun太陽 by itself它自己 cost花費",
+  "items": []
+ },
+ "quiz": [
+  {
+   "q": "What does the robot use to swim?",
+   "opts": [
+    "A motor",
+    "Electricity",
+    "Swim caps"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How does the robot tell scientists something?",
+   "opts": [
+    "It speaks.",
+    "It writes.",
+    "It dances."
+   ],
+   "a": 2
+  },
+  {
+   "q": "How much do three of these robots cost?",
+   "opts": [
+    "One Taiwan dollar",
+    "One million Taiwan dollars",
+    "One billion Taiwan dollars"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "These Very Small Robots Swim and Dance",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260508NK.mp3"
+}

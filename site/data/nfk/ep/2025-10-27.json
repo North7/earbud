@@ -1,0 +1,215 @@
+{
+ "date": "2025-10-27",
+ "title": "A Cool New Aquarium Opens in Taiwan",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110139438/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-24%2F825250ec-f290-7d05-a644-9bccad72c955.mp3",
+ "dur": 311,
+ "zh": "台中現在有一座新的水族館！",
+ "en": "Do you like to see fish and other ocean animals? Well, there's a great new aquarium in Taichung!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Do you like to see fish and other ocean animals?",
+     "Well, there's a great new"
+    ],
+    [
+     "aquarium in Taichung!"
+    ]
+   ],
+   "zh": "台中現在有一座新的水族館！"
+  },
+  {
+   "paras": [
+    [
+     "At Taichung Aquarium, you can get close to the animals.",
+     "You can see them!",
+     "You"
+    ],
+    [
+     "can hear them!",
+     "You can smell them!",
+     "You can touch some!"
+    ],
+    [
+     "You can - oh, wait, don't taste them, please…"
+    ]
+   ],
+   "zh": "你可以在台中水族館跟動物互動，還可以用耳朵聽，用鼻子聞，有一些用手摸，但是拜託別吃牠們！"
+  },
+  {
+   "paras": [
+    [
+     "The aquarium has five floors.",
+     "On the first floor, you are in an ocean."
+    ],
+    [
+     "A very big ocean tank there has sharks, rays, and more cool ocean animals!"
+    ]
+   ],
+   "zh": "水族館有五層樓。一樓是海洋生物區，除了有鯊魚跟魟魚，還有更多很酷的海洋生物！"
+  },
+  {
+   "paras": [
+    [
+     "On the second floor, you can see cute penguins walking close to you."
+    ],
+    [
+     "On the third floor, you can learn about a river in Taichung."
+    ]
+   ],
+   "zh": "在二樓，你可以看到可愛的企鵝走來走去。三樓的展覽則介紹一條台中的河流。"
+  },
+  {
+   "paras": [
+    [
+     "On the fourth floor, you take off your shoes.",
+     "Then you can walk in a wetland."
+    ],
+    [
+     "What?",
+     "Yes, it's Taiwan's first indoor wetland!"
+    ]
+   ],
+   "zh": "到四樓後，你可以脫掉鞋子，踩一踩全台灣第一個搬進室內的濕地！"
+  },
+  {
+   "paras": [
+    [
+     "The aquarium also helps sick or hurt ocean animals get better."
+    ],
+    [
+     "And it teaches people that leaving pet animals in nature is NOT a good idea!"
+    ]
+   ],
+   "zh": "水族館也幫助生病或是受傷的動物。他們也提醒大家不要放生寵物回到大自然。"
+  },
+  {
+   "paras": [
+    [
+     "Taichung Aquarium's ocean animals are waiting for you!",
+     "Come and see, hear,"
+    ],
+    [
+     "smell, and touch them!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "水族館是非常好玩的地方，可以看到各種有趣的生物。",
+  "items": [
+   {
+    "word": "penguin",
+    "zh": "企鵝",
+    "ex": [
+     {
+      "en": "I've ranked my favorite animals.",
+      "zh": "我把最喜歡的動物排了名次。"
+     },
+     {
+      "en": "Oh? Let's hear it.",
+      "zh": "我聽聽看。"
+     },
+     {
+      "en": "First place is the penguin.",
+      "zh": "第一名是企鵝。"
+     }
+    ]
+   },
+   {
+    "word": "shark",
+    "zh": "鯊魚",
+    "ex": [
+     {
+      "en": "The second one is the shark.",
+      "zh": "第二名是鯊魚。"
+     },
+     {
+      "en": "Shark?! The shark is not cute.",
+      "zh": "鯊魚? 鯊魚不可愛。"
+     },
+     {
+      "en": "It's not. But I like it.",
+      "zh": "的確，不過我喜歡。"
+     }
+    ]
+   },
+   {
+    "word": "third",
+    "zh": "第三個",
+    "ex": [
+     {
+      "en": "Okay, and the third one?",
+      "zh": "好吧，第三名呢?"
+     },
+     {
+      "en": "It's fish.",
+      "zh": "是魚。"
+     },
+     {
+      "en": "You like fish because you like to eat it, right?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你喜歡魚是因為喜歡吃它，對吧?"
+     }
+    ]
+   },
+   {
+    "word": "fish",
+    "zh": "魚",
+    "ex": [
+     {
+      "en": "Fish tastes good, don't you think?",
+      "zh": "魚很好吃，你不覺得嗎?"
+     },
+     {
+      "en": "I do. I just hope you won't eat penguins.",
+      "zh": "我同意，我只希望你別吃企鵝。"
+     },
+     {
+      "en": "Do you like seafood?",
+      "zh": "來讀單字。penguin企鵝 shark鯊魚 third第三個"
+     },
+     {
+      "en": "fish",
+      "zh": "魚"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the aquarium?",
+   "opts": [
+    "Tainan",
+    "Taichung",
+    "Taitung"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What animals are on the second floor?",
+   "opts": [
+    "Sharks",
+    "Rays",
+    "Penguins"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why do you take off your shoes on the fourth floor?",
+   "opts": [
+    "To walk in a wetland",
+    "To smell them",
+    "To leave them in nature"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "A Cool New Aquarium Opens in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251024NK.mp3"
+}

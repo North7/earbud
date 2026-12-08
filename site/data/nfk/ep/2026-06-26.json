@@ -1,0 +1,227 @@
+{
+ "date": "2026-06-26",
+ "title": "The Smart Kumquat Farm",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121968470/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-25%2F5a5e8530-9281-27b2-b919-629bd62e4e66.mp3",
+ "dur": 340,
+ "zh": "你知道金棗嗎？金棗是一種酸酸甜甜的柑橘類水果。 有兩位在宜蘭的果農用很聰明的方式種植金棗！",
+ "en": "Do you know what kumquats are? They are a small orange fruit. They are sweet and sour. Two farmers in Yilan grow kumquats. They grow them in very smart ways!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Do you know what kumquats are?",
+     "They are a small orange fruit.",
+     "They are sweet"
+    ],
+    [
+     "and sour."
+    ]
+   ],
+   "zh": "你知道金棗嗎？金棗是一種酸酸甜甜的柑橘類水果。"
+  },
+  {
+   "paras": [
+    [
+     "Two farmers in Yilan grow kumquats.",
+     "They grow them in very smart ways!"
+    ]
+   ],
+   "zh": "有兩位在宜蘭的果農用很聰明的方式種植金棗！"
+  },
+  {
+   "paras": [
+    [
+     "The farmers built a greenhouse.",
+     "That is a big glass house.",
+     "Yilan is very"
+    ],
+    [
+     "rainy.",
+     "Too much rain is bad for kumquats.",
+     "The greenhouse keeps the kumquats"
+    ],
+    [
+     "safe from the rain."
+    ]
+   ],
+   "zh": "宜蘭經常下雨，但太多雨水會影響到金棗的生長。果農於是蓋了一間溫室來遮雨。"
+  },
+  {
+   "paras": [
+    [
+     "The farmers also use AI.",
+     "AI watches the water, the air, and the food for the"
+    ],
+    [
+     "kumquat trees.",
+     "It helps the kumquats grow well."
+    ]
+   ],
+   "zh": "他們也運用人工智慧來控制澆水灌溉，空氣跟肥料，讓金棗長得更好。"
+  },
+  {
+   "paras": [
+    [
+     "There is more!",
+     "The farmers use chickens too.",
+     "Sometimes there are insects."
+    ],
+    [
+     "They eat the kumquats!",
+     "So the chickens walk around the trees.",
+     "They eat the"
+    ],
+    [
+     "insects.",
+     "They help keep the kumquats clean and safe"
+    ]
+   ],
+   "zh": "除此之外，果農還養雞。雞在果樹之間走來走去，吃掉愛吃金棗的昆蟲。"
+  },
+  {
+   "paras": [
+    [
+     "Before, the farmers did everything.",
+     "But it was too much work!",
+     "Now the"
+    ],
+    [
+     "greenhouse helps them.",
+     "AI helps them.",
+     "The chickens help them.",
+     "Farming is much"
+    ],
+    [
+     "easier!"
+    ]
+   ],
+   "zh": "以前，果農必須親自做所有的工作。現在，溫室、人工智慧跟雞群都可以幫他們分擔壓力，讓工作更輕鬆！"
+  },
+  {
+   "paras": [
+    [
+     "Now people visit the farm.",
+     "They pick kumquats.",
+     "They make kumquat tea or"
+    ],
+    [
+     "candied kumquats.",
+     "They have fun!"
+    ]
+   ],
+   "zh": "遊客可以來果園採金棗，做成金棗茶或是蜜餞。真好玩！"
+  },
+  {
+   "paras": [
+    [
+     "This farm is one of the smartest farms in Taiwan!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "宜蘭的金棗很有名，用聰明的辦法種植可以省時省力。",
+  "items": [
+   {
+    "word": "farm",
+    "zh": "農場",
+    "ex": [
+     {
+      "en": "Where did you get these strawberries?",
+      "zh": "你在哪裡買的這些草莓? So sweet! 好甜喔!"
+     },
+     {
+      "en": "I picked them at a farm today.",
+      "zh": "我今天在一家農場採的。"
+     }
+    ]
+   },
+   {
+    "word": "fruit",
+    "zh": "水果",
+    "ex": [
+     {
+      "en": "You went to a farm?",
+      "zh": "你去了一家農場?"
+     },
+     {
+      "en": "Yeah, in Miaoli.",
+      "zh": "對，在苗栗。The farmer grows several different kinds of fruit."
+     },
+     {
+      "en": "",
+      "zh": "那個農夫種好幾種不同的水果。"
+     }
+    ]
+   },
+   {
+    "word": "too much",
+    "zh": "太多",
+    "ex": [
+     {
+      "en": "Their pineapples are not good, though.",
+      "zh": "不過他們的鳳梨不好。There’s been too much rain."
+     },
+     {
+      "en": "",
+      "zh": "下太多雨了。"
+     }
+    ]
+   },
+   {
+    "word": "what",
+    "zh": "什麼",
+    "ex": [
+     {
+      "en": "Maybe AI can help this farmer.",
+      "zh": "也許AI能幫忙農夫。"
+     },
+     {
+      "en": "By telling the rain to stop?",
+      "zh": "它會叫雨停?"
+     },
+     {
+      "en": "No, AI is not a god!",
+      "zh": "不，AI又不是神! But it can tell him what to grow. 但是它可以告訴農夫種什麼。"
+     },
+     {
+      "en": "",
+      "zh": "你是否去過農場? farm農場 fruit水果 too much太多 what什麼"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What are kumquats?",
+   "opts": [
+    "A small orange fruit",
+    "A big glass house",
+    "A very smart farmer"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What does AI do for the kumquats?",
+   "opts": [
+    "Makes them sweet and sour",
+    "Watches chickens",
+    "Helps them grow well"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do the chickens do on the farm?",
+   "opts": [
+    "Play with people",
+    "Eat kumquats",
+    "Eat insects"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "The Smart Kumquat Farm",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260625NK.mp3"
+}

@@ -1,0 +1,224 @@
+{
+ "date": "2026-05-28",
+ "title": "The Dolphin of Venice",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120605409/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-27%2F7c12aca2-afc8-c1d0-1682-6bdc44e43106.mp3",
+ "dur": 332,
+ "zh": "去年夏天，一隻年輕的海豚來到了義大利的威尼斯。牠的鼻子跟嘴巴長長的，看起來就像瓶子，所以也叫做「瓶鼻海豚」。",
+ "en": "Last summer, a young dolphin came to Venice,Italy. It is a bottlenose dolphin. Its nose looks like a bottle!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Last summer, a young dolphin came to Venice, Italy.",
+     "It is a bottlenose"
+    ],
+    [
+     "dolphin.",
+     "Its nose looks like a bottle!"
+    ]
+   ],
+   "zh": "去年夏天，一隻年輕的海豚來到了義大利的威尼斯。牠的鼻子跟嘴巴長長的，看起來就像瓶子，所以也叫做「瓶鼻海豚」。"
+  },
+  {
+   "paras": [
+    [
+     "Most dolphins swim in groups.",
+     "But this one swims alone.",
+     "That is okay.",
+     "Some"
+    ],
+    [
+     "dolphins do this."
+    ]
+   ],
+   "zh": "大部分的海豚都會成群結隊的游泳，但這隻海豚沒有跟大家一起！但別擔心，有些海豚本來就喜歡單獨活動。"
+  },
+  {
+   "paras": [
+    [
+     "The dolphin swims near a famous place in Venice.",
+     "Many people from around the"
+    ],
+    [
+     "world go there."
+    ],
+    [
+     "Venice is a city on water.",
+     "It has many boats.",
+     "Sometimes the dolphin swims"
+    ],
+    [
+     "near the boats."
+    ]
+   ],
+   "zh": "這隻海豚經常在威尼斯的著名景點附近游泳。威尼斯是一座有很多船的水上城市，有時候海豚也會游到船旁邊。"
+  },
+  {
+   "paras": [
+    [
+     "The dolphin is famous too.",
+     "It jumps!",
+     "It flips in the air!",
+     "How wonderful!"
+    ],
+    [
+     "People love to watch it!"
+    ]
+   ],
+   "zh": "這隻海豚很有名！大家都很喜歡看牠跳出水面，在空中表演翻轉！"
+  },
+  {
+   "paras": [
+    [
+     "Scientists watch the dolphin every week.",
+     "They want to know if it is safe."
+    ],
+    [
+     "They say it looks healthy.",
+     "It catches fish to eat."
+    ]
+   ],
+   "zh": "科學家每個星期都會觀察這隻海豚，確認牠是否安全。他們說這隻海豚看起來很健康，也會自己抓魚來吃！"
+  },
+  {
+   "paras": [
+    [
+     "But the scientists are worried.",
+     "Some boats get close to the dolphin."
+    ],
+    [
+     "People on the boats feed it.",
+     "Some try to touch it.",
+     "Some try to play with it."
+    ],
+    [
+     "Some boats go too fast near it.",
+     "All of these can hurt the dolphin."
+    ]
+   ],
+   "zh": "但是科學家們很擔心！船離海豚太近了，船上的乘客會餵海豚吃東西，或是摸牠、跟牠玩耍，還有一些船隻在海豚附近開得很快。這些都可能傷害到海豚！"
+  },
+  {
+   "paras": [
+    [
+     "The dolphin is wonderful to watch.",
+     "People must be kind to it.",
+     "They must not"
+    ],
+    [
+     "get close.",
+     "Then the dolphin can stay safe."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "一隻在威尼斯迷途的海豚，吸引了許多注意。",
+  "items": [
+   {
+    "word": "jump",
+    "zh": "跳",
+    "ex": [
+     {
+      "en": "Dolphins are so cute!",
+      "zh": "海豚真可愛! I really want to see them jumping in the ocean!"
+     },
+     {
+      "en": "",
+      "zh": "好想看牠們在海裡跳!"
+     },
+     {
+      "en": "That’s easy!",
+      "zh": "那很簡單! There are dolphin and whale watching boats for that."
+     },
+     {
+      "en": "",
+      "zh": "有賞鯨豚船可以搭。"
+     }
+    ]
+   },
+   {
+    "word": "feed",
+    "zh": "餵食",
+    "ex": [
+     {
+      "en": "I know! In Yilan, right?",
+      "zh": "我知道，在宜蘭對不對?"
+     },
+     {
+      "en": "Yep! And if you’re lucky,",
+      "zh": "對，而且你幸運的話，the dolphins might swim so close that you"
+     },
+     {
+      "en": "could almost feed them.",
+      "zh": "海豚會游得很近，近到你幾乎可以餵牠們。"
+     }
+    ]
+   },
+   {
+    "word": "wonderful",
+    "zh": "美妙的",
+    "ex": [
+     {
+      "en": "Really?! That would be wonderful!",
+      "zh": "真的?那不是太棒了?"
+     },
+     {
+      "en": "No, I’m kidding.",
+      "zh": "不，我在開玩笑。We should never get so close to those animals."
+     },
+     {
+      "en": "",
+      "zh": "我們不該那麼靠近那些動物。"
+     }
+    ]
+   },
+   {
+    "word": "hurt",
+    "zh": "傷害",
+    "ex": [
+     {
+      "en": "The boat could hurt them.",
+      "zh": "船隻可能會傷害牠們。"
+     },
+     {
+      "en": "",
+      "zh": "你有在海上見過海豚嗎? jump跳 feed餵食 wonderful美妙的 hurt傷害"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does the dolphin eat?",
+   "opts": [
+    "Bottles",
+    "Pasta",
+    "Fish"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How does this dolphin swim?",
+   "opts": [
+    "Alone",
+    "With people",
+    "In a dolphin group"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Why are scientists worried?",
+   "opts": [
+    "The dolphin looks healthy.",
+    "Boats go too fast near the dolphin.",
+    "The water is too dirty."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "The Dolphin of Venice",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260527NK.mp3"
+}

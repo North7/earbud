@@ -1,0 +1,198 @@
+{
+ "date": "2026-06-11",
+ "title": "Octopuses Are Taking Over!",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121278856/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-10%2F405c94e1-44d0-9def-5d51-9d87522a33c3.mp3",
+ "dur": 330,
+ "zh": "英國南部的海洋裡有什麼生物呢？牠們有大大的頭，還有八隻像手臂的腕足！原來，是章魚正在佔領這片海域！",
+ "en": "What is in the ocean in the south of England? They have big heads! They have eight arms! Aaaahhh! Octopuses are taking over! There are too many!",
+ "story": [
+  {
+   "paras": [
+    [
+     "What is in the ocean in the south of England?",
+     "They have big heads!",
+     "They have"
+    ],
+    [
+     "eight arms!",
+     "Aaaahhh!",
+     "Octopuses are taking over!",
+     "There are too many!"
+    ]
+   ],
+   "zh": "英國南部的海洋裡有什麼生物呢？牠們有大大的頭，還有八隻像手臂的腕足！原來，是章魚正在佔領這片海域！"
+  },
+  {
+   "paras": [
+    [
+     "Why are there so many octopuses?",
+     "The ocean is changing.",
+     "It is getting warmer."
+    ],
+    [
+     "Warm water is good for them.",
+     "So more and more of them come!"
+    ]
+   ],
+   "zh": "章魚突然變多是因為海水升溫後，溫暖的水域很適合章魚生活，就有越來越多章魚游過來！"
+  },
+  {
+   "paras": [
+    [
+     "Octopuses are changing ocean life there.",
+     "They are eating everything!",
+     "They eat"
+    ],
+    [
+     "shrimp, crabs, and small fish!",
+     "Now birds, fish, and other ocean animals have"
+    ],
+    [
+     "less food."
+    ]
+   ],
+   "zh": "章魚也正在改變那裡的海洋生態。牠們吃掉海洋中的蝦子、螃蟹，還有小魚！章魚的胃口很好，但這樣導致鳥類、魚類跟其他的海洋生物能吃的食物正在減少。"
+  },
+  {
+   "paras": [
+    [
+     "Fishermen cannot catch the fish they need.",
+     "Their nets are full of octopuses!"
+    ]
+   ],
+   "zh": "漁夫們很困擾！他們抓不到想要的魚，因為拉上來的漁網裡全都是章魚！"
+  },
+  {
+   "paras": [
+    [
+     "Some people had a smart idea.",
+     "In Spain and Italy, people love to eat octopus."
+    ],
+    [
+     "Maybe people in England can eat it too!",
+     "Some restaurants are cooking octopus"
+    ],
+    [
+     "dishes now."
+    ]
+   ],
+   "zh": "有一些人想到了一個聰明的解決辦法。西班牙跟義大利人很喜歡吃章魚料理，也許英國人也可以試試！現在，有些當地的餐廳已經開始推出章魚料理了。"
+  },
+  {
+   "paras": [
+    [
+     "Warmer oceans are bringing changes everywhere.",
+     "What are the changes for"
+    ],
+    [
+     "Taiwan?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "海水溫度上升，讓海洋生物也起了變化。",
+  "items": [
+   {
+    "word": "arm",
+    "zh": "手臂",
+    "ex": [
+     {
+      "en": "When you see an octopus on TV,",
+      "zh": "你在電視上看到章魚，"
+     },
+     {
+      "en": "what comes to mind?",
+      "zh": "會怎麼想?"
+     },
+     {
+      "en": "That it’s kind of ugly…with its 8 arms.",
+      "zh": "我覺得它的八條手臂好難看。"
+     }
+    ]
+   },
+   {
+    "word": "food",
+    "zh": "食物",
+    "ex": [
+     {
+      "en": "Oh, I thought you’d first think,",
+      "zh": "我以為你會先想，“Yum, good food!” 有好吃的。"
+     },
+     {
+      "en": "I have eaten octopus. And it is delicious.",
+      "zh": "我是吃過章魚，確實好吃。"
+     }
+    ]
+   },
+   {
+    "word": "catch",
+    "zh": "抓住",
+    "ex": [
+     {
+      "en": "But before it’s cooked, it won't catch my attention.",
+      "zh": "但是煮熟之前，它不會引起我的注意。"
+     },
+     {
+      "en": "So you only like it when it’s served on a plate.",
+      "zh": "所以你只有在它端上桌時才喜歡。"
+     }
+    ]
+   },
+   {
+    "word": "smart",
+    "zh": "聰明的",
+    "ex": [
+     {
+      "en": "Octopuses are very smart, you know.",
+      "zh": "你可知章魚非常聰明。"
+     },
+     {
+      "en": "Well, I don’t mind if my food is smarter than me.",
+      "zh": "我不介意桌上的菜比我聰明。"
+     },
+     {
+      "en": "",
+      "zh": "你有吃過章魚嗎?"
+     },
+     {
+      "en": "arm",
+      "zh": "手臂 food食物 catch抓住 smart聰明的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why are there many octopuses now?",
+   "opts": [
+    "No one eats them.",
+    "The ocean is warming.",
+    "Fishermen catch them."
+   ],
+   "a": 1
+  },
+  {
+   "q": "How are the octopuses changing ocean life?",
+   "opts": [
+    "They scare fish.",
+    "They eat everything.",
+    "They swim all day."
+   ],
+   "a": 1
+  },
+  {
+   "q": "What are some restaurants there cooking now?",
+   "opts": [
+    "Octopus dishes",
+    "Crab dishes",
+    "Small fish dishes"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Octopuses Are Taking Over!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260610NK.mp3"
+}

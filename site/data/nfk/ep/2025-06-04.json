@@ -1,0 +1,223 @@
+{
+ "date": "2025-06-04",
+ "title": "Trees and Forests Move",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103597051/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-3%2F494d8b24-06e3-8534-6560-897b75508cd0.mp3",
+ "dur": 334,
+ "zh": "南美洲有一棵樹的樹根突出地面，像是章魚腳，甚至有人說它會走路!",
+ "en": "In South America, a tree's roots grow above the ground. They look like octopus legs. Some people say the tree walks! Is that true?",
+ "story": [
+  {
+   "paras": [
+    [
+     "In South America, a tree's roots grow above the ground.",
+     "They look like"
+    ],
+    [
+     "octopus legs.",
+     "Some people say the tree walks!",
+     "Is that true?"
+    ]
+   ],
+   "zh": "南美洲有一棵樹的樹根突出地面，像是章魚腳，甚至有人說它會走路!"
+  },
+  {
+   "paras": [
+    [
+     "In movies, trees can run and dance.",
+     "Sometimes they fight!",
+     "Real trees move,"
+    ],
+    [
+     "but not like that."
+    ]
+   ],
+   "zh": "電影裡的樹會跳舞、跑步，甚至打架，真正的樹做不到，但它們也會移動!"
+  },
+  {
+   "paras": [
+    [
+     "First, baby trees grow up, up, up.",
+     "Then they reach out with their branches."
+    ],
+    [
+     "They are looking for sunlight.",
+     "It helps them make food."
+    ]
+   ],
+   "zh": "小樹苗會努力往上長高，伸長自己的樹枝尋找陽光。"
+  },
+  {
+   "paras": [
+    [
+     "The roots of the trees move too.",
+     "The roots of most trees grow in the ground."
+    ],
+    [
+     "They look for water.",
+     "But the trees stay in the same place."
+    ]
+   ],
+   "zh": "樹根也會移動，大部分樹根都在地底下，它們會蔓延尋找水分。"
+  },
+  {
+   "paras": [
+    [
+     "Trees can't walk.",
+     "No.",
+     "But forests can move!",
+     "Wind, birds, and other animals"
+    ],
+    [
+     "carry tree seeds to new places.",
+     "After a long time, those seeds grow into new"
+    ],
+    [
+     "trees.",
+     "Slowly, forests move."
+    ]
+   ],
+   "zh": "樹不會自己走路，但是風、鳥和其他的動物，會帶著種子移動到新的地方。"
+  },
+  {
+   "paras": [
+    [
+     "Now the Earth is getting warmer.",
+     "Some trees can't live in the same place"
+    ],
+    [
+     "anymore.",
+     "So people plant them in better places.",
+     "This helps the trees grow"
+    ],
+    [
+     "better.",
+     "Slowly, forests move."
+    ]
+   ],
+   "zh": "現在地球不斷暖化，有一些樹不適合當地的氣候，於是人們會在別的地方重新栽種，長久下來，森林就會慢慢移動。"
+  },
+  {
+   "paras": [
+    [
+     "Trees don't walk.",
+     "They don't run, dance, or fight like in the movies.",
+     "But"
+    ],
+    [
+     "they move.",
+     "Yes.",
+     "Slowly, they move together as a forest!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "樹林不會自己移動，但是藉著動物和人類，它也能慢慢擴散。",
+  "items": [
+   {
+    "word": "seed",
+    "zh": "種子",
+    "ex": [
+     {
+      "en": "Is this the tree that you grew from a tiny seed?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "這棵是你從小小種子種出來的樹嗎?"
+     },
+     {
+      "en": "Yeah, crazy, isn't it?",
+      "zh": "對啊，滿狂的吧?"
+     }
+    ]
+   },
+   {
+    "word": "ground",
+    "zh": "地面",
+    "ex": [
+     {
+      "en": "It grew so fast over the years.",
+      "zh": "幾年來它長得好快!"
+     },
+     {
+      "en": "Yeah, the branches are way above the ground.",
+      "zh": "對啊，樹枝都離地面很遠了。"
+     }
+    ]
+   },
+   {
+    "word": "bird",
+    "zh": "鳥類",
+    "ex": [
+     {
+      "en": "And there's a bird's nest up there!",
+      "zh": "而且上面有鳥巢。"
+     },
+     {
+      "en": "I know. Animals love this tree.",
+      "zh": "我知道，動物都很喜歡這棵樹。"
+     }
+    ]
+   },
+   {
+    "word": "root",
+    "zh": "根部",
+    "ex": [
+     {
+      "en": "How did you make it so strong?",
+      "zh": "你怎麼讓它變這麼強壯?"
+     },
+     {
+      "en": "I did nothing except giving it water.",
+      "zh": "我除了澆水什麼也沒做。"
+     },
+     {
+      "en": "I guess plants just take root and grow.",
+      "zh": "我想植物會自己生根然後生長。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字都很簡單。"
+     },
+     {
+      "en": "seed",
+      "zh": "種子 ground地面 bird鳥類 root根部"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which part of most trees grows in the ground?",
+   "opts": [
+    "Branches",
+    "Leaves",
+    "Roots"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What is one way forests move?",
+   "opts": [
+    "Trees run together",
+    "The sun shines on trees",
+    "Seeds grow in new places"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why are people helping trees move?",
+   "opts": [
+    "The Earth is getting colder",
+    "The Earth is getting warmer",
+    "The trees are growing taller"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Trees and Forests Move",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250603NK.mp3"
+}

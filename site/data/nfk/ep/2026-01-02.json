@@ -1,0 +1,212 @@
+{
+ "date": "2026-01-02",
+ "title": "ICRT NEWS FOR KIDS",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113327517/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-31%2F81451708-7c0f-fc37-d7fb-192d9b3ca32a.mp3",
+ "dur": 330,
+ "zh": "桃園有一間新的圖書館。這間圖書館有兩萬三千本書，而且還有機器人跟自動駕駛車！",
+ "en": "Taoyuan has a new library. It has 23,000 books. And it has robots and self-driving vehicles!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Taoyuan's New Library Has Robots"
+    ],
+    [
+     "Taoyuan has a new library.",
+     "It has 23,000 books.",
+     "And it has robots and"
+    ],
+    [
+     "self-driving vehicles!"
+    ]
+   ],
+   "zh": "桃園有一間新的圖書館。這間圖書館有兩萬三千本書，而且還有機器人跟自動駕駛車！"
+  },
+  {
+   "paras": [
+    [
+     "But the robots are not robots with a head, arms, and legs.",
+     "They are robot"
+    ],
+    [
+     "arms!"
+    ]
+   ],
+   "zh": "不過，這些機器人不是完整的機器人，而是機械手臂！"
+  },
+  {
+   "paras": [
+    [
+     "These robot arms move.",
+     "And they see!",
+     "They see with cameras.",
+     "The arms can find"
+    ],
+    [
+     "books on shelves.",
+     "The arms work with the self-driving vehicles.",
+     "They work"
+    ],
+    [
+     "together using AI."
+    ]
+   ],
+   "zh": "這些機械手臂不但會動，還看得見。它們的眼睛是攝影機，可以找到書架上的書。機械手臂跟自駕車靠著人工智慧合作無間。"
+  },
+  {
+   "paras": [
+    [
+     "At this library, people can choose books online.",
+     "The robot arms find the"
+    ],
+    [
+     "books.",
+     "They pick up the books.",
+     "They put them on the self-driving vehicles."
+    ],
+    [
+     "Then the vehicles take the books to the book pickup place.",
+     "People get the"
+    ],
+    [
+     "books and take them home.",
+     "This is so easy!"
+    ]
+   ],
+   "zh": "想要在這間圖書館借書，可以先在網路上選好，機械手臂會在圖書館裡找書，把書拿起來放到自駕車送到取書口，借書人就能把書帶回家，真的很方便！"
+  },
+  {
+   "paras": [
+    [
+     "The robot arms and self-driving vehicles also work to put books back on"
+    ],
+    [
+     "shelves.",
+     "They do this at night.",
+     "No one is in the library then."
+    ]
+   ],
+   "zh": "機械手臂跟自駕車也會在晚上合作把書本放回書架，那時候圖書館裡沒人，不受干擾。"
+  },
+  {
+   "paras": [
+    [
+     "Taoyuan wants robot arms and self-driving vehicles in more libraries.",
+     "Maybe"
+    ],
+    [
+     "more cities will get them too.",
+     "So maybe you will see them in your library one"
+    ],
+    [
+     "day!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "神奇的機器手臂和自駕車，大大減少圖書館所需要的人力。",
+  "items": [
+   {
+    "word": "get",
+    "zh": "得到",
+    "ex": [
+     {
+      "en": "I'm so hungry!",
+      "zh": "我好餓! When is the food coming? 什麼時候才上菜?"
+     },
+     {
+      "en": "Here it comes!",
+      "zh": "來了! Isn't it fun to get your food from a robot?"
+     },
+     {
+      "en": "",
+      "zh": "由機器人送餐是不是很好玩?"
+     },
+     {
+      "en": "I'd say it's a bit scary.",
+      "zh": "我覺得有點恐怖。"
+     }
+    ]
+   },
+   {
+    "word": "arm",
+    "zh": "手臂，leg 腿",
+    "ex": [
+     {
+      "en": "Luckily, it doesn't have arms and legs.",
+      "zh": "還好它沒有手臂跟腿。"
+     },
+     {
+      "en": "Yeah, I certainly don't want it touching my plates.",
+      "zh": "對，我可不要它碰我的盤子。"
+     }
+    ]
+   },
+   {
+    "word": "take",
+    "zh": "拿",
+    "ex": [
+     {
+      "en": "Now what?",
+      "zh": "現在是怎樣? Why is it just standing here? 它為什麼就站在這裡?"
+     },
+     {
+      "en": "I think it wants to take your plate.",
+      "zh": "我想它要拿你的盤子。"
+     }
+    ]
+   },
+   {
+    "word": "can",
+    "zh": "能夠。How did it know I'm done? 它怎麼知道我吃完了?",
+    "ex": [
+     {
+      "en": "Maybe it can see from far away?",
+      "zh": "也許它老遠就能看到?"
+     },
+     {
+      "en": "Now that's scary!",
+      "zh": "那真的很恐怖!"
+     },
+     {
+      "en": "",
+      "zh": "你想得到機器人的服務嗎? get得到 arm手臂, leg腿 take拿 can能夠"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does the library in Taoyuan have?",
+   "opts": [
+    "Robot legs",
+    "Robot arms",
+    "Robot heads"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do the robots do when people choose books online?",
+   "opts": [
+    "Find the books",
+    "Pick up cameras",
+    "Drive self-driving vehicles"
+   ],
+   "a": 0
+  },
+  {
+   "q": "When do the robots put books back on shelves?",
+   "opts": [
+    "In the morning",
+    "In the afternoon",
+    "At night"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Taoyuan’s New Library Has Robots",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260101NK.mp3"
+}

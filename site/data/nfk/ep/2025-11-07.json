@@ -1,0 +1,212 @@
+{
+ "date": "2025-11-07",
+ "title": "Pay for Food With Plastic Waste at This Cafe",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110786005/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-6%2F90ab098e-6dde-1148-7430-721aedb25cd2.mp3",
+ "dur": 320,
+ "zh": "咦? 這間咖啡館的顧客，手上都拿著舊塑膠袋跟寶特瓶欸！",
+ "en": "Oh! This cafe looks good! But everyone here has old plastic bags. They have old plastic bottles too. Why?",
+ "story": [
+  {
+   "paras": [
+    [
+     "Oh!",
+     "This cafe looks good!",
+     "But everyone here has old plastic bags.",
+     "They have"
+    ],
+    [
+     "old plastic bottles too.",
+     "Why?"
+    ]
+   ],
+   "zh": "咦? 這間咖啡館的顧客，手上都拿著舊塑膠袋跟寶特瓶欸！"
+  },
+  {
+   "paras": [
+    [
+     "This cafe in India doesn't take money.",
+     "It takes plastic waste!",
+     "One kilogram"
+    ],
+    [
+     "of plastic waste pays for one lunch or dinner.",
+     "People get rice, two kinds of"
+    ],
+    [
+     "curry, soup, bread, salad, and pickles!",
+     "Doesn't that sound great?"
+    ]
+   ],
+   "zh": "這家在印度的咖啡廳不收錢，只收塑膠垃圾！一公斤的垃圾可以換到一頓菜色豐富的午餐或是晚餐。聽起來很棒吧！"
+  },
+  {
+   "paras": [
+    [
+     "Half a kilogram of plastic waste pays for one breakfast.",
+     "People can get a"
+    ],
+    [
+     "potato burger.",
+     "Or they can get a pastry with vegetables in it.",
+     "Yum!"
+    ]
+   ],
+   "zh": "半公斤的塑膠垃圾也可以換到一份美味的早餐喔！"
+  },
+  {
+   "paras": [
+    [
+     "This cafe is helping hungry people.",
+     "It's cleaning up the city too!",
+     "Every"
+    ],
+    [
+     "breakfast, lunch, and dinner means less plastic waste on the streets."
+    ]
+   ],
+   "zh": "這家咖啡館不但能餵飽飢餓的人，也能淨化環境、減少城市中的塑膠垃圾。"
+  },
+  {
+   "paras": [
+    [
+     "The cafe has been open for six years.",
+     "People have given it 23 tons of"
+    ],
+    [
+     "plastic!",
+     "That's as heavy as 500 10-year-old kids in Taiwan!"
+    ]
+   ],
+   "zh": "咖啡廳已經開幕六年了，六年來他們總共收到了23噸的塑膠垃圾！"
+  },
+  {
+   "paras": [
+    [
+     "There are more and more cafes like this in India.",
+     "All of them take plastic"
+    ],
+    [
+     "waste.",
+     "Some give food.",
+     "Some give rice or other things."
+    ]
+   ],
+   "zh": "這樣子運作的咖啡廳在印度越來越多。他們收下大家的塑膠垃圾後，把大家餵飽！"
+  },
+  {
+   "paras": [
+    [
+     "Would you take one kilogram of plastic waste and eat at this kind of cafe?"
+    ],
+    [
+     "Let's go!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "印度這家店，鼓勵大家回收塑膠垃圾換取食物。",
+  "items": [
+   {
+    "word": "breakfast",
+    "zh": "早餐，lunch 午餐",
+    "ex": [
+     {
+      "en": "I'm so hungry I could eat 3 burgers!",
+      "zh": "我餓到可以吃三個漢堡!"
+     },
+     {
+      "en": "Oh my! Did you miss breakfast?",
+      "zh": "天哪，你錯過了早餐?"
+     },
+     {
+      "en": "Breakfast and lunch",
+      "zh": "早餐跟中飯."
+     }
+    ]
+   },
+   {
+    "word": "rice",
+    "zh": "米飯",
+    "ex": [
+     {
+      "en": "Then you should try their fried rice too.",
+      "zh": "那你也應該試試他們的炒飯。"
+     },
+     {
+      "en": "Bring it on!",
+      "zh": "都來吧!"
+     }
+    ]
+   },
+   {
+    "word": "pastry",
+    "zh": "糕餅",
+    "ex": [
+     {
+      "en": "How about some pastry like apple pie?",
+      "zh": "要不要來點糕餅，例如蘋果派?"
+     },
+     {
+      "en": "I love apple pie!",
+      "zh": "我喜歡蘋果派!"
+     }
+    ]
+   },
+   {
+    "word": "half",
+    "zh": "一半",
+    "ex": [
+     {
+      "en": "Now I'm too full!",
+      "zh": "現在我太飽了!"
+     },
+     {
+      "en": "I'll save half of the pie for later.",
+      "zh": "我留一半的派晚一點吃。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字每天都會用到。"
+     },
+     {
+      "en": "breakfast",
+      "zh": "早餐 lunch午餐 rice米飯 pastry糕餅 half一半"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does this cafe do?",
+   "opts": [
+    "Grow potatoes",
+    "Get money for food",
+    "Clean up the city"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How much plastic waste pays for a lunch or dinner?",
+   "opts": [
+    "Half a kilogram",
+    "One kilogram",
+    "Two kilograms"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How much plastic waste have people given to the cafe in six years?",
+   "opts": [
+    "20 tons",
+    "23 tons",
+    "30 tons"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Pay for Food With Plastic Waste at This Cafe",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251106NK.mp3"
+}

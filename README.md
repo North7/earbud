@@ -11,7 +11,7 @@
 | 地方 | 內容 |
 |---|---|
 | 首頁 | 節目資訊（ICRT News for Kids）→ 今天這一集的大卡片（句數、單字數、題數、分鐘）→ 全部集數 |
-| 集數列表 | 搜尋（英文標題、中文簡介、日期）、篩選（還沒聽完／聽完的／有字稿）、月份快速跳；每列一顆「▶ 5 分鐘」直接播，聽到一半顯示進度 |
+| 集數列表 | 搜尋：字面（英文、中文、日期，含字稿全文）＋意思相近（搜「森林大火」也找到 bushfire 那集）、篩選（還沒聽完／聽完的／有字稿）、月份快速跳；每列一顆「▶ 5 分鐘」直接播，聽到一半顯示進度 |
 | 播放畫面 | 像 Apple Podcasts 的逐字稿：正在播的句子亮、播過的變淡、自動跟著捲（手指一滑就先不搶，出現「回到正在播的句子」）；點句子跳過去 |
 | 控制 | 上一句／下一句（取代傳統的前後 15 秒）、速度 1 → 0.9 → 0.75 → 0.6 → 1.2、單句重複、連續播放（播完自動接下一集） |
 | 中文 | 預設藏起來：段落翻譯點「看中文」才出現、單字的中文模糊、點一下才看；右上「中文」一次全開 |
@@ -23,10 +23,11 @@
 
 `.github/workflows/daily.yml` 每天跑幾次：
 
-1. `tools/fetch.py`：讀官方 Podcast RSS（集數、音檔、中文一句），再到 ICRT News Lunchbox 抓每天的文字稿，拆成故事句子＋段落翻譯、單字（含例句）、測驗（含答案），存成 `site/data/ep/日期.json`。新的一集一定先抓，剩下的額度從新到舊回補；查過沒有文字稿的日期記在 `missing.json`。
+1. `tools/fetch.py`：讀官方 Podcast RSS（集數、音檔、中文一句），再到 ICRT News Lunchbox 抓每天的文字稿，拆成故事句子＋段落翻譯、單字（含例句）、測驗（含答案），存成 `site/data/<節目>/ep/日期.json`（節目清單在 `tools/shows.json`，以後加別的節目只要加一筆）。新的一集一定先抓，剩下的額度從新到舊回補；查過沒有文字稿的日期記在 `missing.json`。
 2. `tools/align.py`：faster-whisper（`small.en`）聽音檔拿到每個字的秒數，和字稿逐字對齊（difflib，單獨一個字的對應不採用），寫回每句的開始、結束時間。用英文模型是故意的：中文旁白它會直接跳過，不會把英文句子拉錯位置。一般對上 90% 以上的字。
-3. `site/data/index.json`：全部集數的輕量清單。
-4. 有新資料才提交，`cloudflare.yml` 接著部署到 Cloudflare Pages。
+3. `site/data/<節目>/index.json`：全部集數的輕量清單；`search.json`：字面搜尋用的全文。
+4. `tools/embed.py`：語意搜尋的向量（BAAI/bge-m3，一律用 CPU 算：Mac 的 MPS 算短句會錯），存成 `vec.bin`＋`vec.json`；線上 `functions/api/search.js` 用 Cloudflare Workers AI 的同一個模型把搜尋字轉成向量比對。
+5. 有新資料才提交，`cloudflare.yml` 接著部署到 Cloudflare Pages。
 
 本機：
 

@@ -1,0 +1,212 @@
+{
+ "date": "2025-04-09",
+ "title": "Glasses Help Deaf People",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101004963/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-8%2Fd2d8ea91-2251-c790-6455-2bb85e306e74.mp3",
+ "dur": 312,
+ "zh": "有個十歲的女孩耳朵聽不見，她用手語跟人溝通，但遇到不懂手語的人，就十分困擾。",
+ "en": "A ten-year-old girl can't hear anything at all. She is deaf. She talks with her hands, using sign language. Many people don't know sign language. It was hard for her to talk with them.",
+ "story": [
+  {
+   "paras": [
+    [
+     "A ten-year-old girl can't hear anything at all.",
+     "She is deaf.",
+     "She talks with"
+    ],
+    [
+     "her hands, using sign language.",
+     "Many people don't know sign language.",
+     "It was"
+    ],
+    [
+     "hard for her to talk with them."
+    ]
+   ],
+   "zh": "有個十歲的女孩耳朵聽不見，她用手語跟人溝通，但遇到不懂手語的人，就十分困擾。"
+  },
+  {
+   "paras": [
+    [
+     "But one day her mother gave her new glasses.",
+     "They are for deaf people!",
+     "Now,"
+    ],
+    [
+     "when people say something, their words show on the glasses!",
+     "The glasses work"
+    ],
+    [
+     "with a smartphone app.",
+     "They're very fast!"
+    ]
+   ],
+   "zh": "但是有一天，媽媽給了她一副新眼鏡，當別人講話時，搭配手機軟體使用，眼鏡會立刻顯示字幕，非常方便！"
+  },
+  {
+   "paras": [
+    [
+     "Now the girl knows what people are saying!",
+     "She can see everything around her,"
+    ],
+    [
+     "and read the words on her glasses, at the same time!"
+    ]
+   ],
+   "zh": "現在女孩知道其他人在說什麼，她用眼鏡看世界的同時，也閱讀大家講話的字幕。"
+  },
+  {
+   "paras": [
+    [
+     "The glasses are also helping the girl talk better.",
+     "She can't hear what she is"
+    ],
+    [
+     "saying.",
+     "Before, she didn't know when she said a word right.",
+     "Now she says a"
+    ],
+    [
+     "word again and again.",
+     "When the glasses show the word, she knows she can say"
+    ],
+    [
+     "it right!"
+    ]
+   ],
+   "zh": "眼鏡也幫助女孩講話更清楚。以前她不知道自己講錯話，現在她重複念一個字，當眼鏡的字幕出現是這個字，她就知道自己講對了！"
+  },
+  {
+   "paras": [
+    [
+     "These glasses make the girl happier.",
+     "They also make her more confident."
+    ]
+   ],
+   "zh": "這副眼鏡讓女孩更快樂，也更有自信。"
+  },
+  {
+   "paras": [
+    [
+     "Glasses change the lives of people who can't see well.",
+     "Now these new glasses"
+    ],
+    [
+     "are changing the lives of people who can't hear!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科技化的眼鏡，可以幫助更多人!",
+  "items": [
+   {
+    "word": "glasses",
+    "zh": "眼鏡",
+    "ex": [
+     {
+      "en": "Where are my glasses?",
+      "zh": "我的眼鏡呢?"
+     },
+     {
+      "en": "I can't find my glasses!",
+      "zh": "我找不到我的眼鏡!"
+     },
+     {
+      "en": "They are right on top of your head!",
+      "zh": "它就在你頭上。"
+     },
+     {
+      "en": "Oh, nice! Thank you!",
+      "zh": "真好，謝謝!"
+     }
+    ]
+   },
+   {
+    "word": "read",
+    "zh": "閱讀",
+    "ex": [
+     {
+      "en": "I need the glasses for reading the newspapers.",
+      "zh": "我需要眼鏡來讀報紙。"
+     },
+     {
+      "en": "Almost all newspapers are online now.",
+      "zh": "現在幾乎所有的報紙都上網了。"
+     }
+    ]
+   },
+   {
+    "word": "word",
+    "zh": "字",
+    "ex": [
+     {
+      "en": "You can make the words bigger, and read them on your cellphone.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你可以讓字變大，並且在手機上讀。"
+     },
+     {
+      "en": "No more need for glasses.",
+      "zh": "不再需要眼鏡了。"
+     }
+    ]
+   },
+   {
+    "word": "use",
+    "zh": "使用",
+    "ex": [
+     {
+      "en": "No, I love my glasses.",
+      "zh": "不，我喜歡眼鏡。"
+     },
+     {
+      "en": "I use them to read the maps on the street.",
+      "zh": "我用它在街上看地圖。"
+     },
+     {
+      "en": "Every time I do that, people would come and help me.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "每次我那樣做，都會有人來幫我。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who are the glasses for?",
+   "opts": [
+    "People who can't hear",
+    "People who can't see",
+    "People who can't smell"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do the glasses do with the words people say?",
+   "opts": [
+    "Turn the words into pictures",
+    "Make the words louder",
+    "Show the words on the glasses"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What are the glasses helping the girl get better at?",
+   "opts": [
+    "Talking",
+    "Playing music",
+    "Taking pictures"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Glasses Help Deaf People",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250408NK.mp3"
+}

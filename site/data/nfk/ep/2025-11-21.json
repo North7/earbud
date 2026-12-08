@@ -1,0 +1,234 @@
+{
+ "date": "2025-11-21",
+ "title": "Clams Bring People to a Beach",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111456162/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-20%2F0393e7cb-de1a-733a-2861-ad9eec9cdffd.mp3",
+ "dur": 326,
+ "zh": "你都在海邊做什麼呢？你可以玩水，還可以在沙灘上堆沙堡、撿貝殼、挖蛤蜊！",
+ "en": "What do you do at the beach? Some kids play in the water. Some make sand castles. Some pick up seashells. And some dig for clams!",
+ "story": [
+  {
+   "paras": [
+    [
+     "What do you do at the beach?",
+     "Some kids play in the water.",
+     "Some make sand"
+    ],
+    [
+     "castles.",
+     "Some pick up seashells.",
+     "And some dig for clams!"
+    ]
+   ],
+   "zh": "你都在海邊做什麼呢？你可以玩水，還可以在沙灘上堆沙堡、撿貝殼、挖蛤蜊！"
+  },
+  {
+   "paras": [
+    [
+     "A beach in Chiayi has lots of clams now!",
+     "Many people know about the clams."
+    ],
+    [
+     "They go to the beach.",
+     "Some moms and dads bring their kids.",
+     "Everyone looks for"
+    ],
+    [
+     "clams.",
+     "It is fun!",
+     "And it is free!"
+    ]
+   ],
+   "zh": "嘉義布袋的沙灘上有好多蛤蜊！很多遊客會來這個海灘一起撿蛤蜊，不但不用花錢，還很有趣！"
+  },
+  {
+   "paras": [
+    [
+     "Lots of people walk on the wet sand.",
+     "The clams are under the sand.",
+     "People"
+    ],
+    [
+     "look for little holes in the sand.",
+     "Then they dig!",
+     "Some people go in the water"
+    ],
+    [
+     "and dig."
+    ]
+   ],
+   "zh": "大家仔細的尋找沙灘上的小坑洞。找到後，他們努力向下挖，挖出藏在沙子裡的蛤蜊！"
+  },
+  {
+   "paras": [
+    [
+     "People dig for clams in many ways.",
+     "Some people use shovels.",
+     "Some use small"
+    ],
+    [
+     "rakes.",
+     "Some use nets.",
+     "Some use baskets.",
+     "And some use their hands."
+    ]
+   ],
+   "zh": "大家會用各種不同工具挖洞！有人用鏟子跟耙子，也有人用漁網，水桶，或是直接用手挖！"
+  },
+  {
+   "paras": [
+    [
+     "Finding lots of clams is like winning a prize!",
+     "Sometimes people find one clam"
+    ],
+    [
+     "in ten minutes.",
+     "Sometimes people get a big basket of clams in thirty minutes!"
+    ]
+   ],
+   "zh": "找蛤蜊就像在尋寶一樣，有的人十分鐘只挖到一顆，也有一些人半個小時內就能挖到一大桶的蛤蜊！"
+  },
+  {
+   "paras": [
+    [
+     "What do people do with their clams?",
+     "Some people cook and eat them.",
+     "Yum!",
+     "Some"
+    ],
+    [
+     "people sell them."
+    ]
+   ],
+   "zh": "蛤蜊可以拿來做什麼呢？有人會把蛤蜊煮來吃，也有人會把蛤蜊拿去賣！"
+  },
+  {
+   "paras": [
+    [
+     "The beach was quiet before there were clams.",
+     "Now many people dig for clams"
+    ],
+    [
+     "there.",
+     "They have a good time, thanks to the clams!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "海灘是充滿趣味的地方，有很多事可以做。",
+  "items": [
+   {
+    "word": "basket",
+    "zh": "籃子",
+    "ex": [
+     {
+      "en": "It's a nice day today.",
+      "zh": "今天天氣真好。"
+     },
+     {
+      "en": "Let's go dig up some clams!",
+      "zh": "我們去挖蛤蜊吧!"
+     },
+     {
+      "en": "I'm ready.",
+      "zh": "我都準備好了。"
+     },
+     {
+      "en": "I have my shovel, a basket, and sunglasses.",
+      "zh": "我帶了鏟子，籃子跟太陽眼鏡。"
+     }
+    ]
+   },
+   {
+    "word": "look for",
+    "zh": "尋找",
+    "ex": [
+     {
+      "en": "Now where are these clams of yours?",
+      "zh": "你的蛤蜊在哪裡?"
+     },
+     {
+      "en": "Just look for holes in the sand.",
+      "zh": "你找沙子上的小洞。"
+     },
+     {
+      "en": "That's where they hide.",
+      "zh": "牠們就躲在那兒。"
+     }
+    ]
+   },
+   {
+    "word": "cook",
+    "zh": "煮",
+    "ex": [
+     {
+      "en": "There's nothing here!",
+      "zh": "這裡什麼都沒有!"
+     },
+     {
+      "en": "I was hoping to cook and eat them!",
+      "zh": "我本來希望把牠們煮來吃的!"
+     }
+    ]
+   },
+   {
+    "word": "eat",
+    "zh": "吃",
+    "ex": [
+     {
+      "en": "Come on, let me buy you dinner.",
+      "zh": "來吧，我請你吃晚飯。"
+     },
+     {
+      "en": "At a seafood restaurant, right?",
+      "zh": "去海鮮餐廳對吧?"
+     },
+     {
+      "en": "Of course, let's have a good time eating clams there!",
+      "zh": "當然，去好好吃一頓蛤蜊!"
+     },
+     {
+      "en": "Do you like seafood?",
+      "zh": "請跟我讀單字。"
+     },
+     {
+      "en": "basket",
+      "zh": "籃子 look for尋找 cook煮 eat吃"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the beach?",
+   "opts": [
+    "Changhua",
+    "Zuoying",
+    "Chiayi"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do people use to get clams at the beach?",
+   "opts": [
+    "Shovels",
+    "Hats",
+    "Money"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do some people do with their clams?",
+   "opts": [
+    "Put them in the sand again",
+    "Cook them and eat them",
+    "Throw them in the water"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Clams Bring People to a Beach",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251120NK.mp3"
+}

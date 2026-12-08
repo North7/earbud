@@ -1,0 +1,221 @@
+{
+ "date": "2026-10-05",
+ "title": "A Big Pizza Surprise",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126670152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-2%2Fcf89d153-538e-a8c1-86ca-2b2d3144c2d3.mp3",
+ "dur": 343,
+ "zh": "美國一家忙碌的披薩店接到電話訂單，竟然點了18個大披薩！",
+ "en": "A pizza shop was having a busy day. But it was going to get busier! Someone called the shop. The person ordered 18 pizzas! That is a lot of pizzas!",
+ "story": [
+  {
+   "paras": [
+    [
+     "A pizza shop was having a busy day.",
+     "But it was going to get busier!",
+     "Someone"
+    ],
+    [
+     "called the shop.",
+     "The person ordered 18 pizzas!",
+     "That is a lot of pizzas!"
+    ]
+   ],
+   "zh": "美國一家忙碌的披薩店接到電話訂單，竟然點了18個大披薩！"
+  },
+  {
+   "paras": [
+    [
+     "The workers had so much to do then!",
+     "So the pizza shop stopped taking orders."
+    ],
+    [
+     "The workers worked and worked and worked.",
+     "Forty minutes later, all of the"
+    ],
+    [
+     "pizzas were ready.",
+     "But… nobody came to pick them up!"
+    ]
+   ],
+   "zh": "店員努力製作披薩，終於在40分鐘之後完成了訂單，卻沒有任何人來領。"
+  },
+  {
+   "paras": [
+    [
+     "A worker called the phone number for the order.",
+     "The person on the phone said,"
+    ],
+    [
+     "\"I did not order those pizzas!\""
+    ],
+    [
+     "Who ordered the pizzas?",
+     "No one knows.",
+     "It was a prank!",
+     "A prank is a trick."
+    ],
+    [
+     "Pranks can be fun.",
+     "But some pranks are not nice.",
+     "This one was not nice!",
+     "Those"
+    ],
+    [
+     "18 pizzas cost about 9,500 Taiwan dollars!"
+    ]
+   ],
+   "zh": "原來這是一場惡作劇，但是一點也不好玩，因為18個披薩要價約9500元台幣！"
+  },
+  {
+   "paras": [
+    [
+     "The pizzas had nowhere to go.",
+     "Then the pizza shop owner had a great idea.",
+     "He"
+    ],
+    [
+     "wanted to do something nice.",
+     "His friend helped him."
+    ]
+   ],
+   "zh": "這些披薩無處可去，於是披薩店老闆想到了一個好主意，他請朋友來幫忙。"
+  },
+  {
+   "paras": [
+    [
+     "His friend put the pizzas in his car.",
+     "He drove to a hospital.",
+     "He gave the"
+    ],
+    [
+     "pizzas to the doctors and nurses."
+    ],
+    [
+     "The doctors and nurses were very happy!",
+     "The pizzas were a big, delicious"
+    ],
+    [
+     "surprise!"
+    ]
+   ],
+   "zh": "朋友開車把披薩送到附近的醫院，分給醫生和護士們，讓他們非常開心。惡作劇變成了一個溫暖的驚喜。"
+  },
+  {
+   "paras": [
+    [
+     "The 18 pizzas were ordered for a prank.",
+     "That was not nice.",
+     "But the pizza shop"
+    ],
+    [
+     "made a bad prank into something kind.",
+     "It shared with others!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "雖然是惡作劇，結局卻讓人很開心。",
+  "items": [
+   {
+    "word": "order",
+    "zh": "訂購",
+    "ex": [
+     {
+      "en": "I’m hungry, but I really don’t feel like cooking.",
+      "zh": "我餓了，可是我不想做飯。Easy. Let’s"
+     },
+     {
+      "en": "order pizza.",
+      "zh": "很簡單，我們叫披薩。"
+     }
+    ]
+   },
+   {
+    "word": "cost",
+    "zh": "花費",
+    "ex": [
+     {
+      "en": "Great idea! I can even drive over and pick it up.",
+      "zh": "好主意，我甚至可以開車去拿。"
+     },
+     {
+      "en": "Good! Then it’ll cost less.",
+      "zh": "真好，那比較省錢。And can you get some drinks on your way"
+     },
+     {
+      "en": "back?",
+      "zh": "你在回來的路上買飲料好吧?"
+     },
+     {
+      "en": "Sure.",
+      "zh": "當然。"
+     }
+    ]
+   },
+   {
+    "word": "nice",
+    "zh": "很好",
+    "ex": [
+     {
+      "en": "It’s so nice of you!",
+      "zh": "你人真好!"
+     },
+     {
+      "en": "Yeah, yeah. Just remember I’ll have the last slice.",
+      "zh": "好啦，只要記得我想要吃最後一片。"
+     }
+    ]
+   },
+   {
+    "word": "phone number",
+    "zh": "電話號碼",
+    "ex": [
+     {
+      "en": "Nobody makes pizza better than Pizza Heaven!",
+      "zh": "沒有人做得比披薩天堂好! Wow, I’ll keep"
+     },
+     {
+      "en": "their phone number.",
+      "zh": "哇，我會保留他們的電話號碼。"
+     },
+     {
+      "en": "",
+      "zh": "你有訂過披薩嗎? order訂購 cost花費 nice很好 phone number電話號碼"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many pizzas did someone order?",
+   "opts": [
+    "9",
+    "18",
+    "40"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What is a prank?",
+   "opts": [
+    "A pizza",
+    "A nice thing",
+    "A trick"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the pizza shop owner do with the pizzas?",
+   "opts": [
+    "He gave them to doctors and nurses.",
+    "He gave them to his workers.",
+    "He ate all of them."
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "A Big Pizza Surprise",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261002NK.mp3"
+}

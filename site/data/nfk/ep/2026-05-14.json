@@ -1,0 +1,223 @@
+{
+ "date": "2026-05-14",
+ "title": "Small Town to Get University",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119926854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-13%2F4ba3256d-b1fb-b3b4-3258-b2fe5106d007.mp3",
+ "dur": 318,
+ "zh": "因紐特人是原住民，他們有自己的語言和生活方式。他們住在天寒地凍的地方，以捕魚跟打獵維生。",
+ "en": "Inuit are Indigenous peoples. They have their own language. They have their own ways of doing things. They hunt. They fish. And they live in very, very cold places.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Inuit are Indigenous peoples.",
+     "They have their own language.",
+     "They have their"
+    ],
+    [
+     "own ways of doing things.",
+     "They hunt.",
+     "They fish.",
+     "And they live in very, very"
+    ],
+    [
+     "cold places."
+    ]
+   ],
+   "zh": "因紐特人是原住民，他們有自己的語言和生活方式。他們住在天寒地凍的地方，以捕魚跟打獵維生。"
+  },
+  {
+   "paras": [
+    [
+     "Many Inuit live in north Canada.",
+     "Inuit have lived there for thousands of"
+    ],
+    [
+     "years.",
+     "The north is mostly ice and snow.",
+     "Polar bears live there!",
+     "Winters are"
+    ],
+    [
+     "very long and dark."
+    ]
+   ],
+   "zh": "因紐特人已經在加拿大的北方生活了好幾千年。那裡的冬天漫長而黑暗，四周都是冰雪，還有北極熊！"
+  },
+  {
+   "paras": [
+    [
+     "Students there leave home to go to university.",
+     "They go south to a city.",
+     "But a"
+    ],
+    [
+     "new Inuit university will open in four years!",
+     "It will be in a small Inuit"
+    ],
+    [
+     "town in the north."
+    ]
+   ],
+   "zh": "當地的學生如果要上大學，通常要離開家鄉，到南方的城市去。不過，四年後將會有一所新的因紐特大學！這所大學位於北方一個小小的因紐特鎮。"
+  },
+  {
+   "paras": [
+    [
+     "One hundred students will study there.",
+     "They will learn about Inuit ways and"
+    ],
+    [
+     "language."
+    ]
+   ],
+   "zh": "這所大學會有一百多名學生，在那裏學習因紐特的生活方式跟語言。"
+  },
+  {
+   "paras": [
+    [
+     "The small town is getting ready.",
+     "It has to plan carefully.",
+     "There are no roads"
+    ],
+    [
+     "to the town!",
+     "Everything comes by plane!"
+    ]
+   ],
+   "zh": "這個小鎮現在正在做各種準備。因為沒有通往小鎮的道路，所以任何物資都要用飛機才能運過去！"
+  },
+  {
+   "paras": [
+    [
+     "People in the town are excited.",
+     "This university is very important.",
+     "Students"
+    ],
+    [
+     "from other places will learn about the Inuit.",
+     "And Inuit students will be able"
+    ],
+    [
+     "to study near their home!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "因紐特人住在加拿大遙遠的北方，有獨特的生活方式。",
+  "items": [
+   {
+    "word": "polar bear",
+    "zh": "北極熊",
+    "ex": [
+     {
+      "en": "I'm going to Alaska this summer.",
+      "zh": "我今年夏天要去阿拉斯加。"
+     },
+     {
+      "en": "Alaska? Wow!",
+      "zh": "阿拉斯加，哇!"
+     },
+     {
+      "en": "I want to see polar bears.",
+      "zh": "我要看北極熊。"
+     },
+     {
+      "en": "From very far away, I hope.",
+      "zh": "希望你是從遠處看。"
+     }
+    ]
+   },
+   {
+    "word": "winter",
+    "zh": "冬季",
+    "ex": [
+     {
+      "en": "Of course. Bears look much cuter in photos.",
+      "zh": "當然，照片裡的熊可愛多了!"
+     },
+     {
+      "en": "Too bad you won't see those long, dark winter nights.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "真可惜你看不到又長又黑的冬天晚上。"
+     }
+    ]
+   },
+   {
+    "word": "ice",
+    "zh": "冰塊",
+    "ex": [
+     {
+      "en": "That's fine with me.",
+      "zh": "我還好。"
+     },
+     {
+      "en": "I'll still get plenty of ice and snow.",
+      "zh": "還是可以看到好多冰雪。"
+     },
+     {
+      "en": "Sure, it's Alaska after all.",
+      "zh": "當然，畢竟是阿拉斯加。"
+     }
+    ]
+   },
+   {
+    "word": "go fishing",
+    "zh": "去釣魚",
+    "ex": [
+     {
+      "en": "I may even go fishing there!",
+      "zh": "我甚至可能去釣魚!"
+     },
+     {
+      "en": "Yeah, you may catch a seal!",
+      "zh": "對，可能釣到一隻海豹!"
+     },
+     {
+      "en": "",
+      "zh": "許多動物園裡也有北極熊。"
+     },
+     {
+      "en": "polar bear",
+      "zh": "北極熊 winter冬季 ice冰塊 go fishing去釣魚"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where do many Inuit people in Canada live?",
+   "opts": [
+    "In cold places",
+    "In warm places",
+    "In hot places"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many students will study at the university?",
+   "opts": [
+    "One hundred students",
+    "Four hundred students",
+    "One thousand students"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How does everything come to the town?",
+   "opts": [
+    "By car",
+    "By train",
+    "By plane"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Small Town to Get University",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260513NK.mp3"
+}

@@ -1,0 +1,223 @@
+{
+ "date": "2026-02-05",
+ "title": "Woman Gets New Hand",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/115050041/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-5%2F8ebb86a1-9d3d-ca2c-218a-626077fd00f8.mp3",
+ "dur": 310,
+ "zh": "我們每天都會動手做很多事，但是卻很少注意自己的手。",
+ "en": "We use our hands every day. We use them to play sports. We use them to clap. We use them for many things! But many of us do not think about our hands very much.",
+ "story": [
+  {
+   "paras": [
+    [
+     "We use our hands every day.",
+     "We use them to play sports.",
+     "We use them to clap."
+    ],
+    [
+     "We use them for many things!",
+     "But many of us do not think about our hands very"
+    ],
+    [
+     "much."
+    ]
+   ],
+   "zh": "我們每天都會動手做很多事，但是卻很少注意自己的手。"
+  },
+  {
+   "paras": [
+    [
+     "Eight years ago, a woman in the UK got very sick.",
+     "Doctors had to cut off her"
+    ],
+    [
+     "hands.",
+     "They did this to save her life."
+    ]
+   ],
+   "zh": "八年前，英國有一個女人生了重病。為了救她的命，醫生只好把她的雙手截肢。"
+  },
+  {
+   "paras": [
+    [
+     "The woman's life was hard with no hands.",
+     "Then last year, doctors gave her a"
+    ],
+    [
+     "new hand!",
+     "The hand is real.",
+     "It looks like her hand.",
+     "She can move it.",
+     "She can"
+    ],
+    [
+     "feel things with it!"
+    ]
+   ],
+   "zh": "沒有手的生活很不方便！但去年，醫生幫她接上了一隻新的手。這隻手看起來就像她原本的手一樣，不只能動，還有知覺。"
+  },
+  {
+   "paras": [
+    [
+     "The woman can do many things with no help now.",
+     "She can brush her teeth.",
+     "She"
+    ],
+    [
+     "can put on makeup.",
+     "She can brush her hair.",
+     "She can open doors."
+    ]
+   ],
+   "zh": "有了新的手，她可以自己刷牙、化妝、梳頭髮，還可以自己開門。"
+  },
+  {
+   "paras": [
+    [
+     "Best of all, the woman can hold her six-year-old granddaughter's hand.",
+     "She"
+    ],
+    [
+     "loves to do this.",
+     "She likes to hold (and eat!) ice cream cones.",
+     "She also"
+    ],
+    [
+     "likes to cook marshmallows over a fire!"
+    ]
+   ],
+   "zh": "最棒的是，她終於能牽著六歲孫女的手！她也喜歡拿著冰淇淋甜筒吃，或是自己烤棉花糖來吃。"
+  },
+  {
+   "paras": [
+    [
+     "This woman is happy with her new hand.",
+     "She says it is the best gift she has"
+    ],
+    [
+     "gotten!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "曾經雙手截肢的病人，得到新的手，也獲得新生。",
+  "items": [
+   {
+    "word": "move",
+    "zh": "移動",
+    "ex": [
+     {
+      "en": "Hey, what happened to your arm?",
+      "zh": "你的手臂怎麼了?"
+     },
+     {
+      "en": "Why the cast?",
+      "zh": "為什麼打石膏?"
+     },
+     {
+      "en": "I broke a bone.",
+      "zh": "我斷了一根骨頭。"
+     },
+     {
+      "en": "The doctor said I can't move it for a while.",
+      "zh": "醫生說我暫時不能動到它。"
+     }
+    ]
+   },
+   {
+    "word": "ago",
+    "zh": "之前",
+    "ex": [
+     {
+      "en": "Oh no, how did that happen?",
+      "zh": "真糟糕，是怎麼回事?"
+     },
+     {
+      "en": "I was just walking when a scooter hit me 3 days ago.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我三天前走路時被一輛機車撞到。"
+     }
+    ]
+   },
+   {
+    "word": "with",
+    "zh": "用",
+    "ex": [
+     {
+      "en": "Yikes, that must have hurt a lot!",
+      "zh": "一定很痛吧?"
+     },
+     {
+      "en": "Yeah, it was crazy!",
+      "zh": "痛死了!"
+     },
+     {
+      "en": "At least you can still eat, right?",
+      "zh": "你至少還可以吃東西吧?"
+     },
+     {
+      "en": "Sure, with a spoon.",
+      "zh": "當然，用湯匙。"
+     }
+    ]
+   },
+   {
+    "word": "cook",
+    "zh": "煮",
+    "ex": [
+     {
+      "en": "Noodles are a nightmare, though.",
+      "zh": "麵條就很麻煩了。"
+     },
+     {
+      "en": "So I only cook canned soup.",
+      "zh": "所以我只做罐頭湯。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字短而常用，來讀一遍。"
+     },
+     {
+      "en": "move",
+      "zh": "移動 ago之前 with用 cook煮"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What happened to the woman eight years ago?",
+   "opts": [
+    "She got a new hand.",
+    "She got very sick.",
+    "She fell down."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why did doctors cut off the woman's hands?",
+   "opts": [
+    "To save her life",
+    "To study her hands",
+    "To give her new hands"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the best thing the woman can do with her new hand?",
+   "opts": [
+    "Eat ice cream",
+    "Brush her teeth",
+    "Hold her granddaughter's hand"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Woman Gets New Hand",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260204NK.mp3"
+}

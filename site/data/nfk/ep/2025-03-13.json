@@ -1,0 +1,215 @@
+{
+ "date": "2025-03-13",
+ "title": "A Train Turned Into a Bakery!",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99741902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-12%2F59450642-64eb-ae71-faee-71b6419b055c.mp3",
+ "dur": 315,
+ "zh": "在高雄，有一位麵包師傅在網路上賣麵包，很受歡迎，但她想試試新的東西，現在，她在老火車上開了自己的麵包店！",
+ "en": "In Kaohsiung, a baker sold bread online. Many people liked her bread. But she wanted to try something new. Now, she has a bakery and cafe on an old train!",
+ "story": [
+  {
+   "paras": [
+    [
+     "In Kaohsiung, a baker sold bread online.",
+     "Many people liked her bread.",
+     "But she"
+    ],
+    [
+     "wanted to try something new.",
+     "Now, she has a bakery and cafe on an old train!"
+    ]
+   ],
+   "zh": "在高雄，有一位麵包師傅在網路上賣麵包，很受歡迎，但她想試試新的東西，現在，她在老火車上開了自己的麵包店！"
+  },
+  {
+   "paras": [
+    [
+     "This train is in Hamasen Railway Cultural Park.",
+     "The park has many cool old"
+    ],
+    [
+     "trains.",
+     "Lots of people go there to see the trains.",
+     "Now they can eat delicious"
+    ],
+    [
+     "bread in the bakery too!"
+    ]
+   ],
+   "zh": "這節火車在高雄的哈瑪星鐵道園區，那裡有很多很酷的火車，吸引很多遊客，現在遊客還能享用好吃的麵包！"
+  },
+  {
+   "paras": [
+    [
+     "The bakery is very long.",
+     "One part is for selling bread.",
+     "One part is for"
+    ],
+    [
+     "people who buy bread.",
+     "It has tables and chairs.",
+     "People can sit down and eat."
+    ]
+   ],
+   "zh": "這是一間很長的麵包店，一部份是賣麵包的地方，另一部份則有桌椅，讓買麵包的客人坐著享用。"
+  },
+  {
+   "paras": [
+    [
+     "The train is from the Lingang Line.",
+     "It carried supplies a long time ago.",
+     "Now"
+    ],
+    [
+     "it is a place for snacks and relaxing!",
+     "Everyone loves the new bakery.",
+     "It's"
+    ],
+    [
+     "fun and different!"
+    ]
+   ],
+   "zh": "火車很久以前在臨港線行駛，用來載貨物，現在則成為享用麵包和放鬆的地方，大家都很喜歡！"
+  },
+  {
+   "paras": [
+    [
+     "Other trains have been changed too.",
+     "They are all part of the railway park."
+    ],
+    [
+     "People can see the outside and inside of the trains!"
+    ]
+   ],
+   "zh": "其他的火車也被改造成不同的樣子，在鐵道園區都可以參觀哦！"
+  },
+  {
+   "paras": [
+    [
+     "If you visit Kaohsiung, you can go to this bakery train.",
+     "You can also enjoy"
+    ],
+    [
+     "the park and learn about trains.",
+     "It's a fun place to visit!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "火車麵包店這個新點子，很受歡迎。",
+  "items": [
+   {
+    "word": "train",
+    "zh": "火車",
+    "ex": [
+     {
+      "en": "Isn't it a great idea?",
+      "zh": "這可不是個好主意?"
+     },
+     {
+      "en": "To enjoy some snacks on a train?",
+      "zh": "在火車上享用點心?"
+     },
+     {
+      "en": "It's great, but I hope the train will go somewhere.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "是很好，但是我希望火車能去個什麼地方。"
+     }
+    ]
+   },
+   {
+    "word": "cafe",
+    "zh": "咖啡館",
+    "ex": [
+     {
+      "en": "You mean on a real train?",
+      "zh": "你是說真正的火車?"
+     },
+     {
+      "en": "Yeah, I'd like to have breakfast in a cafe on a train.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對，我想在火車上的咖啡館吃早餐。"
+     }
+    ]
+   },
+   {
+    "word": "relax",
+    "zh": "放鬆",
+    "ex": [
+     {
+      "en": "And watch the mountains or deserts outside.",
+      "zh": "並且看窗外的高山或是沙漠。"
+     },
+     {
+      "en": "Train trips are just fun and relaxing.",
+      "zh": "火車旅行既好玩又輕鬆。"
+     }
+    ]
+   },
+   {
+    "word": "lots of",
+    "zh": "很多的",
+    "ex": [
+     {
+      "en": "Hey, there are lots of train trips in Asia if you Google!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你谷歌就會看到好多亞洲的火車行程。"
+     },
+     {
+      "en": "Let's go to Thailand next time.",
+      "zh": "我們下次去泰國吧。"
+     },
+     {
+      "en": "",
+      "zh": "你搭火車去過哪些地方?"
+     },
+     {
+      "en": "train",
+      "zh": "火車 cafe咖啡館 relax放鬆 lots of很多的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where did the baker sell bread first?",
+   "opts": [
+    "At a cafe",
+    "At a bakery",
+    "Online"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where is the bakery?",
+   "opts": [
+    "A train station",
+    "A train",
+    "Tables and chairs"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What was the train used for long ago?",
+   "opts": [
+    "People",
+    "Visitors",
+    "Supplies"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "A Train Turned Into a Bakery!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250312NK.mp3"
+}

@@ -1,0 +1,223 @@
+{
+ "date": "2025-10-10",
+ "title": "The Gardeners of the Ocean",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109432546/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-9%2Fe676a1af-e249-1715-81b8-525cd944516d.mp3",
+ "dur": 323,
+ "zh": "鯨魚每年都會從冷的地方游到溫暖海域。",
+ "en": "Big whales swim very far. Every year, they go from cold places to warm places.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Big whales swim very far.",
+     "Every year, they go from cold places to warm places."
+    ]
+   ],
+   "zh": "鯨魚每年都會從冷的地方游到溫暖海域。"
+  },
+  {
+   "paras": [
+    [
+     "Some scientists say whales are the gardeners of the ocean.",
+     "Gardeners grow"
+    ],
+    [
+     "flowers or food.",
+     "But how can whales be gardeners?"
+    ]
+   ],
+   "zh": "科學家說，鯨魚就像海洋的園丁一樣。為什麼呢？"
+  },
+  {
+   "paras": [
+    [
+     "Cold places have lots of very small fish.",
+     "Whales eat and eat and eat them."
+    ],
+    [
+     "Then the whales can swim very far.",
+     "They swim to warm places."
+    ]
+   ],
+   "zh": "鯨魚會在冰冷海水中吃很多很多小魚，然後再游到溫暖的地方。"
+  },
+  {
+   "paras": [
+    [
+     "The warm places don't have lots of small fish.",
+     "There's not a lot of food for"
+    ],
+    [
+     "the fish.",
+     "But that's okay for the whales.",
+     "They don't eat there.",
+     "They are busy"
+    ],
+    [
+     "with their babies."
+    ]
+   ],
+   "zh": "溫暖的海水沒有小魚吃。不過沒關係，因為鯨魚會在那裏繁殖！"
+  },
+  {
+   "paras": [
+    [
+     "Oh!",
+     "The warm water under a whale is turning yellow…",
+     "But don't say, \"EWWWW.\""
+    ],
+    [
+     "There's great food in the water now.",
+     "Whales make lots of it.",
+     "Scientists say"
+    ],
+    [
+     "whales make about four million kilograms of this food every year!"
+    ]
+   ],
+   "zh": "鯨魚底下的水變得黃黃的！那是鯨魚的排泄物，也是一種食物。鯨魚每年會製造四百萬公斤這種食物！"
+  },
+  {
+   "paras": [
+    [
+     "What happens to this food?",
+     "Plankton use it!",
+     "They are very, very small plants"
+    ],
+    [
+     "and animals.",
+     "And plankton are very important food for small fish and whales!"
+    ]
+   ],
+   "zh": "超級小的植物跟動物叫做浮游生物。牠們會吃掉鯨魚製造的東西。最後，浮游生物也會被小魚和鯨魚吃下去！"
+  },
+  {
+   "paras": [
+    [
+     "Whales help the ocean stay full of life.",
+     "That's why they're called the"
+    ],
+    [
+     "gardeners of the ocean!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "鯨魚在大海中遷徙，也幫助維持生態。",
+  "items": [
+   {
+    "word": "million",
+    "zh": "百萬",
+    "ex": [
+     {
+      "en": "Did you know that a whale can eat a million tiny fish in one day?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你知不知道鯨魚一天就吃掉百萬隻小魚？"
+     },
+     {
+      "en": "No, I didn't.",
+      "zh": "我不知道。"
+     },
+     {
+      "en": "But whales are big animals.",
+      "zh": "不過鯨魚是很大的動物。"
+     }
+    ]
+   },
+   {
+    "word": "kilogram",
+    "zh": "公斤",
+    "ex": [
+     {
+      "en": "That's true.",
+      "zh": "沒錯。"
+     },
+     {
+      "en": "A sperm whale can weigh some 55-thousand kilograms.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "抹香鯨可以重達五萬五千公斤!"
+     },
+     {
+      "en": "Wow, that's too heavy!",
+      "zh": "哇，那太重了!"
+     }
+    ]
+   },
+   {
+    "word": "swim",
+    "zh": "游泳",
+    "ex": [
+     {
+      "en": "No, they need the fat.",
+      "zh": "不，牠們需要脂肪。"
+     },
+     {
+      "en": "After all, they have to swim across vast oceans.",
+      "zh": "畢竟牠們必須游過大洋。"
+     }
+    ]
+   },
+   {
+    "word": "very far",
+    "zh": "很遙遠",
+    "ex": [
+     {
+      "en": "That sounds very far.",
+      "zh": "聽起來很遠呢!"
+     },
+     {
+      "en": "Yeah, it is far.",
+      "zh": "是很遠。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "million",
+      "zh": "百萬 kilogram公斤 swim游泳 very far很遙遠"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where do whales eat lots of small fish?",
+   "opts": [
+    "In cold places",
+    "In warm places",
+    "In gardens"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many kilograms of food do whales make?",
+   "opts": [
+    "Four kilograms",
+    "One million kilograms",
+    "Four million kilograms"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What are plankton?",
+   "opts": [
+    "Gardeners of the ocean",
+    "Very small plants and animals",
+    "Big whales"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "The Gardeners of the Ocean",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251009NK.mp3"
+}

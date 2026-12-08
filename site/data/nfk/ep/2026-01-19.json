@@ -1,0 +1,196 @@
+{
+ "date": "2026-01-19",
+ "title": "People Borrow People at New Taipei's Human Library",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114078089/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F9b8dd0b5-0620-4658-a158-e879bc03c6a6.mp3",
+ "dur": 325,
+ "zh": "我們可以從圖書館借到各式各樣的書，但在新北市的「真人圖書館」，大家借的不是書，而是人！",
+ "en": "We borrow books from the library. We can borrow all kinds of books! At New Taipei's Human Library, we can borrow \"human books\" … People are the human books!",
+ "story": [
+  {
+   "paras": [
+    [
+     "We borrow books from the library.",
+     "We can borrow all kinds of books!",
+     "At New"
+    ],
+    [
+     "Taipei's Human Library, we can borrow \"human books\" …",
+     "People are the human"
+    ],
+    [
+     "books!"
+    ]
+   ],
+   "zh": "我們可以從圖書館借到各式各樣的書，但在新北市的「真人圖書館」，大家借的不是書，而是人！"
+  },
+  {
+   "paras": [
+    [
+     "Human Libraries started in Denmark.",
+     "They help us meet new people, share"
+    ],
+    [
+     "stories, and understand each other.",
+     "New Taipei's Human Library has 133 human"
+    ],
+    [
+     "books.",
+     "Last year, 207 people borrowed one!"
+    ]
+   ],
+   "zh": "真人圖書館最早出現在丹麥，目的是讓大家認識不同的人，分享經驗，促進了解。新北市的真人圖書館現在有133 本「人類書」，去年有207個人登門借書！"
+  },
+  {
+   "paras": [
+    [
+     "You can borrow a dinosaur bone expert, or a chess teacher.",
+     "You can borrow"
+    ],
+    [
+     "someone who loves to play games, or someone who cannot see.",
+     "People borrow one"
+    ],
+    [
+     "human book a lot.",
+     "She helps people understand their feelings."
+    ]
+   ],
+   "zh": "你可以在圖書館借一位研究恐龍骨頭的專家，或是西洋棋老師，你也可以借一位電動高手或看不見的人。其中有個人特別受歡迎，因為她很會幫助大家了解自己的感受！"
+  },
+  {
+   "paras": [
+    [
+     "You can borrow a human book for thirty minutes.",
+     "If you are under twelve years"
+    ],
+    [
+     "old, your mom or dad go with you.",
+     "You sit down together.",
+     "You listen to the"
+    ],
+    [
+     "human book's story.",
+     "You can ask questions.",
+     "You can share your story."
+    ]
+   ],
+   "zh": "一本人類書可以借30分鐘，12歲以下，需要家長陪同。借出來之後，你可以跟人類書一起坐下來，聽他分享他的故事，也可以提問或是說說自己的想法。"
+  },
+  {
+   "paras": [
+    [
+     "People's stories are real and exciting!",
+     "What kind of human book do you want"
+    ],
+    [
+     "to borrow?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "在人類圖書館借書，借出來的是真人，而不是一本書。",
+  "items": [
+   {
+    "word": "question",
+    "zh": "問題",
+    "ex": [
+     {
+      "en": "Isn't it a good idea?",
+      "zh": "這可不是個好主意?"
+     },
+     {
+      "en": "To borrow a book who can talk and answer your questions?",
+      "zh": "借一本會講話又可以回答問題的書?"
+     },
+     {
+      "en": "For 30 minutes only.",
+      "zh": "只有三十分鐘。"
+     },
+     {
+      "en": "That seems too short.",
+      "zh": "似乎太短了。"
+     }
+    ]
+   },
+   {
+    "word": "story",
+    "zh": "故事",
+    "ex": [
+     {
+      "en": "You can borrow \"it\" again!",
+      "zh": "你可以再借。"
+     },
+     {
+      "en": "Like borrowing a real book.",
+      "zh": "就跟借真正的書一樣。"
+     },
+     {
+      "en": "What if I don't like the story they share?",
+      "zh": "要是我不喜歡他們分享的故事呢?"
+     },
+     {
+      "en": "Just return it.",
+      "zh": "就還回去。"
+     }
+    ]
+   },
+   {
+    "word": "feeling",
+    "zh": "情感，感覺",
+    "ex": [
+     {
+      "en": "But people have feelings!",
+      "zh": "不過真人是有感情的。"
+     },
+     {
+      "en": "Books don't.",
+      "zh": "書可沒有。"
+     }
+    ]
+   },
+   {
+    "word": "kind",
+    "zh": "種類",
+    "ex": [
+     {
+      "en": "Some kinds of real books never get borrowed. I guess it's the same with humans.",
+      "zh": "有些種書從來沒有人借，人類書也一樣吧。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What can you do at New Taipei's Human Library?",
+   "opts": [
+    "Read books",
+    "Borrow people",
+    "Watch videos"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where did Human Libraries start?",
+   "opts": [
+    "Denmark",
+    "New Taipei",
+    "Japan"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many human books does New Taipei's Human Library have?",
+   "opts": [
+    "30",
+    "133",
+    "207"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "People Borrow People at New Taipei's Human Library",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260116NK.mp3"
+}

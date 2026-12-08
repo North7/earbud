@@ -1,0 +1,220 @@
+{
+ "date": "2026-05-08",
+ "title": "Ride a Fortune-Telling Bus",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119631851/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-7%2Fcb54794c-0010-7b2e-53e7-472061ddfa7e.mp3",
+ "dur": 327,
+ "zh": "如果你在台北的話，可以去搭搭看 611 或 287號公車！這兩路公車會告訴你未來可能會發生的好事！",
+ "en": "Are you in Taipei? Ride on Buses 611 or 287. These buses can tell you good things that will happen to you. They tell fortunes!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Are you in Taipei?",
+     "Ride on Buses 611 or 287.",
+     "These buses can tell you good"
+    ],
+    [
+     "things that will happen to you.",
+     "They tell fortunes!"
+    ]
+   ],
+   "zh": "如果你在台北的話，可以去搭搭看 611 或287號公車！這兩路公車會告訴你未來可能會發生的好事！"
+  },
+  {
+   "paras": [
+    [
+     "Many buses have stop buttons.",
+     "These buses do too.",
+     "People press them when they"
+    ],
+    [
+     "want to get off the bus."
+    ]
+   ],
+   "zh": "一般公車都有下車鈴，乘客要下車就按一下。"
+  },
+  {
+   "paras": [
+    [
+     "But the buttons on these buses are different.",
+     "The yellow buttons have a blue"
+    ],
+    [
+     "circle and then a purple circle around them.",
+     "The purple circle has fortunes"
+    ],
+    [
+     "on it: \"get one hundred on a test,\" \"find love,\" \"stay healthy,\" and more!"
+    ]
+   ],
+   "zh": "但是這兩路公車的下車鈴不一樣。黃色下車鈴外面有個藍色圓圈，圓圈外圍是紫色圈，寫著「考試一百分」、「下車遇到愛」、或是「平安又健康」等句子。"
+  },
+  {
+   "paras": [
+    [
+     "How does it work?",
+     "Press the button.",
+     "You will see a light go around in the"
+    ],
+    [
+     "blue circle.",
+     "It slowly stops at your fortune!"
+    ]
+   ],
+   "zh": "要怎麼算命呢？只要一按下車鈴，藍色圓圈裡的小燈就開始轉動，最後停在一個句子旁！"
+  },
+  {
+   "paras": [
+    [
+     "One bus rider pressed the button.",
+     "The fortune said \"win the lottery.\"",
+     "The bus"
+    ],
+    [
+     "doors opened.",
+     "A lottery store was there!"
+    ]
+   ],
+   "zh": "一名乘客按了下車鈴，藍色燈停在「彩券中大獎」旁邊。剛好公車車門一開，就是一家彩券行！"
+  },
+  {
+   "paras": [
+    [
+     "Fortune-telling buses are fun to ride.",
+     "But do not press the button more than"
+    ],
+    [
+     "one time.",
+     "Press it when you get off the bus.",
+     "It is a stop button!"
+    ]
+   ],
+   "zh": "算命公車很好玩，不過只要在下車的時候按一次按鈕就好了，畢竟它本來就是下車鈴！"
+  },
+  {
+   "paras": [
+    [
+     "Are the fortunes for fun?",
+     "Or are they real?",
+     "Ride one of these buses and find"
+    ],
+    [
+     "out!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "算命公車是為了給乘客一點小小娛樂，讓心情輕鬆一下。",
+  "items": [
+   {
+    "word": "for fun",
+    "zh": "為了好玩",
+    "ex": [
+     {
+      "en": "Do you really believe in fortune-telling?",
+      "zh": "你真的相信算命?"
+     },
+     {
+      "en": "Kind of. But mostly I do it for fun.",
+      "zh": "有一點，不過大部分是為了好玩。"
+     }
+    ]
+   },
+   {
+    "word": "bus",
+    "zh": "公車",
+    "ex": [
+     {
+      "en": "So what did he say this time?",
+      "zh": "這次他怎麼說?"
+     },
+     {
+      "en": "He said I should take a taxi to my interview instead of taking a bus.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "他說我應該搭計程車去面試，而不是搭公車。"
+     }
+    ]
+   },
+   {
+    "word": "real",
+    "zh": "真實的",
+    "ex": [
+     {
+      "en": "Seriously? Are you going to listen to him?",
+      "zh": "真的喔?你要聽話嗎?"
+     },
+     {
+      "en": "Sure. I paid him 500 NT!",
+      "zh": "當然，我付了他五百塊!"
+     },
+     {
+      "en": "It's real money!",
+      "zh": "那個錢可不假。"
+     }
+    ]
+   },
+   {
+    "word": "lottery",
+    "zh": "樂透彩",
+    "ex": [
+     {
+      "en": "Can I ask him about the lottery?",
+      "zh": "我可不可以問他彩券的問題?"
+     },
+     {
+      "en": "No, don't do that!",
+      "zh": "不行，不要那樣!"
+     },
+     {
+      "en": "That's not how it works.",
+      "zh": "算命不是那樣的。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "for fun",
+      "zh": "為了好玩 bus公車 real真實的 lottery樂透彩"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which city's buses have the new stop buttons?",
+   "opts": [
+    "Taipei",
+    "Taoyuan",
+    "Tainan"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What color is the circle with the fortunes on it?",
+   "opts": [
+    "Yellow",
+    "Blue",
+    "Purple"
+   ],
+   "a": 2
+  },
+  {
+   "q": "When do bus riders press the button?",
+   "opts": [
+    "When they want to get on the bus",
+    "When they want to get off the bus",
+    "When they want to know their fortune"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Ride a Fortune-Telling Bus",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260507NK.mp3"
+}

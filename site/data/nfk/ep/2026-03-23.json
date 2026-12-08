@@ -1,0 +1,212 @@
+{
+ "date": "2026-03-23",
+ "title": "Flood Brings Clean Water to a Town",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117223389/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-20%2F3fcf5817-6b29-5dd0-b562-998f1406b3bc.mp3",
+ "dur": 315,
+ "zh": "在南蘇丹，有一個小鎮。那裡的人用黃色的大水罐裝水。水很重，把水弄回家是辛苦工作，而且回家的路又很漫長。",
+ "en": "In South Sudan, there is a town. Getting water was very hard work. They filled big yellow cans with water. Water is heavy. It took a long time to walk home.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In South Sudan, there is a town.",
+     "Getting water was very hard work.",
+     "They"
+    ],
+    [
+     "filled big yellow cans with water.",
+     "Water is heavy.",
+     "It took a long time to"
+    ],
+    [
+     "walk home."
+    ]
+   ],
+   "zh": "在南蘇丹，有一個小鎮。那裡的人用黃色的大水罐裝水。水很重，把水弄回家是辛苦工作，而且回家的路又很漫長。"
+  },
+  {
+   "paras": [
+    [
+     "In 2020, there was a big flood.",
+     "Dirty water came from the river.",
+     "It filled"
+    ],
+    [
+     "the streets.",
+     "It went into homes.",
+     "It made many people sick.",
+     "People were"
+    ],
+    [
+     "scared."
+    ],
+    [
+     "2020"
+    ]
+   ],
+   "zh": "年，河水氾濫成災，骯髒的洪水沖進小鎮的街道和家裡，很多人因此生病，大家都非常害怕。"
+  },
+  {
+   "paras": [
+    [
+     "People came to help the town.",
+     "They built a new water plant.",
+     "It cleans water."
+    ],
+    [
+     "It uses the sun for power.",
+     "It is high up in the town.",
+     "It cannot be flooded."
+    ]
+   ],
+   "zh": "工作人員來這個小鎮幫忙，建了一座用太陽能發電的淨水廠。這座淨水廠建在小鎮的高處，所以不會被洪水淹到。"
+  },
+  {
+   "paras": [
+    [
+     "Now the town has clean water.",
+     "It has many water stations.",
+     "Women work at them."
+    ],
+    [
+     "People can drink for free.",
+     "They pay a little money for a big yellow can of"
+    ],
+    [
+     "clean water."
+    ]
+   ],
+   "zh": "現在，小鎮有乾淨的水可以用了。鎮上設置了很多取水站，還有專門的人員管理！大家可以在取水站免費喝水，如果要裝滿一大桶水，也只需要付一點點錢。"
+  },
+  {
+   "paras": [
+    [
+     "The town's schools have clean water too.",
+     "Children can study longer there."
+    ]
+   ],
+   "zh": "小鎮的學校現在也有了乾淨的水，小朋友就可以在學校待更久，更專心讀書。"
+  },
+  {
+   "paras": [
+    [
+     "The town still has floods sometimes.",
+     "But now it has clean water for everyone!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "淨水廠大大改善了這個非洲小鎮的生活。",
+  "items": [
+   {
+    "word": "flood",
+    "zh": "淹水",
+    "ex": [
+     {
+      "en": "Wow, if this heavy rain continues, the street might get flooded.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "哇，假如這樣繼子續下大雨，這條街會淹水的。"
+     },
+     {
+      "en": "Yeah, it often happened when I was a little girl.",
+      "zh": "對，我小時候經常淹水。"
+     }
+    ]
+   },
+   {
+    "word": "walk",
+    "zh": "走路",
+    "ex": [
+     {
+      "en": "What did you do?",
+      "zh": "那你怎麼辦?"
+     },
+     {
+      "en": "I walked home barefoot.",
+      "zh": "我就打光腳走回家。"
+     },
+     {
+      "en": "So you were holding your shoes?",
+      "zh": "手裡拿著鞋子嗎?"
+     },
+     {
+      "en": "Sure, shoes were expensive!",
+      "zh": "當然，鞋子很貴呢!"
+     }
+    ]
+   },
+   {
+    "word": "dirty",
+    "zh": "髒的",
+    "ex": [
+     {
+      "en": "But the water was dirty!",
+      "zh": "但是水很髒。"
+     },
+     {
+      "en": "Very dirty. Yellow mud everywhere!",
+      "zh": "是很髒，到處都是黃泥巴。"
+     }
+    ]
+   },
+   {
+    "word": "sick",
+    "zh": "生病的",
+    "ex": [
+     {
+      "en": "That sounds awful! You could get sick.",
+      "zh": "聽起來真糟糕，你可能會生病。"
+     },
+     {
+      "en": "No. I was lucky.",
+      "zh": "沒有，我運氣很好。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了幾個?"
+     },
+     {
+      "en": "flood",
+      "zh": "淹水 walk走路 dirty髒的 sick生病的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the town?",
+   "opts": [
+    "South Sudan",
+    "South Africa",
+    "South Korea"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do people fill with water?",
+   "opts": [
+    "A water plant",
+    "Big yellow cans",
+    "Water stations"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why can kids study longer in school?",
+   "opts": [
+    "They have more homework.",
+    "The school is high up in the town.",
+    "They have clean water at school."
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Flood Brings Clean Water to a Town",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260320NK.mp3"
+}

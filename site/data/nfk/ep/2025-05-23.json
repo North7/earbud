@@ -1,0 +1,231 @@
+{
+ "date": "2025-05-23",
+ "title": "Plants Can Talk",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103043169/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-22%2F79d257a5-bd33-12fd-af00-19c624ab55ec.mp3",
+ "dur": 331,
+ "zh": "你知道植物會說話嗎? 只是跟人類方式不同，我們也聽不到，那怎麼知道的呢?",
+ "en": "Some of us talk to our plants. Did you know that plants talk, too? But they don't talk like we do. And we cannot hear them talk. So how do we know plants talk?",
+ "story": [
+  {
+   "paras": [
+    [
+     "Some of us talk to our plants.",
+     "Did you know that plants talk, too?",
+     "But they"
+    ],
+    [
+     "don't talk like we do.",
+     "And we cannot hear them talk.",
+     "So how do we know plants"
+    ],
+    [
+     "talk?"
+    ]
+   ],
+   "zh": "你知道植物會說話嗎? 只是跟人類方式不同，我們也聽不到，那怎麼知道的呢?"
+  },
+  {
+   "paras": [
+    [
+     "Scientists studied two groups of plants: healthy plants and stressed plants."
+    ],
+    [
+     "Some stressed plants needed water.",
+     "Some were cut!"
+    ]
+   ],
+   "zh": "科學家研究兩群植物，一群很健康，另一群是被修剪或需要澆水的植物，它們壓力很大。"
+  },
+  {
+   "paras": [
+    [
+     "The scientists put microphones next to the plants.",
+     "These microphones found"
+    ],
+    [
+     "sounds we cannot hear.",
+     "The scientists made the sounds loud with a computer."
+    ],
+    [
+     "They heard clicks and pops!",
+     "They studied the sounds."
+    ]
+   ],
+   "zh": "科學家在植物旁邊裝置一種麥克風，可以把細微的聲音放大。他們聽到霹哩啪啦的聲音!於是把聲音放進電腦研究。"
+  },
+  {
+   "paras": [
+    [
+     "What did they find?",
+     "Healthy plants make almost no sounds.",
+     "But stressed plants"
+    ],
+    [
+     "can make forty sounds in one hour!"
+    ]
+   ],
+   "zh": "他們發現什麼? 健康的植物很沉默，但壓力大的植物一小時會發出四十多次聲音!"
+  },
+  {
+   "paras": [
+    [
+     "The scientists say maybe the clicks and pops tell other plants there's"
+    ],
+    [
+     "danger.",
+     "They say maybe animals and insects can hear plants.",
+     "So maybe the"
+    ],
+    [
+     "animals and insects won't eat stressed plants.",
+     "Maybe insects won't put their"
+    ],
+    [
+     "eggs on stressed plants."
+    ]
+   ],
+   "zh": "也許那些聲音會警告其他植物有危險，也許動物或是昆蟲聽得到，就不吃那些植物，或選擇不在上面產卵。"
+  },
+  {
+   "paras": [
+    [
+     "The scientists think farmers can use microphones someday.",
+     "Then the farmers"
+    ],
+    [
+     "will know which plants need help."
+    ]
+   ],
+   "zh": "科學家認為農夫未來可以使用這些麥克風，就知道哪一些農作物有麻煩了。"
+  },
+  {
+   "paras": [
+    [
+     "Look at the plants around you.",
+     "Do they need water?",
+     "They're trying to tell"
+    ],
+    [
+     "you!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家說植物會發出聲音，傳遞訊號。",
+  "items": [
+   {
+    "word": "talk",
+    "zh": "談話",
+    "ex": [
+     {
+      "en": "Hi, don't you look beautiful today?",
+      "zh": "你今天真美呢…"
+     },
+     {
+      "en": "Are you talking to the flowers?",
+      "zh": "你在跟花講話嗎?"
+     },
+     {
+      "en": "Yeah, I am.",
+      "zh": "對，我是。"
+     },
+     {
+      "en": "Oh, so you believe plants can hear.",
+      "zh": "所以你相信植物聽得到。"
+     }
+    ]
+   },
+   {
+    "word": "think",
+    "zh": "想或是認為",
+    "ex": [
+     {
+      "en": "Not with ears.",
+      "zh": "不是用耳朵。"
+     },
+     {
+      "en": "But I think they can feel it.",
+      "zh": "但是我想它們能感覺。"
+     },
+     {
+      "en": "They can feel your goodwill.",
+      "zh": "能感覺到你的善意。"
+     }
+    ]
+   },
+   {
+    "word": "stressed",
+    "zh": "有壓力",
+    "ex": [
+     {
+      "en": "I also read that they can get stressed if you cut them.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我還有讀到說，要是你修剪植物，它會感覺到壓力。"
+     }
+    ]
+   },
+   {
+    "word": "loud",
+    "zh": "大聲的",
+    "ex": [
+     {
+      "en": "Just keep them in a nice place.",
+      "zh": "就把它們擺在一個好地方。"
+     },
+     {
+      "en": "And try not to be too loud.",
+      "zh": "然後不要太大聲。"
+     },
+     {
+      "en": "I already feel stressed.",
+      "zh": "我已經感覺到壓力了。"
+     },
+     {
+      "en": "",
+      "zh": "請跟我讀單字。"
+     },
+     {
+      "en": "talk",
+      "zh": "談話 think想或是認為 stressed有壓力 loud大聲的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which plants make more sounds?",
+   "opts": [
+    "Stressed plants",
+    "Healthy plants",
+    "Happy plants"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many sounds can these plants make in one hour?",
+   "opts": [
+    "14",
+    "40",
+    "400"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who may hear sounds plants make?",
+   "opts": [
+    "People",
+    "Animals",
+    "Clicks"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Plants Can Talk",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250522NK.mp3"
+}

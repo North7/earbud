@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""抓 News for Kids 的集數清單（官方 Podcast RSS）和每集文字稿（ICRT News Lunchbox）。
+"""抓每個節目的集數清單（官方 Podcast RSS）和每集文字稿。節目寫在 tools/shows.json。
 
-輸出：
-  site/data/index.json        全部集數（輕量：標題、日期、音檔、中文一句）
-  site/data/ep/YYYY-MM-DD.json 最近 N 集的完整內容（文字稿、單字、測驗）
+輸出（每個節目一個資料夾，例如 site/data/nfk/）：
+  index.json          全部集數（輕量：標題、日期、音檔、中文一句、句數）
+  search.json         模糊搜尋用的全文
+  ep/YYYY-MM-DD.json  每集的完整內容（文字稿、單字、測驗）
+另外 site/data/shows.json 是網頁用的節目清單。
 
-用法：python3 tools/fetch.py [--max-new 60]
+文字稿來源目前支援 icrt-lunchbox（ICRT News Lunchbox 每天一頁，用 section 找到那個節目的段落）；
+沒有 transcript 設定的節目就只有音檔。
+
+用法：python3 tools/fetch.py [--show nfk] [--max-new 60]
 從最新往舊抓還沒有的文字稿，每次最多抓 --max-new 集：每天跑一次，新的一集
 一定先抓，剩下的額度慢慢回補舊集數。查過沒有文字稿的日期記在 missing.json，
 三天後就不再重查。
@@ -17,12 +22,17 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "site" / "data"
-EP_DIR = DATA / "ep"
-RSS = "https://anchor.fm/s/fbf5f338/podcast/rss"
-LUNCHBOX = ("https://www.icrt.com.tw/news_lunchbox.php?s_date={d}&e_date={d}"
-            "&mlevel1=7&mlevel2=96&mlevel3=")
+SITE_DATA = ROOT / "site" / "data"
+SHOWS = json.loads((ROOT / "tools" / "shows.json").read_text("utf-8"))
 UA = {"User-Agent": "Mozilla/5.0 (personal news-for-kids player)"}
+
+
+def show_dir(show):
+    return SITE_DATA / show["id"]
+
+
+def pick_shows(arg):
+    return [s for s in SHOWS if not arg or s["id"] == arg]
 CJK = re.compile(r"[㐀-鿿　-〿＀-￯]")
 
 
@@ -80,9 +90,9 @@ def to_sec(d):
 
 
 # ---------- 文字稿 ----------
-def kids_block(page):
-    """從 Lunchbox 頁面取出『News for Kids 文字檔』那一段的純文字。"""
-    i = page.find("News for Kids 文字檔")
+def lunchbox_block(page, section):
+    """從 Lunchbox 頁面取出某個節目（例如『News for Kids 文字檔』）那一段的純文字。"""
+    i = page.find(section)
     if i < 0:
         return None
     j = page.find('<div class="txts">', i)
@@ -233,35 +243,54 @@ def parse_transcript(text):
     return {"title": title, "story": parse_story(body), "vocab": vocab, "quiz": quiz}
 
 
-def fetch_episode(ep):
-    page = get(LUNCHBOX.format(d=ep["date"]))
-    block = kids_block(page)
+def fetch_episode(show, ep):
+    tr = show.get("transcript") or {}
+    if tr.get("type") != "icrt-lunchbox":
+        return None
+    page = get(show["link"].format(d=ep["date"]))
+    block = lunchbox_block(page, tr["section"])
     if not block:
         return None
     t = parse_transcript(block)
-    # ICRT 自己的音檔（備用來源）
-    m = re.search(r'src="(https://www\.icrt\.com\.tw//?en/ext/rss/LunchBox/\d+NK\.mp3)"', page)
-    return {**ep, **t, "rssTitle": ep["title"], "title": t["title"] or ep["title"],
-            "audioAlt": m.group(1) if m else ""}
+    return {**ep, **t, "show": show["id"], "rssTitle": ep["title"], "title": t["title"] or ep["title"]}
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-new", type=int, default=60, help="這次最多抓幾集新的文字稿")
-    ap.add_argument("--rss-file", help="用本機的 RSS 檔（測試用）")
+    ap.add_argument("--show", help="只處理這個節目（預設全部）")
+    ap.add_argument("--max-new", type=int, default=60, help="每個節目這次最多抓幾集新的文字稿")
+    ap.add_argument("--rss-file", help="用本機的 RSS 檔（測試用，只用在第一個節目）")
     ap.add_argument("--index-only", action="store_true", help="只重寫 index.json")
     args = ap.parse_args()
+    for i, show in enumerate(pick_shows(args.show)):
+        run_show(show, args, args.rss_file if i == 0 else None)
+    write_shows()
 
-    EP_DIR.mkdir(parents=True, exist_ok=True)
-    xml_text = Path(args.rss_file).read_text("utf-8") if args.rss_file else get(RSS)
+
+def write_shows():
+    """網頁用的節目清單：不帶抓資料用的設定。"""
+    pub = []
+    for s in SHOWS:
+        idx = show_dir(s) / "index.json"
+        n = len(json.loads(idx.read_text("utf-8"))["episodes"]) if idx.exists() else 0
+        pub.append({k: s[k] for k in ("id", "name", "by", "tag", "desc", "home", "link", "copyright") if k in s} | {"count": n})
+    SITE_DATA.mkdir(parents=True, exist_ok=True)
+    (SITE_DATA / "shows.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1), "utf-8")
+
+
+def run_show(show, args, rss_file):
+    data = show_dir(show)
+    ep_dir = data / "ep"
+    ep_dir.mkdir(parents=True, exist_ok=True)
+    xml_text = Path(rss_file).read_text("utf-8") if rss_file else get(show["rss"])
     eps = parse_rss(xml_text)
-    print(f"RSS：{len(eps)} 集，最新 {eps[0]['date']} {eps[0]['title']}")
-    if args.index_only:
-        write_index(eps)
+    print(f"[{show['id']}] RSS：{len(eps)} 集，最新 {eps[0]['date']} {eps[0]['title']}")
+    if args.index_only or not show.get("transcript"):
+        write_index(data, eps)
         return
 
-    have = {p.stem for p in EP_DIR.glob("*.json")}
-    miss_file = DATA / "missing.json"
+    have = {p.stem for p in ep_dir.glob("*.json")}
+    miss_file = data / "missing.json"
     missing = json.loads(miss_file.read_text("utf-8")) if miss_file.exists() else {}
     today = datetime.utcnow() + timedelta(hours=8)
     budget = args.max_new
@@ -275,7 +304,7 @@ def main():
             continue
         budget -= 1
         try:
-            full = fetch_episode(ep)
+            full = fetch_episode(show, ep)
         except Exception as e:  # 單集失敗不擋整批
             print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
             continue
@@ -284,13 +313,13 @@ def main():
             print(f"  – {ep['date']} 沒有文字稿")
             continue
         missing.pop(ep["date"], None)
-        (EP_DIR / f"{ep['date']}.json").write_text(
+        (ep_dir / f"{ep['date']}.json").write_text(
             json.dumps(full, ensure_ascii=False, indent=1), "utf-8")
         n = sum(len(p) for c in full["story"] for p in c["paras"])
         print(f"  ✓ {ep['date']} {full['title']}（{n} 句、{len(full['vocab']['items'])} 單字、{len(full['quiz'])} 題）")
         time.sleep(0.6)
     miss_file.write_text(json.dumps(missing, sort_keys=True), "utf-8")
-    write_index(eps)
+    write_index(data, eps)
 
 
 STOP = set("the a an and or but to of in on at for is are was were be been it its this that these those "
@@ -317,10 +346,10 @@ def search_doc(e):
     return "｜".join(z for z in zh if z), " ".join(words)
 
 
-def write_index(eps):
+def write_index(data, eps):
     """首頁和列表用的輕量清單（index.json），和模糊搜尋用的全文（search.json）。"""
     stats, search = {}, {}
-    for f in EP_DIR.glob("*.json"):
+    for f in (data / "ep").glob("*.json"):
         e = json.loads(f.read_text("utf-8"))
         search[f.stem] = search_doc(e)
         stats[f.stem] = (sum(len(p) for c in e["story"] for p in c["paras"]),
@@ -333,12 +362,12 @@ def write_index(eps):
             n, v, q, al, title = stats[e["date"]]
             row.update({"n": n, "v": v, "q": q, "al": al})
         index.append(row)
-    (DATA / "index.json").write_text(json.dumps(
+    (data / "index.json").write_text(json.dumps(
         {"updated": (datetime.utcnow() + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M"),
          "episodes": index}, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    (DATA / "search.json").write_text(json.dumps(
+    (data / "search.json").write_text(json.dumps(
         dict(sorted(search.items(), reverse=True)), ensure_ascii=False, separators=(",", ":")), "utf-8")
-    print(f"index.json：{len(index)} 集，其中 {len(stats)} 集有文字稿、"
+    print(f"  index.json：{len(index)} 集，其中 {len(stats)} 集有文字稿、"
           f"{sum(1 for s in stats.values() if s[3])} 集有時間軸")
 
 

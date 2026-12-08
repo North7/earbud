@@ -10,10 +10,22 @@ from sentence_transformers import SentenceTransformer
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-model = SentenceTransformer("BAAI/bge-m3")
-meta = json.loads((SITE / "data/vec.json").read_text())
-Q = np.frombuffer((SITE / "data/vec.bin").read_bytes(), dtype=np.int8).reshape(-1, meta["dim"]).astype(np.float32)
-Q *= np.array(meta["k"], dtype=np.float32)[:, None]
+model = SentenceTransformer("BAAI/bge-m3", device="cpu")  # MPS 算短句會錯
+VEC = {}
+
+
+def vec(show):
+    if show not in VEC:
+        meta = json.loads((SITE / "data" / show / "vec.json").read_text())
+        Q = np.frombuffer((SITE / "data" / show / "vec.bin").read_bytes(), dtype=np.int8).reshape(-1, meta["dim"]).astype(np.float32)
+        r = np.array(meta.get("r") or [0.0] * len(meta["d"]), dtype=np.float32)
+        VEC[show] = (meta, Q * np.array(meta["k"], dtype=np.float32)[:, None], (r - np.median(r)) * 0.5)
+    return VEC[show]
+
+
+def as_query(q):  # 和 functions/api/search.js 的 asQuery 一樣
+    import re
+    return f"關於{q}的新聞" if re.search(r"[\u3400-\u9fff]", q) else f"news about {q}"
 
 
 class H(SimpleHTTPRequestHandler):
@@ -21,9 +33,11 @@ class H(SimpleHTTPRequestHandler):
         u = urllib.parse.urlparse(self.path)
         if u.path != "/api/search":
             return super().do_GET()
-        q = urllib.parse.parse_qs(u.query).get("q", [""])[0].strip()[:80]
-        v = model.encode([q], normalize_embeddings=True)[0]
-        s = Q @ v
+        qs = urllib.parse.parse_qs(u.query)
+        q = qs.get("q", [""])[0].strip()[:80]
+        meta, Q, hub = vec(qs.get("show", ["nfk"])[0])
+        v = model.encode([as_query(q)], normalize_embeddings=True)[0]
+        s = Q @ v - hub  # 和 functions/api/search.js 一樣扣掉「跟什麼都像」的分數
         idx = np.argsort(-s)[:30]
         body = json.dumps({"q": q, "r": [[meta["d"][i], round(float(s[i]), 4)] for i in idx]}).encode()
         self.send_response(200)

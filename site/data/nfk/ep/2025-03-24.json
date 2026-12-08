@@ -1,0 +1,123 @@
+{
+ "date": "2025-03-24",
+ "title": "Watch Out for Sugary Drinks",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100176462/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-21%2F39cadae5-38bd-3bbe-c3ea-37c9c98d28c1.mp3",
+ "dur": 317,
+ "zh": "你知道裡面有多少糖嗎? 很驚人哦!",
+ "en": "How much sugar is in your drinks? You might be surprised!",
+ "story": [
+  {
+   "paras": [
+    [
+     "How much sugar is in your drinks?",
+     "You might be surprised!"
+    ]
+   ],
+   "zh": "你知道裡面有多少糖嗎? 很驚人哦!"
+  },
+  {
+   "paras": [
+    [
+     "Having too many sugary drinks isn't good for you.",
+     "In Taiwan, it's a top cause"
+    ],
+    [
+     "for kidney problems for young people.",
+     "And more young people are having kidney"
+    ],
+    [
+     "problems than before!"
+    ]
+   ],
+   "zh": "喝太多含糖飲料對身體不好，糖分也是引發台灣年輕人腎臟病的頭號原因，而且越來越多年輕人有這個問題!"
+  },
+  {
+   "paras": [
+    [
+     "Sugary drinks are easy to find in Taiwan.",
+     "Many, many shops sell them.",
+     "Walk a"
+    ],
+    [
+     "few steps down a road.",
+     "You'll see a shop that sells drinks!"
+    ]
+   ],
+   "zh": "這是因為台灣到處都買得到含糖飲料，每走幾步，就會看到一間手搖飲或是茶水店。"
+  },
+  {
+   "paras": [
+    [
+     "It's best to get drinks with no sugar.",
+     "But if you like sugary drinks, doctors"
+    ],
+    [
+     "say the most you should have is three a week."
+    ]
+   ],
+   "zh": "喝飲料時，最好點無糖的，但如果你真的想喝含糖飲料，醫生建議一星期最多喝三次。"
+  },
+  {
+   "paras": [
+    [
+     "Sugary drinks are worse than sugary food.",
+     "Your body breaks down food.",
+     "Sugar"
+    ],
+    [
+     "goes into your blood slowly.",
+     "But your body doesn't need to break down drinks."
+    ],
+    [
+     "So sugar goes into your blood fast!",
+     "That's not good for you!"
+    ]
+   ],
+   "zh": "含糖飲料比甜點更糟糕，因為甜點被消化時，糖分會慢慢地滲透進血液，但飲料不需要被身體分解，所以糖分會快速跑進血液裡，這樣很不健康!"
+  },
+  {
+   "paras": [
+    [
+     "Forget sugary drinks!",
+     "Water is the best drink!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "口渴的時候，喝水最好也最健康。1) sugar 糖。What would you like to drink? Coffee? Tea? 你想喝什麼，咖啡還是茶?I'd like to have coke. 我想喝可樂。Coke has too much sugar.可樂含有太多糖了。2) worse 比較壞的。Maybe a sports drink? 也許喝個運動飲料?Isn't that just as sugary? 那不是跟可樂一樣多糖?No, coke is worse. 不會，可樂更糟糕。3) how much 多少。How much sugar is in coke, do you know? 可樂裡面有多少糖，你知道嗎?I don't. A lot, I think, because it's sweet.不知道，我想有很多，因為它很甜。4) hot 熱的。Are you sure you don't want some nice hot tea? 你確定不想來一點好喝的熱茶?No, thank you. 不了，謝謝。Can I have my coke now? 現在我可以喝可樂了嗎?Oh alright. 好吧。你喜歡哪一種飲料呢?sugar糖 worse比較壞的 how much多少 hot熱的",
+  "items": []
+ },
+ "quiz": [
+  {
+   "q": "What is one of the top causes of kidney problems for Taiwan's young people?",
+   "opts": [
+    "Sugary drinks",
+    "Healthy vegetables",
+    "Fast walking"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What kind of drinks are best to get?",
+   "opts": [
+    "Drinks with sugar",
+    "Drinks with milk",
+    "Drinks with no sugar"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What does our body break down?",
+   "opts": [
+    "Sugary food",
+    "Sugary drinks",
+    "Water"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Watch Out for Sugary Drinks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250321NK.mp3"
+}

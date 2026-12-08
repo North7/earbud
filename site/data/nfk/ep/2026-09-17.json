@@ -1,0 +1,212 @@
+{
+ "date": "2026-09-17",
+ "title": "Taipei Zoo Gets Cute Presents",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125807722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-16%2F5102ef3d-b412-6c7a-08fc-c8ed47f49eca.mp3",
+ "dur": 349,
+ "zh": "臺北市立動物園獲得兩件禮物，是來自上海動物園的小貓熊，樂樂跟甜甜。",
+ "en": "Taipei Zoo got two presents. They are two animals from Shanghai Zoo in China. Can you guess what kind of animals they are? Are they apes? How about lions? No, they are red pandas. Their names are Lele and Tiantian. Lele is a 3-year-old boy. Tiantian is a 2-year-old girl.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Taipei Zoo got two presents.",
+     "They are two animals from Shanghai Zoo in China."
+    ],
+    [
+     "Can you guess what kind of animals they are?",
+     "Are they apes?",
+     "How about lions?"
+    ],
+    [
+     "No, they are red pandas.",
+     "Their names are Lele and Tiantian.",
+     "Lele is a"
+    ],
+    [
+     "3-year-old boy.",
+     "Tiantian is a 2-year-old girl."
+    ]
+   ],
+   "zh": "臺北市立動物園獲得兩件禮物，是來自上海動物園的小貓熊，樂樂跟甜甜。"
+  },
+  {
+   "paras": [
+    [
+     "Red pandas are not like giant pandas.",
+     "Red pandas are MUCH smaller.",
+     "They weigh"
+    ],
+    [
+     "3 to 15 kilograms.",
+     "Giant pandas weigh 100 to 115 kilograms!",
+     "Red pandas are..."
+    ],
+    [
+     "red.",
+     "Giant pandas are black and white.",
+     "Red pandas are not bears.",
+     "Giant pandas"
+    ],
+    [
+     "are bears.",
+     "But both are cute and love to eat bamboo."
+    ]
+   ],
+   "zh": "小貓熊跟大貓熊很不一樣喔。小貓熊小得多，皮毛是紅色，不過牠也愛吃竹子。"
+  },
+  {
+   "paras": [
+    [
+     "Zoos are careful about new animals.",
+     "Maybe they are sick.",
+     "So Lele and Tiantian"
+    ],
+    [
+     "had to wait to meet the other red pandas.",
+     "They waited for one month.",
+     "This"
+    ],
+    [
+     "kept the other red pandas safe.",
+     "Happily, the new red pandas are very healthy."
+    ]
+   ],
+   "zh": "樂樂和甜甜到台北之後，經過一個多月的隔離和適應環境，才加入其他的小貓熊。"
+  },
+  {
+   "paras": [
+    [
+     "Taipei Zoo will also give presents to Shanghai Zoo.",
+     "It will give some small"
+    ],
+    [
+     "apes.",
+     "Why are the zoos doing this?",
+     "Well, both kinds of animals are"
+    ],
+    [
+     "endangered.",
+     "That means there are VERY few.",
+     "Giving red pandas and small apes"
+    ],
+    [
+     "to other zoos helps keep all red pandas and small apes safe and healthy."
+    ]
+   ],
+   "zh": "台北動物園也會送幾隻白手長臂猿到上海，作為回禮。小貓熊跟長臂猿都是瀕危物種，交換可以維持健康的族群數量。"
+  },
+  {
+   "paras": [
+    [
+     "Are you going to Taipei Zoo?",
+     "Look for Lele and Tiantian from Shanghai!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "你現在去台北市立動物園，就可以看到這兩隻小貓熊。",
+  "items": [
+   {
+    "word": "present",
+    "zh": "禮物",
+    "ex": [
+     {
+      "en": "I loved birthdays when I was a kid!",
+      "zh": "我小時候最喜歡過生日!"
+     },
+     {
+      "en": "Because you got presents?",
+      "zh": "因為可以收到禮物?"
+     },
+     {
+      "en": "No. Giving kids gifts wasn't really a thing back then.",
+      "zh": "不，那個時代不流行送禮物給小孩。"
+     }
+    ]
+   },
+   {
+    "word": "animal",
+    "zh": "動物",
+    "ex": [
+     {
+      "en": "I just liked the feeling of getting older.",
+      "zh": "我只是喜歡長大的感覺。When I had children of"
+     },
+     {
+      "en": "my own, though,",
+      "zh": "不過我自己有了小孩之後， I enjoyed buying my daughter stuffed animals."
+     },
+     {
+      "en": "",
+      "zh": "喜歡買玩具動物給女兒。"
+     }
+    ]
+   },
+   {
+    "word": "bear",
+    "zh": "熊",
+    "ex": [
+     {
+      "en": "She really loved her dog, polar bear, and giraffe.",
+      "zh": "她好愛她的狗狗，北極熊跟長頸鹿。"
+     },
+     {
+      "en": "Did she hold them when she slept ?",
+      "zh": "她睡覺時抱著嗎?"
+     },
+     {
+      "en": "She did!",
+      "zh": "有啊!"
+     }
+    ]
+   },
+   {
+    "word": "black",
+    "zh": "黑色，white 白色",
+    "ex": [
+     {
+      "en": "Her favorite was a black-and-white dog.",
+      "zh": "她最喜歡的就是一隻黑白色的狗。"
+     },
+     {
+      "en": "",
+      "zh": "大家都喜歡收到禮物。present禮物 animal動物 bear熊 black黑色 white白色"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the zoo that gave presents to Taipei Zoo?",
+   "opts": [
+    "China",
+    "Taiwan",
+    "Japan"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What presents did Taipei Zoo get?",
+   "opts": [
+    "Small apes",
+    "Giant pandas",
+    "Red pandas"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long did Lele and Tiantian have to wait to meet other animals?",
+   "opts": [
+    "One week",
+    "One month",
+    "One year"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Taipei Zoo Gets Cute Presents",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260916NK.mp3"
+}

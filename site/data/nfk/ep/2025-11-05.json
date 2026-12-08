@@ -1,0 +1,230 @@
+{
+ "date": "2025-11-05",
+ "title": "Saving Eels in England",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110667435/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-4%2Fa74dc4d1-ae9a-d5a5-d8d7-fa97584d2dcf.mp3",
+ "dur": 329,
+ "zh": "鰻魚長得像蛇，動作也像蛇，但牠們其實是水生動物！",
+ "en": "Eels look like snakes. They move like snakes. But they live in water! Eels are very long fish.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Eels look like snakes.",
+     "They move like snakes.",
+     "But they live in water!",
+     "Eels"
+    ],
+    [
+     "are very long fish."
+    ]
+   ],
+   "zh": "鰻魚長得像蛇，動作也像蛇，但牠們其實是水生動物！"
+  },
+  {
+   "paras": [
+    [
+     "Long ago, rivers in one part of England had many eels!",
+     "People could catch two"
+    ],
+    [
+     "hundred eels in one night!",
+     "But now people can catch one in one night.",
+     "Maybe."
+    ]
+   ],
+   "zh": "很久以前，英國有個地方的河流中有很多鰻魚。可是現在鰻魚數量已經大幅減少。"
+  },
+  {
+   "paras": [
+    [
+     "Why?",
+     "Rivers are dirty.",
+     "Eels cannot find food.",
+     "And they cannot go to other"
+    ],
+    [
+     "rivers for food.",
+     "River walls stop them."
+    ],
+    [
+     "Eels need help!",
+     "But not many people know."
+    ]
+   ],
+   "zh": "這是因為河流被汙染後，鰻魚找不到食物吃。他們想去別的河流覓食也會被河堤擋住。鰻魚需要大家的幫忙！"
+  },
+  {
+   "paras": [
+    [
+     "Some people are telling others about eels.",
+     "One teacher gives baby eels to"
+    ],
+    [
+     "many schools.",
+     "The kids give their eels food.",
+     "They clean the eel tanks.",
+     "They"
+    ],
+    [
+     "study all about eels.",
+     "A few weeks later, the kids put their eels in a river."
+    ],
+    [
+     "Now they know eels need help."
+    ]
+   ],
+   "zh": "有一位老師把鰻魚幼苗分發給不同學校。小學生飼養這些鰻魚，給牠們良好的生活環境。幾個星期之後，小學生把鰻魚送到河流中。"
+  },
+  {
+   "paras": [
+    [
+     "Other people are helping eels find food.",
+     "They make big ropes.",
+     "They put them"
+    ],
+    [
+     "on river walls.",
+     "The ropes help eels go over the walls.",
+     "Then they find food in"
+    ],
+    [
+     "other rivers."
+    ]
+   ],
+   "zh": "還有其他人也在想辦法幫助鰻魚覓食。他們在河堤上放繩索，幫助鰻魚跨越河堤，到別的河流吃東西！"
+  },
+  {
+   "paras": [
+    [
+     "Now more people know eels need help.",
+     "And more people are helping.",
+     "Let's hope"
+    ],
+    [
+     "there will be many eels again in England!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "拯救野生鰻魚，有各種不同的方法。",
+  "items": [
+   {
+    "word": "catch",
+    "zh": "捕捉",
+    "ex": [
+     {
+      "en": "Did you have a nice weekend?",
+      "zh": "周末過得好嗎?"
+     },
+     {
+      "en": "Yeah, I just got back from a fishing trip.",
+      "zh": "很好，我才剛剛去釣魚回來。"
+     },
+     {
+      "en": "Interesting! Did you catch anything?",
+      "zh": "真有趣，有抓到什麼嗎?"
+     },
+     {
+      "en": "I did!",
+      "zh": "有!"
+     }
+    ]
+   },
+   {
+    "word": "look like",
+    "zh": "看起來像",
+    "ex": [
+     {
+      "en": "A turtle.",
+      "zh": "一隻烏龜。"
+     },
+     {
+      "en": "A turtle?",
+      "zh": "烏龜?"
+     },
+     {
+      "en": "Hey, it's not your everyday turtle.",
+      "zh": "可不是普通的烏龜。"
+     },
+     {
+      "en": "It looks like a pancake",
+      "zh": "牠看起來像鬆餅。"
+     }
+    ]
+   },
+   {
+    "word": "live",
+    "zh": "居住",
+    "ex": [
+     {
+      "en": "Turtles are not fish, right?",
+      "zh": "烏龜不是魚吧?"
+     },
+     {
+      "en": "Of course not.",
+      "zh": "當然不是。"
+     },
+     {
+      "en": "But they live in water.",
+      "zh": "不過牠們住在水裡。"
+     }
+    ]
+   },
+   {
+    "word": "river",
+    "zh": "河流",
+    "ex": [
+     {
+      "en": "Did you put your turtle back?",
+      "zh": "你有把烏龜放回去嗎?"
+     },
+     {
+      "en": "I sure did! It's a nice river.",
+      "zh": "當然有，那是一條很好的河。"
+     },
+     {
+      "en": "",
+      "zh": "還記得剛剛的單字嗎?"
+     },
+     {
+      "en": "catch",
+      "zh": "捕捉 look like看起來像 live居住 river河流"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What are eels?",
+   "opts": [
+    "Fish",
+    "Snakes",
+    "Birds"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Long ago, how many eels could people catch in one night?",
+   "opts": [
+    "One",
+    "One hundred",
+    "Two hundred"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What are the big ropes for?",
+   "opts": [
+    "Catching eels to eat",
+    "Helping eels go over walls",
+    "Cleaning eel tanks"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Saving Eels in England",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251104NK.mp3"
+}

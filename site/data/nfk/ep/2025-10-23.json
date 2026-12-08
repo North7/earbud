@@ -1,0 +1,220 @@
+{
+ "date": "2025-10-23",
+ "title": "Farmer Says Goodbye to Buffalo, Hello to Machines",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110047972/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-23%2F260975e8-6f31-4ae0-24fe-14cdb8ee1b94.mp3",
+ "dur": 302,
+ "zh": "有一個農夫在台東種植稻米，他種的米叫做「醜美人」。這種米不好看，但很好吃！",
+ "en": "In sunny Taitung, a farmer is working. He loves to work on his farm! The farmer grows rice. It is called \"Ugly Beauty.\" Well, this kind of rice is not pretty! But he likes it a lot. It tastes good!",
+ "story": [
+  {
+   "paras": [
+    [
+     "In sunny Taitung, a farmer is working.",
+     "He loves to work on his farm!"
+    ],
+    [
+     "The farmer grows rice.",
+     "It is called \"Ugly Beauty.\"",
+     "Well, this kind of rice is"
+    ],
+    [
+     "not pretty!",
+     "But he likes it a lot.",
+     "It tastes good!"
+    ]
+   ],
+   "zh": "有一個農夫在台東種植稻米，他種的米叫做「醜美人」。這種米不好看，但很好吃！"
+  },
+  {
+   "paras": [
+    [
+     "For many years, the farmer had water buffalo.",
+     "Water buffalo look like cows."
+    ],
+    [
+     "They are big and strong."
+    ]
+   ],
+   "zh": "這名農夫很多年來都用高大強壯的水牛耕田。"
+  },
+  {
+   "paras": [
+    [
+     "His water buffalo worked on the farm.",
+     "They worked very hard.",
+     "They helped the"
+    ],
+    [
+     "farmer turn the soil.",
+     "This helped the rice grow better!"
+    ]
+   ],
+   "zh": "農夫的水牛辛苦種田、翻土，讓米長得越來越好。"
+  },
+  {
+   "paras": [
+    [
+     "But the farmer was getting older.",
+     "Farming was getting harder and harder for"
+    ],
+    [
+     "him."
+    ],
+    [
+     "Then he was eighty.",
+     "He wanted to keep farming.",
+     "But it was too hard.",
+     "The"
+    ],
+    [
+     "farmer said goodbye to his water buffalo.",
+     "He was sad."
+    ]
+   ],
+   "zh": "但農夫年紀太大了，沒辦法再種田。他難過的跟他的水牛道別。"
+  },
+  {
+   "paras": [
+    [
+     "Then the farmer's children came to help!",
+     "They gave him machines for the farm"
+    ],
+    [
+     "too.",
+     "The machines made farming easier!"
+    ]
+   ],
+   "zh": "農夫的小孩來幫忙，也給老爸爸買來機器，讓種田更輕鬆。"
+  },
+  {
+   "paras": [
+    [
+     "The farmer was happy!",
+     "His children and the machines helped him keep farming!"
+    ]
+   ],
+   "zh": "農夫不再難過。因為有了孩子與機器的幫忙，他就能繼續耕田了！"
+  },
+  {
+   "paras": [
+    [
+     "Now the Ugly Beauty rice farmer is 91 years old.",
+     "He smiles every day.",
+     "He"
+    ],
+    [
+     "loves farming!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "農夫和水牛是好朋友，不過機器漸漸取代了牛的地位。",
+  "items": [
+   {
+    "word": "harder and harder",
+    "zh": "越來越難",
+    "ex": [
+     {
+      "en": "It's getting harder and harder for me to get up early.",
+      "zh": "我越來越沒辦法早起。"
+     }
+    ]
+   },
+   {
+    "word": "easier",
+    "zh": "更容易",
+    "ex": [
+     {
+      "en": "Why?",
+      "zh": "為什麼?"
+     },
+     {
+      "en": "It's easier for me as the sun rises early.",
+      "zh": "我覺得日出提早了，更容易早起。"
+     },
+     {
+      "en": "That's my problem.",
+      "zh": "這正是我的問題。"
+     }
+    ]
+   },
+   {
+    "word": "keep",
+    "zh": "持續",
+    "ex": [
+     {
+      "en": "I just don't like getting up with the sun.",
+      "zh": "我就是不愛跟著太陽起床."
+     },
+     {
+      "en": "And your bed keeps making you stay longer.",
+      "zh": "你的床也一直讓你想多待一會兒。"
+     }
+    ]
+   },
+   {
+    "word": "sad",
+    "zh": "悲傷的",
+    "ex": [
+     {
+      "en": "Exactly!",
+      "zh": "正是那樣!"
+     },
+     {
+      "en": "What should I do?",
+      "zh": "怎麼辦?"
+     },
+     {
+      "en": "Think of something happy when you wake up.",
+      "zh": "醒來時想一些快樂的事。"
+     },
+     {
+      "en": "But my dreams are often sad.",
+      "zh": "但是我都做悲傷的夢。"
+     },
+     {
+      "en": "",
+      "zh": "你今天學到哪些單字?"
+     },
+     {
+      "en": "harder and harder",
+      "zh": "越來越難 easier更容易 keep持續 sad 悲傷的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What kind of rice does the farmer grow?",
+   "opts": [
+    "Beauty Ugly",
+    "Beautiful Ugly",
+    "Ugly Beauty"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the farmer's water buffalo do?",
+   "opts": [
+    "Turn the soil",
+    "Make farming harder",
+    "Say goodbye to him"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How old is the farmer now?",
+   "opts": [
+    "19",
+    "80",
+    "91"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Farmer Says Goodbye to Buffalo, Hello to Machines",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251022NK.mp3"
+}

@@ -1,0 +1,212 @@
+{
+ "date": "2025-04-10",
+ "title": "Toilet Shows Where A King Lived",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101053588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-9%2F7ff26c3f-c2f3-c028-9b71-96b0a65796db.mp3",
+ "dur": 311,
+ "zh": "考古學家做什麼呢? 他們到古老的地方探索，嘗試了解古時候的人如何生活！",
+ "en": "What do archaeologists do? They find out about the lives of people long ago. They go to very old places.",
+ "story": [
+  {
+   "paras": [
+    [
+     "What do archaeologists do?",
+     "They find out about the lives of people long ago."
+    ],
+    [
+     "They go to very old places."
+    ]
+   ],
+   "zh": "考古學家做什麼呢? 他們到古老的地方探索，嘗試了解古時候的人如何生活！"
+  },
+  {
+   "paras": [
+    [
+     "Many old things from these old places are in the ground.",
+     "Archaeologists"
+    ],
+    [
+     "carefully dig in the ground to find them.",
+     "They study the old things they"
+    ],
+    [
+     "find.",
+     "These things show how people lived a long time ago!"
+    ]
+   ],
+   "zh": "許多古老的東西藏在地底，考古學家會小心挖出來研究，了解以前生活的秘密!"
+  },
+  {
+   "paras": [
+    [
+     "Maybe someone finds an old horseshoe.",
+     "It shows someone long ago had a horse."
+    ],
+    [
+     "Maybe the person was a poor farmer.",
+     "Maybe he was a strong soldier.",
+     "Maybe she"
+    ],
+    [
+     "was a rich queen!",
+     "Archaeologists try to find out!"
+    ]
+   ],
+   "zh": "找到馬蹄鐵，就表示有人曾經有一匹馬，是貧窮的農夫、強壯士兵還是有錢的皇后呢?"
+  },
+  {
+   "paras": [
+    [
+     "Some archaeologists were looking for a king's home in England.",
+     "The king lived"
+    ],
+    [
+     "1,000 years ago!",
+     "Now, they think they found it."
+    ]
+   ],
+   "zh": "有一些考古學家想要找一個 1000 年前英格蘭國王的皇宮，現在好像找到了!"
+  },
+  {
+   "paras": [
+    [
+     "Why do they think so?",
+     "They found a toilet in a big home!",
+     "Toilets in homes"
+    ],
+    [
+     "were for rich people then.",
+     "And the king was rich!"
+    ]
+   ],
+   "zh": "因為它們在一個大房子裡發現廁所，而 1000 年前，只有國王這種富翁家裡有廁所。"
+  },
+  {
+   "paras": [
+    [
+     "A 1,000-year-old toilet showed archaeologists about a king.",
+     "One thousand"
+    ],
+    [
+     "years from now, what will show archaeologists about us?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "考古學家研究出土的古物，希望多了解人類的歷史。",
+  "items": [
+   {
+    "word": "dig",
+    "zh": "挖掘",
+    "ex": [
+     {
+      "en": "If you could dig up an ancient person's tomb,",
+      "zh": "如果你能挖出一名古人的墓，who"
+     },
+     {
+      "en": "would you like to find?",
+      "zh": "你會想找到誰?"
+     },
+     {
+      "en": "I'd like to find Cleopatra.",
+      "zh": "我想找克麗奧派區拉。"
+     }
+    ]
+   },
+   {
+    "word": "long ago",
+    "zh": "很久以前",
+    "ex": [
+     {
+      "en": "Cleopatra? Queen of Egypt?",
+      "zh": "那位埃及艷后嗎?"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "沒錯。"
+     },
+     {
+      "en": "She lived very long ago.",
+      "zh": "她活在古早年代。"
+     },
+     {
+      "en": "Over two thousand years ago.",
+      "zh": "超過兩千年前。"
+     }
+    ]
+   },
+   {
+    "word": "rich",
+    "zh": "富有的",
+    "ex": [
+     {
+      "en": "Why her?",
+      "zh": "為什麼想找她呢?"
+     },
+     {
+      "en": "She was a very beautiful and rich woman.",
+      "zh": "她是一位美麗又多金的女士。"
+     },
+     {
+      "en": "And also the ruler of a country.",
+      "zh": "還是國家的統治者。"
+     }
+    ]
+   },
+   {
+    "word": "soldier",
+    "zh": "士兵",
+    "ex": [
+     {
+      "en": "Her tomb would be protected by soldiers.",
+      "zh": "她的墳墓會有士兵保護。"
+     },
+     {
+      "en": "I'm not worried. They died a long time ago.",
+      "zh": "我不擔心。他們很早以前就掛了。"
+     },
+     {
+      "en": "",
+      "zh": "你記住今天的單字了嗎?"
+     },
+     {
+      "en": "dig",
+      "zh": "挖掘 long ago很久以前 rich富有的 soldier士兵"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who finds out about people who lived long ago?",
+   "opts": [
+    "A rich king",
+    "An archaeologist",
+    "A strong soldier"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where are many old things?",
+   "opts": [
+    "In the air",
+    "On the road",
+    "In the ground"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where was the king's home?",
+   "opts": [
+    "Greenland",
+    "England",
+    "Iceland"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Toilet Shows Where A King Lived",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250409NK.mp3"
+}

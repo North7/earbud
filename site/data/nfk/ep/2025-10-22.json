@@ -1,0 +1,220 @@
+{
+ "date": "2025-10-22",
+ "title": "Wild Mushrooms Can Make You Sick",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109994561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-21%2F441b34cf-ded3-a6e8-bf28-3d24a120b587.mp3",
+ "dur": 318,
+ "zh": "台灣氣候潮濕，非常適合野生菇類的生長。這些菇類會長在山上、農場上、也可能從你家後院的泥土中冒出來！",
+ "en": "Mushrooms love rainy and humid weather. Taiwan is often rainy and humid. Wild mushrooms grow everywhere here! You might see them in the mountains, on farms or fields, at school, or in your backyard.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Mushrooms love rainy and humid weather.",
+     "Taiwan is often rainy and humid.",
+     "Wild"
+    ],
+    [
+     "mushrooms grow everywhere here!",
+     "You might see them in the mountains, on farms"
+    ],
+    [
+     "or fields, at school, or in your backyard."
+    ]
+   ],
+   "zh": "台灣氣候潮濕，非常適合野生菇類的生長。這些菇類會長在山上、農場上、也可能從你家後院的泥土中冒出來！"
+  },
+  {
+   "paras": [
+    [
+     "Mmmmm!",
+     "Wild mushrooms look good to eat.",
+     "But some are very bad to eat.",
+     "Which"
+    ],
+    [
+     "are good to eat?",
+     "Which are bad?",
+     "It's hard to know!",
+     "So Taiwan is telling"
+    ],
+    [
+     "everyone not to eat wild mushrooms."
+    ]
+   ],
+   "zh": "有些野菇可以吃，有些不能吃，但他們很難分辨。所以政府提醒大家不要亂吃野菇！"
+  },
+  {
+   "paras": [
+    [
+     "In Kaohsiung, some big wild mushrooms were growing next to a road.",
+     "Some were"
+    ],
+    [
+     "bigger than a hand!",
+     "People stopped their cars to look.",
+     "Maybe some wanted to"
+    ],
+    [
+     "eat these wild mushrooms!"
+    ]
+   ],
+   "zh": "有人在高雄的路邊發現了很大的野菇！也許會有人想吃吃看。"
+  },
+  {
+   "paras": [
+    [
+     "The police came.",
+     "They took the mushrooms away.",
+     "They wanted to keep everyone"
+    ],
+    [
+     "safe!"
+    ]
+   ],
+   "zh": "為了確保大家的安全，警察把那些大雨之後長出來的野菇都清除了。"
+  },
+  {
+   "paras": [
+    [
+     "Wild mushrooms can make you very sick.",
+     "They can make your stomach hurt a lot."
+    ],
+    [
+     "They can make you have diarrhea.",
+     "They can make you throw up."
+    ]
+   ],
+   "zh": "有些野生的蕈菇有毒！亂吃野菇的話可能會肚子痛或是嘔吐！"
+  },
+  {
+   "paras": [
+    [
+     "If you eat wild mushrooms and get sick, don't wait to get better.",
+     "Go to the"
+    ],
+    [
+     "doctor!"
+    ]
+   ],
+   "zh": "如果你吃到野菇之後身體不舒服，就一定要去看醫生！"
+  },
+  {
+   "paras": [
+    [
+     "So remember: don't eat wild mushrooms.",
+     "They look good but they can be very"
+    ],
+    [
+     "bad for you!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "路邊的野菇不能隨便撿起來吃。",
+  "items": [
+   {
+    "word": "grow",
+    "zh": "種植",
+    "ex": [
+     {
+      "en": "I plan to grow some white button mushrooms.",
+      "zh": "我打算種一些蘑菇。"
+     },
+     {
+      "en": "Mushrooms! I love mushrooms stir fried with shrimps.",
+      "zh": "蘑菇! 我愛吃蘑菇炒蝦仁。"
+     },
+     {
+      "en": "2) weather",
+      "zh": "天氣。"
+     },
+     {
+      "en": "Then you must come to my house and eat them.",
+      "zh": "那你一定要來我家來吃。"
+     },
+     {
+      "en": "Yeah, if you succeed.",
+      "zh": "好啊，要是你種成功的話。"
+     },
+     {
+      "en": "Of course I will!",
+      "zh": "我當然會。"
+     },
+     {
+      "en": "It's easy in this humid weather.",
+      "zh": "天氣這麼潮濕，很容易的。"
+     },
+     {
+      "en": "3) wild",
+      "zh": "野生的。"
+     },
+     {
+      "en": "I've seen wild mushrooms in the grass after it rained.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我看過下雨之後草地上就有野菇。"
+     },
+     {
+      "en": "Those may be dangerous.",
+      "zh": "那些可能有危險。"
+     },
+     {
+      "en": "4) sick",
+      "zh": "生病的。"
+     },
+     {
+      "en": "I know. That's why I didn't dare touch them.",
+      "zh": "我知道，這是為什麼我碰都不敢碰。"
+     },
+     {
+      "en": "I don't want to get sick.",
+      "zh": "我可不想生病。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡蘑菇嗎?來一起讀單字。"
+     },
+     {
+      "en": "grow",
+      "zh": "種植 weather天氣 wild野生的 sick生病的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What kind of weather do mushrooms like?",
+   "opts": [
+    "Rainy",
+    "Sunny",
+    "Windy"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is Taiwan telling everyone about wild mushrooms?",
+   "opts": [
+    "Take them home",
+    "Eat them",
+    "Don't eat them"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the police do to some wild mushrooms in Kaohsiung?",
+   "opts": [
+    "Took pictures",
+    "Took them away",
+    "Ate them"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Wild Mushrooms Can Make You Sick",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251021NK.mp3"
+}

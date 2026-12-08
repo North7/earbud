@@ -1,0 +1,216 @@
+{
+ "date": "2026-09-22",
+ "title": "Smart Trees Help Workers",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126068810/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-21%2F6b822206-f032-03aa-c2f0-d14abe8e9adf.mp3",
+ "dur": 339,
+ "zh": "在馬路兩邊的樹木非常重要，不只讓空氣清新、保護行人安全，還能美化市容！",
+ "en": "Many of Taiwan's roads have trees. These roadside trees are important. They make the air cooler and cleaner. They help make the roads quieter. They help keep people on sidewalks safe. And they give us something nice to look at!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Many of Taiwan's roads have trees.",
+     "These roadside trees are important.",
+     "They"
+    ],
+    [
+     "make the air cooler and cleaner.",
+     "They help make the roads quieter.",
+     "They help"
+    ],
+    [
+     "keep people on sidewalks safe.",
+     "And they give us something nice to look at!"
+    ]
+   ],
+   "zh": "在馬路兩邊的樹木非常重要，不只讓空氣清新、保護行人安全，還能美化市容！"
+  },
+  {
+   "paras": [
+    [
+     "Roadside trees need to be strong and healthy.",
+     "Most strong and healthy trees"
+    ],
+    [
+     "stand straight.",
+     "Trees that lean can be dangerous.",
+     "Strong winds and heavy rain"
+    ],
+    [
+     "can make them fall.",
+     "Falling trees can hurt people!"
+    ],
+    [
+     "Workers need to know which trees might fall.",
+     "But there are many, many trees!"
+    ],
+    [
+     "How do workers find trees that are leaning?"
+    ]
+   ],
+   "zh": "有時候風雨太強，行道樹會受到損傷，甚至會倒下，對行人造成危險。但是行道樹那麼多，怎麼看得出來哪些樹會倒呢？"
+  },
+  {
+   "paras": [
+    [
+     "In Kaohsiung, smart trees are helping workers.",
+     "Smart trees are in 380 places"
+    ],
+    [
+     "there.",
+     "These trees have smart sensors.",
+     "Sensors look for changes.",
+     "Smart"
+    ],
+    [
+     "sensors also tell a computer about the changes."
+    ],
+    [
+     "The smart sensors on Kaohsiung's trees work 24 hours a day.",
+     "Each sensor looks"
+    ],
+    [
+     "for changes in the way a tree stands.",
+     "Is it standing straight?",
+     "Or is it"
+    ],
+    [
+     "leaning?",
+     "When a tree leans too much, the sensor tells a computer."
+    ]
+   ],
+   "zh": "在高雄，380處的行道樹裝了智慧感應器，假如那些樹木傾斜了，感應器會隨時上傳到監測系統。"
+  },
+  {
+   "paras": [
+    [
+     "Workers quickly go to the tree.",
+     "They try hard to make the tree stand straight"
+    ],
+    [
+     "again.",
+     "But they cannot help some trees.",
+     "Some trees are too weak.",
+     "Workers cut"
+    ],
+    [
+     "them down."
+    ]
+   ],
+   "zh": "收到通知後，工作人員會趕來把樹扶正，太脆弱的樹就會直接移除。高雄市民也能更加安心！"
+  },
+  {
+   "paras": [
+    [
+     "Smart roadside trees are making Kaohsiung safer!",
+     "Way to go!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "聰明的感應器，可以提前知道樹木會不會倒下傷人。",
+  "items": [
+   {
+    "word": "rain",
+    "zh": "下雨，wind 風",
+    "ex": [
+     {
+      "en": "I'm so tired!",
+      "zh": "我好累。"
+     },
+     {
+      "en": "Didn't sleep well?",
+      "zh": "沒睡好嗎?"
+     },
+     {
+      "en": "No. The heavy rain woke me up in the middle of the night.",
+      "zh": "對啊，大雨半夜三更把我吵醒!"
+     },
+     {
+      "en": "Me too! And that wind was so strong!",
+      "zh": "我也是，風也好強!"
+     }
+    ]
+   },
+   {
+    "word": "cooler",
+    "zh": "比較涼的",
+    "ex": [
+     {
+      "en": "I know! It was like a typhoon!",
+      "zh": "可不是，跟颱風一樣!"
+     },
+     {
+      "en": "Well, at least it's cooler this morning.",
+      "zh": "至少今天早上比較涼快。"
+     }
+    ]
+   },
+   {
+    "word": "too much",
+    "zh": "太多",
+    "ex": [
+     {
+      "en": "I hope the rain stops.",
+      "zh": "我希望雨停下來。"
+     },
+     {
+      "en": "We’ve already had too much rain.",
+      "zh": "我們的雨太多了。"
+     }
+    ]
+   },
+   {
+    "word": "again",
+    "zh": "再一次",
+    "ex": [
+     {
+      "en": "Tell me about it!",
+      "zh": "就是啊! But it gave me an excuse to buy new shoes again."
+     },
+     {
+      "en": "",
+      "zh": "但是也給了我再買新鞋的藉口。"
+     },
+     {
+      "en": "Do you like rain? rain",
+      "zh": "下雨 wind風 cooler比較涼的 too much太多 again再一次"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why are roadside trees important?",
+   "opts": [
+    "They make the air cooler.",
+    "They stand straight.",
+    "They have sensors."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can make trees fall?",
+   "opts": [
+    "People on sidewalks",
+    "A computer",
+    "Heavy rain"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many hours a day do the smart sensors on Kaohsiung's trees work?",
+   "opts": [
+    "4 hours",
+    "20 hours",
+    "24 hours"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Smart Trees Help Workers",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260921NK.mp3"
+}

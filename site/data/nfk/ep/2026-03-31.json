@@ -1,0 +1,217 @@
+{
+ "date": "2026-03-31",
+ "title": "Watch and Do in Miaoli",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117674644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-30%2Ff60cd4c3-c926-26ca-228c-6d659d829697.mp3",
+ "dur": 324,
+ "zh": "你去過苗栗的明德水庫嗎？那裡以後會有很多好玩的新活動喔！",
+ "en": "Have you been to Mingde Reservoir in Miaoli? It has fun things to watch and do.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Have you been to Mingde Reservoir in Miaoli?",
+     "It has fun things to watch and"
+    ],
+    [
+     "do."
+    ]
+   ],
+   "zh": "你去過苗栗的明德水庫嗎？那裡以後會有很多好玩的新活動喔！"
+  },
+  {
+   "paras": [
+    [
+     "You can watch people ziplining high in the air!",
+     "They are eighteen years old"
+    ],
+    [
+     "or older.",
+     "Hey!",
+     "Your mom and dad can do this!"
+    ]
+   ],
+   "zh": "在明德水庫可以看到有人在玩高空滑索，不過要滿十八歲才能玩。也許你的爸媽可以去玩玩看！"
+  },
+  {
+   "paras": [
+    [
+     "Ziplining is fun to watch.",
+     "People start six stories up!",
+     "Don't worry!",
+     "The"
+    ],
+    [
+     "zipline is safe!",
+     "People zip three hundred fifty meters to a small island!"
+    ]
+   ],
+   "zh": "高空滑索看起來超級刺激！但別擔心，這個活動並不危險！玩滑索的人會從六層樓高的地方出發，一路滑到一座小島上。"
+  },
+  {
+   "paras": [
+    [
+     "The view from the zipline is beautiful.",
+     "People can see the reservoir below."
+    ],
+    [
+     "Lots of trees are around it.",
+     "Maybe people can see birds flying near them!"
+    ]
+   ],
+   "zh": "沿途可以看到非常美麗的景色，包括下面的水庫和四周茂密的森林，說不定還能看到鳥在旁邊飛翔。"
+  },
+  {
+   "paras": [
+    [
+     "You can also watch people riding a bike… in the air!",
+     "They are also eighteen"
+    ],
+    [
+     "years old or older.",
+     "Your mom and dad can do this too!",
+     "Don't worry!",
+     "The bike"
+    ],
+    [
+     "is safe.",
+     "Lines at the top and bottom hold it."
+    ]
+   ],
+   "zh": "你也可以看到有人在空中騎腳踏車！這也要滿十八歲才能玩，你的爸爸媽媽可以參加。別怕，空中腳踏車有繩子固定著，所以很安全。"
+  },
+  {
+   "paras": [
+    [
+     "There are things you can do.",
+     "You can ride a boat across the reservoir.",
+     "And"
+    ],
+    [
+     "soon, you can ride a bike on a bike path.",
+     "It goes around the reservoir!"
+    ]
+   ],
+   "zh": "當然，也有你可以玩的活動，像是坐船遊湖！之後，水庫周圍還會有腳踏車道，可以騎腳踏車繞一整圈。"
+  },
+  {
+   "paras": [
+    [
+     "Miaoli's Mingde Reservoir has fun things to watch and do!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "明德水庫會有很酷的遊樂設施，歡迎遊客以後去玩。",
+  "items": [
+   {
+    "word": "meter",
+    "zh": "公尺",
+    "ex": [
+     {
+      "en": "Wow, we're already a hundred meters up!",
+      "zh": "哇，我們已經爬升了一百公尺!"
+     },
+     {
+      "en": "It feels like we're flying.",
+      "zh": "我感覺像在飛。"
+     },
+     {
+      "en": "Uh…I just feel dizzy!",
+      "zh": "我只覺得頭暈。"
+     }
+    ]
+   },
+   {
+    "word": "in the air",
+    "zh": "在空中",
+    "ex": [
+     {
+      "en": "Don't you find it exciting?",
+      "zh": "你不覺得很刺激嗎?"
+     },
+     {
+      "en": "We're hanging in the air!",
+      "zh": "我們懸在半空中。"
+     },
+     {
+      "en": "Don't remind me, please.",
+      "zh": "拜託不要提醒我。"
+     }
+    ]
+   },
+   {
+    "word": "tree",
+    "zh": "樹",
+    "ex": [
+     {
+      "en": "You probably shouldn't look below,",
+      "zh": "你也許不該往下看，"
+     },
+     {
+      "en": "but there are so many trees!",
+      "zh": "不過有好多樹喔!"
+     },
+     {
+      "en": "I just want both feet on the ground.",
+      "zh": "我只想要兩隻腳踩在地上。"
+     }
+    ]
+   },
+   {
+    "word": "ride",
+    "zh": "搭乘",
+    "ex": [
+     {
+      "en": "Relax, we'll be down soon.",
+      "zh": "放輕鬆，我們馬上就要下去了。"
+     },
+     {
+      "en": "Next time let's ride the bus.",
+      "zh": "下次我們搭公車吧。"
+     },
+     {
+      "en": "",
+      "zh": "來跟我一起讀今天的單字。"
+     },
+     {
+      "en": "meter",
+      "zh": "公尺 in the air在空中 tree樹 ride搭乘"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where can people go high in the air?",
+   "opts": [
+    "Liyutan Reservoir",
+    "Mingde Reservoir",
+    "Yongheshan Reservoir"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where does the zipline go?",
+   "opts": [
+    "To an island",
+    "To a boat",
+    "To a bike path"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can people see below the zipline?",
+   "opts": [
+    "A big school",
+    "Many clouds",
+    "The reservoir"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Watch and Do in Miaoli",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260330NK.mp3"
+}

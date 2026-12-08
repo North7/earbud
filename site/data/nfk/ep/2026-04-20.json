@@ -1,0 +1,217 @@
+{
+ "date": "2026-04-20",
+ "title": "Old Vehicle Carries New Rocket",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118600643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-17%2F005aa53c-280c-6b7b-31ee-becc00a9c552.mp3",
+ "dur": 323,
+ "zh": "火箭矗立在發射台上，準備發射升空。這枚火箭高達100公尺，是美國太空總署製造的。",
+ "en": "A rocket stands on a launch pad. That is where rockets take off. The rocket is 100 meters tall. NASA made it. NASA is the U.S. space agency.",
+ "story": [
+  {
+   "paras": [
+    [
+     "A rocket stands on a launch pad.",
+     "That is where rockets take off.",
+     "The rocket"
+    ],
+    [
+     "is 100 meters tall.",
+     "NASA made it.",
+     "NASA is the U.S. space agency."
+    ]
+   ],
+   "zh": "火箭矗立在發射台上，準備發射升空。這枚火箭高達100公尺，是美國太空總署製造的。"
+  },
+  {
+   "paras": [
+    [
+     "NASA made the rocket 7 kilometers from the launch pad.",
+     "So how did it get"
+    ],
+    [
+     "there?"
+    ]
+   ],
+   "zh": "太空總署組裝火箭的地方，距離發射台有七公里，但它是怎麼運去發射台的呢？"
+  },
+  {
+   "paras": [
+    [
+     "A vehicle carried it.",
+     "Vehicles carry people and things.",
+     "Cars, trucks and"
+    ],
+    [
+     "rockets are vehicles.",
+     "The vehicle for the rocket is big.",
+     "It is bigger than a"
+    ],
+    [
+     "baseball infield!",
+     "It weighs 3 million kilograms!",
+     "No other vehicle can carry"
+    ],
+    [
+     "the rocket.",
+     "And, it is 63 years old!"
+    ]
+   ],
+   "zh": "火箭是用一台大型運輸車載過去的。這台運輸車非常大，比棒球場的內野還大，重達三百萬公斤！這台車已經有63年的歷史了，除了它以外沒有其他車能載得了火箭。"
+  },
+  {
+   "paras": [
+    [
+     "The new rocket stood on this old vehicle.",
+     "The vehicle moved slowly.",
+     "Many"
+    ],
+    [
+     "people came to watch.",
+     "They took pictures."
+    ]
+   ],
+   "zh": "全新的火箭就放在這台老車上，慢慢往前移動。很多人來觀看並且拍照記錄這一刻。"
+  },
+  {
+   "paras": [
+    [
+     "The vehicle took 12 hours to go to the launch pad!",
+     "But it carried the rocket"
+    ],
+    [
+     "safely there.",
+     "And, on April 1st, the rocket took off to go around the moon!"
+    ]
+   ],
+   "zh": "走了整整12個小時，火箭終於安全地送到發射台！在今年4月1號，火箭成功升空，飛向月球！"
+  },
+  {
+   "paras": [
+    [
+     "Many people helped make the rocket.",
+     "Many people helped it take off.",
+     "But the"
+    ],
+    [
+     "old vehicle was a big help too!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這枚火箭在繞月球飛行一圈之後，已經回到了地球。",
+  "items": [
+   {
+    "word": "take off",
+    "zh": "起飛",
+    "ex": [
+     {
+      "en": "Come quickly!",
+      "zh": "快來!"
+     },
+     {
+      "en": "The rocket is about to take off!",
+      "zh": "火箭要起飛了!"
+     },
+     {
+      "en": "Wait! I want to take pictures!",
+      "zh": "等一下，我要照相!"
+     }
+    ]
+   },
+   {
+    "word": "moon",
+    "zh": "月球",
+    "ex": [
+     {
+      "en": "Wow, that's amazing!",
+      "zh": "哇，真精采!"
+     },
+     {
+      "en": "Yeah, it's going to the moon.",
+      "zh": "它要去月球。"
+     },
+     {
+      "en": "Will it land on the moon?",
+      "zh": "會不會降落在月球上?"
+     },
+     {
+      "en": "Nope.",
+      "zh": "不會。"
+     }
+    ]
+   },
+   {
+    "word": "launch",
+    "zh": "發射",
+    "ex": [
+     {
+      "en": "Then why did NASA launch it?",
+      "zh": "那太空總署為什麼要發射那枚火箭?"
+     },
+     {
+      "en": "To study the moon up close!",
+      "zh": "好近距離研究月亮啊!"
+     }
+    ]
+   },
+   {
+    "word": "carry",
+    "zh": "搭載",
+    "ex": [
+     {
+      "en": "Imagine that.",
+      "zh": "想想看。Just sitting there while a spaceship carries you into"
+     },
+     {
+      "en": "space.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "就坐在那兒，讓太空船載著你進入太空。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你是不是都記住了?"
+     },
+     {
+      "en": "take off",
+      "zh": "起飛 moon月球 launch發射 carry搭載"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What space agency made the rocket?",
+   "opts": [
+    "TASA",
+    "KASA",
+    "NASA"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do vehicles do?",
+   "opts": [
+    "Carry people and things",
+    "Take pictures",
+    "Play baseball"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How long did it take to go to the launch pad?",
+   "opts": [
+    "7 hours",
+    "12 hours",
+    "63 hours"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Old Vehicle Carries New Rocket",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260417NK.mp3"
+}

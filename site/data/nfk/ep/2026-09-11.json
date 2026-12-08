@@ -1,0 +1,211 @@
+{
+ "date": "2026-09-11",
+ "title": "Solar Eclipses Can Burn Your Eyes",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125516111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-10%2F493a9d2f-c1f3-d563-3a05-c825473373ca.mp3",
+ "dur": 330,
+ "zh": "",
+ "en": "The sun is very big and very bright. We cannot look at it. Looking at it is bad for our eyes. The moon is small and bright. The sun makes it bright to us! We see the sun and the moon take turns in the sky almost every day.",
+ "story": [
+  {
+   "paras": [
+    [
+     "The sun is very big and very bright.",
+     "We cannot look at it.",
+     "Looking at it is"
+    ],
+    [
+     "bad for our eyes.",
+     "The moon is small and bright.",
+     "The sun makes it bright to"
+    ],
+    [
+     "us!"
+    ],
+    [
+     "We see the sun and the moon take turns in the sky almost every day.",
+     "The sun"
+    ],
+    [
+     "goes down.",
+     "The moon comes up.",
+     "The sun comes up.",
+     "The moon goes down.",
+     "Nothing"
+    ],
+    [
+     "is between the sun and the earth.",
+     "Nothing is between the moon and the earth."
+    ],
+    [
+     "But sometimes the moon comes up.",
+     "And the sun is not down!",
+     "And sometimes the"
+    ],
+    [
+     "moon goes between the sun and the earth!",
+     "The moon looks black then.",
+     "The sun"
+    ],
+    [
+     "does not make the moon bright to us.",
+     "The moon covers some - or all - of the"
+    ],
+    [
+     "sun from us!",
+     "This is a solar eclipse.",
+     "\"Solar\" means the eclipse is about the"
+    ],
+    [
+     "sun."
+    ],
+    [
+     "Last month, there was a solar eclipse.",
+     "For people in some parts of the world,"
+    ],
+    [
+     "the moon covered all of the sun.",
+     "For people in some other parts of the world,"
+    ],
+    [
+     "it covered part of the sun.",
+     "For people in most of the world, the moon did not"
+    ],
+    [
+     "cover the sun at all.",
+     "So we did not see the eclipse in Taiwan."
+    ],
+    [
+     "The eclipse was about two minutes long.",
+     "That is short!",
+     "But the people looking"
+    ],
+    [
+     "at it needed to be careful.",
+     "The sun is covered, but there is some sunlight."
+    ],
+    [
+     "We cannot look at it!",
+     "It can burn our eyes!We need to wear solar eclipse"
+    ],
+    [
+     "glasses.",
+     "They keep our eyes safe."
+    ],
+    [
+     "Solar eclipses are very cool.",
+     "Maybe next time, Taiwan can see the eclipse."
+    ],
+    [
+     "But remember that you cannot look at it.",
+     "Stay safe!",
+     "Wear eclipse glasses!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "日蝕難得一見，它是因為月球轉到地球和太陽的中間，擋住了太陽。",
+  "items": [
+   {
+    "word": "not at all",
+    "zh": "完全不",
+    "ex": [
+     {
+      "en": "Looks like it's going to rain...",
+      "zh": "看起來要下雨了。You can't see the sun at all."
+     },
+     {
+      "en": "",
+      "zh": "完全看不到太陽。"
+     },
+     {
+      "en": "Oh, no! I was planning to watch the moon tonight.",
+      "zh": "糟了，我本來計畫今晚要賞月。"
+     }
+    ]
+   },
+   {
+    "word": "moon",
+    "zh": "月球",
+    "ex": [
+     {
+      "en": "What’s so special about it?",
+      "zh": "有什麼特別的嗎?"
+     },
+     {
+      "en": "It’s a blue moon! The second full moon in a month.",
+      "zh": "它是藍月，一個月裡面的第二次滿月。"
+     }
+    ]
+   },
+   {
+    "word": "look at",
+    "zh": "注意看",
+    "ex": [
+     {
+      "en": "So if I look at it carefully, it'll be blue?",
+      "zh": "所以我注意看的話會看出它是藍色?"
+     },
+     {
+      "en": "Of course not!",
+      "zh": "當然不是! Blue moon is just the name. 那只是個名稱。But I’d like to see"
+     },
+     {
+      "en": "it.",
+      "zh": "但是我想看看。"
+     }
+    ]
+   },
+   {
+    "word": "bright",
+    "zh": "光亮的",
+    "ex": [
+     {
+      "en": "To wish for good luck?",
+      "zh": "想祈求好運? Not really. I just enjoy the bright moonlight."
+     },
+     {
+      "en": "",
+      "zh": "也不是，我只是喜歡明亮的月光。"
+     },
+     {
+      "en": "",
+      "zh": "來讀今天的單字。not at all完全不 moon月球 look at注意看 bright光亮的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What covers the sun during a solar eclipse?",
+   "opts": [
+    "A cloud",
+    "Nothing",
+    "The moon"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long was the solar eclipse?",
+   "opts": [
+    "Two minutes",
+    "Two hours",
+    "Two days"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do you need to wear to look at solar eclipses?",
+   "opts": [
+    "Eclipse gloves",
+    "Eclipse glasses",
+    "An eclipse hat"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Solar Eclipses Can Burn Your Eyes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260910NK.mp3"
+}

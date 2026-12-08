@@ -1,0 +1,227 @@
+{
+ "date": "2026-04-03",
+ "title": "Man Wants Big Home for Birds",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117848737/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-2%2F615a0a4f-ddf5-fb62-7fc2-d33054d565f9.mp3",
+ "dur": 328,
+ "zh": "在肯亞，有個小男孩住在湖邊，這個湖在大公園裡。",
+ "en": "In Kenya, a boy lived near a lake in a big park. Many birds lived there too.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In Kenya, a boy lived near a lake in a big park.",
+     "Many birds lived there too."
+    ]
+   ],
+   "zh": "在肯亞，有個小男孩住在湖邊，這個湖在大公園裡。"
+  },
+  {
+   "paras": [
+    [
+     "The boy liked watching the birds.",
+     "Sometimes a bird was hurt, sick, or hungry."
+    ],
+    [
+     "He tried to help them."
+    ]
+   ],
+   "zh": "湖邊有很多鳥，小男孩喜歡看這些鳥。當發現受傷、生病、或是肚子餓的鳥，他總是想辦法幫忙。"
+  },
+  {
+   "paras": [
+    [
+     "The boy grew up.",
+     "He went to live in Nairobi.",
+     "Nairobi is a loud, busy city."
+    ],
+    [
+     "Cars drive fast.",
+     "Buildings have many windows.",
+     "And power lines are everywhere."
+    ]
+   ],
+   "zh": "小男孩長大後，搬去了奈洛比。奈洛比是個吵雜忙碌的城市，路上的車子開得很快，建築物有很多窗戶，並且到處都是電線。"
+  },
+  {
+   "paras": [
+    [
+     "The young man often saw hurt birds.",
+     "They hit windows.",
+     "They hit power lines."
+    ],
+    [
+     "But no one helped them."
+    ]
+   ],
+   "zh": "這名男子常常看到受傷的鳥。有的鳥會撞到窗戶或是電線，可是都沒有人伸出援手。"
+  },
+  {
+   "paras": [
+    [
+     "So the man helps birds again.",
+     "He feeds them.",
+     "He cares for them.",
+     "But his home"
+    ],
+    [
+     "is very small.",
+     "He cannot keep the birds until they get better."
+    ]
+   ],
+   "zh": "於是他又開始幫助這些鳥，照顧牠們，還餵牠們吃東西。不過他的家很小，沒辦法讓鳥住到完全康復。"
+  },
+  {
+   "paras": [
+    [
+     "The man often walks with a bird on his head or shoulders.",
+     "People call him the"
+    ],
+    [
+     "Nairobi Birdman."
+    ]
+   ],
+   "zh": "這名男子走在路上時，頭頂或肩膀上往往停著一隻鳥，所以大家都叫他「奈洛比鳥人」。"
+  },
+  {
+   "paras": [
+    [
+     "The man wants to take care of more birds.",
+     "He wants to have a big home for"
+    ],
+    [
+     "them.",
+     "It will be a safe place for them to get better."
+    ]
+   ],
+   "zh": "這名男子希望照顧更多小鳥，也希望有比較大的家，可以讓鳥安全地休息、慢慢好起來！"
+  },
+  {
+   "paras": [
+    [
+     "With some help, maybe the Nairobi Birdman can have a big home for birds.",
+     "Then"
+    ],
+    [
+     "this young man can help more birds!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "喜歡鳥類的小男孩，長大之後仍然努力幫助他的鳥朋友。",
+  "items": [
+   {
+    "word": "watch",
+    "zh": "注意看",
+    "ex": [
+     {
+      "en": "I can't go shopping this weekend.",
+      "zh": "我這周末不能去逛街。"
+     },
+     {
+      "en": "I'm going birdwatching.",
+      "zh": "我要去賞鳥。"
+     },
+     {
+      "en": "Where are you going?",
+      "zh": "去哪裡?"
+     },
+     {
+      "en": "The Botanical Garden.",
+      "zh": "植物園。"
+     }
+    ]
+   },
+   {
+    "word": "city",
+    "zh": "城市",
+    "ex": [
+     {
+      "en": "In Taipei city?",
+      "zh": "在台北市嗎?"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "對。"
+     },
+     {
+      "en": "Birds stay there even with so many people?!",
+      "zh": "人那麼多，鳥兒還待在那裏?"
+     },
+     {
+      "en": "They love it! There's a pond and many trees.",
+      "zh": "牠們很喜歡呢!"
+     },
+     {
+      "en": "",
+      "zh": "那裏有池塘，有好多樹。"
+     }
+    ]
+   },
+   {
+    "word": "place",
+    "zh": "地方",
+    "ex": [
+     {
+      "en": "It's a perfect place for birds.",
+      "zh": "對鳥來說很完美。"
+     }
+    ]
+   },
+   {
+    "word": "feed",
+    "zh": "餵食",
+    "ex": [
+     {
+      "en": "Do you feed them?",
+      "zh": "你會餵牠們嗎?"
+     },
+     {
+      "en": "Nope. They're better at finding food than I am.",
+      "zh": "不，牠們找食物可比我行。"
+     },
+     {
+      "en": "Have you ever gone birdwatching?",
+      "zh": ""
+     },
+     {
+      "en": "watch",
+      "zh": "注意看 city城市 place地方 feed餵食"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where did the boy live?",
+   "opts": [
+    "Near a lake",
+    "In the city",
+    "In Nairobi"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How do birds get hurt in the city?",
+   "opts": [
+    "They fall from trees.",
+    "They hit power lines.",
+    "They eat too much."
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do people call the man?",
+   "opts": [
+    "The Kenyan Birdboy",
+    "The Nairobi Citybird",
+    "The Nairobi Birdman"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Man Wants Big Home for Birds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260402NK.mp3"
+}

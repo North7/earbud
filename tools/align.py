@@ -5,16 +5,17 @@
 （difflib），每一句取第一個對上的字當開始時間。中文旁白辨識不出來沒關係，
 它只會落在英文句子之間的空檔。
 
-寫回 site/data/ep/*.json：
+寫回 site/data/<節目>/ep/*.json：
   story 每句 → chunks[i].t = [[開始秒, ...每段每句], ...]（和 paras 同形）
   vocab.items[i].t、quiz[i].t、quizT（測驗段開始）、answersT
-用法：python3 tools/align.py [--model small.en] [--force] [日期 ...]
+用法：python3 tools/align.py [--show nfk] [--limit 15] [--model small.en] [--force] [日期 ...]
 """
 import argparse, difflib, json, re, sys, tempfile, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EP_DIR = ROOT / "site" / "data" / "ep"
+SITE_DATA = ROOT / "site" / "data"
+SHOWS = json.loads((ROOT / "tools" / "shows.json").read_text("utf-8"))
 CACHE = Path(tempfile.gettempdir()) / "kidsnews-audio"
 NUM = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five",
        "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"}
@@ -30,9 +31,9 @@ def norm_words(text):
     return out
 
 
-def download(url, date):
+def download(url, key):
     CACHE.mkdir(exist_ok=True)
-    p = CACHE / f"{date}.mp3"
+    p = CACHE / f"{key}.mp3"
     if not p.exists() or p.stat().st_size < 10000:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=120) as r:
@@ -132,12 +133,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="small.en")
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--limit", type=int, default=0, help="這次最多對幾集（0＝不限）")
+    ap.add_argument("--limit", type=int, default=0, help="這次最多對幾集（0＝不限，所有節目合計）")
+    ap.add_argument("--show", help="只處理這個節目（預設全部）")
     ap.add_argument("dates", nargs="*")
     args = ap.parse_args()
     from faster_whisper import WhisperModel
     model = WhisperModel(args.model, device="cpu", compute_type="int8")
-    files = sorted(EP_DIR.glob("*.json"), reverse=True)
+    files = []
+    for sh in SHOWS:
+        if not args.show or sh["id"] == args.show:
+            files += (SITE_DATA / sh["id"] / "ep").glob("*.json")
+    # 所有節目一起從新到舊：每天新的那幾集一定先做
+    files = sorted(files, key=lambda f: f.stem, reverse=True)
     if args.dates:
         files = [f for f in files if f.stem in args.dates]
     done = 0
@@ -149,7 +156,7 @@ def main():
             break
         done += 1
         try:
-            path = download(ep["audio"], ep["date"])
+            path = download(ep["audio"], f"{f.parent.parent.name}-{ep['date']}")
             words = transcribe(model, path)
             m = align(ep, words)
         except Exception as e:
@@ -157,7 +164,7 @@ def main():
             continue
         f.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
         flag = "" if m > 0.6 else "  ⚠ 對上的字偏少"
-        print(f"  ✓ {ep['date']} 對上 {m:.0%} 的字（音檔 {len(words)} 字）{flag}", flush=True)
+        print(f"  ✓ {f.parent.parent.name} {ep['date']} 對上 {m:.0%} 的字（音檔 {len(words)} 字）{flag}", flush=True)
 
 
 if __name__ == "__main__":

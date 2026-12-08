@@ -1,0 +1,200 @@
+{
+ "date": "2026-10-07",
+ "title": "This Temple in Taiwan Rains Money",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126930306/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F86bb11ec-c8b6-71d7-0315-5ae5055b7036.mp3",
+ "dur": 337,
+ "zh": "除了下雪和下雨，還能下什麼呢？在雲林古坑鄉的一間宮廟，會下鈔票雨！",
+ "en": "What can fall on you like rain and snow? At a temple in Gukeng in Yunlin, money can!",
+ "story": [
+  {
+   "paras": [
+    [
+     "What can fall on you like rain and snow?",
+     "At a temple in Gukeng in Yunlin, money can!"
+    ]
+   ],
+   "zh": "除了下雪和下雨，還能下什麼呢？在雲林古坑鄉的一間宮廟，會下鈔票雨！"
+  },
+  {
+   "paras": [
+    [
+     "This temple makes money fall on people once a year.",
+     "During Ghost Month, bags of red paper money are taken up to the roof.",
+     "What money is red in Taiwan?",
+     "Yes, the $100 bill is!"
+    ]
+   ],
+   "zh": "每年農曆七月，這座宮廟的工作人員都會從屋頂撒下紅色的百元鈔票。"
+  },
+  {
+   "paras": [
+    [
+     "This year, the temple had $80,000 to throw.",
+     "Wow!",
+     "How many $100 bills is that?",
+     "Yes, that is 800 bills!"
+    ]
+   ],
+   "zh": "今年，他們準備了八萬元的百元鈔票，總共800張鈔票！"
+  },
+  {
+   "paras": [
+    [
+     "The people up on the roof opened the bags.",
+     "The people below were ready to catch some bills!",
+     "Many held their hands high.",
+     "Some stayed close to the ground.",
+     "Maybe some bills would fall there!"
+    ]
+   ],
+   "zh": "人們在宮廟屋簷下，雙手高舉或者蹲下來等著，期待鈔票落到面前。"
+  },
+  {
+   "paras": [
+    [
+     "The people on the roof threw the 800 bills!",
+     "It rained money!",
+     "The people below jumped and yelled.",
+     "They were excited!",
+     "They tried their best to catch the bills.",
+     "Some got $1,000 or more!",
+     "Then in one minute, all the money was gone!"
+    ]
+   ],
+   "zh": "鈔票雨開始了! 大家又叫又跳，興奮地開搶！不到一分鐘所有的錢都搶光了。"
+  },
+  {
+   "paras": [
+    [
+     "Why does the temple throw money?",
+     "A woman from Vietnam started this temple.",
+     "Temples in Vietnam have thrown money for hundreds of years.",
+     "It is a way to share good luck!"
+    ]
+   ],
+   "zh": "一位越南女性來台灣之後建了這座宮廟，而撒鈔票是越南傳統習俗。幾百年來，當地宮廟都會這麼做來分享福氣。"
+  },
+  {
+   "paras": [
+    [
+     "More people from Vietnam are living in Taiwan.",
+     "Something that has been done in Vietnam for a long time is now done in Taiwan too.",
+     "That is great!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這座宮廟撒錢的習俗，是希望帶給大家好運。",
+  "items": [
+   {
+    "word": "excited",
+    "zh": "興奮的",
+    "ex": [
+     {
+      "en": "Hey, your favorite K-pop group is coming!",
+      "zh": "你最喜歡的韓團要來!"
+     },
+     {
+      "en": "When?",
+      "zh": "什麼時候?"
+     },
+     {
+      "en": "In March next year.",
+      "zh": "明年三月。"
+     },
+     {
+      "en": "I’m so excited!!!",
+      "zh": "我太興奮了!"
+     }
+    ]
+   },
+   {
+    "word": "jump",
+    "zh": "跳",
+    "ex": [
+     {
+      "en": "Will you stop jumping around?",
+      "zh": "你不要跳來跳去行不行?"
+     },
+     {
+      "en": "Yeah, I should find out how to get the tickets.",
+      "zh": "對，我應該來看看怎麼買票。"
+     }
+    ]
+   },
+   {
+    "word": "gone",
+    "zh": "走了，或是沒有了",
+    "ex": [
+     {
+      "en": "I bet the tickets will be gone in seconds!",
+      "zh": "我敢打賭那些票一定秒殺!"
+     },
+     {
+      "en": "Then I have to be quick!",
+      "zh": "那我一定要動作快!"
+     }
+    ]
+   },
+   {
+    "word": "How many",
+    "zh": "有多少",
+    "ex": [
+     {
+      "en": "How many computers and cellphones do you have?",
+      "zh": "你有幾台電腦跟手機?"
+     },
+     {
+      "en": "Five altogether!",
+      "zh": "一共五個!"
+     },
+     {
+      "en": "Great!",
+      "zh": "好極了!"
+     },
+     {
+      "en": "",
+      "zh": "你記住了今天的單字嗎?"
+     },
+     {
+      "en": "excited",
+      "zh": "興奮的    jump跳    gone走了，或是沒有了    how many有多少"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "When does it rain money at this temple?",
+   "opts": [
+    "Lunar New Year",
+    "Ghost Month",
+    "Mid-Autumn Festival"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How many $100 bills did the temple throw this year?",
+   "opts": [
+    "80 bills",
+    "800 bills",
+    "8,000 bills"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where have temples thrown money for hundreds of years?",
+   "opts": [
+    "Taiwan",
+    "Vietnam",
+    "South Korea"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "This Temple in Taiwan Rains Money",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261006NK.mp3"
+}

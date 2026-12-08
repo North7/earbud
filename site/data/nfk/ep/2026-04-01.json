@@ -1,0 +1,212 @@
+{
+ "date": "2026-04-01",
+ "title": "Small Crabs Do a Big Cleanup",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117729203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-31%2F4ce771b5-8d17-1133-61c4-8763b2741ed1.mp3",
+ "dur": 336,
+ "zh": "紅樹林生長在陸地與海的交界處，那裡都是泥巴地。",
+ "en": "Mangrove forests grow where the land and the sea meet. They are muddy! In Colombia, the mud in a mangrove forest is dirty. It has many very small pieces of plastic in it.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Mangrove forests grow where the land and the sea meet.",
+     "They are muddy!"
+    ]
+   ],
+   "zh": "紅樹林生長在陸地與海的交界處，那裡都是泥巴地。"
+  },
+  {
+   "paras": [
+    [
+     "In Colombia, the mud in a mangrove forest is dirty.",
+     "It has many very small"
+    ],
+    [
+     "pieces of plastic in it.",
+     "But, fiddler crabs are very busy there!"
+    ]
+   ],
+   "zh": "在哥倫比亞的一片紅樹林裡面，地上的泥巴藏了很多小塑膠碎片跟忙個不停的招潮蟹。"
+  },
+  {
+   "paras": [
+    [
+     "Maybe you have seen fiddler crabs in Taiwan.",
+     "They are about three to five"
+    ],
+    [
+     "centimeters wide.",
+     "Male crabs have one big claw and one small claw.",
+     "Female"
+    ],
+    [
+     "crabs have two small claws.",
+     "They live in mud.",
+     "Every day, they eat mud."
+    ]
+   ],
+   "zh": "你也許在台灣也見過招潮蟹！牠們只有大約三到五公分寬。公的招潮蟹有一隻大螯跟一隻小螯，母蟹則有兩隻小螯。招潮蟹躲在泥巴裡，每天都吃泥巴裡的微小生物。"
+  },
+  {
+   "paras": [
+    [
+     "Scientists studied some fiddler crabs in Colombia.",
+     "When these crabs eat mud,"
+    ],
+    [
+     "they eat plastic too.",
+     "This cleans the mud.",
+     "There is more plastic in the crabs"
+    ],
+    [
+     "than in the mud!"
+    ]
+   ],
+   "zh": "科學家研究這些哥倫比亞的招潮蟹，發現牠們在吃泥巴的時候也會把塑膠一起吃進去，讓泥巴變乾淨了。"
+  },
+  {
+   "paras": [
+    [
+     "The crabs' stomach breaks plastic into smaller pieces.",
+     "It does this in a few"
+    ],
+    [
+     "days.",
+     "It does this faster than sunlight!",
+     "It does this faster than ocean waves"
+    ],
+    [
+     "too!",
+     "But too much plastic is bad for the crabs."
+    ]
+   ],
+   "zh": "招潮蟹的胃可以把塑膠分解成更小的碎片，而且速度比用陽光或海浪分解快很多。不過，吃太多塑膠對螃蟹還是不好！"
+  },
+  {
+   "paras": [
+    [
+     "These small crabs are helping us.",
+     "But they need our help too.",
+     "Please recycle"
+    ],
+    [
+     "plastic.",
+     "If you cannot, then throw it away in the right place!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家發現招潮蟹有清潔環境的功能，並且效率高。",
+  "items": [
+   {
+    "word": "big",
+    "zh": "大的",
+    "ex": [
+     {
+      "en": "What are these little creatures?",
+      "zh": "這些小東西是什麼啊? They look funny!"
+     },
+     {
+      "en": "",
+      "zh": "看起來很好玩!"
+     },
+     {
+      "en": "They are fiddler crabs.",
+      "zh": "是招潮蟹。See, one claw is very big, the other is"
+     },
+     {
+      "en": "small.",
+      "zh": "你看，一隻螯很大，一隻很小。"
+     }
+    ]
+   },
+   {
+    "word": "smaller",
+    "zh": "比較小的",
+    "ex": [
+     {
+      "en": "Even the body is smaller than the claw.",
+      "zh": "連身體都比它的螯小。Why? 為什麼?"
+     },
+     {
+      "en": "These are male crabs.",
+      "zh": "這些是公蟹。They use the big claws to fight."
+     },
+     {
+      "en": "",
+      "zh": "牠們用大螯來戰鬥。"
+     }
+    ]
+   },
+   {
+    "word": "land",
+    "zh": "陸地",
+    "ex": [
+     {
+      "en": "Can they swim if I throw them into the sea?",
+      "zh": "如果丟進海裡，牠們會游泳嗎? No,"
+     },
+     {
+      "en": "don't do that.",
+      "zh": "不會，不要那樣。They live on land. 牠們住在陸地上。"
+     }
+    ]
+   },
+   {
+    "word": "mud",
+    "zh": "泥巴",
+    "ex": [
+     {
+      "en": "And they eat mud.",
+      "zh": "並且吃泥巴。"
+     },
+     {
+      "en": "Yuck!",
+      "zh": "好難吃。"
+     },
+     {
+      "en": "I know. But they like it.",
+      "zh": "我知道，不過牠們喜歡。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了嗎? big大的 smaller比較小的 land陸地 mud泥巴"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What kind of claws do male fiddler crabs have?",
+   "opts": [
+    "One small claw, one big claw",
+    "Two small claws",
+    "Two big claws"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What has more plastic?",
+   "opts": [
+    "Forest mud",
+    "Mangrove trees",
+    "Fiddler crabs"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What happens to the plastic inside the crabs?",
+   "opts": [
+    "It becomes food.",
+    "It breaks into smaller pieces.",
+    "It becomes a claw."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Small Crabs Do a Big Cleanup",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260331NK.mp3"
+}

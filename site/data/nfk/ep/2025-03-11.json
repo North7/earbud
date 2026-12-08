@@ -1,0 +1,228 @@
+{
+ "date": "2025-03-11",
+ "title": "Sleep Helps You Learn Languages",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99633418/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-10%2Ff2f9aa63-ce7c-e2b5-91fd-572f70409eee.mp3",
+ "dur": 325,
+ "zh": "學語言很難，但是睡眠對學習語言有幫助哦！",
+ "en": "Learning a new language can be hard. But getting lots of sleep can help!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Learning a new language can be hard.",
+     "But getting lots of sleep can help!"
+    ]
+   ],
+   "zh": "學語言很難，但是睡眠對學習語言有幫助哦！"
+  },
+  {
+   "paras": [
+    [
+     "Scientists asked two groups of English speakers to learn Mandarin.",
+     "Well, they"
+    ],
+    [
+     "learned easy Mandarin.",
+     "The scientists made this language!",
+     "It helps them study"
+    ],
+    [
+     "how people learn languages."
+    ]
+   ],
+   "zh": "科學家用一個實驗來研究人怎麼學新的語言，他們設計一種簡單版的中文，然後找了兩組以英語為母語的人來學。"
+  },
+  {
+   "paras": [
+    [
+     "One group learned this easy Mandarin in the morning.",
+     "The scientists tested"
+    ],
+    [
+     "the people in the evening.",
+     "How much did the people remember?"
+    ]
+   ],
+   "zh": "其中一組人在早上學中文，晚上的時候他們會參加測試，看看他們記得多少。"
+  },
+  {
+   "paras": [
+    [
+     "The other group learned the same easy Mandarin at night.",
+     "Then the people went"
+    ],
+    [
+     "to sleep in the scientists' lab.",
+     "The scientists studied what their brains"
+    ],
+    [
+     "did.",
+     "Then the scientists tested the group in the morning."
+    ]
+   ],
+   "zh": "另一組人在晚上學中文，之後在實驗室睡覺。科學家們觀察他們的大腦睡覺的時候發生什麼變化，隔天早上，科學家們也對這組人進行了測試！"
+  },
+  {
+   "paras": [
+    [
+     "Which group remembered more of the new language?",
+     "The group that slept did!"
+    ],
+    [
+     "People in the group remembered much more.",
+     "So sleep helps people learn new"
+    ],
+    [
+     "languages better!"
+    ]
+   ],
+   "zh": "哪一組人學得更好呢？答案是，在實驗室睡覺的人記得更多！所以睡覺對學習有幫助哦！"
+  },
+  {
+   "paras": [
+    [
+     "Everyone knows sleep is very important.",
+     "It makes us healthier.",
+     "It makes us"
+    ],
+    [
+     "feel better.",
+     "And now we know it helps us learn new languages!"
+    ]
+   ],
+   "zh": "大家都知道睡眠對身體健康很重要，也會讓我們心情好，原來睡覺也會幫助我們學習新的語言！"
+  },
+  {
+   "paras": [
+    [
+     "Try sleeping eight hours every night.",
+     "Maybe you'll remember much more of the"
+    ],
+    [
+     "languages you study!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "充分睡眠好處多多，連學語言都比較快。",
+  "items": [
+   {
+    "word": "language",
+    "zh": "語言",
+    "ex": [
+     {
+      "en": "I'm learning a new language.",
+      "zh": "我在學新的語言。"
+     },
+     {
+      "en": "It's so hard!",
+      "zh": "很難呢!"
+     },
+     {
+      "en": "What language?",
+      "zh": "什麼語言?"
+     },
+     {
+      "en": "Italian.",
+      "zh": "義大利文。"
+     }
+    ]
+   },
+   {
+    "word": "study",
+    "zh": "學習",
+    "ex": [
+     {
+      "en": "But why do you want to study Italian?",
+      "zh": "但是你幹嘛學義大利文?"
+     },
+     {
+      "en": "Do you plan to visit Rome?",
+      "zh": "想要去羅馬?"
+     },
+     {
+      "en": "Yeah, because I love pasta.",
+      "zh": "對，因為我喜歡義大利麵。"
+     }
+    ]
+   },
+   {
+    "word": "at night",
+    "zh": "在晚上",
+    "ex": [
+     {
+      "en": "That's a good reason.",
+      "zh": "那是很好的理由。"
+     },
+     {
+      "en": "I suggest you study at night.",
+      "zh": "我建議你晚上讀。"
+     },
+     {
+      "en": "Scientists say you remember better after sleep.",
+      "zh": "科學家說睡覺之後記得比較多。"
+     }
+    ]
+   },
+   {
+    "word": "help",
+    "zh": "幫助",
+    "ex": [
+     {
+      "en": "Or just bring your cellphone.",
+      "zh": "或者就帶著你的手機。"
+     },
+     {
+      "en": "AI can tell you what to say.",
+      "zh": "人工智慧可以告訴你要講什麼。"
+     },
+     {
+      "en": "Nice. That will help a lot.",
+      "zh": "真好，那幫助可大了。"
+     },
+     {
+      "en": "",
+      "zh": "學語言有很多種方法。"
+     },
+     {
+      "en": "language",
+      "zh": "語言 study學習 at night在晚上 help幫助"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who learned the new language?",
+   "opts": [
+    "English speakers",
+    "English learners",
+    "English scientists"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the people learn?",
+   "opts": [
+    "A hard English",
+    "An easy Mandarin",
+    "A hard Mandarin"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who did better on the tests?",
+   "opts": [
+    "People who slept",
+    "People who ate",
+    "People who studied"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Sleep Helps You Learn Languages",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250310NK.mp3"
+}

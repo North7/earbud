@@ -1,0 +1,217 @@
+{
+ "date": "2026-07-10",
+ "title": "Do These Chimps Want New Jobs?",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122592690/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-9%2F4b4e200c-0184-a20f-7c45-55f0163b8ec2.mp3",
+ "dur": 326,
+ "zh": "有一天，高雄的某一座動物園裡有黑猩猩在讀報紙和書！",
+ "en": "One day at a zoo in Kaohsiung, chimpanzees had newspapers and books! The chimps put them close to their faces. They looked and looked at them.",
+ "story": [
+  {
+   "paras": [
+    [
+     "One day at a zoo in Kaohsiung, chimpanzees had newspapers and books!",
+     "The"
+    ],
+    [
+     "chimps put them close to their faces.",
+     "They looked and looked at them."
+    ]
+   ],
+   "zh": "有一天，高雄的某一座動物園裡有黑猩猩在讀報紙和書！"
+  },
+  {
+   "paras": [
+    [
+     "One chimp had a picture book.",
+     "One took a newspaper from another chimp.",
+     "And"
+    ],
+    [
+     "one looked at job ads in a newspaper!"
+    ]
+   ],
+   "zh": "一隻黑猩猩手上拿著故事書，有兩隻猩猩在搶報紙，還有一隻在看報紙上的求職廣告！"
+  },
+  {
+   "paras": [
+    [
+     "Kids were visiting the zoo.",
+     "They laughed at this chimp's newspaper.",
+     "Job ads"
+    ],
+    [
+     "tell people where to find work.",
+     "Maybe the chimp did not want to be at the"
+    ],
+    [
+     "zoo.",
+     "Maybe it wanted a new job!"
+    ]
+   ],
+   "zh": "到動物園參觀的小朋友 看到黑猩猩看求職廣告都笑了。也許牠不愛動物園，想找新工作！"
+  },
+  {
+   "paras": [
+    [
+     "Were the chimps reading?",
+     "No!",
+     "Chimps cannot read!",
+     "If they could read, maybe"
+    ],
+    [
+     "all of the zoo's chimps would find new jobs!"
+    ]
+   ],
+   "zh": "當然，黑猩猩不識字，也不會真的看報紙！"
+  },
+  {
+   "paras": [
+    [
+     "The zookeepers gave the chimps these newspapers and books.",
+     "They made them"
+    ],
+    [
+     "with cardboard and newspapers.",
+     "They cut small holes in the cardboard.",
+     "Then"
+    ],
+    [
+     "they put sunflower seeds in the holes!",
+     "Ooohh!"
+    ]
+   ],
+   "zh": "其實，這些報紙和書本是動物園管理員做的。他們在紙板跟報紙上挖出小洞，並把葵花子藏進洞裡。"
+  },
+  {
+   "paras": [
+    [
+     "It was a good day at the zoo.",
+     "The chimps ate tasty sunflower seeds.",
+     "The kids"
+    ],
+    [
+     "and zookeepers laughed a lot.",
+     "They went home happy!"
+    ]
+   ],
+   "zh": "今天黑猩猩吃到了美味的葵花子，小朋友和管理員也開心歡笑，帶著愉快的心情回家。"
+  },
+  {
+   "paras": [
+    [
+     "But maybe the chimps thought about what kind of jobs they wanted!",
+     "Hmm...."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "黑猩猩不是真的在閱讀，而是在找美味的葵花子。",
+  "items": [
+   {
+    "word": "job",
+    "zh": "工作",
+    "ex": [
+     {
+      "en": "I wonder if being a zookeeper is a good job.",
+      "zh": "不知道動物園管理員是不是好工作。"
+     },
+     {
+      "en": "Did you just watch “We Bought a Zoo?”",
+      "zh": "你是不是剛剛看了[我們買了動物園]?"
+     },
+     {
+      "en": "Good guess!",
+      "zh": "猜得真對!"
+     }
+    ]
+   },
+   {
+    "word": "find",
+    "zh": "覺得",
+    "ex": [
+     {
+      "en": "But that movie didn’t have any chimpanzees.",
+      "zh": "不過那部電影裡沒有黑猩猩。"
+     },
+     {
+      "en": "I just love chimps!",
+      "zh": "我就愛黑猩猩!"
+     },
+     {
+      "en": "I can’t believe you find them cute.",
+      "zh": "難以置信你覺得黑猩猩可愛。"
+     }
+    ]
+   },
+   {
+    "word": "laugh at",
+    "zh": "嘲笑",
+    "ex": [
+     {
+      "en": "They are. They even laugh at each other.",
+      "zh": "是很可愛，牠們甚至會互相嘲笑。"
+     }
+    ]
+   },
+   {
+    "word": "maybe",
+    "zh": "也許",
+    "ex": [
+     {
+      "en": "How can you tell?",
+      "zh": "你怎麼知道?"
+     },
+     {
+      "en": "Because they laugh at me too!",
+      "zh": "因為牠們也會笑我!"
+     },
+     {
+      "en": "Or maybe they’re just happy to see you.",
+      "zh": "也許牠們只是高興看到你。"
+     },
+     {
+      "en": "",
+      "zh": "你想要什麼樣的工作?"
+     },
+     {
+      "en": "job",
+      "zh": "工作 find覺得 laugh at嘲笑 maybe也許"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do job ads tell people about?",
+   "opts": [
+    "Today's news",
+    "How to become a zookeeper",
+    "Where to find work"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did zookeepers put in the holes?",
+   "opts": [
+    "Picture books",
+    "Bananas",
+    "Sunflower seeds"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the chimps do that day?",
+   "opts": [
+    "They read.",
+    "They ate.",
+    "They laughed."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Do These Chimps Want New Jobs?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260709NK.mp3"
+}

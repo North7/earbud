@@ -1,0 +1,233 @@
+{
+ "date": "2025-01-15",
+ "title": "Looking for Gold in New Taipei",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/97033459/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-14%2F0816fb7d-a730-bb16-ff98-9a071500ae8c.mp3",
+ "dur": 316,
+ "zh": "吼！好多沙子，挖得我手好酸，這裡怎麼可能會有... 等等！這閃亮亮的石頭，該不會是黃金！",
+ "en": "Ugh! There's so much sand! My hands are tired. And I'm so cold. Maybe there isn't any … Wait! I see a shiny rock. It looks like gold! Woohoo!!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Ugh!",
+     "There's so much sand!",
+     "My hands are tired.",
+     "And I'm so cold.",
+     "Maybe there"
+    ],
+    [
+     "isn't any …",
+     "Wait!",
+     "I see a shiny rock.",
+     "It looks like gold!",
+     "Woohoo!!"
+    ]
+   ],
+   "zh": "吼！好多沙子，挖得我手好酸，這裡怎麼可能會有...等等！這閃亮亮的石頭，該不會是黃金！"
+  },
+  {
+   "paras": [
+    [
+     "People are hurrying to a river in New Taipei.",
+     "Many people think there's gold"
+    ],
+    [
+     "there.",
+     "So they are trying to find it."
+    ]
+   ],
+   "zh": "很多人都趕到新北市一條河流尋寶，因為他們相信那裡有黃金。"
+  },
+  {
+   "paras": [
+    [
+     "Why is there gold in the river?",
+     "Well, people say it came down from the"
+    ],
+    [
+     "mountains."
+    ]
+   ],
+   "zh": "為什麼河流會有黃金呢？因為河流從山上流下來，山上可能有黃金。"
+  },
+  {
+   "paras": [
+    [
+     "The price of gold is going up and up.",
+     "People at the river think they can find"
+    ],
+    [
+     "gold.",
+     "Then they want to sell it.",
+     "But it's not easy to find.",
+     "Many shiny rocks"
+    ]
+   ],
+   "zh": "are not gold! 黃金價格越來越高，誰能找到就能賺一大筆錢。但是黃金可不好找！"
+  },
+  {
+   "paras": [
+    [
+     "Looking for gold is a lot of work.",
+     "People dig up sand.",
+     "They put the sand in a"
+    ],
+    [
+     "pan.",
+     "They shake it.",
+     "Maybe there's a little gold.",
+     "Maybe there isn't!"
+    ]
+   ],
+   "zh": "人們會挖起沙子，放進平底鍋裡搖ㄧ搖，看看有沒有黃金小顆粒，但他們可能會失望。"
+  },
+  {
+   "paras": [
+    [
+     "Looking for gold is also dangerous.",
+     "The river is fast and strong.",
+     "The water"
+    ],
+    [
+     "is very cold.",
+     "Lots of dirt and rocks can come down the mountains.",
+     "And floods"
+    ],
+    [
+     "can happen very fast."
+    ]
+   ],
+   "zh": "找黃金其實也很危險，因為河水又快又急，可能會有洪水，很多石頭也會隨著河水滾下來。"
+  },
+  {
+   "paras": [
+    [
+     "Do you want to find gold?",
+     "Well, don't think about it!",
+     "It's dangerous!",
+     "Do"
+    ],
+    [
+     "something safe!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "颱風過後，在大水沖刷之下，河流裡有可能浮現黃金。",
+  "items": [
+   {
+    "word": "river",
+    "zh": "河流",
+    "ex": [
+     {
+      "en": "Wow, people have found gold in a small river!",
+      "zh": "哇，有人在小河裡找到黃金。"
+     },
+     {
+      "en": "Where? I want to see it.",
+      "zh": "在哪裡?我想要看。"
+     }
+    ]
+   },
+   {
+    "word": "dig",
+    "zh": "挖掘",
+    "ex": [
+     {
+      "en": "You just want to see the gold,",
+      "zh": "你只想看黃金，"
+     },
+     {
+      "en": "or you want to dig it up yourself?",
+      "zh": "還是想自己去挖?"
+     },
+     {
+      "en": "Can I do both?",
+      "zh": "我可以兩個都要嗎?"
+     }
+    ]
+   },
+   {
+    "word": "shake",
+    "zh": "搖晃",
+    "ex": [
+     {
+      "en": "But it takes a lot of work.",
+      "zh": "不過需要做很多事。"
+     },
+     {
+      "en": "You have to do a lot of shaking to get the gold from the",
+      "zh": ""
+     },
+     {
+      "en": "sand",
+      "zh": "。你得用力搖，從泥沙裡淘金。"
+     }
+    ]
+   },
+   {
+    "word": "pan",
+    "zh": "盆子",
+    "ex": [
+     {
+      "en": "What do I need?",
+      "zh": "我需要什麼呢?"
+     },
+     {
+      "en": "Let me get my pan.",
+      "zh": "我去拿我的盆子。"
+     },
+     {
+      "en": "That's so nice of you!",
+      "zh": "你人真好!"
+     },
+     {
+      "en": "No problem. Just share the money with me.",
+      "zh": "沒問題，只要跟我分錢就好。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "river",
+      "zh": "河流 dig挖掘 shake搖晃 pan盆子"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where are people digging for gold?",
+   "opts": [
+    "A river",
+    "A beach",
+    "An ocean"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is happening with the price of gold?",
+   "opts": [
+    "It's going up.",
+    "It's staying the same.",
+    "It's going down."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Why is the river dangerous for looking for gold?",
+   "opts": [
+    "It's warm.",
+    "It's fast.",
+    "It's safe."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Looking for Gold in New Taipei",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250114NK.mp3"
+}

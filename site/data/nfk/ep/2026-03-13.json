@@ -1,0 +1,214 @@
+{
+ "date": "2026-03-13",
+ "title": "A Post Office Stops Delivering Letters",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116806526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-12%2F8c09e378-671d-85db-97da-ed1f3d649892.mp3",
+ "dur": 326,
+ "zh": "你上一次寄信是什麼時候呢？有一些人甚至從來沒有寄過信！",
+ "en": "When was the last time you mailed a letter? Some people have never mailed a letter!",
+ "story": [
+  {
+   "paras": [
+    [
+     "When was the last time you mailed a letter?",
+     "Some people have never mailed a"
+    ],
+    [
+     "letter!"
+    ]
+   ],
+   "zh": "你上一次寄信是什麼時候呢？有一些人甚至從來沒有寄過信！"
+  },
+  {
+   "paras": [
+    [
+     "A long time ago, people mailed many letters.",
+     "Post offices were busy!"
+    ]
+   ],
+   "zh": "以前大家都會寫信寄信，郵局總是很忙碌。"
+  },
+  {
+   "paras": [
+    [
+     "But now, many people send emails.",
+     "Or they send texts.",
+     "Not many people mail"
+    ],
+    [
+     "letters."
+    ]
+   ],
+   "zh": "現在很多人改用電子郵件或傳訊息聯絡，寄信的人變得越來越少。"
+  },
+  {
+   "paras": [
+    [
+     "25 years ago in Denmark, the post office was busy with letters.",
+     "About 270"
+    ],
+    [
+     "letters were mailed for each man, woman, and child!",
+     "In 2024, almost 19"
+    ],
+    [
+     "letters were mailed for each person."
+    ]
+   ],
+   "zh": "二十五年前，丹麥的郵局還很忙。平均每個人一年會寄大約 270 封信。不過到了 2024年，平均每人一年只會寄 19 封信。"
+  },
+  {
+   "paras": [
+    [
+     "But Denmark's post office is busy now too.",
+     "It has more and more packages to"
+    ],
+    [
+     "deliver.",
+     "People there love to shop online!"
+    ]
+   ],
+   "zh": "雖然信變少了，但丹麥的郵局依然很忙。這是因為當地人很喜歡用網路買東西，所以要寄送的包裹變多了！"
+  },
+  {
+   "paras": [
+    [
+     "Denmark's post office started four hundred years ago.",
+     "It delivered letters"
+    ],
+    [
+     "and packages.",
+     "But now it does not deliver letters!",
+     "On December 30th, 2025,"
+    ],
+    [
+     "the post office delivered the last letter!"
+    ]
+   ],
+   "zh": "丹麥的郵局有四百年的歷史。本來郵局同時負責寄信和送包裹，但他們現在不再處理信件。去年12 月 30 號郵局送出最後一封信，之後丹麥人必須靠快遞公司來送信。"
+  },
+  {
+   "paras": [
+    [
+     "Now people in Denmark cannot use their post office to mail letters.",
+     "They have"
+    ],
+    [
+     "to use a delivery company!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "丹麥人民要寄信，已經不能依賴郵局了。",
+  "items": [
+   {
+    "word": "post office",
+    "zh": "郵局",
+    "ex": [
+     {
+      "en": "Where are you off to?",
+      "zh": "你去哪?"
+     },
+     {
+      "en": "The post office. I need to send a package.",
+      "zh": "去郵局，我要去寄包裹。"
+     },
+     {
+      "en": "Oh, how mysterious!",
+      "zh": "好神秘!"
+     }
+    ]
+   },
+   {
+    "word": "send",
+    "zh": "寄送",
+    "ex": [
+     {
+      "en": "I thought Valentine's Day was over.",
+      "zh": "我以為情人節已經過了。"
+     },
+     {
+      "en": "It's not for my Valentine, okay?",
+      "zh": "不是要寄給情人好嗎?"
+     },
+     {
+      "en": "I'm sending back a coat I bought.",
+      "zh": "我要把我買的外套寄回去。"
+     }
+    ]
+   },
+   {
+    "word": "never",
+    "zh": "從不",
+    "ex": [
+     {
+      "en": "See? That's why I never shop for clothes online.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你看，這就是為什麼我從來不上網買衣服。"
+     },
+     {
+      "en": "You have to try things on first.",
+      "zh": "你一定得先試穿。"
+     }
+    ]
+   },
+   {
+    "word": "last time",
+    "zh": "上一次",
+    "ex": [
+     {
+      "en": "Oh, I know now.",
+      "zh": "現在我知道了。"
+     },
+     {
+      "en": "Last time I had to send back two pairs of shoes!",
+      "zh": "上次我還得退兩雙鞋呢!"
+     },
+     {
+      "en": "",
+      "zh": "你有去過郵局嗎?"
+     },
+     {
+      "en": "post office",
+      "zh": "郵局 send寄送 never從不 last time上一次"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What were Denmark's post offices busy with 25 years ago?",
+   "opts": [
+    "Packages",
+    "Letters",
+    "E-mails"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why does this post office have more packages to deliver?",
+   "opts": [
+    "People shop online.",
+    "Packages cost more money.",
+    "People send texts."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do people in Denmark use to send letters now?",
+   "opts": [
+    "The post office",
+    "A delivery company",
+    "Texts"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "A Post Office Stops Delivering Letters",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260312NK.mp3"
+}

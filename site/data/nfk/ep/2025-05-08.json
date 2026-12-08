@@ -1,0 +1,220 @@
+{
+ "date": "2025-05-08",
+ "title": "The World's Most Dangerous Birds",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102306267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-7%2F7ac3daab-66d4-b6a6-66e8-b9324a52ce49.mp3",
+ "dur": 328,
+ "zh": "有些動物相當危險，讓人害怕。你能想到哪些動物呢? 比如說熊跟獅子，但是鳥類呢?",
+ "en": "Can you think of any animals that might be dangerous? Bears and lions can be dangerous. There are many more. Did you guess birds? Well, one kind of bird is dangerous and scary! It looks like a dinosaur!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Can you think of any animals that might be dangerous?",
+     "Bears and lions can be"
+    ],
+    [
+     "dangerous.",
+     "There are many more.",
+     "Did you guess birds?",
+     "Well, one kind of bird"
+    ],
+    [
+     "is dangerous and scary!",
+     "It looks like a dinosaur!"
+    ]
+   ],
+   "zh": "有些動物相當危險，讓人害怕。你能想到哪些動物呢? 比如說熊跟獅子，但是鳥類呢?"
+  },
+  {
+   "paras": [
+    [
+     "Cassowaries live in Australia.",
+     "They're called the world's most dangerous"
+    ],
+    [
+     "birds.",
+     "They're big.",
+     "They have very sharp claws."
+    ]
+   ],
+   "zh": "澳洲的食火雞經常被稱為世界上最危險的鳥，不光是因為體積大，也有尖銳的鳥爪。"
+  },
+  {
+   "paras": [
+    [
+     "Each foot has one claw about twelve centimeters long.",
+     "It's like a knife!",
+     "A"
+    ],
+    [
+     "cassowary's kick can hurt or kill."
+    ]
+   ],
+   "zh": "牠的兩隻腳各有十二公分長的腳爪，跟刀子一樣銳利，被牠踢一腳非死即傷。"
+  },
+  {
+   "paras": [
+    [
+     "Cassowaries can't fly.",
+     "Good!",
+     "That would be scary too!",
+     "But they can run as"
+    ],
+    [
+     "fast as we can!",
+     "And they can jump high!",
+     "Watch out!",
+     "If you see a cassowary"
+    ],
+    [
+     "near you, do these things.",
+     "Keep calm and be boring.",
+     "Keep your hands behind"
+    ],
+    [
+     "your back.",
+     "Don't run away!",
+     "And don't give them any food!"
+    ]
+   ],
+   "zh": "還好食火雞不會飛。但是牠們跑得可快了，還能跳高，所以假如你碰到牠，記住要保持冷靜，把手放在背後，不要跑，也不要餵食。"
+  },
+  {
+   "paras": [
+    [
+     "Cassowaries can be dangerous, but they are also helpful.",
+     "They help our"
+    ],
+    [
+     "environment.",
+     "How?",
+     "They love to eat fruit.",
+     "They eat a lot of it!",
+     "They walk and"
+    ],
+    [
+     "walk, and they poop fruit seeds.",
+     "The seeds can grow in new places."
+    ]
+   ],
+   "zh": "食火雞並不只有危險，也有好處。牠們愛吃水果，又經常走很遠的距離，排出的糞便帶著水果的種子，可以讓果樹傳播到別的地方。"
+  },
+  {
+   "paras": [
+    [
+     "Let's thank the world's most dangerous birds.",
+     "They help us grow fruit!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "食火雞有很強的攻擊性，最好敬而遠之。",
+  "items": [
+   {
+    "word": "watch out",
+    "zh": "小心留意",
+    "ex": [
+     {
+      "en": "Can you imagine walking into a world of dinosaurs?",
+      "zh": "你能想像走進恐龍的世界嗎?"
+     },
+     {
+      "en": "Umm, I'd watch out for those T rexes for sure!",
+      "zh": "我一定要小心那些暴龍。"
+     }
+    ]
+   },
+   {
+    "word": "dangerous",
+    "zh": "危險的",
+    "ex": [
+     {
+      "en": "No way I'm becoming lunch!",
+      "zh": "我絕不能變成中飯。"
+     },
+     {
+      "en": "There are things even more dangerous.",
+      "zh": "有更危險的東西。"
+     },
+     {
+      "en": "Yeah, like what?",
+      "zh": "是嗎，比如說什麼?"
+     }
+    ]
+   },
+   {
+    "word": "as fast as",
+    "zh": "一樣快",
+    "ex": [
+     {
+      "en": "Like a raptor with claws sharper than a knife.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "比如說猛禽，爪子比刀片還要鋒利。"
+     },
+     {
+      "en": "I'd run away as fast as I could!",
+      "zh": "我會儘快逃走!"
+     }
+    ]
+   },
+   {
+    "word": "behind",
+    "zh": "在後面",
+    "ex": [
+     {
+      "en": "Too late. It's right behind you.",
+      "zh": "太遲了，牠就在你背後。"
+     },
+     {
+      "en": "Don't joke like that!",
+      "zh": "不要開這種玩笑!"
+     },
+     {
+      "en": "",
+      "zh": "今天你學到哪些單字?"
+     },
+     {
+      "en": "watch out",
+      "zh": "小心留意 dangerous危險的 as fast as一樣快 behind在後面"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What can cassowaries do?",
+   "opts": [
+    "Run as fast as we can",
+    "Fly",
+    "Keep their hands behind their backs"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What should you do if you see a cassowary near you?",
+   "opts": [
+    "Be boring",
+    "Feed it food",
+    "Run away"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do cassowaries love to eat?",
+   "opts": [
+    "Seeds",
+    "Fruit",
+    "Meat"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "The World's Most Dangerous Birds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250507NK.mp3"
+}

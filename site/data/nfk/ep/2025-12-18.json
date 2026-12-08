@@ -1,0 +1,213 @@
+{
+ "date": "2025-12-18",
+ "title": "Man Gives Rewards for Good Grades",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112758255/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-17%2F4a3ccbf0-13ce-d2ae-d34e-beb4bce2b01e.mp3",
+ "dur": 330,
+ "zh": "你在學校努力學習是為了什麼？如果好成績可以換來獎勵的話，你會更認真嗎？",
+ "en": "You study hard at school. What makes you study? Do rewards for good grades make you study?",
+ "story": [
+  {
+   "paras": [
+    [
+     "You study hard at school.",
+     "What makes you study?",
+     "Do rewards for good grades"
+    ],
+    [
+     "make you study?"
+    ]
+   ],
+   "zh": "你在學校努力學習是為了什麼？如果好成績可以換來獎勵的話，你會更認真嗎？"
+  },
+  {
+   "paras": [
+    [
+     "In New York City in the U.S., a man has a small food shop.",
+     "He loves when kids"
+    ],
+    [
+     "get good grades!",
+     "They bring him their tests and report cards.",
+     "He looks at"
+    ],
+    [
+     "their grades.",
+     "Then he gives them rewards!",
+     "Kids get their favorite snacks!"
+    ]
+   ],
+   "zh": "在美國紐約，有一間食品店老闆喜歡看到小朋友得到好成績！小朋友會把考卷跟成績單拿給他看。如果他們成績不錯，老闆就會給他們好吃的零食作為獎勵！"
+  },
+  {
+   "paras": [
+    [
+     "When their grade is ninety percent or more, the man gives kids the biggest"
+    ],
+    [
+     "reward.",
+     "They get snacks, a T-shirt, and about three thousand Taiwan dollars!"
+    ]
+   ],
+   "zh": "如果成績達到九十分以上，老闆就會送出最大獎！最大獎包括零食，一件T-shirt，還有大概三千塊台幣！"
+  },
+  {
+   "paras": [
+    [
+     "The man also gives rewards for other things, like going to school every day."
+    ]
+   ],
+   "zh": "老闆也會獎勵每天都準時去上學的小朋友！"
+  },
+  {
+   "paras": [
+    [
+     "Why does the man do this?",
+     "Well, he is from Yemen.",
+     "Yemen is far away.",
+     "He has"
+    ],
+    [
+     "three kids there.",
+     "He misses them a lot.",
+     "He thinks of them when he gives"
+    ],
+    [
+     "rewards to kids."
+    ]
+   ],
+   "zh": "老闆為什麼要這樣做？原來他來自遙遠的葉門，他的三個小孩都在葉門，他非常想念他們。每次給小朋友獎勵時，他都會想到自己的孩子。"
+  },
+  {
+   "paras": [
+    [
+     "People on social media see kids get rewards.",
+     "They like this!",
+     "They want to"
+    ],
+    [
+     "help.",
+     "They give the man money.",
+     "Now he can give rewards to more kids!"
+    ]
+   ],
+   "zh": "很多人看到這件事後想幫忙，就捐錢給老闆。這樣一來，老闆就可以獎勵更多認真的小朋友！"
+  },
+  {
+   "paras": [
+    [
+     "Do you want a shop like this near you?",
+     "Would rewards make your grades go up?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "食品店的老闆提供獎品給好好上學讀書的小孩。",
+  "items": [
+   {
+    "word": "grade",
+    "zh": "分數",
+    "ex": [
+     {
+      "en": "My son is getting good grades this semester!",
+      "zh": "我兒子這學期分數不錯。"
+     },
+     {
+      "en": "Good for him!",
+      "zh": "真好!"
+     },
+     {
+      "en": "Yeah, I think he finally realizes school is not a playground.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對啊，我想他終於覺悟學校不是遊戲場。"
+     }
+    ]
+   },
+   {
+    "word": "school",
+    "zh": "學校",
+    "ex": [
+     {
+      "en": "For my son, school is an on-and-off thing.",
+      "zh": "對我兒子來說學校可去可不去。"
+     },
+     {
+      "en": "He only goes to school when he feels like it.",
+      "zh": "他只有想上學時才去上。"
+     }
+    ]
+   },
+   {
+    "word": "report card",
+    "zh": "成績單",
+    "ex": [
+     {
+      "en": "Is that good?",
+      "zh": "那樣好嗎?"
+     },
+     {
+      "en": "Well, I'm a work-from-home mom.",
+      "zh": "我是在家上班的媽媽。"
+     },
+     {
+      "en": "I don't mind.",
+      "zh": "我不介意。"
+     },
+     {
+      "en": "Do you look at his report card?",
+      "zh": "你看不看他的成績單?"
+     }
+    ]
+   },
+   {
+    "word": "test",
+    "zh": "考試",
+    "ex": [
+     {
+      "en": "I do. He does well on all his tests.",
+      "zh": "我會看，他的考試成績都不錯。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字你記住了嗎? grade分數 school學校 report card成績單 test考試"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the shop?",
+   "opts": [
+    "The U.S.",
+    "Yemen",
+    "Taiwan"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What can kids bring to the man to get rewards?",
+   "opts": [
+    "Lots of money",
+    "A report card",
+    "Their favorite snacks"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why do people on social media give the man money?",
+   "opts": [
+    "To get good grades",
+    "To buy their favorite snacks",
+    "To help more kids get rewards"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Man Gives Rewards for Good Grades",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251217NK.mp3"
+}

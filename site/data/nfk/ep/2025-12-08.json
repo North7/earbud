@@ -1,0 +1,205 @@
+{
+ "date": "2025-12-08",
+ "title": "Man's Tooth Helps Him See",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112183283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-5%2Fb8aa1eee-eb9a-1a87-a1a5-312c574b7269.mp3",
+ "dur": 325,
+ "zh": "每天有數以百萬計的人安全服用一種很普通的藥。但一個十三歲的小男孩卻在服藥之後眼睛受傷。他住院很長一段時間接受治療。",
+ "en": "Narrator: A 13-year-old boy took some medicine. Every day, millions of people take this medicine safely. But it hurt the boy's eyes. Boy: Oh! My eye! Narrator: He was in the hospital for a long time.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Narrator: A 13-year-old boy took some medicine.",
+     "Every day, millions of people"
+    ],
+    [
+     "take this medicine safely.",
+     "But it hurt the boy's eyes."
+    ],
+    [
+     "Boy: Oh!",
+     "My eye!"
+    ],
+    [
+     "Narrator: He was in the hospital for a long time."
+    ]
+   ],
+   "zh": "每天有數以百萬計的人安全服用一種很普通的藥。但一個十三歲的小男孩卻在服藥之後眼睛受傷。他住院很長一段時間接受治療。"
+  },
+  {
+   "paras": [
+    [
+     "Doctors could not save one eye.",
+     "His other eye could not see.",
+     "Doctors tried to"
+    ],
+    [
+     "fix this eye for 21 years!",
+     "The man had fifty operations.",
+     "He got a new eye"
+    ],
+    [
+     "part many times.",
+     "But his body did not want to keep them."
+    ]
+   ],
+   "zh": "醫生們沒能保住他的一隻眼睛，另一隻眼睛也失明了。醫生為了恢復他的視力，努力了整整21 年！他做了五十次手術，他的身體卻不斷排斥移植的眼角膜。"
+  },
+  {
+   "paras": [
+    [
+     "There was one more operation to try.",
+     "Almost no one has this operation.",
+     "It's"
+    ],
+    [
+     "very hard.",
+     "But the man wanted to see again."
+    ]
+   ],
+   "zh": "只剩下最後一個方法。為了能讓自己看見，他決定嘗試一種很困難的手術。"
+  },
+  {
+   "paras": [
+    [
+     "Doctors took one of the man's teeth.",
+     "They made a hole in the tooth.",
+     "They put"
+    ],
+    [
+     "a lens in the hole.",
+     "Then the doctors put the tooth in the man's eye!"
+    ]
+   ],
+   "zh": "醫生取出一顆他的牙齒，在上面鑽一個洞。然後，醫生把一個鏡片鑲進牙齒的洞裡，再把這顆牙放進他的眼睛裡！"
+  },
+  {
+   "paras": [
+    [
+     "Why did the doctors use the man's tooth?",
+     "Teeth are very strong.",
+     "A tooth holds"
+    ],
+    [
+     "a lens well.",
+     "And the man's body knows his tooth.",
+     "His body will keep it."
+    ]
+   ],
+   "zh": "為什麼要用牙齒？因為牙齒很堅固，可以把鏡片牢牢地固定住。而且他自己的牙齒也不會被他的身體排斥！"
+  },
+  {
+   "paras": [
+    [
+     "Now the man can see his family and friends.",
+     "He can see his city!",
+     "His tooth"
+    ],
+    [
+     "lets him see everything again!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "把牙齒裝進眼睛裡面，這可是聞所未聞的手術!",
+  "items": [
+   {
+    "word": "hospital",
+    "zh": "醫院",
+    "ex": [
+     {
+      "en": "I need to go to the hospital tomorrow.",
+      "zh": "我明天要去一趟醫院。"
+     },
+     {
+      "en": "I want to have my eyes checked.",
+      "zh": "去檢查眼睛。"
+     }
+    ]
+   },
+   {
+    "word": "eye",
+    "zh": "眼睛",
+    "ex": [
+     {
+      "en": "What's wrong with your eyes?",
+      "zh": "你的眼睛怎麼了?"
+     },
+     {
+      "en": "I can't see clearly.",
+      "zh": "我看不清楚。"
+     }
+    ]
+   },
+   {
+    "word": "many times",
+    "zh": "很多次",
+    "ex": [
+     {
+      "en": "I've told you many times you work too hard!",
+      "zh": "我跟你講過很多次，你工作太辛苦了!"
+     },
+     {
+      "en": "Okay okay, now I need to save my eyes.",
+      "zh": "好啦，現在我要搶救眼睛。"
+     }
+    ]
+   },
+   {
+    "word": "body",
+    "zh": "身體",
+    "ex": [
+     {
+      "en": "Good! Take care of yourself.",
+      "zh": "很好，要照顧自己。"
+     },
+     {
+      "en": "Your body only comes with one set of parts.",
+      "zh": "你的身體只有提供一套零件呢。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "hospital",
+      "zh": "醫院 eye眼睛 many times很多次 body身體"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How old was the man when he took the medicine?",
+   "opts": [
+    "13 years old",
+    "21 years old",
+    "34 years old"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many operations did the man have?",
+   "opts": [
+    "5",
+    "15",
+    "50"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why did the doctors use the man's tooth?",
+   "opts": [
+    "It had a hole.",
+    "It can hold a lens well.",
+    "It is not strong."
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Man's Tooth Helps Him See",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251205NK.mp3"
+}

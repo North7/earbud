@@ -1,0 +1,220 @@
+{
+ "date": "2026-04-29",
+ "title": "Wasabi on the Alishan Mountains",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119160305/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-28%2Fec511273-dd98-ce9c-e785-c91ecac1c1f9.mp3",
+ "dur": 334,
+ "zh": "你吃過芥末嗎？芥末是一種綠色的、很嗆的調味醬，它是用山葵的根做出來的。山葵喜歡濕冷的環境，生長期長達兩年！",
+ "en": "Have you tried wasabi? It is a spicy green paste. The paste comes from the root of wasabi plants. Wasabi plants grow in humid, cold places. They can take two years to grow!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Have you tried wasabi?",
+     "It is a spicy green paste.",
+     "The paste comes from the"
+    ],
+    [
+     "root of wasabi plants.",
+     "Wasabi plants grow in humid, cold places.",
+     "They can"
+    ],
+    [
+     "take two years to grow!"
+    ]
+   ],
+   "zh": "你吃過芥末嗎？芥末是一種綠色的、很嗆的調味醬，它是用山葵的根做出來的。山葵喜歡濕冷的環境，生長期長達兩年！"
+  },
+  {
+   "paras": [
+    [
+     "The Tsou people farmed wasabi.",
+     "They grew it high on the Alishan mountains."
+    ],
+    [
+     "But the land was Taiwan's.",
+     "A forest was there before."
+    ]
+   ],
+   "zh": "鄒族人以前會在阿里山很高的山上種山葵。不過，那塊地更早是森林，而且是公有地。"
+  },
+  {
+   "paras": [
+    [
+     "Nine years ago, Taiwan stopped letting farmers grow wasabi there.",
+     "It wanted"
+    ],
+    [
+     "the forest and wild animals to come back.",
+     "Soon, young Tsou farmers left"
+    ],
+    [
+     "Alishan.",
+     "They went to work in cities."
+    ]
+   ],
+   "zh": "九年前，政府為了復育森林跟野生動物，不再讓原住民在那裡種山葵。很多年輕的鄒族農民於是離開了阿里山，到城市工作。"
+  },
+  {
+   "paras": [
+    [
+     "But now some Tsou people are farming wasabi again!",
+     "The new farms are lower on"
+    ],
+    [
+     "the mountains.",
+     "The air is not as cold.",
+     "There are more insects.",
+     "The Tsou"
+    ],
+    [
+     "people work with scientists.",
+     "They found a new kind of wasabi plant.",
+     "The paste"
+    ],
+    [
+     "is sweet and spicy.",
+     "Chefs tried it.",
+     "They liked it!"
+    ]
+   ],
+   "zh": "現在，鄒族人又開始種植山葵了。但是新的地點比較靠近山腳，天氣不夠涼冷，又有很多昆蟲！鄒族人跟科學家合作，找到新的山葵品種，做出來的芥末香甜辛辣，受到很多廚師喜愛！"
+  },
+  {
+   "paras": [
+    [
+     "Now the forest and wild animals are back.",
+     "The Tsou people are farming wasabi"
+    ],
+    [
+     "again.",
+     "This is a win-win for Taiwan and the Tsou people!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "芥末來自山葵的根莖，現在台灣也有在阿里山上栽培的新鮮山葵。",
+  "items": [
+   {
+    "word": "city",
+    "zh": "城市",
+    "ex": [
+     {
+      "en": "I'm done with the city.",
+      "zh": "我受夠城市了!"
+     },
+     {
+      "en": "I want to be a farmer.",
+      "zh": "我想去當農夫。"
+     },
+     {
+      "en": "You? A farmer?",
+      "zh": "你當農夫?"
+     },
+     {
+      "en": "You can't live a day without your air-conditioner!",
+      "zh": "沒有冷氣你一天都活不下去!"
+     }
+    ]
+   },
+   {
+    "word": "mountain",
+    "zh": "山",
+    "ex": [
+     {
+      "en": "That's because it's too hot.",
+      "zh": "那是因為天氣太熱。"
+     },
+     {
+      "en": "I'll go somewhere cold.",
+      "zh": "我會去很冷的地方。"
+     },
+     {
+      "en": "In the mountains?",
+      "zh": "在山上嗎?"
+     },
+     {
+      "en": "Yeah, somewhere nice and beautiful.",
+      "zh": "對，在很美的地方。"
+     }
+    ]
+   },
+   {
+    "word": "grow",
+    "zh": "種植",
+    "ex": [
+     {
+      "en": "And grow… peaches?",
+      "zh": "然後種水蜜桃?"
+     },
+     {
+      "en": "Nah, too much trouble.",
+      "zh": "不，太麻煩了。"
+     },
+     {
+      "en": "I'll grow radishes.",
+      "zh": "我種蘿蔔。"
+     },
+     {
+      "en": "You don't even like radishes!",
+      "zh": "你甚至不愛蘿蔔!"
+     }
+    ]
+   },
+   {
+    "word": "plant",
+    "zh": "種植",
+    "ex": [
+     {
+      "en": "That's just the beginning.",
+      "zh": "那只是開始。"
+     },
+     {
+      "en": "I'll plant roses later on.",
+      "zh": "之後我要種玫瑰花。"
+     },
+     {
+      "en": "",
+      "zh": "還記得剛剛的單字嗎?"
+     },
+     {
+      "en": "city",
+      "zh": "城市 mountain山 grow種植 plant種植"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where does wasabi grow?",
+   "opts": [
+    "In cold places",
+    "In dry places",
+    "In hot places"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How long do wasabi plants take to grow?",
+   "opts": [
+    "2 years",
+    "9 years",
+    "20 years"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Why did Taiwan stop letting farmers grow wasabi high in the mountains?",
+   "opts": [
+    "To make a wild animal zoo",
+    "To make a road to the top",
+    "To make the forest come back"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Wasabi on the Alishan Mountains",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260428NK.mp3"
+}

@@ -1,0 +1,173 @@
+{
+ "date": "2026-07-15",
+ "title": "Fans Go to Temples for Concert Tickets",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122811479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-14%2F82544c21-25b1-7cc1-af3d-82f8b715f383.mp3",
+ "dur": 332,
+ "zh": "你有去演唱會追星過嗎? 親眼看到喜歡的歌手會很開心! 熱門的票券經常很難搶，所以很多粉絲會想盡辦法弄到票。",
+ "en": "Do you like going to concerts? It is exciting to see your favorite singers! But sometimes good tickets are hard to get. They sell fast! So some fans stay up late to get tickets online. Some learn to type fast. Then they can get tickets online fast!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Do you like going to concerts?",
+     "It is exciting to see your favorite singers!"
+    ]
+   ],
+   "zh": "你有去演唱會追星過嗎? 親眼看到喜歡的歌手會很開心!"
+  },
+  {
+   "paras": [
+    [
+     "But sometimes good tickets are hard to get.",
+     "They sell fast!",
+     "So some fans stay up late to get tickets online.",
+     "Some learn to type fast.",
+     "Then they can get tickets online fast!"
+    ]
+   ],
+   "zh": "熱門的票券經常很難搶，所以很多粉絲會想盡辦法弄到票。"
+  },
+  {
+   "paras": [
+    [
+     "But guess what more and more fans are doing?",
+     "They are going to temples!",
+     "Fans are going to temples for Yue Lao.",
+     "He is famous.",
+     "He helps people find love.",
+     "Some fans say seeing their favorite singers is like trying to find love!",
+     "They say Yue Lao can help them get good tickets!"
+    ]
+   ],
+   "zh": "也有人請神明來幫忙！粉絲會去月老廟祈求助一臂之力！他們相信既然能幫信徒找到愛情，也能幫他們搶到演唱會門票！"
+  },
+  {
+   "paras": [
+    [
+     "Many people give fruit and snacks at temples.",
+     "Fans give these to Yue Lao too.",
+     "But some also give him pictures or dolls of their favorite singers.",
+     "Some give him food their favorite singers like.",
+     "Fans also write to Yue Lao.",
+     "They write the concert name and the singer's name.",
+     "They ask for good tickets.",
+     "They are doing something new with an old way!"
+    ]
+   ],
+   "zh": "很多人會把零食和水果作為供品，也會帶歌手的照片、娃娃、或歌手喜歡的食物，也在卡片上寫好演唱會跟歌手的資訊給月老看，以免他搞錯人！"
+  },
+  {
+   "paras": [
+    [
+     "Is there a singer you want to see?",
+     "Can Yue Lao help?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "大明星表演的門票經常秒殺，歌迷只好另外想辦法。",
+  "items": [
+   {
+    "word": "ticket",
+    "zh": "門票",
+    "ex": [
+     {
+      "en": "You’ve been sitting there for an hour.",
+      "zh": "你坐在那裏一個鐘頭了。Did you get the tickets or"
+     },
+     {
+      "en": "not?",
+      "zh": "究竟買到票沒有?"
+     },
+     {
+      "en": "I don’t know.",
+      "zh": "我不知道。"
+     }
+    ]
+   },
+   {
+    "word": "stay up",
+    "zh": "熬夜",
+    "ex": [
+     {
+      "en": "For 3 seconds I thought I did.",
+      "zh": "有三秒鐘我以為買到了。But then it went back to circling."
+     },
+     {
+      "en": "",
+      "zh": "但是它又回去轉圈圈。"
+     },
+     {
+      "en": "You already stayed up until 2AM last night!",
+      "zh": "你昨晚已經熬夜到兩點。"
+     }
+    ]
+   },
+   {
+    "word": "get",
+    "zh": "得到",
+    "ex": [
+     {
+      "en": "I know, and I really don’t want to do that tonight.",
+      "zh": "我知道，今天晚上真的不想那樣了。"
+     },
+     {
+      "en": "Then give it up.",
+      "zh": "那放棄吧。They are too hard to get.票太難買了。"
+     }
+    ]
+   },
+   {
+    "word": "fan",
+    "zh": "歌迷，或是影迷",
+    "ex": [
+     {
+      "en": "Give up? Never!",
+      "zh": "放棄?絕不! I’ve waited for them forever! 我等他們一輩子了!"
+     },
+     {
+      "en": "Wow, you really are a true fan !",
+      "zh": "哇，你還真的是忠實歌迷!"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很常用。ticket門票    stay up熬夜    get得到    fan歌迷，或是影迷"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where are more and more fans of singers going?",
+   "opts": [
+    "Online",
+    "Malls",
+    "Temples"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who do fans ask for good tickets?",
+   "opts": [
+    "Matsu",
+    "Yue Lao",
+    "Their favorite singers"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do some fans give?",
+   "opts": [
+    "Pictures of their favorite singers",
+    "Money for good tickets",
+    "Concerts for other fans"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Fans Go to Temples for Concert Tickets",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260714NK.mp3"
+}

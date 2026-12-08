@@ -1,0 +1,197 @@
+{
+ "date": "2026-07-24",
+ "title": "U.S. Baseball Teams Have Taiwan Days",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/123208680/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F80abcd69-1fe3-cbe0-8772-455a6d0f20f9.mp3",
+ "dur": 325,
+ "zh": "台灣人跟美國人都愛棒球，有些美國棒球隊會有「台灣日」！",
+ "en": "Taiwan loves baseball! The U.S. loves baseball! We’re friends. So some U.S. baseball teams have Taiwan Days!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Taiwan loves baseball!",
+     "The U.S. loves baseball!",
+     "We’re friends.",
+     "So some U.S."
+    ],
+    [
+     "baseball teams have Taiwan Days!"
+    ]
+   ],
+   "zh": "台灣人跟美國人都愛棒球，有些美國棒球隊會有「台灣日」！"
+  },
+  {
+   "paras": [
+    [
+     "One New York team's Taiwan Day is this Sunday.",
+     "This is its twenty-second one!"
+    ],
+    [
+     "Wow!",
+     "Fans buy a Taiwan Day ticket.",
+     "They get a baseball shirt too!",
+     "\"Taiwan\""
+    ],
+    [
+     "and \"1\" are on the back."
+    ]
+   ],
+   "zh": "這禮拜天，一個紐約棒球隊要過他們第二十一個台灣日！球迷買票後會得到一件寫著台灣的一號球衣！"
+  },
+  {
+   "paras": [
+    [
+     "Kjell Lindgren will help throw the first ball.",
+     "He is an astronaut.",
+     "He went to"
+    ],
+    [
+     "space!",
+     "He was born in Taipei.",
+     "His mom is from Taiwan!"
+    ]
+   ],
+   "zh": "這場比賽由太空人凱爾·林格倫 (Kjell Lindgren) 來開球。他在台北出生，媽媽也是台灣人！"
+  },
+  {
+   "paras": [
+    [
+     "The Arizona team's Taiwan Day is next month!",
+     "This is its third one!"
+    ]
+   ],
+   "zh": "亞利桑那州的職棒隊伍也會在下個月舉辦他們的第三屆台灣日！"
+  },
+  {
+   "paras": [
+    [
+     "Fans buy a Taiwan Day ticket.",
+     "They also get a baseball shirt!",
+     "\"Taiwan\" and"
+    ],
+    [
+     "\"8\" are on the back."
+    ]
+   ],
+   "zh": "買台灣日的票的球迷會獲得一件寫著台灣的八號球衣！"
+  },
+  {
+   "paras": [
+    [
+     "Many fans will look for player number seven.",
+     "That's Corbin Carroll.",
+     "His mom"
+    ],
+    [
+     "is from Taiwan!",
+     "Corbin is very fast!",
+     "He's great at stealing bases!",
+     "And he"
+    ],
+    [
+     "hits a lot of home runs!"
+    ]
+   ],
+   "zh": "很多粉絲也會尋找背號是七號的外野手卡洛爾，他的母親是台灣人，他很會盜壘，也打出過好多次全壘打!"
+  },
+  {
+   "paras": [
+    [
+     "Good friends learn more about each other.",
+     "At Taiwan Day games, U.S. and"
+    ],
+    [
+     "Taiwanese fans learn more about each other."
+    ]
+   ],
+   "zh": "在台灣日的比賽中，美國球迷和台灣球迷都能更了解對方！"
+  },
+  {
+   "paras": [
+    [
+     "Baseball is helping Taiwan and the U.S. be good friends!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "很多台灣人移居美國亞利桑那州，那裏的棒球隊也注意到這一點。",
+  "items": [
+   {
+    "word": "home run",
+    "zh": "全壘打。 I hope we can see three home runs tonight! 我希望今晚看到三支全壘打。I’m",
+    "ex": [
+     {
+      "en": "sure we can.",
+      "zh": "一定可以。"
+     }
+    ]
+   },
+   {
+    "word": "fast",
+    "zh": "快速的。He was so fast the last time he hit one! 他上次打到時速度超快的!",
+    "ex": []
+   },
+   {
+    "word": "player",
+    "zh": "選手。Have you ever thought of being a baseball player? 你有想過當棒球選手嗎?Me?",
+    "ex": [
+     {
+      "en": "Half of the time I didn’t know where the ball was!",
+      "zh": "我? 一半的時間我都不知道球在哪裡!"
+     }
+    ]
+   },
+   {
+    "word": "look for",
+    "zh": "尋找。 That makes two of us.我跟你一樣。 I’m often looking for the",
+    "ex": [
+     {
+      "en": "ball.",
+      "zh": "我經常都在找球。"
+     },
+     {
+      "en": "Do you enjoy baseball games?",
+      "zh": "來一起讀單字。home run 全壘打 fast 快速的 player 選手 look"
+     },
+     {
+      "en": "for",
+      "zh": "尋找"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who will be at New York's Taiwan Day?",
+   "opts": [
+    "Corbin Carroll",
+    "Kjell Lindgren",
+    "Stuart Fairchild"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What is on the back of the Taiwan Day baseball shirts?",
+   "opts": [
+    "\"Taiwan\"",
+    "\"Taiwan Day\"",
+    "\"Taiwan” and “U.S.A.\""
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who is Corbin?",
+   "opts": [
+    "A baseball player from Taiwan",
+    "Player number 7",
+    "Player number 8"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "US Baseball Teams Have Taiwan Days",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260723NK.mp3"
+}

@@ -1,0 +1,227 @@
+{
+ "date": "2025-10-28",
+ "title": "Man Travels Around the World-Again!",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110268526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-27%2F118be342-3027-1c28-0150-65cc02c82b4b.mp3",
+ "dur": 324,
+ "zh": "旅行的方式有很多種，每一種都很有趣！有一名男子已經環遊世界兩次了！",
+ "en": "Traveling is fun. You can travel by plane. You can travel by train or boat. And you can travel around the world! One man travels a lot. He traveled around the world two times!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Traveling is fun.",
+     "You can travel by plane.",
+     "You can travel by train or boat."
+    ],
+    [
+     "And you can travel around the world!",
+     "One man travels a lot.",
+     "He traveled"
+    ],
+    [
+     "around the world two times!"
+    ]
+   ],
+   "zh": "旅行的方式有很多種，每一種都很有趣！有一名男子已經環遊世界兩次了！"
+  },
+  {
+   "paras": [
+    [
+     "The first time, the man rode a bicycle for eight months!",
+     "He rode 29,000"
+    ],
+    [
+     "kilometers.",
+     "Wow!"
+    ]
+   ],
+   "zh": "他第一次環遊世界時騎了八個月的腳踏車才達成目標！"
+  },
+  {
+   "paras": [
+    [
+     "The second time, he flew a very, very small plane for six months!",
+     "He flew 122"
+    ],
+    [
+     "flights!",
+     "Whoa!"
+    ]
+   ],
+   "zh": "第二次環遊世界時，他選擇用一台小飛機旅行。"
+  },
+  {
+   "paras": [
+    [
+     "Now the man is traveling around the world again.",
+     "He is sailing a small boat"
+    ],
+    [
+     "for nine months!",
+     "He is sailing 50,000 kilometers!",
+     "Whew!"
+    ]
+   ],
+   "zh": "他又要環遊世界了！這一次，他要挑戰開船九個月，總航線長達五萬公里！"
+  },
+  {
+   "paras": [
+    [
+     "On his bicycle, and in his plane, the man had no free time.",
+     "On his boat, he"
+    ],
+    [
+     "has lots of free time.",
+     "So he has video calls with many schools around the"
+    ],
+    [
+     "world.",
+     "He talks about traveling!"
+    ]
+   ],
+   "zh": "騎腳踏車和開飛機時他非常忙。但現在在船上，他有時間和世界各處的學生視訊，分享旅行的心得！"
+  },
+  {
+   "paras": [
+    [
+     "Oh!",
+     "If he finishes traveling around the world on his boat, guess what?",
+     "He"
+    ],
+    [
+     "will be the first person to travel around the world by land, air, and sea!"
+    ],
+    [
+     "Woah!"
+    ]
+   ],
+   "zh": "如果他這次成功了，他就會成為第一個用陸海空三種方式環遊世界的人！"
+  },
+  {
+   "paras": [
+    [
+     "This man likes to travel very much.",
+     "What will he do next?",
+     "Make a guess!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "用各種方式環遊世界，是很大的挑戰。",
+  "items": [
+   {
+    "word": "first time",
+    "zh": "第一次",
+    "ex": [
+     {
+      "en": "The first time I went to South Africa,",
+      "zh": "我第一次去南非時，"
+     },
+     {
+      "en": "I thought I'd never go back again.",
+      "zh": "以為再也不會回去了。"
+     },
+     {
+      "en": "Why not?",
+      "zh": "為什麼不呢?"
+     },
+     {
+      "en": "It's too far away.",
+      "zh": "太遠了!"
+     }
+    ]
+   },
+   {
+    "word": "boat",
+    "zh": "船",
+    "ex": [
+     {
+      "en": "I flew for 25 hours!",
+      "zh": "我飛了25個鐘頭!"
+     },
+     {
+      "en": "But you did go back?",
+      "zh": "但是你有回去?"
+     },
+     {
+      "en": "Yeah, the second time I went there by boat.",
+      "zh": "有，第二次我是搭船去的。"
+     },
+     {
+      "en": "Wow, that must be a long trip!",
+      "zh": "哇，一定是很長的旅行!"
+     }
+    ]
+   },
+   {
+    "word": "next",
+    "zh": "下一個",
+    "ex": [
+     {
+      "en": "It was.",
+      "zh": "是的。"
+     },
+     {
+      "en": "After that, I told myself I have to take a plane next time.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "之後我告訴自己下次一定要搭飛機。"
+     }
+    ]
+   },
+   {
+    "word": "travel",
+    "zh": "旅行",
+    "ex": [
+     {
+      "en": "Will you travel to South Africa one more time?",
+      "zh": "你會再去一次南非嗎?"
+     },
+     {
+      "en": "Absolutely not!",
+      "zh": "絕對不去。"
+     },
+     {
+      "en": "I'm thinking of the South Pole.",
+      "zh": "我在考慮南極。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many times did the man travel around the world?",
+   "opts": [
+    "One time",
+    "Two times",
+    "Eight times"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How did the man travel around the world the first time?",
+   "opts": [
+    "By land",
+    "By air",
+    "By ocean"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How did the man travel around the world by land?",
+   "opts": [
+    "By train",
+    "By car",
+    "By bicycle"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Man Travels Around the World-Again!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251027NK.mp3"
+}
