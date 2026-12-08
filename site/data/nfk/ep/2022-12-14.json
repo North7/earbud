@@ -16,7 +16,23 @@
      "I have to walk up the stairs every day!"
     ]
    ],
-   "zh": "我住在沒有電梯的五樓，每天都要爬樓梯。"
+   "zh": "我住在沒有電梯的五樓，每天都要爬樓梯。",
+   "t": [
+    [
+     11.63,
+     23.26,
+     24.72,
+     28.3
+    ]
+   ],
+   "e": [
+    [
+     23.26,
+     24.23,
+     27.85,
+     31.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +40,17 @@
      "But at least my building is not very tall, and it's not getting any taller!"
     ]
    ],
-   "zh": "至少我這個公寓大樓沒有很高，也不會再更高。"
+   "zh": "至少我這個公寓大樓沒有很高，也不會再更高。",
+   "t": [
+    [
+     34.44
+    ]
+   ],
+   "e": [
+    [
+     42.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "Did you know there's a building in Taoyuan that's been slowly growing taller for 33 years?!"
     ]
    ],
-   "zh": "你知道桃園有一棟樓，已經連續長高33年了嗎？"
+   "zh": "你知道桃園有一棟樓，已經連續長高33年了嗎？",
+   "t": [
+    [
+     48.04
+    ]
+   ],
+   "e": [
+    [
+     56.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,19 @@
      "Locals say they've been watching it grow since they were kids."
     ]
    ],
-   "zh": "有人叫他「龍潭怪怪屋」。當地的居民說，這棟樓從他們小時候就在蓋了。"
+   "zh": "有人叫他「龍潭怪怪屋」。當地的居民說，這棟樓從他們小時候就在蓋了。",
+   "t": [
+    [
+     62.32,
+     66.28
+    ]
+   ],
+   "e": [
+    [
+     66.07,
+     70.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +98,19 @@
      "One man said it looked so spooky, he thought it was haunted!"
     ]
    ],
-   "zh": "裡面還有怪怪的樓梯跟高塔，有人以為它是鬼屋。"
+   "zh": "裡面還有怪怪的樓梯跟高塔，有人以為它是鬼屋。",
+   "t": [
+    [
+     79.98,
+     85.42
+    ]
+   ],
+   "e": [
+    [
+     85.23,
+     90.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +119,19 @@
      "They say it looks really crazy, like it could just stand up and walk away!"
     ]
    ],
-   "zh": "網路上有人叫它「霍爾的移動城堡」，覺得它好像可以站起來走動！"
+   "zh": "網路上有人叫它「霍爾的移動城堡」，覺得它好像可以站起來走動！",
+   "t": [
+    [
+     90.96,
+     102.92
+    ]
+   ],
+   "e": [
+    [
+     102.61,
+     108.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +140,19 @@
      "And, when he was 35, he finally had enough to begin building his \"dream castle in the sky\", like he always wanted."
     ]
    ],
-   "zh": "35 歲的時候，他終於存到足夠的錢讓房子開工！"
+   "zh": "35 歲的時候，他終於存到足夠的錢讓房子開工！",
+   "t": [
+    [
+     117.46,
+     120.04
+    ]
+   ],
+   "e": [
+    [
+     119.97,
+     129.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +161,19 @@
      "Every year he adds something new, and every year it gets taller and taller!"
     ]
    ],
-   "zh": "33 年過去，房子還在蓋！每一年他都在上面蓋新的東西，越蓋越高！"
+   "zh": "33 年過去，房子還在蓋！每一年他都在上面蓋新的東西，越蓋越高！",
+   "t": [
+    [
+     138.32,
+     141.92
+    ]
+   ],
+   "e": [
+    [
+     141.75,
+     148.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +185,25 @@
      "Taiwan's Weird Building, the castle that keeps on growing!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     158.34,
+     168.2
+    ],
+    [
+     171.32
+    ]
+   ],
+   "e": [
+    [
+     167.83,
+     170.95
+    ],
+    [
+     176.25
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -111,7 +225,8 @@
       "en": "They have high towers and many stairs.",
       "zh": "它們有高塔，還有很多樓梯。"
      }
-    ]
+    ],
+    "t": 184.5
    },
    {
     "word": "haunted",
@@ -129,7 +244,8 @@
       "en": "You are weird, you know.",
       "zh": "你很奇怪耶，你知道嗎。"
      }
-    ]
+    ],
+    "t": 199.3
    },
    {
     "word": "crazy",
@@ -167,7 +283,8 @@
       "en": "crazy",
       "zh": "瘋狂的"
      }
-    ]
+    ],
+    "t": 216.88
    }
   ]
  },
@@ -175,18 +292,22 @@
   {
    "q": "Where is Taiwan's \"Weird Building\"? A: Tainan B: Taoyuan C: Taipei",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.22
   },
   {
    "q": "How old was the owner when he began building? A: 33 B: 34 C: 35",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 263.48
   },
   {
    "q": "Right now, how tall is the building? A: 19 floors B: 90 floors C: 9 floors",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 276.39
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.914
 }

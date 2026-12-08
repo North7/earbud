@@ -16,7 +16,23 @@
      "You can even hear another language."
     ]
    ],
-   "zh": "你喜歡旅遊嗎？去別的國家，會碰到不同的食物、人，還有語言！"
+   "zh": "你喜歡旅遊嗎？去別的國家，會碰到不同的食物、人，還有語言！",
+   "t": [
+    [
+     18.78,
+     21.66,
+     24.78,
+     28.5
+    ]
+   ],
+   "e": [
+    [
+     21.37,
+     24.39,
+     28.5,
+     31.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +44,25 @@
      "What if you didn't come home for 40 years?"
     ]
    ],
-   "zh": "旅行後回家的感覺也很棒。但如果四十年回不了家，會怎麼樣？"
+   "zh": "旅行後回家的感覺也很棒。但如果四十年回不了家，會怎麼樣？",
+   "t": [
+    [
+     39.08
+    ],
+    [
+     45.74,
+     50.7
+    ]
+   ],
+   "e": [
+    [
+     45.49
+    ],
+    [
+     50.45,
+     54.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,25 @@
      "When he was young, he worked on a boat catching fish."
     ]
    ],
-   "zh": "台灣有一個陳先生，他年輕的時候在船上當漁夫。"
+   "zh": "台灣有一個陳先生，他年輕的時候在船上當漁夫。",
+   "t": [
+    [
+     62.44,
+     67.18
+    ],
+    [
+     68.76
+    ]
+   ],
+   "e": [
+    [
+     67.09,
+     68.43
+    ],
+    [
+     72.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,19 @@
      "Mr Chen went into town to make friends with the island people."
     ]
    ],
-   "zh": "他的船去了一個西班牙附近的小島，他進城去交朋友。"
+   "zh": "他的船去了一個西班牙附近的小島，他進城去交朋友。",
+   "t": [
+    [
+     79.32,
+     83.1
+    ]
+   ],
+   "e": [
+    [
+     82.87,
+     87.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +122,19 @@
      "When he woke up, his boat was gone."
     ]
    ],
-   "zh": "後來在島上睡著了。當他醒來的時候，他的船已經離開了。"
+   "zh": "後來在島上睡著了。當他醒來的時候，他的船已經離開了。",
+   "t": [
+    [
+     91.46,
+     96.48
+    ]
+   ],
+   "e": [
+    [
+     96.43,
+     99.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +147,27 @@
      "He even got married and had seven kids."
     ]
    ],
-   "zh": "他只好在那邊學西班牙文，後來成為了廚師，還結婚，有了七個小孩！"
+   "zh": "他只好在那邊學西班牙文，後來成為了廚師，還結婚，有了七個小孩！",
+   "t": [
+    [
+     105.66,
+     110.14
+    ],
+    [
+     111.94,
+     117.28
+    ]
+   ],
+   "e": [
+    [
+     110.13,
+     111.94
+    ],
+    [
+     117.15,
+     120.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +175,17 @@
      "He stayed on that island for 40 years."
     ]
    ],
-   "zh": "他在那邊生活了 40 年！"
+   "zh": "他在那邊生活了 40 年！",
+   "t": [
+    [
+     124.64
+    ]
+   ],
+   "e": [
+    [
+     133.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +193,17 @@
      "Recently, he met another Taiwanese person, who helped Mr Chen call his family."
     ]
    ],
-   "zh": "最近他碰到了一個台灣人，終於幫他連絡到家人。"
+   "zh": "最近他碰到了一個台灣人，終於幫他連絡到家人。",
+   "t": [
+    [
+     136.16
+    ]
+   ],
+   "e": [
+    [
+     143.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -96,7 +212,19 @@
      "He knows it's never too late to come home!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.46,
+     153.8
+    ]
+   ],
+   "e": [
+    [
+     153.65,
+     158.45
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -130,7 +258,8 @@
       "en": "Yes!",
       "zh": "是的！"
      }
-    ]
+    ],
+    "t": 165.88
    },
    {
     "word": "food",
@@ -144,7 +273,8 @@
       "en": "It's spicy but tasty.",
       "zh": "很辛辣但是很好吃。"
      }
-    ]
+    ],
+    "t": 190.36
    },
    {
     "word": "chef",
@@ -158,7 +288,8 @@
       "en": "He's been to Taiwan before.",
       "zh": "他來過台灣。"
      }
-    ]
+    ],
+    "t": 201.76
    },
    {
     "word": "interesting",
@@ -196,7 +327,8 @@
       "en": "interesting",
       "zh": "有趣的"
      }
-    ]
+    ],
+    "t": 212.2
    }
   ]
  },
@@ -204,18 +336,22 @@
   {
    "q": "Why did Mr. Chen leave his boat? A: To go catch fish B: To go make friends C: To go eat dinner",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 247.8
   },
   {
    "q": "Where did Mr. Chen spend 40 years? A: Japan B: Canada C: Spain",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 262.08
   },
   {
    "q": "What does Mr. Chen want to do now? A: Come back to Taiwan B: Fall asleep C: Get married",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.7
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.97
 }

@@ -15,7 +15,21 @@
      "I've only been outside for 5 minutes and I already have 5 mosquito bites!"
     ]
    ],
-   "zh": "才五分鐘，我就被蚊子叮了五個包！"
+   "zh": "才五分鐘，我就被蚊子叮了五個包！",
+   "t": [
+    [
+     11.28,
+     22.57,
+     25.95
+    ]
+   ],
+   "e": [
+    [
+     22.57,
+     24.76,
+     32.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +41,25 @@
      "Scientists found out mosquitoes do like some people more than others."
     ]
    ],
-   "zh": "科學家說，蚊子真的特別喜歡叮某一些人。"
+   "zh": "科學家說，蚊子真的特別喜歡叮某一些人。",
+   "t": [
+    [
+     32.01
+    ],
+    [
+     45.59,
+     48.49
+    ]
+   ],
+   "e": [
+    [
+     45.38
+    ],
+    [
+     47.46,
+     53.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "That's how they can find us and bite us!"
     ]
    ],
-   "zh": "牠們可以看到我們呼出去的氣來找到我們，然後進攻咬我們。"
+   "zh": "牠們可以看到我們呼出去的氣來找到我們，然後進攻咬我們。",
+   "t": [
+    [
+     59.55,
+     64.35
+    ]
+   ],
+   "e": [
+    [
+     64.0,
+     67.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "Smell!"
     ]
    ],
-   "zh": "科學家說，蚊子還可以聞到人在哪裡。"
+   "zh": "科學家說，蚊子還可以聞到人在哪裡。",
+   "t": [
+    [
+     74.77,
+     81.31
+    ]
+   ],
+   "e": [
+    [
+     81.31,
+     82.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,17 @@
      "All human bodies have a smell."
     ]
    ],
-   "zh": "人的身體都有一個味道。"
+   "zh": "人的身體都有一個味道。",
+   "t": [
+    [
+     88.89
+    ]
+   ],
+   "e": [
+    [
+     91.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +129,21 @@
      "And when they smell that special smell, it's like chocolate and candy for them!"
     ]
    ],
-   "zh": "我們聞不出來，但是蚊子可以。有一些味道對牠們來說就像是巧克力跟糖果！"
+   "zh": "我們聞不出來，但是蚊子可以。有一些味道對牠們來說就像是巧克力跟糖果！",
+   "t": [
+    [
+     94.49,
+     98.59,
+     103.21
+    ]
+   ],
+   "e": [
+    [
+     98.2,
+     102.7,
+     110.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "There's nothing we can do to change our smell, but maybe we can find new ways to cover the smell, to make mosquitoes stay away."
     ]
    ],
-   "zh": "我們不能改變我們的味道，但也許可以遮掉一些。"
+   "zh": "我們不能改變我們的味道，但也許可以遮掉一些。",
+   "t": [
+    [
+     120.67
+    ]
+   ],
+   "e": [
+    [
+     132.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +174,27 @@
      "These mosquitoes love me, but I don't love them!"
     ]
    ],
-   "zh": "這些蚊子真的很愛我，但我並不是很愛牠們。"
+   "zh": "這些蚊子真的很愛我，但我並不是很愛牠們。",
+   "t": [
+    [
+     137.11
+    ],
+    [
+     140.57,
+     142.15,
+     144.01
+    ]
+   ],
+   "e": [
+    [
+     139.34
+    ],
+    [
+     141.7,
+     143.3,
+     148.64
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +216,8 @@
       "en": "Why don't they just go away?",
       "zh": "牠們怎麼就是不走開？"
      }
-    ]
+    ],
+    "t": 163.01
    },
    {
     "word": "human body",
@@ -120,7 +231,8 @@
       "en": "And they like us, two warm human bodies.",
       "zh": "而且蚊子喜歡我們，兩具溫暖的人體。"
      }
-    ]
+    ],
+    "t": 178.41
    },
    {
     "word": "smell",
@@ -138,7 +250,8 @@
       "en": "They'll smell you even faster.",
       "zh": "牠們會更快聞到你。"
      }
-    ]
+    ],
+    "t": 198.95
    },
    {
     "word": "bite",
@@ -172,7 +285,8 @@
       "en": "bite",
       "zh": "叮咬"
      }
-    ]
+    ],
+    "t": 214.99
    }
   ]
  },
@@ -180,18 +294,22 @@
   {
    "q": "What can mosquitoes do? A: Eat pizza B: See and smell people C: Read books",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 242.73
   },
   {
    "q": "What did scientists learn about mosquitoes? A: They like some people's smell B: They like some people's hair C: They like some people's shoes",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.49
   },
   {
    "q": "What are scientists trying to do? A: Cover people's smell B: See people in the dark C: Talk to mosquitoes",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.09
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.956
 }

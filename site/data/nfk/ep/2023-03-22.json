@@ -15,7 +15,21 @@
      "Does it mean we should all go take a bath and splash water everywhere?"
     ]
    ],
-   "zh": "今天是世界水資源日！這是甚麼意思？叫我們去泡澡、到處潑水嗎？"
+   "zh": "今天是世界水資源日！這是甚麼意思？叫我們去泡澡、到處潑水嗎？",
+   "t": [
+    [
+     19.24,
+     22.48,
+     24.06
+    ]
+   ],
+   "e": [
+    [
+     22.23,
+     23.79,
+     28.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,19 @@
      "In fact, World Water Day is about taking care of our fresh water."
     ]
    ],
-   "zh": "不是喔！世界水資源日要我們好好珍惜淡水資源。"
+   "zh": "不是喔！世界水資源日要我們好好珍惜淡水資源。",
+   "t": [
+    [
+     35.32,
+     37.14
+    ]
+   ],
+   "e": [
+    [
+     36.67,
+     42.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "It can come from the ground, or it can fall from the sky."
     ]
    ],
-   "zh": "淡水從哪裡來？它可以來自地下，也可以是從天上。"
+   "zh": "淡水從哪裡來？它可以來自地下，也可以是從天上。",
+   "t": [
+    [
+     42.74,
+     51.48
+    ]
+   ],
+   "e": [
+    [
+     51.33,
+     55.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,21 @@
      "Recently, California has had two big problems with water."
     ]
    ],
-   "zh": "我們如何保護我們的淡水？最近，加州碰到了兩個水資源的問題。"
+   "zh": "我們如何保護我們的淡水？最近，加州碰到了兩個水資源的問題。",
+   "t": [
+    [
+     62.34,
+     65.58,
+     69.48
+    ]
+   ],
+   "e": [
+    [
+     65.45,
+     68.97,
+     75.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +105,21 @@
      "For many years, there has not been enough fresh water in California!"
     ]
    ],
-   "zh": "一個問題是乾旱。 加州好幾年以來，一直沒有足夠的淡水！"
+   "zh": "一個問題是乾旱。 加州好幾年以來，一直沒有足夠的淡水！",
+   "t": [
+    [
+     82.44,
+     84.3,
+     87.26
+    ]
+   ],
+   "e": [
+    [
+     84.3,
+     87.07,
+     91.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +129,21 @@
      "The water came down too fast, and flooded many places."
     ]
    ],
-   "zh": "但今年冬天，加州碰到了相反的問題。今年下了大豪雨，很多地方都淹水了。"
+   "zh": "但今年冬天，加州碰到了相反的問題。今年下了大豪雨，很多地方都淹水了。",
+   "t": [
+    [
+     98.48,
+     103.42,
+     105.7
+    ]
+   ],
+   "e": [
+    [
+     103.13,
+     105.39,
+     110.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +152,19 @@
      "If they can save the water from the rainstorms, they can use it again later when it gets too dry."
     ]
    ],
-   "zh": "加州有一些人想到，如果可以把豪雨的水存起來，以後就可以在乾旱時候用了。"
+   "zh": "加州有一些人想到，如果可以把豪雨的水存起來，以後就可以在乾旱時候用了。",
+   "t": [
+    [
+     119.12,
+     123.72
+    ]
+   ],
+   "e": [
+    [
+     123.72,
+     131.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +174,21 @@
      "Later, when the weather is dry again, they can use it to water trees and gardens."
     ]
    ],
-   "zh": "他們盡可能把水蒐集起來，存在桶子裡面。當天氣又變乾時，那些水就可以用來澆花。"
+   "zh": "他們盡可能把水蒐集起來，存在桶子裡面。當天氣又變乾時，那些水就可以用來澆花。",
+   "t": [
+    [
+     140.2,
+     143.7,
+     146.88
+    ]
+   ],
+   "e": [
+    [
+     143.59,
+     146.37,
+     152.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +197,19 @@
      "Today, on World Water Day, let's remember to use our water well!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     163.76,
+     166.82
+    ]
+   ],
+   "e": [
+    [
+     166.65,
+     171.91
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -113,7 +231,8 @@
       "en": "Why not? I'll sleep better.",
       "zh": "為什麼不呢?我會睡得比較好。"
      }
-    ]
+    ],
+    "t": 179.68
    },
    {
     "word": "drought",
@@ -131,7 +250,8 @@
       "en": "",
       "zh": "我知道，我已經停止給樹澆水了。"
      }
-    ]
+    ],
+    "t": 193.9
    },
    {
     "word": "save",
@@ -149,7 +269,8 @@
       "en": "And the water may kill my trees.",
       "zh": "那些水有可能弄死我的樹。"
      }
-    ]
+    ],
+    "t": 208.06
    },
    {
     "word": "dry",
@@ -183,7 +304,8 @@
       "en": "dry",
       "zh": "乾掉"
      }
-    ]
+    ],
+    "t": 225.16
    }
   ]
  },
@@ -191,18 +313,22 @@
   {
    "q": "What day is today? A: World Whale Day B: World Wind Day C: World Water Day",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 255.44
   },
   {
    "q": "What happened in California this winter? A: Rainstorms B: Hurricanes C: Tsunamis",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.08
   },
   {
    "q": "What did Californians do with all the water that fell? A: Take a bath B: Save it for later C: Splash it everywhere",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 281.62
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.961
 }

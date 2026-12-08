@@ -13,7 +13,17 @@
      "I was almost late! 我差一點遲到了！"
     ]
    ],
-   "zh": "My bus was late! 我的公車晚來了！"
+   "zh": "My bus was late! 我的公車晚來了！",
+   "t": [
+    [
+     23.27
+    ]
+   ],
+   "e": [
+    [
+     26.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +38,31 @@
      "But sometimes there's a lot of traffic and it's not safe for kids to cycle to school, especially in busy cities."
     ]
    ],
-   "zh": "騎腳踏車上學也很不錯，但是在車流量大的時候，對小孩就不安全。"
+   "zh": "騎腳踏車上學也很不錯，但是在車流量大的時候，對小孩就不安全。",
+   "t": [
+    [
+     33.05,
+     35.55,
+     38.01,
+     39.53
+    ],
+    [
+     44.55,
+     47.57
+    ]
+   ],
+   "e": [
+    [
+     35.24,
+     37.64,
+     39.2,
+     43.98
+    ],
+    [
+     47.36,
+     57.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +71,19 @@
      "And there people had an idea to help kids ride bikes to school safely."
     ]
    ],
-   "zh": "西班牙大城市 巴塞隆納的居民想出了一個好主意，讓小朋友能安全騎腳踏車上學。"
+   "zh": "西班牙大城市 巴塞隆納的居民想出了一個好主意，讓小朋友能安全騎腳踏車上學。",
+   "t": [
+    [
+     66.59,
+     71.65
+    ]
+   ],
+   "e": [
+    [
+     70.52,
+     78.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,25 @@
      "Police cars go in front and behind the Bike Bus to keep everyone safe!"
     ]
    ],
-   "zh": "這個主意叫做【腳踏車巴士】，它是很多人一起騎腳踏車或是溜冰，腳踏車巴士佔據了整條馬路!而且誰都可以參加喔，警察會開車在前後保護大家！"
+   "zh": "這個主意叫做【腳踏車巴士】，它是很多人一起騎腳踏車或是溜冰，腳踏車巴士佔據了整條馬路!而且誰都可以參加喔，警察會開車在前後保護大家！",
+   "t": [
+    [
+     88.19,
+     90.87,
+     97.19,
+     100.17,
+     107.81
+    ]
+   ],
+   "e": [
+    [
+     90.64,
+     96.64,
+     99.7,
+     107.54,
+     113.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +121,17 @@
      "Kids can just get off the Bike Bus when they get to their school."
     ]
    ],
-   "zh": "到了學校…孩子們就【可以下車】了。"
+   "zh": "到了學校…孩子們就【可以下車】了。",
+   "t": [
+    [
+     126.93
+    ]
+   ],
+   "e": [
+    [
+     137.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +144,27 @@
      "And a great way to get to school!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.71,
+     143.29
+    ],
+    [
+     145.93,
+     148.25
+    ]
+   ],
+   "e": [
+    [
+     142.94,
+     145.44
+    ],
+    [
+     148.25,
+     151.84
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +186,8 @@
       "en": "I enjoy riding fast with my friends.",
       "zh": "我喜歡跟朋友一起騎快車。"
      }
-    ]
+    ],
+    "t": 158.81
    },
    {
     "word": "Safe",
@@ -114,7 +209,8 @@
       "en": "And traffic police keep us safe.",
       "zh": "交通警察也會保護我們安全。"
      }
-    ]
+    ],
+    "t": 176.59
    },
    {
     "word": "Take",
@@ -132,7 +228,8 @@
       "en": "Take a taxi then.",
       "zh": "那你就坐計程車吧。"
      }
-    ]
+    ],
+    "t": 193.75
    },
    {
     "word": "Get off",
@@ -166,7 +263,8 @@
       "en": "get off",
       "zh": "下車"
      }
-    ]
+    ],
+    "t": 204.35
    }
   ]
  },
@@ -174,18 +272,22 @@
   {
    "q": "Why is it unsafe to cycle to school in some places? A: Because it's too far B: Because there is too much traffic C: Because there are too many banana skins",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 238.49
   },
   {
    "q": "What idea did people have to keep kids safe? A: The Bike Bus B: The Cycle Taxi C: The Bicycle Train",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 257.14
   },
   {
    "q": "Where is this happening? A: Seoul B: Hualien C: Barcelona",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 273.8
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.96
 }

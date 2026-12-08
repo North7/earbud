@@ -20,7 +20,31 @@
      "The cat family has big cats, like lions and tigers, and small cats, like my cat."
     ]
    ],
-   "zh": "大型貓科動物包含獅子老虎，小型的就是家貓。"
+   "zh": "大型貓科動物包含獅子老虎，小型的就是家貓。",
+   "t": [
+    [
+     11.47
+    ],
+    [
+     22.94,
+     24.7,
+     25.78,
+     32.58,
+     33.72
+    ]
+   ],
+   "e": [
+    [
+     22.94
+    ],
+    [
+     24.43,
+     25.78,
+     32.25,
+     33.45,
+     42.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +56,25 @@
      "It's a small wild cat that hunts birds, and mice, and well... any small"
     ]
    ],
-   "zh": "animal they can catch. 牠是野貓，什麼小動物牠都吃。"
+   "zh": "animal they can catch. 牠是野貓，什麼小動物牠都吃。",
+   "t": [
+    [
+     48.52,
+     59.52
+    ],
+    [
+     62.92
+    ]
+   ],
+   "e": [
+    [
+     59.21,
+     62.67
+    ],
+    [
+     70.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +82,17 @@
      "The best hunter in the cat family is called the \"black-footed cat\"."
     ]
    ],
-   "zh": "貓科裡面最厲害的獵人是黑足貓，牠的腳是黑色的。"
+   "zh": "貓科裡面最厲害的獵人是黑足貓，牠的腳是黑色的。",
+   "t": [
+    [
+     76.14
+    ]
+   ],
+   "e": [
+    [
+     82.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +105,27 @@
      "The black-footed cat is a much better hunter than a lion!"
     ]
    ],
-   "zh": "黑足貓每天晚上都出去獵殺很多小動物，比獅子還要猛喔！"
+   "zh": "黑足貓每天晚上都出去獵殺很多小動物，比獅子還要猛喔！",
+   "t": [
+    [
+     88.66,
+     95.8
+    ],
+    [
+     99.2,
+     110.32
+    ]
+   ],
+   "e": [
+    [
+     95.49,
+     98.69
+    ],
+    [
+     110.32,
+     115.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,25 @@
      "No hunting for you... good kitty!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     123.38,
+     128.56,
+     129.66,
+     133.16,
+     138.38
+    ]
+   ],
+   "e": [
+    [
+     128.29,
+     129.55,
+     132.81,
+     138.38,
+     142.47
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +177,8 @@
       "en": "Big cats like tigers.",
       "zh": "大型貓科動物，比如說老虎。"
      }
-    ]
+    ],
+    "t": 152.54
    },
    {
     "word": "Night",
@@ -105,7 +196,8 @@
       "en": "So you live like a bat?",
       "zh": "所以你的生活像蝙蝠？"
      }
-    ]
+    ],
+    "t": 174.52
    },
    {
     "word": "Better",
@@ -119,7 +211,8 @@
       "en": "Cats.",
       "zh": "貓咪。"
      }
-    ]
+    ],
+    "t": 188.0
    },
    {
     "word": "Best",
@@ -157,7 +250,8 @@
       "en": "best",
       "zh": "最好的"
      }
-    ]
+    ],
+    "t": 198.0
    }
   ]
  },
@@ -165,18 +259,22 @@
   {
    "q": "What animals are part of the cat family? A: Dogs, rabbits, and ducks B: Hippos, eagles, and turtles C: Lions, tigers, and cheetahs",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 230.96
   },
   {
    "q": "What's the name of the best hunter in the cat family? A: The black-footed cat B: The green-finger cat C: The yellow mountain bear",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 249.2
   },
   {
    "q": "How big is the best hunter in the cat family? A: About the same size as an elephant B: About the same size as a tiger C: About the same size as a big pet cat",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 266.99
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

@@ -24,7 +24,39 @@
      "Buy more...yes...more and more! ...It's BLACK FRIDAY!!!!"
     ]
    ],
-   "zh": "趕快買啦！黑色星期五到了！"
+   "zh": "趕快買啦！黑色星期五到了！",
+   "t": [
+    [
+     10.55,
+     15.82,
+     18.46,
+     21.1,
+     21.74,
+     21.86,
+     22.83,
+     23.32,
+     23.56
+    ],
+    [
+     23.8
+    ]
+   ],
+   "e": [
+    [
+     15.82,
+     18.46,
+     21.1,
+     21.74,
+     22.24,
+     22.83,
+     23.33,
+     23.82,
+     24.06
+    ],
+    [
+     28.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +78,45 @@
      "But now many places around the world have a Black Friday."
     ]
    ],
-   "zh": "在美國，黑色星期五指的是感恩節之後的星期五。"
+   "zh": "在美國，黑色星期五指的是感恩節之後的星期五。",
+   "t": [
+    [
+     28.17,
+     32.54,
+     34.3
+    ],
+    [
+     36.42
+    ],
+    [
+     39.52
+    ],
+    [
+     46.72
+    ],
+    [
+     52.92
+    ]
+   ],
+   "e": [
+    [
+     32.54,
+     34.11,
+     35.83
+    ],
+    [
+     38.75
+    ],
+    [
+     46.11
+    ],
+    [
+     52.92
+    ],
+    [
+     57.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +130,29 @@
      "At many, many shops and stores...and also online… you can find good deals and cheap prices."
     ]
    ],
-   "zh": "在那一天很多商店會大減價，大家也會開始採買耶誕節禮物。"
+   "zh": "在那一天很多商店會大減價，大家也會開始採買耶誕節禮物。",
+   "t": [
+    [
+     64.34
+    ],
+    [
+     70.2
+    ],
+    [
+     74.94
+    ]
+   ],
+   "e": [
+    [
+     69.75
+    ],
+    [
+     74.53
+    ],
+    [
+     85.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +163,23 @@
      "In some places in America, people sometimes fight in stores to grab the last cheap toy or whatever… it's really very silly and not very kind."
     ]
    ],
-   "zh": "可是有的地方，有人為了搶最便宜的東西而打架，實在有點誇張，也很不友善。"
+   "zh": "可是有的地方，有人為了搶最便宜的東西而打架，實在有點誇張，也很不友善。",
+   "t": [
+    [
+     93.12
+    ],
+    [
+     97.58
+    ]
+   ],
+   "e": [
+    [
+     97.13
+    ],
+    [
+     110.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +196,35 @@
      "Some Black Friday shoppers go a little crazy and start acting like wild animals!"
     ]
    ],
-   "zh": "大家都喜歡省錢，但為了省錢變得像野獸一樣，就太瘋狂了吧！"
+   "zh": "大家都喜歡省錢，但為了省錢變得像野獸一樣，就太瘋狂了吧！",
+   "t": [
+    [
+     120.14
+    ],
+    [
+     122.96
+    ],
+    [
+     126.2
+    ],
+    [
+     131.4
+    ]
+   ],
+   "e": [
+    [
+     122.63
+    ],
+    [
+     125.57
+    ],
+    [
+     130.87
+    ],
+    [
+     137.19
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +242,8 @@
       "en": "Day sales.",
       "zh": "好了，我也在思考元旦的折扣。"
      }
-    ]
+    ],
+    "t": 162.92
    },
    {
     "word": "Price",
@@ -116,7 +253,8 @@
       "en": "much cheaper for children's clothes.",
       "zh": "兒童的衣服便宜很多。"
      }
-    ]
+    ],
+    "t": 174.56
    },
    {
     "word": "Cheap",
@@ -130,7 +268,8 @@
       "en": "",
       "zh": "四千五百塊。That's really cheap! 那真的很便宜!"
      }
-    ]
+    ],
+    "t": 194.67
    },
    {
     "word": "Shopper",
@@ -152,7 +291,8 @@
       "en": "shopper",
       "zh": "購物者"
      }
-    ]
+    ],
+    "t": 214.78
    }
   ]
  },
@@ -160,18 +300,22 @@
   {
    "q": "What is Black Friday? A: A Halloween Party B: A Friday where the sun never comes up C: A shopping day with super sales",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 234.51
   },
   {
    "q": "What do people do on Black Friday? A: Go shopping at stores or online to find cheap deals! B: Stay at home and prepare for Thanksgiving C: Dress up like pirates and ghosts",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 250.61
   },
   {
    "q": "What's one problem with Black Friday? A: It's too dark B: Some people get too crazy when they go shopping! C: It's on the same day as Thanksgiving",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 270.02
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.946
 }

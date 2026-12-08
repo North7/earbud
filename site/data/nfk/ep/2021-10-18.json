@@ -15,7 +15,21 @@
      "It's already in Taipei City, but the new YouBike system will be ready in New Taipei City at"
     ]
    ],
-   "zh": "the end of this month! 新北市新的微笑單車，月底就可以用了。"
+   "zh": "the end of this month! 新北市新的微笑單車，月底就可以用了。",
+   "t": [
+    [
+     21.36,
+     23.34,
+     28.0
+    ]
+   ],
+   "e": [
+    [
+     22.81,
+     27.57,
+     36.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +42,27 @@
      "There will be seven hundred places in New Taipei City where people can borrow"
     ]
    ],
-   "zh": "these bicycles… 有七百個地方可以租腳踏車。"
+   "zh": "these bicycles… 有七百個地方可以租腳踏車。",
+   "t": [
+    [
+     42.46,
+     51.74,
+     61.0
+    ],
+    [
+     64.76
+    ]
+   ],
+   "e": [
+    [
+     50.85,
+     60.37,
+     64.19
+    ],
+    [
+     71.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +76,29 @@
      "And in the future, the government plans to add even more stations for YouBikes… as many as one-thousand-five-hundred!"
     ]
    ],
-   "zh": "還會增加一千五百個租腳踏車的地方。"
+   "zh": "還會增加一千五百個租腳踏車的地方。",
+   "t": [
+    [
+     76.88
+    ],
+    [
+     91.0
+    ],
+    [
+     97.08
+    ]
+   ],
+   "e": [
+    [
+     90.27
+    ],
+    [
+     96.73
+    ],
+    [
+     108.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +111,27 @@
      "They are also better for the environment than driving cars, and it helps you"
     ]
    ],
-   "zh": "get very good exercise! 我覺得腳踏車很方便，也比開車環保，而且你還可以運動！"
+   "zh": "get very good exercise! 我覺得腳踏車很方便，也比開車環保，而且你還可以運動！",
+   "t": [
+    [
+     113.12,
+     116.0,
+     122.48
+    ],
+    [
+     127.82
+    ]
+   ],
+   "e": [
+    [
+     115.61,
+     121.99,
+     127.57
+    ],
+    [
+     134.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +139,17 @@
      "Will you be using the YouBike 2.0 bicycles?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.5
+    ]
+   ],
+   "e": [
+    [
+     149.57
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -85,7 +171,8 @@
       "en": "That's right. You only need your cell phone.",
       "zh": "對的。只需要手機。"
      }
-    ]
+    ],
+    "t": 156.38
    },
    {
     "word": "Ride a bike",
@@ -103,7 +190,8 @@
       "en": "Great idea!",
       "zh": "好主意！"
      }
-    ]
+    ],
+    "t": 175.08
    },
    {
     "word": "Excited",
@@ -129,7 +217,8 @@
       "en": "Yes they are!",
       "zh": "會來。"
      }
-    ]
+    ],
+    "t": 190.54
    },
    {
     "word": "In the future",
@@ -163,7 +252,8 @@
       "en": "in the future",
       "zh": "未來"
      }
-    ]
+    ],
+    "t": 209.94
    }
   ]
  },
@@ -175,7 +265,8 @@
     "Trains",
     "Bicycles"
    ],
-   "a": 2
+   "a": 2,
+   "t": 242.17
   },
   {
    "q": "What are the new bicycles called?",
@@ -184,7 +275,8 @@
     "YouTube 2.0",
     "Moovo"
    ],
-   "a": 0
+   "a": 0,
+   "t": 257.78
   },
   {
    "q": "What city is mentioned in this story?",
@@ -193,8 +285,10 @@
     "New Taipei City",
     "Taichung City"
    ],
-   "a": 1
+   "a": 1,
+   "t": 273.12
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.918
 }

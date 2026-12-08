@@ -14,7 +14,19 @@
      "Have you ever wondered how to make a cartoon?"
     ]
    ],
-   "zh": "你知道卡通要怎麼做呢？"
+   "zh": "你知道卡通要怎麼做呢？",
+   "t": [
+    [
+     21.82,
+     23.2
+    ]
+   ],
+   "e": [
+    [
+     23.03,
+     26.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "Next you need to draw your cartoon, which takes a loooong time!"
     ]
    ],
-   "zh": "接著開始畫畫，非常花時間。"
+   "zh": "接著開始畫畫，非常花時間。",
+   "t": [
+    [
+     29.08
+    ],
+    [
+     35.5
+    ]
+   ],
+   "e": [
+    [
+     32.71
+    ],
+    [
+     41.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +67,29 @@
      "And THEN you need to make the whole thing move!"
     ]
    ],
-   "zh": "還要加上聲音，最後讓畫面動起來。"
+   "zh": "還要加上聲音，最後讓畫面動起來。",
+   "t": [
+    [
+     46.7
+    ],
+    [
+     51.1
+    ],
+    [
+     54.52
+    ]
+   ],
+   "e": [
+    [
+     50.29
+    ],
+    [
+     54.52
+    ],
+    [
+     59.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,25 @@
      "Now, imagine doing all of that without being able to see anything!"
     ]
    ],
-   "zh": "你能想像在看不見的情況下做卡通嗎？"
+   "zh": "你能想像在看不見的情況下做卡通嗎？",
+   "t": [
+    [
+     62.01,
+     67.13
+    ],
+    [
+     69.19
+    ]
+   ],
+   "e": [
+    [
+     62.51,
+     68.86
+    ],
+    [
+     75.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,23 @@
      "11 year-old Elodie has been blind ever since she was born, but that doesn't stop her from making great cartoons!"
     ]
    ],
-   "zh": "北愛爾蘭有個11歲女孩Elodie天生就看不見，但是她能製作卡通片！"
+   "zh": "北愛爾蘭有個11歲女孩Elodie天生就看不見，但是她能製作卡通片！",
+   "t": [
+    [
+     80.19
+    ],
+    [
+     84.85
+    ]
+   ],
+   "e": [
+    [
+     84.85
+    ],
+    [
+     94.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +160,29 @@
      "It tells her what she is drawing, so she knows what her pictures look like without having to see them!"
     ]
    ],
-   "zh": "Elodie有一台特別的電腦，會告訴她畫了什麼，所以就算看不到，她也可以畫畫。"
+   "zh": "Elodie有一台特別的電腦，會告訴她畫了什麼，所以就算看不到，她也可以畫畫。",
+   "t": [
+    [
+     105.03
+    ],
+    [
+     107.51
+    ],
+    [
+     111.49
+    ]
+   ],
+   "e": [
+    [
+     106.78
+    ],
+    [
+     111.49
+    ],
+    [
+     120.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +193,23 @@
      "Since then she has made lots of cartoons!"
     ]
    ],
-   "zh": "她的第一部卡通作品是一顆上下彈跳的球。從這個作品之後，他還做了更多卡通片。"
+   "zh": "她的第一部卡通作品是一顆上下彈跳的球。從這個作品之後，他還做了更多卡通片。",
+   "t": [
+    [
+     120.55
+    ],
+    [
+     133.83
+    ]
+   ],
+   "e": [
+    [
+     133.83
+    ],
+    [
+     139.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -97,7 +219,21 @@
      "I hope you make one too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.33,
+     150.84,
+     154.94
+    ]
+   ],
+   "e": [
+    [
+     150.84,
+     154.87,
+     156.45
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -115,7 +251,8 @@
       "en": "",
       "zh": "我也是，不過我喜歡畫。"
      }
-    ]
+    ],
+    "t": 170.56
    },
    {
     "word": "move",
@@ -129,7 +266,8 @@
       "en": "them.",
       "zh": "對，我不知道怎麼畫。"
      }
-    ]
+    ],
+    "t": 186.18
    },
    {
     "word": "music",
@@ -139,7 +277,8 @@
       "en": "have.",
       "zh": "你當然聽過。It's the music from the 007 movies. 這是007電影音樂。"
      }
-    ]
+    ],
+    "t": 187.71
    },
    {
     "word": "sound",
@@ -157,7 +296,8 @@
       "en": "music",
       "zh": "音樂 sound聲音"
      }
-    ]
+    ],
+    "t": 189.24
    }
   ]
  },
@@ -165,18 +305,22 @@
   {
    "q": "What is the first thing you need when making a cartoon? A: A hot dog B: Lots of money C: An idea for a story",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 239.76
   },
   {
    "q": "Why does Elodie find it hard to make cartoons? A: She is very busy B: She is scared of pencils C: She is blind",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 253.25
   },
   {
    "q": "What was Elodie's first cartoon about? A: A cat chasing a mouse B: A ball bouncing up and down C: A fat dinosaur called Lawrence wearing yellow boots and a pink hat who loves eating blueberry ice-cream",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.44
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.925
 }

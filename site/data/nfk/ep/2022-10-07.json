@@ -15,7 +15,21 @@
      "Talking to people would be really hard if you couldn't hear anything."
     ]
    ],
-   "zh": "聽不見的時候，應該很難了解別人在說甚麼。"
+   "zh": "聽不見的時候，應該很難了解別人在說甚麼。",
+   "t": [
+    [
+     18.74,
+     22.79,
+     26.57
+    ]
+   ],
+   "e": [
+    [
+     21.78,
+     25.4,
+     31.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "But not many people know how to sign."
     ]
    ],
-   "zh": "有一些人可以用手語溝通，但不是很多人會。"
+   "zh": "有一些人可以用手語溝通，但不是很多人會。",
+   "t": [
+    [
+     35.65,
+     41.17,
+     44.07
+    ]
+   ],
+   "e": [
+    [
+     40.78,
+     43.54,
+     47.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +63,21 @@
      "These glasses are great, they're like watching a movie with subtitles!"
     ]
    ],
-   "zh": "現在有人發明一副眼鏡，可以讓你像看電影的時候的字幕一樣，看到別人說的話。"
+   "zh": "現在有人發明一副眼鏡，可以讓你像看電影的時候的字幕一樣，看到別人說的話。",
+   "t": [
+    [
+     53.71,
+     59.37,
+     64.23
+    ]
+   ],
+   "e": [
+    [
+     59.37,
+     63.96,
+     69.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +87,21 @@
      "Then they write the words down, and send them to the glasses for people to read."
     ]
    ],
-   "zh": "手機聽到別人說話的時候，就會把字打出來，再傳到眼鏡上。"
+   "zh": "手機聽到別人說話的時候，就會把字打出來，再傳到眼鏡上。",
+   "t": [
+    [
+     78.81,
+     85.05,
+     89.73
+    ]
+   ],
+   "e": [
+    [
+     81.92,
+     88.02,
+     96.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,25 @@
      "Dan's grandfather was lonely because he couldn't hear what people were saying."
     ]
    ],
-   "zh": "有一個叫做 Dan的人發明了這個眼鏡，因為有一年的聖誕節，他看到爺爺因為聽不見，沒有辦法了解別人在說甚麼，而感到很寂寞。"
+   "zh": "有一個叫做 Dan的人發明了這個眼鏡，因為有一年的聖誕節，他看到爺爺因為聽不見，沒有辦法了解別人在說甚麼，而感到很寂寞。",
+   "t": [
+    [
+     103.45
+    ],
+    [
+     110.69,
+     112.39
+    ]
+   ],
+   "e": [
+    [
+     110.69
+    ],
+    [
+     112.0,
+     118.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,17 @@
      "But now, thanks to these glasses, his grandfather won't feel lonely anymore!"
     ]
    ],
-   "zh": "現在呢，有了這個眼鏡，爺爺就不再感覺到寂寞了！"
+   "zh": "現在呢，有了這個眼鏡，爺爺就不再感覺到寂寞了！",
+   "t": [
+    [
+     133.21
+    ]
+   ],
+   "e": [
+    [
+     146.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "What a cool idea!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.11,
+     153.63
+    ]
+   ],
+   "e": [
+    [
+     153.56,
+     155.3
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -96,7 +192,8 @@
       "en": "You see, my glasses show me what you've said.",
       "zh": "你看，我的眼鏡告訴我你說的話。"
      }
-    ]
+    ],
+    "t": 166.53
    },
    {
     "word": "hear",
@@ -114,7 +211,8 @@
       "en": "It hears you, and sends the words to me.",
       "zh": "手機聽到你說話，把你的話傳給我。"
      }
-    ]
+    ],
+    "t": 179.87
    },
    {
     "word": "read",
@@ -128,7 +226,8 @@
       "en": "Right, I can read them and then answer.",
       "zh": "對，我可以讀那些字，然後回答。"
      }
-    ]
+    ],
+    "t": 195.41
    },
    {
     "word": "thank",
@@ -162,7 +261,8 @@
       "en": "thank",
       "zh": "謝謝"
      }
-    ]
+    ],
+    "t": 209.29
    }
   ]
  },
@@ -170,18 +270,22 @@
   {
    "q": "What do the special glasses do? A: Let people hear sounds B: Let people read spoken words C: Let people speak louder",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 239.01
   },
   {
    "q": "What are the words seen in a movie called? A: Titles B: Conversations C: Subtitles",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 254.82
   },
   {
    "q": "What must the glasses be connected to? A: A TV set B: A smartphone C: Some speakers",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.47
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.932
 }

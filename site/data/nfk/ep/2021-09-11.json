@@ -16,7 +16,23 @@
      "It's a type of lizard that can change colors!"
     ]
    ],
-   "zh": "變色龍是一種蜥蜴。"
+   "zh": "變色龍是一種蜥蜴。",
+   "t": [
+    [
+     21.73,
+     24.71,
+     28.27,
+     30.35
+    ]
+   ],
+   "e": [
+    [
+     24.52,
+     27.76,
+     30.35,
+     34.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +41,19 @@
      "Other times, you"
     ]
    ],
-   "zh": "can hardly see them! 變色龍有時候顏色很鮮艷，有時候很難找到牠們。"
+   "zh": "can hardly see them! 變色龍有時候顏色很鮮艷，有時候很難找到牠們。",
+   "t": [
+    [
+     38.27,
+     43.67
+    ]
+   ],
+   "e": [
+    [
+     43.44,
+     45.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "Sometimes chameleons change colors to warm up or cool down."
     ]
    ],
-   "zh": "換顏色有時候是為了調節身體溫度。"
+   "zh": "換顏色有時候是為了調節身體溫度。",
+   "t": [
+    [
+     54.87
+    ]
+   ],
+   "e": [
+    [
+     60.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,17 @@
      "But chameleons usually change colors to show how they are feeling, and to"
     ]
    ],
-   "zh": "communicate or \"talk\" to others. 通常是為了表達情緒或是想要溝通。"
+   "zh": "communicate or \"talk\" to others. 通常是為了表達情緒或是想要溝通。",
+   "t": [
+    [
+     66.01
+    ]
+   ],
+   "e": [
+    [
+     73.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +108,39 @@
      "They made a robot chameleon!"
     ]
    ],
-   "zh": "科學家已經發明出機器變色龍！"
+   "zh": "科學家已經發明出機器變色龍！",
+   "t": [
+    [
+     82.03,
+     86.61,
+     88.63,
+     91.45,
+     93.53
+    ],
+    [
+     95.11
+    ],
+    [
+     105.29,
+     111.29
+    ]
+   ],
+   "e": [
+    [
+     86.61,
+     88.1,
+     91.45,
+     93.26,
+     94.92
+    ],
+    [
+     105.29
+    ],
+    [
+     110.96,
+     113.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,23 @@
      "Maybe we could wear a shirt that's blue in the morning and red at night!"
     ]
    ],
-   "zh": "未來這個科技可能會讓我們的衣服 變色！ Wouldn't that be cool!"
+   "zh": "未來這個科技可能會讓我們的衣服 變色！ Wouldn't that be cool!",
+   "t": [
+    [
+     117.89
+    ],
+    [
+     125.25
+    ]
+   ],
+   "e": [
+    [
+     124.72
+    ],
+    [
+     130.86
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +189,8 @@
       "en": "No, I want to change it to blue.",
       "zh": "不好，我想把它變成藍色。"
      }
-    ]
+    ],
+    "t": 147.47
    },
    {
     "word": "Color",
@@ -107,7 +204,8 @@
       "en": "Then pink. Don't you like the color pink?",
       "zh": "那就粉紅色。你不是喜歡粉紅色嗎？"
      }
-    ]
+    ],
+    "t": 164.57
    },
    {
     "word": "Warm up",
@@ -121,7 +219,8 @@
       "en": "I can easily warm up by drinking coffee.",
       "zh": "我喝咖啡就可以熱起來。"
      }
-    ]
+    ],
+    "t": 178.59
    },
    {
     "word": "Cool down",
@@ -159,7 +258,8 @@
       "en": "cool down",
       "zh": "冷下來"
      }
-    ]
+    ],
+    "t": 195.03
    }
   ]
  },
@@ -171,7 +271,8 @@
     "Chameleons",
     "Geckos"
    ],
-   "a": -1
+   "a": -1,
+   "t": 228.3
   },
   {
    "q": "What special thing can this lizard do?",
@@ -180,7 +281,8 @@
     "Change colors",
     "Roar like a lion"
    ],
-   "a": -1
+   "a": -1,
+   "t": 245.31
   },
   {
    "q": "What have scientists made?",
@@ -189,8 +291,10 @@
     "A square ball",
     "A car with no wheels"
    ],
-   "a": -1
+   "a": -1,
+   "t": 262.75
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

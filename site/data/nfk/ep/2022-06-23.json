@@ -16,7 +16,23 @@
      "I get too tired."
     ]
    ],
-   "zh": "跑步好累！我只能跑十分鐘左右。"
+   "zh": "跑步好累！我只能跑十分鐘左右。",
+   "t": [
+    [
+     22.96,
+     24.94,
+     27.96,
+     32.48
+    ]
+   ],
+   "e": [
+    [
+     24.19,
+     27.37,
+     30.85,
+     33.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +41,19 @@
      "A marathon is a kind of long-distance race where the runners have to run about forty-two kilometers to finish the race."
     ]
    ],
-   "zh": "馬拉松通常要跑42公里。"
+   "zh": "馬拉松通常要跑42公里。",
+   "t": [
+    [
+     37.38,
+     41.94
+    ]
+   ],
+   "e": [
+    [
+     41.87,
+     52.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +65,25 @@
      "Running one hundred and four marathons… in one hundred and four days!"
     ]
    ],
-   "zh": "那你覺得什麼會令人覺得很厲害呢？那就是連續104天，跑104場馬拉松！"
+   "zh": "那你覺得什麼會令人覺得很厲害呢？那就是連續104天，跑104場馬拉松！",
+   "t": [
+    [
+     55.16
+    ],
+    [
+     58.34,
+     61.1
+    ]
+   ],
+   "e": [
+    [
+     57.99
+    ],
+    [
+     61.1,
+     67.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,25 @@
      "And she did it with only one leg!"
     ]
    ],
-   "zh": "這位跑者叫做 Jacky Hunt-Broersma，是一位女士，而且她只有一條腿！"
+   "zh": "這位跑者叫做 Jacky Hunt-Broersma，是一位女士，而且她只有一條腿！",
+   "t": [
+    [
+     79.24,
+     83.4
+    ],
+    [
+     89.1
+    ]
+   ],
+   "e": [
+    [
+     83.33,
+     89.1
+    ],
+    [
+     93.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +121,17 @@
      "Jacky only has one leg because she had cancer, so doctors had to remove one leg."
     ]
    ],
-   "zh": "她因為癌症需要截肢。"
+   "zh": "她因為癌症需要截肢。",
+   "t": [
+    [
+     97.98
+    ]
+   ],
+   "e": [
+    [
+     110.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,17 @@
      "But obviously, this did not slow her down!"
     ]
    ],
-   "zh": "但她沒有被打敗！"
+   "zh": "但她沒有被打敗！",
+   "t": [
+    [
+     112.74
+    ]
+   ],
+   "e": [
+    [
+     117.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "And she beat the world record for most marathons run in a row!"
     ]
    ],
-   "zh": "她打破了連續跑最多馬拉松的世界紀錄！"
+   "zh": "她打破了連續跑最多馬拉松的世界紀錄！",
+   "t": [
+    [
+     119.38,
+     125.18
+    ]
+   ],
+   "e": [
+    [
+     124.81,
+     131.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +183,27 @@
      "See ya!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.32
+    ],
+    [
+     149.24,
+     154.32,
+     158.16
+    ]
+   ],
+   "e": [
+    [
+     148.97
+    ],
+    [
+     153.41,
+     157.95,
+     159.13
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -109,7 +225,8 @@
       "en": "Are you kidding? People pay for a race like this!",
       "zh": "開玩笑，人們還付錢來參賽呢。"
      }
-    ]
+    ],
+    "t": 168.3
    },
    {
     "word": "run",
@@ -131,7 +248,8 @@
       "en": "And you stay fit.",
       "zh": "還可以維持健康。"
      }
-    ]
+    ],
+    "t": 185.5
    },
    {
     "word": "leg",
@@ -145,7 +263,8 @@
       "en": "She actually has two legs.",
       "zh": "她其實有兩條腿。"
      }
-    ]
+    ],
+    "t": 202.24
    },
    {
     "word": "woman",
@@ -187,7 +306,8 @@
       "en": "woman",
       "zh": "女士"
      }
-    ]
+    ],
+    "t": 214.9
    }
   ]
  },
@@ -195,18 +315,22 @@
   {
    "q": "How many marathons did Jacky run? A: Four marathons B: 14 marathons C: 104 marathons",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 248.68
   },
   {
    "q": "In how many days did she accomplish this? A: Four days B: 14 days C: 104 days",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 262.3
   },
   {
    "q": "How many legs does Jacky have? A: Two B: One C: None",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 275.86
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.875
 }

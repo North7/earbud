@@ -14,7 +14,19 @@
      "What did these students learn in one week?"
     ]
    ],
-   "zh": "有九個美國高中生來到台灣！他們在這一個禮拜中學到了什麼呢？"
+   "zh": "有九個美國高中生來到台灣！他們在這一個禮拜中學到了什麼呢？",
+   "t": [
+    [
+     21.34,
+     27.22
+    ]
+   ],
+   "e": [
+    [
+     26.89,
+     29.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "It was growing freely."
     ]
    ],
-   "zh": "第一，台灣的城市喜歡大自然。學生從飯店窗戶看到外面自由生長的大樹。"
+   "zh": "第一，台灣的城市喜歡大自然。學生從飯店窗戶看到外面自由生長的大樹。",
+   "t": [
+    [
+     43.37,
+     51.45,
+     55.48
+    ]
+   ],
+   "e": [
+    [
+     51.45,
+     55.48,
+     57.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +61,23 @@
      "But they're in parks, gardens, and along streets."
     ]
    ],
-   "zh": "她說在他們的城市，樹都砍掉了，只有公園、花園，跟道路兩邊才有樹木。"
+   "zh": "她說在他們的城市，樹都砍掉了，只有公園、花園，跟道路兩邊才有樹木。",
+   "t": [
+    [
+     57.5,
+     59.52,
+     63.6,
+     66.26
+    ]
+   ],
+   "e": [
+    [
+     59.52,
+     63.39,
+     66.26,
+     70.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "The students learned motorcycle repair shops and many other businesses don't need big spaces."
     ]
    ],
-   "zh": "第二，台灣人在小小的空間裡做很多事！這些學生看到摩托車修理廠，還有很多小小的店家。"
+   "zh": "第二，台灣人在小小的空間裡做很多事！這些學生看到摩托車修理廠，還有很多小小的店家。",
+   "t": [
+    [
+     79.42,
+     84.28
+    ]
+   ],
+   "e": [
+    [
+     84.28,
+     91.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "So people use lots of space!"
     ]
    ],
-   "zh": "這些學生的家鄉有很大的空間，所以人們就使用很多空間。"
+   "zh": "這些學生的家鄉有很大的空間，所以人們就使用很多空間。",
+   "t": [
+    [
+     103.68,
+     106.82
+    ]
+   ],
+   "e": [
+    [
+     106.82,
+     109.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +130,23 @@
      "Everyone helped them."
     ]
    ],
-   "zh": "第三，台灣人很友善！他們招待學生住進自己家，跟他們一起生活，還跟學生講中文。大家都會幫他們忙。"
+   "zh": "第三，台灣人很友善！他們招待學生住進自己家，跟他們一起生活，還跟學生講中文。大家都會幫他們忙。",
+   "t": [
+    [
+     117.28,
+     120.66,
+     124.26,
+     127.14
+    ]
+   ],
+   "e": [
+    [
+     120.37,
+     123.73,
+     126.59,
+     128.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +156,21 @@
      "And they feel stronger speaking Chinese now!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.92,
+     144.52,
+     148.96
+    ]
+   ],
+   "e": [
+    [
+     144.21,
+     148.96,
+     153.49
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +188,8 @@
       "en": "It's a small hotel.",
       "zh": "這是一家小旅館。"
      }
-    ]
+    ],
+    "t": 160.14
    },
    {
     "word": "space",
@@ -114,7 +211,8 @@
       "en": "It's one meter away from your bed!",
       "zh": "這離你的床有一公尺呢！"
      }
-    ]
+    ],
+    "t": 170.16
    },
    {
     "word": "a lot of",
@@ -128,7 +226,8 @@
       "en": "Next time let's stay at a big hotel.",
       "zh": "我們下次住大旅館。"
      }
-    ]
+    ],
+    "t": 189.72
    },
    {
     "word": "share",
@@ -166,7 +265,8 @@
       "en": "share",
       "zh": "分享"
      }
-    ]
+    ],
+    "t": 203.16
    }
   ]
  },
@@ -174,18 +274,22 @@
   {
    "q": "How many American students came to Taiwan? A: 9 B: 19 C: 90",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 237.52
   },
   {
    "q": "What made the students think Taiwan's cities like nature? A: Tall buildings B: Trees growing freely C: Parks",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 250.64
   },
   {
    "q": "What did people do when a student made a mistake in Chinese? A: Got angry B: Helped the student C: Said it wasn't okay",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 266.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.847
 }

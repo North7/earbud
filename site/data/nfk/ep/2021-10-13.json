@@ -14,7 +14,19 @@
      "So my friend"
     ]
    ],
-   "zh": "bought it for one-thousand NT dollars! 我的朋友花了一千塊台幣買了我畫的畫。 I"
+   "zh": "bought it for one-thousand NT dollars! 我的朋友花了一千塊台幣買了我畫的畫。 I",
+   "t": [
+    [
+     15.92,
+     25.26
+    ]
+   ],
+   "e": [
+    [
+     24.89,
+     27.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +41,31 @@
      "That is over 10 million NT dollars!"
     ]
    ],
-   "zh": "一個12歲的男孩把他的藝術作品賣了40萬美金，那是一千多萬台幣！ That is a very,"
+   "zh": "一個12歲的男孩把他的藝術作品賣了40萬美金，那是一千多萬台幣！ That is a very,",
+   "t": [
+    [
+     35.26
+    ],
+    [
+     40.56
+    ],
+    [
+     49.38,
+     57.68
+    ]
+   ],
+   "e": [
+    [
+     39.79
+    ],
+    [
+     48.55
+    ],
+    [
+     57.68,
+     62.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +76,23 @@
      "Benyamin made over three-thousand different pictures of whales on the"
     ]
    ],
-   "zh": "computer, 他是用電腦創作超過三千張鯨魚的圖案，and then he sold them through a"
+   "zh": "computer, 他是用電腦創作超過三千張鯨魚的圖案，and then he sold them through a",
+   "t": [
+    [
+     73.8
+    ],
+    [
+     76.96
+    ]
+   ],
+   "e": [
+    [
+     75.97
+    ],
+    [
+     82.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,19 @@
      "This system lets people make money online."
     ]
    ],
-   "zh": "他是用特殊的網路系統來買賣圖案。"
+   "zh": "他是用特殊的網路系統來買賣圖案。",
+   "t": [
+    [
+     90.7,
+     93.72
+    ]
+   ],
+   "e": [
+    [
+     93.13,
+     97.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +125,25 @@
      "Benyamin has always been very interested in computers and the internet."
     ]
    ],
-   "zh": "這個男孩 一直都對電腦跟網路的東西很有興趣。"
+   "zh": "這個男孩 一直都對電腦跟網路的東西很有興趣。",
+   "t": [
+    [
+     101.84,
+     110.04
+    ],
+    [
+     116.3
+    ]
+   ],
+   "e": [
+    [
+     110.04,
+     115.21
+    ],
+    [
+     122.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +158,31 @@
      "Have you ever sold anything? 你有賣過東西嗎？"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     128.58
+    ],
+    [
+     135.48,
+     138.82
+    ],
+    [
+     145.06
+    ]
+   ],
+   "e": [
+    [
+     135.21
+    ],
+    [
+     138.82,
+     144.47
+    ],
+    [
+     147.15
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +204,8 @@
       "en": "I also know that spending money is easy.",
       "zh": "我還知道花錢很容易。"
      }
-    ]
+    ],
+    "t": 157.19
    },
    {
     "word": "Sell",
@@ -116,7 +223,8 @@
       "en": "Like my facemask designs.",
       "zh": "比如說我的口罩設計。"
      }
-    ]
+    ],
+    "t": 173.79
    },
    {
     "word": "Picture",
@@ -134,7 +242,8 @@
       "en": "",
       "zh": "對，而且口罩上是嘴巴或是眼睛。"
      }
-    ]
+    ],
+    "t": 187.65
    },
    {
     "word": "Attention",
@@ -172,7 +281,8 @@
       "en": "attention",
       "zh": "注意"
      }
-    ]
+    ],
+    "t": 207.25
    }
   ]
  },
@@ -184,7 +294,8 @@
     "Dolphins",
     "Turtles"
    ],
-   "a": 0
+   "a": 0,
+   "t": 239.75
   },
   {
    "q": "Where did Benyamin sell his artwork?",
@@ -193,7 +304,8 @@
     "At an art store",
     "At school"
    ],
-   "a": 0
+   "a": 0,
+   "t": 254.5
   },
   {
    "q": "What has Benyamin always been interested in?",
@@ -202,8 +314,10 @@
     "Computers and the internet",
     "Art"
    ],
-   "a": 1
+   "a": 1,
+   "t": 268.9
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

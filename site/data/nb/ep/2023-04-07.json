@@ -28,7 +28,49 @@
      "Stay tuned for more on those stories, coming up next."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     8.64,
+     17.29
+    ],
+    [
+     19.97
+    ],
+    [
+     21.15
+    ],
+    [
+     22.15
+    ],
+    [
+     23.79
+    ],
+    [
+     30.01
+    ]
+   ],
+   "e": [
+    [
+     17.29,
+     19.97
+    ],
+    [
+     21.15
+    ],
+    [
+     22.15
+    ],
+    [
+     23.52
+    ],
+    [
+     30.01
+    ],
+    [
+     45.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +101,53 @@
     "en": "Taiwan's Courts: Making Justice Accessible for All",
     "zh": "台灣法院 希望大家共享公正司法",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     45.26
+    ],
+    [
+     52.89
+    ],
+    [
+     60.51
+    ],
+    [
+     66.19
+    ],
+    [
+     70.65
+    ],
+    [
+     73.71
+    ],
+    [
+     81.09
+    ]
+   ],
+   "e": [
+    [
+     52.89
+    ],
+    [
+     60.51
+    ],
+    [
+     66.04
+    ],
+    [
+     70.42
+    ],
+    [
+     73.71
+    ],
+    [
+     80.96
+    ],
+    [
+     86.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +173,53 @@
      "They've improved entrances for wheelchair users and offer more help for people with disabilities."
     ]
    ],
-   "zh": "他們改善了輪椅使用者的入口，並為殘障人士提供更多幫助。"
+   "zh": "他們改善了輪椅使用者的入口，並為殘障人士提供更多幫助。",
+   "t": [
+    [
+     91.51
+    ],
+    [
+     102.85
+    ],
+    [
+     107.63
+    ],
+    [
+     113.29
+    ],
+    [
+     123.93
+    ],
+    [
+     125.77
+    ],
+    [
+     133.23
+    ]
+   ],
+   "e": [
+    [
+     102.24
+    ],
+    [
+     107.63
+    ],
+    [
+     113.29
+    ],
+    [
+     121.74
+    ],
+    [
+     125.74
+    ],
+    [
+     131.86
+    ],
+    [
+     139.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +227,17 @@
      "These changes are making Taiwan's court system one of the best in the world."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.05
+    ]
+   ],
+   "e": [
+    [
+     151.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -109,7 +253,23 @@
     "en": "Sock Walk: A Royal Coronation Tour at Westminster Abbey",
     "zh": "襪子行走：西敏寺加冕典禮特別活動",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     162.87
+    ],
+    [
+     168.59
+    ]
+   ],
+   "e": [
+    [
+     167.68
+    ],
+    [
+     171.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -123,7 +283,29 @@
      "…but they must do it wearing only socks!"
     ]
    ],
-   "zh": "只能穿著襪子！"
+   "zh": "只能穿著襪子！",
+   "t": [
+    [
+     175.19
+    ],
+    [
+     182.67
+    ],
+    [
+     189.01
+    ]
+   ],
+   "e": [
+    [
+     182.48
+    ],
+    [
+     187.88
+    ],
+    [
+     192.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -134,7 +316,23 @@
      "This beautiful floor was made in 1268 and has been the place where Britain's kings and queens have been crowned for over 700 years."
     ]
    ],
-   "zh": "這美麗的地板是西元1268年鋪設，作為英國國王和女王的加冕場所超過700年。"
+   "zh": "這美麗的地板是西元1268年鋪設，作為英國國王和女王的加冕場所超過700年。",
+   "t": [
+    [
+     193.53
+    ],
+    [
+     205.57
+    ]
+   ],
+   "e": [
+    [
+     203.34
+    ],
+    [
+     215.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -151,7 +349,35 @@
      "It's a rare chance (難得的機會) to see a piece of history up close."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     223.79
+    ],
+    [
+     233.85
+    ],
+    [
+     242.91
+    ],
+    [
+     250.79
+    ]
+   ],
+   "e": [
+    [
+     233.7
+    ],
+    [
+     242.72
+    ],
+    [
+     250.79
+    ],
+    [
+     257.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -164,7 +390,17 @@
     "en": "3D-Printed Rockets: The Future of Space Travel!",
     "zh": "未來的太空旅行",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     267.12
+    ]
+   ],
+   "e": [
+    [
+     272.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -172,7 +408,17 @@
      "The Terran-1 rocket, made by Relativity Space in the US state of California, is mostly 3D printed."
     ]
    ],
-   "zh": "Relativity Space在美國加州製造的Terran-1火箭大部分是3D列印製造的。"
+   "zh": "Relativity Space在美國加州製造的Terran-1火箭大部分是3D列印製造的。",
+   "t": [
+    [
+     276.18
+    ]
+   ],
+   "e": [
+    [
+     284.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -195,7 +441,47 @@
      "Even though it didn't complete its full mission, it was still a big success!"
     ]
    ],
-   "zh": "雖然它沒有完成全部任務，仍然取得巨大的成功！"
+   "zh": "雖然它沒有完成全部任務，仍然取得巨大的成功！",
+   "t": [
+    [
+     285.8
+    ],
+    [
+     298.0
+    ],
+    [
+     304.78
+    ],
+    [
+     311.58
+    ],
+    [
+     317.88
+    ],
+    [
+     323.56
+    ]
+   ],
+   "e": [
+    [
+     296.29
+    ],
+    [
+     303.81
+    ],
+    [
+     310.97
+    ],
+    [
+     315.31
+    ],
+    [
+     323.56
+    ],
+    [
+     329.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -203,7 +489,17 @@
      "Relativity Space wants to make more than 95% of the rocket 3D printed in the future."
     ]
    ],
-   "zh": "Relativity Space希望未來超過95%的火箭都由3D列印製成。"
+   "zh": "Relativity Space希望未來超過95%的火箭都由3D列印製成。",
+   "t": [
+    [
+     333.64
+    ]
+   ],
+   "e": [
+    [
+     342.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -223,7 +519,41 @@
      "Relativity Space has already made deals (簽署合約) worth over $1.2 billion US dollars to launch satellites (衛星) for different companies."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     342.1
+    ],
+    [
+     361.2
+    ],
+    [
+     367.44
+    ],
+    [
+     372.42
+    ],
+    [
+     376.5
+    ]
+   ],
+   "e": [
+    [
+     361.13
+    ],
+    [
+     367.11
+    ],
+    [
+     371.43
+    ],
+    [
+     376.5
+    ],
+    [
+     387.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -244,7 +574,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     392.35
+    ],
+    [
+     394.99
+    ],
+    [
+     398.69
+    ],
+    [
+     402.95
+    ]
+   ],
+   "e": [
+    [
+     394.9
+    ],
+    [
+     398.69
+    ],
+    [
+     402.95
+    ],
+    [
+     407.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -261,7 +619,35 @@
      "They will be able to stand wearing only socks on a very old and special mosaic floor."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     407.67
+    ],
+    [
+     409.01
+    ],
+    [
+     413.85
+    ],
+    [
+     418.83
+    ]
+   ],
+   "e": [
+    [
+     409.01
+    ],
+    [
+     413.78
+    ],
+    [
+     418.72
+    ],
+    [
+     424.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -278,7 +664,35 @@
      "People are really interested in this new way of making rockets."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     424.97
+    ],
+    [
+     425.29
+    ],
+    [
+     429.87
+    ],
+    [
+     436.61
+    ]
+   ],
+   "e": [
+    [
+     425.47
+    ],
+    [
+     429.87
+    ],
+    [
+     436.61
+    ],
+    [
+     441.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -286,7 +700,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     441.43
+    ]
+   ],
+   "e": [
+    [
+     441.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -309,7 +733,39 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     441.43
+    ],
+    [
+     441.43,
+     441.43,
+     441.43
+    ],
+    [
+     441.43
+    ],
+    [
+     441.43
+    ]
+   ],
+   "e": [
+    [
+     441.93
+    ],
+    [
+     441.93,
+     441.93,
+     441.93
+    ],
+    [
+     441.93
+    ],
+    [
+     445.43
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -321,5 +777,6 @@
  "zhSum": "台灣法院 希望大家共享公正司法／襪子行走：西敏寺加冕典禮特別活動／未來的太空旅行",
  "k": 3,
  "show": "nb",
- "rssTitle": "Taiwan Court, Sock Walk, 3D-Printed Rocket"
+ "rssTitle": "Taiwan Court, Sock Walk, 3D-Printed Rocket",
+ "aligned": 0.828
 }

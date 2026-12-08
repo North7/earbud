@@ -20,7 +20,31 @@
      "Princess Mako was a real princess in the Japanese royal family."
     ]
    ],
-   "zh": "真子公主本來是日本王室一位真正的公主。"
+   "zh": "真子公主本來是日本王室一位真正的公主。",
+   "t": [
+    [
+     20.37,
+     24.15
+    ],
+    [
+     37.71
+    ],
+    [
+     46.05
+    ]
+   ],
+   "e": [
+    [
+     24.15,
+     37.18
+    ],
+    [
+     45.44
+    ],
+    [
+     52.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +56,25 @@
      "This is because in Japan, princesses are not allowed to marry people who are not royal. 在日本,"
     ]
    ],
-   "zh": "公主不可以嫁給非皇家的人。"
+   "zh": "公主不可以嫁給非皇家的人。",
+   "t": [
+    [
+     57.85
+    ],
+    [
+     66.23,
+     74.05
+    ]
+   ],
+   "e": [
+    [
+     65.88
+    ],
+    [
+     73.28,
+     82.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +83,19 @@
      "\"give up\""
     ]
    ],
-   "zh": "就是放棄的意思，她決定不當公主了！這樣她才能嫁給她愛的人。"
+   "zh": "就是放棄的意思，她決定不當公主了！這樣她才能嫁給她愛的人。",
+   "t": [
+    [
+     87.79,
+     97.79
+    ]
+   ],
+   "e": [
+    [
+     97.4,
+     99.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "After marrying a non-royal, she is no longer a part of the royal family."
     ]
    ],
-   "zh": "從她嫁給平民之後，她不再是王室的成員。"
+   "zh": "從她嫁給平民之後，她不再是王室的成員。",
+   "t": [
+    [
+     107.13
+    ]
+   ],
+   "e": [
+    [
+     114.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +122,19 @@
      "A lot of people think it is very brave of Princess Mako to give up being a princess."
     ]
    ],
-   "zh": "很多人認為她這樣做很勇敢。"
+   "zh": "很多人認為她這樣做很勇敢。",
+   "t": [
+    [
+     119.27,
+     130.47
+    ]
+   ],
+   "e": [
+    [
+     130.47,
+     138.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,23 @@
      "Do you think you would give up being royalty for love?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.41
+    ],
+    [
+     146.81
+    ]
+   ],
+   "e": [
+    [
+     144.96
+    ],
+    [
+     150.76
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -91,7 +183,8 @@
       "en": "Right.",
       "zh": "對的。"
      }
-    ]
+    ],
+    "t": 159.09
    },
    {
     "word": "Marry",
@@ -113,7 +206,8 @@
       "en": "Oh, no!",
       "zh": "糟糕了。"
      }
-    ]
+    ],
+    "t": 176.59
    },
    {
     "word": "Japan",
@@ -127,7 +221,8 @@
       "en": "No, and I've never been to Japan.",
       "zh": "不會，我也沒有去過日本。"
      }
-    ]
+    ],
+    "t": 195.49
    },
    {
     "word": "Royal family",
@@ -165,7 +260,8 @@
       "en": "royal family",
       "zh": "王室"
      }
-    ]
+    ],
+    "t": 205.35
    }
   ]
  },
@@ -177,7 +273,8 @@
     "England",
     "Japan"
    ],
-   "a": 2
+   "a": 2,
+   "t": 240.81
   },
   {
    "q": "What has the princess done?",
@@ -186,7 +283,8 @@
     "Became the queen",
     "Married a prince"
    ],
-   "a": 0
+   "a": 0,
+   "t": 253.29
   },
   {
    "q": "What is the princess' name?",
@@ -195,8 +293,10 @@
     "Mika",
     "Maiko"
    ],
-   "a": 0
+   "a": 0,
+   "t": 267.61
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.929
 }

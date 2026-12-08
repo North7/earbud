@@ -14,7 +14,19 @@
      "It's because of the sun!"
     ]
    ],
-   "zh": "你知道為什麼白天那麼亮嗎?當然是因為太陽！"
+   "zh": "你知道為什麼白天那麼亮嗎?當然是因為太陽！",
+   "t": [
+    [
+     20.93,
+     25.15
+    ]
+   ],
+   "e": [
+    [
+     24.88,
+     26.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "But have you ever thought of what would happen if the sun… went out?"
     ]
    ],
-   "zh": "如果太陽不再發光發熱了該怎麼辦呢？"
+   "zh": "如果太陽不再發光發熱了該怎麼辦呢？",
+   "t": [
+    [
+     31.97
+    ],
+    [
+     36.49
+    ]
+   ],
+   "e": [
+    [
+     35.92
+    ],
+    [
+     42.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "It won't happen for 5 billion years, which is a really, really, really, really long time from now."
     ]
    ],
-   "zh": "這種事情有可能會發生，但不用擔心，是五十億年之後才可能發生。"
+   "zh": "這種事情有可能會發生，但不用擔心，是五十億年之後才可能發生。",
+   "t": [
+    [
+     46.25,
+     52.19
+    ]
+   ],
+   "e": [
+    [
+     52.18,
+     61.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +85,23 @@
      "However, the scientists say the sun won't just burn out, it will actually explode."
     ]
    ],
-   "zh": "科學家說，太陽不只是熄滅，它會爆炸！"
+   "zh": "科學家說，太陽不只是熄滅，它會爆炸！",
+   "t": [
+    [
+     69.21
+    ],
+    [
+     79.73
+    ]
+   ],
+   "e": [
+    [
+     79.58
+    ],
+    [
+     87.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,17 @@
      "When the sun cools down, it will expand, which means it will keep getting bigger, and bigger, and bigger… until it swallows up all of the planets that are near it!"
     ]
    ],
-   "zh": "太陽冷卻之後會變得愈來愈大，會大到把它身邊的行星全部都吞掉！"
+   "zh": "太陽冷卻之後會變得愈來愈大，會大到把它身邊的行星全部都吞掉！",
+   "t": [
+    [
+     93.57
+    ]
+   ],
+   "e": [
+    [
+     111.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +131,25 @@
      "But good thing we don't have to worry about it, unless we live to be 5 billion years old!"
     ]
    ],
-   "zh": "除非我們活到五十億歲，不然我們其實不用擔心！"
+   "zh": "除非我們活到五十億歲，不然我們其實不用擔心！",
+   "t": [
+    [
+     121.09,
+     122.93
+    ],
+    [
+     129.81
+    ]
+   ],
+   "e": [
+    [
+     122.64,
+     129.5
+    ],
+    [
+     137.24
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +171,8 @@
       "en": "Our moon is not a planet. It's a satellite.",
       "zh": "我們的月亮不是行星。它是衛星。"
      }
-    ]
+    ],
+    "t": 150.46
    },
    {
     "word": "Light",
@@ -105,7 +190,8 @@
       "en": "But it gets really hot in the summer.",
       "zh": "但是到夏天會好熱。"
      }
-    ]
+    ],
+    "t": 166.72
    },
    {
     "word": "Bright",
@@ -123,7 +209,8 @@
       "en": "",
       "zh": "我也是，我喜歡亮色系的黃色和橘色。"
      }
-    ]
+    ],
+    "t": 182.08
    },
    {
     "word": "Cool down",
@@ -161,7 +248,8 @@
       "en": "cool down",
       "zh": "冷卻"
      }
-    ]
+    ],
+    "t": 201.74
    }
   ]
  },
@@ -173,7 +261,8 @@
     "Because of the moon",
     "Because of candles"
    ],
-   "a": 0
+   "a": 0,
+   "t": 233.4
   },
   {
    "q": "When will the sun go out?",
@@ -182,7 +271,8 @@
     "In 5 million years",
     "In 5 billion years"
    ],
-   "a": 2
+   "a": 2,
+   "t": 247.86
   },
   {
    "q": "What will happen when the sun goes out?",
@@ -191,8 +281,10 @@
     "It will just stop burning",
     "It will explode"
    ],
-   "a": 2
+   "a": 2,
+   "t": 263.51
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.939
 }

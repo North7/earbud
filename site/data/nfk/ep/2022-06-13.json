@@ -13,7 +13,17 @@
      "I have a funny question for you: Have you ever heard a cow burp?"
     ]
    ],
-   "zh": "你有聽過牛打嗝嗎？"
+   "zh": "你有聽過牛打嗝嗎？",
+   "t": [
+    [
+     15.82
+    ]
+   ],
+   "e": [
+    [
+     25.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +42,39 @@
      "But have you ever seen a picture of a burp?"
     ]
    ],
-   "zh": "你可能聽過牛的打嗝，但是你有看過牛打出來的嗝的照片嗎？"
+   "zh": "你可能聽過牛的打嗝，但是你有看過牛打出來的嗝的照片嗎？",
+   "t": [
+    [
+     27.94,
+     29.7,
+     32.04
+    ],
+    [
+     36.06,
+     37.5,
+     39.04
+    ],
+    [
+     41.42,
+     43.72
+    ]
+   ],
+   "e": [
+    [
+     29.7,
+     31.67,
+     35.27
+    ],
+    [
+     37.5,
+     38.73,
+     40.51
+    ],
+    [
+     43.69,
+     47.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +85,23 @@
      "The camera was in space!"
     ]
    ],
-   "zh": "美國科學家用外太空的相機，拍到牛打出來的嗝。"
+   "zh": "美國科學家用外太空的相機，拍到牛打出來的嗝。",
+   "t": [
+    [
+     50.28,
+     58.42,
+     62.4,
+     68.6
+    ]
+   ],
+   "e": [
+    [
+     58.42,
+     61.69,
+     68.47,
+     70.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +109,17 @@
      "Why did the scientists take pictures of cow burps from space?"
     ]
    ],
-   "zh": "為什麼要拍這種照片呢？"
+   "zh": "為什麼要拍這種照片呢？",
+   "t": [
+    [
+     76.94
+    ]
+   ],
+   "e": [
+    [
+     82.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +128,19 @@
      "This gas is called methane."
     ]
    ],
-   "zh": "因為當牛打嗝的時候，會產生一種氣體，名叫甲烷。"
+   "zh": "因為當牛打嗝的時候，會產生一種氣體，名叫甲烷。",
+   "t": [
+    [
+     83.24,
+     88.58
+    ]
+   ],
+   "e": [
+    [
+     88.33,
+     91.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +149,19 @@
      "So, too much methane is not good for the world."
     ]
    ],
-   "zh": "太多甲烷會造成全球暖化。"
+   "zh": "太多甲烷會造成全球暖化。",
+   "t": [
+    [
+     99.58,
+     102.42
+    ]
+   ],
+   "e": [
+    [
+     102.29,
+     106.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +171,21 @@
      "This can help them understand how much methane there is in the world."
     ]
    ],
-   "zh": "科學家用人造衛星拍照，可以看出來什麼地方有很多甲烷。"
+   "zh": "科學家用人造衛星拍照，可以看出來什麼地方有很多甲烷。",
+   "t": [
+    [
+     110.76,
+     115.62,
+     120.18
+    ]
+   ],
+   "e": [
+    [
+     115.53,
+     120.15,
+     125.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +196,23 @@
      "A cow burp looks blue in a photo!"
     ]
    ],
-   "zh": "所以牛打嗝長什麼樣子呢？在照片中，這些嗝是藍色的！"
+   "zh": "所以牛打嗝長什麼樣子呢？在照片中，這些嗝是藍色的！",
+   "t": [
+    [
+     131.26,
+     135.44,
+     138.9,
+     139.96
+    ]
+   ],
+   "e": [
+    [
+     135.23,
+     138.67,
+     139.93,
+     143.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -99,7 +221,19 @@
      "I wonder what a fart looks like? 我很好奇放屁會是什麼樣子？"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.54,
+     152.24
+    ]
+   ],
+   "e": [
+    [
+     151.91,
+     154.57
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -125,7 +259,8 @@
       "en": "It's another kind of gas.",
       "zh": "它是另外一種氣體。"
      }
-    ]
+    ],
+    "t": 168.96
    },
    {
     "word": "take picture",
@@ -143,7 +278,8 @@
       "en": "Yeah, I want to post the picture on my Facebook.",
       "zh": "對，我要把照片po在臉書上。"
      }
-    ]
+    ],
+    "t": 187.0
    },
    {
     "word": "photo",
@@ -157,7 +293,8 @@
       "en": "It can cool people down.",
       "zh": "可以讓人覺得涼快一點。"
      }
-    ]
+    ],
+    "t": 208.34
    },
    {
     "word": "camera",
@@ -191,7 +328,8 @@
       "en": "camera",
       "zh": "相機"
      }
-    ]
+    ],
+    "t": 213.86
    }
   ]
  },
@@ -199,18 +337,22 @@
   {
    "q": "Where were the special cameras? A: On farms B: In space C: In America",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 246.56
   },
   {
    "q": "Why are cow burps bad for the world? A: They make a bad smell. B: They hurt other animals. C: They make the world hotter.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 258.48
   },
   {
    "q": "What color is a cow burp? A: Blue B: Brown C: Purple",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.81
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.926
 }

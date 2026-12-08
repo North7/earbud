@@ -18,7 +18,25 @@
      "And now there's something new and exciting for Taiwan's volleyball players and fans!"
     ]
    ],
-   "zh": "台灣人很喜歡排球，我們會在沙灘、室內、公園玩，現在有個大好消息，讓台灣的排球選手和粉絲很期待!"
+   "zh": "台灣人很喜歡排球，我們會在沙灘、室內、公園玩，現在有個大好消息，讓台灣的排球選手和粉絲很期待!",
+   "t": [
+    [
+     8.02,
+     16.04,
+     26.57,
+     28.39,
+     31.05
+    ]
+   ],
+   "e": [
+    [
+     16.04,
+     26.34,
+     28.06,
+     30.58,
+     37.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +47,23 @@
      "It's TPVL for short."
     ]
    ],
-   "zh": "台灣現在有個職業排球聯盟，英文簡稱TPVL!"
+   "zh": "台灣現在有個職業排球聯盟，英文簡稱TPVL!",
+   "t": [
+    [
+     38.81,
+     56.17,
+     58.41,
+     62.41
+    ]
+   ],
+   "e": [
+    [
+     55.96,
+     58.04,
+     62.04,
+     65.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,21 @@
      "They win by getting better and better at volleyball."
     ]
    ],
-   "zh": "TPVL球員的工作，就是贏得比賽，所以他們很努力練習。"
+   "zh": "TPVL球員的工作，就是贏得比賽，所以他們很努力練習。",
+   "t": [
+    [
+     69.1,
+     75.79,
+     82.21
+    ]
+   ],
+   "e": [
+    [
+     75.79,
+     81.8,
+     86.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +105,37 @@
      "Taiwan will enjoy watching the TPVL on TV!"
     ]
    ],
-   "zh": "TPVL有四個球隊，來自台北、桃園、台中和高雄，每一隊要打 48 場比賽這麼多!排球迷可以用電視欣賞比賽。"
+   "zh": "TPVL有四個球隊，來自台北、桃園、台中和高雄，每一隊要打 48 場比賽這麼多!排球迷可以用電視欣賞比賽。",
+   "t": [
+    [
+     94.29,
+     97.59
+    ],
+    [
+     100.23,
+     102.87,
+     106.29,
+     108.69
+    ],
+    [
+     109.35
+    ]
+   ],
+   "e": [
+    [
+     97.08,
+     100.23
+    ],
+    [
+     102.87,
+     105.76,
+     108.2,
+     109.35
+    ],
+    [
+     113.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,21 @@
      "It will also help teams get fans from other countries!"
     ]
    ],
-   "zh": "TPVL也聘僱外國球員，讓球隊更厲害，還能吸引國際粉絲來一起加油!"
+   "zh": "TPVL也聘僱外國球員，讓球隊更厲害，還能吸引國際粉絲來一起加油!",
+   "t": [
+    [
+     129.03,
+     132.91,
+     136.53
+    ]
+   ],
+   "e": [
+    [
+     132.91,
+     136.04,
+     140.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +167,17 @@
      "Cheer for your team in the TPVL, Taiwan's first professional volleyball league!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.23
+    ]
+   ],
+   "e": [
+    [
+     157.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +195,8 @@
       "en": "Volleyball? That sounds fun!",
       "zh": "排球? 聽起來很好玩!"
      }
-    ]
+    ],
+    "t": 165.83
    },
    {
     "word": "indoors",
@@ -111,7 +214,8 @@
       "en": "We can play there.",
       "zh": "可以在那裏玩。"
      }
-    ]
+    ],
+    "t": 179.21
    },
    {
     "word": "player",
@@ -125,7 +229,8 @@
       "en": "No, we don't need that many.",
       "zh": "不，不需要那麼多人。"
      }
-    ]
+    ],
+    "t": 195.49
    },
    {
     "word": "team",
@@ -159,7 +264,8 @@
       "en": "play",
       "zh": "打球或是玩球 indoors室內 player球員 team隊伍"
      }
-    ]
+    ],
+    "t": 207.83
    }
   ]
  },
@@ -171,7 +277,8 @@
     "Taiwan Professional Volleyball League",
     "Taiwan Players Volleyball League"
    ],
-   "a": 1
+   "a": 1,
+   "t": 246.85
   },
   {
    "q": "What is the job of TPVL players?",
@@ -180,7 +287,8 @@
     "To cheer teams",
     "To watch TV"
    ],
-   "a": 0
+   "a": 0,
+   "t": 264.68
   },
   {
    "q": "How many TPVL teams are there?",
@@ -189,8 +297,10 @@
     "48",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "t": 280.94
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.901
 }

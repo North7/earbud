@@ -16,7 +16,23 @@
      "No need to be afraid though, if you don't bother a bee, they will not usually sting you."
     ]
    ],
-   "zh": "有蜜蜂！但不用怕，只要你不要惹蜜蜂，牠就不會叮你。"
+   "zh": "有蜜蜂！但不用怕，只要你不要惹蜜蜂，牠就不會叮你。",
+   "t": [
+    [
+     18.51
+    ],
+    [
+     22.8
+    ]
+   ],
+   "e": [
+    [
+     22.51
+    ],
+    [
+     29.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +41,19 @@
      "They do this by helping more flowers and plants grow."
     ]
    ],
-   "zh": "蜜蜂對環境很好，牠們會幫助花草生長。"
+   "zh": "蜜蜂對環境很好，牠們會幫助花草生長。",
+   "t": [
+    [
+     35.54,
+     38.56
+    ]
+   ],
+   "e": [
+    [
+     38.09,
+     42.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "This helps people because we need more flowers and plants to grow, so we have more vegetables to eat."
     ]
    ],
-   "zh": "這樣我們才有更多蔬菜可以吃。"
+   "zh": "這樣我們才有更多蔬菜可以吃。",
+   "t": [
+    [
+     47.28
+    ]
+   ],
+   "e": [
+    [
+     55.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,17 @@
      "Some people are afraid of bees, because they are afraid the bee will sting them."
     ]
    ],
-   "zh": "有一些人很害怕蜜蜂，因為他們覺得蜜蜂會叮人。"
+   "zh": "有一些人很害怕蜜蜂，因為他們覺得蜜蜂會叮人。",
+   "t": [
+    [
+     58.5
+    ]
+   ],
+   "e": [
+    [
+     64.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +98,19 @@
      "They are called \"stingless bees.\""
     ]
    ],
-   "zh": "有一種蜜蜂叫做「無刺蜜蜂」，不會叮人。"
+   "zh": "有一種蜜蜂叫做「無刺蜜蜂」，不會叮人。",
+   "t": [
+    [
+     69.08,
+     73.3
+    ]
+   ],
+   "e": [
+    [
+     73.11,
+     75.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +121,23 @@
      "They also use these bees to make money, by selling their honey."
     ]
    ],
-   "zh": "這種蜜蜂住在南美洲的祕魯。有些祕魯人會吃蜜蜂，也會賣蜂蜜賺錢。"
+   "zh": "這種蜜蜂住在南美洲的祕魯。有些祕魯人會吃蜜蜂，也會賣蜂蜜賺錢。",
+   "t": [
+    [
+     80.36,
+     82.72,
+     86.6,
+     90.88
+    ]
+   ],
+   "e": [
+    [
+     82.72,
+     86.25,
+     90.71,
+     95.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +148,23 @@
      "Scientists are learning a lot about these bees in Peru… like how the honey these bees make is different from honey made by other bees around the world."
     ]
    ],
-   "zh": "科學家在研究這種蜜蜂的蜂蜜，跟一般的蜂蜜有什麼差別。"
+   "zh": "科學家在研究這種蜜蜂的蜂蜜，跟一般的蜂蜜有什麼差別。",
+   "t": [
+    [
+     105.06
+    ],
+    [
+     109.38
+    ]
+   ],
+   "e": [
+    [
+     109.38
+    ],
+    [
+     122.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +173,19 @@
      "They use it to treat things like colds, cuts, burns, and other illnesses."
     ]
    ],
-   "zh": "他們發現，這些人把蜂蜜當做藥，治療感冒、刮傷、燙傷等等。"
+   "zh": "他們發現，這些人把蜂蜜當做藥，治療感冒、刮傷、燙傷等等。",
+   "t": [
+    [
+     129.86,
+     136.94
+    ]
+   ],
+   "e": [
+    [
+     136.94,
+     143.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +194,19 @@
      "Bees really are amazing."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.14,
+     155.36
+    ]
+   ],
+   "e": [
+    [
+     155.03,
+     157.27
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +224,8 @@
       "en": "Good idea! I love honey.",
       "zh": "好主意！我很喜歡蜂蜜。"
      }
-    ]
+    ],
+    "t": 167.32
    },
    {
     "word": "a kind of",
@@ -130,7 +247,8 @@
       "en": "Right.",
       "zh": "對。"
      }
-    ]
+    ],
+    "t": 175.16
    },
    {
     "word": "bother",
@@ -148,7 +266,8 @@
       "en": "There, I got it.",
       "zh": "打到了！"
      }
-    ]
+    ],
+    "t": 194.2
    },
    {
     "word": "plant",
@@ -190,7 +309,8 @@
       "en": "plant",
       "zh": "植物"
      }
-    ]
+    ],
+    "t": 209.46
    }
   ]
  },
@@ -198,18 +318,22 @@
   {
    "q": "What kind of animal is mentioned in this story? A: Ants B: Flies C: Bees",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 246.06
   },
   {
    "q": "What is special about this animal in Peru? A: They don't sting B: They don't sing C: They don't fly",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 258.84
   },
   {
    "q": "What do people in Peru use honey for? A: Food and medicine B: To power their cars C: To wash their hair",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.66
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.946
 }

@@ -15,7 +15,21 @@
      "They even love hearing the sound of steak cooking in a frying pan."
     ]
    ],
-   "zh": "你們喜歡吃牛排嗎？很多人喜歡，他們甚至喜歡煎牛排的聲音。"
+   "zh": "你們喜歡吃牛排嗎？很多人喜歡，他們甚至喜歡煎牛排的聲音。",
+   "t": [
+    [
+     19.43,
+     22.01,
+     23.89
+    ]
+   ],
+   "e": [
+    [
+     21.7,
+     23.89,
+     29.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +42,27 @@
      "They used a printer."
     ]
    ],
-   "zh": "台灣的一所大學用印表機做出了牛排。"
+   "zh": "台灣的一所大學用印表機做出了牛排。",
+   "t": [
+    [
+     36.51
+    ],
+    [
+     40.49,
+     46.79,
+     48.55
+    ]
+   ],
+   "e": [
+    [
+     39.96
+    ],
+    [
+     46.42,
+     48.22,
+     49.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,23 @@
      "You can make lots of things with them, like toys and even houses!"
     ]
    ],
-   "zh": "他們用的是3D印表機，這種印表機還可做出玩具，甚至是做房子！"
+   "zh": "他們用的是3D印表機，這種印表機還可做出玩具，甚至是做房子！",
+   "t": [
+    [
+     54.93,
+     58.75,
+     61.15,
+     63.39
+    ]
+   ],
+   "e": [
+    [
+     58.22,
+     60.88,
+     62.98,
+     68.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +99,21 @@
      "Then, the printer made the steaks."
     ]
    ],
-   "zh": "這所大學把雞蛋、豌豆，還有其他食材放進3D印表機裡面，牛排就做出來了。"
+   "zh": "這所大學把雞蛋、豌豆，還有其他食材放進3D印表機裡面，牛排就做出來了。",
+   "t": [
+    [
+     76.07,
+     82.27,
+     88.23
+    ]
+   ],
+   "e": [
+    [
+     82.06,
+     87.78,
+     91.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,21 @@
      "I think that's great."
     ]
    ],
-   "zh": "這種牛排不需要用到牛，它是素的。"
+   "zh": "這種牛排不需要用到牛，它是素的。",
+   "t": [
+    [
+     99.93,
+     104.31,
+     107.17
+    ]
+   ],
+   "e": [
+    [
+     103.98,
+     106.42,
+     108.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +147,21 @@
      "Or, they can make it softer."
     ]
    ],
-   "zh": "牛排的口感也可以改變，讓它更硬或是更軟。"
+   "zh": "牛排的口感也可以改變，讓它更硬或是更軟。",
+   "t": [
+    [
+     109.03,
+     116.07,
+     118.35
+    ]
+   ],
+   "e": [
+    [
+     116.07,
+     118.35,
+     120.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +173,25 @@
      "They need to chew soft food."
     ]
    ],
-   "zh": "如果牛排很軟，都咬得動，對老人家也比較好。"
+   "zh": "如果牛排很軟，都咬得動，對老人家也比較好。",
+   "t": [
+    [
+     127.45,
+     131.53,
+     136.05,
+     138.75,
+     141.67
+    ]
+   ],
+   "e": [
+    [
+     131.18,
+     135.64,
+     138.32,
+     141.16,
+     143.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +201,21 @@
      "I just hope it tastes as good as the real thing!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.01,
+     154.25,
+     155.91
+    ]
+   ],
+   "e": [
+    [
+     154.02,
+     155.62,
+     158.88
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -113,7 +237,8 @@
       "en": "Cows are useful animals.",
       "zh": "牛是很有用的動物。"
      }
-    ]
+    ],
+    "t": 166.52
    },
    {
     "word": "Ingredient",
@@ -127,7 +252,8 @@
       "en": "Eggs, sugar, flour and nuts.",
       "zh": "雞蛋，糖，麵粉和堅果。"
      }
-    ]
+    ],
+    "t": 182.46
    },
    {
     "word": "Soft",
@@ -141,7 +267,8 @@
       "en": "Then you'll like the pudding I made. It's soft.",
       "zh": "那你會喜歡我做的布丁。它很軟。"
      }
-    ]
+    ],
+    "t": 193.86
    },
    {
     "word": "As good as",
@@ -187,7 +314,8 @@
       "en": "as good as",
       "zh": "一樣好"
      }
-    ]
+    ],
+    "t": 209.1
    }
   ]
  },
@@ -195,18 +323,22 @@
   {
    "q": "What is this story mostly about? A: The most popular type of steak B: A steak that was made with no meat C: The problems with eating beef",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 245.8
   },
   {
    "q": "Which ingredient did the university NOT use to make steaks? A: A vegetable B: Cow meat C: An egg",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.46
   },
   {
    "q": "Which texture of food is best for very old people? A: Soft B: Medium C: Hard",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.79
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.959
 }

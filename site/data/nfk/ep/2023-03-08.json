@@ -13,7 +13,17 @@
      "Today is International Women's Day: a day for women and girls everywhere, from your mother, to your sister, to the President of Taiwan!"
     ]
    ],
-   "zh": "今天是世界婦女節，是給全世界女性的節日！"
+   "zh": "今天是世界婦女節，是給全世界女性的節日！",
+   "t": [
+    [
+     19.38
+    ]
+   ],
+   "e": [
+    [
+     31.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +36,27 @@
      "Whitson, and she's an astronaut."
     ]
    ],
-   "zh": "今天我們要聊聊 Peggy Whitson 博士，她是一位太空人。"
+   "zh": "今天我們要聊聊 Peggy Whitson 博士，她是一位太空人。",
+   "t": [
+    [
+     31.72,
+     42.92,
+     44.76
+    ],
+    [
+     44.76
+    ]
+   ],
+   "e": [
+    [
+     42.83,
+     44.61,
+     45.26
+    ],
+    [
+     48.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "That's not very many..."
     ]
    ],
-   "zh": "目前全球在科學界工作的人，只有四分之一是女性。"
+   "zh": "目前全球在科學界工作的人，只有四分之一是女性。",
+   "t": [
+    [
+     54.18,
+     61.98
+    ]
+   ],
+   "e": [
+    [
+     61.65,
+     63.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "It always needs a \"commander\": a big boss in charge of keeping everyone safe."
     ]
    ],
-   "zh": "太空中有個地方叫做國際太空站，這裡需要一位指揮官，確保大家的安全。"
+   "zh": "太空中有個地方叫做國際太空站，這裡需要一位指揮官，確保大家的安全。",
+   "t": [
+    [
+     70.52,
+     75.58
+    ]
+   ],
+   "e": [
+    [
+     75.33,
+     81.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "Whitson became the International Space Station's first ever female commander!"
     ]
    ],
-   "zh": "Whitson 博士在 2007 年成為了國際太空站的第一位女性指揮官！"
+   "zh": "Whitson 博士在 2007 年成為了國際太空站的第一位女性指揮官！",
+   "t": [
+    [
+     90.84,
+     94.84
+    ]
+   ],
+   "e": [
+    [
+     94.84,
+     100.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,19 @@
      "That's longer than any other woman ever!"
     ]
    ],
-   "zh": "她在太空中待了 666 天，是待在太空中最久的女性。"
+   "zh": "她在太空中待了 666 天，是待在太空中最久的女性。",
+   "t": [
+    [
+     110.26,
+     115.84
+    ]
+   ],
+   "e": [
+    [
+     115.27,
+     119.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +153,27 @@
      "Whitson"
     ]
    ],
-   "zh": "博士想要幫助女性追求太空夢。也許現在會有更多女生也想要進入科學界工作，甚至上太空去！"
+   "zh": "博士想要幫助女性追求太空夢。也許現在會有更多女生也想要進入科學界工作，甚至上太空去！",
+   "t": [
+    [
+     119.62,
+     128.26,
+     133.72
+    ],
+    [
+     146.07
+    ]
+   ],
+   "e": [
+    [
+     120.15,
+     133.72,
+     143.89
+    ],
+    [
+     158.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +183,21 @@
      "Happy International Women's Day, everyone!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     158.42,
+     160.26,
+     161.62
+    ]
+   ],
+   "e": [
+    [
+     160.26,
+     161.49,
+     164.35
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +219,8 @@
       "en": "I don't think that's true.",
       "zh": "我覺得不見得。"
      }
-    ]
+    ],
+    "t": 173.16
    },
    {
     "word": "sister",
@@ -121,7 +234,8 @@
       "en": "Do they plan to be scientists?",
       "zh": "她們想當科學家嗎？"
      }
-    ]
+    ],
+    "t": 188.7
    },
    {
     "word": "space",
@@ -139,7 +253,8 @@
       "en": "That's so cool!",
       "zh": "很酷呢！"
      }
-    ]
+    ],
+    "t": 202.5
    },
    {
     "word": "moon",
@@ -181,7 +296,8 @@
       "en": "moon",
       "zh": "月球"
      }
-    ]
+    ],
+    "t": 215.32
    }
   ]
  },
@@ -189,18 +305,22 @@
   {
    "q": "Who is International Women's Day for? A: Female astronauts B: Women and girls everywhere C: The President of Taiwan",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.72
   },
   {
    "q": "What did the International Space Station finally get in 2007? A: Its first hospital B: Its first tooth C: Its first female commander",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 263.22
   },
   {
    "q": "So far, how long has Dr. Whitson spent in space? A: 600 days B: 666 days C: 606 days",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 279.08
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.94
 }

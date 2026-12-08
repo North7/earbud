@@ -15,7 +15,21 @@
      "And I did it all by myself!"
     ]
    ],
-   "zh": "我讓我的玩具飛機在公園飛了一圈！"
+   "zh": "我讓我的玩具飛機在公園飛了一圈！",
+   "t": [
+    [
+     18.44,
+     25.69,
+     33.17
+    ]
+   ],
+   "e": [
+    [
+     25.69,
+     33.17,
+     36.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,19 @@
      "When the wind blowing too hard, I crash the toy plane a lot!"
     ]
    ],
-   "zh": "玩具飛機很難控制，風太大的時候常常墜機！"
+   "zh": "玩具飛機很難控制，風太大的時候常常墜機！",
+   "t": [
+    [
+     41.21,
+     47.91
+    ]
+   ],
+   "e": [
+    [
+     47.52,
+     52.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "Flying a real airplane around the world!"
     ]
    ],
-   "zh": "你知道甚麼比這個還難嗎？飛一架真正的飛機環遊世界！"
+   "zh": "你知道甚麼比這個還難嗎？飛一架真正的飛機環遊世界！",
+   "t": [
+    [
+     59.13,
+     65.19
+    ]
+   ],
+   "e": [
+    [
+     64.96,
+     68.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,19 @@
      "He flew a real airplane around the world all by himself."
     ]
    ],
-   "zh": "Mack才17歲，是獨自開飛機環遊世界最年輕的飛行員！"
+   "zh": "Mack才17歲，是獨自開飛機環遊世界最年輕的飛行員！",
+   "t": [
+    [
+     71.13,
+     81.31
+    ]
+   ],
+   "e": [
+    [
+     80.54,
+     86.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +104,25 @@
      "That's amazing！"
     ]
    ],
-   "zh": "他三月份從歐洲的保加利亞起飛，中間經過非洲、亞洲，跟北美洲。他總共飛到五十二個國家。"
+   "zh": "他三月份從歐洲的保加利亞起飛，中間經過非洲、亞洲，跟北美洲。他總共飛到五十二個國家。",
+   "t": [
+    [
+     95.11,
+     99.57,
+     104.45,
+     110.07,
+     114.85
+    ]
+   ],
+   "e": [
+    [
+     99.18,
+     104.0,
+     109.8,
+     114.85,
+     116.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,17 @@
      "After about five months traveling around the world, Mack finally landed the plane in August of this year."
     ]
    ],
-   "zh": "經歷五個月的飛行後，Mack終於在八月中回到家了。"
+   "zh": "經歷五個月的飛行後，Mack終於在八月中回到家了。",
+   "t": [
+    [
+     128.67
+    ]
+   ],
+   "e": [
+    [
+     138.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +152,25 @@
      "That will take a lot more practice though!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.31
+    ],
+    [
+     148.73,
+     157.25
+    ]
+   ],
+   "e": [
+    [
+     148.26
+    ],
+    [
+     156.82,
+     160.36
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +188,8 @@
       "en": "I prefer to stay here and watch them.",
       "zh": "我比較想留在地上欣賞。"
      }
-    ]
+    ],
+    "t": 169.53
    },
    {
     "word": "take off",
@@ -118,7 +215,8 @@
       "en": "That sounds boring to me!",
       "zh": "那聽起來很無聊耶！"
      }
-    ]
+    ],
+    "t": 180.17
    },
    {
     "word": "world",
@@ -132,7 +230,8 @@
       "en": "I do. But not as a pilot.",
       "zh": "我想啊，但是不是當飛行員。"
      }
-    ]
+    ],
+    "t": 206.21
    },
    {
     "word": "land",
@@ -170,7 +269,8 @@
       "en": "land",
       "zh": "降落"
      }
-    ]
+    ],
+    "t": 220.43
    }
   ]
  },
@@ -178,18 +278,22 @@
   {
    "q": "How old was the boy who flew alone in this story? A: 7 years old B: 70 years old C: 17 years old",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 251.55
   },
   {
    "q": "Where did he take off from? A: Bulgaria B: Bavaria C: Belgium",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 266.14
   },
   {
    "q": "How many countries did he visit? A: 52 B: 152 C: 5",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 277.28
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.955
 }

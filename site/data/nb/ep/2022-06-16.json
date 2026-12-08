@@ -27,7 +27,47 @@
      "All that and more, coming up next."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     16.34
+    ],
+    [
+     21.06
+    ],
+    [
+     22.34
+    ],
+    [
+     23.98
+    ],
+    [
+     25.48
+    ],
+    [
+     33.0
+    ]
+   ],
+   "e": [
+    [
+     21.06
+    ],
+    [
+     22.34
+    ],
+    [
+     23.83
+    ],
+    [
+     25.48
+    ],
+    [
+     32.85
+    ],
+    [
+     35.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +95,47 @@
     "en": "Taipei City's first digital high school",
     "zh": "台北市第一所數位高中",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     43.15
+    ],
+    [
+     47.29
+    ],
+    [
+     54.77
+    ],
+    [
+     62.27
+    ],
+    [
+     67.13
+    ],
+    [
+     73.09
+    ]
+   ],
+   "e": [
+    [
+     46.96
+    ],
+    [
+     54.77
+    ],
+    [
+     62.22
+    ],
+    [
+     66.92
+    ],
+    [
+     72.2
+    ],
+    [
+     83.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +155,41 @@
      "They can also go to other places, such as libraries, and science and education centers with the school's approval."
     ]
    ],
-   "zh": "經過學校批准，他們還可以去其他地方上課，如圖書館、科學教育中心。"
+   "zh": "經過學校批准，他們還可以去其他地方上課，如圖書館、科學教育中心。",
+   "t": [
+    [
+     85.05
+    ],
+    [
+     96.95
+    ],
+    [
+     103.27
+    ],
+    [
+     111.05
+    ],
+    [
+     118.67
+    ]
+   ],
+   "e": [
+    [
+     96.95
+    ],
+    [
+     103.14
+    ],
+    [
+     111.05
+    ],
+    [
+     118.64
+    ],
+    [
+     126.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +203,29 @@
      "The curriculum (課程) uses physical and digital resources to create a new learning experience."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.65
+    ],
+    [
+     139.79
+    ],
+    [
+     146.45
+    ]
+   ],
+   "e": [
+    [
+     139.79
+    ],
+    [
+     146.45
+    ],
+    [
+     153.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -117,7 +253,47 @@
     "en": "The clean, green, superhero dog in Chile",
     "zh": "智利的環保超級英雄狗",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     161.09
+    ],
+    [
+     172.95
+    ],
+    [
+     183.59
+    ],
+    [
+     192.17
+    ],
+    [
+     197.15
+    ],
+    [
+     206.67
+    ]
+   ],
+   "e": [
+    [
+     171.32
+    ],
+    [
+     183.32
+    ],
+    [
+     189.74
+    ],
+    [
+     196.88
+    ],
+    [
+     206.34
+    ],
+    [
+     214.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -134,7 +310,35 @@
      "Park officials launched an anti-littering campaign last year."
     ]
    ],
-   "zh": "管理員去年針對亂丟垃圾，發起一項活動。"
+   "zh": "管理員去年針對亂丟垃圾，發起一項活動。",
+   "t": [
+    [
+     221.05
+    ],
+    [
+     227.87
+    ],
+    [
+     236.27
+    ],
+    [
+     248.06
+    ]
+   ],
+   "e": [
+    [
+     226.66
+    ],
+    [
+     236.27
+    ],
+    [
+     247.55
+    ],
+    [
+     252.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -142,7 +346,17 @@
      "They were inspired by Sam to strengthen their efforts related to educating the public and collecting waste."
     ]
    ],
-   "zh": "他們受到山姆的鼓舞，更加努力教育公眾，收集垃圾。"
+   "zh": "他們受到山姆的鼓舞，更加努力教育公眾，收集垃圾。",
+   "t": [
+    [
+     256.32
+    ]
+   ],
+   "e": [
+    [
+     263.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -158,7 +372,23 @@
     "en": "Hyundai's \"Walking\" Cars May Soon Be A Reality!",
     "zh": "現代的\"步行\"汽車成實",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     279.14
+    ],
+    [
+     285.62
+    ]
+   ],
+   "e": [
+    [
+     285.43
+    ],
+    [
+     293.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -172,7 +402,29 @@
      "The Elevate looks like the four-legged All Terrain Armored Transport AT-AT walkers in the Star Wars movies."
     ]
    ],
-   "zh": "Elevate 看起來像星際大戰電影中的全地形裝甲走獸。"
+   "zh": "Elevate 看起來像星際大戰電影中的全地形裝甲走獸。",
+   "t": [
+    [
+     302.28
+    ],
+    [
+     309.92
+    ],
+    [
+     314.3
+    ]
+   ],
+   "e": [
+    [
+     309.65
+    ],
+    [
+     313.45
+    ],
+    [
+     321.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -183,7 +435,23 @@
      "It has robotic legs, so the vehicle can step over obstacles and climb over five-foot-tall walls, while keeping its passengers completely level."
     ]
    ],
-   "zh": "四條機器腿讓它可以越過障礙物，還能爬上一點五公尺高的牆壁，同時維持乘客的平衡。"
+   "zh": "四條機器腿讓它可以越過障礙物，還能爬上一點五公尺高的牆壁，同時維持乘客的平衡。",
+   "t": [
+    [
+     336.3
+    ],
+    [
+     341.3
+    ]
+   ],
+   "e": [
+    [
+     341.3
+    ],
+    [
+     352.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -206,7 +474,47 @@
      "It is unmanned, autonomous, and small enough to be carried by a drone."
     ]
    ],
-   "zh": "它不用人駕駛、能夠獨立作業，而且體積小到可以由無人機攜帶。"
+   "zh": "它不用人駕駛、能夠獨立作業，而且體積小到可以由無人機攜帶。",
+   "t": [
+    [
+     362.16
+    ],
+    [
+     369.1
+    ],
+    [
+     380.92
+    ],
+    [
+     384.62
+    ],
+    [
+     392.98
+    ],
+    [
+     399.34
+    ]
+   ],
+   "e": [
+    [
+     368.75
+    ],
+    [
+     380.49
+    ],
+    [
+     384.09
+    ],
+    [
+     392.17
+    ],
+    [
+     399.07
+    ],
+    [
+     404.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -217,7 +525,23 @@
      "Hyundai says the Tiger X-1 could be used for scientific explorations of extreme environments or for emergency services, like sending medicine or equipment to the site of a natural disaster."
     ]
    ],
-   "zh": "現代汽車表示，Tiger X-1可用在極端環境下的科學探索或是緊急服務，例如運送藥品或設備到自然災害現場。"
+   "zh": "現代汽車表示，Tiger X-1可用在極端環境下的科學探索或是緊急服務，例如運送藥品或設備到自然災害現場。",
+   "t": [
+    [
+     410.92
+    ],
+    [
+     413.94
+    ]
+   ],
+   "e": [
+    [
+     413.51
+    ],
+    [
+     426.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -231,7 +555,29 @@
      "They will make it easier to transport people in busy cities."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     433.2
+    ],
+    [
+     446.32
+    ],
+    [
+     451.64
+    ]
+   ],
+   "e": [
+    [
+     444.29
+    ],
+    [
+     451.64
+    ],
+    [
+     455.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -249,7 +595,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     460.68
+    ],
+    [
+     463.18
+    ],
+    [
+     468.66
+    ]
+   ],
+   "e": [
+    [
+     462.91
+    ],
+    [
+     468.31
+    ],
+    [
+     474.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -263,7 +631,29 @@
      "Park officials were so amazed they decided to use Sam's image to teach people about maintaining a clean environment."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     474.62
+    ],
+    [
+     474.88
+    ],
+    [
+     481.94
+    ]
+   ],
+   "e": [
+    [
+     475.12
+    ],
+    [
+     481.94
+    ],
+    [
+     489.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -277,7 +667,29 @@
      "They have robotic legs, so the vehicles can step over obstacles."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     491.14
+    ],
+    [
+     491.16
+    ],
+    [
+     497.14
+    ]
+   ],
+   "e": [
+    [
+     491.64
+    ],
+    [
+     496.73
+    ],
+    [
+     501.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -285,7 +697,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     501.8
+    ]
+   ],
+   "e": [
+    [
+     504.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -311,7 +733,45 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     537.4
+    ],
+    [
+     541.69,
+     543.84,
+     544.91
+    ],
+    [
+     545.44
+    ],
+    [
+     545.98
+    ],
+    [
+     545.98
+    ]
+   ],
+   "e": [
+    [
+     541.69
+    ],
+    [
+     543.84,
+     544.91,
+     545.44
+    ],
+    [
+     545.98
+    ],
+    [
+     546.48
+    ],
+    [
+     549.98
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -323,5 +783,6 @@
  "zhSum": "台北市第一所數位高中／智利的環保超級英雄狗／現代的\"步行\"汽車成實",
  "k": 3,
  "show": "nb",
- "rssTitle": "Digital School, Superhero Dog, Walking Cars"
+ "rssTitle": "Digital School, Superhero Dog, Walking Cars",
+ "aligned": 0.852
 }

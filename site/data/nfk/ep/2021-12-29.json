@@ -16,7 +16,23 @@
      "Scientists say people are not very good at guessing who is lying and who is telling the truth."
     ]
    ],
-   "zh": "科學家說，人類不太會分辨別人是不是在說謊。"
+   "zh": "科學家說，人類不太會分辨別人是不是在說謊。",
+   "t": [
+    [
+     19.36
+    ],
+    [
+     23.8
+    ]
+   ],
+   "e": [
+    [
+     22.85
+    ],
+    [
+     31.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +40,17 @@
      "But computers are very good at finding liars."
     ]
    ],
-   "zh": "但是電腦就有辦法。"
+   "zh": "但是電腦就有辦法。",
+   "t": [
+    [
+     38.46
+    ]
+   ],
+   "e": [
+    [
+     43.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "You put the sticker on a person's face, and the sticker can feel very small movements on their face."
     ]
    ],
-   "zh": "有一種新的電腦用特別的貼紙可以感覺臉上細微的動作。"
+   "zh": "有一種新的電腦用特別的貼紙可以感覺臉上細微的動作。",
+   "t": [
+    [
+     46.18,
+     51.1
+    ]
+   ],
+   "e": [
+    [
+     50.63,
+     59.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,21 @@
      "Caught you!"
     ]
    ],
-   "zh": "就被抓到了。"
+   "zh": "就被抓到了。",
+   "t": [
+    [
+     67.34,
+     70.82,
+     73.12
+    ]
+   ],
+   "e": [
+    [
+     70.82,
+     72.97,
+     74.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "And the computer is correct more than 70% of the time!"
     ]
    ],
-   "zh": "電腦抓到你說謊的正確率有百分之七十這麼高 70%。"
+   "zh": "電腦抓到你說謊的正確率有百分之七十這麼高 70%。",
+   "t": [
+    [
+     75.46
+    ]
+   ],
+   "e": [
+    [
+     80.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +124,23 @@
      "The clues the computers find are too small for you and me to see... but the computer catches them."
     ]
    ],
-   "zh": "這些細微的動作人類看不出來，但是電腦可以。"
+   "zh": "這些細微的動作人類看不出來，但是電腦可以。",
+   "t": [
+    [
+     87.92
+    ],
+    [
+     89.46
+    ]
+   ],
+   "e": [
+    [
+     89.05
+    ],
+    [
+     98.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +151,23 @@
      "Maybe in the future, it will be very hard to lie because a computer will always catch you!"
     ]
    ],
-   "zh": "未來說謊可能會很難，因為電腦都知道。"
+   "zh": "未來說謊可能會很難，因為電腦都知道。",
+   "t": [
+    [
+     103.36
+    ],
+    [
+     113.32
+    ]
+   ],
+   "e": [
+    [
+     112.83
+    ],
+    [
+     121.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +177,21 @@
      "Don't lie!"
     ]
    ],
-   "zh": "最簡單的方法就是別說謊！"
+   "zh": "最簡單的方法就是別說謊！",
+   "t": [
+    [
+     131.66,
+     133.94,
+     135.08
+    ]
+   ],
+   "e": [
+    [
+     133.71,
+     135.08,
+     136.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +200,19 @@
      "Easy, right?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.22,
+     138.22
+    ]
+   ],
+   "e": [
+    [
+     137.95,
+     139.43
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +234,8 @@
       "en": "No, I'm sure it's correct.",
       "zh": "不，我很確定這是對的。"
      }
-    ]
+    ],
+    "t": 150.26
    },
    {
     "word": "Truth",
@@ -136,7 +257,8 @@
       "en": "",
       "zh": "我沒吃你的巧克力，只吃了冰淇淋。"
      }
-    ]
+    ],
+    "t": 166.32
    },
    {
     "word": "Catch",
@@ -154,7 +276,8 @@
       "en": "It's just a test to see if it can catch me.",
       "zh": "這只是個測驗，看它能不能抓到我。"
      }
-    ]
+    ],
+    "t": 180.04
    },
    {
     "word": "Good at",
@@ -188,7 +311,8 @@
       "en": "good at",
       "zh": "擅長"
      }
-    ]
+    ],
+    "t": 196.92
    }
   ]
  },
@@ -196,18 +320,22 @@
   {
    "q": "Do people always know when someone is lying? A: Yes! People always know. B: No, but moms and dads usually know. C: No! Scientists say no one is good at knowing when someone is lying.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 230.22
   },
   {
    "q": "What does a new computer use to catch liars? A: A sticker you put on someone's face B: A hat you put on someone's head C: A fish you put on someone's shoulder",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.06
   },
   {
    "q": "How often can the computer catch a liar? A: More than 70% of the time B: More than 10% of the time C: More than 100% of the time",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.24
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.917
 }

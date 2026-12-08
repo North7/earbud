@@ -17,7 +17,25 @@
      "But the owner of the green house she wanted said he wanted to tear it down."
     ]
    ],
-   "zh": "Daniele很想買的一棟可愛的綠色房屋，房屋的主人卻是要把房子拆掉。"
+   "zh": "Daniele很想買的一棟可愛的綠色房屋，房屋的主人卻是要把房子拆掉。",
+   "t": [
+    [
+     27.79
+    ],
+    [
+     30.25,
+     43.35
+    ]
+   ],
+   "e": [
+    [
+     29.54
+    ],
+    [
+     42.52,
+     50.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +44,19 @@
      "She bought the green house and moved it. 結果呢?"
     ]
    ],
-   "zh": "Daniele決定把整個綠色房子搬走!"
+   "zh": "Daniele決定把整個綠色房子搬走!",
+   "t": [
+    [
+     60.01,
+     63.65
+    ]
+   ],
+   "e": [
+    [
+     63.4,
+     71.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "But they couldn't move Daniele's green house over land."
     ]
    ],
-   "zh": "通常是用陸運的方式搬房子，但是這次卻不能用這個方法移動這棟房屋，"
+   "zh": "通常是用陸運的方式搬房子，但是這次卻不能用這個方法移動這棟房屋，",
+   "t": [
+    [
+     72.99,
+     78.17
+    ]
+   ],
+   "e": [
+    [
+     78.17,
+     83.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +87,21 @@
      "They used six boats to push and pull the house on water."
     ]
    ],
-   "zh": "所以工人用海運的方式，總共用了六艘船，有的用推的，有的用拉的。"
+   "zh": "所以工人用海運的方式，總共用了六艘船，有的用推的，有的用拉的。",
+   "t": [
+    [
+     93.09,
+     98.95,
+     100.01
+    ]
+   ],
+   "e": [
+    [
+     98.95,
+     99.92,
+     106.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +111,21 @@
      "Finally, they moved the house safely and put it on the land again."
     ]
    ],
-   "zh": "過程中Daniele非常擔心，房子會沉進海裡。它的一個角落的確進了水，但幸好船救了它，而且安全送上了陸地。"
+   "zh": "過程中Daniele非常擔心，房子會沉進海裡。它的一個角落的確進了水，但幸好船救了它，而且安全送上了陸地。",
+   "t": [
+    [
+     115.29,
+     122.55,
+     128.09
+    ]
+   ],
+   "e": [
+    [
+     122.16,
+     128.09,
+     134.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +133,17 @@
      "I wish I could have seen the house floating on the ocean!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.97
+    ]
+   ],
+   "e": [
+    [
+     151.76
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -77,7 +157,8 @@
       "en": "you move?",
       "zh": "搬家? 你要搬到哪裡去? To Keelung. 去基隆。"
      }
-    ]
+    ],
+    "t": 165.89
    },
    {
     "word": "Boat",
@@ -95,7 +176,8 @@
       "en": "",
       "zh": "別傻了，我還是住在陸地上。"
      }
-    ]
+    ],
+    "t": 170.61
    },
    {
     "word": "Ocean",
@@ -105,7 +187,8 @@
       "en": "go fishing on my boat anytime.",
       "zh": "我可以隨時搭船去釣魚。"
      }
-    ]
+    ],
+    "t": 200.15
    },
    {
     "word": "Land",
@@ -119,7 +202,8 @@
       "en": "Let's read the words together. Move",
       "zh": "搬動 boat船 ocean海洋 land陸地"
      }
-    ]
+    ],
+    "t": 213.25
    }
   ]
  },
@@ -127,18 +211,22 @@
   {
    "q": "What is this story about? A: A woman who lives on a boat B: A woman whose house was moved by boat C: A woman who lost her home",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 238.27
   },
   {
    "q": "What did the boats in the story do? A: Move the house B: Lift the house with big machines C: Save Daniele from drowning",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.31
   },
   {
    "q": "Why was Daniele worried? A: She thought her new home might sink. B: She thought the boats would crash. C: She thought she couldn't buy the house.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.29
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

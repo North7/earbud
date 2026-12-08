@@ -16,7 +16,23 @@
      "They're very strong and very, very scary!"
     ]
    ],
-   "zh": "你知道什麼是龍捲風嗎? 它是一個旋轉的空氣柱，破壞力很強，又非常嚇人!"
+   "zh": "你知道什麼是龍捲風嗎? 它是一個旋轉的空氣柱，破壞力很強，又非常嚇人!",
+   "t": [
+    [
+     19.9,
+     23.46,
+     25.9,
+     29.48
+    ]
+   ],
+   "e": [
+    [
+     23.37,
+     25.65,
+     29.43,
+     33.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +45,27 @@
      "They needed help!"
     ]
    ],
-   "zh": "龍捲風襲擊美國一個小鎮，摧毀建築物跟車子。當地還停電，民眾需要幫助。"
+   "zh": "龍捲風襲擊美國一個小鎮，摧毀建築物跟車子。當地還停電，民眾需要幫助。",
+   "t": [
+    [
+     42.67,
+     46.3
+    ],
+    [
+     49.9,
+     52.32
+    ]
+   ],
+   "e": [
+    [
+     46.19,
+     49.65
+    ],
+    [
+     51.67,
+     54.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "How do tornadoes happen?"
     ]
    ],
-   "zh": "龍捲風怎麼形成的呢?"
+   "zh": "龍捲風怎麼形成的呢?",
+   "t": [
+    [
+     62.66
+    ]
+   ],
+   "e": [
+    [
+     65.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +94,23 @@
      "If the spinning air goes down to land, it becomes a tornado!"
     ]
    ],
-   "zh": "天氣不穩定的時候，暖空氣上升，冷空氣同時下降，冷暖空氣對流讓轉速越來越快，碰到地面就變成龍捲風。"
+   "zh": "天氣不穩定的時候，暖空氣上升，冷空氣同時下降，冷暖空氣對流讓轉速越來越快，碰到地面就變成龍捲風。",
+   "t": [
+    [
+     68.18,
+     73.4,
+     78.58,
+     82.76
+    ]
+   ],
+   "e": [
+    [
+     73.21,
+     78.23,
+     82.63,
+     88.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +123,27 @@
      "People try to stay safe in basements or places with no windows."
     ]
    ],
-   "zh": "龍捲風向我們展現大自然的力量。小而慢的龍捲風會把屋頂的瓦片捲走。快而大的龍捲風會把房子跟車子吹走。民眾只能躲在地下室或是沒有窗戶的地方。"
+   "zh": "龍捲風向我們展現大自然的力量。小而慢的龍捲風會把屋頂的瓦片捲走。快而大的龍捲風會把房子跟車子吹走。民眾只能躲在地下室或是沒有窗戶的地方。",
+   "t": [
+    [
+     102.32,
+     107.3,
+     112.18
+    ],
+    [
+     116.6
+    ]
+   ],
+   "e": [
+    [
+     106.71,
+     111.21,
+     116.6
+    ],
+    [
+     122.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +151,17 @@
      "The tornado in the American town destroyed homes, shops, and restaurants."
     ]
    ],
-   "zh": "龍捲風破壞小鎮的房屋、商店跟餐廳。"
+   "zh": "龍捲風破壞小鎮的房屋、商店跟餐廳。",
+   "t": [
+    [
+     143.76
+    ]
+   ],
+   "e": [
+    [
+     150.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +169,17 @@
      "People are working together to fix their town."
     ]
    ],
-   "zh": "居民合力一起恢復他們的小鎮。"
+   "zh": "居民合力一起恢復他們的小鎮。",
+   "t": [
+    [
+     156.08
+    ]
+   ],
+   "e": [
+    [
+     159.63
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +201,8 @@
       "en": "Yeah, she's fine, but her car is destroyed.",
       "zh": "她很好，但是她的車子毀了。"
      }
-    ]
+    ],
+    "t": 173.02
    },
    {
     "word": "land",
@@ -117,7 +220,8 @@
       "en": "areas.",
       "zh": "對，她說三個龍捲風落在三個不同的地區。"
      }
-    ]
+    ],
+    "t": 191.12
    },
    {
     "word": "electricity",
@@ -131,7 +235,8 @@
       "en": "At least they still have the house.",
       "zh": "至少他們還有房子。"
      }
-    ]
+    ],
+    "t": 205.74
    },
    {
     "word": "spin",
@@ -153,7 +258,8 @@
       "en": "",
       "zh": "來一起讀今天的單字。hit打擊 land地面 electricity電力 spin旋轉"
      }
-    ]
+    ],
+    "t": 217.6
    }
   ]
  },
@@ -161,18 +267,22 @@
   {
    "q": "What is a tornado? A: A type of cloud B: A tower of spinning wind C: A big rainstorm",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.44
   },
   {
    "q": "How do tornadoes form? A: When it rains a lot B: When the sun shines very bright C: When hot and cold air mix and spin really fast",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 264.02
   },
   {
    "q": "What does the story say about small tornadoes? A: They can pull off roof tiles B: They can lift cars C: They can destroy buildings",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 281.74
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.961
 }

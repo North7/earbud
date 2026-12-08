@@ -16,7 +16,23 @@
      "In English it's called \"Mount Everest\"."
     ]
    ],
-   "zh": "世界最高的山叫做聖母峰。"
+   "zh": "世界最高的山叫做聖母峰。",
+   "t": [
+    [
+     14.58
+    ],
+    [
+     24.52
+    ]
+   ],
+   "e": [
+    [
+     24.13
+    ],
+    [
+     28.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +44,25 @@
      "Everest!"
     ]
    ],
-   "zh": "很多人都想爬上去，但有個人卻從上面跳下來！"
+   "zh": "很多人都想爬上去，但有個人卻從上面跳下來！",
+   "t": [
+    [
+     32.58
+    ],
+    [
+     40.46,
+     45.65
+    ]
+   ],
+   "e": [
+    [
+     39.97
+    ],
+    [
+     43.29,
+     50.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,23 @@
      "Pierre Carter is a man from South Africa who likes to use a paraglider and jump off the world's tallest mountains!"
     ]
    ],
-   "zh": "來自南非的 Pierre Carter 喜歡用滑翔翼從世界上的高山跳下去。"
+   "zh": "來自南非的 Pierre Carter 喜歡用滑翔翼從世界上的高山跳下去。",
+   "t": [
+    [
+     50.84
+    ],
+    [
+     54.84
+    ]
+   ],
+   "e": [
+    [
+     54.61
+    ],
+    [
+     64.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,25 @@
      "For a short time, you can fly like a bird with a paraglider."
     ]
    ],
-   "zh": "你可以控制滑翔翼隨著風，慢慢飛回地上。"
+   "zh": "你可以控制滑翔翼隨著風，慢慢飛回地上。",
+   "t": [
+    [
+     72.46
+    ],
+    [
+     83.06,
+     91.76
+    ]
+   ],
+   "e": [
+    [
+     82.49
+    ],
+    [
+     91.35,
+     97.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,23 @@
      "Carter about 20 minutes to fly down to the bottom with his paraglider!"
     ]
    ],
-   "zh": "攀登聖母峰頂可能需要兩個月，但是用滑翔翼只花了 20 分鐘就滑下來了！"
+   "zh": "攀登聖母峰頂可能需要兩個月，但是用滑翔翼只花了 20 分鐘就滑下來了！",
+   "t": [
+    [
+     102.9,
+     105.5,
+     109.66,
+     111.86
+    ]
+   ],
+   "e": [
+    [
+     105.5,
+     109.13,
+     111.86,
+     117.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +160,29 @@
      "Carter thinks safety is very important, so he did everything the right way."
     ]
    ],
-   "zh": "他有確認過跳下去是安全的。"
+   "zh": "他有確認過跳下去是安全的。",
+   "t": [
+    [
+     126.68,
+     127.44
+    ],
+    [
+     134.0,
+     138.6,
+     139.26
+    ]
+   ],
+   "e": [
+    [
+     127.44,
+     133.61
+    ],
+    [
+     138.41,
+     139.26,
+     145.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +191,19 @@
      "Carter did it safely."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.14,
+     157.08
+    ]
+   ],
+   "e": [
+    [
+     157.08,
+     158.53
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +225,8 @@
       "en": "Well, you like adventure, don't you?",
       "zh": "你喜歡冒險，不是嗎？"
      }
-    ]
+    ],
+    "t": 167.86
    },
    {
     "word": "climb",
@@ -121,7 +240,8 @@
       "en": "Climbing is tiring.",
       "zh": "往上爬好累。"
      }
-    ]
+    ],
+    "t": 181.76
    },
    {
     "word": "fly",
@@ -139,7 +259,8 @@
       "en": "By using a glider, of course.",
       "zh": "當然是用滑翔機囉。"
      }
-    ]
+    ],
+    "t": 198.4
    },
    {
     "word": "control",
@@ -173,7 +294,8 @@
       "en": "control",
       "zh": "控制"
      }
-    ]
+    ],
+    "t": 216.28
    }
   ]
  },
@@ -181,18 +303,22 @@
   {
    "q": "What is a paraglider like? A: A parachute B: A scooter C: A candy bar",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 247.54
   },
   {
    "q": "How long did it take to fly down the mountain? A: About two months B: About 20 seconds C: About 20 minutes",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 258.8
   },
   {
    "q": "What does Mr. Carter think about safety? A: It is very important B: It is very boring C: It is very stupid",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.52
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.966
 }

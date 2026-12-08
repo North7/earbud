@@ -18,7 +18,27 @@
      "Have you been snorkeling?"
     ]
    ],
-   "zh": "你會浮潛嗎？"
+   "zh": "你會浮潛嗎？",
+   "t": [
+    [
+     12.34,
+     24.68,
+     26.68
+    ],
+    [
+     28.94
+    ]
+   ],
+   "e": [
+    [
+     24.68,
+     26.11,
+     28.81
+    ],
+    [
+     31.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "Snorkeling is when you swim around on the surface of the ocean, and you look at things under the water."
     ]
    ],
-   "zh": "浮潛就是在海面上游泳，看海裡的景觀。"
+   "zh": "浮潛就是在海面上游泳，看海裡的景觀。",
+   "t": [
+    [
+     32.86
+    ]
+   ],
+   "e": [
+    [
+     40.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "Such as fish, turtles, jellyfish, coral, and sometimes even sharks!"
     ]
    ],
-   "zh": "海裡面有魚、海龜、水母、珊瑚，有時候還有鯊魚！"
+   "zh": "海裡面有魚、海龜、水母、珊瑚，有時候還有鯊魚！",
+   "t": [
+    [
+     45.54,
+     49.92
+    ]
+   ],
+   "e": [
+    [
+     49.73,
+     63.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +88,23 @@
      "We need to protect the ocean."
     ]
    ],
-   "zh": "但是現在海洋有太多污染，會傷害海洋跟海洋生物。我們要保護海洋。"
+   "zh": "但是現在海洋有太多污染，會傷害海洋跟海洋生物。我們要保護海洋。",
+   "t": [
+    [
+     63.78,
+     66.32,
+     70.86,
+     73.52
+    ]
+   ],
+   "e": [
+    [
+     66.03,
+     70.33,
+     73.27,
+     75.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +113,19 @@
      "A marine park is a \"sea park\", so it is like a park in the ocean!"
     ]
    ],
-   "zh": "澳洲為了保護海洋，蓋了兩座海洋公園。"
+   "zh": "澳洲為了保護海洋，蓋了兩座海洋公園。",
+   "t": [
+    [
+     84.44,
+     91.14
+    ]
+   ],
+   "e": [
+    [
+     90.81,
+     96.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +136,23 @@
      "That is the size of about twenty Taiwans!"
     ]
    ],
-   "zh": "它們有74萬4千平方公里，大概有20個台灣大！"
+   "zh": "它們有74萬4千平方公里，大概有20個台灣大！",
+   "t": [
+    [
+     96.24,
+     101.34,
+     110.88,
+     112.8
+    ]
+   ],
+   "e": [
+    [
+     101.34,
+     110.49,
+     112.71,
+     115.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +161,19 @@
      "That means there are rules that help make sure the water stays clean, and the animals stay safe."
     ]
    ],
-   "zh": "海洋公園有規定保持海水乾淨，也保護動物的安全。"
+   "zh": "海洋公園有規定保持海水乾淨，也保護動物的安全。",
+   "t": [
+    [
+     122.12,
+     125.28
+    ]
+   ],
+   "e": [
+    [
+     124.85,
+     133.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "This is important, because if we don't protect the animals, one day they might be gone forever."
     ]
    ],
-   "zh": "如果我們不保護動物，牠們有一天會消失。"
+   "zh": "如果我們不保護動物，牠們有一天會消失。",
+   "t": [
+    [
+     138.82
+    ]
+   ],
+   "e": [
+    [
+     146.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +199,17 @@
      "So remember to protect the environment, and keep garbage out of the oceans!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.48
+    ]
+   ],
+   "e": [
+    [
+     157.25
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -113,7 +231,8 @@
       "en": "",
       "zh": "我同意，尤其假如你能在海裡游泳的話。"
      }
-    ]
+    ],
+    "t": 163.62
    },
    {
     "word": "under the water",
@@ -127,7 +246,8 @@
       "en": "Yeah, sometimes you get to see fish too.",
       "zh": "是啊,有的時候還可以看到魚。"
      }
-    ]
+    ],
+    "t": 180.38
    },
    {
     "word": "size",
@@ -141,7 +261,8 @@
       "en": "I think it's an Olympic-size pool.",
       "zh": "我想這是個奧運大小的游泳池。"
      }
-    ]
+    ],
+    "t": 193.86
    },
    {
     "word": "forever",
@@ -183,7 +304,8 @@
       "en": "forever",
       "zh": "永遠"
      }
-    ]
+    ],
+    "t": 207.38
    }
   ]
  },
@@ -191,18 +313,22 @@
   {
    "q": "What country created marine parks in this story? A: Australia B: Taiwan C: USA",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 245.12
   },
   {
    "q": "How big is the total size of the marine parks? A: About the size of 20 Pacific Oceans B: About the size of 20 Taiwans C: The size of Australia",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.57
   },
   {
    "q": "What is a marine park? A: A park in the forest B: A park in the sky C: A park in the ocean",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 274.05
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.905
 }

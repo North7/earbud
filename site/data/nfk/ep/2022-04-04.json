@@ -13,7 +13,17 @@
      "You may have heard of space junk falling back to Earth, but have you ever heard of space junk crashing into the moon?"
     ]
    ],
-   "zh": "你有聽說過外太空的垃圾撞到月球嗎？"
+   "zh": "你有聽說過外太空的垃圾撞到月球嗎？",
+   "t": [
+    [
+     19.76
+    ]
+   ],
+   "e": [
+    [
+     29.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "According to some reports, in early March, a leftover piece of junk from a space rocket crashed into the moon!"
     ]
    ],
-   "zh": "今年三月，有一塊火箭垃圾墜毀在月球！"
+   "zh": "今年三月，有一塊火箭垃圾墜毀在月球！",
+   "t": [
+    [
+     33.27,
+     39.91
+    ]
+   ],
+   "e": [
+    [
+     39.7,
+     49.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "That is a very big crater."
     ]
    ],
-   "zh": "研究員說，這塊垃圾可能在月球造成了一個20公尺寬的坑洞。"
+   "zh": "研究員說，這塊垃圾可能在月球造成了一個20公尺寬的坑洞。",
+   "t": [
+    [
+     54.95,
+     67.69
+    ]
+   ],
+   "e": [
+    [
+     67.6,
+     70.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +76,23 @@
      "Other things like… the moon!"
     ]
    ],
-   "zh": "外太空有太多人造垃圾，很常會撞到別的東西，比如說月球。"
+   "zh": "外太空有太多人造垃圾，很常會撞到別的東西，比如說月球。",
+   "t": [
+    [
+     78.33
+    ],
+    [
+     93.39
+    ]
+   ],
+   "e": [
+    [
+     93.14
+    ],
+    [
+     95.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,17 @@
      "Some researchers think that the piece of junk that crashed into the moon is from a Chinese rocket, but… they can't say for sure."
     ]
    ],
-   "zh": "有的科學家覺得這塊垃圾可能來自中國的火箭，但是很難確定。"
+   "zh": "有的科學家覺得這塊垃圾可能來自中國的火箭，但是很難確定。",
+   "t": [
+    [
+     104.09
+    ]
+   ],
+   "e": [
+    [
+     115.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +119,19 @@
      "It's also hard to know where the hundreds of pieces originally came from."
     ]
    ],
-   "zh": "外太空的垃圾很難知道那些垃圾原本來自哪裡。"
+   "zh": "外太空的垃圾很難知道那些垃圾原本來自哪裡。",
+   "t": [
+    [
+     124.37,
+     129.59
+    ]
+   ],
+   "e": [
+    [
+     129.4,
+     135.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +139,17 @@
      "But one thing is for sure, people are creating too much garbage... so much that we're not just creating pollution on Earth, but we're polluting outer space, and also polluting our moon!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     141.27
+    ]
+   ],
+   "e": [
+    [
+     158.04
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +175,8 @@
       "en": "But there could be a tsunami!",
       "zh": "但是可能有海嘯！"
      }
-    ]
+    ],
+    "t": 166.41
    },
    {
     "word": "Human-made",
@@ -107,7 +190,8 @@
       "en": "I think it's human-made garbage.",
       "zh": "我覺得是人造垃圾。"
      }
-    ]
+    ],
+    "t": 186.39
    },
    {
     "word": "Create",
@@ -121,7 +205,8 @@
       "en": "They also create a lot of CO2.",
       "zh": "他們也創造好多二氧化碳。"
      }
-    ]
+    ],
+    "t": 199.21
    },
    {
     "word": "Sure",
@@ -159,7 +244,8 @@
       "en": "sure",
       "zh": "確定的"
      }
-    ]
+    ],
+    "t": 213.11
    }
   ]
  },
@@ -171,7 +257,8 @@
     "Ocean junk",
     "Mountain junk"
    ],
-   "a": 0
+   "a": 0,
+   "t": 246.53
   },
   {
    "q": "Where did the piece of junk crash into?",
@@ -180,7 +267,8 @@
     "The sun",
     "The moon"
    ],
-   "a": 2
+   "a": 2,
+   "t": 258.92
   },
   {
    "q": "How wide was the crater that this piece of junk created?",
@@ -189,8 +277,10 @@
     "20 kilometers wide",
     "20 centimeters wide"
    ],
-   "a": 0
+   "a": 0,
+   "t": 270.35
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.975
 }

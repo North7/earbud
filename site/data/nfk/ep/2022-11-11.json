@@ -22,7 +22,35 @@
      "You will know that they care about you."
     ]
    ],
-   "zh": "看著戴在手上的戒指，你永遠都會記得是誰送你的。"
+   "zh": "看著戴在手上的戒指，你永遠都會記得是誰送你的。",
+   "t": [
+    [
+     19.92
+    ],
+    [
+     23.64
+    ],
+    [
+     28.24
+    ],
+    [
+     32.92
+    ]
+   ],
+   "e": [
+    [
+     23.17
+    ],
+    [
+     27.71
+    ],
+    [
+     32.92
+    ],
+    [
+     35.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +59,19 @@
      "You would be sad."
     ]
    ],
-   "zh": "但如果戒指不見了呢？應該很難過吧！"
+   "zh": "但如果戒指不見了呢？應該很難過吧！",
+   "t": [
+    [
+     42.5,
+     45.74
+    ]
+   ],
+   "e": [
+    [
+     45.49,
+     47.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +81,21 @@
      "Fifty years ago, his mom gave him a gold ring for his birthday."
     ]
    ],
-   "zh": "住在英國的 Dave 就搞丟了戒指，那是他媽媽50年前送他的生日禮物。"
+   "zh": "住在英國的 Dave 就搞丟了戒指，那是他媽媽50年前送他的生日禮物。",
+   "t": [
+    [
+     52.02,
+     55.1,
+     58.46
+    ]
+   ],
+   "e": [
+    [
+     55.1,
+     57.93,
+     64.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "At the time, the ring was too big for him, but he still loved to wear it."
     ]
    ],
-   "zh": "那時候戒指太大了，但他還是很喜歡戴著。"
+   "zh": "那時候戒指太大了，但他還是很喜歡戴著。",
+   "t": [
+    [
+     73.2
+    ]
+   ],
+   "e": [
+    [
+     79.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +124,23 @@
      "He looked everywhere, but he could not find it."
     ]
    ],
-   "zh": "有一天，在摘草莓的時候，戒指不見了！他到處都找不到。"
+   "zh": "有一天，在摘草莓的時候，戒指不見了！他到處都找不到。",
+   "t": [
+    [
+     85.76,
+     90.14,
+     93.44,
+     97.18
+    ]
+   ],
+   "e": [
+    [
+     89.67,
+     92.67,
+     96.81,
+     101.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +148,17 @@
      "The ring was lost for many years."
     ]
    ],
-   "zh": "這個戒指不見了好多年。"
+   "zh": "這個戒指不見了好多年。",
+   "t": [
+    [
+     109.12
+    ]
+   ],
+   "e": [
+    [
+     112.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +172,29 @@
      "The ring had been on the ground the whole time."
     ]
    ],
-   "zh": "幾個禮拜前，Dave的朋友打電話跟他說，戒指找到了！其實，戒指一直都在農場的地上。"
+   "zh": "幾個禮拜前，Dave的朋友打電話跟他說，戒指找到了！其實，戒指一直都在農場的地上。",
+   "t": [
+    [
+     116.22
+    ],
+    [
+     121.66
+    ],
+    [
+     124.88
+    ]
+   ],
+   "e": [
+    [
+     121.19
+    ],
+    [
+     124.67
+    ],
+    [
+     128.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +202,17 @@
      "What's more, the ring now fit Dave's finger."
     ]
    ],
-   "zh": "現在戒指很合他的手指！"
+   "zh": "現在戒指很合他的手指！",
+   "t": [
+    [
+     139.16
+    ]
+   ],
+   "e": [
+    [
+     143.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -98,7 +220,17 @@
      "Fifty years later, he still remembers his mom and her special gift."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.86
+    ]
+   ],
+   "e": [
+    [
+     153.95
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -120,7 +252,8 @@
       "en": "I gave him a ring, too.",
       "zh": "我也有送他戒指。"
      }
-    ]
+    ],
+    "t": 165.01
    },
    {
     "word": "remember",
@@ -134,7 +267,8 @@
       "en": "No, we just want to remember each other.",
       "zh": "不，我們只是想記得對方。"
      }
-    ]
+    ],
+    "t": 177.83
    },
    {
     "word": "lose",
@@ -156,7 +290,8 @@
       "en": "No, I won't forget him.",
       "zh": "不會，我不會忘記他。"
      }
-    ]
+    ],
+    "t": 192.17
    },
    {
     "word": "everywhere",
@@ -194,7 +329,8 @@
       "en": "everywhere",
       "zh": "到處"
      }
-    ]
+    ],
+    "t": 209.79
    }
   ]
  },
@@ -202,18 +338,22 @@
   {
    "q": "Who gave Dave his ring? A: His wife B: His dad C: His mom",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.67
   },
   {
    "q": "Where did Dave lose his ring? A: In the sea B: On a farm C: At a shop",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 255.68
   },
   {
    "q": "What was Dave's ring made of? A: Gold B: Silver C: Strawberries",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.09
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

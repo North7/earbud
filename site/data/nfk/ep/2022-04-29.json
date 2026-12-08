@@ -18,7 +18,27 @@
      "A 3D virtual world!"
     ]
    ],
-   "zh": "你有嘗試過虛擬實境嗎？只要戴上特別的頭盔，就可以看到一個立體的新世界。"
+   "zh": "你有嘗試過虛擬實境嗎？只要戴上特別的頭盔，就可以看到一個立體的新世界。",
+   "t": [
+    [
+     18.9,
+     22.56
+    ],
+    [
+     25.52,
+     31.58
+    ]
+   ],
+   "e": [
+    [
+     21.19,
+     25.29
+    ],
+    [
+     31.41,
+     33.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +48,21 @@
      "VR games can be really fun!"
     ]
    ],
-   "zh": "VR感覺就像真的在遊戲裡面！"
+   "zh": "VR感覺就像真的在遊戲裡面！",
+   "t": [
+    [
+     43.34,
+     46.36,
+     52.16
+    ]
+   ],
+   "e": [
+    [
+     46.15,
+     52.16,
+     55.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,25 @@
      "Ouch!"
     ]
    ],
-   "zh": "有一家VR公司發明了會讓你感覺到痛的手臂套。"
+   "zh": "有一家VR公司發明了會讓你感覺到痛的手臂套。",
+   "t": [
+    [
+     59.6
+    ],
+    [
+     64.4,
+     71.08
+    ]
+   ],
+   "e": [
+    [
+     64.21
+    ],
+    [
+     69.99,
+     72.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +100,17 @@
      "So, if you are playing a VR game like VR baseball, if the VR ball hits you, the armband will give you a small electric shock, so that it feels like you got hit by a ball."
     ]
    ],
-   "zh": "假如你在玩VR棒球賽的時候，一顆球打到你，手臂套就會放電，感覺就像被真的球打到一樣。"
+   "zh": "假如你在玩VR棒球賽的時候，一顆球打到你，手臂套就會放電，感覺就像被真的球打到一樣。",
+   "t": [
+    [
+     75.02
+    ]
+   ],
+   "e": [
+    [
+     94.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +122,25 @@
      "You wear special gloves, and the gloves make you feel like you are holding something or touching something."
     ]
    ],
-   "zh": "另外也有一種手套，會讓你覺得握著東西或是碰到什麼。"
+   "zh": "另外也有一種手套，會讓你覺得握著東西或是碰到什麼。",
+   "t": [
+    [
+     106.46
+    ],
+    [
+     111.92,
+     113.78
+    ]
+   ],
+   "e": [
+    [
+     111.53
+    ],
+    [
+     113.45,
+     121.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +155,31 @@
      "Maybe some people will like it because they want to make the VR game feel super real."
     ]
    ],
-   "zh": "也許有人會喜歡手臂套，因為這樣遊戲就更真實。"
+   "zh": "也許有人會喜歡手臂套，因為這樣遊戲就更真實。",
+   "t": [
+    [
+     121.08,
+     132.4
+    ],
+    [
+     133.44
+    ],
+    [
+     138.22
+    ]
+   ],
+   "e": [
+    [
+     131.51,
+     133.44
+    ],
+    [
+     138.11
+    ],
+    [
+     144.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +188,19 @@
      "I'm going to say 'no' to electric shocks, how about you?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.71,
+     151.2
+    ]
+   ],
+   "e": [
+    [
+     151.2,
+     155.69
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +230,8 @@
       "en": "And she hit me and it hurt!",
       "zh": "然後她打我，很痛呢！"
      }
-    ]
+    ],
+    "t": 163.62
    },
    {
     "word": "inside",
@@ -128,7 +245,8 @@
       "en": "Yeah, and I wanted to get out.",
       "zh": "是啊，我想要出來。"
      }
-    ]
+    ],
+    "t": 181.4
    },
    {
     "word": "game",
@@ -146,7 +264,8 @@
       "en": "I had to run and run.",
       "zh": "我得拼命跑。"
      }
-    ]
+    ],
+    "t": 193.18
    },
    {
     "word": "glove",
@@ -188,7 +307,8 @@
       "en": "glove",
       "zh": "手套"
      }
-    ]
+    ],
+    "t": 207.62
    }
   ]
  },
@@ -196,18 +316,22 @@
   {
    "q": "What does 'VR' mean? A: Virtual Reality B: Violin Robot C: Very Rabbit",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 239.9
   },
   {
    "q": "What is one VR company making now? A: An armband that lets you go underwater B: An armband that lets you feel pain C: A headband that lets you feel happy",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.34
   },
   {
    "q": "Why do people like VR games? A: Because you feel like you are inside the game B: Because they like to feel pain C: Because they want to wear a mask on their eyes",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.06
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.945
 }

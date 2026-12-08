@@ -28,7 +28,47 @@
      "The company wanted to know the sounds that make people feel happy."
     ]
    ],
-   "zh": "一家眼鏡公司，他們也做助聽器，最近完成了一項調查，想了解什麼樣的聲音會讓人覺得開心。"
+   "zh": "一家眼鏡公司，他們也做助聽器，最近完成了一項調查，想了解什麼樣的聲音會讓人覺得開心。",
+   "t": [
+    [
+     23.1,
+     25.38,
+     28.82,
+     30.96
+    ],
+    [
+     32.54,
+     35.14,
+     39.32
+    ],
+    [
+     42.08,
+     45.36,
+     49.26,
+     54.9,
+     60.56
+    ]
+   ],
+   "e": [
+    [
+     24.77,
+     28.23,
+     30.69,
+     32.27
+    ],
+    [
+     34.77,
+     38.93,
+     41.59
+    ],
+    [
+     44.87,
+     48.97,
+     54.11,
+     60.56,
+     66.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +76,17 @@
      "One of the sounds was a waterfall."
     ]
    ],
-   "zh": "瀑布的水聲。"
+   "zh": "瀑布的水聲。",
+   "t": [
+    [
+     78.6
+    ]
+   ],
+   "e": [
+    [
+     81.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +94,17 @@
      "Another sound that made people feel happy was trees blowing in the wind."
     ]
    ],
-   "zh": "樹葉在風中搖曳的沙沙聲。"
+   "zh": "樹葉在風中搖曳的沙沙聲。",
+   "t": [
+    [
+     83.9
+    ]
+   ],
+   "e": [
+    [
+     90.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +112,17 @@
      "Another was the sound of rain on a window."
     ]
    ],
-   "zh": "雨滴打在窗戶上的叮叮咚咚。"
+   "zh": "雨滴打在窗戶上的叮叮咚咚。",
+   "t": [
+    [
+     96.08
+    ]
+   ],
+   "e": [
+    [
+     99.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +130,17 @@
      "People also liked fish jumping out of water."
     ]
    ],
-   "zh": "還有魚跳出水面。"
+   "zh": "還有魚跳出水面。",
+   "t": [
+    [
+     104.3
+    ]
+   ],
+   "e": [
+    [
+     108.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +148,17 @@
      "Some people get happy when they hear the sound of a train."
     ]
    ],
-   "zh": "火車的聲音。"
+   "zh": "火車的聲音。",
+   "t": [
+    [
+     112.7
+    ]
+   ],
+   "e": [
+    [
+     116.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +169,23 @@
      "...Or an airplane."
     ]
    ],
-   "zh": "飛機的聲音。"
+   "zh": "飛機的聲音。",
+   "t": [
+    [
+     120.55
+    ],
+    [
+     126.69
+    ]
+   ],
+   "e": [
+    [
+     124.02
+    ],
+    [
+     127.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +194,19 @@
      "It's a song they like."
     ]
    ],
-   "zh": "最能讓人開心的聲音，還是他們喜愛的歌曲。"
+   "zh": "最能讓人開心的聲音，還是他們喜愛的歌曲。",
+   "t": [
+    [
+     132.16,
+     135.92
+    ]
+   ],
+   "e": [
+    [
+     135.05,
+     137.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -96,7 +214,17 @@
      "So, if you want to be happy... listen to music on ICRT!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.52
+    ]
+   ],
+   "e": [
+    [
+     149.47
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -118,7 +246,8 @@
       "en": "",
       "zh": "當然，我還可以放[玩具總動員]，你最喜歡的。"
      }
-    ]
+    ],
+    "t": 157.78
    },
    {
     "word": "Music",
@@ -132,7 +261,8 @@
       "en": "All Disney movies have good music.",
       "zh": "所有迪士尼電影都有好聽音樂。"
      }
-    ]
+    ],
+    "t": 167.84
    },
    {
     "word": "Sounds of nature",
@@ -146,7 +276,8 @@
       "en": "I like birds' singing and crickets' sounds.",
       "zh": "我喜歡鳥叫聲，還有蟋蟀的聲音。"
      }
-    ]
+    ],
+    "t": 185.6
    },
    {
     "word": "Hear",
@@ -180,7 +311,8 @@
       "en": "hear",
       "zh": "聽到"
      }
-    ]
+    ],
+    "t": 201.86
    }
   ]
  },
@@ -188,18 +320,22 @@
   {
    "q": "What sound was NOT played? A: An airplane flying B: Dogs barking C: Birds singing",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 233.88
   },
   {
    "q": "What kind of company did the survey? A: A company that sells glasses B: A company that sells music C: A company that helps nature",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.38
   },
   {
    "q": "What sound makes people the happiest? A: Waves of the ocean B: Rain on the window C: A song they like",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 265.36
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.943
 }

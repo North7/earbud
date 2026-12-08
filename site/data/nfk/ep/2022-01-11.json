@@ -13,7 +13,17 @@
      "Sometimes, very old people live in places called care homes… special places with doctors and nurses to take care of them."
     ]
    ],
-   "zh": "有一些人老了以後會住在安養院，接受醫生和護士的照顧。"
+   "zh": "有一些人老了以後會住在安養院，接受醫生和護士的照顧。",
+   "t": [
+    [
+     20.52
+    ]
+   ],
+   "e": [
+    [
+     31.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +41,37 @@
      "Let's bring some penguins to play with everyone… that way they won't feel so bored or lonely!"
     ]
    ],
-   "zh": "\"在英國，有個安養院想到讓企鵝陪老人玩耍。"
+   "zh": "\"在英國，有個安養院想到讓企鵝陪老人玩耍。",
+   "t": [
+    [
+     39.12
+    ],
+    [
+     42.24
+    ],
+    [
+     48.68
+    ],
+    [
+     54.22,
+     57.12
+    ]
+   ],
+   "e": [
+    [
+     41.89
+    ],
+    [
+     48.17
+    ],
+    [
+     54.22
+    ],
+    [
+     57.07,
+     64.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +90,39 @@
      "They sit on the old people's laps and let them pet them."
     ]
    ],
-   "zh": "這些企鵝來自動物園，很喜歡親近人，會坐在老人的腿上讓他們撫摸。"
+   "zh": "這些企鵝來自動物園，很喜歡親近人，會坐在老人的腿上讓他們撫摸。",
+   "t": [
+    [
+     65.28,
+     73.44,
+     74.46
+    ],
+    [
+     78.6
+    ],
+    [
+     82.56
+    ],
+    [
+     86.72
+    ]
+   ],
+   "e": [
+    [
+     73.44,
+     74.41,
+     78.11
+    ],
+    [
+     82.39
+    ],
+    [
+     86.27
+    ],
+    [
+     91.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +133,23 @@
      "They said the penguins made them forget their problems and feel happy."
     ]
    ],
-   "zh": "住在安養院的爺爺奶奶說，可愛的企鵝讓他們非常的開心!"
+   "zh": "住在安養院的爺爺奶奶說，可愛的企鵝讓他們非常的開心!",
+   "t": [
+    [
+     101.62
+    ],
+    [
+     109.2
+    ]
+   ],
+   "e": [
+    [
+     109.2
+    ],
+    [
+     115.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +163,29 @@
      "One day, we will be the old people!"
     ]
    ],
-   "zh": "大家都會變老，所以我們也要善待老人家。"
+   "zh": "大家都會變老，所以我們也要善待老人家。",
+   "t": [
+    [
+     116.5
+    ],
+    [
+     126.02
+    ],
+    [
+     128.5
+    ]
+   ],
+   "e": [
+    [
+     125.81
+    ],
+    [
+     128.03
+    ],
+    [
+     131.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +198,27 @@
      "And maybe you will get to pet a penguin, too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     133.25,
+     138.0
+    ],
+    [
+     141.94,
+     145.04
+    ]
+   ],
+   "e": [
+    [
+     138.0,
+     141.61
+    ],
+    [
+     144.77,
+     149.37
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +236,8 @@
       "en": "eat fish.",
       "zh": "我只知道企鵝吃魚。"
      }
-    ]
+    ],
+    "t": 168.38
    },
    {
     "word": "Friendly",
@@ -116,7 +247,8 @@
       "en": "The waiters there are very friendly.",
       "zh": "因為那家的服務人員很友善。"
      }
-    ]
+    ],
+    "t": 178.46
    },
    {
     "word": "grandmother",
@@ -130,7 +262,8 @@
       "en": "grandfather a lot.",
       "zh": "我很喜歡我的阿公。"
      }
-    ]
+    ],
+    "t": 197.12
    },
    {
     "word": "Take care of",
@@ -148,7 +281,8 @@
       "en": "friendly",
       "zh": "友善的 grandmother祖母 grandfather祖父 take care of照顧"
      }
-    ]
+    ],
+    "t": 201.36
    }
   ]
  },
@@ -156,18 +290,22 @@
   {
    "q": "Where did this story happen? A: China B: England C: Australia",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 237.7
   },
   {
    "q": "What animal played with the old people? A: Giraffes B: Monkeys C: Penguins",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 249.62
   },
   {
    "q": "Why is it hard for people to be very old? A: They feel tired and bored B: Some old people live with penguins C: Because they can't eat ice cream or pizza every day",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 263.14
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.968
 }

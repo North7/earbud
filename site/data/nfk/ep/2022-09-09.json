@@ -20,7 +20,31 @@
      "Chang'e was married to Hou Yi, a famous hero."
     ]
    ],
-   "zh": "中秋節吃月餅的習俗來自嫦娥的故事。嫦娥是后羿的太太。"
+   "zh": "中秋節吃月餅的習俗來自嫦娥的故事。嫦娥是后羿的太太。",
+   "t": [
+    [
+     19.46
+    ],
+    [
+     22.86,
+     25.78
+    ],
+    [
+     32.2
+    ]
+   ],
+   "e": [
+    [
+     22.55
+    ],
+    [
+     25.78,
+     31.67
+    ],
+    [
+     35.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "So Hou Yi shot nine of them down with his arrows."
     ]
    ],
-   "zh": "以前天上有十個太陽，太熱了！所以后羿射下了九個太陽。"
+   "zh": "以前天上有十個太陽，太熱了！所以后羿射下了九個太陽。",
+   "t": [
+    [
+     43.98,
+     50.82
+    ]
+   ],
+   "e": [
+    [
+     50.82,
+     55.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +78,27 @@
      "Then she flew up to the moon, to live there."
     ]
    ],
-   "zh": "神仙給了后羿長生不老藥，可是后羿沒有喝，嫦娥喝掉了！之後，她飄起來，一路飛到月亮上住了下來。"
+   "zh": "神仙給了后羿長生不老藥，可是后羿沒有喝，嫦娥喝掉了！之後，她飄起來，一路飛到月亮上住了下來。",
+   "t": [
+    [
+     63.4,
+     70.22
+    ],
+    [
+     77.16,
+     80.66
+    ]
+   ],
+   "e": [
+    [
+     70.15,
+     77.16
+    ],
+    [
+     80.51,
+     84.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +108,21 @@
      "Which is why we still have them at Mid-Autumn festival today."
     ]
    ],
-   "zh": "后羿在屋外放了一些嫦娥最喜歡吃的點心，其中一種就是月餅。"
+   "zh": "后羿在屋外放了一些嫦娥最喜歡吃的點心，其中一種就是月餅。",
+   "t": [
+    [
+     97.9,
+     104.94,
+     108.12
+    ]
+   ],
+   "e": [
+    [
+     104.94,
+     108.12,
+     113.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +132,21 @@
      "In others the gods change Chang'e into a big fat ugly toad for stealing!"
     ]
    ],
-   "zh": "這個故事有很多版本，有一些人說嫦娥有一個兔子朋友，也有人說嫦娥被懲罰，變成又胖又醜的蟾蜍。"
+   "zh": "這個故事有很多版本，有一些人說嫦娥有一個兔子朋友，也有人說嫦娥被懲罰，變成又胖又醜的蟾蜍。",
+   "t": [
+    [
+     121.06,
+     125.82,
+     131.3
+    ]
+   ],
+   "e": [
+    [
+     125.33,
+     131.11,
+     138.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +155,19 @@
      "Ask your family about it, it'll be fun to tell stories together for Mid-Autumn Festival!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     153.02,
+     156.06
+    ]
+   ],
+   "e": [
+    [
+     155.93,
+     162.51
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +189,8 @@
       "en": "I'd like to.",
       "zh": "我想要相信。"
      }
-    ]
+    ],
+    "t": 172.6
    },
    {
     "word": "drink",
@@ -111,7 +208,8 @@
       "en": "Yeah.",
       "zh": "是啊。"
      }
-    ]
+    ],
+    "t": 189.14
    },
    {
     "word": "angry",
@@ -129,7 +227,8 @@
       "en": "They killed my hero in that movie!",
       "zh": "他們把電影裡我的英雄弄死了！"
      }
-    ]
+    ],
+    "t": 199.92
    },
    {
     "word": "hero",
@@ -167,7 +266,8 @@
       "en": "hero",
       "zh": "英雄"
      }
-    ]
+    ],
+    "t": 215.14
    }
   ]
  },
@@ -175,18 +275,22 @@
   {
    "q": "Who was the Goddess of the Moon's husband? A: Hou Yi B: A rabbit C: A big fat ugly toad",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.54
   },
   {
    "q": "Who drank the magical drink? A: Chang'e B: The gods C: The moon",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 263.24
   },
   {
    "q": "Why did Chang'e fly to the moon? A: For a vacation B: To live there C: To make mooncakes",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 274.42
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.849
 }

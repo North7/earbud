@@ -27,7 +27,47 @@
      "Stay tuned and don't go anywhere, these stories are coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     15.71
+    ],
+    [
+     20.21
+    ],
+    [
+     21.39
+    ],
+    [
+     23.21
+    ],
+    [
+     24.81
+    ],
+    [
+     33.43
+    ]
+   ],
+   "e": [
+    [
+     20.21
+    ],
+    [
+     21.39
+    ],
+    [
+     23.06
+    ],
+    [
+     24.58
+    ],
+    [
+     32.82
+    ],
+    [
+     37.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,23 @@
     "en": "Skeletal Remains Dating Back 6,000 Years Unearthed in Taitung",
     "zh": "台東出土6000年前遺骸",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     48.75
+    ],
+    [
+     56.55
+    ]
+   ],
+   "e": [
+    [
+     56.55
+    ],
+    [
+     63.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,29 @@
      "This group, known today as \"negritos,\" are described as small-bodied, dark-skinned, and living in forested mountains or remote caves."
     ]
    ],
-   "zh": "在今日，這群人被稱為\"黑矮人\"，他們被描述成身材矮小、皮膚黝黑、捲髮、，習慣住在深山叢林裡的森林或偏遠的山洞。"
+   "zh": "在今日，這群人被稱為\"黑矮人\"，他們被描述成身材矮小、皮膚黝黑、捲髮、，習慣住在深山叢林裡的森林或偏遠的山洞。",
+   "t": [
+    [
+     67.81
+    ],
+    [
+     77.23
+    ],
+    [
+     87.17
+    ]
+   ],
+   "e": [
+    [
+     75.7
+    ],
+    [
+     87.17
+    ],
+    [
+     96.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +152,35 @@
      "Her skull and femur bone were excavated from the Xiaoma Caves."
     ]
    ],
-   "zh": "他們從小馬洞裡挖出了她的頭骨和大腿骨。"
+   "zh": "他們從小馬洞裡挖出了她的頭骨和大腿骨。",
+   "t": [
+    [
+     109.79
+    ],
+    [
+     127.81
+    ],
+    [
+     131.49
+    ],
+    [
+     143.15
+    ]
+   ],
+   "e": [
+    [
+     126.46
+    ],
+    [
+     131.44
+    ],
+    [
+     142.92
+    ],
+    [
+     147.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +191,23 @@
      "They say the new discovery brings attention to how older hunter-gatherer (狩獵族群) communities and the newer immigrant Austronesian farmers co-existed (共存) in Taiwan thousands of years ago."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.83
+    ],
+    [
+     170.95
+    ]
+   ],
+   "e": [
+    [
+     169.52
+    ],
+    [
+     185.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -110,7 +232,41 @@
     "en": "Fire Damages Easter Island's Famous Statues",
     "zh": "大火燒毀了復活節島的摩艾石像",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     196.99
+    ],
+    [
+     205.21
+    ],
+    [
+     211.43
+    ],
+    [
+     219.33
+    ],
+    [
+     225.51
+    ]
+   ],
+   "e": [
+    [
+     203.1
+    ],
+    [
+     211.43
+    ],
+    [
+     219.28
+    ],
+    [
+     225.3
+    ],
+    [
+     229.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -136,7 +292,53 @@
      "Chile's government says the stones would have expanded in the heat first, and then shrunk as they got cooler."
     ]
    ],
-   "zh": "智利政府表示，這些石像先在高溫時炎熱的時候膨脹，然後在冷卻時收縮。"
+   "zh": "智利政府表示，這些石像先在高溫時炎熱的時候膨脹，然後在冷卻時收縮。",
+   "t": [
+    [
+     234.69
+    ],
+    [
+     242.25
+    ],
+    [
+     246.77
+    ],
+    [
+     259.96
+    ],
+    [
+     267.6
+    ],
+    [
+     280.42
+    ],
+    [
+     284.7
+    ]
+   ],
+   "e": [
+    [
+     241.96
+    ],
+    [
+     246.44
+    ],
+    [
+     253.32
+    ],
+    [
+     265.27
+    ],
+    [
+     280.07
+    ],
+    [
+     284.33
+    ],
+    [
+     291.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -150,7 +352,29 @@
      "The park has been closed so experts can learn more about the damage caused by the fire."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     297.68
+    ],
+    [
+     301.9
+    ],
+    [
+     305.44
+    ]
+   ],
+   "e": [
+    [
+     300.73
+    ],
+    [
+     305.44
+    ],
+    [
+     310.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -163,7 +387,17 @@
     "en": "NASA's DART Spacecraft Crashed into an Asteroid",
     "zh": "NASA DART 航天器擊中小行星",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     321.66
+    ]
+   ],
+   "e": [
+    [
+     327.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -180,7 +414,35 @@
      "They could try to shoot the asteroid and change its path."
     ]
    ],
-   "zh": "嘗試射擊小行星並改變其路徑。"
+   "zh": "嘗試射擊小行星並改變其路徑。",
+   "t": [
+    [
+     332.12
+    ],
+    [
+     341.86
+    ],
+    [
+     346.44
+    ],
+    [
+     350.26
+    ]
+   ],
+   "e": [
+    [
+     341.79
+    ],
+    [
+     345.87
+    ],
+    [
+     350.23
+    ],
+    [
+     354.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -191,7 +453,23 @@
      "On September 26th, NASA launched a spacecraft to crash into a distant asteroid."
     ]
    ],
-   "zh": "9 月 26 日，NASA發射了一艘宇宙飛船，撞向一顆遙遠的小行星。"
+   "zh": "9 月 26 日，NASA發射了一艘宇宙飛船，撞向一顆遙遠的小行星。",
+   "t": [
+    [
+     357.7
+    ],
+    [
+     361.66
+    ]
+   ],
+   "e": [
+    [
+     361.43
+    ],
+    [
+     368.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -211,7 +489,41 @@
      "This will give them an idea on how to protect our planet from future possible collisions with rocks from outer space."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     374.68
+    ],
+    [
+     381.64
+    ],
+    [
+     394.38
+    ],
+    [
+     401.4
+    ],
+    [
+     410.96
+    ]
+   ],
+   "e": [
+    [
+     381.57
+    ],
+    [
+     393.97
+    ],
+    [
+     401.25
+    ],
+    [
+     410.93
+    ],
+    [
+     418.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -229,7 +541,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     422.7
+    ],
+    [
+     425.88
+    ],
+    [
+     431.72
+    ]
+   ],
+   "e": [
+    [
+     425.79
+    ],
+    [
+     431.41
+    ],
+    [
+     437.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -243,7 +577,29 @@
      "The national park is closed while experts assess the damage."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     437.6
+    ],
+    [
+     442.72
+    ],
+    [
+     447.48
+    ]
+   ],
+   "e": [
+    [
+     442.71
+    ],
+    [
+     447.33
+    ],
+    [
+     451.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -260,7 +616,35 @@
      "They shot DART into a small asteroid called Dimorphos that's about seven million miles away from Earth."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     451.06
+    ],
+    [
+     452.12
+    ],
+    [
+     457.92
+    ],
+    [
+     462.36
+    ]
+   ],
+   "e": [
+    [
+     452.12
+    ],
+    [
+     457.87
+    ],
+    [
+     462.07
+    ],
+    [
+     469.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -268,7 +652,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     469.26
+    ]
+   ],
+   "e": [
+    [
+     471.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -292,7 +686,41 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     505.0
+    ],
+    [
+     511.77,
+     515.16,
+     516.85,
+     518.54
+    ],
+    [
+     518.54
+    ],
+    [
+     518.54
+    ]
+   ],
+   "e": [
+    [
+     508.85
+    ],
+    [
+     515.16,
+     516.85,
+     518.54,
+     519.04
+    ],
+    [
+     519.04
+    ],
+    [
+     522.54
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -304,5 +732,6 @@
  "zhSum": "台東出土6000年前遺骸／大火燒毀了復活節島的摩艾石像／NASA DART 航天器擊中小行星",
  "k": 3,
  "show": "nb",
- "rssTitle": "Negrito Remains, Moai Fire, NASA DART"
+ "rssTitle": "Negrito Remains, Moai Fire, NASA DART",
+ "aligned": 0.875
 }

@@ -28,7 +28,49 @@
      "Stay tuned for more on those stories, coming up next."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.05,
+     16.74
+    ],
+    [
+     19.62
+    ],
+    [
+     20.82
+    ],
+    [
+     22.64
+    ],
+    [
+     24.08
+    ],
+    [
+     30.8
+    ]
+   ],
+   "e": [
+    [
+     15.44,
+     19.62
+    ],
+    [
+     20.82
+    ],
+    [
+     22.45
+    ],
+    [
+     24.05
+    ],
+    [
+     30.8
+    ],
+    [
+     34.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +89,29 @@
     "en": "Highway to Butterfly Skies",
     "zh": "高速公路 讓蝴蝶通行",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     45.8
+    ],
+    [
+     53.3
+    ],
+    [
+     60.8
+    ]
+   ],
+   "e": [
+    [
+     53.3
+    ],
+    [
+     60.8
+    ],
+    [
+     67.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +137,53 @@
      "But when the weather got better, people saw lots of butterflies flying over the highway."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     74.08
+    ],
+    [
+     77.28
+    ],
+    [
+     86.06
+    ],
+    [
+     101.54
+    ],
+    [
+     112.76
+    ],
+    [
+     120.56
+    ],
+    [
+     125.94
+    ]
+   ],
+   "e": [
+    [
+     75.93
+    ],
+    [
+     85.47
+    ],
+    [
+     101.51
+    ],
+    [
+     112.76
+    ],
+    [
+     120.53
+    ],
+    [
+     125.53
+    ],
+    [
+     132.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +196,17 @@
     "en": "Canada Welcomes a Million New Friends!",
     "zh": "加拿大熱情歡迎一百萬個新朋友！",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     142.7
+    ]
+   ],
+   "e": [
+    [
+     145.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +214,17 @@
      "Over the past year, more than one million people (一百萬人) joined the country, making it the largest growth ever."
     ]
    ],
-   "zh": "這是有史以來最大的增長。"
+   "zh": "這是有史以來最大的增長。",
+   "t": [
+    [
+     147.78
+    ]
+   ],
+   "e": [
+    [
+     156.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -108,7 +238,29 @@
      "A big reason for this growth is the government's efforts to bring people from other countries to help with the need for more workers."
     ]
    ],
-   "zh": "一個主要原因是，加拿大政府努力引進外國人，來幫忙解決勞動人口不足的問題。"
+   "zh": "一個主要原因是，加拿大政府努力引進外國人，來幫忙解決勞動人口不足的問題。",
+   "t": [
+    [
+     158.58
+    ],
+    [
+     163.7
+    ],
+    [
+     177.32
+    ]
+   ],
+   "e": [
+    [
+     163.33
+    ],
+    [
+     177.32
+    ],
+    [
+     184.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -125,7 +277,35 @@
      "In many countries, including Canada, people are living longer and having fewer babies."
     ]
    ],
-   "zh": "在許多國家，包括加拿大在內，人們的壽命越來越長，生育的孩子卻越來越少。"
+   "zh": "在許多國家，包括加拿大在內，人們的壽命越來越長，生育的孩子卻越來越少。",
+   "t": [
+    [
+     191.38
+    ],
+    [
+     202.12
+    ],
+    [
+     214.56
+    ],
+    [
+     223.06
+    ]
+   ],
+   "e": [
+    [
+     201.75
+    ],
+    [
+     214.37
+    ],
+    [
+     222.87
+    ],
+    [
+     228.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -139,7 +319,29 @@
      "Right now, about one in four Canadians (四分之一的加拿大人) came to the country as an immigrant."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     235.2
+    ],
+    [
+     244.36
+    ],
+    [
+     253.12
+    ]
+   ],
+   "e": [
+    [
+     243.41
+    ],
+    [
+     252.99
+    ],
+    [
+     260.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -161,7 +363,35 @@
     "en": "Tick Tock Moon Clock: A Lunar Time Zone!",
     "zh": "滴答滴答月球時鐘：月球時區！",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     271.1
+    ],
+    [
+     275.32
+    ],
+    [
+     287.38
+    ],
+    [
+     293.9
+    ]
+   ],
+   "e": [
+    [
+     274.63
+    ],
+    [
+     286.75
+    ],
+    [
+     293.87
+    ],
+    [
+     299.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -172,7 +402,23 @@
      "Right now, when a mission goes to the moon, it uses the time of the country running the spacecraft."
     ]
    ],
-   "zh": "現在的做法是，當某個國家啟動探月任務，太空船就用那個國家的時間。"
+   "zh": "現在的做法是，當某個國家啟動探月任務，太空船就用那個國家的時間。",
+   "t": [
+    [
+     305.22
+    ],
+    [
+     312.1
+    ]
+   ],
+   "e": [
+    [
+     312.1
+    ],
+    [
+     318.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -189,7 +435,35 @@
      "Clocks run faster on the moon than on Earth, and they tick differently on the moon's surface compared to lunar orbit."
     ]
    ],
-   "zh": "月球時鐘跑得比地球快，它在月球表面跟月球軌道中的滴答聲也有所不同。"
+   "zh": "月球時鐘跑得比地球快，它在月球表面跟月球軌道中的滴答聲也有所不同。",
+   "t": [
+    [
+     325.24
+    ],
+    [
+     336.38
+    ],
+    [
+     345.58
+    ],
+    [
+     348.64
+    ]
+   ],
+   "e": [
+    [
+     336.19
+    ],
+    [
+     345.58
+    ],
+    [
+     347.89
+    ],
+    [
+     356.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -200,7 +474,23 @@
      "How about Mars Standard Time?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     362.8
+    ],
+    [
+     370.2
+    ]
+   ],
+   "e": [
+    [
+     369.91
+    ],
+    [
+     372.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -221,7 +511,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     377.82
+    ],
+    [
+     380.78
+    ],
+    [
+     386.48
+    ],
+    [
+     392.4
+    ]
+   ],
+   "e": [
+    [
+     380.78
+    ],
+    [
+     386.48
+    ],
+    [
+     392.39
+    ],
+    [
+     397.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -238,7 +556,35 @@
      "Right now, about one in four Canadians moved to the country as an immigrant."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     398.12
+    ],
+    [
+     398.52
+    ],
+    [
+     400.88
+    ],
+    [
+     407.18
+    ]
+   ],
+   "e": [
+    [
+     398.62
+    ],
+    [
+     400.88
+    ],
+    [
+     407.05
+    ],
+    [
+     411.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -255,7 +601,35 @@
      "Having a special time zone for the moon would make things much easier for everyone, especially as more countries plan their own moon trips."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     412.12
+    ],
+    [
+     412.38
+    ],
+    [
+     416.8
+    ],
+    [
+     422.76
+    ]
+   ],
+   "e": [
+    [
+     412.62
+    ],
+    [
+     416.23
+    ],
+    [
+     422.73
+    ],
+    [
+     431.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -263,7 +637,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     432.26
+    ]
+   ],
+   "e": [
+    [
+     432.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -286,7 +670,39 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     432.26
+    ],
+    [
+     432.26,
+     432.26,
+     432.26
+    ],
+    [
+     432.26
+    ],
+    [
+     432.26
+    ]
+   ],
+   "e": [
+    [
+     432.76
+    ],
+    [
+     432.76,
+     432.76,
+     432.76
+    ],
+    [
+     432.76
+    ],
+    [
+     436.26
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -298,5 +714,6 @@
  "zhSum": "高速公路 讓蝴蝶通行／加拿大熱情歡迎一百萬個新朋友！／滴答滴答月球時鐘：月球時區！",
  "k": 3,
  "show": "nb",
- "rssTitle": "Butterfly Highway, Canada Population, Moon Time"
+ "rssTitle": "Butterfly Highway, Canada Population, Moon Time",
+ "aligned": 0.835
 }

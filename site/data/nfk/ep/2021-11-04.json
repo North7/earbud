@@ -19,7 +19,29 @@
      "People believe that if you put ghost money in fire, dead people can use it."
     ]
    ],
-   "zh": "人們燒紙錢是給過世的親人用的。That's pretty cool!"
+   "zh": "人們燒紙錢是給過世的親人用的。That's pretty cool!",
+   "t": [
+    [
+     18.31,
+     25.79,
+     29.16,
+     32.49
+    ],
+    [
+     42.65
+    ]
+   ],
+   "e": [
+    [
+     25.32,
+     28.68,
+     32.12,
+     41.68
+    ],
+    [
+     49.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +50,19 @@
      "For example, you don't want to burn real money along with the fake ghost money!"
     ]
    ],
-   "zh": "但是要小心，不要把真的錢也給燒了！"
+   "zh": "但是要小心，不要把真的錢也給燒了！",
+   "t": [
+    [
+     55.83,
+     63.15
+    ]
+   ],
+   "e": [
+    [
+     62.82,
+     70.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +75,27 @@
      "They burned two hundred thousand NT dollars-worth of real money!"
     ]
    ],
-   "zh": "他們燒掉了二十萬台幣的真錢！ That is a lot of money."
+   "zh": "他們燒掉了二十萬台幣的真錢！ That is a lot of money.",
+   "t": [
+    [
+     74.09,
+     80.21,
+     83.01
+    ],
+    [
+     88.09
+    ]
+   ],
+   "e": [
+    [
+     79.62,
+     82.88,
+     87.8
+    ],
+    [
+     102.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "When they found out about their mistake, they tried to take out the real money, but a lot of it burned up already."
     ]
    ],
-   "zh": "他們發現錯誤的時候有試著把鈔票撈出來。但很多已經燒光了！ So sad!"
+   "zh": "他們發現錯誤的時候有試著把鈔票撈出來。但很多已經燒光了！ So sad!",
+   "t": [
+    [
+     102.61
+    ]
+   ],
+   "e": [
+    [
+     112.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +126,27 @@
      "You don't want to burn real money like these people did!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     123.61,
+     128.45
+    ],
+    [
+     136.85,
+     145.31
+    ]
+   ],
+   "e": [
+    [
+     128.45,
+     133.82
+    ],
+    [
+     144.86,
+     149.62
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -88,7 +172,8 @@
       "en": "No, I'm more afraid of people.",
       "zh": "不會，我比較怕人。"
      }
-    ]
+    ],
+    "t": 160.83
    },
    {
     "word": "Real",
@@ -102,7 +187,8 @@
       "en": "Right, ghosts are not real, but people are.",
       "zh": "對，鬼不是真的，人卻是真的。"
      }
-    ]
+    ],
+    "t": 178.71
    },
    {
     "word": "Burn",
@@ -116,7 +202,8 @@
       "en": "I think somebody is burning paper money.",
       "zh": "我想有人在燒紙錢。"
      }
-    ]
+    ],
+    "t": 191.55
    },
    {
     "word": "Mistake",
@@ -154,7 +241,8 @@
       "en": "mistake",
       "zh": "錯誤"
      }
-    ]
+    ],
+    "t": 203.85
    }
   ]
  },
@@ -166,7 +254,8 @@
     "Burning clothes",
     "Burning bread"
    ],
-   "a": 0
+   "a": 0,
+   "t": 235.53
   },
   {
    "q": "Who is the ghost money for?",
@@ -175,7 +264,8 @@
     "Animals",
     "Aliens"
    ],
-   "a": 0
+   "a": 0,
+   "t": 249.42
   },
   {
    "q": "How much real money was accidentally burned in this story?",
@@ -184,8 +274,10 @@
     "NT$2,000",
     "NT$200,000"
    ],
-   "a": 2
+   "a": 2,
+   "t": 263.64
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

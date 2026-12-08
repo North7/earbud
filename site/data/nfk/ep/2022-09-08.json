@@ -19,7 +19,29 @@
      "Lots of animals are extinct."
     ]
    ],
-   "zh": "恐龍跟很多動物都已經絕種了。"
+   "zh": "恐龍跟很多動物都已經絕種了。",
+   "t": [
+    [
+     20.16,
+     23.6
+    ],
+    [
+     25.18,
+     28.58,
+     33.28
+    ]
+   ],
+   "e": [
+    [
+     23.19,
+     25.18
+    ],
+    [
+     28.39,
+     32.87,
+     35.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +49,17 @@
      "Have you ever seen a Tasmanian tiger?"
     ]
    ],
-   "zh": "你有聽過塔斯馬尼亞虎嗎？"
+   "zh": "你有聽過塔斯馬尼亞虎嗎？",
+   "t": [
+    [
+     39.5
+    ]
+   ],
+   "e": [
+    [
+     43.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +72,27 @@
      "They are not really tigers; people called them \"tigers\" because they had stripes on their backs."
     ]
    ],
-   "zh": "他們其實不是老虎，牠們被叫做老虎，是因為背上有條紋。"
+   "zh": "他們其實不是老虎，牠們被叫做老虎，是因為背上有條紋。",
+   "t": [
+    [
+     47.32,
+     49.36
+    ],
+    [
+     53.1,
+     55.64
+    ]
+   ],
+   "e": [
+    [
+     48.99,
+     51.95
+    ],
+    [
+     55.64,
+     64.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +100,17 @@
      "They kind of looked like wild dogs, but they carried their babies in a pouch, like a kangaroo!"
     ]
    ],
-   "zh": "他們看起來像野狗，但他們把寶寶裝在袋子裡，跟袋鼠一樣！"
+   "zh": "他們看起來像野狗，但他們把寶寶裝在袋子裡，跟袋鼠一樣！",
+   "t": [
+    [
+     72.2
+    ]
+   ],
+   "e": [
+    [
+     81.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,23 @@
      "But now, scientists say they might be able to bring the Tasmanian tiger back!"
     ]
    ],
-   "zh": "牠們100年前就絕種了，不過現在科學家說有可能可以讓牠們復活！"
+   "zh": "牠們100年前就絕種了，不過現在科學家說有可能可以讓牠們復活！",
+   "t": [
+    [
+     88.32
+    ],
+    [
+     94.38
+    ]
+   ],
+   "e": [
+    [
+     94.21
+    ],
+    [
+     101.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +151,29 @@
      "Scientists say that after 10 years, there may be lots of these new animals and they could put them back into the wild in Australia!"
     ]
    ],
-   "zh": "科學家說，10年後有可能可以讓更多動物復活！"
+   "zh": "科學家說，10年後有可能可以讓更多動物復活！",
+   "t": [
+    [
+     109.78
+    ],
+    [
+     116.02
+    ],
+    [
+     123.02
+    ]
+   ],
+   "e": [
+    [
+     115.77
+    ],
+    [
+     121.93
+    ],
+    [
+     134.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +184,23 @@
      "Yeah… that might not be such a good idea…"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     141.4
+    ],
+    [
+     148.08
+    ]
+   ],
+   "e": [
+    [
+     145.89
+    ],
+    [
+     151.03
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +222,8 @@
       "en": "Those big elephants, for sure.",
       "zh": "當然是那些好大的大象。"
      }
-    ]
+    ],
+    "t": 160.7
    },
    {
     "word": "die",
@@ -120,7 +237,8 @@
       "en": "I know. That's why I'd like to see them.",
       "zh": "我知道，這是為什麼我想看。"
      }
-    ]
+    ],
+    "t": 181.78
    },
    {
     "word": "bring back",
@@ -138,7 +256,8 @@
       "en": "You're right.",
       "zh": "你說對了。"
      }
-    ]
+    ],
+    "t": 193.64
    },
    {
     "word": "maybe",
@@ -176,7 +295,8 @@
       "en": "maybe",
       "zh": "也許"
      }
-    ]
+    ],
+    "t": 209.78
    }
   ]
  },
@@ -184,18 +304,22 @@
   {
    "q": "What was different about the Tasmanian tiger? A: It carried babies in a pouch, like a kangaroo B: It only ate vegetables C: It looked like a giraffe",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 242.46
   },
   {
    "q": "What does \"extinct\" mean? A: All gone or dead B: We have too many of them C: hungry and tired",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 258.1
   },
   {
    "q": "When did the Tasmanian tiger become extinct? A: About 100 years ago B: Yesterday C: 40,000 years ago",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.12
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.972
 }

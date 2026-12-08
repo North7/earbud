@@ -16,7 +16,23 @@
      "Isn't there any way to make it rain?!"
     ]
    ],
-   "zh": "台灣的夏天很熱，有時候也很乾！有沒有甚麼方法可以讓天空下雨呢？"
+   "zh": "台灣的夏天很熱，有時候也很乾！有沒有甚麼方法可以讓天空下雨呢？",
+   "t": [
+    [
+     19.99,
+     23.23,
+     27.23,
+     29.89
+    ]
+   ],
+   "e": [
+    [
+     23.12,
+     26.96,
+     29.89,
+     33.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "They have found a way to make it rain, using electricity."
     ]
    ],
-   "zh": "現在，科學家發現一種用電讓天空下雨的方法。"
+   "zh": "現在，科學家發現一種用電讓天空下雨的方法。",
+   "t": [
+    [
+     41.73,
+     45.45,
+     48.81
+    ]
+   ],
+   "e": [
+    [
+     45.26,
+     48.48,
+     53.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "It falls from clouds in the sky."
     ]
    ],
-   "zh": "我們知道雨水是從天上的雲落下來。"
+   "zh": "我們知道雨水是從天上的雲落下來。",
+   "t": [
+    [
+     60.41,
+     62.63
+    ]
+   ],
+   "e": [
+    [
+     62.46,
+     65.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "When the water gets too heavy, the clouds start to rain."
     ]
    ],
-   "zh": "雲是水構成的，當這些水太重，就會開始下雨。"
+   "zh": "雲是水構成的，當這些水太重，就會開始下雨。",
+   "t": [
+    [
+     67.05,
+     71.47
+    ]
+   ],
+   "e": [
+    [
+     71.47,
+     77.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +109,23 @@
      "So how can we make it rain more?"
     ]
    ],
-   "zh": "如果雨水太少，我們就會沒有水喝，植物也會乾枯。"
+   "zh": "如果雨水太少，我們就會沒有水喝，植物也會乾枯。",
+   "t": [
+    [
+     78.27,
+     81.67,
+     85.07,
+     95.39
+    ]
+   ],
+   "e": [
+    [
+     81.67,
+     85.07,
+     94.9,
+     98.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +135,21 @@
      "The electricity made the drops of water stick together."
     ]
    ],
-   "zh": "科學家做了一個實驗，他們電擊一朵雲，讓雲層中的水滴黏在一起。"
+   "zh": "科學家做了一個實驗，他們電擊一朵雲，讓雲層中的水滴黏在一起。",
+   "t": [
+    [
+     104.99,
+     108.35,
+     113.79
+    ]
+   ],
+   "e": [
+    [
+     108.26,
+     112.62,
+     118.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "So when the cloud is zapped with electricity, it turns into rain."
     ]
    ],
-   "zh": "水結成大水滴之後會變得更重，然後變成雨，落到地面。"
+   "zh": "水結成大水滴之後會變得更重，然後變成雨，落到地面。",
+   "t": [
+    [
+     126.69,
+     131.71,
+     133.85
+    ]
+   ],
+   "e": [
+    [
+     131.24,
+     133.5,
+     139.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +184,23 @@
      "All it takes is a cloud and a little electricity!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.49,
+     148.97,
+     152.25,
+     159.07
+    ]
+   ],
+   "e": [
+    [
+     148.9,
+     152.02,
+     158.52,
+     162.92
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +226,8 @@
       "en": "No. I think it's going to rain very soon.",
       "zh": "是不好，我想很快就會下雨。"
      }
-    ]
+    ],
+    "t": 170.87
    },
    {
     "word": "rain",
@@ -130,7 +245,8 @@
       "en": "I prefer a dry day.",
       "zh": "我比較喜歡乾燥的天氣。"
      }
-    ]
+    ],
+    "t": 191.29
    },
    {
     "word": "electricity",
@@ -148,7 +264,8 @@
       "en": "Because there's no electricity.",
       "zh": "因為停電了。"
      }
-    ]
+    ],
+    "t": 209.63
    },
    {
     "word": "in the past",
@@ -186,7 +303,8 @@
       "en": "in the past",
       "zh": "從前"
      }
-    ]
+    ],
+    "t": 220.95
    }
   ]
  },
@@ -194,18 +312,22 @@
   {
    "q": "Where does rain come from? A: The sun B: The moon C: The clouds",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 252.53
   },
   {
    "q": "How can we make clouds rain? A: Burn them with fire B: Tell them \"more rain please\" C: Zap them with electricity",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 263.27
   },
   {
    "q": "When do clouds become rain? A: When they get too heavy B: When they get too light C: When they get too sad",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 277.03
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.912
 }

@@ -14,7 +14,19 @@
      "But, what do you think is the third-most popular pet?"
     ]
    ],
-   "zh": "講到寵物，通常會先想到狗狗跟貓，那第三名呢？"
+   "zh": "講到寵物，通常會先想到狗狗跟貓，那第三名呢？",
+   "t": [
+    [
+     20.01,
+     29.81
+    ]
+   ],
+   "e": [
+    [
+     29.66,
+     34.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +38,25 @@
      "It might seem easy to have pet fish, but they actually need a lot of care."
     ]
    ],
-   "zh": "養魚當寵物看起來很簡單，但其實需要花很多心力。"
+   "zh": "養魚當寵物看起來很簡單，但其實需要花很多心力。",
+   "t": [
+    [
+     41.75,
+     43.59
+    ],
+    [
+     50.99
+    ]
+   ],
+   "e": [
+    [
+     42.7,
+     50.99
+    ],
+    [
+     58.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "You shouldn't feed them too much, the tank needs to be kept clean and needs a filter too."
     ]
    ],
-   "zh": "魚不能吃太多，魚缸也要保持乾淨，還需要裝過濾器。"
+   "zh": "魚不能吃太多，魚缸也要保持乾淨，還需要裝過濾器。",
+   "t": [
+    [
+     66.65
+    ]
+   ],
+   "e": [
+    [
+     74.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,17 @@
      "And did you know, even the shape of the tank is important too?"
     ]
    ],
-   "zh": "你知道魚缸的形狀也很重要嗎？"
+   "zh": "你知道魚缸的形狀也很重要嗎？",
+   "t": [
+    [
+     82.97
+    ]
+   ],
+   "e": [
+    [
+     89.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +102,21 @@
      "It's hard for them to breathe and the shape makes them crazy!"
     ]
    ],
-   "zh": "圓形的魚缸其實對魚很不好，會讓牠們很難呼吸, 甚至會發瘋耶！"
+   "zh": "圓形的魚缸其實對魚很不好，會讓牠們很難呼吸, 甚至會發瘋耶！",
+   "t": [
+    [
+     93.29,
+     97.41,
+     101.15
+    ]
+   ],
+   "e": [
+    [
+     97.04,
+     100.6,
+     105.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +131,31 @@
      "Some places have already stopped selling round fish bowls."
     ]
    ],
-   "zh": "有的地方已經不再賣圓形魚缸了。"
+   "zh": "有的地方已經不再賣圓形魚缸了。",
+   "t": [
+    [
+     115.83
+    ],
+    [
+     120.08,
+     126.62
+    ],
+    [
+     129.12
+    ]
+   ],
+   "e": [
+    [
+     117.34
+    ],
+    [
+     126.21,
+     128.49
+    ],
+    [
+     134.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +166,23 @@
      "After all, if you're going to have a pet, you want it to be happy, right?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     139.74
+    ],
+    [
+     146.0
+    ]
+   ],
+   "e": [
+    [
+     145.87
+    ],
+    [
+     152.59
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +204,8 @@
       "en": "No, for my frogs.",
       "zh": "不，為了我的青蛙。"
      }
-    ]
+    ],
+    "t": 159.94
    },
    {
     "word": "Swim",
@@ -118,7 +223,8 @@
       "en": "Exactly.",
       "zh": "正是如此。"
      }
-    ]
+    ],
+    "t": 176.42
    },
    {
     "word": "Want",
@@ -132,7 +238,8 @@
       "en": "I do. But first, I want to learn from frogs.",
       "zh": "我想啊，不過我要先學蛙式。"
      }
-    ]
+    ],
+    "t": 190.94
    },
    {
     "word": "Round",
@@ -170,7 +277,8 @@
       "en": "round",
       "zh": "圓形的"
      }
-    ]
+    ],
+    "t": 200.78
    }
   ]
  },
@@ -178,18 +286,22 @@
   {
    "q": "What is the third-most popular type of pet? A: Dogs B: Fish C: Giraffes",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 239.96
   },
   {
    "q": "Which of these does a pet fish need? A: A filter B: A bikini C: A towel",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.62
   },
   {
    "q": "What should you not do to a pet fish? A: Put them in a fish bowl B: Feed them C: Give them water",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 266.18
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.955
 }

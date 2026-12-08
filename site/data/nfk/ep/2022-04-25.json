@@ -15,7 +15,21 @@
      "I hate running out of gas!"
     ]
    ],
-   "zh": "車子沒油了很討厭！"
+   "zh": "車子沒油了很討厭！",
+   "t": [
+    [
+     19.02,
+     20.82,
+     25.6
+    ]
+   ],
+   "e": [
+    [
+     20.49,
+     24.43,
+     27.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +41,25 @@
      "They run out of power."
     ]
    ],
-   "zh": "電動車也會有沒電的問題。"
+   "zh": "電動車也會有沒電的問題。",
+   "t": [
+    [
+     27.86,
+     36.52,
+     40.26,
+     42.56,
+     45.64
+    ]
+   ],
+   "e": [
+    [
+     36.05,
+     39.93,
+     42.11,
+     45.45,
+     47.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +67,17 @@
      "This can be a big problem for electric cars and scooters because they must often be recharged."
     ]
    ],
-   "zh": "電動車常常會需要重新充電。"
+   "zh": "電動車常常會需要重新充電。",
+   "t": [
+    [
+     51.52
+    ]
+   ],
+   "e": [
+    [
+     59.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +89,25 @@
      "They call this charger the ZipCharge Go."
     ]
    ],
-   "zh": "有一間叫做 ZipCharge 的公司做出了一個給電動車用的充電器。"
+   "zh": "有一間叫做 ZipCharge 的公司做出了一個給電動車用的充電器。",
+   "t": [
+    [
+     64.54,
+     68.36,
+     72.64,
+     74.62,
+     78.82
+    ]
+   ],
+   "e": [
+    [
+     68.11,
+     72.49,
+     74.37,
+     78.39,
+     82.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +116,19 @@
      "It looks like a small suitcase, with wheels!"
     ]
    ],
-   "zh": "這個充電器很重，它看起來像一個有輪子的小行李箱。"
+   "zh": "這個充電器很重，它看起來像一個有輪子的小行李箱。",
+   "t": [
+    [
+     82.68,
+     94.6
+    ]
+   ],
+   "e": [
+    [
+     94.09,
+     97.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +138,21 @@
      "So, if their car's battery runs out of power, they can charge it."
     ]
    ],
-   "zh": "所以它可以帶著走，放在後車廂，當車子沒電的時候，它就會派上用場。"
+   "zh": "所以它可以帶著走，放在後車廂，當車子沒電的時候，它就會派上用場。",
+   "t": [
+    [
+     97.74,
+     107.7,
+     111.44
+    ]
+   ],
+   "e": [
+    [
+     107.53,
+     110.87,
+     119.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +162,21 @@
      "So, drivers won't have to worry so much about their car battery losing power."
     ]
    ],
-   "zh": "用它來充電只要30分鐘，然後車子就可以跑50公里。"
+   "zh": "用它來充電只要30分鐘，然後車子就可以跑50公里。",
+   "t": [
+    [
+     123.42,
+     129.4,
+     133.54
+    ]
+   ],
+   "e": [
+    [
+     129.19,
+     132.93,
+     139.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +185,19 @@
      "They don't pollute the air like regular cars or scooters do."
     ]
    ],
-   "zh": "電動車安靜又環保，不會汙染空氣。"
+   "zh": "電動車安靜又環保，不會汙染空氣。",
+   "t": [
+    [
+     144.78,
+     151.18
+    ]
+   ],
+   "e": [
+    [
+     150.75,
+     155.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +205,17 @@
      "I think EVs are great!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     159.44
+    ]
+   ],
+   "e": [
+    [
+     162.59
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -115,7 +237,8 @@
       "en": "I'll get the car.",
       "zh": "我去開車。"
      }
-    ]
+    ],
+    "t": 170.0
    },
    {
     "word": "gas",
@@ -129,7 +252,8 @@
       "en": "Luckily, we still have the scooter.",
       "zh": "我們很幸運，還有摩托車。"
      }
-    ]
+    ],
+    "t": 183.16
    },
    {
     "word": "scooter",
@@ -151,7 +275,8 @@
       "en": "No, I forgot.",
       "zh": "沒有，我忘了。"
      }
-    ]
+    ],
+    "t": 194.48
    },
    {
     "word": "battery",
@@ -189,7 +314,8 @@
       "en": "battery",
       "zh": "電池"
      }
-    ]
+    ],
+    "t": 211.46
    }
   ]
  },
@@ -197,18 +323,22 @@
   {
    "q": "What did the company called ZipCharge make? A: A small electric vehicle B: A battery that lasts a long time C: A charger for EVs",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 241.92
   },
   {
    "q": "What does \"portable\" mean? A: Something is easy to carry. B: Something is easy to use. C: Something is very quick.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 257.16
   },
   {
    "q": "Which is NOT true about ZipCharge Go? A: It is very light. B: It is convenient. C: It looks like a small suitcase.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.64
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.96
 }

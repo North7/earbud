@@ -15,7 +15,21 @@
      "Where is it?"
     ]
    ],
-   "zh": "我找不到我的筆記本。"
+   "zh": "我找不到我的筆記本。",
+   "t": [
+    [
+     18.44,
+     21.52,
+     23.98
+    ]
+   ],
+   "e": [
+    [
+     21.23,
+     23.37,
+     25.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +42,27 @@
      "Like Charles Darwin did!"
     ]
    ],
-   "zh": "我希望有人找到後可以還給我，裡面有很多的點子，可以像達爾文一樣改變世界！"
+   "zh": "我希望有人找到後可以還給我，裡面有很多的點子，可以像達爾文一樣改變世界！",
+   "t": [
+    [
+     27.2
+    ],
+    [
+     32.24,
+     35.84,
+     39.76
+    ]
+   ],
+   "e": [
+    [
+     31.73
+    ],
+    [
+     35.59,
+     39.65,
+     41.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +71,19 @@
      "Darwin was a very famous scientist who was known for figuring out a lot of things about animals and other living things."
     ]
    ],
-   "zh": "查爾斯‧達爾文是一個著名的科學家，對許多動植物有深入研究。"
+   "zh": "查爾斯‧達爾文是一個著名的科學家，對許多動植物有深入研究。",
+   "t": [
+    [
+     50.72,
+     52.76
+    ]
+   ],
+   "e": [
+    [
+     52.76,
+     63.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +91,17 @@
      "Even though he lived a long time ago, a lot of his ideas are still important today."
     ]
    ],
-   "zh": "他的很多想法到今天都還很重要。"
+   "zh": "他的很多想法到今天都還很重要。",
+   "t": [
+    [
+     70.82
+    ]
+   ],
+   "e": [
+    [
+     77.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,19 @@
      "These notebooks were kept in a library in England, until one day, they were stolen!"
     ]
    ],
-   "zh": "他的想法都寫在筆記本裡面，被保存在英國的圖書館，但是有一天被偷走了！"
+   "zh": "他的想法都寫在筆記本裡面，被保存在英國的圖書館，但是有一天被偷走了！",
+   "t": [
+    [
+     81.4,
+     85.98
+    ]
+   ],
+   "e": [
+    [
+     85.29,
+     92.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,21 @@
      "Somebody put them in a pink bag and left them outside the library's office."
     ]
    ],
-   "zh": "二十二年之後，有人把筆記本放在一個粉紅色的袋子裡面，還給圖書館。"
+   "zh": "二十二年之後，有人把筆記本放在一個粉紅色的袋子裡面，還給圖書館。",
+   "t": [
+    [
+     101.76,
+     103.84,
+     108.62
+    ]
+   ],
+   "e": [
+    [
+     103.49,
+     108.35,
+     114.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +154,17 @@
      "The books are now being kept at the library … in a much safer place, of course, in case someone tries to steal them again."
     ]
    ],
-   "zh": "筆記本現在被保存在圖書館裡面更安全的地方。"
+   "zh": "筆記本現在被保存在圖書館裡面更安全的地方。",
+   "t": [
+    [
+     122.32
+    ]
+   ],
+   "e": [
+    [
+     132.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +172,17 @@
      "But it is still a mystery who took them, and who gave them back."
     ]
    ],
-   "zh": "但是我們仍然不知道是誰拿走的，也不知道是誰還給他們的。"
+   "zh": "但是我們仍然不知道是誰拿走的，也不知道是誰還給他們的。",
+   "t": [
+    [
+     137.8
+    ]
+   ],
+   "e": [
+    [
+     143.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +190,17 @@
      "I guess we will never know!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.9
+    ]
+   ],
+   "e": [
+    [
+     153.45
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +222,8 @@
       "en": "I did. But I missed two classes.",
       "zh": "我有，但是有兩堂課我沒上。"
      }
-    ]
+    ],
+    "t": 163.36
    },
    {
     "word": "return",
@@ -124,7 +237,8 @@
       "en": "Not yet. I'll give it back tonight.",
       "zh": "還沒有，今晚還給你。"
      }
-    ]
+    ],
+    "t": 180.02
    },
    {
     "word": "steal",
@@ -146,7 +260,8 @@
       "en": "You never know.",
       "zh": "那可不一定。"
      }
-    ]
+    ],
+    "t": 192.78
    },
    {
     "word": "safe",
@@ -180,7 +295,8 @@
       "en": "safe",
       "zh": "安全的"
      }
-    ]
+    ],
+    "t": 212.08
    }
   ]
  },
@@ -188,18 +304,22 @@
   {
    "q": "Who was Charles Darwin? A: A famous scientist B: A friend of the storyteller's C: A thief",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 243.42
   },
   {
    "q": "What was stolen from the library? A: History books B: Library cards C: Darwin's notebooks",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 256.51
   },
   {
    "q": "When was the stolen thing returned? A: 22 years later B: It was never returned C: 2 years later",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.0
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.972
 }

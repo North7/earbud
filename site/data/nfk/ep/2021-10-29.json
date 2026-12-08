@@ -16,7 +16,23 @@
      "Will you dress up for"
     ]
    ],
-   "zh": "Halloween? 萬聖節快到了!你那天會換裝嗎？"
+   "zh": "Halloween? 萬聖節快到了!你那天會換裝嗎？",
+   "t": [
+    [
+     11.16,
+     22.31,
+     23.87,
+     25.81
+    ]
+   ],
+   "e": [
+    [
+     22.31,
+     23.5,
+     25.54,
+     27.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +43,23 @@
      "Or what about the monster from one of my favorite scary stories,"
     ]
    ],
-   "zh": "Frankenstein! 還是科學怪人？！"
+   "zh": "Frankenstein! 還是科學怪人？！",
+   "t": [
+    [
+     32.55
+    ],
+    [
+     39.69
+    ]
+   ],
+   "e": [
+    [
+     36.14
+    ],
+    [
+     46.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,25 @@
      "He put the body together... and somehow… brought the monster to"
     ]
    ],
-   "zh": "life! 科學怪人的故事是在講一位瘋狂的科學家，做出了一個怪物， 還給他生命！"
+   "zh": "life! 科學怪人的故事是在講一位瘋狂的科學家，做出了一個怪物， 還給他生命！",
+   "t": [
+    [
+     49.27,
+     57.57,
+     64.15,
+     65.57,
+     68.05
+    ]
+   ],
+   "e": [
+    [
+     57.14,
+     63.62,
+     65.52,
+     67.5,
+     77.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,25 @@
      "The story of Frankenstein was written by Mary Shelley over"
     ]
    ],
-   "zh": "200 years ago! Mary Shelley寫的科學怪人已經有200多年歷史。"
+   "zh": "200 years ago! Mary Shelley寫的科學怪人已經有200多年歷史。",
+   "t": [
+    [
+     91.96
+    ],
+    [
+     98.04,
+     99.68
+    ]
+   ],
+   "e": [
+    [
+     97.53
+    ],
+    [
+     99.68,
+     105.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +127,17 @@
      "Recently, one of the first Frankenstein books ever printed sold for over 32,000,000 Taiwan Dollars!"
     ]
    ],
-   "zh": "其中一個最早出現的版本，最近被賣了超過3千2百萬台幣！"
+   "zh": "其中一個最早出現的版本，最近被賣了超過3千2百萬台幣！",
+   "t": [
+    [
+     112.9
+    ]
+   ],
+   "e": [
+    [
+     123.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +149,25 @@
      "It's a great story though, check it out… if you dare!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     123.06,
+     133.22,
+     137.7,
+     138.5,
+     141.08
+    ]
+   ],
+   "e": [
+    [
+     133.22,
+     137.65,
+     138.41,
+     140.59,
+     147.03
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +189,8 @@
       "en": "That's dinosaurs. That's not a monster movie.",
       "zh": "那是講恐龍。它不是怪物電影。"
      }
-    ]
+    ],
+    "t": 157.9
    },
    {
     "word": "Story",
@@ -107,7 +204,8 @@
       "en": "No. But I know many stories about monsters.",
       "zh": "沒有，不過我知道很多怪物的故事。"
      }
-    ]
+    ],
+    "t": 177.24
    },
    {
     "word": "Crazy",
@@ -125,7 +223,8 @@
       "en": "She can't go alone!",
       "zh": "她不能一個人去。"
      }
-    ]
+    ],
+    "t": 193.62
    },
    {
     "word": "Dress up as",
@@ -159,7 +258,8 @@
       "en": "dress up as",
       "zh": "打扮成"
      }
-    ]
+    ],
+    "t": 206.66
    }
   ]
  },
@@ -171,7 +271,8 @@
     "Halloween",
     "New Year's Eve"
    ],
-   "a": -1
+   "a": -1,
+   "t": 241.3
   },
   {
    "q": "What is the story of Frankenstein about?",
@@ -180,7 +281,8 @@
     "A vampire",
     "A scientist who made a monster"
    ],
-   "a": -1
+   "a": -1,
+   "t": 254.54
   },
   {
    "q": "How long ago was Frankenstein first written?",
@@ -189,8 +291,10 @@
     "55 years ago",
     "Over 200 years ago"
    ],
-   "a": -1
+   "a": -1,
+   "t": 269.12
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.93
 }

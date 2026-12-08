@@ -14,7 +14,19 @@
      "Especially lettuce, it's so crunchy and green."
     ]
    ],
-   "zh": "我喜歡新鮮蔬菜，尤其是萵苣。"
+   "zh": "我喜歡新鮮蔬菜，尤其是萵苣。",
+   "t": [
+    [
+     19.58,
+     23.34
+    ]
+   ],
+   "e": [
+    [
+     22.39,
+     26.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "We all want newly picked lettuce."
     ]
    ],
-   "zh": "新鮮的萵苣最棒了。"
+   "zh": "新鮮的萵苣最棒了。",
+   "t": [
+    [
+     32.98,
+     35.4
+    ]
+   ],
+   "e": [
+    [
+     34.85,
+     38.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +56,19 @@
      "In fact, the freshest lettuce is the kind you pick with your own hands."
     ]
    ],
-   "zh": "所以萵苣農場最好要靠近超市。如果能親手摘就更新鮮了。"
+   "zh": "所以萵苣農場最好要靠近超市。如果能親手摘就更新鮮了。",
+   "t": [
+    [
+     41.34,
+     47.2
+    ]
+   ],
+   "e": [
+    [
+     46.61,
+     53.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +80,25 @@
      "They plant lettuce in a fridge and use a special light to make it grow."
     ]
    ],
-   "zh": "在埃及，有一家超市在店裡面種萵苣！萵苣在冰箱裡面，用特殊的燈照它們，讓它們成長。"
+   "zh": "在埃及，有一家超市在店裡面種萵苣！萵苣在冰箱裡面，用特殊的燈照它們，讓它們成長。",
+   "t": [
+    [
+     62.38,
+     68.16
+    ],
+    [
+     72.12
+    ]
+   ],
+   "e": [
+    [
+     67.39,
+     71.77
+    ],
+    [
+     78.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "So fresh!\""
     ]
    ],
-   "zh": "客人可以買自己摘的菜。"
+   "zh": "客人可以買自己摘的菜。",
+   "t": [
+    [
+     89.98,
+     92.97,
+     95.96
+    ]
+   ],
+   "e": [
+    [
+     92.97,
+     95.96,
+     96.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +133,23 @@
      "That's called \"hydroponics\"."
     ]
    ],
-   "zh": "但是在超市種菜不會髒嗎？其實他們不用泥土，他們直接把萵苣種在水裡。這叫做水耕。"
+   "zh": "但是在超市種菜不會髒嗎？其實他們不用泥土，他們直接把萵苣種在水裡。這叫做水耕。",
+   "t": [
+    [
+     99.76,
+     103.7,
+     110.16,
+     113.24
+    ]
+   ],
+   "e": [
+    [
+     103.7,
+     109.71,
+     112.91,
+     115.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "Hydroponics uses 90% less water."
     ]
    ],
-   "zh": "而且水耕用到的水減少了百分之九十。"
+   "zh": "而且水耕用到的水減少了百分之九十。",
+   "t": [
+    [
+     126.94,
+     131.22,
+     136.82
+    ]
+   ],
+   "e": [
+    [
+     131.22,
+     136.05,
+     140.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "Next time you go to the store, you might be able to pick fresh lettuce by yourself."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.94
+    ]
+   ],
+   "e": [
+    [
+     152.29
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +213,8 @@
       "en": "Then I'll get a sandwich.",
       "zh": "那我買個三明治。"
      }
-    ]
+    ],
+    "t": 160.82
    },
    {
     "word": "vegetable",
@@ -127,7 +236,8 @@
       "en": "",
       "zh": "你說對了，這些菜看起來又綠又乾淨！"
      }
-    ]
+    ],
+    "t": 176.86
    },
    {
     "word": "grow",
@@ -141,7 +251,8 @@
       "en": "What a good idea!",
       "zh": "真是個好主意！"
      }
-    ]
+    ],
+    "t": 196.82
    },
    {
     "word": "dirt",
@@ -175,7 +286,8 @@
       "en": "dirt",
       "zh": "泥土"
      }
-    ]
+    ],
+    "t": 205.92
    }
   ]
  },
@@ -183,18 +295,22 @@
   {
    "q": "Where does this supermarket get their lettuce? A: It grows in a garden. B: It grows on a farm. C: It grows inside the supermarket.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.7
   },
   {
    "q": "What is it called when plants grow with no soil, only water? A: Hydroponics B: Supersonic C: Electronic",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.84
   },
   {
    "q": "What is good about hydroponics? A: It can make light. B: It can save water. C: It's more dirty.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.27
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.967
 }

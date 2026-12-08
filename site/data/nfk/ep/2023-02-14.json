@@ -16,7 +16,23 @@
      "Some people love their pets… but they don't want to eat them!"
     ]
    ],
-   "zh": "愛有很多種，有人愛巧克力，有人愛寵物。"
+   "zh": "愛有很多種，有人愛巧克力，有人愛寵物。",
+   "t": [
+    [
+     19.54,
+     22.74,
+     26.24,
+     30.96
+    ]
+   ],
+   "e": [
+    [
+     22.63,
+     24.23,
+     30.96,
+     36.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "That means giving your stuff away for free."
     ]
    ],
-   "zh": "還有人愛幫助別人。這些人會去捐東西。"
+   "zh": "還有人愛幫助別人。這些人會去捐東西。",
+   "t": [
+    [
+     41.28,
+     44.06,
+     47.3
+    ]
+   ],
+   "e": [
+    [
+     43.67,
+     46.91,
+     51.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "They sell it, and use the money to help good causes."
     ]
    ],
-   "zh": "你可以把東西捐給慈善商店。他們會把東西賣掉，用賺來的錢幫助其他人。"
+   "zh": "你可以把東西捐給慈善商店。他們會把東西賣掉，用賺來的錢幫助其他人。",
+   "t": [
+    [
+     56.74,
+     59.9
+    ]
+   ],
+   "e": [
+    [
+     59.9,
+     64.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "They found a mystery Valentine's Day card!"
     ]
    ],
-   "zh": "在英國，有一個人捐了滿滿一袋東西給慈善商店，結果他們找到一個神秘的情人節卡片！"
+   "zh": "在英國，有一個人捐了滿滿一袋東西給慈善商店，結果他們找到一個神秘的情人節卡片！",
+   "t": [
+    [
+     65.1,
+     80.88
+    ]
+   ],
+   "e": [
+    [
+     80.65,
+     84.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "Awwww!"
     ]
    ],
-   "zh": "卡片上面有一首詩，還有一個媽媽跟三個小孩的一張照片。詩的結尾寫說：「愛你勝過一切的人敬上」。"
+   "zh": "卡片上面有一首詩，還有一個媽媽跟三個小孩的一張照片。詩的結尾寫說：「愛你勝過一切的人敬上」。",
+   "t": [
+    [
+     84.02,
+     103.54,
+     114.19
+    ]
+   ],
+   "e": [
+    [
+     103.21,
+     110.79,
+     124.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,17 @@
      "The card was written for the woman in the photo, but no-one knows who she is!"
     ]
    ],
-   "zh": "這張卡是給照片裡面的媽媽的，但沒有人認識他。"
+   "zh": "這張卡是給照片裡面的媽媽的，但沒有人認識他。",
+   "t": [
+    [
+     124.84
+    ]
+   ],
+   "e": [
+    [
+     131.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +150,21 @@
      "But it will make her so happy to see the card again!"
     ]
    ],
-   "zh": "因為照片是黑白的，所以一定是很久以前的，要找到人應該很難，但如果她真的收到了，一定會很開心！"
+   "zh": "因為照片是黑白的，所以一定是很久以前的，要找到人應該很難，但如果她真的收到了，一定會很開心！",
+   "t": [
+    [
+     137.36,
+     144.36,
+     147.9
+    ]
+   ],
+   "e": [
+    [
+     144.01,
+     147.81,
+     152.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +172,17 @@
      "The things we do for love…"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     166.26
+    ]
+   ],
+   "e": [
+    [
+     167.97
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -102,7 +204,8 @@
       "en": "Hmmm, do you think she needs help?",
       "zh": "你覺得她需要幫忙嗎？"
      }
-    ]
+    ],
+    "t": 177.02
    },
    {
     "word": "donate",
@@ -124,7 +227,8 @@
       "en": "What if she's not hungry?",
       "zh": "要是她不餓怎麼辦？"
      }
-    ]
+    ],
+    "t": 188.7
    },
    {
     "word": "give",
@@ -138,7 +242,8 @@
       "en": "Well, you'd better ask her what she needs.",
       "zh": "你最好問問她需要什麼。"
      }
-    ]
+    ],
+    "t": 206.26
    },
    {
     "word": "sell",
@@ -176,7 +281,8 @@
       "en": "sell",
       "zh": "賣"
      }
-    ]
+    ],
+    "t": 220.6
    }
   ]
  },
@@ -184,18 +290,22 @@
   {
    "q": "What word means to give your stuff away for free to help people? A: Donut B: Donate C: Debate",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 253.44
   },
   {
    "q": "Where can you go to give away your old stuff? A: Clarity stops B: Hilarity pops C: Charity shops",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 267.36
   },
   {
    "q": "What color was the photo in the card? A: Black and blue B: Black and white C: Blue and white",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 281.85
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.957
 }

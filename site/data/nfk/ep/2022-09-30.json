@@ -19,7 +19,29 @@
      "Even photography can be art!"
     ]
    ],
-   "zh": "畫畫、雕刻、攝影，都可以變成藝術！"
+   "zh": "畫畫、雕刻、攝影，都可以變成藝術！",
+   "t": [
+    [
+     19.64,
+     21.42,
+     23.7
+    ],
+    [
+     26.26,
+     28.68
+    ]
+   ],
+   "e": [
+    [
+     20.71,
+     23.09,
+     25.61
+    ],
+    [
+     28.29,
+     31.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +49,17 @@
      "Almost anything can be art, even a vegetable!"
     ]
    ],
-   "zh": "就連蔬菜也是可以！"
+   "zh": "就連蔬菜也是可以！",
+   "t": [
+    [
+     37.5
+    ]
+   ],
+   "e": [
+    [
+     41.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +67,17 @@
      "In New Zealand, a man named Matthew Griffin made art with a pickle!"
     ]
    ],
-   "zh": "有一個紐西蘭藝術家，用酸黃瓜做藝術品！"
+   "zh": "有一個紐西蘭藝術家，用酸黃瓜做藝術品！",
+   "t": [
+    [
+     44.42
+    ]
+   ],
+   "e": [
+    [
+     50.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +87,21 @@
      "The sauce makes the pickle stay on the ceiling."
     ]
    ],
-   "zh": "他用漢堡的醬料，把一片漢堡裡用的酸黃瓜黏在美術館的天花板上。"
+   "zh": "他用漢堡的醬料，把一片漢堡裡用的酸黃瓜黏在美術館的天花板上。",
+   "t": [
+    [
+     56.36,
+     61.2,
+     66.56
+    ]
+   ],
+   "e": [
+    [
+     61.07,
+     66.13,
+     70.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,25 @@
      "187,000 NT dollars for a dirty pickle!"
     ]
    ],
-   "zh": "竟然要賣十八萬七千元新台幣！"
+   "zh": "竟然要賣十八萬七千元新台幣！",
+   "t": [
+    [
+     73.19,
+     79.82,
+     86.08,
+     89.22,
+     92.35
+    ]
+   ],
+   "e": [
+    [
+     79.82,
+     86.08,
+     89.22,
+     92.35,
+     96.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +141,21 @@
      "That was art too, and someone paid more than $3 million NT dollars for it!"
     ]
    ],
-   "zh": "之前還有人把香蕉黏在牆壁上，賣了三百萬元台幣！"
+   "zh": "之前還有人把香蕉黏在牆壁上，賣了三百萬元台幣！",
+   "t": [
+    [
+     101.45,
+     104.07,
+     110.01
+    ]
+   ],
+   "e": [
+    [
+     103.48,
+     109.56,
+     117.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +166,23 @@
      "Would you like to buy my carrot?"
     ]
    ],
-   "zh": "下一次我也要把紅蘿蔔黏在牆壁上！我只賣... 三千萬台幣好了！"
+   "zh": "下一次我也要把紅蘿蔔黏在牆壁上！我只賣... 三千萬台幣好了！",
+   "t": [
+    [
+     125.21,
+     127.45,
+     131.77,
+     135.19
+    ]
+   ],
+   "e": [
+    [
+     127.22,
+     131.38,
+     134.96,
+     137.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +193,23 @@
      "I love art!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.45
+    ],
+    [
+     152.65
+    ]
+   ],
+   "e": [
+    [
+     152.16
+    ],
+    [
+     154.0
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +227,8 @@
       "en": "Yeah, I'm an artist, you know.",
       "zh": "是啊，你要知道我是藝術家。"
      }
-    ]
+    ],
+    "t": 161.9
    },
    {
     "word": "hamburger",
@@ -129,7 +250,8 @@
       "en": "Not when it's on the wall.",
       "zh": "它在牆上的時候我不喜歡。"
      }
-    ]
+    ],
+    "t": 176.72
    },
    {
     "word": "buy",
@@ -143,7 +265,8 @@
       "en": "Are you kidding? Nobody will buy it.",
       "zh": "你開玩笑嗎？沒有人要買的。"
      }
-    ]
+    ],
+    "t": 195.18
    },
    {
     "word": "someone",
@@ -181,7 +304,8 @@
       "en": "someone",
       "zh": "有人"
      }
-    ]
+    ],
+    "t": 209.84
    }
   ]
  },
@@ -189,18 +313,22 @@
   {
    "q": "Where can people see this pickle art? A: France B: New Zealand C: The USA",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 240.46
   },
   {
    "q": "How did the pickle stick to the ceiling? A: With tape B: With a hammer and nail C: With sauce",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 251.92
   },
   {
    "q": "How much did someone pay for the banana art? A: More than 30 million NT B: More than 13 million NT C: More than 3 million NT",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 264.42
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.923
 }

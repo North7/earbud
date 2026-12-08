@@ -13,7 +13,17 @@
      "Have you ever wondered what happens to all of the machines that people have sent into space?"
     ]
    ],
-   "zh": "你有沒有想過，人類送上外太空的東西，用完之後去了哪裡?"
+   "zh": "你有沒有想過，人類送上外太空的東西，用完之後去了哪裡?",
+   "t": [
+    [
+     24.3
+    ]
+   ],
+   "e": [
+    [
+     31.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "For example, the International Space Station, or ISS, is like a giant \"building\" in outer space that astronauts use."
     ]
    ],
-   "zh": "太空人使用的國際太空站就像一棟很大的建築物"
+   "zh": "太空人使用的國際太空站就像一棟很大的建築物",
+   "t": [
+    [
+     36.72
+    ]
+   ],
+   "e": [
+    [
+     48.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +49,17 @@
      "But NASA, the U.S.'s space agency, say they need to shut it down soon."
     ]
    ],
-   "zh": "美國太空總署說，需要盡快關閉它。"
+   "zh": "美國太空總署說，需要盡快關閉它。",
+   "t": [
+    [
+     54.12
+    ]
+   ],
+   "e": [
+    [
+     61.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +71,25 @@
      "Nope, they're going to let the station … crash back to Earth."
     ]
    ],
-   "zh": "被關掉的太空站會被留在太空嗎？不會，它會墜毀到地球上。"
+   "zh": "被關掉的太空站會被留在太空嗎？不會，它會墜毀到地球上。",
+   "t": [
+    [
+     66.62,
+     68.7
+    ],
+    [
+     70.56
+    ]
+   ],
+   "e": [
+    [
+     68.51,
+     70.19
+    ],
+    [
+     75.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +100,23 @@
      "Really smart space scientists know how to control the International Space Station as it comes back to Earth, and they will make it land in a spot far away from any people."
     ]
    ],
-   "zh": "科學家會讓太空站落在無人地區。"
+   "zh": "科學家會讓太空站落在無人地區。",
+   "t": [
+    [
+     82.68
+    ],
+    [
+     88.02
+    ]
+   ],
+   "e": [
+    [
+     87.87
+    ],
+    [
+     101.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +125,19 @@
      "This spot is called Point Nemo."
     ]
    ],
-   "zh": "這個地方叫做尼莫點，在距離紐西蘭五千公里的大海中。"
+   "zh": "這個地方叫做尼莫點，在距離紐西蘭五千公里的大海中。",
+   "t": [
+    [
+     101.86,
+     112.52
+    ]
+   ],
+   "e": [
+    [
+     112.33,
+     115.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +146,19 @@
      "Over two hundred and sixty-three pieces of space junk has fallen back to Earth in this area since the year 1971."
     ]
    ],
-   "zh": "從1971年開始，已經有260多個太空垃圾掉在那裡。"
+   "zh": "從1971年開始，已經有260多個太空垃圾掉在那裡。",
+   "t": [
+    [
+     121.34,
+     127.84
+    ]
+   ],
+   "e": [
+    [
+     127.84,
+     138.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +167,19 @@
      "But until scientists can figure out a better way to bring things back to Earth, that's where they will all go."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.52,
+     149.18
+    ]
+   ],
+   "e": [
+    [
+     148.95,
+     159.17
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +197,8 @@
       "en": "pieces!",
       "zh": "太空總署說超過兩萬七千件。"
      }
-    ]
+    ],
+    "t": 167.66
    },
    {
     "word": "Dangerous",
@@ -107,7 +208,8 @@
       "en": "It can be dangerous for satellites.",
       "zh": "對人造衛星可能會危險。"
      }
-    ]
+    ],
+    "t": 183.29
    },
    {
     "word": "Land",
@@ -117,7 +219,8 @@
       "en": "will it land?",
       "zh": "它什麼時候降落? At 7 tonight. 今晚七點。"
      }
-    ]
+    ],
+    "t": 196.0
    },
    {
     "word": "Go",
@@ -139,7 +242,8 @@
       "en": "go",
       "zh": "去"
      }
-    ]
+    ],
+    "t": 217.8
    }
   ]
  },
@@ -151,7 +255,8 @@
     "The International Space Station",
     "The Tiangong Space Station"
    ],
-   "a": 1
+   "a": 1,
+   "t": 246.32
   },
   {
    "q": "Where is this thing from outer space going to land?",
@@ -160,7 +265,8 @@
     "At Point Nemo",
     "In New Zealand"
    ],
-   "a": 1
+   "a": 1,
+   "t": 260.35
   },
   {
    "q": "How many pieces of space junk have fallen in this place?",
@@ -169,8 +275,10 @@
     "Over 2,000 pieces",
     "Over 2 million pieces"
    ],
-   "a": 0
+   "a": 0,
+   "t": 273.64
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

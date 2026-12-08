@@ -15,7 +15,21 @@
      "They are called \"Formosan macaques\", but let's just call them Taiwan monkeys."
     ]
    ],
-   "zh": "台灣有一種特別的猴子，叫做台灣獼猴。"
+   "zh": "台灣有一種特別的猴子，叫做台灣獼猴。",
+   "t": [
+    [
+     20.24,
+     23.12,
+     26.9
+    ]
+   ],
+   "e": [
+    [
+     22.21,
+     26.29,
+     34.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +44,31 @@
      "Some people take baby Taiwan monkeys, and make them pets!"
     ]
    ],
-   "zh": "有一些人把野生的台灣獼猴當成寵物來養。"
+   "zh": "有一些人把野生的台灣獼猴當成寵物來養。",
+   "t": [
+    [
+     40.18
+    ],
+    [
+     45.78,
+     50.18
+    ],
+    [
+     53.9
+    ]
+   ],
+   "e": [
+    [
+     45.39
+    ],
+    [
+     49.43,
+     53.07
+    ],
+    [
+     58.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,27 @@
      "From this year, no Taiwan monkey can be a pet!"
     ]
    ],
-   "zh": "從今年開始，不可以把台灣獼猴當寵物養，應該要讓他們自由！"
+   "zh": "從今年開始，不可以把台灣獼猴當寵物養，應該要讓他們自由！",
+   "t": [
+    [
+     64.32,
+     72.28
+    ],
+    [
+     76.58,
+     79.58
+    ]
+   ],
+   "e": [
+    [
+     71.71,
+     75.87
+    ],
+    [
+     79.11,
+     84.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +111,21 @@
      "Those pet monkeys don't know how to live in the wild."
     ]
    ],
-   "zh": "但是已經變成寵物的獼猴不可以直接放生，牠們不知道怎麼在野外生活。"
+   "zh": "但是已經變成寵物的獼猴不可以直接放生，牠們不知道怎麼在野外生活。",
+   "t": [
+    [
+     92.48,
+     99.1,
+     100.9
+    ]
+   ],
+   "e": [
+    [
+     98.91,
+     100.39,
+     104.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +134,19 @@
      "They can keep those pets, but they can't do it again."
     ]
    ],
-   "zh": "所以獼猴的主人可以繼續養，但是不可以再養更多獼猴了。"
+   "zh": "所以獼猴的主人可以繼續養，但是不可以再養更多獼猴了。",
+   "t": [
+    [
+     116.12,
+     123.98
+    ]
+   ],
+   "e": [
+    [
+     123.98,
+     129.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +156,21 @@
      "I do… 這個規定可以保護台灣獼猴！"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.72,
+     146.32,
+     148.58
+    ]
+   ],
+   "e": [
+    [
+     145.57,
+     148.27,
+     149.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +196,8 @@
       "en": "I have a pet rabbit.",
       "zh": "我養一隻兔子。"
      }
-    ]
+    ],
+    "t": 161.03
    },
    {
     "word": "free",
@@ -116,7 +215,8 @@
       "en": "Oh, it's free. It's free in my room.",
       "zh": "牠是自由的，在我房間裡是。"
      }
-    ]
+    ],
+    "t": 173.48
    },
    {
     "word": "wild",
@@ -134,7 +234,8 @@
       "en": "But mine eats hay and apples.",
       "zh": "不過我家的吃乾草和蘋果。"
      }
-    ]
+    ],
+    "t": 192.04
    },
    {
     "word": "call",
@@ -172,7 +273,8 @@
       "en": "call",
       "zh": "叫"
      }
-    ]
+    ],
+    "t": 206.96
    }
   ]
  },
@@ -180,18 +282,22 @@
   {
    "q": "What is the real name of Taiwan's wild monkeys? A: American Snake Monkeys B: Japanese Yellow Hair Monkeys C: Formosan Macaques",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.48
   },
   {
    "q": "Should wild animals be pets? A: No, they should be free B: Yes, they are cute C: No, they are smelly",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.76
   },
   {
    "q": "What does this new rule do? A: Teaches wild monkeys B: Protects wild monkeys C: Feeds wild monkeys",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.76
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.902
 }

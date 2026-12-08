@@ -25,7 +25,41 @@
      "And, Japan struggles to keep up with Matcha boom"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.69
+    ],
+    [
+     19.02
+    ],
+    [
+     21.19
+    ],
+    [
+     23.36
+    ],
+    [
+     28.92
+    ]
+   ],
+   "e": [
+    [
+     19.02
+    ],
+    [
+     21.19
+    ],
+    [
+     23.36
+    ],
+    [
+     28.92
+    ],
+    [
+     33.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,19 @@
     "en": "Premature baby takes ride on ambulance as mother asks for drivers to move over",
     "zh": "汽車駕駛們在高速公路上 禮讓早產的寶寶",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     50.72,
+     52.44
+    ]
+   ],
+   "e": [
+    [
+     52.44,
+     53.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +100,31 @@
      "The baby was born in Tainan, and she and her mom needed to go to a hospital in New Taipei."
     ]
    ],
-   "zh": "這個寶寶在臺南出生，但他和媽媽需要轉院，去新北市的醫院。"
+   "zh": "這個寶寶在臺南出生，但他和媽媽需要轉院，去新北市的醫院。",
+   "t": [
+    [
+     54.48,
+     57.9
+    ],
+    [
+     64.34
+    ],
+    [
+     66.58
+    ]
+   ],
+   "e": [
+    [
+     57.9,
+     64.25
+    ],
+    [
+     66.57
+    ],
+    [
+     72.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +138,29 @@
      "She wanted to make sure that her daughter could get to the hospital as quickly as possible."
     ]
    ],
-   "zh": "媽媽想要確保女兒可以儘快抵達醫院。"
+   "zh": "媽媽想要確保女兒可以儘快抵達醫院。",
+   "t": [
+    [
+     79.04
+    ],
+    [
+     81.2
+    ],
+    [
+     88.74
+    ]
+   ],
+   "e": [
+    [
+     81.05
+    ],
+    [
+     88.27
+    ],
+    [
+     94.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +180,41 @@
      "The mom wrote about the drive on Threads the night before, after doctors in Tainan said that Xiao Pingan needed special care at the hospital in Linkou."
     ]
    ],
-   "zh": "醫生推薦小平安轉院去林口，媽媽就po在社群媒體上，呼籲大家禮讓救護車。"
+   "zh": "醫生推薦小平安轉院去林口，媽媽就po在社群媒體上，呼籲大家禮讓救護車。",
+   "t": [
+    [
+     95.82
+    ],
+    [
+     102.9
+    ],
+    [
+     108.08
+    ],
+    [
+     116.2
+    ],
+    [
+     122.04
+    ]
+   ],
+   "e": [
+    [
+     102.9
+    ],
+    [
+     107.43
+    ],
+    [
+     115.81
+    ],
+    [
+     121.45
+    ],
+    [
+     131.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -103,7 +229,31 @@
      "When officials learned about Xiao Pingan’s story, the National Highway Police decided to help the ambulance through areas near Taichung and Hsinchu, where there is more traffic."
     ]
    ],
-   "zh": "國道公路警察局還提供服務，讓救護車儘快通過容易塞車的地方。"
+   "zh": "國道公路警察局還提供服務，讓救護車儘快通過容易塞車的地方。",
+   "t": [
+    [
+     139.1,
+     143.3
+    ],
+    [
+     147.8
+    ],
+    [
+     153.62
+    ]
+   ],
+   "e": [
+    [
+     143.3,
+     147.8
+    ],
+    [
+     153.55
+    ],
+    [
+     163.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -111,7 +261,17 @@
      "Xiao Pingan’s story shows us that even something as small as moving to the side of the road can have a big impact on someone else’s life."
     ]
    ],
-   "zh": "小平安這個故事提醒我們，簡簡單單的事，也會深深地影響到別人的生活。"
+   "zh": "小平安這個故事提醒我們，簡簡單單的事，也會深深地影響到別人的生活。",
+   "t": [
+    [
+     169.9
+    ]
+   ],
+   "e": [
+    [
+     179.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -138,7 +298,45 @@
     "en": "Matcha Boom Sweeps the World",
     "zh": "抹茶在全球掀起熱潮",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     196.26
+    ],
+    [
+     199.08,
+     199.38
+    ],
+    [
+     202.1
+    ],
+    [
+     208.44,
+     209.54
+    ],
+    [
+     210.2
+    ]
+   ],
+   "e": [
+    [
+     198.69
+    ],
+    [
+     199.58,
+     201.37
+    ],
+    [
+     208.13
+    ],
+    [
+     209.45,
+     210.04
+    ],
+    [
+     215.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -164,7 +362,53 @@
      "In the ceremony, an expert uses a bamboo whisk to froth the matcha."
     ]
    ],
-   "zh": "用竹製茶筅把綠茶打到發泡。"
+   "zh": "用竹製茶筅把綠茶打到發泡。",
+   "t": [
+    [
+     218.78
+    ],
+    [
+     226.72
+    ],
+    [
+     228.94
+    ],
+    [
+     236.96
+    ],
+    [
+     244.16
+    ],
+    [
+     248.36
+    ],
+    [
+     258.5
+    ]
+   ],
+   "e": [
+    [
+     226.71
+    ],
+    [
+     228.94
+    ],
+    [
+     236.96
+    ],
+    [
+     244.16
+    ],
+    [
+     247.75
+    ],
+    [
+     258.5
+    ],
+    [
+     264.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -172,7 +416,17 @@
      "The ceremony emphasizes patience, respect, and enjoying the present moment."
     ]
    ],
-   "zh": "這項儀式強調要有耐心和尊重，並且能享受當下。"
+   "zh": "這項儀式強調要有耐心和尊重，並且能享受當下。",
+   "t": [
+    [
+     267.48
+    ]
+   ],
+   "e": [
+    [
+     274.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -201,7 +455,59 @@
      "Switching from regular green tea to matcha takes years of investment, and some farmers worry that matcha will not be popular anymore if they start growing matcha."
     ]
    ],
-   "zh": "農夫轉型種抹茶需要好幾年的投資。很多農夫擔心投資這麽多時間和金錢之後，抹茶會不會又退流行了？"
+   "zh": "農夫轉型種抹茶需要好幾年的投資。很多農夫擔心投資這麽多時間和金錢之後，抹茶會不會又退流行了？",
+   "t": [
+    [
+     278.02
+    ],
+    [
+     284.76
+    ],
+    [
+     295.08
+    ],
+    [
+     301.46
+    ],
+    [
+     307.52
+    ],
+    [
+     317.8
+    ],
+    [
+     334.54
+    ],
+    [
+     338.36
+    ]
+   ],
+   "e": [
+    [
+     284.76
+    ],
+    [
+     293.77
+    ],
+    [
+     301.13
+    ],
+    [
+     306.17
+    ],
+    [
+     317.39
+    ],
+    [
+     334.54
+    ],
+    [
+     338.36
+    ],
+    [
+     349.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -215,7 +521,29 @@
      "They remind us that the best matcha should be enjoyed with just water; there’s no need to add more ingredients."
     ]
    ],
-   "zh": "茶師傅提醒大家，品質最佳的抹茶可以不用加很多料；泡水就好。"
+   "zh": "茶師傅提醒大家，品質最佳的抹茶可以不用加很多料；泡水就好。",
+   "t": [
+    [
+     360.88
+    ],
+    [
+     368.16
+    ],
+    [
+     374.88
+    ]
+   ],
+   "e": [
+    [
+     366.75
+    ],
+    [
+     374.51
+    ],
+    [
+     382.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -223,7 +551,17 @@
      "One day, when you sip (小口喝) a matcha latte, remember that behind its flavor lies a centuries-old tradition (百年傳統); a way people found peace and equality in a single bowl of tea."
     ]
    ],
-   "zh": "有一天，當你喝抹茶拿鐵時，要想想它背後蘊藏的百年傳統，以及人們在茶碗中尋找平靜的心願。"
+   "zh": "有一天，當你喝抹茶拿鐵時，要想想它背後蘊藏的百年傳統，以及人們在茶碗中尋找平靜的心願。",
+   "t": [
+    [
+     388.98
+    ]
+   ],
+   "e": [
+    [
+     403.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -241,7 +579,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     419.19
+    ],
+    [
+     422.19
+    ],
+    [
+     428.55
+    ]
+   ],
+   "e": [
+    [
+     421.9
+    ],
+    [
+     428.22
+    ],
+    [
+     434.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -255,7 +615,29 @@
      "The government wants some farmers to grow matcha instead of other green tea, but it’s a big risk."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     434.01
+    ],
+    [
+     434.23
+    ],
+    [
+     439.79
+    ]
+   ],
+   "e": [
+    [
+     434.51
+    ],
+    [
+     439.68
+    ],
+    [
+     445.46
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -301,7 +683,8 @@
       "en": "That meaning of “summit” is called 尖峰 in Mandarin.",
       "zh": ""
      }
-    ]
+    ],
+    "t": 449.08
    }
   ],
   "label": "NEWS FLASH 今日單字"
@@ -309,5 +692,6 @@
  "quiz": [],
  "zhSum": "汽車駕駛們在高速公路上 禮讓早產的寶寶／抹茶在全球掀起熱潮",
  "k": 2,
- "show": "nb"
+ "show": "nb",
+ "aligned": 0.889
 }

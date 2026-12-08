@@ -14,7 +14,19 @@
      "Happy new year!"
     ]
    ],
-   "zh": "新年快樂！"
+   "zh": "新年快樂！",
+   "t": [
+    [
+     19.86,
+     22.64
+    ]
+   ],
+   "e": [
+    [
+     22.45,
+     24.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "Are you excited for the New Year's countdown tonight?"
     ]
    ],
-   "zh": "你們很期待今天晚上的新年倒數嗎？"
+   "zh": "你們很期待今天晚上的新年倒數嗎？",
+   "t": [
+    [
+     26.56
+    ]
+   ],
+   "e": [
+    [
+     31.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +52,17 @@
      "A New Year's countdown is when it is ten seconds away from midnight on New Year's Eve."
     ]
    ],
-   "zh": "剩下十秒鐘的時候會開始倒數。"
+   "zh": "剩下十秒鐘的時候會開始倒數。",
+   "t": [
+    [
+     36.18
+    ]
+   ],
+   "e": [
+    [
+     43.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +70,17 @@
      "Then, you count the seconds backwards all the way to one, then it's the New Year!"
     ]
    ],
-   "zh": "數到一的時候就是新年了！"
+   "zh": "數到一的時候就是新年了！",
+   "t": [
+    [
+     48.04
+    ]
+   ],
+   "e": [
+    [
+     55.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +89,19 @@
      "That's because we all live in different places around the world!"
     ]
    ],
-   "zh": "住在世界各地的人不會在同一個時間慶祝新年。"
+   "zh": "住在世界各地的人不會在同一個時間慶祝新年。",
+   "t": [
+    [
+     60.0,
+     65.64
+    ]
+   ],
+   "e": [
+    [
+     65.64,
+     71.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +113,25 @@
      "Tonga is a country in the Pacific Ocean, It is very small, and every year they are the first people to welcome the New Year."
     ]
    ],
-   "zh": "東加王國是在太平洋的一個島國，是第一個慶祝新年的地方。"
+   "zh": "東加王國是在太平洋的一個島國，是第一個慶祝新年的地方。",
+   "t": [
+    [
+     77.68,
+     81.38
+    ],
+    [
+     86.94
+    ]
+   ],
+   "e": [
+    [
+     81.38,
+     86.09
+    ],
+    [
+     97.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +141,21 @@
      "American Samoa is a group of very small islands, and it is also in the Pacific Ocean."
     ]
    ],
-   "zh": "美屬薩摩亞也位在太平洋上，是個群島國家。"
+   "zh": "美屬薩摩亞也位在太平洋上，是個群島國家。",
+   "t": [
+    [
+     105.32,
+     107.88,
+     109.18
+    ]
+   ],
+   "e": [
+    [
+     107.88,
+     109.18,
+     117.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +163,17 @@
      "People who live there will be the last people in the world to yell, \"Happy New Year!\""
     ]
    ],
-   "zh": "它是最後一個慶祝新年的國家。"
+   "zh": "它是最後一個慶祝新年的國家。",
+   "t": [
+    [
+     124.6
+    ]
+   ],
+   "e": [
+    [
+     131.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +184,23 @@
      "How are you celebrating tonight?"
     ]
    ],
-   "zh": "你今晚要怎麼慶祝呢？"
+   "zh": "你今晚要怎麼慶祝呢？",
+   "t": [
+    [
+     133.94
+    ],
+    [
+     143.06
+    ]
+   ],
+   "e": [
+    [
+     142.63
+    ],
+    [
+     145.53
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +222,8 @@
       "en": "Then you'll have a lot of numbers to count.",
       "zh": "那你要數好多數字！"
      }
-    ]
+    ],
+    "t": 157.38
    },
    {
     "word": "Midnight",
@@ -128,7 +241,8 @@
       "en": "",
       "zh": "然後到了子夜，我們會一起叫【新年快樂！】"
      }
-    ]
+    ],
+    "t": 174.48
    },
    {
     "word": "Celebrate",
@@ -142,7 +256,8 @@
       "en": "Come celebrate with us!",
       "zh": "來加入我們一起慶祝吧！"
      }
-    ]
+    ],
+    "t": 188.22
    },
    {
     "word": "Island",
@@ -188,7 +303,8 @@
       "en": "Happy New Year!",
       "zh": ""
      }
-    ]
+    ],
+    "t": 198.56
    }
   ]
  },
@@ -200,7 +316,8 @@
     "A countdown to my birthday",
     "A countdown after New Year's Day"
    ],
-   "a": 0
+   "a": 0,
+   "t": 237.02
   },
   {
    "q": "Who celebrates the New Year first?",
@@ -209,7 +326,8 @@
     "Tonga",
     "Congo"
    ],
-   "a": 1
+   "a": 1,
+   "t": 253.41
   },
   {
    "q": "Who celebrates the New Year last?",
@@ -218,8 +336,10 @@
     "American Samosa",
     "South America"
    ],
-   "a": 0
+   "a": 0,
+   "t": 266.28
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.921
 }

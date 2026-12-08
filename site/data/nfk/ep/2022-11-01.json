@@ -17,7 +17,25 @@
      "It's nice to walk with no shoes and socks in your home."
     ]
    ],
-   "zh": "你喜歡打赤腳走路嗎？在室內打赤腳很舒服！"
+   "zh": "你喜歡打赤腳走路嗎？在室內打赤腳很舒服！",
+   "t": [
+    [
+     20.23,
+     22.17
+    ],
+    [
+     24.45
+    ]
+   ],
+   "e": [
+    [
+     21.5,
+     24.14
+    ],
+    [
+     28.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +49,29 @@
      "He walked with no shoes or socks for over a year!"
     ]
    ],
-   "zh": "有一個人，整整一年打赤腳上街！"
+   "zh": "有一個人，整整一年打赤腳上街！",
+   "t": [
+    [
+     34.03
+    ],
+    [
+     38.53
+    ],
+    [
+     44.39
+    ]
+   ],
+   "e": [
+    [
+     37.68
+    ],
+    [
+     44.08
+    ],
+    [
+     48.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +85,29 @@
      "He had 20 pairs of shoes, and he threw them all away."
     ]
    ],
-   "zh": "George Woodville 住在英國，他有一天把他的20雙鞋子通通丟掉。"
+   "zh": "George Woodville 住在英國，他有一天把他的20雙鞋子通通丟掉。",
+   "t": [
+    [
+     52.85
+    ],
+    [
+     55.83
+    ],
+    [
+     59.79
+    ]
+   ],
+   "e": [
+    [
+     55.52
+    ],
+    [
+     59.54
+    ],
+    [
+     63.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +124,35 @@
      "And it can improve your balance."
     ]
    ],
-   "zh": "醫生說，赤腳走路可以讓腳更強壯，也可以訓練平衡感。"
+   "zh": "醫生說，赤腳走路可以讓腳更強壯，也可以訓練平衡感。",
+   "t": [
+    [
+     66.67
+    ],
+    [
+     76.87
+    ],
+    [
+     81.27
+    ],
+    [
+     83.05
+    ]
+   ],
+   "e": [
+    [
+     75.72
+    ],
+    [
+     80.82
+    ],
+    [
+     83.05
+    ],
+    [
+     86.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +167,31 @@
      "Now, he is making money from his videos."
     ]
    ],
-   "zh": "George 把赤腳走路的影片放上網路，變得很有名，還賺了錢。"
+   "zh": "George 把赤腳走路的影片放上網路，變得很有名，還賺了錢。",
+   "t": [
+    [
+     93.87,
+     96.59
+    ],
+    [
+     98.61
+    ],
+    [
+     103.03
+    ]
+   ],
+   "e": [
+    [
+     96.12,
+     98.1
+    ],
+    [
+     103.03
+    ],
+    [
+     107.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -99,7 +213,45 @@
      "That's because his feet looked really dirty!"
     ]
    ],
-   "zh": "但是也有不好的。他有踩到狗便便過，也踩到玻璃過，也有一些店家不讓他進去，因為他的腳太髒了！"
+   "zh": "但是也有不好的。他有踩到狗便便過，也踩到玻璃過，也有一些店家不讓他進去，因為他的腳太髒了！",
+   "t": [
+    [
+     108.69
+    ],
+    [
+     120.75,
+     123.87
+    ],
+    [
+     125.03,
+     128.11
+    ],
+    [
+     128.85
+    ],
+    [
+     133.95
+    ]
+   ],
+   "e": [
+    [
+     120.0
+    ],
+    [
+     123.7,
+     124.7
+    ],
+    [
+     127.08,
+     128.85
+    ],
+    [
+     133.72
+    ],
+    [
+     135.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -108,7 +260,19 @@
      "I think I'll keep my shoes on outside."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     135.74,
+     137.53
+    ]
+   ],
+   "e": [
+    [
+     137.53,
+     156.88
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -130,7 +294,8 @@
       "en": "No, I stepped on a cockroach!",
       "zh": "不，我踩到了蟑螂!"
      }
-    ]
+    ],
+    "t": 165.07
    },
    {
     "word": "dirty",
@@ -148,7 +313,8 @@
       "en": "It's better than dog poo.",
       "zh": "總比狗糞好。"
      }
-    ]
+    ],
+    "t": 182.09
    },
    {
     "word": "make money",
@@ -166,7 +332,8 @@
       "en": "Yes.",
       "zh": "對啊。"
      }
-    ]
+    ],
+    "t": 196.21
    },
    {
     "word": "walk",
@@ -204,7 +371,8 @@
       "en": "walk",
       "zh": "走路"
      }
-    ]
+    ],
+    "t": 209.87
    }
   ]
  },
@@ -212,18 +380,22 @@
   {
    "q": "What does \"barefoot\" mean? A: Wearing socks but no shoes. B: Wearing nothing on the feet. C: Wearing shoes but no socks.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 245.55
   },
   {
    "q": "Why does George Woodville go barefoot? A: He likes it. B: His doctor told him to do it. C: He has no money for shoes.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 260.89
   },
   {
    "q": "What bad thing happened to George? A: He stepped on some glass. B: He lost his shoes. C: He got really sick.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.87
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

@@ -16,7 +16,23 @@
      "And the noisiest are roosters."
     ]
    ],
-   "zh": "你有去過農場嗎？農場有牛、豬、狗，還有很吵的公雞。"
+   "zh": "你有去過農場嗎？農場有牛、豬、狗，還有很吵的公雞。",
+   "t": [
+    [
+     20.0,
+     25.26,
+     31.76,
+     37.48
+    ]
+   ],
+   "e": [
+    [
+     24.71,
+     29.95,
+     37.48,
+     40.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +53,43 @@
      "Their neighbor has a very noisy rooster."
     ]
    ],
-   "zh": "德國有一對夫妻，他們的鄰居養了一隻很吵的公雞。"
+   "zh": "德國有一對夫妻，他們的鄰居養了一隻很吵的公雞。",
+   "t": [
+    [
+     50.72,
+     53.22,
+     59.08
+    ],
+    [
+     61.5,
+     64.0,
+     67.06,
+     70.94,
+     74.34
+    ],
+    [
+     76.74,
+     83.02
+    ]
+   ],
+   "e": [
+    [
+     53.22,
+     58.45,
+     60.69
+    ],
+    [
+     63.69,
+     66.27,
+     70.55,
+     73.91,
+     76.74
+    ],
+    [
+     82.55,
+     86.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +99,21 @@
      "It keeps crowing until sunset, when the sun goes down."
     ]
    ],
-   "zh": "那隻公雞從日出叫到日落，一天可以叫 200 次！"
+   "zh": "那隻公雞從日出叫到日落，一天可以叫 200 次！",
+   "t": [
+    [
+     94.26,
+     100.2,
+     103.18
+    ]
+   ],
+   "e": [
+    [
+     99.43,
+     103.18,
+     109.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +123,21 @@
      "But the neighbor didn't do anything about the noise."
     ]
    ],
-   "zh": "那對夫妻跟鄰居抱怨，但是鄰居什麼都不做。"
+   "zh": "那對夫妻跟鄰居抱怨，但是鄰居什麼都不做。",
+   "t": [
+    [
+     111.62,
+     119.62,
+     124.24
+    ]
+   ],
+   "e": [
+    [
+     119.09,
+     124.01,
+     128.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +146,19 @@
      "They want the rooster to be taken away."
     ]
    ],
-   "zh": "所以他們告了鄰居，希望把公雞趕走。"
+   "zh": "所以他們告了鄰居，希望把公雞趕走。",
+   "t": [
+    [
+     135.51,
+     141.14
+    ]
+   ],
+   "e": [
+    [
+     141.14,
+     146.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +170,25 @@
      "Do you think the man and woman will win?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.78
+    ],
+    [
+     154.84,
+     157.18
+    ]
+   ],
+   "e": [
+    [
+     154.84
+    ],
+    [
+     156.95,
+     160.05
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +214,8 @@
       "en": "Right, you grew up on a farm.",
       "zh": "對，你是在農場長大的。"
      }
-    ]
+    ],
+    "t": 167.32
    },
    {
     "word": "city",
@@ -118,7 +229,8 @@
       "en": "No, but I work in a city now.",
       "zh": "不喜歡，不過我現在在市區工作。"
      }
-    ]
+    ],
+    "t": 187.58
    },
    {
     "word": "bark",
@@ -136,7 +248,8 @@
       "en": "You need to do this.",
       "zh": "你要這樣做！"
      }
-    ]
+    ],
+    "t": 201.42
    },
    {
     "word": "mad",
@@ -170,7 +283,8 @@
       "en": "mad",
       "zh": "生氣的"
      }
-    ]
+    ],
+    "t": 216.96
    }
   ]
  },
@@ -178,18 +292,22 @@
   {
    "q": "Where do the man and woman live? A: In a city B: On a farm C: In America",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 246.18
   },
   {
    "q": "Why are the man and woman mad at their neighbor? A: He hurt their rooster B: He has too many animals C: His rooster is very noisy",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 258.58
   },
   {
    "q": "How many times a day does the rooster crow? A: 100 B: 200 C: 300",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 274.47
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.914
 }

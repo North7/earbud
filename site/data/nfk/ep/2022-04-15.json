@@ -21,7 +21,33 @@
      "This year, it is on April 17th."
     ]
    ],
-   "zh": "今年的復活節在四月十七號。"
+   "zh": "今年的復活節在四月十七號。",
+   "t": [
+    [
+     19.62,
+     21.02,
+     25.58
+    ],
+    [
+     33.54,
+     37.56,
+     40.56,
+     43.62
+    ]
+   ],
+   "e": [
+    [
+     20.87,
+     25.37,
+     32.07
+    ],
+    [
+     36.95,
+     40.33,
+     43.17,
+     48.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,25 @@
      "Some kids eat Easter bunnies on Easter."
     ]
    ],
-   "zh": "有一些小孩在復活節當天吃兔寶寶。"
+   "zh": "有一些小孩在復活節當天吃兔寶寶。",
+   "t": [
+    [
+     51.6,
+     55.92
+    ],
+    [
+     59.9
+    ]
+   ],
+   "e": [
+    [
+     55.43,
+     59.47
+    ],
+    [
+     63.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,25 @@
      "Yummy!"
     ]
    ],
-   "zh": "不用擔心！不是真的兔子啦，是巧克力做成的復活節兔寶寶。"
+   "zh": "不用擔心！不是真的兔子啦，是巧克力做成的復活節兔寶寶。",
+   "t": [
+    [
+     69.5,
+     72.36,
+     74.44,
+     76.1,
+     78.54
+    ]
+   ],
+   "e": [
+    [
+     72.09,
+     74.21,
+     76.07,
+     78.49,
+     79.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +117,21 @@
      "After the eggs cool down, people paint them."
     ]
    ],
-   "zh": "人們也會彩繪雞蛋，都是真正的喔！煮熟之後在上面作畫。"
+   "zh": "人們也會彩繪雞蛋，都是真正的喔！煮熟之後在上面作畫。",
+   "t": [
+    [
+     87.6,
+     94.44,
+     99.02
+    ]
+   ],
+   "e": [
+    [
+     93.95,
+     97.55,
+     102.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +140,19 @@
      "You can find pictures online of beautiful Easter eggs from all over the world."
     ]
    ],
-   "zh": "你可以在網路上找到來自世界各地的復活節彩蛋的照片。"
+   "zh": "你可以在網路上找到來自世界各地的復活節彩蛋的照片。",
+   "t": [
+    [
+     110.82,
+     115.64
+    ]
+   ],
+   "e": [
+    [
+     114.85,
+     128.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +161,19 @@
      "The holiday is about Jesus Christ."
     ]
    ],
-   "zh": "復活節是一個有關耶穌基督的宗教節日。"
+   "zh": "復活節是一個有關耶穌基督的宗教節日。",
+   "t": [
+    [
+     128.92,
+     133.48
+    ]
+   ],
+   "e": [
+    [
+     132.67,
+     136.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +182,19 @@
      "You just need to love chocolate bunnies and pretty eggs!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.72,
+     146.42
+    ]
+   ],
+   "e": [
+    [
+     145.83,
+     150.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +212,8 @@
       "en": "It is for me because I love zongzi.",
       "zh": "對我來說是，因為我很喜歡粽子。"
      }
-    ]
+    ],
+    "t": 159.82
    },
    {
     "word": "March",
@@ -118,7 +231,8 @@
       "en": "Like Women's Day.",
       "zh": "比如說婦女節。"
      }
-    ]
+    ],
+    "t": 173.62
    },
    {
     "word": "April",
@@ -140,7 +254,8 @@
       "en": "",
       "zh": "不，是因為它有像兒童節那樣真正的假日。"
      }
-    ]
+    ],
+    "t": 187.84
    },
    {
     "word": "Boil",
@@ -178,7 +293,8 @@
       "en": "boil",
       "zh": "煮"
      }
-    ]
+    ],
+    "t": 204.88
    }
   ]
  },
@@ -186,18 +302,22 @@
   {
    "q": "When does Easter happen? A: March B: April C: March or April",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 237.06
   },
   {
    "q": "What do some parents buy for their kids for Easter? A: Chocolate bunnies B: Real rabbits C: Colorful baskets",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.24
   },
   {
    "q": "What special thing do people do with Easter eggs? A: Throw the eggs at each other B: Paint the eggs C: Step on the eggs",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 263.57
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.945
 }

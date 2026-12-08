@@ -17,7 +17,25 @@
      "In Europe, some people like to open Christmas crackers while eating Christmas dinner."
     ]
    ],
-   "zh": "在歐洲，有一些人會在吃聖誕大餐的時候玩 Christmas crackers!"
+   "zh": "在歐洲，有一些人會在吃聖誕大餐的時候玩 Christmas crackers!",
+   "t": [
+    [
+     19.86,
+     23.38
+    ],
+    [
+     25.32
+    ]
+   ],
+   "e": [
+    [
+     22.85,
+     24.19
+    ],
+    [
+     32.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +49,29 @@
      "Christmas Cracker"
     ]
    ],
-   "zh": "就是耶誕拉炮，是小小的耶誕禮物盒，裡面會有一個玩具、一頂紙帽子，跟一則笑話！"
+   "zh": "就是耶誕拉炮，是小小的耶誕禮物盒，裡面會有一個玩具、一頂紙帽子，跟一則笑話！",
+   "t": [
+    [
+     32.88,
+     40.44
+    ],
+    [
+     43.04,
+     46.74,
+     53.72
+    ]
+   ],
+   "e": [
+    [
+     40.44,
+     42.71
+    ],
+    [
+     46.37,
+     53.15,
+     54.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +80,19 @@
      "Whoever gets the bigger half wins!"
     ]
    ],
-   "zh": "開禮炮是兩個人會一人一邊，用力拉，拉炮會「碰」一聲爆開，拿到比較大的那邊的人就贏了！"
+   "zh": "開禮炮是兩個人會一人一邊，用力拉，拉炮會「碰」一聲爆開，拿到比較大的那邊的人就贏了！",
+   "t": [
+    [
+     63.36,
+     73.84
+    ]
+   ],
+   "e": [
+    [
+     73.17,
+     76.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,19 @@
      "Last month, they pulled open 1703 crackers all at once!"
     ]
    ],
-   "zh": "愛爾蘭有一間學校在上個月，同時一起拉開 1703 個耶誕拉炮！"
+   "zh": "愛爾蘭有一間學校在上個月，同時一起拉開 1703 個耶誕拉炮！",
+   "t": [
+    [
+     87.1,
+     93.4
+    ]
+   ],
+   "e": [
+    [
+     93.4,
+     100.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +121,17 @@
      "The students wanted to break the record for the most crackers pulled at the same time in one line."
     ]
    ],
-   "zh": "他們想要破一次同時拉開最多拉炮的紀錄。"
+   "zh": "他們想要破一次同時拉開最多拉炮的紀錄。",
+   "t": [
+    [
+     111.32
+    ]
+   ],
+   "e": [
+    [
+     118.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +144,27 @@
      "They said it was really fun, and it made everyone very excited for Christmas!"
     ]
    ],
-   "zh": "這些拉炮都是學生自己做的，他們連續兩個禮拜，每一天早上都花半個小時來製作！"
+   "zh": "這些拉炮都是學生自己做的，他們連續兩個禮拜，每一天早上都花半個小時來製作！",
+   "t": [
+    [
+     125.06
+    ],
+    [
+     128.16,
+     131.46,
+     136.52
+    ]
+   ],
+   "e": [
+    [
+     127.45
+    ],
+    [
+     130.93,
+     136.25,
+     142.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +173,19 @@
      "Have a cracking Christmas everybody!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.2,
+     155.34
+    ]
+   ],
+   "e": [
+    [
+     155.34,
+     158.65
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -101,7 +207,8 @@
       "en": "Irish people seem to love having lots of fun.",
       "zh": "愛爾蘭人看起來很喜歡玩耍。"
      }
-    ]
+    ],
+    "t": 168.48
    },
    {
     "word": "break",
@@ -119,7 +226,8 @@
       "en": "",
       "zh": "他們有試過打破喝啤酒的世界紀錄。"
      }
-    ]
+    ],
+    "t": 184.96
    },
    {
     "word": "hold",
@@ -133,7 +241,8 @@
       "en": "I want to pull the cork out.",
       "zh": "我要把軟木塞拔起來。"
      }
-    ]
+    ],
+    "t": 200.56
    },
    {
     "word": "excited",
@@ -179,7 +288,8 @@
       "en": "excited",
       "zh": "興奮的"
      }
-    ]
+    ],
+    "t": 211.96
    }
   ]
  },
@@ -187,18 +297,22 @@
   {
    "q": "How many days are left till Christmas? A: 1 B: 2 C: 3",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 247.46
   },
   {
    "q": "What are Christmas crackers? A: Cheesy biscuits B: Colourful gift boxes C: Roasted chestnuts",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 259.69
   },
   {
    "q": "Where in the world is this cracker-crazy school? A: Greenland B: Iceland C: Ireland",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 273.77
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.929
 }

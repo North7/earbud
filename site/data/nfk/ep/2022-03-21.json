@@ -17,7 +17,25 @@
      "Now imagine wearing that shirt for six years!"
     ]
    ],
-   "zh": "穿著衣領很緊的衣服應該很不舒服吧！你能想像這樣穿六年嗎？"
+   "zh": "穿著衣領很緊的衣服應該很不舒服吧！你能想像這樣穿六年嗎？",
+   "t": [
+    [
+     19.2,
+     23.84,
+     26.17,
+     28.49,
+     30.85
+    ]
+   ],
+   "e": [
+    [
+     23.84,
+     26.17,
+     28.49,
+     30.85,
+     36.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +46,23 @@
      "Well, it wasn't wearing a shirt, but its neck was trapped, for six years!"
     ]
    ],
-   "zh": "有一隻很倒楣的鱷魚，牠的脖子被卡住長達六年。"
+   "zh": "有一隻很倒楣的鱷魚，牠的脖子被卡住長達六年。",
+   "t": [
+    [
+     44.77,
+     46.13,
+     49.51,
+     54.43
+    ]
+   ],
+   "e": [
+    [
+     46.1,
+     49.2,
+     54.43,
+     62.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "Nobody knows how it happened, but in Indonesia, people first noticed the crocodile with a tire around its neck back in 2016!"
     ]
    ],
-   "zh": "在2016年，有人在印尼發現一隻鱷魚，牠的脖子被輪胎卡住了。"
+   "zh": "在2016年，有人在印尼發現一隻鱷魚，牠的脖子被輪胎卡住了。",
+   "t": [
+    [
+     65.45
+    ]
+   ],
+   "e": [
+    [
+     80.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,21 @@
      "You try to pull a tire off the neck of a four-and-a-half meter-long crocodile!"
     ]
    ],
-   "zh": "這隻鱷魚有四公尺半這麼長，要把輪胎從牠的脖子上拿下來非常困難！"
+   "zh": "這隻鱷魚有四公尺半這麼長，要把輪胎從牠的脖子上拿下來非常困難！",
+   "t": [
+    [
+     88.95,
+     92.11,
+     96.19
+    ]
+   ],
+   "e": [
+    [
+     91.86,
+     96.14,
+     101.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +113,19 @@
      "They pulled the huge croc out of the river and used a saw to cut the tire off."
     ]
    ],
-   "zh": "最後，有一位叫做Tili的動物專家跟朋友抓住這隻鱷魚，用鋸子把輪胎切開。"
+   "zh": "最後，有一位叫做Tili的動物專家跟朋友抓住這隻鱷魚，用鋸子把輪胎切開。",
+   "t": [
+    [
+     113.01,
+     123.05
+    ]
+   ],
+   "e": [
+    [
+     123.05,
+     129.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +134,19 @@
      "It must have been very happy to finally have the tire off its neck."
     ]
    ],
-   "zh": "之後，他們把這隻鱷魚放回河裡。這隻鱷魚一定很開心！"
+   "zh": "之後，他們把這隻鱷魚放回河裡。這隻鱷魚一定很開心！",
+   "t": [
+    [
+     139.33,
+     144.85
+    ]
+   ],
+   "e": [
+    [
+     143.96,
+     150.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +154,17 @@
      "Well done Tili and friends, you are very kind, and brave too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     156.45
+    ]
+   ],
+   "e": [
+    [
+     163.72
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +186,8 @@
       "en": "I guess I slept too long.",
       "zh": "我猜我睡太久了。"
      }
-    ]
+    ],
+    "t": 169.81
    },
    {
     "word": "Crocodile",
@@ -116,7 +209,8 @@
       "en": "Let's call 1999.",
       "zh": "我們來打熱線1999。"
      }
-    ]
+    ],
+    "t": 181.81
    },
    {
     "word": "River",
@@ -134,7 +228,8 @@
       "en": "They are called saltwater crocs.",
       "zh": "牠們叫做鹹水鱷魚。"
      }
-    ]
+    ],
+    "t": 200.21
    },
    {
     "word": "Catch",
@@ -168,7 +263,8 @@
       "en": "catch",
       "zh": "抓住"
      }
-    ]
+    ],
+    "t": 214.23
    }
   ]
  },
@@ -176,18 +272,22 @@
   {
    "q": "What kind of animal had a problem? A: An alligator B: A chicken C: A crocodile",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 246.55
   },
   {
    "q": "What was the animal's problem? A: Its foot was stuck in the mud B: Its neck was stuck in a tire C: It couldn't find its mom",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.96
   },
   {
    "q": "How long did the problem last? A: Six weeks B: Six years C: Nine days",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 272.57
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.939
 }

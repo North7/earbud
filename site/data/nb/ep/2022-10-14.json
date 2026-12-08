@@ -27,7 +27,47 @@
      "Stay tuned and we'll tell you more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     15.65
+    ],
+    [
+     20.29
+    ],
+    [
+     21.23
+    ],
+    [
+     23.13
+    ],
+    [
+     24.39
+    ],
+    [
+     35.37
+    ]
+   ],
+   "e": [
+    [
+     20.29
+    ],
+    [
+     21.23
+    ],
+    [
+     22.9
+    ],
+    [
+     24.39
+    ],
+    [
+     34.88
+    ],
+    [
+     39.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +98,53 @@
     "en": "New Taipei Recycles 64 Tons of Discarded Fishing Nets in 2 Years",
     "zh": "新北2年回收廢棄漁網64公噸 再利用變身生活小物",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     54.31
+    ],
+    [
+     63.19
+    ],
+    [
+     70.87
+    ],
+    [
+     77.31
+    ],
+    [
+     86.49
+    ],
+    [
+     92.65
+    ],
+    [
+     101.23
+    ]
+   ],
+   "e": [
+    [
+     59.04
+    ],
+    [
+     70.34
+    ],
+    [
+     77.06
+    ],
+    [
+     86.1
+    ],
+    [
+     92.28
+    ],
+    [
+     100.24
+    ],
+    [
+     105.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +155,23 @@
      "Over the years, they have promoted the recycling of 64 metric tons of discarded fishing nets."
     ]
    ],
-   "zh": "多年來，他們推動了 64 公噸廢棄漁網的回收利用。"
+   "zh": "多年來，他們推動了 64 公噸廢棄漁網的回收利用。",
+   "t": [
+    [
+     109.15
+    ],
+    [
+     124.31
+    ]
+   ],
+   "e": [
+    [
+     124.31
+    ],
+    [
+     132.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +179,17 @@
      "The recycled plastic pellets are used for making sunglasses frames, mobile phone stands, coasters, and other daily necessities."
     ]
    ],
-   "zh": "回收的塑料顆粒用於製造太陽鏡框架、手機支架、杯墊和其他日常用品。"
+   "zh": "回收的塑料顆粒用於製造太陽鏡框架、手機支架、杯墊和其他日常用品。",
+   "t": [
+    [
+     137.07
+    ]
+   ],
+   "e": [
+    [
+     147.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +197,17 @@
      "Take a look around you: what daily necessities around you can be made from recycled plastic?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     158.15
+    ]
+   ],
+   "e": [
+    [
+     165.68
+    ]
+   ]
   },
   {
    "paras": [],
@@ -100,7 +222,23 @@
      "October is known as the \"spooky month\" in Western culture."
     ]
    ],
-   "zh": "十月在西方文化中被稱為【陰森森的月份】。"
+   "zh": "十月在西方文化中被稱為【陰森森的月份】。",
+   "t": [
+    [
+     173.29
+    ],
+    [
+     178.45
+    ]
+   ],
+   "e": [
+    [
+     178.18
+    ],
+    [
+     183.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -120,7 +258,41 @@
      "Archaeologists in the U.K. have recently discovered a historical site hidden under an old department store."
     ]
    ],
-   "zh": "英國的考古學家最近發現了一個隱藏在一家舊百貨公司下的歷史遺跡。"
+   "zh": "英國的考古學家最近發現了一個隱藏在一家舊百貨公司下的歷史遺跡。",
+   "t": [
+    [
+     188.13
+    ],
+    [
+     197.37
+    ],
+    [
+     207.03
+    ],
+    [
+     212.57
+    ],
+    [
+     214.87
+    ]
+   ],
+   "e": [
+    [
+     195.84
+    ],
+    [
+     207.03
+    ],
+    [
+     211.36
+    ],
+    [
+     214.02
+    ],
+    [
+     222.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -140,7 +312,41 @@
      "The ruins are made up of buildings including dormitories, scriptoriums, stables, and a hospital."
     ]
    ],
-   "zh": "遺跡包括宿舍、寫字樓、馬?和醫院。"
+   "zh": "遺跡包括宿舍、寫字樓、馬?和醫院。",
+   "t": [
+    [
+     229.09
+    ],
+    [
+     241.55
+    ],
+    [
+     243.77
+    ],
+    [
+     250.91
+    ],
+    [
+     263.34
+    ]
+   ],
+   "e": [
+    [
+     241.54
+    ],
+    [
+     243.46
+    ],
+    [
+     250.91
+    ],
+    [
+     258.38
+    ],
+    [
+     270.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -151,7 +357,23 @@
      "Archaeologists say the site offers a \"window into medieval Haverfordwest\"."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     275.38
+    ],
+    [
+     288.04
+    ]
+   ],
+   "e": [
+    [
+     285.27
+    ],
+    [
+     292.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -185,7 +407,59 @@
     "en": "NASA's First Native American Astronaut",
     "zh": "美國宇航局首位美洲原住民宇航員",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     303.16
+    ],
+    [
+     309.88
+    ],
+    [
+     314.52
+    ],
+    [
+     323.98
+    ],
+    [
+     339.48
+    ],
+    [
+     346.12
+    ],
+    [
+     350.66
+    ],
+    [
+     361.52
+    ]
+   ],
+   "e": [
+    [
+     309.73
+    ],
+    [
+     313.85
+    ],
+    [
+     323.37
+    ],
+    [
+     331.03
+    ],
+    [
+     345.73
+    ],
+    [
+     350.37
+    ],
+    [
+     361.41
+    ],
+    [
+     369.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -197,7 +471,25 @@
      "What else can I do?\""
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     374.6
+    ],
+    [
+     382.56,
+     389.94
+    ]
+   ],
+   "e": [
+    [
+     382.17
+    ],
+    [
+     389.91,
+     391.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -215,7 +507,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     395.2
+    ],
+    [
+     397.42
+    ],
+    [
+     406.02
+    ]
+   ],
+   "e": [
+    [
+     397.42
+    ],
+    [
+     405.99
+    ],
+    [
+     414.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -229,7 +543,29 @@
      "The ruins are a complex of buildings including dormitories, scriptoriums, stables, a hospital, and a graveyard."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     414.34
+    ],
+    [
+     415.2
+    ],
+    [
+     424.4
+    ]
+   ],
+   "e": [
+    [
+     415.2
+    ],
+    [
+     424.39
+    ],
+    [
+     433.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -243,7 +579,29 @@
      "She hopes that her achievements will inspire other Native American kids."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     434.14
+    ],
+    [
+     434.48
+    ],
+    [
+     439.96
+    ]
+   ],
+   "e": [
+    [
+     434.64
+    ],
+    [
+     439.96
+    ],
+    [
+     445.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -251,7 +609,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     445.46
+    ]
+   ],
+   "e": [
+    [
+     448.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -275,7 +643,41 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     481.38
+    ],
+    [
+     482.43
+    ],
+    [
+     482.95
+    ],
+    [
+     483.48
+    ],
+    [
+     483.48
+    ]
+   ],
+   "e": [
+    [
+     482.43
+    ],
+    [
+     482.95
+    ],
+    [
+     483.48
+    ],
+    [
+     483.98
+    ],
+    [
+     487.48
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -287,5 +689,6 @@
  "zhSum": "新北2年回收廢棄漁網64公噸 再利用變身生活小物／美國宇航局首位美洲原住民宇航員",
  "k": 2,
  "show": "nb",
- "rssTitle": "Recycled Fishnets, 240 Skeletons, Astronaut Mann"
+ "rssTitle": "Recycled Fishnets, 240 Skeletons, Astronaut Mann",
+ "aligned": 0.87
 }

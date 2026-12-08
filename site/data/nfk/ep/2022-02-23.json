@@ -13,7 +13,17 @@
      "Many people like hamburgers and French fries… but we know too much fast food isn't healthy."
     ]
    ],
-   "zh": "大家都知道吃太多速食很不健康。"
+   "zh": "大家都知道吃太多速食很不健康。",
+   "t": [
+    [
+     19.9
+    ]
+   ],
+   "e": [
+    [
+     27.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +35,25 @@
      "So, this fast-food store uses exercise bicycles for seats."
     ]
    ],
-   "zh": "在中國的一家速食餐廳，把飛輪當座位。"
+   "zh": "在中國的一家速食餐廳，把飛輪當座位。",
+   "t": [
+    [
+     31.96,
+     38.02
+    ],
+    [
+     46.74
+    ]
+   ],
+   "e": [
+    [
+     37.81,
+     46.15
+    ],
+    [
+     53.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "And, pedaling can also charge your cell phone!"
     ]
    ],
-   "zh": "你可以一邊踩腳踏車一邊吃東西，同時幫手機充電！"
+   "zh": "你可以一邊踩腳踏車一邊吃東西，同時幫手機充電！",
+   "t": [
+    [
+     54.56,
+     66.5
+    ]
+   ],
+   "e": [
+    [
+     66.03,
+     70.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,17 @@
      "Some people might say that exercising and eating at the same time will give you a stomachache, but the restaurant says the idea is just for fun... and to remind people to exercise."
     ]
    ],
-   "zh": "餐廳說這個點子只是為了好玩而已，也提醒大家要多運動。"
+   "zh": "餐廳說這個點子只是為了好玩而已，也提醒大家要多運動。",
+   "t": [
+    [
+     77.6
+    ]
+   ],
+   "e": [
+    [
+     91.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +104,25 @@
      "Scientists say exercise is the key to staying healthy."
     ]
    ],
-   "zh": "科學家說運動是保持健康的關鍵。"
+   "zh": "科學家說運動是保持健康的關鍵。",
+   "t": [
+    [
+     98.5,
+     105.56
+    ],
+    [
+     110.02
+    ]
+   ],
+   "e": [
+    [
+     105.17,
+     109.87
+    ],
+    [
+     114.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "You can eat a hamburger every now and then, but we should try to get some exercise every day."
     ]
    ],
-   "zh": "漢堡可以偶爾吃，但是運動應該要天天做！"
+   "zh": "漢堡可以偶爾吃，但是運動應該要天天做！",
+   "t": [
+    [
+     119.84,
+     124.5
+    ]
+   ],
+   "e": [
+    [
+     124.35,
+     131.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +160,35 @@
      "I don't think your mom and dad would like that."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     137.76,
+     139.28,
+     141.04,
+     141.88,
+     142.54
+    ],
+    [
+     143.41,
+     144.28,
+     147.68
+    ]
+   ],
+   "e": [
+    [
+     138.91,
+     140.59,
+     141.73,
+     142.39,
+     143.41
+    ],
+    [
+     144.28,
+     147.59,
+     150.19
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -102,7 +210,8 @@
       "en": "Like French fries and coke.",
       "zh": "比如說薯條和可樂。"
      }
-    ]
+    ],
+    "t": 157.24
    },
    {
     "word": "Charge",
@@ -120,7 +229,8 @@
       "en": "",
       "zh": "就在這裡，你可以騎車同時給手機充電。"
      }
-    ]
+    ],
+    "t": 175.02
    },
    {
     "word": "Key",
@@ -138,7 +248,8 @@
       "en": "I know. I should eat more fruits and vegetables.",
       "zh": "我知道，我應該多吃水果蔬菜。"
      }
-    ]
+    ],
+    "t": 188.42
    },
    {
     "word": "Exercise",
@@ -176,7 +287,8 @@
       "en": "exercise",
       "zh": "運動"
      }
-    ]
+    ],
+    "t": 207.4
    }
   ]
  },
@@ -184,18 +296,22 @@
   {
    "q": "What did one fast food store in China do? A: They took away all the seats B: They made everyone stand on one leg C: They used exercise bicycles for seats",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.23
   },
   {
    "q": "What can you do at the restaurant while you eat? A: Pedal the bike and charge your phone B: Play video games and see an elephant C: Sing a song and talk to scientists",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.89
   },
   {
    "q": "What's an important thing we can do to stay healthy? A: Do more homework! B: Charge your phone! C: Exercise every day!",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 273.56
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

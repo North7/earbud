@@ -20,7 +20,29 @@
      "Hsinchu City!"
     ]
    ],
-   "zh": "大家每天用 AI 寫文章、做圖片或找資料，很快地，新北跟新竹的老師也會用 AI 幫忙 !"
+   "zh": "大家每天用 AI 寫文章、做圖片或找資料，很快地，新北跟新竹的老師也會用 AI 幫忙 !",
+   "t": [
+    [
+     19.93,
+     23.51,
+     26.75,
+     29.53
+    ],
+    [
+     34.31
+    ]
+   ],
+   "e": [
+    [
+     23.06,
+     26.08,
+     28.96,
+     34.31
+    ],
+    [
+     35.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,23 @@
      "It will also help them teach Indigenous students their languages and cultures."
     ]
    ],
-   "zh": "兩個城市將教老師用 AI，幫學生學習不同文化，還能讓原住民學生學會自己的語言。"
+   "zh": "兩個城市將教老師用 AI，幫學生學習不同文化，還能讓原住民學生學會自己的語言。",
+   "t": [
+    [
+     44.93,
+     48.53,
+     51.99,
+     56.31
+    ]
+   ],
+   "e": [
+    [
+     48.08,
+     51.46,
+     55.86,
+     62.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +83,29 @@
      "But AI can help teachers plan very fast."
     ]
    ],
-   "zh": "老師們非常辛苦，每天花非常多的時間規劃教學內容，現在 AI可以幫忙!"
+   "zh": "老師們非常辛苦，每天花非常多的時間規劃教學內容，現在 AI可以幫忙!",
+   "t": [
+    [
+     71.15,
+     77.39,
+     80.71,
+     84.21,
+     86.71,
+     89.93,
+     94.63
+    ]
+   ],
+   "e": [
+    [
+     76.58,
+     80.71,
+     83.98,
+     86.7,
+     89.9,
+     94.26,
+     98.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +114,19 @@
      "It can find how to teach them."
     ]
    ],
-   "zh": "AI可以很快找到文化資訊，還能計畫怎麼教導學生最有效。"
+   "zh": "AI可以很快找到文化資訊，還能計畫怎麼教導學生最有效。",
+   "t": [
+    [
+     108.13,
+     116.57
+    ]
+   ],
+   "e": [
+    [
+     116.0,
+     119.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +136,21 @@
      "Schools in the two cities will share information."
     ]
    ],
-   "zh": "兩個城市將一起合作，老師學會用 AI之後，就到其他的學校教別的老師。"
+   "zh": "兩個城市將一起合作，老師學會用 AI之後，就到其他的學校教別的老師。",
+   "t": [
+    [
+     127.15,
+     133.13,
+     136.25
+    ]
+   ],
+   "e": [
+    [
+     132.5,
+     135.98,
+     139.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +158,17 @@
      "Soon, AI may change teaching and learning!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.66
+    ]
+   ],
+   "e": [
+    [
+     161.07
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +190,8 @@
       "en": "I agree. It's so useful!",
       "zh": "我同意，它真有用。"
      }
-    ]
+    ],
+    "t": 161.07
    },
    {
     "word": "fast",
@@ -108,7 +205,8 @@
       "en": "And it gives answers very fast!",
       "zh": "它很快就給答案!"
      }
-    ]
+    ],
+    "t": 177.19
    },
    {
     "word": "language",
@@ -126,7 +224,8 @@
       "en": "I wanted to understand Korean TV dramas better.",
       "zh": "我想更懂韓劇。"
      }
-    ]
+    ],
+    "t": 188.93
    },
    {
     "word": "learn",
@@ -148,7 +247,8 @@
       "en": "teacher",
       "zh": "老師 fast快速的 language語言 learn學習"
      }
-    ]
+    ],
+    "t": 211.07
    }
   ]
  },
@@ -160,7 +260,8 @@
     "New Taipei and Taipei",
     "New Taipei and Hsinchu"
    ],
-   "a": 2
+   "a": 2,
+   "t": 241.37
   },
   {
    "q": "What do the cities want teachers to do?",
@@ -169,7 +270,8 @@
     "Use AI",
     "Like culture"
    ],
-   "a": 1
+   "a": 1,
+   "t": 257.55
   },
   {
    "q": "What do the cities want Indigenous students to learn?",
@@ -178,8 +280,10 @@
     "AI",
     "Their languages and cultures"
    ],
-   "a": 2
+   "a": 2,
+   "t": 270.82
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

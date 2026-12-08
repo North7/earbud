@@ -27,7 +27,47 @@
      "Stay tuned and don't go anywhere, these stories are coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     15.49
+    ],
+    [
+     20.41
+    ],
+    [
+     21.41
+    ],
+    [
+     23.47
+    ],
+    [
+     24.95
+    ],
+    [
+     32.77
+    ]
+   ],
+   "e": [
+    [
+     20.41
+    ],
+    [
+     21.41
+    ],
+    [
+     23.16
+    ],
+    [
+     24.82
+    ],
+    [
+     32.38
+    ],
+    [
+     36.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +80,17 @@
     "en": "Amsterdam Rainbow Dress Displayed in Taipei",
     "zh": "阿姆斯特丹彩虹裙亮相台北",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     45.69
+    ]
+   ],
+   "e": [
+    [
+     54.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +104,29 @@
      "LGBT stands for lesbian, gay, bisexual, and transgender."
     ]
    ],
-   "zh": "LGBT是女同性戀者、男同性戀者、雙性戀者與跨性別者的英文首字母縮略字。"
+   "zh": "LGBT是女同性戀者、男同性戀者、雙性戀者與跨性別者的英文首字母縮略字。",
+   "t": [
+    [
+     59.43
+    ],
+    [
+     62.09
+    ],
+    [
+     72.37
+    ]
+   ],
+   "e": [
+    [
+     61.7
+    ],
+    [
+     72.1
+    ],
+    [
+     77.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +140,29 @@
      "It's 16 meters wide, and is made up of flags from 68 countries where homosexuality is illegal."
     ]
    ],
-   "zh": "它 16 米寬，由來自 68 個同性戀非法國家的國旗組成。"
+   "zh": "它 16 米寬，由來自 68 個同性戀非法國家的國旗組成。",
+   "t": [
+    [
+     85.95
+    ],
+    [
+     97.51
+    ],
+    [
+     101.65
+    ]
+   ],
+   "e": [
+    [
+     96.26
+    ],
+    [
+     101.65
+    ],
+    [
+     110.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +176,29 @@
      "That means the dress is a \"living\" work of art, because it changes and evolves over time."
     ]
    ],
-   "zh": "這件彩虹裙是一件\"活\"的藝術品，因為它會隨著時間而變化和演變。"
+   "zh": "這件彩虹裙是一件\"活\"的藝術品，因為它會隨著時間而變化和演變。",
+   "t": [
+    [
+     116.43
+    ],
+    [
+     123.91
+    ],
+    [
+     130.17
+    ]
+   ],
+   "e": [
+    [
+     122.7
+    ],
+    [
+     129.52
+    ],
+    [
+     136.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +209,23 @@
      "The dress has traveled around the world in the last six years."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.87
+    ],
+    [
+     148.01
+    ]
+   ],
+   "e": [
+    [
+     148.01
+    ],
+    [
+     152.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -113,7 +245,31 @@
     "en": "California State Approves Digital License Plates",
     "zh": "美國加州批准電子車牌",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     162.25,
+     163.41
+    ],
+    [
+     169.37
+    ],
+    [
+     174.03
+    ]
+   ],
+   "e": [
+    [
+     163.26,
+     169.3
+    ],
+    [
+     174.03
+    ],
+    [
+     183.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -130,7 +286,35 @@
      "E-ink screens can show images even without electricity!"
     ]
    ],
-   "zh": "即使沒有電，電子墨水屏幕也可以顯示圖像！"
+   "zh": "即使沒有電，電子墨水屏幕也可以顯示圖像！",
+   "t": [
+    [
+     189.35
+    ],
+    [
+     195.91
+    ],
+    [
+     200.29
+    ],
+    [
+     210.03
+    ]
+   ],
+   "e": [
+    [
+     195.86
+    ],
+    [
+     200.29
+    ],
+    [
+     209.82
+    ],
+    [
+     214.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -147,7 +331,35 @@
      "The license plates can also track the cars (追?"
     ]
    ],
-   "zh": "車輛)…"
+   "zh": "車輛)…",
+   "t": [
+    [
+     219.09
+    ],
+    [
+     232.01
+    ],
+    [
+     239.61
+    ],
+    [
+     246.75
+    ]
+   ],
+   "e": [
+    [
+     231.48
+    ],
+    [
+     239.46
+    ],
+    [
+     246.64
+    ],
+    [
+     250.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -161,7 +373,29 @@
      "The technologically-advanced (科技先進的) license plates cost almost 10-thousand NT a year!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     251.31
+    ],
+    [
+     256.55
+    ],
+    [
+     260.09
+    ]
+   ],
+   "e": [
+    [
+     255.88
+    ],
+    [
+     259.72
+    ],
+    [
+     267.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -174,7 +408,17 @@
     "en": "Filipino Athlete Breaks Another Jump Rope Record",
     "zh": "菲律賓運動員打破另一項跳繩記錄",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     278.79
+    ]
+   ],
+   "e": [
+    [
+     286.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -191,7 +435,35 @@
      "Jump rope is a high-intensity activity that uses all the muscles in the body."
     ]
    ],
-   "zh": "跳繩是一項高強度的活動，需要用到全身所有的肌肉。"
+   "zh": "跳繩是一項高強度的活動，需要用到全身所有的肌肉。",
+   "t": [
+    [
+     291.81
+    ],
+    [
+     303.71
+    ],
+    [
+     316.49
+    ],
+    [
+     327.34
+    ]
+   ],
+   "e": [
+    [
+     303.71
+    ],
+    [
+     314.22
+    ],
+    [
+     323.76
+    ],
+    [
+     332.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -199,7 +471,17 @@
      "There are different ways you can jump over a rope, including freestyle, crossover, and double -under skips."
     ]
    ],
-   "zh": "可以用多種方式跳繩，包括自由式、交叉式和雙下跳。"
+   "zh": "可以用多種方式跳繩，包括自由式、交叉式和雙下跳。",
+   "t": [
+    [
+     337.26
+    ]
+   ],
+   "e": [
+    [
+     345.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -213,7 +495,29 @@
      "That means the rope goes around the body twice in a single jump."
     ]
    ],
-   "zh": "繩子在一次跳躍中繞著身體兩次。"
+   "zh": "繩子在一次跳躍中繞著身體兩次。",
+   "t": [
+    [
+     348.14
+    ],
+    [
+     355.44
+    ],
+    [
+     365.16
+    ]
+   ],
+   "e": [
+    [
+     355.44
+    ],
+    [
+     364.93
+    ],
+    [
+     369.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -224,7 +528,23 @@
      "That's done by crossing the arms in and out while skipping over the rope."
     ]
    ],
-   "zh": "在跳繩時將雙臂交叉進出來完成的。"
+   "zh": "在跳繩時將雙臂交叉進出來完成的。",
+   "t": [
+    [
+     373.46
+    ],
+    [
+     382.8
+    ]
+   ],
+   "e": [
+    [
+     381.43
+    ],
+    [
+     388.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -235,7 +555,23 @@
      "It shows that practice and determination (練習和決心) are useful when you want to reach a goal."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     392.22
+    ],
+    [
+     398.18
+    ]
+   ],
+   "e": [
+    [
+     397.81
+    ],
+    [
+     406.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -252,7 +588,35 @@
      "It's a \"living\" work of art made up of flags from 68 countries where homosexuality is illegal."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     410.78
+    ],
+    [
+     414.72
+    ],
+    [
+     419.82
+    ],
+    [
+     424.26
+    ]
+   ],
+   "e": [
+    [
+     414.27
+    ],
+    [
+     419.82
+    ],
+    [
+     424.05
+    ],
+    [
+     430.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -266,7 +630,29 @@
      "People with digital license plates can conveniently handle their paperwork online."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     431.18
+    ],
+    [
+     439.4
+    ],
+    [
+     444.26
+    ]
+   ],
+   "e": [
+    [
+     439.4
+    ],
+    [
+     444.26
+    ],
+    [
+     449.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -280,7 +666,29 @@
      "He has set two Guinness World Records in jump rope."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     449.92
+    ],
+    [
+     450.22
+    ],
+    [
+     453.3
+    ]
+   ],
+   "e": [
+    [
+     450.42
+    ],
+    [
+     453.21
+    ],
+    [
+     456.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -288,7 +696,17 @@
      "And that's all for today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     457.1
+    ]
+   ],
+   "e": [
+    [
+     458.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -311,7 +729,39 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     458.38
+    ],
+    [
+     459.02,
+     459.34,
+     459.5
+    ],
+    [
+     459.66
+    ],
+    [
+     459.66
+    ]
+   ],
+   "e": [
+    [
+     459.02
+    ],
+    [
+     459.52,
+     459.84,
+     460.0
+    ],
+    [
+     460.16
+    ],
+    [
+     463.66
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -323,5 +773,6 @@
  "zhSum": "阿姆斯特丹彩虹裙亮相台北／美國加州批准電子車牌／菲律賓運動員打破另一項跳繩記錄",
  "k": 3,
  "show": "nb",
- "rssTitle": "Rainbow Dress, Digital License Plates, a Filipino's Second World Record"
+ "rssTitle": "Rainbow Dress, Digital License Plates, a Filipino's Second World Record",
+ "aligned": 0.864
 }

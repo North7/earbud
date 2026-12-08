@@ -24,7 +24,39 @@
      "Do you know what the scariest kind of hornet is?"
     ]
    ],
-   "zh": "你知道最可怕的黃蜂是哪一種嗎？ The Asian giant hornet. 那就是大虎頭蜂。"
+   "zh": "你知道最可怕的黃蜂是哪一種嗎？ The Asian giant hornet. 那就是大虎頭蜂。",
+   "t": [
+    [
+     22.44,
+     24.34
+    ],
+    [
+     31.33,
+     38.32,
+     40.32,
+     41.84,
+     49.12
+    ],
+    [
+     53.32
+    ]
+   ],
+   "e": [
+    [
+     23.83,
+     31.33
+    ],
+    [
+     38.32,
+     39.85,
+     41.61,
+     48.25,
+     52.79
+    ],
+    [
+     57.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +64,17 @@
      "The Asian giant hornet is the largest kind of hornet in the entire world."
     ]
    ],
-   "zh": "大虎頭蜂是全世界最大的黃蜂。"
+   "zh": "大虎頭蜂是全世界最大的黃蜂。",
+   "t": [
+    [
+     68.3
+    ]
+   ],
+   "e": [
+    [
+     74.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +100,53 @@
      "What kind of insect are you afraid of?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     79.76,
+     89.66
+    ],
+    [
+     100.28
+    ],
+    [
+     111.72
+    ],
+    [
+     119.64
+    ],
+    [
+     126.68,
+     134.04
+    ],
+    [
+     143.76,
+     148.16
+    ]
+   ],
+   "e": [
+    [
+     89.15,
+     99.51
+    ],
+    [
+     110.89
+    ],
+    [
+     115.11
+    ],
+    [
+     122.87
+    ],
+    [
+     134.04,
+     138.89
+    ],
+    [
+     147.55,
+     151.31
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -76,7 +164,8 @@
       "en": "Of course. But I'm most scared of spiders.",
       "zh": "當然怕，不過我最怕蜘蛛。"
      }
-    ]
+    ],
+    "t": 160.38
    },
    {
     "word": "Scary",
@@ -94,7 +183,8 @@
       "en": "You're wrong. They are very scary.",
       "zh": "你錯了，牠們非常可怕。"
      }
-    ]
+    ],
+    "t": 174.16
    },
    {
     "word": "Attack",
@@ -112,7 +202,8 @@
       "en": "But they're so ugly!",
       "zh": "但是牠們長得好醜！"
      }
-    ]
+    ],
+    "t": 190.72
    },
    {
     "word": "Honey",
@@ -150,7 +241,8 @@
       "en": "attack",
       "zh": "攻擊"
      }
-    ]
+    ],
+    "t": 205.26
    }
   ]
  },
@@ -162,7 +254,8 @@
     "Hornets",
     "Mosquitoes"
    ],
-   "a": 1
+   "a": 1,
+   "t": 238.64
   },
   {
    "q": "What does the Asian giant hornet do?",
@@ -171,7 +264,8 @@
     "Sting",
     "Punch"
    ],
-   "a": 1
+   "a": 1,
+   "t": 252.63
   },
   {
    "q": "What do these hornets do to other insects?",
@@ -180,8 +274,10 @@
     "They kill them",
     "They ignore them"
    ],
-   "a": 1
+   "a": 1,
+   "t": 265.94
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.907
 }

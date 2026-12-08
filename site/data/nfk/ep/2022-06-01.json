@@ -14,7 +14,19 @@
      "We use energy for cars and scooters and for machines."
     ]
    ],
-   "zh": "我們每天都會用到能源。"
+   "zh": "我們每天都會用到能源。",
+   "t": [
+    [
+     18.48,
+     23.44
+    ]
+   ],
+   "e": [
+    [
+     23.17,
+     28.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "Yuck!"
     ]
    ],
-   "zh": "這些能源大多來自煤炭跟石油，造成很多污染。"
+   "zh": "這些能源大多來自煤炭跟石油，造成很多污染。",
+   "t": [
+    [
+     30.96,
+     35.76,
+     42.96
+    ]
+   ],
+   "e": [
+    [
+     35.57,
+     40.19,
+     44.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "But do you know about geothermal energy?"
     ]
    ],
-   "zh": "你聽過太陽能跟風力發電，但你知道地熱嗎？"
+   "zh": "你聽過太陽能跟風力發電，但你知道地熱嗎？",
+   "t": [
+    [
+     51.24,
+     55.62
+    ]
+   ],
+   "e": [
+    [
+     55.62,
+     59.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,21 @@
      "When you go to a hot spring, you feel the earth's heat."
     ]
    ],
-   "zh": "地球內部溫度很高。你去泡溫泉的時候，感受到的就是地熱。"
+   "zh": "地球內部溫度很高。你去泡溫泉的時候，感受到的就是地熱。",
+   "t": [
+    [
+     66.84,
+     70.46,
+     73.6
+    ]
+   ],
+   "e": [
+    [
+     70.17,
+     72.45,
+     77.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "People have to drill deep into the earth to get geothermal energy, which is expensive!"
     ]
    ],
-   "zh": "要使用地熱，就必須挖到地球深處，這樣很貴！"
+   "zh": "要使用地熱，就必須挖到地球深處，這樣很貴！",
+   "t": [
+    [
+     86.78
+    ]
+   ],
+   "e": [
+    [
+     93.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +122,19 @@
      "There is no more oil in them, so Scientists can use them to bring up the heat from the earth."
     ]
    ],
-   "zh": "美國一所大學找到便宜的方法，他們要用乾掉的油井取得地熱。"
+   "zh": "美國一所大學找到便宜的方法，他們要用乾掉的油井取得地熱。",
+   "t": [
+    [
+     101.96,
+     110.74
+    ]
+   ],
+   "e": [
+    [
+     110.15,
+     117.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +154,41 @@
      "That's because the earth is always hot inside!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     119.38,
+     128.0,
+     130.18
+    ],
+    [
+     134.66,
+     136.66,
+     137.42,
+     143.34,
+     145.04
+    ],
+    [
+     153.86
+    ]
+   ],
+   "e": [
+    [
+     120.43,
+     129.69,
+     133.99
+    ],
+    [
+     136.03,
+     137.19,
+     143.01,
+     144.21,
+     153.23
+    ],
+    [
+     157.53
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -102,7 +210,8 @@
       "en": "Coal brings pollution.",
       "zh": "煤會帶來汙染。"
      }
-    ]
+    ],
+    "t": 166.0
    },
    {
     "word": "hot spring",
@@ -120,7 +229,8 @@
       "en": "Yeah, how can they live in a hot spring?",
       "zh": "對啊，牠們怎麼有辦法住在溫泉裡？"
      }
-    ]
+    ],
+    "t": 178.0
    },
    {
     "word": "inside",
@@ -138,7 +248,8 @@
       "en": "Maybe.",
       "zh": "也許吧。"
      }
-    ]
+    ],
+    "t": 193.62
    },
    {
     "word": "oil well",
@@ -176,7 +287,8 @@
       "en": "oil well",
       "zh": "油井"
      }
-    ]
+    ],
+    "t": 207.58
    }
   ]
  },
@@ -184,18 +296,22 @@
   {
    "q": "Where does most of our energy come from? A: Sun and wind energy B: Geothermal energy C: Coal and oil",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.84
   },
   {
    "q": "Which is an example of geothermal energy? A: Heat from the earth B: Heat from the sun C: Energy from the wind",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 257.16
   },
   {
    "q": "What is true about the dry oil wells? A: They are not deep in the earth B: They don't have oil in them C: They are still making oil",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.84
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

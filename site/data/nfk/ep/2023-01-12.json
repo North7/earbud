@@ -14,7 +14,19 @@
      "The problem is, electricity can be expensive!"
     ]
    ],
-   "zh": "我們的熱能以及光都是靠電力。但是電費很貴喔！"
+   "zh": "我們的熱能以及光都是靠電力。但是電費很貴喔！",
+   "t": [
+    [
+     16.0,
+     23.84
+    ]
+   ],
+   "e": [
+    [
+     23.57,
+     27.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "Most people didn't have one in their home."
     ]
    ],
-   "zh": "好幾千年以前，大多數的英國人家裡沒有窯，因為窯太貴了。"
+   "zh": "好幾千年以前，大多數的英國人家裡沒有窯，因為窯太貴了。",
+   "t": [
+    [
+     33.42,
+     40.0
+    ]
+   ],
+   "e": [
+    [
+     39.75,
+     42.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +58,23 @@
      "Then, while the oven was still warm, everyone else could use it too!"
     ]
    ],
-   "zh": "當時村莊裡面會有一座共用的窯。烘焙師傅先用，他烤完之後，其他的村民也趁熱去使用。"
+   "zh": "當時村莊裡面會有一座共用的窯。烘焙師傅先用，他烤完之後，其他的村民也趁熱去使用。",
+   "t": [
+    [
+     49.48,
+     56.86,
+     60.84,
+     63.34
+    ]
+   ],
+   "e": [
+    [
+     56.86,
+     60.57,
+     62.95,
+     68.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "He wanted to help people pay their electric bills, so he opened up his huge kitchen for everyone to use, and even offered to cook some things for free!"
     ]
    ],
-   "zh": "去年有一個英國的烘焙師傅，他想幫大家省電費，所以恢復了這個傳統。他讓大家用他的廚房，還免費烤東西給大家吃！"
+   "zh": "去年有一個英國的烘焙師傅，他想幫大家省電費，所以恢復了這個傳統。他讓大家用他的廚房，還免費烤東西給大家吃！",
+   "t": [
+    [
+     80.4,
+     86.3
+    ]
+   ],
+   "e": [
+    [
+     86.3,
+     98.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +108,27 @@
      "And when it's cold he lets people use the heat of his oven to keep warm!"
     ]
    ],
-   "zh": "大家叫他 Ed師傅。他以前也常常幫助他的村莊。他會開免費的烘焙課，還有小孩的社團！很冷的時候，他也會讓大家在他的烤箱旁邊取暖！"
+   "zh": "大家叫他 Ed師傅。他以前也常常幫助他的村莊。他會開免費的烘焙課，還有小孩的社團！很冷的時候，他也會讓大家在他的烤箱旁邊取暖！",
+   "t": [
+    [
+     112.56,
+     114.58
+    ],
+    [
+     119.3,
+     124.48
+    ]
+   ],
+   "e": [
+    [
+     114.58,
+     118.95
+    ],
+    [
+     124.11,
+     130.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "Bravo Baker Ed!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.34,
+     157.52
+    ]
+   ],
+   "e": [
+    [
+     157.52,
+     159.75
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +171,8 @@
       "en": "",
       "zh": "你一定得煮一點兒東西，派絲，什麼都好。"
      }
-    ]
+    ],
+    "t": 169.98
    },
    {
     "word": "oven",
@@ -109,7 +194,8 @@
       "en": "Let's fire up the oven now.",
       "zh": "我們現在就把烤箱熱起來。"
      }
-    ]
+    ],
+    "t": 180.2
    },
    {
     "word": "kitchen",
@@ -131,7 +217,8 @@
       "en": "I'd be happy to.",
       "zh": "我很樂意。"
      }
-    ]
+    ],
+    "t": 199.06
    },
    {
     "word": "warm",
@@ -169,7 +256,8 @@
       "en": "warm",
       "zh": "溫暖的"
      }
-    ]
+    ],
+    "t": 214.54
    }
   ]
  },
@@ -177,18 +265,22 @@
   {
    "q": "What can fire not do? A: Light our homes B: Keep us tall C: Cook our food",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.34
   },
   {
    "q": "Where did they use village ovens thousands of years ago? A: England B: Finland C: Legoland",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.31
   },
   {
    "q": "What do they call the kind baker in this story? A: Baker Jed B: Baker Ed C: Baker Ted",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 275.48
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.968
 }

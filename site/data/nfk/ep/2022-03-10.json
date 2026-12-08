@@ -19,7 +19,29 @@
      "I drink soy milk almost every morning!"
     ]
    ],
-   "zh": "我喜歡豆漿，幾乎每天早上都會喝。"
+   "zh": "我喜歡豆漿，幾乎每天早上都會喝。",
+   "t": [
+    [
+     19.5
+    ],
+    [
+     22.16
+    ],
+    [
+     23.24
+    ]
+   ],
+   "e": [
+    [
+     21.75
+    ],
+    [
+     22.95
+    ],
+    [
+     26.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +52,23 @@
      "There is oat milk … and almond milk … but here's a new one: potato milk!"
     ]
    ],
-   "zh": "現在有燕麥奶、杏仁奶，甚至還有馬鈴薯奶！"
+   "zh": "現在有燕麥奶、杏仁奶，甚至還有馬鈴薯奶！",
+   "t": [
+    [
+     30.48
+    ],
+    [
+     35.8
+    ]
+   ],
+   "e": [
+    [
+     35.63
+    ],
+    [
+     43.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +86,37 @@
      "Potato milk doesn't have as much protein as soy milk or almond milk … but potatoes are very easy to grow and don't need much water or land."
     ]
    ],
-   "zh": "雖然馬鈴薯奶沒有很多蛋白質，但是種馬鈴薯很容易，不需要太多水和農地。"
+   "zh": "雖然馬鈴薯奶沒有很多蛋白質，但是種馬鈴薯很容易，不需要太多水和農地。",
+   "t": [
+    [
+     43.4,
+     51.0
+    ],
+    [
+     53.1
+    ],
+    [
+     54.84
+    ],
+    [
+     58.88
+    ]
+   ],
+   "e": [
+    [
+     51.0,
+     52.21
+    ],
+    [
+     54.67
+    ],
+    [
+     58.33
+    ],
+    [
+     70.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +124,17 @@
      "It's what we call a \"sustainable\" product … it means you don't need to use so much energy or water or land to get it."
     ]
    ],
-   "zh": "這種農產品叫做「永續產品」，表示它消耗的能源、水跟土地都比較少。"
+   "zh": "這種農產品叫做「永續產品」，表示它消耗的能源、水跟土地都比較少。",
+   "t": [
+    [
+     80.2
+    ]
+   ],
+   "e": [
+    [
+     90.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +154,41 @@
      "It's already hard to grow enough food to feed all the world's people … so sustainable ideas for growing food are becoming very important."
     ]
    ],
-   "zh": "地球現在有八十億人，要種這麼多食物給全世界的人吃很困難，所以糧食永續的概念越來越重要。"
+   "zh": "地球現在有八十億人，要種這麼多食物給全世界的人吃很困難，所以糧食永續的概念越來越重要。",
+   "t": [
+    [
+     100.9
+    ],
+    [
+     110.9
+    ],
+    [
+     116.02
+    ],
+    [
+     118.04
+    ],
+    [
+     119.12
+    ]
+   ],
+   "e": [
+    [
+     110.39
+    ],
+    [
+     115.71
+    ],
+    [
+     117.53
+    ],
+    [
+     119.12
+    ],
+    [
+     130.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +203,31 @@
      "I think I'd like to try some!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.78
+    ],
+    [
+     149.64
+    ],
+    [
+     150.45,
+     151.26
+    ]
+   ],
+   "e": [
+    [
+     149.17
+    ],
+    [
+     150.45
+    ],
+    [
+     151.26,
+     201.95
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -102,18 +238,22 @@
   {
    "q": "What is this story about? A: Things cows like to eat B: A new kind of milk C: Ice cream made from flowers",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 238.8
   },
   {
    "q": "What does 'sustainable' food mean? A: It doesn't need too much water or land to grow B: It comes from a cow or a horse C: It's a kind of food for tigers",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 252.39
   },
   {
    "q": "How many people are there on earth today? A: Almost 8 billion! B: Almost 80 million! C: 5",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.42
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

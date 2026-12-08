@@ -24,7 +24,39 @@
      "She waits by the door and then starts barking happily when she hears me coming back home!"
     ]
    ],
-   "zh": "我很喜歡我的狗狗！她每天都會等我回家。"
+   "zh": "我很喜歡我的狗狗！她每天都會等我回家。",
+   "t": [
+    [
+     20.18,
+     22.52,
+     23.86,
+     25.62,
+     26.9
+    ],
+    [
+     33.58,
+     36.06
+    ],
+    [
+     38.0
+    ]
+   ],
+   "e": [
+    [
+     21.89,
+     23.45,
+     25.35,
+     26.9,
+     32.49
+    ],
+    [
+     35.63,
+     37.77
+    ],
+    [
+     44.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,25 @@
      "Scientists say some dogs cry when their human comes home!"
     ]
    ],
-   "zh": "科學家說，主人回家的時候，有一些狗狗會喜極而泣！"
+   "zh": "科學家說，主人回家的時候，有一些狗狗會喜極而泣！",
+   "t": [
+    [
+     49.14
+    ],
+    [
+     54.2,
+     55.62
+    ]
+   ],
+   "e": [
+    [
+     53.65
+    ],
+    [
+     55.62,
+     61.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +102,33 @@
      "Scientists say, so far, dogs are the only animal they found that can cry \"happy tears\"... like humans!"
     ]
    ],
-   "zh": "科學家說，狗狗是目前發現，唯一會開心到哭的動物。"
+   "zh": "科學家說，狗狗是目前發現，唯一會開心到哭的動物。",
+   "t": [
+    [
+     68.34,
+     69.3
+    ],
+    [
+     75.72,
+     84.0
+    ],
+    [
+     88.86
+    ]
+   ],
+   "e": [
+    [
+     69.09,
+     75.43
+    ],
+    [
+     84.0,
+     87.67
+    ],
+    [
+     98.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +139,23 @@
      "Dogs have lived with people for more than 10,000 years."
     ]
    ],
-   "zh": "狗狗已經跟人類相處超過一萬年了！"
+   "zh": "狗狗已經跟人類相處超過一萬年了！",
+   "t": [
+    [
+     107.54
+    ],
+    [
+     114.0
+    ]
+   ],
+   "e": [
+    [
+     113.53
+    ],
+    [
+     119.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +171,33 @@
      "Dogs are like little furry children!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     124.66
+    ],
+    [
+     130.32,
+     134.66,
+     141.4
+    ],
+    [
+     150.02
+    ]
+   ],
+   "e": [
+    [
+     128.81
+    ],
+    [
+     134.23,
+     140.87,
+     149.77
+    ],
+    [
+     152.87
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -109,7 +227,8 @@
       "en": "But they do make sad sounds.",
       "zh": "不過牠們確實會發出悲傷的聲音。"
      }
-    ]
+    ],
+    "t": 164.36
    },
    {
     "word": "tear",
@@ -123,7 +242,8 @@
       "en": "My dogs run around when they're happy.",
       "zh": "我的狗高興時會跑來跑去。"
      }
-    ]
+    ],
+    "t": 189.42
    },
    {
     "word": "talk",
@@ -141,7 +261,8 @@
       "en": "And they don't talk back.",
       "zh": "而且牠們不會頂嘴。"
      }
-    ]
+    ],
+    "t": 198.26
    },
    {
     "word": "love",
@@ -179,7 +300,8 @@
       "en": "love",
       "zh": "喜愛"
      }
-    ]
+    ],
+    "t": 213.26
    }
   ]
  },
@@ -187,18 +309,22 @@
   {
    "q": "What can dogs do? A: Cry \"happy tears,\" like people B: Sing sad songs C: Play the piano",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 241.48
   },
   {
    "q": "What do dogs need? A: Food, water, exercise and love! B: A new iPhone C: Shoes and socks",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.96
   },
   {
    "q": "How long have dogs lived with people? A: About 10 years B: About 10,000 years C: About 3 million years",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.72
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.94
 }

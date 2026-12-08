@@ -15,7 +15,21 @@
      "It's Double 10 Day, also called Taiwan's National Day."
     ]
    ],
-   "zh": "今天是雙十國慶！"
+   "zh": "今天是雙十國慶！",
+   "t": [
+    [
+     18.21,
+     20.11,
+     24.75
+    ]
+   ],
+   "e": [
+    [
+     20.11,
+     24.24,
+     29.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "And at night, people get to see great fireworks."
     ]
    ],
-   "zh": "今天會有遊行、戰鬥機表演，還有煙火秀！"
+   "zh": "今天會有遊行、戰鬥機表演，還有煙火秀！",
+   "t": [
+    [
+     32.17,
+     38.13,
+     42.47
+    ]
+   ],
+   "e": [
+    [
+     36.5,
+     41.74,
+     46.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +66,27 @@
      "The other is Great Britain."
     ]
    ],
-   "zh": "全世界只有丹麥跟英國沒有國慶日。"
+   "zh": "全世界只有丹麥跟英國沒有國慶日。",
+   "t": [
+    [
+     53.91,
+     57.73,
+     62.71
+    ],
+    [
+     65.81
+    ]
+   ],
+   "e": [
+    [
+     57.73,
+     62.46,
+     65.26
+    ],
+    [
+     68.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +94,17 @@
      "Some countries even have more than one national day each year."
     ]
    ],
-   "zh": "有些國家還不只有一個國慶日！"
+   "zh": "有些國家還不只有一個國慶日！",
+   "t": [
+    [
+     73.19
+    ]
+   ],
+   "e": [
+    [
+     78.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +112,17 @@
      "Ukraine has 3 national days: in January, July, and August!"
     ]
    ],
-   "zh": "烏克蘭有三個國慶日，一月、七月，跟八月都有！"
+   "zh": "烏克蘭有三個國慶日，一月、七月，跟八月都有！",
+   "t": [
+    [
+     82.75
+    ]
+   ],
+   "e": [
+    [
+     89.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +137,31 @@
      "July 4th is also called Independence Day."
     ]
    ],
-   "zh": "美國的國慶日是七月四號，又叫做獨立紀念日。這一天是美國從英國獨立出來的日子。"
+   "zh": "美國的國慶日是七月四號，又叫做獨立紀念日。這一天是美國從英國獨立出來的日子。",
+   "t": [
+    [
+     96.17,
+     99.21,
+     102.93,
+     108.13
+    ],
+    [
+     110.57,
+     111.81
+    ]
+   ],
+   "e": [
+    [
+     98.7,
+     102.6,
+     107.08,
+     110.57
+    ],
+    [
+     111.22,
+     115.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +171,21 @@
      "It celebrates the date that Canada became a country, on July 1, 1867."
     ]
    ],
-   "zh": "加拿大的國慶日在七月一號，也是國家成立的日子。"
+   "zh": "加拿大的國慶日在七月一號，也是國家成立的日子。",
+   "t": [
+    [
+     127.73,
+     131.35,
+     134.99
+    ]
+   ],
+   "e": [
+    [
+     131.1,
+     134.72,
+     142.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +194,19 @@
      "But they all have fireworks!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.71,
+     154.13
+    ]
+   ],
+   "e": [
+    [
+     154.13,
+     157.28
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +224,8 @@
       "en": "They usually get together and barbecue.",
       "zh": "他們通常會聚會烤肉。"
      }
-    ]
+    ],
+    "t": 165.07
    },
    {
     "word": "country",
@@ -120,7 +239,8 @@
       "en": "I think most countries do.",
       "zh": "我想大部分國家都會的。"
      }
-    ]
+    ],
+    "t": 178.37
    },
    {
     "word": "fireworks show",
@@ -138,7 +258,8 @@
       "en": "Me too! The show is magical.",
       "zh": "我也是。煙火秀很神奇的。"
      }
-    ]
+    ],
+    "t": 190.81
    },
    {
     "word": "October",
@@ -176,7 +297,8 @@
       "en": "October",
       "zh": "十月"
      }
-    ]
+    ],
+    "t": 207.99
    }
   ]
  },
@@ -184,18 +306,22 @@
   {
    "q": "Which is true? A: All countries have national days B: Some countries have more than one national day C: No countries have national days",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 243.27
   },
   {
    "q": "Why is Denmark mentioned? A: It has two national days B: It does not have a national day C: It has the same national day as America",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 259.19
   },
   {
    "q": "Which country's national day is July 1st? A: Canada B: The United States C: Denmark",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.95
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.934
 }

@@ -23,7 +23,37 @@
      "She fell about 20 meters down the steep ravine!"
     ]
    ],
-   "zh": "有一位83歲的英國老太太掉下20公尺深的陡峭山谷。"
+   "zh": "有一位83歲的英國老太太掉下20公尺深的陡峭山谷。",
+   "t": [
+    [
+     20.01,
+     21.75,
+     27.57,
+     30.01,
+     33.79
+    ],
+    [
+     38.97,
+     43.19,
+     46.91,
+     49.85
+    ]
+   ],
+   "e": [
+    [
+     21.04,
+     26.62,
+     30.01,
+     33.6,
+     38.7
+    ],
+    [
+     42.68,
+     46.6,
+     49.64,
+     53.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +62,19 @@
      "But they didn't know where she was because they couldn't see her."
     ]
    ],
-   "zh": "人們知道老太太失蹤了，但是不知道她在哪裡。"
+   "zh": "人們知道老太太失蹤了，但是不知道她在哪裡。",
+   "t": [
+    [
+     61.55,
+     65.57
+    ]
+   ],
+   "e": [
+    [
+     65.16,
+     70.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,25 @@
      "So, she called for help."
     ]
    ],
-   "zh": "後來有人看到她的黑貓坐在山谷附近，不停的喵喵叫，於是打電話給救難人員求救。"
+   "zh": "後來有人看到她的黑貓坐在山谷附近，不停的喵喵叫，於是打電話給救難人員求救。",
+   "t": [
+    [
+     76.25,
+     81.17,
+     83.25,
+     88.11,
+     92.41
+    ]
+   ],
+   "e": [
+    [
+     80.78,
+     82.88,
+     87.72,
+     92.36,
+     95.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +113,19 @@
      "They put her in a helicopter and took her to a hospital."
     ]
    ],
-   "zh": "救難人員發現了老太太，把她送上直升機去醫院，救了她一命。"
+   "zh": "救難人員發現了老太太，把她送上直升機去醫院，救了她一命。",
+   "t": [
+    [
+     106.65,
+     112.79
+    ]
+   ],
+   "e": [
+    [
+     111.68,
+     117.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +136,23 @@
      "He saved his owner's life!"
     ]
    ],
-   "zh": "有人認為黑貓不吉利，但是黑貓Piran對老太太來說，是個吉祥物！"
+   "zh": "有人認為黑貓不吉利，但是黑貓Piran對老太太來說，是個吉祥物！",
+   "t": [
+    [
+     124.63,
+     129.35,
+     135.55,
+     139.07
+    ]
+   ],
+   "e": [
+    [
+     128.94,
+     135.16,
+     138.62,
+     141.36
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +174,8 @@
       "en": "It might save me someday.",
       "zh": "也許有一天牠會救我。"
      }
-    ]
+    ],
+    "t": 157.79
    },
    {
     "word": "Bad luck",
@@ -108,7 +197,8 @@
       "en": "That's bad habits.",
       "zh": "而是壞習慣。"
      }
-    ]
+    ],
+    "t": 173.27
    },
    {
     "word": "Unlucky",
@@ -126,7 +216,8 @@
       "en": "No, it's just another day on the calendar.",
       "zh": "不相信，那只是日曆上的一天。"
      }
-    ]
+    ],
+    "t": 194.19
    },
    {
     "word": "Neighbor",
@@ -160,7 +251,8 @@
       "en": "neighbor",
       "zh": "鄰居"
      }
-    ]
+    ],
+    "t": 212.29
    }
   ]
  },
@@ -168,18 +260,22 @@
   {
    "q": "What happened to the old woman? A: She fell down outside. B: She lost her cat. C: She got sick in her home.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 241.81
   },
   {
    "q": "Who found the old woman? A: The cat's owner B: A policeman C: Her neighbor",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 257.57
   },
   {
    "q": "What do some people think about black cats? A: They make people fall. B: They are not lucky. C: They make good pets.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.89
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.939
 }

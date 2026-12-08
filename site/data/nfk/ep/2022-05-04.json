@@ -14,7 +14,19 @@
      "When you look at the sky, what can you see?"
     ]
    ],
-   "zh": "看天空的時候，你們會看到什麼呢？"
+   "zh": "看天空的時候，你們會看到什麼呢？",
+   "t": [
+    [
+     18.44,
+     22.88
+    ]
+   ],
+   "e": [
+    [
+     22.88,
+     26.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +42,33 @@
      "Well, scientists can see a lot more than you and me!"
     ]
    ],
-   "zh": "科學家比我們可以看到更多東西！"
+   "zh": "科學家比我們可以看到更多東西！",
+   "t": [
+    [
+     30.7,
+     34.58,
+     36.24
+    ],
+    [
+     37.16,
+     37.48,
+     38.64,
+     41.1
+    ]
+   ],
+   "e": [
+    [
+     33.93,
+     36.13,
+     37.16
+    ],
+    [
+     37.66,
+     38.64,
+     40.55,
+     45.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,27 @@
      "The bigger the telescope, the more they can see!"
     ]
    ],
-   "zh": "科學家會用天文望遠鏡觀察外太空，望遠鏡越大就可以看得越遠。"
+   "zh": "科學家會用天文望遠鏡觀察外太空，望遠鏡越大就可以看得越遠。",
+   "t": [
+    [
+     45.88
+    ],
+    [
+     56.4,
+     57.46,
+     62.16
+    ]
+   ],
+   "e": [
+    [
+     56.4
+    ],
+    [
+     57.15,
+     61.73,
+     65.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +112,23 @@
      "We share our galaxy with the Sun, and the Moon."
     ]
    ],
-   "zh": "太陽、月亮跟我們都在銀河系裡。"
+   "zh": "太陽、月亮跟我們都在銀河系裡。",
+   "t": [
+    [
+     75.76,
+     85.68,
+     85.78,
+     89.82
+    ]
+   ],
+   "e": [
+    [
+     81.11,
+     86.18,
+     89.57,
+     93.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +140,25 @@
      "They think it is the oldest and biggest galaxy they have ever seen!"
     ]
    ],
-   "zh": "科學家相信他們的新發現，是目前已知的最大、最古老的星系。"
+   "zh": "科學家相信他們的新發現，是目前已知的最大、最古老的星系。",
+   "t": [
+    [
+     97.68
+    ],
+    [
+     105.26,
+     108.92
+    ]
+   ],
+   "e": [
+    [
+     104.91
+    ],
+    [
+     108.49,
+     114.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +167,19 @@
      "But wait… if this galaxy is so big, how come no-one has ever seen it before?"
     ]
    ],
-   "zh": "為什麼以前沒有人看過這個大星系呢？"
+   "zh": "為什麼以前沒有人看過這個大星系呢？",
+   "t": [
+    [
+     122.98,
+     125.14
+    ]
+   ],
+   "e": [
+    [
+     124.69,
+     133.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +188,19 @@
      "We can only see it with a very big telescope."
     ]
    ],
-   "zh": "因為這個星系太遠了，之前的望遠鏡根本看不到。"
+   "zh": "因為這個星系太遠了，之前的望遠鏡根本看不到。",
+   "t": [
+    [
+     137.92,
+     144.2
+    ]
+   ],
+   "e": [
+    [
+     143.91,
+     155.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +208,17 @@
      "If the universe is that big, what else do you think they might find…?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.62
+    ]
+   ],
+   "e": [
+    [
+     160.29
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +236,8 @@
       "en": "That's what scientists want to know.",
       "zh": "這是科學家想知道的。"
      }
-    ]
+    ],
+    "t": 169.74
    },
    {
     "word": "oldest",
@@ -124,7 +251,8 @@
       "en": "No, I think Earth is still young.",
       "zh": "不是，地球還很年輕呢。"
      }
-    ]
+    ],
+    "t": 184.4
    },
    {
     "word": "biggest",
@@ -138,7 +266,8 @@
       "en": "No! There are many big stars in the universe.",
       "zh": "不是，宇宙有好多很大的恆星。"
      }
-    ]
+    ],
+    "t": 197.36
    },
    {
     "word": "find",
@@ -176,7 +305,8 @@
       "en": "find",
       "zh": "找到"
      }
-    ]
+    ],
+    "t": 211.38
    }
   ]
  },
@@ -184,18 +314,22 @@
   {
    "q": "How did scientists find a new galaxy in the universe? A: With a new pair of sunglasses B: With a very big telescope C: With a very small video camera",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 240.96
   },
   {
    "q": "What is the name of our own galaxy? A: The Milky Way B: The Buttery Path C: The Creamy Road",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 257.42
   },
   {
    "q": "What is exciting about this new galaxy? A: It is full of cake and ice-cream B: It is bigger and older than any other galaxy C: It is made of cheese and dreams",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.36
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.937
 }

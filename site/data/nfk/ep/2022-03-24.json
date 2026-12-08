@@ -19,7 +19,29 @@
      "It's called the Japanese Bobtail cat."
     ]
    ],
-   "zh": "日本有一種貓咪，牠們的尾巴跟兔子一樣短，牠們叫做日本短尾貓。"
+   "zh": "日本有一種貓咪，牠們的尾巴跟兔子一樣短，牠們叫做日本短尾貓。",
+   "t": [
+    [
+     20.83,
+     24.51
+    ],
+    [
+     32.05,
+     40.51,
+     47.31
+    ]
+   ],
+   "e": [
+    [
+     24.06,
+     32.05
+    ],
+    [
+     40.04,
+     46.66,
+     50.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +49,17 @@
      "Scientists say there have been Japanese Bobtail cats in Japan for maybe 300 or 400 years."
     ]
    ],
-   "zh": "科學家說日本短尾貓已經在日本生活三、四百年了。"
+   "zh": "科學家說日本短尾貓已經在日本生活三、四百年了。",
+   "t": [
+    [
+     60.29
+    ]
+   ],
+   "e": [
+    [
+     69.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "They helped protect Japan's silkworms from mice and rats."
     ]
    ],
-   "zh": "很久以前，牠們的工作是保護蠶寶寶不被老鼠吃掉。"
+   "zh": "很久以前，牠們的工作是保護蠶寶寶不被老鼠吃掉。",
+   "t": [
+    [
+     76.19,
+     83.57
+    ]
+   ],
+   "e": [
+    [
+     83.06,
+     88.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "Awww!"
     ]
    ],
-   "zh": "古老的日本畫作裡就可以看見日本短尾貓。"
+   "zh": "古老的日本畫作裡就可以看見日本短尾貓。",
+   "t": [
+    [
+     95.65,
+     105.12
+    ]
+   ],
+   "e": [
+    [
+     105.12,
+     114.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,19 @@
      "The answer is DNA."
     ]
    ],
-   "zh": "為什麼這種貓的尾巴這麼短？因為基因。"
+   "zh": "為什麼這種貓的尾巴這麼短？因為基因。",
+   "t": [
+    [
+     114.59,
+     118.41
+    ]
+   ],
+   "e": [
+    [
+     118.2,
+     120.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +133,23 @@
      "Today, you can find lots and lots of Japanese Bobtail cats... but mostly only in Japan!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     126.19
+    ],
+    [
+     138.27
+    ]
+   ],
+   "e": [
+    [
+     137.48
+    ],
+    [
+     146.72
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +171,8 @@
       "en": "I think it can jump with a short tail.",
       "zh": "我想有短尾巴也可以跳。"
      }
-    ]
+    ],
+    "t": 156.67
    },
    {
     "word": "Special",
@@ -105,7 +190,8 @@
       "en": "It's so cute!",
       "zh": "牠好可愛！"
      }
-    ]
+    ],
+    "t": 173.33
    },
    {
     "word": "Protect",
@@ -119,7 +205,8 @@
       "en": "But there are no mice in my house!",
       "zh": "可是我家裡沒有老鼠！"
      }
-    ]
+    ],
+    "t": 187.51
    },
    {
     "word": "Answer",
@@ -165,7 +252,8 @@
       "en": "answer",
       "zh": "答案"
      }
-    ]
+    ],
+    "t": 198.99
    }
   ]
  },
@@ -173,18 +261,22 @@
   {
    "q": "What was the name of the cat in the story? A: The Japanese Longtail Cat B: The Japanese Bobtail Cat C: Hello Kitty",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 232.35
   },
   {
    "q": "How did these cats help people before? A: They helped protect silkworms B: They chased away dogs C: They made super cute paintings",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 247.58
   },
   {
    "q": "Why does this Japanese cat have a short tail? A: The cats' DNA changed B: These cats are half rabbit C: The cats think short tails are 'kawaii'!",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.92
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.96
 }

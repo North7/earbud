@@ -13,7 +13,17 @@
      "Ohhh, do you ever feel hungry, but also too lazy to actually cook anything?"
     ]
    ],
-   "zh": "你會不會有時候肚子很餓，但是懶得做一些東西來吃？"
+   "zh": "你會不會有時候肚子很餓，但是懶得做一些東西來吃？",
+   "t": [
+    [
+     23.0
+    ]
+   ],
+   "e": [
+    [
+     30.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "Wouldn't it be nice if you could push a button and your kitchen just made you something to eat?"
     ]
    ],
-   "zh": "只要按個鈕，廚房就幫你做飯，那該有多好？"
+   "zh": "只要按個鈕，廚房就幫你做飯，那該有多好？",
+   "t": [
+    [
+     37.56
+    ]
+   ],
+   "e": [
+    [
+     44.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +51,21 @@
      "They'll make your food, and even wash the dishes too!"
     ]
    ],
-   "zh": "現在有機器廚師, 不但做飯後還會洗碗！"
+   "zh": "現在有機器廚師, 不但做飯後還會洗碗！",
+   "t": [
+    [
+     52.3,
+     55.08,
+     56.54
+    ]
+   ],
+   "e": [
+    [
+     54.81,
+     56.54,
+     62.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +77,25 @@
      "They hired a pizza making world-champion to help make sure the robots made perfect pizzas."
     ]
    ],
-   "zh": "巴黎的一家披薩店，請了一位世界冠軍來教機器手臂做披薩。"
+   "zh": "巴黎的一家披薩店，請了一位世界冠軍來教機器手臂做披薩。",
+   "t": [
+    [
+     68.36
+    ],
+    [
+     78.38,
+     80.92
+    ]
+   ],
+   "e": [
+    [
+     78.37
+    ],
+    [
+     80.92,
+     91.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +107,25 @@
      "Then after a few minutes in the oven, your pizza is served!"
     ]
    ],
-   "zh": "機器手臂只需要45秒就可以準備好披薩，放進烤箱裡，幾分鐘之後就可以上桌了。"
+   "zh": "機器手臂只需要45秒就可以準備好披薩，放進烤箱裡，幾分鐘之後就可以上桌了。",
+   "t": [
+    [
+     100.32
+    ],
+    [
+     105.3,
+     116.4
+    ]
+   ],
+   "e": [
+    [
+     105.3
+    ],
+    [
+     115.67,
+     122.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +139,29 @@
      "Ohhhh, and right now pizza does sound pretty good."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     133.56
+    ],
+    [
+     140.8
+    ],
+    [
+     147.3
+    ]
+   ],
+   "e": [
+    [
+     140.21
+    ],
+    [
+     145.61
+    ],
+    [
+     151.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +179,8 @@
       "en": "I make my own pizza. I don't need a robot.",
       "zh": "我自己做披薩，我不需要機器人。"
      }
-    ]
+    ],
+    "t": 159.53
    },
    {
     "word": "Button",
@@ -105,7 +198,8 @@
       "en": "",
       "zh": "只需要按一個按鈕，熱騰騰的披薩就做好了。"
      }
-    ]
+    ],
+    "t": 174.31
    },
    {
     "word": "Kitchen",
@@ -127,7 +221,8 @@
       "en": "No, it's not.",
       "zh": "不是。"
      }
-    ]
+    ],
+    "t": 181.87
    },
    {
     "word": "Prepare",
@@ -165,7 +260,8 @@
       "en": "prepare",
       "zh": "準備"
      }
-    ]
+    ],
+    "t": 206.41
    }
   ]
  },
@@ -173,18 +269,22 @@
   {
    "q": "What kind of robots are talked about in the story? A: Robot drivers B: Robot chefs C: Robot dancers",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 240.91
   },
   {
    "q": "What are the robots making? A: Pizza B: Ice cream C: Snowmen",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 256.3
   },
   {
    "q": "Where is this happening? A: Paris B: Taipei C: Kaohisung",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.45
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

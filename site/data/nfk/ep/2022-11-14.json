@@ -22,7 +22,35 @@
      "It's important to be kind to others."
     ]
    ],
-   "zh": "今天是世界慈善日！對別人友善很重要。"
+   "zh": "今天是世界慈善日！對別人友善很重要。",
+   "t": [
+    [
+     20.22
+    ],
+    [
+     22.42
+    ],
+    [
+     25.08
+    ],
+    [
+     28.96
+    ]
+   ],
+   "e": [
+    [
+     22.42
+    ],
+    [
+     24.61
+    ],
+    [
+     28.96
+    ],
+    [
+     32.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +68,37 @@
      "Some families don't have enough money to buy food."
     ]
    ],
-   "zh": "英國有一個小男孩叫做 Isaac Winfield，他擔心沒有足夠的錢可以買食物的家庭。"
+   "zh": "英國有一個小男孩叫做 Isaac Winfield，他擔心沒有足夠的錢可以買食物的家庭。",
+   "t": [
+    [
+     32.68,
+     42.7
+    ],
+    [
+     47.68
+    ],
+    [
+     50.94
+    ],
+    [
+     54.54
+    ]
+   ],
+   "e": [
+    [
+     42.53,
+     47.13
+    ],
+    [
+     50.59
+    ],
+    [
+     54.54
+    ],
+    [
+     58.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +106,17 @@
      "These people need to use a food bank."
     ]
    ],
-   "zh": "這些人會用食物銀行。"
+   "zh": "這些人會用食物銀行。",
+   "t": [
+    [
+     69.4
+    ]
+   ],
+   "e": [
+    [
+     72.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +124,17 @@
      "People don't put money in a food bank."
     ]
    ],
-   "zh": "人們不會在食物銀行存錢。"
+   "zh": "人們不會在食物銀行存錢。",
+   "t": [
+    [
+     76.48
+    ]
+   ],
+   "e": [
+    [
+     83.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +142,17 @@
      "A food bank gives food to people who don't have much money."
     ]
    ],
-   "zh": "食物銀行送食物給沒有錢的人。"
+   "zh": "食物銀行送食物給沒有錢的人。",
+   "t": [
+    [
+     83.22
+    ]
+   ],
+   "e": [
+    [
+     88.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +172,41 @@
      "Isaac then gives this food to people who need it."
     ]
    ],
-   "zh": "Isaac 成立了一個食物銀行，很多好心人會捐食物給他，他再把食物給有需要的人。"
+   "zh": "Isaac 成立了一個食物銀行，很多好心人會捐食物給他，他再把食物給有需要的人。",
+   "t": [
+    [
+     92.24
+    ],
+    [
+     96.6
+    ],
+    [
+     101.08
+    ],
+    [
+     104.0
+    ],
+    [
+     108.34
+    ]
+   ],
+   "e": [
+    [
+     96.43
+    ],
+    [
+     100.71
+    ],
+    [
+     103.77
+    ],
+    [
+     107.53
+    ],
+    [
+     111.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -95,7 +217,23 @@
      "They can contact Isaac through his Facebook page, and send him food, or money, so he can help more people eat well this winter."
     ]
    ],
-   "zh": "Isaac 有一個粉絲專頁，大家可以看到他做的事，也可以連絡他，捐錢或是食物。"
+   "zh": "Isaac 有一個粉絲專頁，大家可以看到他做的事，也可以連絡他，捐錢或是食物。",
+   "t": [
+    [
+     111.7
+    ],
+    [
+     129.04
+    ]
+   ],
+   "e": [
+    [
+     128.77
+    ],
+    [
+     139.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -112,7 +250,35 @@
      "I'm sure there is."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.8
+    ],
+    [
+     153.98
+    ],
+    [
+     155.9
+    ],
+    [
+     159.36
+    ]
+   ],
+   "e": [
+    [
+     153.81
+    ],
+    [
+     155.43
+    ],
+    [
+     159.01
+    ],
+    [
+     160.65
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -138,7 +304,8 @@
       "en": "It's for people in need.",
       "zh": "是為了有需要的人。"
      }
-    ]
+    ],
+    "t": 173.18
    },
    {
     "word": "worry",
@@ -152,7 +319,8 @@
       "en": "I've been hungry before.",
       "zh": "我自己挨餓過。"
      }
-    ]
+    ],
+    "t": 189.42
    },
    {
     "word": "donate",
@@ -170,7 +338,8 @@
       "en": "",
       "zh": "謝謝你，不過我要從臉書接受捐贈的食物。"
      }
-    ]
+    ],
+    "t": 202.76
    },
    {
     "word": "contact",
@@ -204,7 +373,8 @@
       "en": "contact",
       "zh": "聯絡"
      }
-    ]
+    ],
+    "t": 234.54
    }
   ]
  },
@@ -212,18 +382,22 @@
   {
    "q": "What is true about Isaac? A: He gives food to poor people. B: He works at a bank. C: His family is very poor.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 246.62
   },
   {
    "q": "Where does Isaac get the food? A: Other people give it to him. B: His parents give it to him. C: He buys it from a supermarket.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 260.59
   },
   {
    "q": "According to the story, how do people contact Isaac? A: By calling him on the phone B: By using Facebook C: By talking to his parents",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 274.17
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.945
 }

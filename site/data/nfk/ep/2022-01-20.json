@@ -16,7 +16,23 @@
      "ICRT can also tell you what the top ten pop albums are in Taiwan, Japan, America, the U.K., and lots of other places."
     ]
    ],
-   "zh": "ICRT可以告訴你世界各地最熱門的流行音樂專輯排名。"
+   "zh": "ICRT可以告訴你世界各地最熱門的流行音樂專輯排名。",
+   "t": [
+    [
+     19.72
+    ],
+    [
+     26.34
+    ]
+   ],
+   "e": [
+    [
+     26.31
+    ],
+    [
+     37.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +45,27 @@
      "One of the top five albums in Australia last month was an album of bird sounds!"
     ]
    ],
-   "zh": "上個月澳洲排行前五名的音樂專輯，有一張不是流行音樂，而是鳥叫聲！"
+   "zh": "上個月澳洲排行前五名的音樂專輯，有一張不是流行音樂，而是鳥叫聲！",
+   "t": [
+    [
+     45.72,
+     57.62,
+     60.82
+    ],
+    [
+     64.0
+    ]
+   ],
+   "e": [
+    [
+     57.31,
+     60.35,
+     63.59
+    ],
+    [
+     70.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +79,29 @@
      "It has the sounds of more than 50 birds in Australia that need help."
     ]
    ],
-   "zh": "專輯裡面聽到的50幾種鳥，都是需要幫助的鳥類。"
+   "zh": "專輯裡面聽到的50幾種鳥，都是需要幫助的鳥類。",
+   "t": [
+    [
+     72.76,
+     77.14,
+     81.52
+    ],
+    [
+     82.82,
+     86.22
+    ]
+   ],
+   "e": [
+    [
+     77.14,
+     81.52,
+     82.45
+    ],
+    [
+     85.51,
+     92.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +110,19 @@
      "Like the dinosaurs."
     ]
    ],
-   "zh": "如果不幫助牠們，這些鳥可能會像恐龍一樣絕種。"
+   "zh": "如果不幫助牠們，這些鳥可能會像恐龍一樣絕種。",
+   "t": [
+    [
+     97.9,
+     104.58
+    ]
+   ],
+   "e": [
+    [
+     104.17,
+     105.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +138,33 @@
      "And, if I buy the album, the money will go to help the birds!\""
     ]
    ],
-   "zh": "澳洲人想要用買專輯的方式來幫助這些鳥類。"
+   "zh": "澳洲人想要用買專輯的方式來幫助這些鳥類。",
+   "t": [
+    [
+     112.9
+    ],
+    [
+     117.92
+    ],
+    [
+     124.0,
+     128.46,
+     131.32
+    ]
+   ],
+   "e": [
+    [
+     117.75
+    ],
+    [
+     123.81
+    ],
+    [
+     128.25,
+     130.73,
+     136.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +176,25 @@
      "What a great story!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.86,
+     145.28
+    ],
+    [
+     149.74
+    ]
+   ],
+   "e": [
+    [
+     145.28,
+     149.74
+    ],
+    [
+     152.23
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +220,8 @@
       "en": "But it's like a beautiful song.",
       "zh": "但是它就像一首美妙的歌。"
      }
-    ]
+    ],
+    "t": 162.59
    },
    {
     "word": "Sound",
@@ -120,7 +235,8 @@
       "en": "Sounds that are like music.",
       "zh": "好像音樂一樣的聲音。"
      }
-    ]
+    ],
+    "t": 178.25
    },
    {
     "word": "Pop music",
@@ -138,7 +254,8 @@
       "en": "Yeah, or Mayday's music.",
       "zh": "是的，或者是五月天的音樂。"
      }
-    ]
+    ],
+    "t": 189.99
    },
    {
     "word": "Extinct",
@@ -172,7 +289,8 @@
       "en": "extinct",
       "zh": "絕種"
      }
-    ]
+    ],
+    "t": 208.99
    }
   ]
  },
@@ -180,18 +298,22 @@
   {
    "q": "What is an 'album'? A: Songs or music B: A dinosaur C: A bird",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 239.15
   },
   {
    "q": "What place does the story happen in? A: Australia B: The North Pole C: Canada",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.77
   },
   {
    "q": "Why did so many people buy the bird song album? A: To hear the birds, and help save them B: Because they will give it to their cats C: Because they don't like pop music",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 263.59
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.946
 }

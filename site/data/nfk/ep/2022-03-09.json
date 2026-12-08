@@ -14,7 +14,19 @@
      "And I mean a really, really, really big sea dragon."
     ]
    ],
-   "zh": "有人在英國發現了一條非常大的海龍。"
+   "zh": "有人在英國發現了一條非常大的海龍。",
+   "t": [
+    [
+     19.62,
+     25.26
+    ]
+   ],
+   "e": [
+    [
+     24.81,
+     29.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "I'm actually talking about a dinosaur."
     ]
    ],
-   "zh": "但它不是真的海龍，而是一隻恐龍！"
+   "zh": "但它不是真的海龍，而是一隻恐龍！",
+   "t": [
+    [
+     34.64,
+     38.36
+    ]
+   ],
+   "e": [
+    [
+     38.36,
+     41.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +56,19 @@
      "I'm talking about one that has been dead for millions and millions of years!"
     ]
    ],
-   "zh": "這隻恐龍好幾千萬年前就死了。"
+   "zh": "這隻恐龍好幾千萬年前就死了。",
+   "t": [
+    [
+     46.34,
+     50.28
+    ]
+   ],
+   "e": [
+    [
+     49.75,
+     55.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,19 @@
      "When scientists finally uncovered all the bones, they found out the dinosaur was over 10 meters long!"
     ]
    ],
-   "zh": "英國科學家在散步的時候發現了恐龍的骨頭，開挖之後發現，這頭恐龍有十公尺長！"
+   "zh": "英國科學家在散步的時候發現了恐龍的骨頭，開挖之後發現，這頭恐龍有十公尺長！",
+   "t": [
+    [
+     60.0,
+     68.64
+    ]
+   ],
+   "e": [
+    [
+     68.39,
+     77.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +101,25 @@
      "So scientists who study dinosaur bones are very excited!"
     ]
    ],
-   "zh": "這是在英國找到的最大最完整的恐龍化石，所以科學家都很興奮！"
+   "zh": "這是在英國找到的最大最完整的恐龍化石，所以科學家都很興奮！",
+   "t": [
+    [
+     89.5
+    ],
+    [
+     99.48,
+     108.8
+    ]
+   ],
+   "e": [
+    [
+     99.35
+    ],
+    [
+     108.49,
+     113.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +130,23 @@
      "They had very long snouts... the snout is their nose area... and they looked very similar to the dolphins that exist in the world today."
     ]
    ],
-   "zh": "這一隻恐龍鼻子的部分很長，看起來有一點像現在的海豚！"
+   "zh": "這一隻恐龍鼻子的部分很長，看起來有一點像現在的海豚！",
+   "t": [
+    [
+     118.86
+    ],
+    [
+     127.08
+    ]
+   ],
+   "e": [
+    [
+     126.93
+    ],
+    [
+     137.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,19 @@
      "I wonder what people millions of years in the future will say when they find stuff that we leave in the ground."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.24,
+     146.44
+    ]
+   ],
+   "e": [
+    [
+     146.09,
+     153.67
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +189,8 @@
       "en": "Yeah, its nose makes it look smart.",
       "zh": "對，長鼻子讓狗看起來很聰明。"
      }
-    ]
+    ],
+    "t": 161.7
    },
    {
     "word": "Scientist",
@@ -113,7 +208,8 @@
       "en": "I always know where the cookies are.",
       "zh": "我總是知道餅乾在哪裡。"
      }
-    ]
+    ],
+    "t": 183.76
    },
    {
     "word": "Dolphin",
@@ -131,7 +227,8 @@
       "en": "They have cute smiles.",
       "zh": "牠們有可愛的笑容。"
      }
-    ]
+    ],
+    "t": 202.62
    },
    {
     "word": "Talk",
@@ -165,7 +262,8 @@
       "en": "talk",
       "zh": "談論"
      }
-    ]
+    ],
+    "t": 212.28
    }
   ]
  },
@@ -177,7 +275,8 @@
     "England",
     "Africa"
    ],
-   "a": 1
+   "a": 1,
+   "t": 242.32
   },
   {
    "q": "What kind of animal did the bones belong to?",
@@ -186,7 +285,8 @@
     "Dragons",
     "Sea monsters"
    ],
-   "a": 0
+   "a": 0,
+   "t": 254.75
   },
   {
    "q": "What part of the animal was very long?",
@@ -195,8 +295,10 @@
     "Their hair",
     "Their nails"
    ],
-   "a": 0
+   "a": 0,
+   "t": 267.44
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.91
 }

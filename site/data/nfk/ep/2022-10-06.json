@@ -16,7 +16,23 @@
      "I'm sure they'll love it too!"
     ]
    ],
-   "zh": "我好喜歡這首歌，我要分享給我朋友！"
+   "zh": "我好喜歡這首歌，我要分享給我朋友！",
+   "t": [
+    [
+     24.01,
+     24.65,
+     27.09,
+     29.25
+    ]
+   ],
+   "e": [
+    [
+     24.65,
+     27.09,
+     29.25,
+     31.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +44,25 @@
      "And, did you know, humpback whales do the same thing!"
     ]
    ],
-   "zh": "你知道嗎？座頭鯨也會這樣！"
+   "zh": "你知道嗎？座頭鯨也會這樣！",
+   "t": [
+    [
+     35.8,
+     40.73
+    ],
+    [
+     46.55
+    ]
+   ],
+   "e": [
+    [
+     40.48,
+     45.98
+    ],
+    [
+     51.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "Scientists found that if one humpback whale starts singing a new song, and other humpback whales like it, the whales will sing it to their friends."
     ]
    ],
-   "zh": "科學家發現，如果座頭鯨喜歡另外一隻座頭鯨唱的歌，牠就會跟著唱給朋友聽。"
+   "zh": "科學家發現，如果座頭鯨喜歡另外一隻座頭鯨唱的歌，牠就會跟著唱給朋友聽。",
+   "t": [
+    [
+     56.27
+    ]
+   ],
+   "e": [
+    [
+     69.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "They were super far away, more than 10,000 kilometers away!"
     ]
    ],
-   "zh": "有兩隻座頭鯨，距離一萬公里遠，但是會唱同一首歌耶！"
+   "zh": "有兩隻座頭鯨，距離一萬公里遠，但是會唱同一首歌耶！",
+   "t": [
+    [
+     79.87,
+     89.27
+    ]
+   ],
+   "e": [
+    [
+     89.02,
+     95.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,17 @@
      "There's no way the whale's song could be heard under the water so far away, so the scientists did more work and found that humpback whales pass on new songs to each other."
     ]
    ],
-   "zh": "聽到這麼遠的聲音是不可能的，後來科學家發現，歌是傳唱過去的！"
+   "zh": "聽到這麼遠的聲音是不可能的，後來科學家發現，歌是傳唱過去的！",
+   "t": [
+    [
+     101.79
+    ]
+   ],
+   "e": [
+    [
+     118.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +127,17 @@
      "And pretty soon, whales all over the ocean learn the new song and start singing it."
     ]
    ],
-   "zh": "很快，整個海洋的每一隻座頭鯨就會唱這首歌了。"
+   "zh": "很快，整個海洋的每一隻座頭鯨就會唱這首歌了。",
+   "t": [
+    [
+     127.17
+    ]
+   ],
+   "e": [
+    [
+     134.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +147,21 @@
      "Let me try... okay… maybe not!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.65,
+     142.57,
+     146.95
+    ]
+   ],
+   "e": [
+    [
+     142.34,
+     146.6,
+     155.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +183,8 @@
       "en": "Yeah, that's how they share ideas.",
       "zh": "對，那是牠們交換意見的辦法。"
      }
-    ]
+    ],
+    "t": 165.22
    },
    {
     "word": "song",
@@ -107,7 +198,8 @@
       "en": "Indeed. It's the song of autumn.",
       "zh": "沒錯，那是秋天的歌聲。"
      }
-    ]
+    ],
+    "t": 181.64
    },
    {
     "word": "share",
@@ -125,7 +217,8 @@
       "en": "",
       "zh": "我不能，你的三明治好小一個。"
      }
-    ]
+    ],
+    "t": 192.82
    },
    {
     "word": "friend",
@@ -163,7 +256,8 @@
       "en": "friend",
       "zh": "朋友"
      }
-    ]
+    ],
+    "t": 205.66
    }
   ]
  },
@@ -171,18 +265,22 @@
   {
    "q": "What kind of whale is this story about? A: Happyback whales B: Monkeyback whales C: Humpback whales",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.78
   },
   {
    "q": "What do whales do when they like a new song? A: They dance to it B: They stay really quiet C: They share it with their friends",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 252.62
   },
   {
    "q": "How far away can new whale songs spread? A: More than 10,000 kilometers B: More than 5 centimeters C: To the moon and back",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.18
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.947
 }

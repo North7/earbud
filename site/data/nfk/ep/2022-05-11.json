@@ -13,7 +13,17 @@
      "There are lots of rainforests in South America - not only the famous Amazon rainforest in Brazil."
     ]
    ],
-   "zh": "除了亞馬遜叢林之外，南美洲還有很多雨林。"
+   "zh": "除了亞馬遜叢林之外，南美洲還有很多雨林。",
+   "t": [
+    [
+     18.74
+    ]
+   ],
+   "e": [
+    [
+     28.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "And scientists keep finding new animals in these rainforests!"
     ]
    ],
-   "zh": "科學家常常在雨林找到新的動物。"
+   "zh": "科學家常常在雨林找到新的動物。",
+   "t": [
+    [
+     34.7
+    ]
+   ],
+   "e": [
+    [
+     40.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +52,23 @@
      "And recently, they found a new frog."
     ]
    ],
-   "zh": "最近他們找到一種新的青蛙。"
+   "zh": "最近他們找到一種新的青蛙。",
+   "t": [
+    [
+     45.42
+    ],
+    [
+     55.22
+    ]
+   ],
+   "e": [
+    [
+     55.15
+    ],
+    [
+     58.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +83,31 @@
      "You can see its red heart beating!"
     ]
    ],
-   "zh": "牠叫做玻璃蛙，因為我們可以看透牠的身體，還可以看到牠的心跳！"
+   "zh": "牠叫做玻璃蛙，因為我們可以看透牠的身體，還可以看到牠的心跳！",
+   "t": [
+    [
+     62.38
+    ],
+    [
+     65.46,
+     67.84
+    ],
+    [
+     72.62
+    ]
+   ],
+   "e": [
+    [
+     65.13
+    ],
+    [
+     67.69,
+     72.17
+    ],
+    [
+     75.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "There are many kinds of glass frogs, and this new one is tiny… but it can jump more than 3 meters!"
     ]
    ],
-   "zh": "這種玻璃蛙很小，但是可以跳三公尺高。"
+   "zh": "這種玻璃蛙很小，但是可以跳三公尺高。",
+   "t": [
+    [
+     81.84
+    ]
+   ],
+   "e": [
+    [
+     92.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +136,23 @@
      "Unlike most frogs … for these kinds of glass frogs… it's the daddy glass frog who watches the eggs and waits for them to hatch into tadpoles, not the mommy!"
     ]
    ],
-   "zh": "這種玻璃蛙，是由青蛙爸爸照顧蛙卵孵化成為蝌蚪，而不是媽媽。"
+   "zh": "這種玻璃蛙，是由青蛙爸爸照顧蛙卵孵化成為蝌蚪，而不是媽媽。",
+   "t": [
+    [
+     97.72
+    ],
+    [
+     103.26
+    ]
+   ],
+   "e": [
+    [
+     103.26
+    ],
+    [
+     118.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +163,23 @@
      "So far, scientists have found more than 150 different species of glass frogs in the South American rainforest!"
     ]
    ],
-   "zh": "\"Species\" 就是物種。科學家已經在南美洲雨林發現超過150種的玻璃蛙。"
+   "zh": "\"Species\" 就是物種。科學家已經在南美洲雨林發現超過150種的玻璃蛙。",
+   "t": [
+    [
+     126.86
+    ],
+    [
+     131.06
+    ]
+   ],
+   "e": [
+    [
+     130.83
+    ],
+    [
+     140.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +188,19 @@
      "And it keeps giving us new surprises!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.74,
+     152.98
+    ]
+   ],
+   "e": [
+    [
+     152.63,
+     155.85
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +218,8 @@
       "en": "",
       "zh": "牠是唯一有透明皮膚的陸地動物。"
      }
-    ]
+    ],
+    "t": 167.56
    },
    {
     "word": "forest",
@@ -118,7 +233,8 @@
       "en": "lives in trees.",
       "zh": "而且牠住在樹裡面。"
      }
-    ]
+    ],
+    "t": 192.24
    },
    {
     "word": "frog",
@@ -128,7 +244,8 @@
       "en": "",
       "zh": "因為牠們的長相嗎? Yeah, they are ugly. 對啊，牠們好難看。"
      }
-    ]
+    ],
+    "t": 204.58
    },
    {
     "word": "jump",
@@ -146,7 +263,8 @@
       "en": "",
       "zh": "今天的單字很有趣喔。 Animal動物 rainforest雨林 frog青蛙 jump跳"
      }
-    ]
+    ],
+    "t": 216.92
    }
   ]
  },
@@ -154,18 +272,22 @@
   {
    "q": "Why is this new frog called a 'glass frog'? A: Because it will break if you drop it B: Because it wears glasses C: Because you can see through parts of its body",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 241.88
   },
   {
    "q": "Can this glass frog jump far? A: Yes! It can jump over 3 meters! B: Yes! It can jump from North to South America C: No. It can only walk slowly",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 256.94
   },
   {
    "q": "What's something special about this glass frog? A: It's black and hides under the mud B: The daddy frog watches the eggs - not the mommy C: The daddy frog reads stories to the eggs every night",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 272.48
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.969
 }

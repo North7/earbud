@@ -18,7 +18,27 @@
      "But it is not nice when I see garbage in nature."
     ]
    ],
-   "zh": "在大自然中看到垃圾好噁心。"
+   "zh": "在大自然中看到垃圾好噁心。",
+   "t": [
+    [
+     21.6,
+     24.14
+    ],
+    [
+     26.42,
+     28.7
+    ]
+   ],
+   "e": [
+    [
+     23.65,
+     26.42
+    ],
+    [
+     28.7,
+     33.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "According to Greenpeace, who are a very large environmental organization, all this plastic is ending up inside animals' bodies!"
     ]
    ],
-   "zh": "綠色和平組織說，有很多塑膠到最後進了動物身體裡！"
+   "zh": "綠色和平組織說，有很多塑膠到最後進了動物身體裡！",
+   "t": [
+    [
+     38.96
+    ]
+   ],
+   "e": [
+    [
+     50.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "Greenpeace knows this because they are finding microplastics in animal poop!"
     ]
    ],
-   "zh": "他們在動物的便便裡面找到微塑膠！"
+   "zh": "他們在動物的便便裡面找到微塑膠！",
+   "t": [
+    [
+     57.76
+    ]
+   ],
+   "e": [
+    [
+     64.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +86,25 @@
      "This means animals are eating the plastic, or they are eating other animals that ate the plastic."
     ]
    ],
-   "zh": "微塑膠是超級超級小的塑膠。動物吃掉塑膠後，便便裡面就會有微塑膠。"
+   "zh": "微塑膠是超級超級小的塑膠。動物吃掉塑膠後，便便裡面就會有微塑膠。",
+   "t": [
+    [
+     69.7,
+     74.68
+    ],
+    [
+     85.2
+    ]
+   ],
+   "e": [
+    [
+     74.68,
+     84.49
+    ],
+    [
+     93.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "It can even kill them!"
     ]
    ],
-   "zh": "這個對動物的健康不好，牠們可能會死掉！"
+   "zh": "這個對動物的健康不好，牠們可能會死掉！",
+   "t": [
+    [
+     102.24,
+     105.96,
+     111.12
+    ]
+   ],
+   "e": [
+    [
+     105.63,
+     110.49,
+     112.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "And everyone can help cut down on plastic."
     ]
    ],
-   "zh": "大家都要一起減少使用塑膠。"
+   "zh": "大家都要一起減少使用塑膠。",
+   "t": [
+    [
+     117.58,
+     125.36
+    ]
+   ],
+   "e": [
+    [
+     124.87,
+     129.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +157,17 @@
      "Just remember to use as little plastic as possible, reuse as much as you can, and of course, recycle!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     130.06
+    ]
+   ],
+   "e": [
+    [
+     143.61
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -91,7 +185,8 @@
       "en": "But I only eat two ice creams a day!",
       "zh": "但是我一天只吃兩個！"
      }
-    ]
+    ],
+    "t": 146.88
    },
    {
     "word": "body",
@@ -109,7 +204,8 @@
       "en": "Too much sugar is not good for your body.",
       "zh": "太多糖對妳身體不好。"
      }
-    ]
+    ],
+    "t": 164.22
    },
    {
     "word": "find",
@@ -131,7 +227,8 @@
       "en": "On my head.",
       "zh": "在我頭上。"
      }
-    ]
+    ],
+    "t": 188.92
    },
    {
     "word": "very",
@@ -169,7 +266,8 @@
       "en": "very",
       "zh": "非常"
      }
-    ]
+    ],
+    "t": 204.62
    }
   ]
  },
@@ -177,18 +275,22 @@
   {
    "q": "What is Greenpeace? A: A very large environmental organization B: A very large park C: A very green piece of space",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 236.1
   },
   {
    "q": "What are microplastics? A: Very large pieces of plastic B: Very tiny pieces of plastic C: Brand new pieces of plastic",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.38
   },
   {
    "q": "Where did Greenpeace find microplastics? A: Inside trees B: Inside birds' nests C: In animal poop",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 269.3
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.963
 }

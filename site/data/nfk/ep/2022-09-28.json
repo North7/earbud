@@ -13,7 +13,17 @@
      "Hey students, do you know what animal this is?"
     ]
    ],
-   "zh": "這是什麼動物呢？"
+   "zh": "這是什麼動物呢？",
+   "t": [
+    [
+     19.42
+    ]
+   ],
+   "e": [
+    [
+     23.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "Did you guess a pigeon?"
     ]
    ],
-   "zh": "你們猜到的是鴿子嗎？猜對了！"
+   "zh": "你們猜到的是鴿子嗎？猜對了！",
+   "t": [
+    [
+     26.86
+    ]
+   ],
+   "e": [
+    [
+     29.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +56,31 @@
      "Yuck!"
     ]
    ],
-   "zh": "很噁心！鴿子邊飛邊大便，有時候會掉在人的頭上。"
+   "zh": "很噁心！鴿子邊飛邊大便，有時候會掉在人的頭上。",
+   "t": [
+    [
+     33.38,
+     36.86,
+     38.88,
+     41.86,
+     46.7,
+     49.1,
+     57.65,
+     61.92
+    ]
+   ],
+   "e": [
+    [
+     35.99,
+     38.75,
+     41.53,
+     46.03,
+     48.47,
+     57.65,
+     61.92,
+     66.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +93,27 @@
      "The man and his hawk go to a subway station in San Francisco three days a week."
     ]
    ],
-   "zh": "在舊金山，有一個人每一個禮拜有三天，會帶他的老鷹去地鐵站。"
+   "zh": "在舊金山，有一個人每一個禮拜有三天，會帶他的老鷹去地鐵站。",
+   "t": [
+    [
+     66.2,
+     71.46
+    ],
+    [
+     77.34,
+     80.2
+    ]
+   ],
+   "e": [
+    [
+     71.17,
+     76.95
+    ],
+    [
+     79.87,
+     86.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,21 @@
      "So, when they see a hawk, they get scared and fly away!"
     ]
    ],
-   "zh": "鴿子怕老鷹，就會飛走！"
+   "zh": "鴿子怕老鷹，就會飛走！",
+   "t": [
+    [
+     96.02,
+     99.12,
+     101.76
+    ]
+   ],
+   "e": [
+    [
+     98.93,
+     101.47,
+     106.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "His owner gives Pac-Man lots of food and treats, so Pac-Man doesn't eat the pigeons, he just scares them away."
     ]
    ],
-   "zh": "這隻老鷹叫 Pac-Man，牠的主人給牠很多食物，所以牠不會吃鴿子。"
+   "zh": "這隻老鷹叫 Pac-Man，牠的主人給牠很多食物，所以牠不會吃鴿子。",
+   "t": [
+    [
+     111.3,
+     113.42
+    ]
+   ],
+   "e": [
+    [
+     113.42,
+     121.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +169,23 @@
      "Nobody likes to get pigeon poo on their head!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     121.06,
+     136.94,
+     140.56,
+     143.54
+    ]
+   ],
+   "e": [
+    [
+     128.47,
+     140.41,
+     143.29,
+     147.01
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -101,7 +207,8 @@
       "en": "I'm scared of hawks, too.",
       "zh": "我也怕老鷹呢。"
      }
-    ]
+    ],
+    "t": 157.12
    },
    {
     "word": "afraid of",
@@ -115,7 +222,8 @@
       "en": "Are you kidding? Hawks are hunters.",
       "zh": "開什麼玩笑，老鷹會打獵。"
      }
-    ]
+    ],
+    "t": 179.7
    },
    {
     "word": "fly away",
@@ -133,7 +241,8 @@
       "en": "I hope they fly back.",
       "zh": "我希望牠們再飛回來。"
      }
-    ]
+    ],
+    "t": 187.62
    },
    {
     "word": "on the ground",
@@ -167,7 +276,8 @@
       "en": "on the ground",
       "zh": "在地上"
      }
-    ]
+    ],
+    "t": 204.88
    }
   ]
  },
@@ -175,18 +285,22 @@
   {
    "q": "Why did the subway system hire the man with a hawk? A: To keep people safe from pigeon poo B: To make people laugh C: To get more people to ride the subway",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 236.44
   },
   {
    "q": "What does the hawk do? A: It eats pigeons B: It scares pigeons C: It eats food so pigeons can't get it",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 253.32
   },
   {
    "q": "Why does the man feed the hawk lots of food and treats? A: So it works harder B: So it doesn't bite the man C: So it doesn't eat pigeons",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 267.86
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.908
 }

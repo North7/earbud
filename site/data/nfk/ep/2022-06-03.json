@@ -15,7 +15,21 @@
      "I like this holiday."
     ]
    ],
-   "zh": "端午節要到囉！"
+   "zh": "端午節要到囉！",
+   "t": [
+    [
+     18.78,
+     20.96,
+     23.94
+    ]
+   ],
+   "e": [
+    [
+     19.71,
+     23.55,
+     25.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "I like to eat sticky rice dumplings, and it's fun to watch people racing in those long boats with a dragon at the front."
     ]
    ],
-   "zh": "我很喜歡吃粽子，也喜歡看划龍舟比賽。"
+   "zh": "我很喜歡吃粽子，也喜歡看划龍舟比賽。",
+   "t": [
+    [
+     27.48
+    ]
+   ],
+   "e": [
+    [
+     36.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +55,17 @@
      "Sometimes they have a drum on the boat and everyone rows to the sound of the drum… dum, dum, dum…"
     ]
    ],
-   "zh": "有時候船上會有鼓，大家會跟著打鼓的節奏划船。"
+   "zh": "有時候船上會有鼓，大家會跟著打鼓的節奏划船。",
+   "t": [
+    [
+     42.9
+    ]
+   ],
+   "e": [
+    [
+     49.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +75,21 @@
      "There are dragon boat races in 68 countries!"
     ]
    ],
-   "zh": "划龍舟比賽越來越受歡迎，現在68個國家都有比賽！"
+   "zh": "划龍舟比賽越來越受歡迎，現在68個國家都有比賽！",
+   "t": [
+    [
+     58.39,
+     67.07,
+     68.09
+    ]
+   ],
+   "e": [
+    [
+     66.66,
+     67.98,
+     72.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +102,27 @@
      "Aiyah!"
     ]
    ],
-   "zh": "去年划龍舟比賽因為疫情停辦了，結果今年還是有疫情。"
+   "zh": "去年划龍舟比賽因為疫情停辦了，結果今年還是有疫情。",
+   "t": [
+    [
+     80.49,
+     88.13
+    ],
+    [
+     91.69,
+     102.81
+    ]
+   ],
+   "e": [
+    [
+     87.64,
+     91.18
+    ],
+    [
+     102.81,
+     113.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "I hope they are right."
     ]
    ],
-   "zh": "希望他們是對的。"
+   "zh": "希望他們是對的。",
+   "t": [
+    [
+     113.93,
+     121.65
+    ]
+   ],
+   "e": [
+    [
+     121.65,
+     124.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +153,21 @@
      "And we should remember to wear a mask and wash our hands, before we eat those yummy sticky rice dumplings."
     ]
    ],
-   "zh": "要記得戴口罩，吃粽子前也要洗手喔！"
+   "zh": "要記得戴口罩，吃粽子前也要洗手喔！",
+   "t": [
+    [
+     126.27,
+     131.69,
+     137.49
+    ]
+   ],
+   "e": [
+    [
+     131.2,
+     137.0,
+     146.02
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +193,8 @@
       "en": "We can watch it at the Riverside Park.",
       "zh": "我們可以在河濱公園看。"
      }
-    ]
+    ],
+    "t": 160.3
    },
    {
     "word": "boat",
@@ -113,7 +208,8 @@
       "en": "Yeah, they look like they're gliding on water.",
       "zh": "它們看起來像在水面上滑行。"
      }
-    ]
+    ],
+    "t": 179.82
    },
    {
     "word": "problem",
@@ -135,7 +231,8 @@
       "en": "You don't know that for sure.",
       "zh": "這你不能確定。"
      }
-    ]
+    ],
+    "t": 191.28
    },
    {
     "word": "drum",
@@ -173,7 +270,8 @@
       "en": "drum",
       "zh": "鼓"
      }
-    ]
+    ],
+    "t": 205.8
    }
   ]
  },
@@ -181,18 +279,22 @@
   {
    "q": "What do people eat at the Dragon Boat Festival? A: Popcorn B: Fried rice C: Sticky rice dumplings",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 236.66
   },
   {
    "q": "How many countries have dragon boat races now? A: 62 B: 680 C: 68",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 250.46
   },
   {
    "q": "Why did Taiwan cancel dragon boat races in 2021? A: People didn't want to race B: It was raining C: Because of COVID-19",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 264.49
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

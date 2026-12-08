@@ -21,7 +21,33 @@
      "But did you know that there are certain plants that also eat bugs?"
     ]
    ],
-   "zh": "你知道植物也能吃昆蟲嗎？"
+   "zh": "你知道植物也能吃昆蟲嗎？",
+   "t": [
+    [
+     21.18
+    ],
+    [
+     26.94,
+     30.66,
+     33.02
+    ],
+    [
+     36.68
+    ]
+   ],
+   "e": [
+    [
+     25.21
+    ],
+    [
+     29.31,
+     32.09,
+     35.61
+    ],
+    [
+     42.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +55,17 @@
      "In fact, there are a lot of different plants that eat bugs, and scientists"
     ]
    ],
-   "zh": "just discovered a new one! 科學家又找到了一種會吃昆蟲的植物!"
+   "zh": "just discovered a new one! 科學家又找到了一種會吃昆蟲的植物!",
+   "t": [
+    [
+     47.1
+    ]
+   ],
+   "e": [
+    [
+     54.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "Don't worry, this plant doesn't have legs, so it can't chase you. 不用擔心，它沒辦法追你。It also does not have a mouth, so it doesn't bite."
     ]
    ],
-   "zh": "它也沒有嘴巴，所以沒辦法咬你。"
+   "zh": "它也沒有嘴巴，所以沒辦法咬你。",
+   "t": [
+    [
+     67.24
+    ]
+   ],
+   "e": [
+    [
+     83.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +97,29 @@
      "Then the bugs become part of"
     ]
    ],
-   "zh": "the plant. 被黏住之後，蟲蟲就被植物\"吃\"掉了! Isn't that amazing?"
+   "zh": "the plant. 被黏住之後，蟲蟲就被植物\"吃\"掉了! Isn't that amazing?",
+   "t": [
+    [
+     86.9,
+     94.32,
+     99.98
+    ],
+    [
+     107.14,
+     111.92
+    ]
+   ],
+   "e": [
+    [
+     93.81,
+     99.29,
+     106.51
+    ],
+    [
+     111.59,
+     115.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,27 @@
      "Would you ever eat a bug?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     124.22,
+     134.44
+    ],
+    [
+     135.52,
+     137.12
+    ]
+   ],
+   "e": [
+    [
+     133.15,
+     135.13
+    ],
+    [
+     136.93,
+     139.31
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +174,8 @@
       "en": "I agree. They look scary.",
       "zh": "我同意。它們看起來很可怕。"
      }
-    ]
+    ],
+    "t": 149.46
    },
    {
     "word": "Flower",
@@ -100,7 +189,8 @@
       "en": "Wow, I didn't know there was a flower garden here.",
       "zh": "哇，我不知道這裡有個花園！"
      }
-    ]
+    ],
+    "t": 162.74
    },
    {
     "word": "Eat",
@@ -114,7 +204,8 @@
       "en": "Really? I thought they only eat carrots.",
       "zh": "真的嗎？ 我還以為牠們只吃胡蘿蔔。"
      }
-    ]
+    ],
+    "t": 177.7
    },
    {
     "word": "Insect",
@@ -156,7 +247,8 @@
       "en": "insect",
       "zh": "昆蟲"
      }
-    ]
+    ],
+    "t": 194.58
    }
   ]
  },
@@ -168,7 +260,8 @@
     "Dogs",
     "Plants"
    ],
-   "a": 2
+   "a": 2,
+   "t": 232.3
   },
   {
    "q": "How does this plant trap bugs?",
@@ -177,7 +270,8 @@
     "By biting them",
     "By using a net"
    ],
-   "a": 0
+   "a": 0,
+   "t": 247.16
   },
   {
    "q": "What does the plant get from eating bugs?",
@@ -186,8 +280,10 @@
     "Extra nutrients",
     "Extra sunlight"
    ],
-   "a": 1
+   "a": 1,
+   "t": 263.73
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

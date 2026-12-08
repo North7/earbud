@@ -18,7 +18,27 @@
      "For a few months every year the river starts for 15 minutes and then the water stops for 15 minutes."
     ]
    ],
-   "zh": "美國有一條小河很奇怪。每一年有幾個月的時間它會流動15分鐘，接著停止15分鐘。"
+   "zh": "美國有一條小河很奇怪。每一年有幾個月的時間它會流動15分鐘，接著停止15分鐘。",
+   "t": [
+    [
+     20.11,
+     32.33
+    ],
+    [
+     42.87,
+     48.65
+    ]
+   ],
+   "e": [
+    [
+     31.48,
+     42.12
+    ],
+    [
+     48.14,
+     58.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "It's almost like someone 'turns on' and 'turns off' the river!"
     ]
    ],
-   "zh": "好像有人打開或是關掉這條河。"
+   "zh": "好像有人打開或是關掉這條河。",
+   "t": [
+    [
+     70.03
+    ]
+   ],
+   "e": [
+    [
+     76.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "But people don't do it, it just happens!"
     ]
    ],
-   "zh": "它會打開或是關掉，但並不是人類控制的。"
+   "zh": "它會打開或是關掉，但並不是人類控制的。",
+   "t": [
+    [
+     81.35
+    ]
+   ],
+   "e": [
+    [
+     85.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +86,25 @@
      "Then, the big bubble of air stops the water, making the river 'start' and 'stop'."
     ]
    ],
-   "zh": "科學家認為是從地底下冒出來的巨大空氣泡泡擋住了河流，就好像關掉一樣，接著又開始流動。"
+   "zh": "科學家認為是從地底下冒出來的巨大空氣泡泡擋住了河流，就好像關掉一樣，接著又開始流動。",
+   "t": [
+    [
+     92.18
+    ],
+    [
+     98.73,
+     103.05
+    ]
+   ],
+   "e": [
+    [
+     98.73
+    ],
+    [
+     102.62,
+     111.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +112,17 @@
      "There are very few rivers like this around the world."
     ]
    ],
-   "zh": "這樣子的河流在全世界非常地少見。"
+   "zh": "這樣子的河流在全世界非常地少見。",
+   "t": [
+    [
+     117.12
+    ]
+   ],
+   "e": [
+    [
+     131.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,21 @@
      "A river that turns on and off!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.19,
+     134.91,
+     138.65
+    ]
+   ],
+   "e": [
+    [
+     134.68,
+     137.38,
+     141.74
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -82,7 +164,8 @@
       "en": "Remember to turn it off before you go to bed.",
       "zh": "你睡覺之前要記得把它關掉。"
      }
-    ]
+    ],
+    "t": 150.86
    },
    {
     "word": "Turn off",
@@ -100,7 +183,8 @@
       "en": "But I did turn off the air conditioner.",
       "zh": "但是我有關掉冷氣機。"
      }
-    ]
+    ],
+    "t": 164.2
    },
    {
     "word": "Underground",
@@ -114,7 +198,8 @@
       "en": "No wonder plants here are so green.",
       "zh": "難怪這裡的植物都很綠。"
      }
-    ]
+    ],
+    "t": 176.62
    },
    {
     "word": "Start",
@@ -156,7 +241,8 @@
       "en": "start",
       "zh": "開始"
      }
-    ]
+    ],
+    "t": 194.12
    }
   ]
  },
@@ -164,18 +250,22 @@
   {
    "q": "What is strange about one river in America? A: The water turns on for 15 minutes, then turns off B: The water is purple and sweet C: The water makes a funny sound",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 230.85
   },
   {
    "q": "Why does the river turn on and turn off? A: A big bubble of air stops the water B: A person turns it on and off C: Elephants drink all the water",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.67
   },
   {
    "q": "How long does the river 'turn off' each time? A: 15 minutes B: 30 minutes C: One hour",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.22
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.906
 }

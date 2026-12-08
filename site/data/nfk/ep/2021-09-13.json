@@ -17,7 +17,25 @@
      "But my parents always tell me I shouldn't play video games for too long because it will make my eyes go bad and rot my brain."
     ]
    ],
-   "zh": "我爸媽都說玩太多電動遊戲會傷害眼睛，對腦袋也不好。"
+   "zh": "我爸媽都說玩太多電動遊戲會傷害眼睛，對腦袋也不好。",
+   "t": [
+    [
+     22.42,
+     26.0
+    ],
+    [
+     28.5
+    ]
+   ],
+   "e": [
+    [
+     25.65,
+     28.5
+    ],
+    [
+     40.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +47,25 @@
      "Some very smart researchers from around the world found out that video games can actually be really good for your brain!"
     ]
    ],
-   "zh": "有一些研究員發現電動遊戲其實對你的腦袋很好！"
+   "zh": "有一些研究員發現電動遊戲其實對你的腦袋很好！",
+   "t": [
+    [
+     48.34,
+     50.68
+    ],
+    [
+     52.16
+    ]
+   ],
+   "e": [
+    [
+     50.27,
+     52.16
+    ],
+    [
+     64.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,25 @@
      "Researchers found out that some people were actually able to think better after playing video games."
     ]
    ],
-   "zh": "研究顯示，打過電動之後，頭腦也會比較清楚。"
+   "zh": "研究顯示，打過電動之後，頭腦也會比較清楚。",
+   "t": [
+    [
+     71.84
+    ],
+    [
+     83.64,
+     87.3
+    ]
+   ],
+   "e": [
+    [
+     81.55
+    ],
+    [
+     86.91,
+     95.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +113,37 @@
      "Hmm…"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     102.36,
+     104.12,
+     116.68
+    ],
+    [
+     125.48,
+     132.72
+    ],
+    [
+     142.66,
+     149.25
+    ]
+   ],
+   "e": [
+    [
+     103.85,
+     112.69,
+     125.19
+    ],
+    [
+     126.85,
+     141.95
+    ],
+    [
+     146.39,
+     155.84
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -81,7 +165,8 @@
       "en": "Like what's good for the brain.",
       "zh": "比如說什麼對頭腦比較好。"
      }
-    ]
+    ],
+    "t": 155.84
    },
    {
     "word": "Brain",
@@ -103,7 +188,8 @@
       "en": "How does your brain still work?",
       "zh": "為什麼你的腦袋還是有用？"
      }
-    ]
+    ],
+    "t": 169.14
    },
    {
     "word": "Better",
@@ -117,7 +203,8 @@
       "en": "For me, walking is better.",
       "zh": "對我來說走路比較好。"
      }
-    ]
+    ],
+    "t": 193.0
    },
    {
     "word": "Smarter",
@@ -155,7 +242,8 @@
       "en": "smarter",
       "zh": "更聰明"
      }
-    ]
+    ],
+    "t": 206.26
    }
   ]
  },
@@ -167,7 +255,8 @@
     "The brain",
     "The hands"
    ],
-   "a": 1
+   "a": 1,
+   "t": 240.68
   },
   {
    "q": "What did studies show playing video games did to the brain?",
@@ -176,7 +265,8 @@
     "Made them smaller",
     "Made them dumber"
    ],
-   "a": 0
+   "a": 0,
+   "t": 255.32
   },
   {
    "q": "What didn't researchers say in the story?",
@@ -185,8 +275,10 @@
     "Video games make some people smarter",
     "Video games make some people think better"
    ],
-   "a": 0
+   "a": 0,
+   "t": 269.52
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.926
 }

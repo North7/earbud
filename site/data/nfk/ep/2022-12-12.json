@@ -14,7 +14,19 @@
      "It has sandy deserts, a big river called the Nile, snappy crocodiles, and lots of huge pyramids!"
     ]
    ],
-   "zh": "埃及有沙漠、尼羅河、鱷魚，還有超大的金字塔！"
+   "zh": "埃及有沙漠、尼羅河、鱷魚，還有超大的金字塔！",
+   "t": [
+    [
+     19.24,
+     23.34
+    ]
+   ],
+   "e": [
+    [
+     22.97,
+     31.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "Most of their pyramids were made long ago, in ancient times, out of big stone bricks."
     ]
    ],
-   "zh": "金字塔是古時候的埃及人用大石塊建造的。"
+   "zh": "金字塔是古時候的埃及人用大石塊建造的。",
+   "t": [
+    [
+     39.28
+    ]
+   ],
+   "e": [
+    [
+     46.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "One that is quite different…"
     ]
    ],
-   "zh": "現在，埃及蓋了一座新的，很特別的金字塔！"
+   "zh": "現在，埃及蓋了一座新的，很特別的金字塔！",
+   "t": [
+    [
+     52.7,
+     57.46
+    ]
+   ],
+   "e": [
+    [
+     57.35,
+     59.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +75,21 @@
      "It's taller than a three-story building!"
     ]
    ],
-   "zh": "蓋這座金字塔的磚塊很大，但不是石頭，而是由垃圾做成的！高度比三層樓還高！"
+   "zh": "蓋這座金字塔的磚塊很大，但不是石頭，而是由垃圾做成的！高度比三層樓還高！",
+   "t": [
+    [
+     65.72,
+     70.44,
+     73.58
+    ]
+   ],
+   "e": [
+    [
+     70.17,
+     73.03,
+     76.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +97,17 @@
      "It weighs 20 tons… that's the same as three elephants!"
     ]
    ],
-   "zh": "它有 20 噸重，跟三頭大象差不多！"
+   "zh": "它有 20 噸重，跟三頭大象差不多！",
+   "t": [
+    [
+     86.24
+    ]
+   ],
+   "e": [
+    [
+     90.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +117,21 @@
      "It's very polluted."
     ]
    ],
-   "zh": "這些垃圾都是從尼羅河裡面撿來的。尼羅河現在污染很嚴重。"
+   "zh": "這些垃圾都是從尼羅河裡面撿來的。尼羅河現在污染很嚴重。",
+   "t": [
+    [
+     95.96,
+     101.7,
+     105.38
+    ]
+   ],
+   "e": [
+    [
+     101.45,
+     105.05,
+     106.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +139,17 @@
      "The pyramid's builders don't just want to clean the Nile, they want to clean the whole planet…"
     ]
    ],
-   "zh": "蓋金字塔的人不只是想要把尼羅河清乾淨，還想要把全世界清乾淨！"
+   "zh": "蓋金字塔的人不只是想要把尼羅河清乾淨，還想要把全世界清乾淨！",
+   "t": [
+    [
+     124.22
+    ]
+   ],
+   "e": [
+    [
+     127.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +158,19 @@
      "Their job will be to clean the earth five days a week, every week, every year, for the next 100 years!"
     ]
    ],
-   "zh": "他們希望派清潔隊伍到世界各地，每一個星期花五天，持續一百年清理環境！"
+   "zh": "他們希望派清潔隊伍到世界各地，每一個星期花五天，持續一百年清理環境！",
+   "t": [
+    [
+     131.14,
+     134.94
+    ]
+   ],
+   "e": [
+    [
+     134.94,
+     143.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +179,19 @@
      "I wonder if they'll clean my bedroom for me too…"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.96,
+     160.48
+    ]
+   ],
+   "e": [
+    [
+     160.17,
+     163.93
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +213,8 @@
       "en": "Yeah, it's filled with trash.",
       "zh": "對啊，滿滿都是垃圾。"
      }
-    ]
+    ],
+    "t": 172.74
    },
    {
     "word": "clean",
@@ -129,7 +236,8 @@
       "en": "Me? No! I didn't grow up here.",
       "zh": "我？不會。我又不是在這裡長大的。"
      }
-    ]
+    ],
+    "t": 186.04
    },
    {
     "word": "building",
@@ -147,7 +255,8 @@
       "en": "He built many famous buildings.",
       "zh": "他蓋了很多有名的建築。"
      }
-    ]
+    ],
+    "t": 209.74
    },
    {
     "word": "made of",
@@ -181,7 +290,8 @@
       "en": "made of",
       "zh": "用某種材料做"
      }
-    ]
+    ],
+    "t": 223.52
    }
   ]
  },
@@ -189,18 +299,22 @@
   {
    "q": "What is Egypt's big river called? A: The Vile B: The Nile C: The Style",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.44
   },
   {
    "q": "How much does 20 tons weigh? A: The same as three elephants B: The same as three crocodiles C: The same as three pyramids",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 264.18
   },
   {
    "q": "How long do they want teams cleaning the earth? A: 100 days B: 100 months C: 100 years",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 279.71
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.952
 }

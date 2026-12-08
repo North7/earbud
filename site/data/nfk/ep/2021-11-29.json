@@ -26,7 +26,43 @@
      "That's right - there are over a million alligators in the US state of"
     ]
    ],
-   "zh": "Florida.美國佛州，有超過一百萬隻鱷魚。"
+   "zh": "Florida.美國佛州，有超過一百萬隻鱷魚。",
+   "t": [
+    [
+     19.43,
+     21.57
+    ],
+    [
+     29.77,
+     31.07,
+     32.43,
+     34.93
+    ],
+    [
+     36.81
+    ],
+    [
+     42.09
+    ]
+   ],
+   "e": [
+    [
+     21.57,
+     28.68
+    ],
+    [
+     30.86,
+     32.12,
+     34.48,
+     36.4
+    ],
+    [
+     41.52
+    ],
+    [
+     47.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +79,35 @@
      "Some can run about 50 kilometers an hour."
     ]
    ],
-   "zh": "鱷魚跑起來的速度很快，時速可以高達50公里！"
+   "zh": "鱷魚跑起來的速度很快，時速可以高達50公里！",
+   "t": [
+    [
+     52.17
+    ],
+    [
+     55.45
+    ],
+    [
+     60.03
+    ],
+    [
+     63.63
+    ]
+   ],
+   "e": [
+    [
+     55.45
+    ],
+    [
+     59.7
+    ],
+    [
+     63.22
+    ],
+    [
+     67.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +118,23 @@
      "It was two-meters long. 在"
     ]
    ],
-   "zh": "Florida，有一個人發現他鄰居的院子，有一隻兩公尺長的鱷魚！"
+   "zh": "Florida，有一個人發現他鄰居的院子，有一隻兩公尺長的鱷魚！",
+   "t": [
+    [
+     73.43
+    ],
+    [
+     80.71
+    ]
+   ],
+   "e": [
+    [
+     80.22
+    ],
+    [
+     83.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +145,23 @@
      "He used a garbage can to catch the alligator."
     ]
    ],
-   "zh": "但是Eugene 沒有逃跑，而是用大垃圾桶把鱷魚抓起來。"
+   "zh": "但是Eugene 沒有逃跑，而是用大垃圾桶把鱷魚抓起來。",
+   "t": [
+    [
+     91.35
+    ],
+    [
+     99.29
+    ]
+   ],
+   "e": [
+    [
+     94.86
+    ],
+    [
+     104.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +180,39 @@
      "Then he rolled the garbage can to a pond and let the alligator go in the water."
     ]
    ],
-   "zh": "Eugene 把鱷魚弄進垃圾桶裡，蓋上蓋子，然後把桶子推到水池邊，讓鱷魚回到水裡。"
+   "zh": "Eugene 把鱷魚弄進垃圾桶裡，蓋上蓋子，然後把桶子推到水池邊，讓鱷魚回到水裡。",
+   "t": [
+    [
+     106.43,
+     110.17
+    ],
+    [
+     113.09,
+     116.19
+    ],
+    [
+     118.99
+    ],
+    [
+     125.38
+    ]
+   ],
+   "e": [
+    [
+     109.82,
+     112.76
+    ],
+    [
+     115.82,
+     118.62
+    ],
+    [
+     123.82
+    ],
+    [
+     132.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +220,17 @@
      "I'm glad Taiwan doesn't have any alligators!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.14
+    ]
+   ],
+   "e": [
+    [
+     148.07
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +248,8 @@
       "en": "sorry.",
       "zh": "真抱歉。"
      }
-    ]
+    ],
+    "t": 160.98
    },
    {
     "word": "Fast",
@@ -128,7 +267,8 @@
       "en": "",
       "zh": "這我不確定。"
      }
-    ]
+    ],
+    "t": 177.82
    },
    {
     "word": "Catch",
@@ -138,7 +278,8 @@
       "en": "turtle.",
       "zh": "兩條魚和一隻烏龜。"
      }
-    ]
+    ],
+    "t": 207.2
    },
    {
     "word": "Strong",
@@ -152,7 +293,8 @@
       "en": "",
       "zh": "來一起讀單字。Trash垃圾 fast很快地 catch抓住 strong強壯的"
      }
-    ]
+    ],
+    "t": 221.89
    }
   ]
  },
@@ -160,18 +302,22 @@
   {
    "q": "Where did Eugene see the alligator? A: In some water near his home B: In a garbage can C: Around his neighbor's home",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 236.58
   },
   {
    "q": "How fast can alligators run? A: About 5 kilometers an hour B: About 15 kilometers an hour C: About 50 kilometers an hour",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 252.07
   },
   {
    "q": "What did Eugene do with the alligator? A: He let it go in a pond. B: He took it to a zoo. C: He gave it to his neighbor.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.962
 }

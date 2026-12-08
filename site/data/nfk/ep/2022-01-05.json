@@ -18,7 +18,27 @@
      "A space hotel is going to open in 2027!"
     ]
    ],
-   "zh": "2027年有一些人可能會去太空旅館度假。"
+   "zh": "2027年有一些人可能會去太空旅館度假。",
+   "t": [
+    [
+     21.29,
+     24.85
+    ],
+    [
+     29.52,
+     34.19
+    ]
+   ],
+   "e": [
+    [
+     24.48,
+     29.52
+    ],
+    [
+     34.19,
+     38.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "You will be able to look out the window and see Earth far below you."
     ]
    ],
-   "zh": "從窗戶看出去就會看到地球。"
+   "zh": "從窗戶看出去就會看到地球。",
+   "t": [
+    [
+     44.37
+    ]
+   ],
+   "e": [
+    [
+     50.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +67,23 @@
      "The space hotel will look like a Ferris wheel."
     ]
    ],
-   "zh": "這個太空旅館看起來就像一座摩天輪。"
+   "zh": "這個太空旅館看起來就像一座摩天輪。",
+   "t": [
+    [
+     54.47
+    ],
+    [
+     56.03
+    ]
+   ],
+   "e": [
+    [
+     55.74
+    ],
+    [
+     60.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +91,17 @@
      "The hotel will spin like a Ferris wheel, and that will give the people inside some gravity so you won't fly away all the time."
     ]
    ],
-   "zh": "它像摩天輪一樣旋轉產生引力，裡面的人才不會一直飄起來。"
+   "zh": "它像摩天輪一樣旋轉產生引力，裡面的人才不會一直飄起來。",
+   "t": [
+    [
+     65.07
+    ]
+   ],
+   "e": [
+    [
+     76.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,25 @@
      "You could jump super high and super far!"
     ]
    ],
-   "zh": "因為引力不大所以你會感覺輕輕飄飄，打籃球就可以跳得又高又遠喔！"
+   "zh": "因為引力不大所以你會感覺輕輕飄飄，打籃球就可以跳得又高又遠喔！",
+   "t": [
+    [
+     83.03
+    ],
+    [
+     97.49,
+     103.13
+    ]
+   ],
+   "e": [
+    [
+     96.72
+    ],
+    [
+     102.38,
+     107.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +141,21 @@
      "The cost for flying in a rocket and staying at the space hotel for three days is $140 million NT dollars!"
     ]
    ],
-   "zh": "但是搭火箭去住太空旅館三天要1.4億台幣！"
+   "zh": "但是搭火箭去住太空旅館三天要1.4億台幣！",
+   "t": [
+    [
+     112.0,
+     120.87,
+     125.21
+    ]
+   ],
+   "e": [
+    [
+     120.87,
+     125.04,
+     136.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +165,21 @@
      "Well, let's hope someday it gets cheaper."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.83,
+     147.49,
+     150.15
+    ]
+   ],
+   "e": [
+    [
+     147.49,
+     150.15,
+     153.42
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +201,8 @@
       "en": "It's expensive and dangerous.",
       "zh": "它很貴並且很危險。"
      }
-    ]
+    ],
+    "t": 162.55
    },
    {
     "word": "Space",
@@ -113,7 +216,8 @@
       "en": "No, I'll just stay here and watch the moon.",
       "zh": "不想，我只想待在這裡賞月。"
      }
-    ]
+    ],
+    "t": 177.19
    },
    {
     "word": "Gravity",
@@ -135,7 +239,8 @@
       "en": "I don't want things floating around!",
       "zh": "我可不要東西飄來飄去！"
      }
-    ]
+    ],
+    "t": 191.39
    },
    {
     "word": "Hotel",
@@ -169,7 +274,8 @@
       "en": "hotel",
       "zh": "旅館"
      }
-    ]
+    ],
+    "t": 210.25
    }
   ]
  },
@@ -177,18 +283,22 @@
   {
    "q": "What is the space hotel going to look like? A: A swimming pool B: A Ferris wheel C: A rocket",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 239.45
   },
   {
    "q": "How much is a 3-day stay going to cost? A: About NT$140 million! B: About NT$400! C: About NT$400,000!",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.99
   },
   {
    "q": "What is one fun thing you can do at the space hotel? A: Play basketball in low gravity B: Ride a horse C: Shoot a bow and arrow",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.03
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.91
 }

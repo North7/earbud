@@ -14,7 +14,19 @@
      "Today is the International Day of Charity."
     ]
    ],
-   "zh": "今天是國際慈善日！"
+   "zh": "今天是國際慈善日！",
+   "t": [
+    [
+     19.41,
+     20.73
+    ]
+   ],
+   "e": [
+    [
+     20.64,
+     24.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +40,29 @@
      "This is called \"fundraising\"."
     ]
    ],
-   "zh": "Fundraising 就是募款，有一些人會募款幫助其他的人。"
+   "zh": "Fundraising 就是募款，有一些人會募款幫助其他的人。",
+   "t": [
+    [
+     28.57,
+     33.97
+    ],
+    [
+     42.95,
+     48.29,
+     53.73
+    ]
+   ],
+   "e": [
+    [
+     33.7,
+     42.08
+    ],
+    [
+     47.78,
+     53.32,
+     55.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "Last month there was a big charity fundraising event in the USA, called the \"Chicago Ducky Derby\"!"
     ]
    ],
-   "zh": "上個月，美國有一個大型募款活動。"
+   "zh": "上個月，美國有一個大型募款活動。",
+   "t": [
+    [
+     63.01
+    ]
+   ],
+   "e": [
+    [
+     71.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +88,17 @@
      "Anyone who wanted to take part had to pay for a toy duck first."
     ]
    ],
-   "zh": "參加比賽的人都要買一隻玩具鴨。"
+   "zh": "參加比賽的人都要買一隻玩具鴨。",
+   "t": [
+    [
+     76.09
+    ]
+   ],
+   "e": [
+    [
+     81.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +106,17 @@
      "75,005 toy ducks were thrown into the river, and they made lots of money for charity!"
     ]
    ],
-   "zh": "七萬五千零五隻玩具鴨子下水比賽，募到好多錢！"
+   "zh": "七萬五千零五隻玩具鴨子下水比賽，募到好多錢！",
+   "t": [
+    [
+     89.51
+    ]
+   ],
+   "e": [
+    [
+     96.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +124,17 @@
      "They were raising money for a charity called the 'Special Olympics', which helps people with learning difficulties take part in sports."
     ]
    ],
-   "zh": "這個活動是為特殊奧林匹克募款，幫助有學習障礙的人也可以參加運動會。"
+   "zh": "這個活動是為特殊奧林匹克募款，幫助有學習障礙的人也可以參加運動會。",
+   "t": [
+    [
+     103.51
+    ]
+   ],
+   "e": [
+    [
+     114.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +147,27 @@
      "Charities always need help, and helping others makes you feel really great too!"
     ]
    ],
-   "zh": "你也可以上網找找慈善機構，幫助別人的感覺真的很棒！"
+   "zh": "你也可以上網找找慈善機構，幫助別人的感覺真的很棒！",
+   "t": [
+    [
+     124.25
+    ],
+    [
+     133.19,
+     135.77,
+     142.09
+    ]
+   ],
+   "e": [
+    [
+     132.56
+    ],
+    [
+     135.77,
+     141.5,
+     149.08
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +189,8 @@
       "en": "Yeah, I pay for the ducks.",
       "zh": "對啊，我替鴨子付錢。"
      }
-    ]
+    ],
+    "t": 164.37
    },
    {
     "word": "pay",
@@ -113,7 +208,8 @@
       "en": "No, the ducks swim.",
       "zh": "不是跑，鴨子游泳。"
      }
-    ]
+    ],
+    "t": 182.11
    },
    {
     "word": "charity",
@@ -131,7 +227,8 @@
       "en": "A charity for protecting animals.",
       "zh": "是保護動物慈善團體。"
      }
-    ]
+    ],
+    "t": 192.43
    },
    {
     "word": "raise money",
@@ -169,7 +266,8 @@
       "en": "raise money",
       "zh": "募款"
      }
-    ]
+    ],
+    "t": 207.35
    }
   ]
  },
@@ -177,18 +275,22 @@
   {
    "q": "What holiday is today? A: Halloween B: New Year's Day C: The International Day of Charity",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 245.25
   },
   {
    "q": "How many ducks were racing in the Chicago Ducky Derby? A: 5 B: 75,000 C: 75,005",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 256.71
   },
   {
    "q": "What were all the ducks racing on? A: A road B: A river C: A giant's foot",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.83
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.911
 }

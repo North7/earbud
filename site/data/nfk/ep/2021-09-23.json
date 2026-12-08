@@ -14,7 +14,19 @@
      "They keep us company, help us with all sorts of jobs, and, well, just make us happy!"
     ]
    ],
-   "zh": "狗狗是人類最好的朋友，牠會讓我們開心！"
+   "zh": "狗狗是人類最好的朋友，牠會讓我們開心！",
+   "t": [
+    [
+     21.65,
+     27.89
+    ]
+   ],
+   "e": [
+    [
+     27.89,
+     36.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "They say dogs know when you're happy or sad, and will respond."
     ]
    ],
-   "zh": "養狗的人都認為他們的狗很聰明，聽得懂他們說的話。"
+   "zh": "養狗的人都認為他們的狗很聰明，聽得懂他們說的話。",
+   "t": [
+    [
+     40.69,
+     46.89,
+     52.49
+    ]
+   ],
+   "e": [
+    [
+     46.26,
+     52.49,
+     58.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "Dogs can actually understand people's actions, much more than other animals can."
     ]
    ],
-   "zh": "新研究發現，狗狗真的懂人類的動作。"
+   "zh": "新研究發現，狗狗真的懂人類的動作。",
+   "t": [
+    [
+     65.17,
+     70.13
+    ]
+   ],
+   "e": [
+    [
+     69.9,
+     77.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +84,27 @@
      "Even chimpanzees can't do this, and they are humans' closest relative."
     ]
    ],
-   "zh": "假如你用手指指一樣東西，狗狗會知道你指的是那一樣東西。這種事野狼不會，連最接近人類的黑猩猩都不會。"
+   "zh": "假如你用手指指一樣東西，狗狗會知道你指的是那一樣東西。這種事野狼不會，連最接近人類的黑猩猩都不會。",
+   "t": [
+    [
+     81.75,
+     86.69,
+     92.99
+    ],
+    [
+     96.91
+    ]
+   ],
+   "e": [
+    [
+     86.1,
+     92.3,
+     96.4
+    ],
+    [
+     102.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "It's not just something dogs learn from their owners."
     ]
    ],
-   "zh": "研究人員認為這個能力是遺傳的，不是學來的。"
+   "zh": "研究人員認為這個能力是遺傳的，不是學來的。",
+   "t": [
+    [
+     116.41,
+     123.75,
+     129.27
+    ]
+   ],
+   "e": [
+    [
+     123.2,
+     128.7,
+     132.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "If you have a dog, tell them you love them!"
     ]
    ],
-   "zh": "They do understand you! 狗狗真的是我們最好的朋友！"
+   "zh": "They do understand you! 狗狗真的是我們最好的朋友！",
+   "t": [
+    [
+     139.01,
+     142.49
+    ]
+   ],
+   "e": [
+    [
+     141.98,
+     145.8
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +171,8 @@
       "en": "Yeah, I know what you mean.",
       "zh": "是啊，我懂你的意思。"
      }
-    ]
+    ],
+    "t": 161.21
    },
    {
     "word": "Animal",
@@ -105,7 +190,8 @@
       "en": "They can tell if you're angry or happy.",
       "zh": "你是在生氣還是高興，牠們都看得出來。"
      }
-    ]
+    ],
+    "t": 176.17
    },
    {
     "word": "Learn",
@@ -123,7 +209,8 @@
       "en": "I think my dog learned it from me.",
       "zh": "我想我的狗是跟我學的。"
      }
-    ]
+    ],
+    "t": 191.95
    },
    {
     "word": "Friend",
@@ -157,7 +244,8 @@
       "en": "friend",
       "zh": "朋友"
      }
-    ]
+    ],
+    "t": 208.15
    }
   ]
  },
@@ -169,7 +257,8 @@
     "Cats",
     "Bananas"
    ],
-   "a": 0
+   "a": 0,
+   "t": 240.51
   },
   {
    "q": "What did research discover about them?",
@@ -178,7 +267,8 @@
     "Dogs really love sniffing things.",
     "Dogs are not as smart as we thought."
    ],
-   "a": 0
+   "a": 0,
+   "t": 253.17
   },
   {
    "q": "What do people call dogs?",
@@ -187,8 +277,10 @@
     "Man's best friend",
     "Worse than cats"
    ],
-   "a": 1
+   "a": 1,
+   "t": 270.24
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.919
 }

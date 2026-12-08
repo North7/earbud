@@ -13,7 +13,17 @@
      "Have you ever gone camping?"
     ]
    ],
-   "zh": "你有去露營過嗎？"
+   "zh": "你有去露營過嗎？",
+   "t": [
+    [
+     20.52
+    ]
+   ],
+   "e": [
+    [
+     22.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "It's great to sleep in a tent and hear the sounds of nature."
     ]
    ],
-   "zh": "睡在帳篷裡，聽大自然的聲音，感覺很棒。"
+   "zh": "睡在帳篷裡，聽大自然的聲音，感覺很棒。",
+   "t": [
+    [
+     24.98,
+     27.08
+    ]
+   ],
+   "e": [
+    [
+     26.73,
+     31.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +55,23 @@
      "Yeah, a church!"
     ]
    ],
-   "zh": "在英國，有的人會去教堂露營。"
+   "zh": "在英國，有的人會去教堂露營。",
+   "t": [
+    [
+     38.12,
+     44.6,
+     49.88,
+     54.54
+    ]
+   ],
+   "e": [
+    [
+     44.25,
+     49.35,
+     52.59,
+     56.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,21 @@
      "Some of the churches are so old they have bats in them."
     ]
    ],
-   "zh": "有一些很老的教堂裡甚至有蝙蝠。"
+   "zh": "有一些很老的教堂裡甚至有蝙蝠。",
+   "t": [
+    [
+     60.18,
+     64.94,
+     69.4
+    ]
+   ],
+   "e": [
+    [
+     64.41,
+     69.05,
+     74.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +109,29 @@
      "So, champing is a new word."
     ]
    ],
-   "zh": "Champing這個新的英文字，是把教堂church和露營camping兩個字拼在一起。"
+   "zh": "Champing這個新的英文字，是把教堂church和露營camping兩個字拼在一起。",
+   "t": [
+    [
+     79.32
+    ],
+    [
+     85.36,
+     88.92,
+     91.4,
+     97.6
+    ]
+   ],
+   "e": [
+    [
+     84.79
+    ],
+    [
+     88.73,
+     91.21,
+     97.05,
+     100.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,17 @@
      "When you go champing in England, there are beds in the church."
     ]
    ],
-   "zh": "在英國去champing的時候，教堂裡面有床。"
+   "zh": "在英國去champing的時候，教堂裡面有床。",
+   "t": [
+    [
+     109.5
+    ]
+   ],
+   "e": [
+    [
+     115.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "They have batteries."
     ]
    ],
-   "zh": "也有椅子和蠟燭，但是蠟燭不是真的，是用電池的。"
+   "zh": "也有椅子和蠟燭，但是蠟燭不是真的，是用電池的。",
+   "t": [
+    [
+     121.26,
+     124.64,
+     127.66
+    ]
+   ],
+   "e": [
+    [
+     124.39,
+     127.27,
+     128.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "There is also a toilet, but no shower."
     ]
    ],
-   "zh": "也有馬桶，但是沒有地方洗澡。"
+   "zh": "也有馬桶，但是沒有地方洗澡。",
+   "t": [
+    [
+     136.6
+    ]
+   ],
+   "e": [
+    [
+     139.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +200,19 @@
      "Would you like to try \"champing?\""
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.82,
+     145.08
+    ]
+   ],
+   "e": [
+    [
+     145.08,
+     147.41
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +234,8 @@
       "en": "This will be different.",
       "zh": "這次會不一樣。"
      }
-    ]
+    ],
+    "t": 157.53
    },
    {
     "word": "Church",
@@ -136,7 +257,8 @@
       "en": "I won't be able to sleep before God.",
       "zh": "我在神的面前會睡不著。"
      }
-    ]
+    ],
+    "t": 174.27
    },
    {
     "word": "Sleep",
@@ -154,7 +276,8 @@
       "en": "No, not in a church.",
       "zh": "不，教堂裡不行。"
      }
-    ]
+    ],
+    "t": 193.23
    },
    {
     "word": "Tent",
@@ -188,7 +311,8 @@
       "en": "tent",
       "zh": "帳篷"
      }
-    ]
+    ],
+    "t": 208.55
    }
   ]
  },
@@ -196,18 +320,22 @@
   {
    "q": "Where can people go camping in a church? A: In America B: In England C: In Canada",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 240.71
   },
   {
    "q": "What can you NOT do when you go camping in a church? A: Go to the toilet B: Sleep on a bed C: Take a shower",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 253.94
   },
   {
    "q": "What is camping in a church called? A: \"Church Camp\" B: \"Champing\" C: \"Churching\"",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.1
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

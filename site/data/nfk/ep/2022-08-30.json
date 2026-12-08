@@ -21,7 +21,33 @@
      "And it's important for all of us to stay healthy and drink lots of water."
     ]
    ],
-   "zh": "地球越來越熱，我們要保持健康，也要多喝水！"
+   "zh": "地球越來越熱，我們要保持健康，也要多喝水！",
+   "t": [
+    [
+     10.51,
+     21.03,
+     22.77,
+     25.43,
+     28.09
+    ],
+    [
+     29.37,
+     33.69
+    ]
+   ],
+   "e": [
+    [
+     21.03,
+     22.6,
+     24.2,
+     28.09,
+     29.06
+    ],
+    [
+     33.64,
+     38.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,25 @@
      "The weather is changing because of all the pollution people have been making for many, many years."
     ]
    ],
-   "zh": "Climate 就是氣候，人類製造太多汙染造成氣候變遷。"
+   "zh": "Climate 就是氣候，人類製造太多汙染造成氣候變遷。",
+   "t": [
+    [
+     43.57
+    ],
+    [
+     48.13,
+     49.63
+    ]
+   ],
+   "e": [
+    [
+     47.76
+    ],
+    [
+     49.63,
+     56.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +86,19 @@
      "One kind is \"plastic waste\"."
     ]
    ],
-   "zh": "其中一種汙染是塑膠垃圾。"
+   "zh": "其中一種汙染是塑膠垃圾。",
+   "t": [
+    [
+     64.31,
+     69.27
+    ]
+   ],
+   "e": [
+    [
+     69.04,
+     71.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +108,21 @@
      "And the plastic won't pollute our planet."
     ]
    ],
-   "zh": "假如有人買瓶裝水，喝完之後亂丟就是一種浪費，但如果能重複利用，它就不是垃圾了！"
+   "zh": "假如有人買瓶裝水，喝完之後亂丟就是一種浪費，但如果能重複利用，它就不是垃圾了！",
+   "t": [
+    [
+     74.81,
+     84.13,
+     89.67
+    ]
+   ],
+   "e": [
+    [
+     83.68,
+     89.36,
+     92.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +131,19 @@
      "Taiwan has a free mobile app, to help you find over 8000 spots to refill your water bottles!"
     ]
    ],
-   "zh": "台灣現在有一款免費的App，能帶你找到八千多個裝水的地方！"
+   "zh": "台灣現在有一款免費的App，能帶你找到八千多個裝水的地方！",
+   "t": [
+    [
+     104.57,
+     106.99
+    ]
+   ],
+   "e": [
+    [
+     106.44,
+     114.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +151,17 @@
      "Folks in Taiwan used to leave tea pots filled with water outside for thirsty passers-by to drink, so that everyone could be safe in the heat."
     ]
    ],
-   "zh": "奉茶是從前大家會在路邊放水壺，讓路過的人喝水解渴。"
+   "zh": "奉茶是從前大家會在路邊放水壺，讓路過的人喝水解渴。",
+   "t": [
+    [
+     121.33
+    ]
+   ],
+   "e": [
+    [
+     131.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +173,25 @@
      "The app has already saved more than 450,000 plastic bottles!"
     ]
    ],
-   "zh": "這個叫做奉茶行動的App，已經省下四十五萬個寶特瓶！"
+   "zh": "這個叫做奉茶行動的App，已經省下四十五萬個寶特瓶！",
+   "t": [
+    [
+     140.21
+    ],
+    [
+     144.13,
+     147.81
+    ]
+   ],
+   "e": [
+    [
+     142.54
+    ],
+    [
+     147.12,
+     153.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +199,17 @@
      "With everyone working together, we can all help to stop climate change."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     160.91
+    ]
+   ],
+   "e": [
+    [
+     166.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -119,7 +239,8 @@
       "en": "Yeah, it should work.",
       "zh": "沒錯，這應該有用。"
      }
-    ]
+    ],
+    "t": 174.45
    },
    {
     "word": "drink",
@@ -137,7 +258,8 @@
       "en": "We have more.",
       "zh": "我們還有。"
      }
-    ]
+    ],
+    "t": 192.93
    },
    {
     "word": "bottle",
@@ -155,7 +277,8 @@
       "en": "Good! I always have a bottle in my bag.",
       "zh": "真好，我的袋子裡永遠有個瓶子。"
      }
-    ]
+    ],
+    "t": 204.75
    },
    {
     "word": "pollute",
@@ -193,7 +316,8 @@
       "en": "pollute",
       "zh": "汙染"
      }
-    ]
+    ],
+    "t": 218.81
    }
   ]
  },
@@ -201,18 +325,22 @@
   {
    "q": "What should you do to stay healthy in the heat? A: Run up a big mountain B: Drink lots of water C: Fall asleep in the sunshine",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 247.47
   },
   {
    "q": "What is it called when pollution changes the weather? A: Tea service B: Climate change C: Dave",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 260.87
   },
   {
    "q": "How many plastic bottles has this app saved so far? A: More than 450,000 B: Less than 450,000 C: Exactly 450,000",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.93
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

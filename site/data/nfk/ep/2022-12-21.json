@@ -19,7 +19,29 @@
      "Ahhhh."
     ]
    ],
-   "zh": "小黑，你把我最愛的杯子打破了！"
+   "zh": "小黑，你把我最愛的杯子打破了！",
+   "t": [
+    [
+     10.23,
+     20.46,
+     21.74,
+     22.42,
+     23.6,
+     25.46,
+     29.05
+    ]
+   ],
+   "e": [
+    [
+     20.46,
+     21.74,
+     22.42,
+     23.33,
+     24.43,
+     28.13,
+     32.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +49,17 @@
      "Sometimes my dog can be naughty, just like a little kid!"
     ]
    ],
-   "zh": "我的狗狗有時候很頑皮，就像小孩一樣。"
+   "zh": "我的狗狗有時候很頑皮，就像小孩一樣。",
+   "t": [
+    [
+     32.64
+    ]
+   ],
+   "e": [
+    [
+     37.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +69,21 @@
      "And she never eats my money."
     ]
    ],
-   "zh": "小黑平常很乖，不太會叫、很友善，而且不會吃我的錢。"
+   "zh": "小黑平常很乖，不太會叫、很友善，而且不會吃我的錢。",
+   "t": [
+    [
+     42.22,
+     45.16,
+     48.1
+    ]
+   ],
+   "e": [
+    [
+     44.87,
+     47.83,
+     50.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +98,31 @@
      "In the video she was very sad because her dog chewed up and ate about 2,000 U.S. dollars… that's over 60,000 NT"
     ]
    ],
-   "zh": "!上個月，美國有一個女生拍了一支影片，因為她的狗狗吃了她的兩千塊美金，這樣換算成台幣有六萬多塊！"
+   "zh": "!上個月，美國有一個女生拍了一支影片，因為她的狗狗吃了她的兩千塊美金，這樣換算成台幣有六萬多塊！",
+   "t": [
+    [
+     57.9,
+     59.5,
+     60.82,
+     62.14
+    ],
+    [
+     64.8,
+     68.7
+    ]
+   ],
+   "e": [
+    [
+     59.27,
+     60.31,
+     62.14,
+     64.47
+    ],
+    [
+     68.61,
+     80.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +133,23 @@
      "The dog had chewed and eaten most of the money!"
     ]
    ],
-   "zh": "錢原本放在桌上，當他們夫妻倆出門一陣子回家以後，發現狗狗把很多錢都吃掉了！"
+   "zh": "錢原本放在桌上，當他們夫妻倆出門一陣子回家以後，發現狗狗把很多錢都吃掉了！",
+   "t": [
+    [
+     92.46,
+     95.68,
+     103.16,
+     104.64
+    ]
+   ],
+   "e": [
+    [
+     95.51,
+     102.89,
+     104.43,
+     108.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +157,17 @@
      "She said she was sad, but of course, she understands it wasn't the dog's fault."
     ]
    ],
-   "zh": "她說她很難過，但是她知道這不是狗狗的錯。"
+   "zh": "她說她很難過，但是她知道這不是狗狗的錯。",
+   "t": [
+    [
+     119.7
+    ]
+   ],
+   "e": [
+    [
+     125.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +176,19 @@
      "The man and woman used sticky tape to put their money back together, and took it to the bank to swap the ripped money for new money."
     ]
    ],
-   "zh": "幸好，他們有救回一些錢。他們用膠帶把一些鈔票黏起來，拿去銀行換了新鈔。"
+   "zh": "幸好，他們有救回一些錢。他們用膠帶把一些鈔票黏起來，拿去銀行換了新鈔。",
+   "t": [
+    [
+     131.4,
+     136.4
+    ]
+   ],
+   "e": [
+    [
+     135.99,
+     146.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +196,17 @@
      "So remember, be kind to animals, even when they are naughty… and, if you have a dog, don't leave money on the table!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.38
+    ]
+   ],
+   "e": [
+    [
+     164.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +228,8 @@
       "en": "He likes all my friends.",
       "zh": "他喜歡我所有的朋友。"
      }
-    ]
+    ],
+    "t": 173.32
    },
    {
     "word": "chew",
@@ -136,7 +255,8 @@
       "en": "I guess so. He chewed it to pieces.",
       "zh": "我想是，他把皮包啃得破破爛爛的。"
      }
-    ]
+    ],
+    "t": 186.2
    },
    {
     "word": "sad",
@@ -154,7 +274,8 @@
       "en": "She loved that bag.",
       "zh": "她很愛那個包。"
      }
-    ]
+    ],
+    "t": 208.74
    },
    {
     "word": "money",
@@ -192,7 +313,8 @@
       "en": "money",
       "zh": "金錢"
      }
-    ]
+    ],
+    "t": 223.9
    }
   ]
  },
@@ -200,18 +322,22 @@
   {
    "q": "When was the woman's video made? A: Last year B: Last month C: Last Christmas",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 250.98
   },
   {
    "q": "How much money did the dog eat? A: 2000 U.S. Dollars B: 2 U.S. Dollars C: 200,000 U.S. Dollars",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.78
   },
   {
    "q": "How did they fix some of the cash? A: Glue B: Safety pins C: Sticky tape",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 277.06
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.904
 }

@@ -19,7 +19,27 @@
      "The typhoon destroyed an elementary school sports field!"
     ]
    ],
-   "zh": "2004 年有一個大颱風襲擊台灣，台中受到很大損失，一座小學操場被風雨毀掉!"
+   "zh": "2004 年有一個大颱風襲擊台灣，台中受到很大損失，一座小學操場被風雨毀掉!",
+   "t": [
+    [
+     21.64,
+     26.82,
+     29.22,
+     33.0,
+     37.36,
+     41.22
+    ]
+   ],
+   "e": [
+    [
+     26.27,
+     28.83,
+     32.31,
+     36.61,
+     40.71,
+     45.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +51,25 @@
      "They took care of family and friends who were hurt."
     ]
    ],
-   "zh": "台中人努力重建城市，他們清理道路、重新蓋大樓，還有照顧受傷的民眾。"
+   "zh": "台中人努力重建城市，他們清理道路、重新蓋大樓，還有照顧受傷的民眾。",
+   "t": [
+    [
+     51.02,
+     60.82,
+     65.52,
+     68.44,
+     70.82
+    ]
+   ],
+   "e": [
+    [
+     60.82,
+     64.53,
+     67.31,
+     70.09,
+     74.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,23 @@
      "They took a lot of time."
     ]
    ],
-   "zh": "而那座小學也試著修理操場，但是問題太多了，花了很多時間。"
+   "zh": "而那座小學也試著修理操場，但是問題太多了，花了很多時間。",
+   "t": [
+    [
+     83.98,
+     89.46,
+     92.28,
+     94.38
+    ]
+   ],
+   "e": [
+    [
+     89.13,
+     91.97,
+     94.11,
+     96.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +105,19 @@
      "And it's an exciting time for the school and the local people!"
     ]
    ],
-   "zh": "現在過了 21 年，學校迎接一個讓人興奮的時刻!"
+   "zh": "現在過了 21 年，學校迎接一個讓人興奮的時刻!",
+   "t": [
+    [
+     104.28,
+     109.2
+    ]
+   ],
+   "e": [
+    [
+     109.2,
+     115.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,23 @@
      "After waiting for so long, the kids and the local people will be able to enjoy having a sports field."
     ]
    ],
-   "zh": "今年年底學校會有新操場！學生和當地民眾終於能好好享受運動。"
+   "zh": "今年年底學校會有新操場！學生和當地民眾終於能好好享受運動。",
+   "t": [
+    [
+     122.46
+    ],
+    [
+     128.94
+    ]
+   ],
+   "e": [
+    [
+     128.73
+    ],
+    [
+     137.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +152,17 @@
      "Everyone can have fun together at Taichung's newest school sports field!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.24
+    ]
+   ],
+   "e": [
+    [
+     151.88
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +184,8 @@
       "en": "Well, it's not that bad.",
       "zh": "也沒那麼糟糕。"
      }
-    ]
+    ],
+    "t": 151.88
    },
    {
     "word": "hurt",
@@ -110,7 +203,8 @@
       "en": "I hope no children got hurt.",
       "zh": "希望沒有小孩受傷。"
      }
-    ]
+    ],
+    "t": 175.66
    },
    {
     "word": "clean up",
@@ -124,7 +218,8 @@
       "en": "Workers must be very busy today.",
       "zh": "工人今天一定都很忙。"
      }
-    ]
+    ],
+    "t": 189.2
    },
    {
     "word": "hit",
@@ -150,7 +245,8 @@
       "en": "field",
       "zh": "操場 hurt受傷的 clean up清理 hit打擊"
      }
-    ]
+    ],
+    "t": 203.7
    }
   ]
  },
@@ -162,7 +258,8 @@
     "2021",
     "2024"
    ],
-   "a": 0
+   "a": 0,
+   "t": 238.56
   },
   {
    "q": "What did the big typhoon do to a school sports field?",
@@ -171,7 +268,8 @@
     "Destroyed it",
     "Fixed it"
    ],
-   "a": 1
+   "a": 1,
+   "t": 253.92
   },
   {
    "q": "When can people enjoy the new sports field?",
@@ -180,8 +278,10 @@
     "At the end of this year",
     "At the end of next year"
    ],
-   "a": 1
+   "a": 1,
+   "t": 267.98
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

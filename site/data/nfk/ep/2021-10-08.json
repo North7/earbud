@@ -17,7 +17,25 @@
      "Did you know that sitting too long is not good for your body?"
     ]
    ],
-   "zh": "你知道坐太久對身體不好嗎？"
+   "zh": "你知道坐太久對身體不好嗎？",
+   "t": [
+    [
+     22.79,
+     26.93
+    ],
+    [
+     34.01
+    ]
+   ],
+   "e": [
+    [
+     26.04,
+     33.6
+    ],
+    [
+     39.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +47,25 @@
      "Scientists have done studies that prove if you sit for hours and hours, you"
     ]
    ],
-   "zh": "are hurting your body. 科學家說坐太久會傷害身體。"
+   "zh": "are hurting your body. 科學家說坐太久會傷害身體。",
+   "t": [
+    [
+     43.41,
+     54.73
+    ],
+    [
+     55.59
+    ]
+   ],
+   "e": [
+    [
+     54.26,
+     55.44
+    ],
+    [
+     64.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "But a lot of people need to sit for a very long time, for work, or for"
     ]
    ],
-   "zh": "school. 但是很多人因為工作或是上課，需要一直坐著。"
+   "zh": "school. 但是很多人因為工作或是上課，需要一直坐著。",
+   "t": [
+    [
+     71.21
+    ]
+   ],
+   "e": [
+    [
+     78.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +94,23 @@
      "Some good ideas for moving around are going for a walk or riding a bike."
     ]
    ],
-   "zh": "去走走路，或是騎腳踏車。"
+   "zh": "去走走路，或是騎腳踏車。",
+   "t": [
+    [
+     85.35
+    ],
+    [
+     103.97
+    ]
+   ],
+   "e": [
+    [
+     103.76
+    ],
+    [
+     111.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +118,17 @@
      "These aren't very hard things to do, but it will keep you healthy!"
     ]
    ],
-   "zh": "這樣可以保持健康。"
+   "zh": "這樣可以保持健康。",
+   "t": [
+    [
+     115.01
+    ]
+   ],
+   "e": [
+    [
+     121.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +141,27 @@
      "I'm going for a walk!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     123.79,
+     142.39
+    ],
+    [
+     147.45,
+     157.01
+    ]
+   ],
+   "e": [
+    [
+     142.08,
+     146.46
+    ],
+    [
+     155.28,
+     159.4
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +179,8 @@
       "en": "Yeah, I think better when I'm moving",
       "zh": "是的，我動來動去時腦筋比較清楚。"
      }
-    ]
+    ],
+    "t": 169.51
    },
    {
     "word": "Healthy",
@@ -105,7 +198,8 @@
       "en": "",
       "zh": "因為我吃很多垃圾食物。"
      }
-    ]
+    ],
+    "t": 179.07
    },
    {
     "word": "Body",
@@ -127,7 +221,8 @@
       "en": "My body is strong.",
       "zh": "我身體強壯。"
      }
-    ]
+    ],
+    "t": 196.07
    },
    {
     "word": "Around",
@@ -165,7 +260,8 @@
       "en": "around",
       "zh": "周圍"
      }
-    ]
+    ],
+    "t": 212.85
    }
   ]
  },
@@ -177,7 +273,8 @@
     "Sing",
     "Stare"
    ],
-   "a": 0
+   "a": 0,
+   "t": 246.91
   },
   {
    "q": "Scientists say people should do how much exercise every day?",
@@ -186,7 +283,8 @@
     "30-40 minutes",
     "1 minute"
    ],
-   "a": 1
+   "a": 1,
+   "t": 260.17
   },
   {
    "q": "What is a good way to exercise?",
@@ -195,8 +293,10 @@
     "Sleep",
     "Take a walk"
    ],
-   "a": 2
+   "a": 2,
+   "t": 277.08
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

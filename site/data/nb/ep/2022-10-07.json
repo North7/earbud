@@ -27,7 +27,47 @@
      "Stay tuned to learn more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.77
+    ],
+    [
+     20.93
+    ],
+    [
+     22.17
+    ],
+    [
+     24.01
+    ],
+    [
+     25.29
+    ],
+    [
+     32.81
+    ]
+   ],
+   "e": [
+    [
+     20.93
+    ],
+    [
+     22.17
+    ],
+    [
+     23.6
+    ],
+    [
+     25.28
+    ],
+    [
+     32.56
+    ],
+    [
+     35.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +98,53 @@
     "en": "New Indigenous Museum in Southern Taiwan",
     "zh": "台灣南部將建原住民博物館",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     44.81
+    ],
+    [
+     49.67
+    ],
+    [
+     56.05
+    ],
+    [
+     64.69
+    ],
+    [
+     72.07
+    ],
+    [
+     75.83
+    ],
+    [
+     82.99
+    ]
+   ],
+   "e": [
+    [
+     49.54
+    ],
+    [
+     56.05
+    ],
+    [
+     63.58
+    ],
+    [
+     71.96
+    ],
+    [
+     75.66
+    ],
+    [
+     82.4
+    ],
+    [
+     88.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +155,23 @@
      "The exhibitions revolve around themes including arts and crafts, contemporary lifestyles, traditions, and ecology."
     ]
    ],
-   "zh": "展覽主題包括原住民的藝術和手工藝、現代生活方式、傳統和生態。"
+   "zh": "展覽主題包括原住民的藝術和手工藝、現代生活方式、傳統和生態。",
+   "t": [
+    [
+     92.73
+    ],
+    [
+     98.73
+    ]
+   ],
+   "e": [
+    [
+     98.48
+    ],
+    [
+     107.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +179,17 @@
      "The museum will help showcase (展示) and promote (推動) Taiwan's many indigenous cultures."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     113.57
+    ]
+   ],
+   "e": [
+    [
+     122.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -108,7 +220,53 @@
     "en": "UK Builds \"Buzz Stops\" to Help Insect Population",
     "zh": "英國建立【嗡車站】幫助昆蟲種群",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     133.45
+    ],
+    [
+     139.88
+    ],
+    [
+     146.8
+    ],
+    [
+     153.0
+    ],
+    [
+     162.42
+    ],
+    [
+     172.02
+    ],
+    [
+     181.92
+    ]
+   ],
+   "e": [
+    [
+     136.8
+    ],
+    [
+     146.59
+    ],
+    [
+     151.81
+    ],
+    [
+     162.19
+    ],
+    [
+     172.02
+    ],
+    [
+     181.59
+    ],
+    [
+     191.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -122,7 +280,29 @@
      "Research shows these \"buzz stops\" have been helping increase bee populations in the Netherlands."
     ]
    ],
-   "zh": "研究表明這些\"嗡車站\"有幫助增加荷蘭的蜜蜂數量。"
+   "zh": "研究表明這些\"嗡車站\"有幫助增加荷蘭的蜜蜂數量。",
+   "t": [
+    [
+     198.92
+    ],
+    [
+     210.92
+    ],
+    [
+     216.42
+    ]
+   ],
+   "e": [
+    [
+     210.53
+    ],
+    [
+     216.09
+    ],
+    [
+     222.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -133,7 +313,23 @@
      "A wildlife expert says we're living through a nature and climate crisis, and we need to use every tool we have to solve the problem."
     ]
    ],
-   "zh": "野生動物專家說，我們正在經歷自然和氣候危機，所以需要使用擁有的每一種工具來解決這個問題。"
+   "zh": "野生動物專家說，我們正在經歷自然和氣候危機，所以需要使用擁有的每一種工具來解決這個問題。",
+   "t": [
+    [
+     227.54
+    ],
+    [
+     233.6
+    ]
+   ],
+   "e": [
+    [
+     232.21
+    ],
+    [
+     242.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -161,7 +357,47 @@
     "en": "Finland Aims to Change the Way We Make Clothes",
     "zh": "芬蘭希望改變我們製作衣服的方式",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     263.38
+    ],
+    [
+     269.58
+    ],
+    [
+     276.18
+    ],
+    [
+     281.76
+    ],
+    [
+     284.16
+    ],
+    [
+     290.08
+    ]
+   ],
+   "e": [
+    [
+     269.58
+    ],
+    [
+     275.69
+    ],
+    [
+     281.41
+    ],
+    [
+     283.89
+    ],
+    [
+     289.85
+    ],
+    [
+     300.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -169,7 +405,17 @@
      "Most of that textile waste is burned or sent to landfills, polluting the environment."
     ]
    ],
-   "zh": "大部分紡織廢料被焚燒或送往垃圾填埋場，污染環境。"
+   "zh": "大部分紡織廢料被焚燒或送往垃圾填埋場，污染環境。",
+   "t": [
+    [
+     305.62
+    ]
+   ],
+   "e": [
+    [
+     312.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -180,7 +426,23 @@
      "Like Infinited Fiber, a company that makes clothing fiber from old textiles."
     ]
    ],
-   "zh": "像 Infinited Fiber，一家用舊紡織品製造服裝纖維的公司。"
+   "zh": "像 Infinited Fiber，一家用舊紡織品製造服裝纖維的公司。",
+   "t": [
+    [
+     324.05
+    ],
+    [
+     329.11
+    ]
+   ],
+   "e": [
+    [
+     329.11
+    ],
+    [
+     335.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -209,7 +471,59 @@
      "They say recycled fibers could become mainstream (主流) within ten to 15 years."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     340.85
+    ],
+    [
+     345.65
+    ],
+    [
+     354.55
+    ],
+    [
+     365.67
+    ],
+    [
+     371.79
+    ],
+    [
+     381.89
+    ],
+    [
+     387.19
+    ],
+    [
+     395.81
+    ]
+   ],
+   "e": [
+    [
+     345.14
+    ],
+    [
+     354.55
+    ],
+    [
+     364.42
+    ],
+    [
+     371.22
+    ],
+    [
+     381.89
+    ],
+    [
+     386.94
+    ],
+    [
+     394.3
+    ],
+    [
+     402.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -227,7 +541,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     406.79
+    ],
+    [
+     409.09
+    ],
+    [
+     415.33
+    ]
+   ],
+   "e": [
+    [
+     409.0
+    ],
+    [
+     414.86
+    ],
+    [
+     422.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -238,7 +574,23 @@
      "So bus stops in the UK are getting living roofs with gardens, in order to help important insects."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     422.43
+    ],
+    [
+     427.37
+    ]
+   ],
+   "e": [
+    [
+     427.3
+    ],
+    [
+     433.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -252,7 +604,29 @@
      "Like Infinited Fiber, a company that makes clothing fiber from old textiles."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     434.11
+    ],
+    [
+     434.43
+    ],
+    [
+     439.63
+    ]
+   ],
+   "e": [
+    [
+     434.61
+    ],
+    [
+     439.6
+    ],
+    [
+     445.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -260,7 +634,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     445.3
+    ]
+   ],
+   "e": [
+    [
+     447.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -284,7 +668,41 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     480.65
+    ],
+    [
+     481.69
+    ],
+    [
+     482.21
+    ],
+    [
+     482.73
+    ],
+    [
+     482.73
+    ]
+   ],
+   "e": [
+    [
+     481.69
+    ],
+    [
+     482.21
+    ],
+    [
+     482.73
+    ],
+    [
+     483.23
+    ],
+    [
+     486.73
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -296,5 +714,6 @@
  "zhSum": "台灣南部將建原住民博物館／英國建立【嗡車站】幫助昆蟲種群／芬蘭希望改變我們製作衣服的方式",
  "k": 3,
  "show": "nb",
- "rssTitle": "Indigenous Museum, Buzz Stops, Recycled Fibers"
+ "rssTitle": "Indigenous Museum, Buzz Stops, Recycled Fibers",
+ "aligned": 0.874
 }

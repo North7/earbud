@@ -28,7 +28,47 @@
      "And in this episode's news flash: award!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     8.15
+    ],
+    [
+     20.1
+    ],
+    [
+     21.54
+    ],
+    [
+     22.92
+    ],
+    [
+     28.08
+    ],
+    [
+     29.42
+    ]
+   ],
+   "e": [
+    [
+     20.07
+    ],
+    [
+     21.53
+    ],
+    [
+     22.83
+    ],
+    [
+     27.85
+    ],
+    [
+     29.42
+    ],
+    [
+     47.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +81,17 @@
     "en": "Taiwan's First Digital Minister Receives the Right Livelihood Award",
     "zh": "瑞典的正確生活方式獎 台灣首數位發展部部長得獎",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     47.34
+    ]
+   ],
+   "e": [
+    [
+     49.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +109,37 @@
      "It's an award that is kind of like the Nobel Prize, but it's specifically for people that work on social justice and environmental goals."
     ]
    ],
-   "zh": "這個獎跟諾貝爾獎有很多相同的地方，但正確生活方式獎是頒給設法改善社會公義與環境問題的人。"
+   "zh": "這個獎跟諾貝爾獎有很多相同的地方，但正確生活方式獎是頒給設法改善社會公義與環境問題的人。",
+   "t": [
+    [
+     51.52
+    ],
+    [
+     56.72,
+     58.1
+    ],
+    [
+     69.12
+    ],
+    [
+     70.24
+    ]
+   ],
+   "e": [
+    [
+     56.72
+    ],
+    [
+     58.09,
+     68.73
+    ],
+    [
+     70.01
+    ],
+    [
+     78.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +147,17 @@
      "They usually honor people from non-western countries."
     ]
    ],
-   "zh": "通常頒給西方國家以外的人。"
+   "zh": "通常頒給西方國家以外的人。",
+   "t": [
+    [
+     89.26
+    ]
+   ],
+   "e": [
+    [
+     93.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +174,35 @@
      "They call Tang a technologist who uses technology for public good"
     ]
    ],
-   "zh": "用技術造福民眾."
+   "zh": "用技術造福民眾.",
+   "t": [
+    [
+     97.68
+    ],
+    [
+     103.12
+    ],
+    [
+     110.5
+    ],
+    [
+     124.06
+    ]
+   ],
+   "e": [
+    [
+     103.12
+    ],
+    [
+     109.19
+    ],
+    [
+     122.09
+    ],
+    [
+     129.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +210,17 @@
      "While Tang was Digital Minister, they say, she showed how governments can use technology to give people a way to influence government policy."
     ]
    ],
-   "zh": "唐鳳當數發部長時，就利用技術來讓人民更有力量，可以影響政府決策。"
+   "zh": "唐鳳當數發部長時，就利用技術來讓人民更有力量，可以影響政府決策。",
+   "t": [
+    [
+     131.2
+    ]
+   ],
+   "e": [
+    [
+     140.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -109,7 +237,35 @@
      "Tang will become the first Taiwanese person to receive the award."
     ]
    ],
-   "zh": "唐鳳是第一位台灣人獲獎。"
+   "zh": "唐鳳是第一位台灣人獲獎。",
+   "t": [
+    [
+     148.64
+    ],
+    [
+     154.46
+    ],
+    [
+     167.16
+    ],
+    [
+     182.0
+    ]
+   ],
+   "e": [
+    [
+     154.46
+    ],
+    [
+     164.63
+    ],
+    [
+     181.35
+    ],
+    [
+     186.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -132,7 +288,47 @@
      "Tang and the other groups chosen will get their awards next month in Sweden."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     189.92
+    ],
+    [
+     194.88
+    ],
+    [
+     197.34
+    ],
+    [
+     206.38
+    ],
+    [
+     214.02
+    ],
+    [
+     224.32
+    ]
+   ],
+   "e": [
+    [
+     194.51
+    ],
+    [
+     197.25
+    ],
+    [
+     205.97
+    ],
+    [
+     212.57
+    ],
+    [
+     223.39
+    ],
+    [
+     229.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -152,7 +348,31 @@
     "en": "Fat Bear Week in Alaska",
     "zh": "開票了！阿拉斯加胖胖熊熊禮拜",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     239.43
+    ],
+    [
+     243.43
+    ],
+    [
+     248.33,
+     248.99
+    ]
+   ],
+   "e": [
+    [
+     242.66
+    ],
+    [
+     248.28
+    ],
+    [
+     248.99,
+     254.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -163,7 +383,23 @@
      "That way, they can sleep a lot without having to hunt for food"
     ]
    ],
-   "zh": "不需要出去找食物."
+   "zh": "不需要出去找食物.",
+   "t": [
+    [
+     255.91
+    ],
+    [
+     260.17
+    ]
+   ],
+   "e": [
+    [
+     259.9
+    ],
+    [
+     266.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -177,7 +413,29 @@
      "Well, one competition in Alaska is celebrating these bears."
     ]
    ],
-   "zh": "美國阿拉斯加舉行比賽來認識這些熊。"
+   "zh": "美國阿拉斯加舉行比賽來認識這些熊。",
+   "t": [
+    [
+     266.57
+    ],
+    [
+     272.07
+    ],
+    [
+     276.63
+    ]
+   ],
+   "e": [
+    [
+     271.88
+    ],
+    [
+     276.32
+    ],
+    [
+     281.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -191,7 +449,29 @@
      "First, audiences 觀? can watch the bears hunt for food, especially salmon"
     ]
    ],
-   "zh": "鮭魚."
+   "zh": "鮭魚.",
+   "t": [
+    [
+     286.19
+    ],
+    [
+     289.55
+    ],
+    [
+     293.87
+    ]
+   ],
+   "e": [
+    [
+     289.4
+    ],
+    [
+     293.87
+    ],
+    [
+     300.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -205,7 +485,29 @@
      "Viewers choose which bear they like the most- it's not necessarily the fattest bear."
     ]
    ],
-   "zh": "觀?可以選最喜歡的熊；不一定是最胖的！"
+   "zh": "觀?可以選最喜歡的熊；不一定是最胖的！",
+   "t": [
+    [
+     301.97
+    ],
+    [
+     306.21
+    ],
+    [
+     315.13
+    ]
+   ],
+   "e": [
+    [
+     305.74
+    ],
+    [
+     312.54
+    ],
+    [
+     320.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -225,7 +527,41 @@
      "This is his first first place finish."
     ]
    ],
-   "zh": "首度拿到第一名。"
+   "zh": "首度拿到第一名。",
+   "t": [
+    [
+     320.17
+    ],
+    [
+     327.15
+    ],
+    [
+     330.57
+    ],
+    [
+     332.65
+    ],
+    [
+     336.03
+    ]
+   ],
+   "e": [
+    [
+     326.82
+    ],
+    [
+     330.24
+    ],
+    [
+     332.44
+    ],
+    [
+     335.74
+    ],
+    [
+     338.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -236,7 +572,23 @@
      "Viewers vote between two bears at a time in a \"bracket-style\" competition"
     ]
    ],
-   "zh": "單淘汰式比賽."
+   "zh": "單淘汰式比賽.",
+   "t": [
+    [
+     341.21
+    ],
+    [
+     343.85
+    ]
+   ],
+   "e": [
+    [
+     343.48
+    ],
+    [
+     348.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -256,7 +608,41 @@
      "But they are only guessing, because it would be too dangerous to try to weigh"
     ]
    ],
-   "zh": "each bear 量熊的體重."
+   "zh": "each bear 量熊的體重.",
+   "t": [
+    [
+     350.91
+    ],
+    [
+     353.25
+    ],
+    [
+     354.47
+    ],
+    [
+     360.27
+    ],
+    [
+     364.03
+    ]
+   ],
+   "e": [
+    [
+     353.08
+    ],
+    [
+     354.22
+    ],
+    [
+     359.8
+    ],
+    [
+     363.76
+    ],
+    [
+     371.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -264,7 +650,17 @@
      "Chunk also has a broken jaw, but he's still very impressive."
     ]
    ],
-   "zh": "雖然chunk的下巴有受傷，但是他還是蠻厲害的。"
+   "zh": "雖然chunk的下巴有受傷，但是他還是蠻厲害的。",
+   "t": [
+    [
+     373.65
+    ]
+   ],
+   "e": [
+    [
+     378.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -296,7 +692,65 @@
      "Well, some viewers saw people fishing in the river- right next to the bears!"
     ]
    ],
-   "zh": "好可怕！"
+   "zh": "好可怕！",
+   "t": [
+    [
+     384.91
+    ],
+    [
+     391.89
+    ],
+    [
+     395.63
+    ],
+    [
+     399.59
+    ],
+    [
+     407.07
+    ],
+    [
+     408.81
+    ],
+    [
+     415.79
+    ],
+    [
+     421.13
+    ],
+    [
+     424.35
+    ]
+   ],
+   "e": [
+    [
+     391.38
+    ],
+    [
+     395.26
+    ],
+    [
+     399.08
+    ],
+    [
+     406.74
+    ],
+    [
+     408.72
+    ],
+    [
+     415.22
+    ],
+    [
+     420.78
+    ],
+    [
+     423.96
+    ],
+    [
+     428.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -310,7 +764,29 @@
      "Well, happy hibernation, Chunk!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     430.25
+    ],
+    [
+     431.27
+    ],
+    [
+     438.17
+    ]
+   ],
+   "e": [
+    [
+     431.2
+    ],
+    [
+     437.86
+    ],
+    [
+     441.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -337,7 +813,47 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     445.86
+    ],
+    [
+     447.92
+    ],
+    [
+     452.0
+    ],
+    [
+     457.96
+    ],
+    [
+     458.22
+    ],
+    [
+     465.34
+    ]
+   ],
+   "e": [
+    [
+     447.87
+    ],
+    [
+     451.91
+    ],
+    [
+     457.25
+    ],
+    [
+     458.46
+    ],
+    [
+     465.01
+    ],
+    [
+     471.53
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -363,7 +879,8 @@
       "en": "In other words, 唐鳳得獎了！ If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!",
       "zh": ""
      }
-    ]
+    ],
+    "t": 474.81
    }
   ],
   "label": "NEWS FLASH 今日單字"
@@ -371,5 +888,6 @@
  "quiz": [],
  "zhSum": "瑞典的正確生活方式獎 台灣首數位發展部部長得獎／開票了！阿拉斯加胖胖熊熊禮拜",
  "k": 2,
- "show": "nb"
+ "show": "nb",
+ "aligned": 0.978
 }

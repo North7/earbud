@@ -16,7 +16,23 @@
      "Christmas in Western countries is a time to visit with your family and friends."
     ]
    ],
-   "zh": "聖誕節要到囉！西方國家在聖誕節的時候，會跟家人還有朋友團聚，有一點像台灣的過年。"
+   "zh": "聖誕節要到囉！西方國家在聖誕節的時候，會跟家人還有朋友團聚，有一點像台灣的過年。",
+   "t": [
+    [
+     19.3,
+     22.08,
+     25.24,
+     29.18
+    ]
+   ],
+   "e": [
+    [
+     21.75,
+     25.24,
+     28.81,
+     34.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +45,27 @@
      "It makes you feel good."
     ]
    ],
-   "zh": "還會有烤火雞跟很多好吃的甜點！當然還有禮物！"
+   "zh": "還會有烤火雞跟很多好吃的甜點！當然還有禮物！",
+   "t": [
+    [
+     45.44
+    ],
+    [
+     51.72,
+     55.74,
+     58.9
+    ]
+   ],
+   "e": [
+    [
+     51.72
+    ],
+    [
+     55.19,
+     58.67,
+     60.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +74,19 @@
      "Buying presents for other people."
     ]
    ],
-   "zh": "收禮物的感覺很好，但是買禮物給別人，感覺也很棒！"
+   "zh": "收禮物的感覺很好，但是買禮物給別人，感覺也很棒！",
+   "t": [
+    [
+     64.82,
+     69.88
+    ]
+   ],
+   "e": [
+    [
+     69.53,
+     72.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +95,19 @@
      "That's because it makes you feel happy."
     ]
    ],
-   "zh": "有專家做了研究，發現買聖誕禮物給別人對健康很好，因為它讓你很開心。"
+   "zh": "有專家做了研究，發現買聖誕禮物給別人對健康很好，因為它讓你很開心。",
+   "t": [
+    [
+     79.26,
+     86.7
+    ]
+   ],
+   "e": [
+    [
+     86.43,
+     89.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +117,21 @@
      "I love winning!"
     ]
    ],
-   "zh": "買到很划算的東西也會覺得很開心，好像贏了比賽一樣。"
+   "zh": "買到很划算的東西也會覺得很開心，好像贏了比賽一樣。",
+   "t": [
+    [
+     98.54,
+     100.88,
+     105.32
+    ]
+   ],
+   "e": [
+    [
+     100.88,
+     105.01,
+     106.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,17 @@
      "When people feel happier, they are healthier."
     ]
    ],
-   "zh": "一個人心情好，就會更健康。"
+   "zh": "一個人心情好，就會更健康。",
+   "t": [
+    [
+     112.0
+    ]
+   ],
+   "e": [
+    [
+     115.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "And seeing someone enjoying your gift feels great!"
     ]
    ],
-   "zh": "買聖誕禮物也會讓人忘記煩惱，而且看別人開心，我們也會開心！"
+   "zh": "買聖誕禮物也會讓人忘記煩惱，而且看別人開心，我們也會開心！",
+   "t": [
+    [
+     117.8,
+     123.6,
+     126.86
+    ]
+   ],
+   "e": [
+    [
+     123.6,
+     126.75,
+     130.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "Some experts say that going Christmas shopping is like taking a vacation!"
     ]
    ],
-   "zh": "有的專家說，去大採購一番，就像是去度假一樣！"
+   "zh": "有的專家說，去大採購一番，就像是去度假一樣！",
+   "t": [
+    [
+     138.64
+    ]
+   ],
+   "e": [
+    [
+     143.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +202,23 @@
      "Yay!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.72,
+     155.02,
+     157.52,
+     160.52
+    ]
+   ],
+   "e": [
+    [
+     154.81,
+     157.29,
+     160.52,
+     161.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -124,7 +248,8 @@
       "en": "That's cool.",
       "zh": "很酷。"
      }
-    ]
+    ],
+    "t": 163.54
    },
    {
     "word": "happy",
@@ -146,7 +271,8 @@
       "en": "Oh, he will be very happy about that!",
       "zh": "他會很開心的。"
      }
-    ]
+    ],
+    "t": 189.78
    },
    {
     "word": "family",
@@ -160,7 +286,8 @@
       "en": "It's great, but it also takes a lot of time.",
       "zh": "是很棒，不過也很花時間。"
      }
-    ]
+    ],
+    "t": 204.32
    },
    {
     "word": "deal",
@@ -194,7 +321,8 @@
       "en": "deal",
       "zh": "交易"
      }
-    ]
+    ],
+    "t": 217.52
    }
   ]
  },
@@ -202,18 +330,22 @@
   {
    "q": "What \"tasty food\" can you eat at Christmas? A: Oolong tea B: Beef jerky C: Roast turkey",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 247.92
   },
   {
    "q": "Why is Christmas shopping good for your health? A: It makes you happy B: It gets you friends C: It gives you exercise",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 260.58
   },
   {
    "q": "What is a \"good deal\"? A: A great present B: A healthy feeling C: A low price",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 274.68
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.948
 }

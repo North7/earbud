@@ -14,7 +14,19 @@
      "Over a million bees!"
     ]
    ],
-   "zh": "有一個地方可以讓你一直聽蜜蜂的嗡嗡聲，有超過一百萬隻蜜蜂！"
+   "zh": "有一個地方可以讓你一直聽蜜蜂的嗡嗡聲，有超過一百萬隻蜜蜂！",
+   "t": [
+    [
+     20.23,
+     26.07
+    ]
+   ],
+   "e": [
+    [
+     26.07,
+     28.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "His special house has a big beehive."
     ]
    ],
-   "zh": "有一個義大利的養蜂人蓋了一間特別的房子，裡面有個大蜂窩。"
+   "zh": "有一個義大利的養蜂人蓋了一間特別的房子，裡面有個大蜂窩。",
+   "t": [
+    [
+     37.51,
+     42.31,
+     45.53
+    ]
+   ],
+   "e": [
+    [
+     41.08,
+     44.98,
+     49.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "People can pay money to stay in the house he made."
     ]
    ],
-   "zh": "蜂窩裡面有一百萬多隻蜜蜂，人們還可以付費住在裡面。"
+   "zh": "蜂窩裡面有一百萬多隻蜜蜂，人們還可以付費住在裡面。",
+   "t": [
+    [
+     58.15,
+     62.47
+    ]
+   ],
+   "e": [
+    [
+     62.36,
+     66.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +82,23 @@
      "The bees can't get into the room, but people can safely watch them buzz above their heads!"
     ]
    ],
-   "zh": "別擔心，你不會被蜜蜂叮，因為牠們進不來你的房間，但你可以看牠們在頭上飛來飛去。"
+   "zh": "別擔心，你不會被蜜蜂叮，因為牠們進不來你的房間，但你可以看牠們在頭上飛來飛去。",
+   "t": [
+    [
+     74.01,
+     76.07,
+     77.63,
+     79.91
+    ]
+   ],
+   "e": [
+    [
+     75.82,
+     77.63,
+     79.66,
+     87.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "He thinks it's important for people to like bees and treat them nicely."
     ]
    ],
-   "zh": "這個養蜂人想讓大家知道蜜蜂有多重要。蜜蜂會幫花授粉，也會給我們蜂蜜，要好好地對牠們。"
+   "zh": "這個養蜂人想讓大家知道蜜蜂有多重要。蜜蜂會幫花授粉，也會給我們蜂蜜，要好好地對牠們。",
+   "t": [
+    [
+     97.95,
+     103.07,
+     105.73
+    ]
+   ],
+   "e": [
+    [
+     102.96,
+     105.73,
+     111.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,21 @@
      "It helps you to sleep better."
     ]
    ],
-   "zh": "你會想在一個有一百多萬隻蜜蜂的地方住嗎？有人說蜜蜂的聲音讓人感到很平靜，可以讓你好好地睡覺。"
+   "zh": "你會想在一個有一百多萬隻蜜蜂的地方住嗎？有人說蜜蜂的聲音讓人感到很平靜，可以讓你好好地睡覺。",
+   "t": [
+    [
+     123.95,
+     127.53,
+     130.51
+    ]
+   ],
+   "e": [
+    [
+     127.1,
+     129.92,
+     132.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,19 @@
      "But I still think bees are great."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     133.11,
+     149.23
+    ]
+   ],
+   "e": [
+    [
+     149.23,
+     151.82
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +189,8 @@
       "en": "Buzzing is what bees do.",
       "zh": "蜜蜂就是會嗡嗡嗡。"
      }
-    ]
+    ],
+    "t": 159.87
    },
    {
     "word": "house",
@@ -109,7 +204,8 @@
       "en": "You said you want to stay in a special place.",
       "zh": "你自己說你要住很特別的地方。"
      }
-    ]
+    ],
+    "t": 174.49
    },
    {
     "word": "special",
@@ -127,7 +223,8 @@
       "en": "",
       "zh": "高興一點，你可以跟百萬隻蜜蜂做朋友。"
      }
-    ]
+    ],
+    "t": 183.97
    },
    {
     "word": "million",
@@ -165,7 +262,8 @@
       "en": "million",
       "zh": "百萬"
      }
-    ]
+    ],
+    "t": 202.19
    }
   ]
  },
@@ -173,18 +271,22 @@
   {
    "q": "How do bees help the environment? A: They help flowers and give us honey B: They recycle old plastic bottles C: They help save polar bears",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 236.91
   },
   {
    "q": "What is the man's job? A: He builds houses B: He takes care of bees C: He is a hotel manager",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 253.38
   },
   {
    "q": "Why did the man build the special house? A: To teach people about bees B: To make people scared of bees C: To help people to sleep better",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.5
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.964
 }

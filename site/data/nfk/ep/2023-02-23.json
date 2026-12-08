@@ -17,7 +17,25 @@
      "It lets you walk outside and enjoy nature while you play."
     ]
    ],
-   "zh": "我喜歡打高爾夫球。它讓我可以走出去享受大自然。"
+   "zh": "我喜歡打高爾夫球。它讓我可以走出去享受大自然。",
+   "t": [
+    [
+     7.54
+    ],
+    [
+     15.08,
+     25.55
+    ]
+   ],
+   "e": [
+    [
+     15.08
+    ],
+    [
+     25.14,
+     29.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +44,19 @@
      "But only golfers can use them."
     ]
    ],
-   "zh": "高爾夫球場在寬廣的戶外，有很多花草樹木，但是只有去打球的人可以用這個場地。"
+   "zh": "高爾夫球場在寬廣的戶外，有很多花草樹木，但是只有去打球的人可以用這個場地。",
+   "t": [
+    [
+     36.87,
+     43.23
+    ]
+   ],
+   "e": [
+    [
+     43.0,
+     46.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "The golfers had to pay money to play there."
     ]
    ],
-   "zh": "英國的 Frodsham 高爾夫球場就是這樣，球員要付錢才能進場。"
+   "zh": "英國的 Frodsham 高爾夫球場就是這樣，球員要付錢才能進場。",
+   "t": [
+    [
+     57.49,
+     62.63
+    ]
+   ],
+   "e": [
+    [
+     62.18,
+     66.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +87,21 @@
      "So Frodsham Golf Course is now a public park!"
     ]
    ],
-   "zh": "有一些人覺得這樣子不公平。這麼大的地方應該讓大家共享。後來，Frodsham球場就變成了一座公園！"
+   "zh": "有一些人覺得這樣子不公平。這麼大的地方應該讓大家共享。後來，Frodsham球場就變成了一座公園！",
+   "t": [
+    [
+     74.21,
+     77.31,
+     80.73
+    ]
+   ],
+   "e": [
+    [
+     76.98,
+     80.73,
+     86.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,19 @@
      "They started coming to this golf course to relax, walk their dogs, and be in nature."
     ]
    ],
-   "zh": "因為疫情，很多人要避開熱門的市區，就來到這個球場放鬆、遛狗、親近大自然。"
+   "zh": "因為疫情，很多人要避開熱門的市區，就來到這個球場放鬆、遛狗、親近大自然。",
+   "t": [
+    [
+     97.53,
+     104.05
+    ]
+   ],
+   "e": [
+    [
+     103.86,
+     111.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,21 @@
      "They will also plant wildflowers."
     ]
    ],
-   "zh": "這裡原本就有很多樹，這是公園的理想地點。但是大家還要種更多的樹跟花草。"
+   "zh": "這裡原本就有很多樹，這是公園的理想地點。但是大家還要種更多的樹跟花草。",
+   "t": [
+    [
+     121.95,
+     124.59,
+     130.67
+    ]
+   ],
+   "e": [
+    [
+     124.2,
+     130.44,
+     133.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,19 @@
      "This way, everyone can enjoy these beautiful places."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.37,
+     151.41
+    ]
+   ],
+   "e": [
+    [
+     151.06,
+     155.74
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +189,8 @@
       "en": "You really need to relax.",
       "zh": "你一定要放輕鬆。"
      }
-    ]
+    ],
+    "t": 164.51
    },
    {
     "word": "park",
@@ -109,7 +204,8 @@
       "en": "How will that help me?",
       "zh": "那對我有什麼好處？"
      }
-    ]
+    ],
+    "t": 177.69
    },
    {
     "word": "grass",
@@ -131,7 +227,8 @@
       "en": "No, I won't let you sleep on the grass.",
       "zh": "不，我不會讓你睡在草地上。"
      }
-    ]
+    ],
+    "t": 189.53
    },
    {
     "word": "nature",
@@ -173,7 +270,8 @@
       "en": "nature",
       "zh": "自然"
      }
-    ]
+    ],
+    "t": 207.91
    }
   ]
  },
@@ -181,18 +279,22 @@
   {
    "q": "Where is Frodsham Golf Course? A: Ireland B: Scotland C: England",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.35
   },
   {
    "q": "What will the golf course become? A: A swimming pool B: A public park C: A busy city",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 254.98
   },
   {
    "q": "Who can enjoy a public park? A: Everyone B: Only golfers C: Only dogs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.09
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

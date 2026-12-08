@@ -19,7 +19,29 @@
      "The old zoo was too small for the animals, but the new one has lots of space, and it's cleaner and nicer too!"
     ]
    ],
-   "zh": "高雄壽山動物園重新開幕了！舊的動物園對動物來說太小了，新的大多了！"
+   "zh": "高雄壽山動物園重新開幕了！舊的動物園對動物來說太小了，新的大多了！",
+   "t": [
+    [
+     20.09,
+     24.19
+    ],
+    [
+     25.85,
+     27.45,
+     32.05
+    ]
+   ],
+   "e": [
+    [
+     24.1,
+     25.85
+    ],
+    [
+     27.14,
+     31.76,
+     41.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +51,21 @@
      "People can see the animals much better now, but the skywalks also hide the people from the animals!"
     ]
    ],
-   "zh": "新的動物園裡面有空中步道，我們更容易看到動物，但動物看不到我們。"
+   "zh": "新的動物園裡面有空中步道，我們更容易看到動物，但動物看不到我們。",
+   "t": [
+    [
+     50.31,
+     53.93,
+     56.27
+    ]
+   ],
+   "e": [
+    [
+     53.93,
+     55.86,
+     64.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "This is really good because it means the animals can feel happy at the zoo and not get scared by seeing so many people."
     ]
    ],
-   "zh": "這樣很好，動物會比較開心，也不會被人嚇到。"
+   "zh": "這樣很好，動物會比較開心，也不會被人嚇到。",
+   "t": [
+    [
+     74.15
+    ]
+   ],
+   "e": [
+    [
+     84.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +91,17 @@
      "One of my favorite things at the new Kaohsiung Zoo is the chimpanzee cage restaurant."
     ]
    ],
-   "zh": "我最喜歡的還是新的黑猩猩籠子餐廳。"
+   "zh": "我最喜歡的還是新的黑猩猩籠子餐廳。",
+   "t": [
+    [
+     84.25
+    ]
+   ],
+   "e": [
+    [
+     96.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,25 @@
      "It was kind of like a jail."
     ]
    ],
-   "zh": "原本的黑猩猩籠子有一點像監獄，對黑猩猩不好。"
+   "zh": "原本的黑猩猩籠子有一點像監獄，對黑猩猩不好。",
+   "t": [
+    [
+     101.59
+    ],
+    [
+     107.69,
+     112.21
+    ]
+   ],
+   "e": [
+    [
+     107.69
+    ],
+    [
+     111.94,
+     114.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,17 @@
      "But now that old cage is going to be a restaurant for visitors, and the chimps have a super big new area where they can live and play."
     ]
    ],
-   "zh": "現在籠子變成遊客的餐廳，黑猩猩可以在外面的大空間生活了！"
+   "zh": "現在籠子變成遊客的餐廳，黑猩猩可以在外面的大空間生活了！",
+   "t": [
+    [
+     120.27
+    ]
+   ],
+   "e": [
+    [
+     131.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +157,17 @@
      "A zoo can be a wonderful place for people to see and learn about animals, but a zoo should always think about the animals first."
     ]
    ],
-   "zh": "動物園可以讓我們欣賞跟認識動物，但是我們也要為動物著想。"
+   "zh": "動物園可以讓我們欣賞跟認識動物，但是我們也要為動物著想。",
+   "t": [
+    [
+     139.71
+    ]
+   ],
+   "e": [
+    [
+     149.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +175,17 @@
      "I'm happy Kaohsiung's new zoo is a much better place for animals... and it's a lot more fun to visit too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     157.13
+    ]
+   ],
+   "e": [
+    [
+     165.98
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +211,8 @@
       "en": "Definitely no chimpanzee meat.",
       "zh": "一定沒有黑猩猩肉。"
      }
-    ]
+    ],
+    "t": 173.51
    },
    {
     "word": "smart",
@@ -125,7 +230,8 @@
       "en": "Indeed, I can't wait to see it.",
       "zh": "確實是，我等不及想要看看了。"
      }
-    ]
+    ],
+    "t": 194.51
    },
    {
     "word": "hide",
@@ -143,7 +249,8 @@
       "en": "I just want to be alone.",
       "zh": "我只是想一個人。"
      }
-    ]
+    ],
+    "t": 212.11
    },
    {
     "word": "space",
@@ -177,7 +284,8 @@
       "en": "space",
       "zh": "空間"
      }
-    ]
+    ],
+    "t": 223.33
    }
   ]
  },
@@ -185,18 +293,22 @@
   {
    "q": "Why did they fix the zoo in Kaohsiung? A: It was too big B: It was too small C: It was in Taipei",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 251.21
   },
   {
    "q": "Why are there \"skywalks\" at the zoo? A: To see the animals better B: To help the chimps climb trees C: They just look pretty",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.64
   },
   {
    "q": "What will they do with the old chimp cage? A: Use it as a farm B: Use it as a restaurant C: Use it as a bank",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 280.91
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.946
 }

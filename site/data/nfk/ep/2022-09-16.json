@@ -14,7 +14,19 @@
      "There was so much garbage I couldn't even walk along the water."
     ]
    ],
-   "zh": "上ㄧ次來海邊，有好多垃圾！這一次好多了。"
+   "zh": "上ㄧ次來海邊，有好多垃圾！這一次好多了。",
+   "t": [
+    [
+     20.74,
+     26.4
+    ]
+   ],
+   "e": [
+    [
+     25.95,
+     31.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "Those are not things that should be on a beach."
     ]
    ],
-   "zh": "上一次來這裡，有玻璃瓶、舊的箱子，還有很多塑膠垃圾。"
+   "zh": "上一次來這裡，有玻璃瓶、舊的箱子，還有很多塑膠垃圾。",
+   "t": [
+    [
+     36.96,
+     45.1
+    ]
+   ],
+   "e": [
+    [
+     44.27,
+     48.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +60,27 @@
      "That's the weight of about 160 full grown Asian elephants!"
     ]
    ],
-   "zh": "每一年在台灣的海邊會找出十五萬袋的垃圾，有六百五十噸。"
+   "zh": "每一年在台灣的海邊會找出十五萬袋的垃圾，有六百五十噸。",
+   "t": [
+    [
+     56.86
+    ],
+    [
+     69.12,
+     72.8,
+     78.24
+    ]
+   ],
+   "e": [
+    [
+     68.21
+    ],
+    [
+     72.8,
+     77.55,
+     83.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "If we don't help keep our coastlines clean, we won't be able to go to the beach and play in the water."
     ]
    ],
-   "zh": "大家要保持海邊乾淨，不然就不能在海邊玩水了。"
+   "zh": "大家要保持海邊乾淨，不然就不能在海邊玩水了。",
+   "t": [
+    [
+     92.82,
+     100.38
+    ]
+   ],
+   "e": [
+    [
+     100.13,
+     108.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,17 @@
      "Tomorrow, September 17th, is Coastal Cleanup Day."
     ]
    ],
-   "zh": "明天是國際淨灘日。"
+   "zh": "明天是國際淨灘日。",
+   "t": [
+    [
+     115.46
+    ]
+   ],
+   "e": [
+    [
+     121.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +127,17 @@
      "And I am going to spend the day volunteering to pick up garbage that I see on the beach!"
     ]
    ],
-   "zh": "我要去海邊幫忙撿垃圾！"
+   "zh": "我要去海邊幫忙撿垃圾！",
+   "t": [
+    [
+     123.2
+    ]
+   ],
+   "e": [
+    [
+     130.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,17 @@
      "If everyone helps out a little, it shouldn't be too hard for all of us to keep Taiwan's coastlines clean."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     133.84
+    ]
+   ],
+   "e": [
+    [
+     142.39
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +181,8 @@
       "en": "And watch the sunset on the beach.",
       "zh": "然後到海灘看夕陽。"
      }
-    ]
+    ],
+    "t": 149.18
    },
    {
     "word": "clean",
@@ -117,7 +204,8 @@
       "en": "",
       "zh": "大家上周末去撿垃圾，你記得嗎？"
      }
-    ]
+    ],
+    "t": 167.58
    },
    {
     "word": "pick up",
@@ -131,7 +219,8 @@
       "en": "Yeah, if you pick up all these bottles.",
       "zh": "是啊，要是你把這些瓶子都撿起來的話。"
      }
-    ]
+    ],
+    "t": 187.32
    },
    {
     "word": "garbage",
@@ -161,7 +250,8 @@
       "en": "garbage",
       "zh": "垃圾"
      }
-    ]
+    ],
+    "t": 203.82
    }
   ]
  },
@@ -169,18 +259,22 @@
   {
    "q": "How much garbage ends up on Taiwan's coastline every year? A: 150,000 bags worth B: 1,500 bags worth C: 150 bags worth",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 231.2
   },
   {
    "q": "About how much does all that garbage weigh? A: 650 kilograms B: 650 grams C: 650 tons",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 250.22
   },
   {
    "q": "When is Coastal Cleanup Day? A: Tomorrow B: Today C: It passed this year already",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.6
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.964
 }

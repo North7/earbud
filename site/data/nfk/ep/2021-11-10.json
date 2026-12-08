@@ -21,7 +21,33 @@
      "People can get hurt when elephants come looking for food and elephants can get hurt too…"
     ]
    ],
-   "zh": "非洲有一些地方的大象，會跑進村莊裡找東西吃。這是一個大問題，而且人類也可能受傷。"
+   "zh": "非洲有一些地方的大象，會跑進村莊裡找東西吃。這是一個大問題，而且人類也可能受傷。",
+   "t": [
+    [
+     21.7,
+     24.06,
+     26.99,
+     29.92
+    ],
+    [
+     33.5,
+     40.66,
+     49.42
+    ]
+   ],
+   "e": [
+    [
+     23.73,
+     26.99,
+     29.92,
+     33.17
+    ],
+    [
+     40.31,
+     49.13,
+     57.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +68,43 @@
      "So elephants try to stay far away from bees."
     ]
    ],
-   "zh": "因為蜜蜂會叮大象的嘴巴，甚至跑進牠的長鼻子。所以大象很怕蜜蜂。"
+   "zh": "因為蜜蜂會叮大象的嘴巴，甚至跑進牠的長鼻子。所以大象很怕蜜蜂。",
+   "t": [
+    [
+     69.56,
+     71.68
+    ],
+    [
+     77.24,
+     80.94,
+     81.96,
+     82.18
+    ],
+    [
+     84.02,
+     87.54,
+     92.9,
+     93.86
+    ]
+   ],
+   "e": [
+    [
+     71.15,
+     76.73
+    ],
+    [
+     80.21,
+     81.95,
+     82.46,
+     83.39
+    ],
+    [
+     87.25,
+     92.43,
+     93.75,
+     98.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +116,25 @@
      "The elephants hear the sound of buzzing bees and they run away!"
     ]
    ],
-   "zh": "有一天，村民把蜂窩掛在村莊外的欄杆上，結果大象聽到蜜蜂的聲音，就趕快跑了。"
+   "zh": "有一天，村民把蜂窩掛在村莊外的欄杆上，結果大象聽到蜜蜂的聲音，就趕快跑了。",
+   "t": [
+    [
+     107.28,
+     110.92,
+     115.14,
+     119.88,
+     121.28
+    ]
+   ],
+   "e": [
+    [
+     110.61,
+     114.87,
+     119.65,
+     121.28,
+     127.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +143,19 @@
      "Cool, huh?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     139.66,
+     144.72
+    ]
+   ],
+   "e": [
+    [
+     143.95,
+     145.53
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -81,7 +173,8 @@
       "en": "Yeah, I'm very afraid of bees, too.",
       "zh": "對，我也很怕蜜蜂。"
      }
-    ]
+    ],
+    "t": 151.78
    },
    {
     "word": "Run away",
@@ -99,7 +192,8 @@
       "en": "No, I'm running away from school.",
       "zh": "不是，我是要逃學。"
      }
-    ]
+    ],
+    "t": 165.02
    },
    {
     "word": "Work",
@@ -121,7 +215,8 @@
       "en": "",
       "zh": "有用，你只要別告訴任何人我在你家。"
      }
-    ]
+    ],
+    "t": 182.26
    },
    {
     "word": "Food",
@@ -159,7 +254,8 @@
       "en": "food",
       "zh": "食物"
      }
-    ]
+    ],
+    "t": 199.98
    }
   ]
  },
@@ -167,18 +263,22 @@
   {
    "q": "Why do elephants come into some villages in Africa? A: They want to say 'hello.' B: They are looking for other elephants C: They want to find food",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 232.56
   },
   {
    "q": "Why are elephants afraid of bees? A: They don't like that buzzing sound B: The bees take the elephants' food C: The bees sting them...sometimes in their trunks!",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 249.33
   },
   {
    "q": "How did people stop elephants from coming into villages? A: They made a fence with boxes of bees on it B: They screamed really loudly C: They put up a sign saying, \"No Elephants!\"",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.52
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.957
 }

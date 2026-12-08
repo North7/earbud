@@ -27,7 +27,47 @@
      "Stay tuned to learn more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.14
+    ],
+    [
+     21.2
+    ],
+    [
+     24.74
+    ],
+    [
+     26.5
+    ],
+    [
+     28.27
+    ],
+    [
+     34.75
+    ]
+   ],
+   "e": [
+    [
+     21.2
+    ],
+    [
+     24.74
+    ],
+    [
+     26.5
+    ],
+    [
+     28.27
+    ],
+    [
+     34.34
+    ],
+    [
+     38.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +92,41 @@
     "en": "Mobile Gamer's Claw-Shaped Hand",
     "zh": "玩手遊打到成鷹爪",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     48.13
+    ],
+    [
+     58.55
+    ],
+    [
+     63.69
+    ],
+    [
+     69.59
+    ],
+    [
+     77.95
+    ]
+   ],
+   "e": [
+    [
+     52.42
+    ],
+    [
+     63.69
+    ],
+    [
+     68.02
+    ],
+    [
+     77.62
+    ],
+    [
+     86.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +137,23 @@
      "His fingers were stuck in a bent position, making his hands look like claws."
     ]
    ],
-   "zh": "他的手指被卡在彎曲的形狀，讓他的手看起來像爪子。"
+   "zh": "他的手指被卡在彎曲的形狀，讓他的手看起來像爪子。",
+   "t": [
+    [
+     91.21
+    ],
+    [
+     100.53
+    ]
+   ],
+   "e": [
+    [
+     97.46
+    ],
+    [
+     106.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +164,23 @@
      "The doctor said the nerves in his elbows were always under pressure when he lay down, causing his fingers to go numb."
     ]
    ],
-   "zh": "醫生說，躺下時，他的肘部神經總是受壓，導致手指麻木。"
+   "zh": "醫生說，躺下時，他的肘部神經總是受壓，導致手指麻木。",
+   "t": [
+    [
+     106.63
+    ],
+    [
+     119.17
+    ]
+   ],
+   "e": [
+    [
+     119.1
+    ],
+    [
+     129.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +197,35 @@
      "So, if you're sitting for hours playing games, or doing homework, make sure to change positions every 30 minutes!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     130.01
+    ],
+    [
+     143.65
+    ],
+    [
+     148.41
+    ],
+    [
+     155.35
+    ]
+   ],
+   "e": [
+    [
+     143.65
+    ],
+    [
+     148.0
+    ],
+    [
+     155.1
+    ],
+    [
+     163.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -104,7 +238,17 @@
     "en": "COP27: Climate Summit in Egypt",
     "zh": "埃及氣候峰會",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     172.11
+    ]
+   ],
+   "e": [
+    [
+     179.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -124,7 +268,41 @@
      "It's led entirely by young people and is run by child and youth networks."
     ]
    ],
-   "zh": "它完全由年輕人主辦，由兒童和青年團體運營。"
+   "zh": "它完全由年輕人主辦，由兒童和青年團體運營。",
+   "t": [
+    [
+     185.05
+    ],
+    [
+     197.67
+    ],
+    [
+     205.83
+    ],
+    [
+     213.63
+    ],
+    [
+     221.07
+    ]
+   ],
+   "e": [
+    [
+     194.24
+    ],
+    [
+     204.58
+    ],
+    [
+     212.94
+    ],
+    [
+     220.88
+    ],
+    [
+     227.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -132,7 +310,17 @@
      "Its goal is to let the voices of children and teenagers across the world participate in this global issue."
     ]
    ],
-   "zh": "目標是讓全世界兒童和青少年的聲音參與到這個全球性問題。"
+   "zh": "目標是讓全世界兒童和青少年的聲音參與到這個全球性問題。",
+   "t": [
+    [
+     232.87
+    ]
+   ],
+   "e": [
+    [
+     241.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -146,7 +334,29 @@
      "The rising price of gas and energy is one of the challenges many countries face…"
     ]
    ],
-   "zh": "天然氣和能源價格上漲是許多國家面臨的挑戰之一。"
+   "zh": "天然氣和能源價格上漲是許多國家面臨的挑戰之一。",
+   "t": [
+    [
+     247.45
+    ],
+    [
+     255.05
+    ],
+    [
+     260.47
+    ]
+   ],
+   "e": [
+    [
+     255.05
+    ],
+    [
+     259.94
+    ],
+    [
+     267.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -160,7 +370,29 @@
      "If you want to learn more about the Children and Youth Pavilion, check out their website at: www.childrenandyouthpavilion.info"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     267.45
+    ],
+    [
+     279.29
+    ],
+    [
+     284.45
+    ]
+   ],
+   "e": [
+    [
+     278.6
+    ],
+    [
+     284.1
+    ],
+    [
+     295.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -176,7 +408,23 @@
     "en": "Pet Dog Has a Very Expensive Snack",
     "zh": "非常昂貴的狗零食",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     304.01
+    ],
+    [
+     313.63
+    ]
+   ],
+   "e": [
+    [
+     310.96
+    ],
+    [
+     323.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -211,7 +459,71 @@
      "It might sound like plenty of cash - but it is still much less than two thousand dollars!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     330.69
+    ],
+    [
+     344.13
+    ],
+    [
+     354.17
+    ],
+    [
+     360.27
+    ],
+    [
+     366.31
+    ],
+    [
+     373.65
+    ],
+    [
+     381.45
+    ],
+    [
+     385.75
+    ],
+    [
+     390.89
+    ],
+    [
+     398.75
+    ]
+   ],
+   "e": [
+    [
+     344.04
+    ],
+    [
+     354.17
+    ],
+    [
+     359.12
+    ],
+    [
+     365.76
+    ],
+    [
+     371.8
+    ],
+    [
+     381.45
+    ],
+    [
+     385.2
+    ],
+    [
+     390.68
+    ],
+    [
+     398.36
+    ],
+    [
+     405.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -232,7 +544,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     409.48
+    ],
+    [
+     413.4
+    ],
+    [
+     418.64
+    ],
+    [
+     424.5
+    ]
+   ],
+   "e": [
+    [
+     413.11
+    ],
+    [
+     418.64
+    ],
+    [
+     424.19
+    ],
+    [
+     428.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -246,7 +586,29 @@
      "In the Children and Youth Pavilion, they'll get to talk to world leaders, ministers, and other important people."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     429.22
+    ],
+    [
+     436.4
+    ],
+    [
+     443.36
+    ]
+   ],
+   "e": [
+    [
+     436.4
+    ],
+    [
+     443.01
+    ],
+    [
+     450.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -263,7 +625,35 @@
      "The owners were able to tape most of the money together."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     450.62
+    ],
+    [
+     450.98
+    ],
+    [
+     457.82
+    ],
+    [
+     463.06
+    ]
+   ],
+   "e": [
+    [
+     451.12
+    ],
+    [
+     457.73
+    ],
+    [
+     463.06
+    ],
+    [
+     468.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -271,7 +661,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     468.86
+    ]
+   ],
+   "e": [
+    [
+     471.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -295,7 +695,41 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     476.5
+    ],
+    [
+     480.62,
+     485.34,
+     489.36,
+     493.18
+    ],
+    [
+     496.44
+    ],
+    [
+     507.22
+    ]
+   ],
+   "e": [
+    [
+     480.45
+    ],
+    [
+     485.23,
+     488.73,
+     492.93,
+     496.44
+    ],
+    [
+     507.01
+    ],
+    [
+     514.59
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -307,5 +741,6 @@
  "zhSum": "玩手遊打到成鷹爪／埃及氣候峰會／非常昂貴的狗零食",
  "k": 3,
  "show": "nb",
- "rssTitle": "Gamer's Claw Hand, COP27, Expensive Dog Snack"
+ "rssTitle": "Gamer's Claw Hand, COP27, Expensive Dog Snack",
+ "aligned": 0.929
 }

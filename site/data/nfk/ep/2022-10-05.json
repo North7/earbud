@@ -20,7 +20,31 @@
      "It uses an electric motor!"
     ]
    ],
-   "zh": "你知道為甚麼這麼安靜嗎？因為它是電動巴士。"
+   "zh": "你知道為甚麼這麼安靜嗎？因為它是電動巴士。",
+   "t": [
+    [
+     20.34,
+     22.46,
+     24.66
+    ],
+    [
+     26.42,
+     30.82,
+     33.08
+    ]
+   ],
+   "e": [
+    [
+     21.99,
+     24.07,
+     26.42
+    ],
+    [
+     29.85,
+     32.65,
+     35.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "They don't make all that smelly smoke that's bad for the air… and bad for people, too."
     ]
    ],
-   "zh": "電動馬達不會產生髒空氣。"
+   "zh": "電動馬達不會產生髒空氣。",
+   "t": [
+    [
+     39.0,
+     43.28
+    ]
+   ],
+   "e": [
+    [
+     42.81,
+     49.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,25 @@
      "Electric motors need special metals, and other things that you can only find by digging in the ground."
     ]
    ],
-   "zh": "要做電動馬達，需要很特別的金屬，以及很多在地底下才找得到的東西。"
+   "zh": "要做電動馬達，需要很特別的金屬，以及很多在地底下才找得到的東西。",
+   "t": [
+    [
+     53.22,
+     58.12
+    ],
+    [
+     64.92
+    ]
+   ],
+   "e": [
+    [
+     57.59,
+     64.59
+    ],
+    [
+     72.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "And, there isn't enough of those things in the ground for the future... one day they will all be gone, and then how will we make electric motors?"
     ]
    ],
-   "zh": "而且這些東西總有一天會用完！"
+   "zh": "而且這些東西總有一天會用完！",
+   "t": [
+    [
+     80.96
+    ]
+   ],
+   "e": [
+    [
+     92.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +127,29 @@
      "And scientists say his idea could work!"
     ]
    ],
-   "zh": "美國一個叫做 Robert 的學生，在研究一種不用特別的金屬，就可以做電動馬達的方法！"
+   "zh": "美國一個叫做 Robert 的學生，在研究一種不用特別的金屬，就可以做電動馬達的方法！",
+   "t": [
+    [
+     97.62,
+     99.68,
+     105.46
+    ],
+    [
+     107.4,
+     115.82
+    ]
+   ],
+   "e": [
+    [
+     99.51,
+     105.13,
+     106.93
+    ],
+    [
+     115.13,
+     119.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +163,29 @@
      "You could build an even better motor, or a cool new spaceship!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.16,
+     132.74
+    ],
+    [
+     139.6,
+     142.04,
+     146.44
+    ]
+   ],
+   "e": [
+    [
+     132.11,
+     139.21
+    ],
+    [
+     141.73,
+     146.44,
+     153.17
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +211,8 @@
       "en": "",
       "zh": "這是真的，我們以前用筆和紙。現在不用了。"
      }
-    ]
+    ],
+    "t": 161.84
    },
    {
     "word": "work",
@@ -121,7 +230,8 @@
       "en": "I'll get it fixed right away.",
       "zh": "我會馬上找人修理。"
      }
-    ]
+    ],
+    "t": 182.26
    },
    {
     "word": "special",
@@ -139,7 +249,8 @@
       "en": "",
       "zh": "你運氣不錯。我沒有這麼特別的朋友。"
      }
-    ]
+    ],
+    "t": 196.24
    },
    {
     "word": "electric",
@@ -169,7 +280,8 @@
       "en": "electric",
       "zh": "電動的"
      }
-    ]
+    ],
+    "t": 215.4
    }
   ]
  },
@@ -177,18 +289,22 @@
   {
    "q": "How old is Robert? A: 170 years-old B: 17 years-old C: 70 years-old",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 239.7
   },
   {
    "q": "What did Robert make? A: A new kind of electric motor B: A new spaceship C: A new flying motorcycle",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.3
   },
   {
    "q": "Why are electric motors better? A: They don't make bad smoke B: They are super heavy C: They are delicious",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.62
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.959
 }

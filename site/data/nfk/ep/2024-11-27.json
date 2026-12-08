@@ -20,7 +20,31 @@
      "Dolphins do many tricks in shows!"
     ]
    ],
-   "zh": "你喜歡看海豚表演特技嗎?牠們會玩球、跳躍，甚至用尾巴在水面上走!"
+   "zh": "你喜歡看海豚表演特技嗎?牠們會玩球、跳躍，甚至用尾巴在水面上走!",
+   "t": [
+    [
+     18.48,
+     26.85,
+     28.47,
+     30.33,
+     31.29
+    ],
+    [
+     36.07
+    ]
+   ],
+   "e": [
+    [
+     25.68,
+     28.14,
+     29.78,
+     31.29,
+     35.54
+    ],
+    [
+     38.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "They think the shows are exciting and fun."
     ]
    ],
-   "zh": "很多人超愛看海豚秀，覺得那些表演非常有趣!"
+   "zh": "很多人超愛看海豚秀，覺得那些表演非常有趣!",
+   "t": [
+    [
+     47.97,
+     51.61
+    ]
+   ],
+   "e": [
+    [
+     51.26,
+     54.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +76,23 @@
      "Dolphins in the ocean don't do these tricks."
     ]
    ],
-   "zh": "但也有人認為，讓海豚表演會傷害牠們，畢竟牠們不是生來就會這些特技。"
+   "zh": "但也有人認為，讓海豚表演會傷害牠們，畢竟牠們不是生來就會這些特技。",
+   "t": [
+    [
+     60.69,
+     63.25,
+     67.39,
+     70.75
+    ]
+   ],
+   "e": [
+    [
+     63.18,
+     66.92,
+     70.48,
+     74.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,19 @@
      "They are protected because there aren't many of these animals."
     ]
    ],
-   "zh": "台灣努力保護海豚跟其他海洋生物，因為牠們數量不多。"
+   "zh": "台灣努力保護海豚跟其他海洋生物，因為牠們數量不多。",
+   "t": [
+    [
+     82.91,
+     88.15
+    ]
+   ],
+   "e": [
+    [
+     87.74,
+     92.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +126,27 @@
      "So places that have dolphin shows are changing."
     ]
    ],
-   "zh": "現在新的規定禁止保育類動物公開表演，所以海豚秀將會退出台灣!"
+   "zh": "現在新的規定禁止保育類動物公開表演，所以海豚秀將會退出台灣!",
+   "t": [
+    [
+     100.15,
+     106.01
+    ],
+    [
+     109.03,
+     113.29
+    ]
+   ],
+   "e": [
+    [
+     105.38,
+     107.94
+    ],
+    [
+     112.58,
+     117.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +156,21 @@
      "At another place, people are learning about dolphins' bodies and their lives in the ocean."
     ]
    ],
-   "zh": "有興趣的小朋友，也可以到台灣一些地方，學習關於海豚的身體結構，以及牠們在海洋生活的知識。"
+   "zh": "有興趣的小朋友，也可以到台灣一些地方，學習關於海豚的身體結構，以及牠們在海洋生活的知識。",
+   "t": [
+    [
+     124.95,
+     128.87,
+     135.03
+    ]
+   ],
+   "e": [
+    [
+     128.87,
+     134.56,
+     141.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +179,19 @@
      "And they'll learn dolphins are exciting and fun - with no tricks!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     152.99,
+     155.85
+    ]
+   ],
+   "e": [
+    [
+     155.52,
+     161.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +213,8 @@
       "en": "Yeah, and they always have a big smile.",
       "zh": "而且他們總是有笑容。"
      }
-    ]
+    ],
+    "t": 169.19
    },
    {
     "word": "jump",
@@ -121,7 +232,8 @@
       "en": "That's cute!",
       "zh": "真可愛!"
      }
-    ]
+    ],
+    "t": 184.75
    },
    {
     "word": "protect",
@@ -135,7 +247,8 @@
       "en": "Well, it's a good thing to protect the animals.",
       "zh": "保護那些動物是好事。"
      }
-    ]
+    ],
+    "t": 199.77
    },
    {
     "word": "hurt",
@@ -157,7 +270,8 @@
       "en": "learn",
       "zh": "學習 jump跳 protect保護 hurt傷害或是受傷"
      }
-    ]
+    ],
+    "t": 214.71
    }
   ]
  },
@@ -169,7 +283,8 @@
     "Do tricks",
     "Save people"
    ],
-   "a": 1
+   "a": 1,
+   "t": 243.37
   },
   {
    "q": "What do many people like about dolphin shows?",
@@ -178,7 +293,8 @@
     "They're slow.",
     "They're exciting."
    ],
-   "a": 2
+   "a": 2,
+   "t": 256.15
   },
   {
    "q": "Why will dolphin shows stop in Taiwan?",
@@ -187,8 +303,10 @@
     "Dolphins are old.",
     "Dolphins are hurt."
    ],
-   "a": 0
+   "a": 0,
+   "t": 271.45
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.968
 }

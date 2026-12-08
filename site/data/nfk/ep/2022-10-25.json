@@ -20,7 +20,31 @@
      "If a person is asleep, and their eyes are moving quickly behind their eyelids, that means they are sleeping very deeply."
     ]
    ],
-   "zh": "如果有人睡得很熟，他的眼睛就會在眼皮下動得很快。"
+   "zh": "如果有人睡得很熟，他的眼睛就會在眼皮下動得很快。",
+   "t": [
+    [
+     24.32,
+     25.52,
+     27.76,
+     29.96
+    ],
+    [
+     32.02,
+     40.14
+    ]
+   ],
+   "e": [
+    [
+     25.52,
+     27.57,
+     29.96,
+     31.63
+    ],
+    [
+     39.67,
+     50.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "\"Rapid\" means fast, so rapid eye movement means your eyes are moving quickly."
     ]
    ],
-   "zh": "這個叫做快速動眼期。\"Rapid\" 就是快速的意思。"
+   "zh": "這個叫做快速動眼期。\"Rapid\" 就是快速的意思。",
+   "t": [
+    [
+     57.66,
+     64.82
+    ]
+   ],
+   "e": [
+    [
+     64.27,
+     72.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +81,33 @@
      "Jumping spiders!"
     ]
    ],
-   "zh": "但是除了人類、狗狗，跟貓咪，還有誰會有這樣的情況呢？答案是跳蜘蛛！"
+   "zh": "但是除了人類、狗狗，跟貓咪，還有誰會有這樣的情況呢？答案是跳蜘蛛！",
+   "t": [
+    [
+     80.24
+    ],
+    [
+     86.54
+    ],
+    [
+     95.7,
+     103.7,
+     107.04
+    ]
+   ],
+   "e": [
+    [
+     86.54
+    ],
+    [
+     95.11
+    ],
+    [
+     103.35,
+     106.59,
+     108.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +116,19 @@
      "This means they get REM sleep, which means they might also have dreams."
     ]
    ],
-   "zh": "科學家發現跳蜘蛛睡覺的時候，眼睛也會動。這代表他們可能跟人類一樣會做夢！"
+   "zh": "科學家發現跳蜘蛛睡覺的時候，眼睛也會動。這代表他們可能跟人類一樣會做夢！",
+   "t": [
+    [
+     118.8,
+     127.86
+    ]
+   ],
+   "e": [
+    [
+     127.33,
+     135.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +138,21 @@
      "And I wonder how many other animals also dream like people do?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.68,
+     150.22,
+     154.14
+    ]
+   ],
+   "e": [
+    [
+     150.07,
+     153.49,
+     159.71
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +178,8 @@
       "en": "",
       "zh": "對。我很快就睡著，但是很早醒來。"
      }
-    ]
+    ],
+    "t": 167.48
    },
    {
     "word": "deeply",
@@ -108,7 +197,8 @@
       "en": "That always helps.",
       "zh": "運動總是有幫助。"
      }
-    ]
+    ],
+    "t": 178.62
    },
    {
     "word": "dream",
@@ -130,7 +220,8 @@
       "en": "That's scary!",
       "zh": "那會讓人害怕！"
      }
-    ]
+    ],
+    "t": 199.84
    },
    {
     "word": "dream",
@@ -164,7 +255,8 @@
       "en": "dream",
       "zh": "作夢，夢"
      }
-    ]
+    ],
+    "t": 215.14
    }
   ]
  },
@@ -172,18 +264,22 @@
   {
    "q": "What does REM mean? A: Real energetic memory B: Random entertaining mind C: Rapid eye movement",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 246.82
   },
   {
    "q": "What happens during REM sleep? A: Deep sleep B: Shallow sleep C: The person is awake",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.27
   },
   {
    "q": "What animal did scientists find out get REM sleep? A: Ants B: Flies C: Spiders",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 275.65
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.974
 }

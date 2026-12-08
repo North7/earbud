@@ -14,7 +14,19 @@
      "Do you know what a flamingo is?"
     ]
    ],
-   "zh": "你們知道 Flamingo 是什麼嗎？Flamingo 就是紅鶴。"
+   "zh": "你們知道 Flamingo 是什麼嗎？Flamingo 就是紅鶴。",
+   "t": [
+    [
+     19.56,
+     20.96
+    ]
+   ],
+   "e": [
+    [
+     20.63,
+     23.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +40,29 @@
      "But those are flamingoes."
     ]
    ],
-   "zh": "紅鶴是粉紅色的，有長長的腿，叫聲像鵝或鴨子。"
+   "zh": "紅鶴是粉紅色的，有長長的腿，叫聲像鵝或鴨子。",
+   "t": [
+    [
+     28.58,
+     29.9
+    ],
+    [
+     34.22,
+     36.44,
+     39.48
+    ]
+   ],
+   "e": [
+    [
+     29.9,
+     34.05
+    ],
+    [
+     35.93,
+     39.48,
+     41.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +76,29 @@
      "So, they escaped."
     ]
    ],
-   "zh": "17年以前，有一隻叫做 Pink Floyd 的紅鶴跟牠的夥伴逃出了動物園！"
+   "zh": "17年以前，有一隻叫做 Pink Floyd 的紅鶴跟牠的夥伴逃出了動物園！",
+   "t": [
+    [
+     50.72,
+     54.8
+    ],
+    [
+     58.86,
+     64.4,
+     69.52
+    ]
+   ],
+   "e": [
+    [
+     54.8,
+     58.47
+    ],
+    [
+     64.07,
+     69.49,
+     71.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,23 @@
      "So, today, that flamingo is about 20 years old."
     ]
    ],
-   "zh": "牠逃跑的時候大約三歲，所以現在大概有二十歲了。"
+   "zh": "牠逃跑的時候大約三歲，所以現在大概有二十歲了。",
+   "t": [
+    [
+     79.5
+    ],
+    [
+     87.32
+    ]
+   ],
+   "e": [
+    [
+     87.11
+    ],
+    [
+     92.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +136,23 @@
      "They finally found Pink Floyd, 17 years after it escaped."
     ]
    ],
-   "zh": "不過最近有人在美國德州發現了 Pink Floyd。"
+   "zh": "不過最近有人在美國德州發現了 Pink Floyd。",
+   "t": [
+    [
+     97.96,
+     100.96,
+     107.04,
+     108.14
+    ]
+   ],
+   "e": [
+    [
+     100.79,
+     106.79,
+     108.03,
+     113.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +167,31 @@
      "The zoo people think they might hurt Pink Floyd if they try to catch it."
     ]
    ],
-   "zh": "動物園決定不要把牠帶回去，讓牠自由。他們擔心如果嘗試抓牠會害牠受傷。"
+   "zh": "動物園決定不要把牠帶回去，讓牠自由。他們擔心如果嘗試抓牠會害牠受傷。",
+   "t": [
+    [
+     118.86,
+     121.75,
+     124.64
+    ],
+    [
+     126.06,
+     128.08,
+     131.14
+    ]
+   ],
+   "e": [
+    [
+     121.75,
+     124.64,
+     126.06
+    ],
+    [
+     127.89,
+     130.97,
+     136.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +200,19 @@
      "Enjoy your freedom in Texas!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.5,
+     149.3
+    ]
+   ],
+   "e": [
+    [
+     149.21,
+     151.39
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +230,8 @@
       "en": "Yeah, and I'm happy that he will stay free.",
       "zh": "對啊，我很高興牠會一直保持自由。"
      }
-    ]
+    ],
+    "t": 159.58
    },
    {
     "word": "sound like",
@@ -120,7 +245,8 @@
       "en": "It sounds like this, quack quack.",
       "zh": "聽起來就像這樣，嘎嘎。"
      }
-    ]
+    ],
+    "t": 172.94
    },
    {
     "word": "about",
@@ -138,7 +264,8 @@
       "en": "I have about 1,000.",
       "zh": "大概一千塊。"
      }
-    ]
+    ],
+    "t": 186.08
    },
    {
     "word": "escape",
@@ -180,7 +307,8 @@
       "en": "escape",
       "zh": "逃離"
      }
-    ]
+    ],
+    "t": 199.8
    }
   ]
  },
@@ -188,18 +316,22 @@
   {
    "q": "Where did Pink Floyd live 17 years ago? A: In a zoo B: In a park C: In someone's home",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 238.16
   },
   {
    "q": "What is true about a flamingo? A: It is a big duck B: It can only live a few years C: It has long legs",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 251.56
   },
   {
    "q": "What will happen to Pink Floyd? A: It will go back to a zoo B: It will be free C: It will escape from a zoo",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 266.69
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.957
 }

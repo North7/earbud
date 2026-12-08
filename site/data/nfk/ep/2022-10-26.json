@@ -27,7 +27,45 @@
      "We call these things \"space junk.\""
     ]
    ],
-   "zh": "很多火箭飛出去後，火箭的某一些部份永遠不會回來，變成了太空垃圾。"
+   "zh": "很多火箭飛出去後，火箭的某一些部份永遠不會回來，變成了太空垃圾。",
+   "t": [
+    [
+     20.04,
+     20.7,
+     21.86,
+     23.76
+    ],
+    [
+     25.65,
+     26.71
+    ],
+    [
+     29.29
+    ],
+    [
+     37.75,
+     47.25
+    ]
+   ],
+   "e": [
+    [
+     20.7,
+     21.67,
+     22.79,
+     25.65
+    ],
+    [
+     26.36,
+     29.29
+    ],
+    [
+     37.44
+    ],
+    [
+     47.2,
+     48.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +73,17 @@
      "Space junk is a big problem - one of these pieces could hit a spaceship!"
     ]
    ],
-   "zh": "太空垃圾可能會撞到太空船。"
+   "zh": "太空垃圾可能會撞到太空船。",
+   "t": [
+    [
+     48.72
+    ]
+   ],
+   "e": [
+    [
+     49.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +92,19 @@
      "So when one piece of space junk hits another piece of space junk... it's a huge crash!"
     ]
    ],
-   "zh": "太空中，東西移動的速度都很快。當太空垃圾撞到別的太空垃圾，形成巨大的碰撞。"
+   "zh": "太空中，東西移動的速度都很快。當太空垃圾撞到別的太空垃圾，形成巨大的碰撞。",
+   "t": [
+    [
+     49.46,
+     50.19
+    ]
+   ],
+   "e": [
+    [
+     50.19,
+     83.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +114,21 @@
      "And then they keep flying around the earth."
     ]
    ],
-   "zh": "它們撞成碎片後，繼續繞著地球飛行！"
+   "zh": "它們撞成碎片後，繼續繞著地球飛行！",
+   "t": [
+    [
+     95.31,
+     99.79,
+     102.37
+    ]
+   ],
+   "e": [
+    [
+     99.79,
+     102.37,
+     106.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +141,27 @@
      "Maybe someday special robots can go into space and help clean up space junk."
     ]
    ],
-   "zh": "也許有一天，機器人能去外太空幫忙清這些垃圾。"
+   "zh": "也許有一天，機器人能去外太空幫忙清這些垃圾。",
+   "t": [
+    [
+     110.47,
+     111.95,
+     115.07
+    ],
+    [
+     118.53
+    ]
+   ],
+   "e": [
+    [
+     111.84,
+     114.84,
+     117.84
+    ],
+    [
+     125.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +170,19 @@
      "But, the first thing we should do is stop putting any more junk into space, right?"
     ]
    ],
-   "zh": "但還是要先停止讓更多垃圾到太空去！"
+   "zh": "但還是要先停止讓更多垃圾到太空去！",
+   "t": [
+    [
+     131.55,
+     140.15
+    ]
+   ],
+   "e": [
+    [
+     140.15,
+     147.74
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +204,8 @@
       "en": "It could be a spaceship.",
       "zh": "也有可能是太空船。"
      }
-    ]
+    ],
+    "t": 163.29
    },
    {
     "word": "junk",
@@ -124,7 +231,8 @@
       "en": "Yeah, a lot.",
       "zh": "是，有很多。"
      }
-    ]
+    ],
+    "t": 174.95
    },
    {
     "word": "mess",
@@ -142,7 +250,8 @@
       "en": "Let me clean it up.",
       "zh": "讓我來清理一下。"
      }
-    ]
+    ],
+    "t": 196.89
    },
    {
     "word": "messy",
@@ -180,7 +289,8 @@
       "en": "messy",
       "zh": "凌亂的"
      }
-    ]
+    ],
+    "t": 211.13
    }
   ]
  },
@@ -188,18 +298,22 @@
   {
    "q": "What is \"space junk?\" A: Pieces of rockets B: Kitchen garbage C: Dirty socks and shoes",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 250.51
   },
   {
    "q": "What happens when space junk crashes? A: It eats ice cream B: It gets smaller C: Nothing",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 263.67
   },
   {
    "q": "How fast does space junk fly around the earth? A: As fast as a running horse B: Not very fast C: Super fast",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 276.25
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.896
 }

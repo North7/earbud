@@ -14,7 +14,19 @@
      "There are so many people and it takes so long to show your passport and paperwork."
     ]
    ],
-   "zh": "機場常常人很多，還要檢查證件，要等好久喔！"
+   "zh": "機場常常人很多，還要檢查證件，要等好久喔！",
+   "t": [
+    [
+     16.08,
+     29.95
+    ]
+   ],
+   "e": [
+    [
+     29.68,
+     37.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "Because they are starting to try out their new \"One ID\" facial recognition system."
     ]
    ],
-   "zh": "桃園國際機場開始使用新的臉部辨識系統，就不用排隊了！"
+   "zh": "桃園國際機場開始使用新的臉部辨識系統，就不用排隊了！",
+   "t": [
+    [
+     37.43,
+     50.99
+    ]
+   ],
+   "e": [
+    [
+     50.99,
+     58.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +58,23 @@
      "With this new system, airport officials won't have to spend time looking through passports and documents ..."
     ]
    ],
-   "zh": "海關人員不用再花時間檢查證件。"
+   "zh": "海關人員不用再花時間檢查證件。",
+   "t": [
+    [
+     66.61
+    ],
+    [
+     74.69
+    ]
+   ],
+   "e": [
+    [
+     73.92
+    ],
+    [
+     82.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,17 @@
      "The One ID system can scan people's faces, which makes everything go a lot faster."
     ]
    ],
-   "zh": "只要掃描旅客的臉就可以了。"
+   "zh": "只要掃描旅客的臉就可以了。",
+   "t": [
+    [
+     87.37
+    ]
+   ],
+   "e": [
+    [
+     95.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,19 @@
      "No one has the same face, so every map is different, and that's how the machine knows it is you when it sees your face!"
     ]
    ],
-   "zh": "沒有人有一模一樣的臉，所以這個機器一掃描就知道是你。"
+   "zh": "沒有人有一模一樣的臉，所以這個機器一掃描就知道是你。",
+   "t": [
+    [
+     99.83,
+     104.79
+    ]
+   ],
+   "e": [
+    [
+     104.54,
+     115.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,17 @@
      "With the One ID system, travelers can go directly from getting their boarding passes to getting on the plane, and all they need to do in between is get their face scanned!"
     ]
    ],
-   "zh": "拿到登機證後，再經過臉部掃描，就可以上飛機了。"
+   "zh": "拿到登機證後，再經過臉部掃描，就可以上飛機了。",
+   "t": [
+    [
+     122.73
+    ]
+   ],
+   "e": [
+    [
+     136.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +142,23 @@
      "That's convenient!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.33
+    ],
+    [
+     152.83
+    ]
+   ],
+   "e": [
+    [
+     152.38
+    ],
+    [
+     153.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -88,7 +176,8 @@
       "en": "",
       "zh": "隊伍動得很快。"
      }
-    ]
+    ],
+    "t": 165.53
    },
    {
     "word": "Traveler",
@@ -102,7 +191,8 @@
       "en": "",
       "zh": "是啊，好方便。"
      }
-    ]
+    ],
+    "t": 180.46
    },
    {
     "word": "Boarding pass",
@@ -116,7 +206,8 @@
       "en": "",
       "zh": "那表示你上不了飛機。"
      }
-    ]
+    ],
+    "t": 195.39
    },
    {
     "word": "Scan",
@@ -138,7 +229,8 @@
       "en": "pass",
       "zh": "登機證 scan掃描"
      }
-    ]
+    ],
+    "t": 218.15
    }
   ]
  },
@@ -150,7 +242,8 @@
     "Face Scanner Plus",
     "Taiwan Scan"
    ],
-   "a": 0
+   "a": 0,
+   "t": 240.03
   },
   {
    "q": "What does the system do?",
@@ -159,7 +252,8 @@
     "Scan monkey's faces",
     "Scan passports"
    ],
-   "a": 0
+   "a": 0,
+   "t": 254.91
   },
   {
    "q": "Which airport has this system installed?",
@@ -168,8 +262,10 @@
     "Taiwan Taoyuan Airport",
     "Tokyo Airport"
    ],
-   "a": 1
+   "a": 1,
+   "t": 269.24
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.953
 }

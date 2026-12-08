@@ -20,7 +20,31 @@
      "The store in Kaohsiung is testing robots to deliver coffee."
     ]
    ],
-   "zh": "高雄有一間便利商店，用機器人送咖啡！"
+   "zh": "高雄有一間便利商店，用機器人送咖啡！",
+   "t": [
+    [
+     19.61,
+     21.07,
+     23.67
+    ],
+    [
+     25.77,
+     31.39,
+     32.63
+    ]
+   ],
+   "e": [
+    [
+     20.72,
+     23.16,
+     25.77
+    ],
+    [
+     30.94,
+     32.63,
+     37.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +54,21 @@
      "It is a cart with wheels that can travel inside and outside to deliver coffee to people."
     ]
    ],
-   "zh": "它看起來不像人，像手推車，下面還有輪子。"
+   "zh": "它看起來不像人，像手推車，下面還有輪子。",
+   "t": [
+    [
+     42.99,
+     46.03,
+     47.35
+    ]
+   ],
+   "e": [
+    [
+     45.94,
+     47.35,
+     56.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,23 @@
      "The robot cart can even take an elevator by itself!"
     ]
    ],
-   "zh": "這個機器人會自己動，不用人家推，還可以自己搭電梯！"
+   "zh": "這個機器人會自己動，不用人家推，還可以自己搭電梯！",
+   "t": [
+    [
+     59.79,
+     64.97,
+     67.25,
+     70.17
+    ]
+   ],
+   "e": [
+    [
+     64.64,
+     66.9,
+     70.0,
+     75.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +105,21 @@
      "Which means food and drink could be cheaper too!"
     ]
    ],
-   "zh": "這個機器人一次可以送24份餐， 店家說在人力成本上能夠省下很多錢！"
+   "zh": "這個機器人一次可以送24份餐， 店家說在人力成本上能夠省下很多錢！",
+   "t": [
+    [
+     81.57,
+     87.51,
+     98.55
+    ]
+   ],
+   "e": [
+    [
+     87.32,
+     98.42,
+     103.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,23 @@
      "This flying robot is called a drone."
     ]
    ],
-   "zh": "新竹也有一間便利商店，是用機器人，但這個機器人是無人機。"
+   "zh": "新竹也有一間便利商店，是用機器人，但這個機器人是無人機。",
+   "t": [
+    [
+     113.29,
+     115.53,
+     122.61,
+     125.87
+    ]
+   ],
+   "e": [
+    [
+     115.3,
+     122.24,
+     125.62,
+     129.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +157,23 @@
      "The drones could help people living in the countryside a lot."
     ]
    ],
-   "zh": "他們希望用無人機，送東西到鄉下地區去。"
+   "zh": "他們希望用無人機，送東西到鄉下地區去。",
+   "t": [
+    [
+     137.19,
+     143.85,
+     146.75,
+     148.57
+    ]
+   ],
+   "e": [
+    [
+     143.8,
+     146.74,
+     148.1,
+     153.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +181,17 @@
      "What a great idea!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     166.16
+    ]
+   ],
+   "e": [
+    [
+     174.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +213,8 @@
       "en": "Good idea! Let's get it delivered.",
       "zh": "好主意，我們叫外送吧。"
      }
-    ]
+    ],
+    "t": 174.96
    },
    {
     "word": "by oneself",
@@ -121,7 +232,8 @@
       "en": "That's not going to happen.",
       "zh": "不會發生那種事的。"
      }
-    ]
+    ],
+    "t": 183.75
    },
    {
     "word": "drone",
@@ -139,7 +251,8 @@
       "en": "",
       "zh": "帶著牛肉麵的無人機飛進我們家？哇！"
      }
-    ]
+    ],
+    "t": 200.43
    },
    {
     "word": "help",
@@ -173,7 +286,8 @@
       "en": "help",
       "zh": "幫助"
      }
-    ]
+    ],
+    "t": 219.27
    }
   ]
  },
@@ -181,18 +295,22 @@
   {
    "q": "What will the robot in Kaohsiung look like? A: A cart B: A person C: A coffee cup",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.87
   },
   {
    "q": "What is a flying robot called? A: A store B: An elevator C: A drone",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 260.28
   },
   {
    "q": "Where will the flying robots in Hsinchu deliver things to? A: To other convenience stores B: To people in the countryside C: To people in big cities",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 271.72
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.887
 }

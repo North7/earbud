@@ -14,7 +14,19 @@
      "They grew plants in moon dust, on Earth!"
     ]
    ],
-   "zh": "科學家在地球上，用月球的土種植物！"
+   "zh": "科學家在地球上，用月球的土種植物！",
+   "t": [
+    [
+     20.08,
+     26.02
+    ]
+   ],
+   "e": [
+    [
+     25.65,
+     30.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "They used dust that was taken from the moon many years ago."
     ]
    ],
-   "zh": "他們用的是很久以前帶回來的土。"
+   "zh": "他們用的是很久以前帶回來的土。",
+   "t": [
+    [
+     35.54
+    ]
+   ],
+   "e": [
+    [
+     41.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +54,21 @@
      "But they only got a very small amount, just a few teaspoons."
     ]
    ],
-   "zh": "科學家花了十一年才拿到幾茶匙的土！"
+   "zh": "科學家花了十一年才拿到幾茶匙的土！",
+   "t": [
+    [
+     45.96,
+     51.12,
+     53.06
+    ]
+   ],
+   "e": [
+    [
+     50.81,
+     53.06,
+     58.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +76,17 @@
      "That's because there's not much moon dust on Earth, which makes it really precious."
     ]
    ],
-   "zh": "因為地球上這種土不多，所以很珍貴。"
+   "zh": "因為地球上這種土不多，所以很珍貴。",
+   "t": [
+    [
+     63.24
+    ]
+   ],
+   "e": [
+    [
+     71.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +96,21 @@
      "It doesn't have many nutrients, which plants need to grow big and strong."
     ]
    ],
-   "zh": "科學家不確定月球的土能不能種植物，因為它跟地球的土不一樣，裡面的養分不多。"
+   "zh": "科學家不確定月球的土能不能種植物，因為它跟地球的土不一樣，裡面的養分不多。",
+   "t": [
+    [
+     75.3,
+     81.34,
+     86.54
+    ]
+   ],
+   "e": [
+    [
+     81.34,
+     86.11,
+     92.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +118,17 @@
      "But the plants still grew!"
     ]
    ],
-   "zh": "結果植物還是長大了！"
+   "zh": "結果植物還是長大了！",
+   "t": [
+    [
+     103.9
+    ]
+   ],
+   "e": [
+    [
+     112.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +142,29 @@
      "This shows that people can grow plants in moon dust."
     ]
    ],
-   "zh": "這代表如果我們移民月球，也可以種植物！"
+   "zh": "這代表如果我們移民月球，也可以種植物！",
+   "t": [
+    [
+     112.58,
+     116.92,
+     119.09
+    ],
+    [
+     120.17,
+     121.26
+    ]
+   ],
+   "e": [
+    [
+     116.92,
+     119.09,
+     120.17
+    ],
+    [
+     121.26,
+     130.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +174,21 @@
      "All thanks to moon dust."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     130.68,
+     134.1,
+     140.12
+    ]
+   ],
+   "e": [
+    [
+     133.51,
+     139.75,
+     141.93
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +210,8 @@
       "en": "It's a kind of vegetable.",
       "zh": "是一種蔬菜。"
      }
-    ]
+    ],
+    "t": 151.7
    },
    {
     "word": "soil",
@@ -126,7 +233,8 @@
       "en": "",
       "zh": "我想是。不過月球上的泥土沒有那麼多養分。"
      }
-    ]
+    ],
+    "t": 162.08
    },
    {
     "word": "grow",
@@ -144,7 +252,8 @@
       "en": "Probably not.",
       "zh": "可能不行。"
      }
-    ]
+    ],
+    "t": 184.16
    },
    {
     "word": "precious",
@@ -182,7 +291,8 @@
       "en": "precious",
       "zh": "珍貴的"
      }
-    ]
+    ],
+    "t": 199.26
    }
   ]
  },
@@ -190,18 +300,22 @@
   {
    "q": "Where did the scientists grow the plants? A: On Earth B: On the moon C: In a rocket",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 231.06
   },
   {
    "q": "Why couldn't the scientists use much moon dust? A: They lost some of the moon dust B: The moon dust is so old C: There is not much moon dust on Earth",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.9
   },
   {
    "q": "Why did scientists want to grow plants in moon dust? A: They taste better than plants on Earth B: People may live on the moon one day C: Plants grown in moon dust grow better",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.871
 }

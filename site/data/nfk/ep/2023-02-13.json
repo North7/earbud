@@ -14,7 +14,19 @@
      "The first radios were made over 100 years ago!"
     ]
    ],
-   "zh": "今天是世界收音機日！世界上第一個收音機出現在一百多年前！"
+   "zh": "今天是世界收音機日！世界上第一個收音機出現在一百多年前！",
+   "t": [
+    [
+     18.07,
+     22.11
+    ]
+   ],
+   "e": [
+    [
+     22.1,
+     26.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "We're used to it now with TV and the internet, but at the time it was all cool and new!"
     ]
    ],
-   "zh": "有收音機代表大家可以坐在家，就可以聽到遠方的人們在講話，這在當時是很新奇的發明。"
+   "zh": "有收音機代表大家可以坐在家，就可以聽到遠方的人們在講話，這在當時是很新奇的發明。",
+   "t": [
+    [
+     35.85,
+     45.35
+    ]
+   ],
+   "e": [
+    [
+     45.2,
+     52.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +57,21 @@
      "Today radio shows are kept on computers, so they can be kept safe."
     ]
    ],
-   "zh": "以前的收音機節目都保存在錄音磁帶上，如果壞掉，節目就永遠不見了。現在的收音機節目都好好地存在電腦裡面。"
+   "zh": "以前的收音機節目都保存在錄音磁帶上，如果壞掉，節目就永遠不見了。現在的收音機節目都好好地存在電腦裡面。",
+   "t": [
+    [
+     62.77,
+     71.59,
+     75.31
+    ]
+   ],
+   "e": [
+    [
+     70.98,
+     74.86,
+     81.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,17 @@
      "In New Mexico, USA, they've been working super hard, taking old radio shows from tapes and putting them on computers."
     ]
    ],
-   "zh": "美國的新墨西哥州，有人努力把以前存在磁帶上的節目轉存到電腦裡面。"
+   "zh": "美國的新墨西哥州，有人努力把以前存在磁帶上的節目轉存到電腦裡面。",
+   "t": [
+    [
+     94.79
+    ]
+   ],
+   "e": [
+    [
+     106.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +99,21 @@
      "They help us learn the history of New Mexico."
     ]
    ],
-   "zh": "這些節目很特別，可以讓我們知道當地人以前都怎麼樣過生活，也可以學習當地的歷史。"
+   "zh": "這些節目很特別，可以讓我們知道當地人以前都怎麼樣過生活，也可以學習當地的歷史。",
+   "t": [
+    [
+     117.23,
+     123.43,
+     129.59
+    ]
+   ],
+   "e": [
+    [
+     123.32,
+     129.38,
+     133.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +123,21 @@
      "They've put so many great shows online, full of old music, stories, funny jokes, cool chats, and lots, lots more!"
     ]
    ],
-   "zh": "節目還有音樂、故事、笑話、聊天等有趣的內容。"
+   "zh": "節目還有音樂、故事、笑話、聊天等有趣的內容。",
+   "t": [
+    [
+     143.19,
+     146.81,
+     151.31
+    ]
+   ],
+   "e": [
+    [
+     146.72,
+     151.06,
+     161.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,17 @@
      "Why not check some out for yourself, and hear the history of New Mexico!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     166.75
+    ]
+   ],
+   "e": [
+    [
+     171.88
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -91,7 +177,8 @@
       "en": "Wow, I didn't know people still do that.",
       "zh": "哇，我不知道現在還有人聽廣播。"
      }
-    ]
+    ],
+    "t": 180.89
    },
    {
     "word": "joke",
@@ -113,7 +200,8 @@
       "en": "Hmmm, I love jokes.",
       "zh": "我很喜歡笑話。"
      }
-    ]
+    ],
+    "t": 193.61
    },
    {
     "word": "check out",
@@ -135,7 +223,8 @@
       "en": "See? You have to check it out.",
       "zh": "你一定要聽聽看。"
      }
-    ]
+    ],
+    "t": 212.05
    },
    {
     "word": "computer",
@@ -165,7 +254,8 @@
       "en": "computer",
       "zh": "電腦"
      }
-    ]
+    ],
+    "t": 233.39
    }
   ]
  },
@@ -173,18 +263,22 @@
   {
    "q": "When were the first radios made? A: Over 100 years ago B: Under 100 years ago C: Around 100 years ago",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 258.42
   },
   {
    "q": "Where were radio shows kept in the old days? A: On computers B: On TV C: On tapes",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 273.33
   },
   {
    "q": "Which U.S. state has been saving old radio shows? A: New Mexico B: New York C: New Jersey",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 286.27
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.953
 }

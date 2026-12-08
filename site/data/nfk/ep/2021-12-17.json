@@ -18,7 +18,29 @@
      "In some countries, people enjoy watching horse races."
     ]
    ],
-   "zh": "有些國家的人喜歡看賽馬。"
+   "zh": "有些國家的人喜歡看賽馬。",
+   "t": [
+    [
+     18.36,
+     27.53,
+     32.12,
+     34.42
+    ],
+    [
+     36.71
+    ]
+   ],
+   "e": [
+    [
+     27.53,
+     32.12,
+     34.42,
+     36.71
+    ],
+    [
+     41.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +55,31 @@
      "I mean… super long!"
     ]
    ],
-   "zh": "這匹馬有一個超長的名字！"
+   "zh": "這匹馬有一個超長的名字！",
+   "t": [
+    [
+     43.61
+    ],
+    [
+     49.59
+    ],
+    [
+     56.69,
+     64.63
+    ]
+   ],
+   "e": [
+    [
+     48.88
+    ],
+    [
+     56.46
+    ],
+    [
+     64.32,
+     66.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,33 @@
      "The name comes from a Japanese 'tongue twister'."
     ]
    ],
-   "zh": "這個名字的由來是日本的繞口令。"
+   "zh": "這個名字的由來是日本的繞口令。",
+   "t": [
+    [
+     71.03,
+     74.01,
+     76.99
+    ],
+    [
+     81.65
+    ],
+    [
+     91.06
+    ]
+   ],
+   "e": [
+    [
+     73.5,
+     76.99,
+     78.9
+    ],
+    [
+     84.7
+    ],
+    [
+     94.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +139,37 @@
      "Some people on the radio or TV are having a hard time saying the horse's name."
     ]
    ],
-   "zh": "轉播賽馬的主播，唸牠的名字唸得很辛苦。"
+   "zh": "轉播賽馬的主播，唸牠的名字唸得很辛苦。",
+   "t": [
+    [
+     98.42
+    ],
+    [
+     111.36
+    ],
+    [
+     119.82,
+     121.4
+    ],
+    [
+     122.98
+    ]
+   ],
+   "e": [
+    [
+     102.37
+    ],
+    [
+     117.43
+    ],
+    [
+     121.4,
+     122.98
+    ],
+    [
+     129.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +189,41 @@
      "Sumomo..."
     ]
    ],
-   "zh": "真難欸..."
+   "zh": "真難欸...",
+   "t": [
+    [
+     134.1
+    ],
+    [
+     140.8
+    ],
+    [
+     143.33
+    ],
+    [
+     145.86
+    ],
+    [
+     153.13
+    ]
+   ],
+   "e": [
+    [
+     139.97
+    ],
+    [
+     142.47
+    ],
+    [
+     145.86
+    ],
+    [
+     148.61
+    ],
+    [
+     160.4
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -117,7 +253,8 @@
       "en": "",
       "zh": "那是美國最大的賽馬之一！"
      }
-    ]
+    ],
+    "t": 160.4
    },
    {
     "word": "Horse",
@@ -135,7 +272,8 @@
       "en": "Nice. I like horses.",
       "zh": "真好，我喜歡馬。"
      }
-    ]
+    ],
+    "t": 181.12
    },
    {
     "word": "Peach",
@@ -153,7 +291,8 @@
       "en": "Peaches are pretty and delicious.",
       "zh": "桃子好看又美味。"
      }
-    ]
+    ],
+    "t": 194.94
    },
    {
     "word": "Have a hard time",
@@ -187,7 +326,8 @@
       "en": "have a hard time",
       "zh": "有困難"
      }
-    ]
+    ],
+    "t": 206.62
    }
   ]
  },
@@ -195,19 +335,23 @@
   {
    "q": "What is a tongue twister? A: A sentence or sounds that are hard to say B: A kind of tornado C: A kind of horse race",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 237.94
   },
   {
    "q": "What country is mentioned in the story? A: Thailand B: Indonesia C: Japan",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 253.06
   },
   {
    "q": "What's the name of the horse in the story? A: Sumomomomomomomomo B: Sumeeeetooobooomoomooo C: Superhorse",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 265.4
   }
  ],
  "show": "nfk",
- "rssTitle": "The Racehorse With a Super Long Name"
+ "rssTitle": "The Racehorse With a Super Long Name",
+ "aligned": 0.759
 }

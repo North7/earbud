@@ -23,7 +23,37 @@
      "But other people can whistle very well… and some people even use whistling"
     ]
    ],
-   "zh": "as a language! 有人把吹口哨當成一種語言。"
+   "zh": "as a language! 有人把吹口哨當成一種語言。",
+   "t": [
+    [
+     21.23,
+     25.65,
+     29.9,
+     34.16
+    ],
+    [
+     36.76,
+     40.34
+    ],
+    [
+     44.96
+    ]
+   ],
+   "e": [
+    [
+     22.56,
+     26.9,
+     34.16,
+     36.61
+    ],
+    [
+     40.07,
+     44.71
+    ],
+    [
+     52.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +73,41 @@
      "The whistles can mean different words... a high whistle sound means one thing... and a low whistle sound has a different meaning."
     ]
    ],
-   "zh": "口哨有高低不同音階，可以傳達不同的含意。"
+   "zh": "口哨有高低不同音階，可以傳達不同的含意。",
+   "t": [
+    [
+     59.08,
+     59.84
+    ],
+    [
+     66.9,
+     68.08
+    ],
+    [
+     76.32,
+     79.38
+    ],
+    [
+     84.12
+    ]
+   ],
+   "e": [
+    [
+     59.84,
+     65.79
+    ],
+    [
+     67.4,
+     71.71
+    ],
+    [
+     79.09,
+     83.69
+    ],
+    [
+     97.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +119,25 @@
      "They can say \"I can speak English, I can speak Japanese... and I can speak Whistle!\""
     ]
    ],
-   "zh": "Ha! 多加練習，有一天你也可以說 \"我還會說口哨語言！\""
+   "zh": "Ha! 多加練習，有一天你也可以說 \"我還會說口哨語言！\"",
+   "t": [
+    [
+     105.08
+    ],
+    [
+     109.87,
+     114.66
+    ]
+   ],
+   "e": [
+    [
+     109.87
+    ],
+    [
+     114.66,
+     126.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +145,17 @@
      "Whistling is fun... and some people use it to talk... it can be a language!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     135.46
+    ]
+   ],
+   "e": [
+    [
+     140.97
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -85,7 +177,8 @@
       "en": "I don't whistle.",
       "zh": "我不會吹口哨。"
      }
-    ]
+    ],
+    "t": 153.22
    },
    {
     "word": "Speak",
@@ -99,7 +192,8 @@
       "en": "I can speak English and Chinese.",
       "zh": "我會說英文跟中文。"
      }
-    ]
+    ],
+    "t": 170.62
    },
    {
     "word": "Loud",
@@ -117,7 +211,8 @@
       "en": "I think I'm loud enough.",
       "zh": "我已經夠大聲了。"
      }
-    ]
+    ],
+    "t": 182.52
    },
    {
     "word": "Shout",
@@ -155,7 +250,8 @@
       "en": "shout",
       "zh": "叫喊"
      }
-    ]
+    ],
+    "t": 197.32
    }
   ]
  },
@@ -163,18 +259,22 @@
   {
    "q": "How do some people talk? A: By screaming B: By whistling C: By jumping up and down",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 234.18
   },
   {
    "q": "Why do some people use whistling to talk? A: They can't speak English B: Whistling is louder and clearer C: They think they are birds",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.08
   },
   {
    "q": "What are English, Japanese, and Chinese? A: Languages B: Places C: Animals",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.71
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.951
 }

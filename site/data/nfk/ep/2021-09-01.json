@@ -18,7 +18,27 @@
      "Earth can support life because the conditions are just right."
     ]
    ],
-   "zh": "地球上有生命，因為各種條件都剛剛好。"
+   "zh": "地球上有生命，因為各種條件都剛剛好。",
+   "t": [
+    [
+     20.31,
+     23.87,
+     28.07
+    ],
+    [
+     36.89
+    ]
+   ],
+   "e": [
+    [
+     23.6,
+     28.07,
+     31.56
+    ],
+    [
+     42.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +57,39 @@
      "We haven't found any other places in our solar system that have life."
     ]
    ],
-   "zh": "我們目前在太陽系其他地方還沒找到生物。"
+   "zh": "我們目前在太陽系其他地方還沒找到生物。",
+   "t": [
+    [
+     48.63
+    ],
+    [
+     52.79,
+     59.27,
+     66.17
+    ],
+    [
+     69.39
+    ],
+    [
+     78.11
+    ]
+   ],
+   "e": [
+    [
+     52.44
+    ],
+    [
+     58.86,
+     65.72,
+     68.9
+    ],
+    [
+     74.88
+    ],
+    [
+     85.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +97,17 @@
      "But, there are other solar systems really, really far away, where different planets go around different suns."
     ]
    ],
-   "zh": "但是距離我們很遠很遠的地方，還有別的太陽系，也有行星圍繞著那些太陽。"
+   "zh": "但是距離我們很遠很遠的地方，還有別的太陽系，也有行星圍繞著那些太陽。",
+   "t": [
+    [
+     90.99
+    ]
+   ],
+   "e": [
+    [
+     103.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +116,19 @@
      "They could be not too cold, and not too hot, they could also have water!"
     ]
    ],
-   "zh": "有的行星可能跟地球很像，既不會太冷也不會太熱，也許還有水呢！"
+   "zh": "有的行星可能跟地球很像，既不會太冷也不會太熱，也許還有水呢！",
+   "t": [
+    [
+     113.79,
+     118.39
+    ]
+   ],
+   "e": [
+    [
+     118.04,
+     125.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +138,21 @@
      "And that's pretty exciting!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.07,
+     139.27,
+     140.87
+    ]
+   ],
+   "e": [
+    [
+     138.96,
+     140.4,
+     142.68
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +174,8 @@
       "en": "It means there are seas and rivers on Earth.",
       "zh": "意思是說地球上有大海，有河流。"
      }
-    ]
+    ],
+    "t": 151.84
    },
    {
     "word": "planet",
@@ -108,7 +197,8 @@
       "en": "",
       "zh": "真可惜地球這個行星只有一個月亮。"
      }
-    ]
+    ],
+    "t": 178.82
    },
    {
     "word": "solar",
@@ -126,7 +216,8 @@
       "en": "No, it keeps going at night.",
       "zh": "不會，它晚上還是會走。"
      }
-    ]
+    ],
+    "t": 190.86
    },
    {
     "word": "solar system",
@@ -156,7 +247,8 @@
       "en": "solar system",
       "zh": "太陽系"
      }
-    ]
+    ],
+    "t": 209.7
    }
   ]
  },
@@ -168,7 +260,8 @@
     "The Sun",
     "Earth"
    ],
-   "a": -1
+   "a": -1,
+   "t": 238.08
   },
   {
    "q": "Why does our planet have life?",
@@ -177,7 +270,8 @@
     "Because the conditions are just right",
     "Because it's hot"
    ],
-   "a": -1
+   "a": -1,
+   "t": 252.3
   },
   {
    "q": "What else is really important for life?",
@@ -186,8 +280,10 @@
     "Bicycles",
     "Cheese"
    ],
-   "a": -1
+   "a": -1,
+   "t": 269.33
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.9
 }

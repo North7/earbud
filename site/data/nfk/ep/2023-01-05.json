@@ -15,7 +15,21 @@
      "You can use plastic bricks to build cars, houses, even castles and spaceships."
     ]
    ],
-   "zh": "你喜歡玩塑膠積木嗎？我們可以用它蓋很多東西，像是汽車、房屋、城堡，甚至是太空船。"
+   "zh": "你喜歡玩塑膠積木嗎？我們可以用它蓋很多東西，像是汽車、房屋、城堡，甚至是太空船。",
+   "t": [
+    [
+     20.65,
+     24.47,
+     27.25
+    ]
+   ],
+   "e": [
+    [
+     23.92,
+     27.25,
+     34.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "Now, a man named David is using these toys to build arms."
     ]
    ],
-   "zh": "現在，一個名叫 David 的男生用塑膠積木做了一條手臂！"
+   "zh": "現在，一個名叫 David 的男生用塑膠積木做了一條手臂！",
+   "t": [
+    [
+     45.95
+    ]
+   ],
+   "e": [
+    [
+     51.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +57,21 @@
      "Their words made him feel bad!"
     ]
    ],
-   "zh": "David 出生的時候，右邊的手臂比左邊的小很多。他在學校常常被霸凌，讓他很難過。"
+   "zh": "David 出生的時候，右邊的手臂比左邊的小很多。他在學校常常被霸凌，讓他很難過。",
+   "t": [
+    [
+     59.91,
+     66.11,
+     71.33
+    ]
+   ],
+   "e": [
+    [
+     65.96,
+     71.14,
+     73.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,17 @@
      "David's parents wanted to buy him a fake arm, but they were too expensive."
     ]
    ],
-   "zh": "他的爸爸媽媽想要幫他買義肢，可是太貴了。"
+   "zh": "他的爸爸媽媽想要幫他買義肢，可是太貴了。",
+   "t": [
+    [
+     83.85
+    ]
+   ],
+   "e": [
+    [
+     90.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +99,21 @@
      "Could he use these toys to build an arm?"
     ]
    ],
-   "zh": "David 喜歡玩塑膠積木。有一天他好奇，塑膠積木能不能做一條手臂？"
+   "zh": "David 喜歡玩塑膠積木。有一天他好奇，塑膠積木能不能做一條手臂？",
+   "t": [
+    [
+     96.15,
+     99.79,
+     102.91
+    ]
+   ],
+   "e": [
+    [
+     99.79,
+     102.62,
+     106.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +124,23 @@
      "His new arm was useful!"
     ]
    ],
-   "zh": "他一開始做出一條簡單的手臂，後來又做了一個，這一次可以用手指抓住東西。"
+   "zh": "他一開始做出一條簡單的手臂，後來又做了一個，這一次可以用手指抓住東西。",
+   "t": [
+    [
+     114.55,
+     117.95,
+     121.41,
+     125.39
+    ]
+   ],
+   "e": [
+    [
+     117.82,
+     121.16,
+     125.39,
+     128.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +149,19 @@
      "What's more, his new arm was not expensive."
     ]
    ],
-   "zh": "David 的新手臂讓大家都很驚訝。而且新手臂不貴。"
+   "zh": "David 的新手臂讓大家都很驚訝。而且新手臂不貴。",
+   "t": [
+    [
+     139.17,
+     144.45
+    ]
+   ],
+   "e": [
+    [
+     144.32,
+     148.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +172,23 @@
      "All thanks to a few tiny plastic bricks!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.41,
+     158.37,
+     163.31,
+     166.09
+    ]
+   ],
+   "e": [
+    [
+     158.37,
+     163.28,
+     165.58,
+     169.5
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +206,8 @@
       "en": "Don't you know I'm good at building things?",
       "zh": "你不知道我很會建造東西嗎？"
      }
-    ]
+    ],
+    "t": 181.69
    },
    {
     "word": "spaceship",
@@ -122,7 +229,8 @@
       "en": "",
       "zh": "假如你要，我甚至可以做一艘太空船給你。"
      }
-    ]
+    ],
+    "t": 192.23
    },
    {
     "word": "house",
@@ -140,7 +248,8 @@
       "en": "Yes, with two bedrooms.",
       "zh": "對，要有兩個房間。"
      }
-    ]
+    ],
+    "t": 207.85
    },
    {
     "word": "plastic",
@@ -178,7 +287,8 @@
       "en": "plastic",
       "zh": "塑膠的"
      }
-    ]
+    ],
+    "t": 223.51
    }
   ]
  },
@@ -186,18 +296,22 @@
   {
    "q": "Why didn't David's parents buy a fake arm? A: It was too expensive B: They couldn't find one C: David didn't want one",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 260.05
   },
   {
    "q": "What did David use to make an arm? A: Paper toys B: Plastic toys C: Wooden toys",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 274.6
   },
   {
    "q": "How did people feel about David's new arm? A: Sad B: Bored C: Surprised",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 287.12
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.909
 }

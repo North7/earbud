@@ -16,7 +16,23 @@
      "Each person wants to take the other's pieces and win the game."
     ]
    ],
-   "zh": "你有玩過西洋棋嗎？一個人拿黑棋，另一個拿白棋，兩邊會吃對方的棋子。"
+   "zh": "你有玩過西洋棋嗎？一個人拿黑棋，另一個拿白棋，兩邊會吃對方的棋子。",
+   "t": [
+    [
+     17.96,
+     23.12,
+     24.7,
+     29.88
+    ]
+   ],
+   "e": [
+    [
+     22.69,
+     24.27,
+     29.37,
+     34.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +44,25 @@
      "She is a ten year old girl from Zimbabwe, and a star chess player."
     ]
    ],
-   "zh": "Grace 是一個辛巴威的西洋棋棋手，她只有十歲！"
+   "zh": "Grace 是一個辛巴威的西洋棋棋手，她只有十歲！",
+   "t": [
+    [
+     38.02
+    ],
+    [
+     50.24,
+     51.98
+    ]
+   ],
+   "e": [
+    [
+     49.81
+    ],
+    [
+     51.67,
+     57.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +71,19 @@
      "Some people said the game was too hard for young girls."
     ]
    ],
-   "zh": "一開始，Grace 不覺得自己會下棋。有人說西洋棋對年輕女孩來說太難了。"
+   "zh": "一開始，Grace 不覺得自己會下棋。有人說西洋棋對年輕女孩來說太難了。",
+   "t": [
+    [
+     59.81,
+     67.64
+    ]
+   ],
+   "e": [
+    [
+     67.64,
+     71.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,19 @@
      "She said she saw other girls playing chess in her village, and wanted to take up the challenge!"
     ]
    ],
-   "zh": "但她看見村子裡面其他的女生也在玩，所以她也想要挑戰看看！"
+   "zh": "但她看見村子裡面其他的女生也在玩，所以她也想要挑戰看看！",
+   "t": [
+    [
+     81.18,
+     84.28
+    ]
+   ],
+   "e": [
+    [
+     84.25,
+     90.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +117,27 @@
      "\"The Queens\"."
     ]
    ],
-   "zh": "她現在已經贏過很多場比賽了。她和她的隊友在非洲各地比賽，她們的隊名叫做「皇后」。"
+   "zh": "她現在已經贏過很多場比賽了。她和她的隊友在非洲各地比賽，她們的隊名叫做「皇后」。",
+   "t": [
+    [
+     99.12,
+     103.6,
+     110.26
+    ],
+    [
+     112.24
+    ]
+   ],
+   "e": [
+    [
+     103.09,
+     110.26,
+     112.24
+    ],
+    [
+     113.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "That can pay for her school and books."
     ]
    ],
-   "zh": "Grace 只要打贏比賽，就可以賺錢。她就可以繳學費跟買書。"
+   "zh": "Grace 只要打贏比賽，就可以賺錢。她就可以繳學費跟買書。",
+   "t": [
+    [
+     124.78,
+     129.66
+    ]
+   ],
+   "e": [
+    [
+     129.33,
+     132.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +168,21 @@
      "She says, \"I want to be a nurse and a professional chess player\"."
     ]
    ],
-   "zh": "Grace 未來想要成為一個護士跟職業西洋棋棋士！"
+   "zh": "Grace 未來想要成為一個護士跟職業西洋棋棋士！",
+   "t": [
+    [
+     138.72,
+     142.24,
+     145.36
+    ]
+   ],
+   "e": [
+    [
+     142.13,
+     144.85,
+     155.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +190,17 @@
      "For Grace and her teammates, chess is a great way to learn, grow, and of course to have fun!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.66
+    ]
+   ],
+   "e": [
+    [
+     164.41
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +226,8 @@
       "en": "",
       "zh": "不會，小孩什麼年紀都可以開始踢足球。"
      }
-    ]
+    ],
+    "t": 165.9
    },
    {
     "word": "challenge",
@@ -130,7 +245,8 @@
       "en": "Then he won't be afraid of the challenge.",
       "zh": "那他就不會害怕挑戰。"
      }
-    ]
+    ],
+    "t": 191.3
    },
    {
     "word": "player",
@@ -148,7 +264,8 @@
       "en": "And travel around Europe.",
       "zh": "在歐洲各地旅行。"
      }
-    ]
+    ],
+    "t": 205.02
    },
    {
     "word": "team",
@@ -182,7 +299,8 @@
       "en": "team",
       "zh": "隊伍"
      }
-    ]
+    ],
+    "t": 213.7
    }
   ]
  },
@@ -190,18 +308,22 @@
   {
    "q": "Where does Grace come from? A: USA B: Zimbabwe C: India",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.76
   },
   {
    "q": "Why did Grace start playing chess? A: Her teacher told her to B: She saw other girls playing C: She wanted to win money",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 260.63
   },
   {
    "q": "What is Grace's goal for the future? A: To start a family B: To get rich C: To be a nurse and a chess player",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 275.46
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.932
 }

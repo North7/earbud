@@ -16,7 +16,23 @@
      "Almost everything was an invention at one time, like the telephone and the car and the airplane."
     ]
    ],
-   "zh": "今天我們來聊聊發明。世界上有很多大發明，像是電話、汽車，還有飛機。"
+   "zh": "今天我們來聊聊發明。世界上有很多大發明，像是電話、汽車，還有飛機。",
+   "t": [
+    [
+     18.93,
+     20.99,
+     24.55,
+     26.55
+    ]
+   ],
+   "e": [
+    [
+     20.26,
+     23.82,
+     26.55,
+     35.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "Their names are Liam and Fraser."
     ]
    ],
-   "zh": "很多東西都是大人發明的，但是今天我要講兩個加拿大的小孩發明家，叫做 Liam 跟"
+   "zh": "很多東西都是大人發明的，但是今天我要講兩個加拿大的小孩發明家，叫做 Liam 跟",
+   "t": [
+    [
+     46.25,
+     49.43,
+     56.37
+    ]
+   ],
+   "e": [
+    [
+     48.98,
+     56.16,
+     58.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +69,27 @@
      "He was safe because of the life jacket, but Liam was really cold in the water."
     ]
    ],
-   "zh": "Liam 在帆船課的時候掉進海裡，幸好他有穿救生衣，但是水裡好冷！"
+   "zh": "Liam 在帆船課的時候掉進海裡，幸好他有穿救生衣，但是水裡好冷！",
+   "t": [
+    [
+     61.69
+    ],
+    [
+     67.01,
+     75.65,
+     79.29
+    ]
+   ],
+   "e": [
+    [
+     67.01
+    ],
+    [
+     75.18,
+     78.94,
+     85.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,23 @@
      "They invented a heated life jacket."
     ]
    ],
-   "zh": "這給了 Liam 一個好點子，他跟他的朋友 Fraser 發明了一個發熱救生衣。"
+   "zh": "這給了 Liam 一個好點子，他跟他的朋友 Fraser 發明了一個發熱救生衣。",
+   "t": [
+    [
+     94.27,
+     98.59,
+     102.21,
+     104.25
+    ]
+   ],
+   "e": [
+    [
+     98.4,
+     101.7,
+     103.6,
+     107.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "When the chemical touches water, it gets hot."
     ]
    ],
-   "zh": "救生衣裡面有化學物質，碰到水就會加熱。"
+   "zh": "救生衣裡面有化學物質，碰到水就會加熱。",
+   "t": [
+    [
+     114.55,
+     118.37
+    ]
+   ],
+   "e": [
+    [
+     117.94,
+     121.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "But they used too much of the chemical the first time, so they got a bit too hot."
     ]
    ],
-   "zh": "為了測試他們的發明，他們跳進海裡面，結果因為化學物質太多，衣服變得太燙了。"
+   "zh": "為了測試他們的發明，他們跳進海裡面，結果因為化學物質太多，衣服變得太燙了。",
+   "t": [
+    [
+     127.09,
+     132.25
+    ]
+   ],
+   "e": [
+    [
+     131.9,
+     138.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +167,19 @@
      "And they won a science award for their great invention!"
     ]
    ],
-   "zh": "他們減少了化學物質的用量，後來贏得了一個發明獎！"
+   "zh": "他們減少了化學物質的用量，後來贏得了一個發明獎！",
+   "t": [
+    [
+     148.97,
+     153.93
+    ]
+   ],
+   "e": [
+    [
+     153.93,
+     158.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +188,19 @@
      "Good luck!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     164.93,
+     169.65
+    ]
+   ],
+   "e": [
+    [
+     169.58,
+     170.46
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +222,8 @@
       "en": "Just a little. Here, wear this jacket.",
       "zh": "我只有一點冷。來，你穿這件夾克。"
      }
-    ]
+    ],
+    "t": 179.39
    },
    {
     "word": "jacket",
@@ -130,7 +245,8 @@
       "en": "My heater broke down last week.",
       "zh": "我的暖氣上星期壞了。"
      }
-    ]
+    ],
+    "t": 194.05
    },
    {
     "word": "hot",
@@ -148,7 +264,8 @@
       "en": "",
       "zh": "我有個茶壺既不需要瓦斯也不用火。"
      }
-    ]
+    ],
+    "t": 211.33
    },
    {
     "word": "invention",
@@ -178,7 +295,8 @@
       "en": "invention",
       "zh": "發明的東西"
      }
-    ]
+    ],
+    "t": 225.75
    }
   ]
  },
@@ -186,18 +304,22 @@
   {
    "q": "How did Liam get the idea for his invention? A: His friend Fraser told him about it B: He read about it in a science book C: He fell into the ocean",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 253.33
   },
   {
    "q": "What happened when Liam and Fraser first tried their invention? A: It got too hot B: It didn't work at all C: It worked perfectly",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.39
   },
   {
    "q": "What did Liam and Fraser win? A: Some money B: An award C: Some new life jackets",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 283.74
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.951
 }

@@ -15,7 +15,21 @@
      "Well, some people snore really loudly."
     ]
    ],
-   "zh": "有一些人打呼的聲音非常大。"
+   "zh": "有一些人打呼的聲音非常大。",
+   "t": [
+    [
+     19.94,
+     28.01,
+     29.29
+    ]
+   ],
+   "e": [
+    [
+     24.41,
+     29.06,
+     33.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "Last winter, a family in California heard some strange noises."
     ]
    ],
-   "zh": "去年加州有一戶人家聽到怪聲音。"
+   "zh": "去年加州有一戶人家聽到怪聲音。",
+   "t": [
+    [
+     37.31
+    ]
+   ],
+   "e": [
+    [
+     43.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +58,23 @@
      "It kind of sounds like snoring.\""
     ]
    ],
-   "zh": "他們跑去問鄰居：「你們有聽到類似打呼的聲音嗎？」"
+   "zh": "他們跑去問鄰居：「你們有聽到類似打呼的聲音嗎？」",
+   "t": [
+    [
+     48.35,
+     51.77,
+     55.17,
+     57.99
+    ]
+   ],
+   "e": [
+    [
+     51.18,
+     54.58,
+     57.62,
+     60.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +85,23 @@
      "Don't worry about it.\""
     ]
    ],
-   "zh": "但是鄰居說：「沒聽到。可能只是風聲吧，別擔心！」"
+   "zh": "但是鄰居說：「沒聽到。可能只是風聲吧，別擔心！」",
+   "t": [
+    [
+     66.69,
+     71.85,
+     73.91,
+     79.45
+    ]
+   ],
+   "e": [
+    [
+     71.4,
+     73.38,
+     79.26,
+     80.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +112,23 @@
      "A bear family was sleeping under their house!"
     ]
    ],
-   "zh": "這家人後來發現有熊睡在他們的房子下面。"
+   "zh": "這家人後來發現有熊睡在他們的房子下面。",
+   "t": [
+    [
+     88.39,
+     94.09,
+     95.33,
+     96.17
+    ]
+   ],
+   "e": [
+    [
+     93.52,
+     94.86,
+     96.12,
+     99.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "These bears saw a home with some"
     ]
    ],
-   "zh": "space underneath. 很多種熊都會冬眠。剛好這些熊也找到一個好睡覺的地方。"
+   "zh": "space underneath. 很多種熊都會冬眠。剛好這些熊也找到一個好睡覺的地方。",
+   "t": [
+    [
+     106.09,
+     109.11
+    ]
+   ],
+   "e": [
+    [
+     108.78,
+     112.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "The special bear team helped lead the bears to the forest and away from people."
     ]
    ],
-   "zh": "這家人請來專家，把熊帶進森林，遠離人群。"
+   "zh": "這家人請來專家，把熊帶進森林，遠離人群。",
+   "t": [
+    [
+     113.55,
+     125.41
+    ]
+   ],
+   "e": [
+    [
+     125.41,
+     132.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +178,17 @@
      "So maybe the noise was snoring! -Not from people; from bears!"
     ]
    ],
-   "zh": "所以他們之前聽到的，可能是熊的打呼聲！"
+   "zh": "所以他們之前聽到的，可能是熊的打呼聲！",
+   "t": [
+    [
+     138.51
+    ]
+   ],
+   "e": [
+    [
+     145.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -120,7 +226,8 @@
       "en": "I also talk in my sleep.",
       "zh": "我睡覺時也會講夢話。"
      }
-    ]
+    ],
+    "t": 158.89
    },
    {
     "word": "space",
@@ -138,7 +245,8 @@
       "en": "And we need a space for 50.",
       "zh": "而我們需要可以容納50個人的空間。"
      }
-    ]
+    ],
+    "t": 189.17
    },
    {
     "word": "strange",
@@ -176,7 +284,8 @@
       "en": "strange",
       "zh": "奇怪的"
      }
-    ]
+    ],
+    "t": 206.99
    }
   ]
  },
@@ -184,18 +293,22 @@
   {
    "q": "What do many bears do in the winter? A: Drink hot soup B: Wear warm clothes C: Sleep",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 240.79
   },
   {
    "q": "What did the family think the noise was? A: Screaming B: Snoring C: Singing",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 253.78
   },
   {
    "q": "What did the neighbors say the noise was? A: \"It's nothing. Maybe it's just the wind.\" B: \"That sounds like a train.\" C: \"Maybe it's a baby or a cat.\"",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.26
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.944
 }

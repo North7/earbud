@@ -21,7 +21,33 @@
      "What does the tail do?"
     ]
    ],
-   "zh": "這隻狗狗正在搖尾巴，牠看起來很開心。 但為什麼狗狗有尾巴呢？ 尾巴有什麼功能？"
+   "zh": "這隻狗狗正在搖尾巴，牠看起來很開心。 但為什麼狗狗有尾巴呢？ 尾巴有什麼功能？",
+   "t": [
+    [
+     16.59,
+     21.91
+    ],
+    [
+     24.23,
+     26.07,
+     28.21,
+     30.21,
+     32.49
+    ]
+   ],
+   "e": [
+    [
+     21.7,
+     23.38
+    ],
+    [
+     25.92,
+     27.82,
+     30.21,
+     32.3,
+     34.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,25 @@
      "Cats use their tails to turn quickly."
     ]
    ],
-   "zh": "德國科學家最近也在問這個問題。他們看到蜥蜴用尾巴來跳躍，貓用尾巴快速轉身。"
+   "zh": "德國科學家最近也在問這個問題。他們看到蜥蜴用尾巴來跳躍，貓用尾巴快速轉身。",
+   "t": [
+    [
+     43.75,
+     49.07,
+     52.83,
+     56.27,
+     60.69
+    ]
+   ],
+   "e": [
+    [
+     48.88,
+     52.6,
+     56.27,
+     60.02,
+     63.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +85,17 @@
      "In other words, many animals use their tails to help them move."
     ]
    ],
-   "zh": "換句話說，很多動物用它們的尾巴來幫助它們移動。"
+   "zh": "換句話說，很多動物用它們的尾巴來幫助它們移動。",
+   "t": [
+    [
+     75.17
+    ]
+   ],
+   "e": [
+    [
+     80.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "The scientists thought dogs may also use their tails this way."
     ]
    ],
-   "zh": "科學家們認為狗狗也是這樣。"
+   "zh": "科學家們認為狗狗也是這樣。",
+   "t": [
+    [
+     88.29,
+     93.21
+    ]
+   ],
+   "e": [
+    [
+     92.96,
+     98.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +126,21 @@
      "Then they used what they learned to make a computer model of a dog."
     ]
    ],
-   "zh": "然後，他們研究了許多狗狗的移動方式，用那些資訊做出狗狗的電腦模擬。"
+   "zh": "然後，他們研究了許多狗狗的移動方式，用那些資訊做出狗狗的電腦模擬。",
+   "t": [
+    [
+     102.71,
+     106.21,
+     112.77
+    ]
+   ],
+   "e": [
+    [
+     106.21,
+     112.3,
+     118.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +150,21 @@
      "Dogs' tails do not help dogs move."
     ]
    ],
-   "zh": "結果科學家發現他們的假設錯了！狗尾巴不是用來協助牠們動作。"
+   "zh": "結果科學家發現他們的假設錯了！狗尾巴不是用來協助牠們動作。",
+   "t": [
+    [
+     127.23,
+     133.41,
+     136.43
+    ]
+   ],
+   "e": [
+    [
+     133.02,
+     135.5,
+     140.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +173,19 @@
      "Maybe dogs use their tails to show their feelings."
     ]
    ],
-   "zh": "可能是狗狗用來表達牠們的心情。"
+   "zh": "可能是狗狗用來表達牠們的心情。",
+   "t": [
+    [
+     149.03,
+     152.49
+    ]
+   ],
+   "e": [
+    [
+     151.86,
+     156.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +193,17 @@
      "The scientists are still not sure, but now they are closer to finding out!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     161.01
+    ]
+   ],
+   "e": [
+    [
+     167.05
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +221,8 @@
       "en": "She said, \"What are jokes for?\"",
       "zh": "她說，笑話是做什麼用的？"
      }
-    ]
+    ],
+    "t": 174.95
    },
    {
     "word": "come up with",
@@ -119,7 +236,8 @@
       "en": "So what answer did you come up with?",
       "zh": "所以你提出什麼答案呢？"
      }
-    ]
+    ],
+    "t": 186.13
    },
    {
     "word": "find out",
@@ -141,7 +259,8 @@
       "en": "",
       "zh": "她笑得太厲害最後必須坐下來。"
      }
-    ]
+    ],
+    "t": 197.87
    },
    {
     "word": "happy",
@@ -175,7 +294,8 @@
       "en": "happy",
       "zh": "快樂的"
      }
-    ]
+    ],
+    "t": 219.69
    }
   ]
  },
@@ -183,18 +303,22 @@
   {
    "q": "Where were the scientists? A: Japan B: Taiwan C: Germany",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 253.87
   },
   {
    "q": "What did the scientists do first? A: They asked a question B: They studied dogs C: They made a computer model",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 264.4
   },
   {
    "q": "Was the scientists' idea right? A: Yes B: No C: Maybe",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 278.79
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.988
 }

@@ -18,7 +18,27 @@
      "What is not an animal, and not a plant, but you can eat them?"
     ]
    ],
-   "zh": "什麼東西是長在森林裡面，卻不是植物？有生命，卻不是動物？但是卻可以吃？"
+   "zh": "什麼東西是長在森林裡面，卻不是植物？有生命，卻不是動物？但是卻可以吃？",
+   "t": [
+    [
+     19.48
+    ],
+    [
+     22.14,
+     26.56,
+     29.14
+    ]
+   ],
+   "e": [
+    [
+     22.05
+    ],
+    [
+     26.29,
+     29.14,
+     34.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +47,19 @@
      "Mushrooms are part of a special family of living things... not animals and not plants."
     ]
    ],
-   "zh": "蕈菇類是一種特別的生物，不是動物也不是植物。"
+   "zh": "蕈菇類是一種特別的生物，不是動物也不是植物。",
+   "t": [
+    [
+     40.56,
+     46.16
+    ]
+   ],
+   "e": [
+    [
+     45.55,
+     53.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +67,17 @@
      "And, scientists say mushrooms can \"talk\" with electricity."
     ]
    ],
-   "zh": "科學家說它們用電來講話！"
+   "zh": "科學家說它們用電來講話！",
+   "t": [
+    [
+     68.64
+    ]
+   ],
+   "e": [
+    [
+     79.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "It's almost like they have a mushroom internet!"
     ]
    ],
-   "zh": "蕈菇小小的，但是在它們的地底下卻有一個大型的菇菇世界在交談，就像個菇類的網路！"
+   "zh": "蕈菇小小的，但是在它們的地底下卻有一個大型的菇菇世界在交談，就像個菇類的網路！",
+   "t": [
+    [
+     79.88,
+     85.5
+    ]
+   ],
+   "e": [
+    [
+     85.5,
+     91.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "And, scientists now think they might have their own language."
     ]
    ],
-   "zh": "科學家認為菇類很有可能有自己的語言。"
+   "zh": "科學家認為菇類很有可能有自己的語言。",
+   "t": [
+    [
+     91.12,
+     94.68
+    ]
+   ],
+   "e": [
+    [
+     94.55,
+     99.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +127,17 @@
      "Scientists think they've discovered at least 50 electric messages that are mushroom words!"
     ]
    ],
-   "zh": "他們發現了至少50種電訊。"
+   "zh": "他們發現了至少50種電訊。",
+   "t": [
+    [
+     104.36
+    ]
+   ],
+   "e": [
+    [
+     110.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,17 @@
      "They think one electric message is a word that means \"danger!\" and another means \"there is food nearby!\""
     ]
    ],
-   "zh": "有一些訊號的意思是「危險」，有一些是「附近有食物」。"
+   "zh": "有一些訊號的意思是「危險」，有一些是「附近有食物」。",
+   "t": [
+    [
+     114.22
+    ]
+   ],
+   "e": [
+    [
+     122.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +163,17 @@
      "This is really cool, but it's a little hard for people to understand, because we use sounds to make words, but they use electricity!"
     ]
    ],
-   "zh": "我們很難理解，因為我們用聲音來溝通，而蕈菇用電來發出訊號。"
+   "zh": "我們很難理解，因為我們用聲音來溝通，而蕈菇用電來發出訊號。",
+   "t": [
+    [
+     127.92
+    ]
+   ],
+   "e": [
+    [
+     138.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +185,25 @@
      "One day, we might be able to talk to mushrooms!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.56
+    ],
+    [
+     154.92,
+     155.78
+    ]
+   ],
+   "e": [
+    [
+     154.61
+    ],
+    [
+     155.69,
+     159.35
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -111,7 +225,8 @@
       "en": "I wouldn't count you as an animal.",
       "zh": "你不算動物。"
      }
-    ]
+    ],
+    "t": 164.78
    },
    {
     "word": "language",
@@ -129,7 +244,8 @@
       "en": "My dog bares his teeth when angry.",
       "zh": "我的狗生氣時會露出牙齒。"
      }
-    ]
+    ],
+    "t": 183.1
    },
    {
     "word": "word",
@@ -147,7 +263,8 @@
       "en": "And the word means \"angry\".",
       "zh": "而那個字的意思是生氣。"
      }
-    ]
+    ],
+    "t": 198.3
    },
    {
     "word": "message",
@@ -185,7 +302,8 @@
       "en": "message",
       "zh": "訊息"
      }
-    ]
+    ],
+    "t": 215.34
    }
   ]
  },
@@ -193,18 +311,22 @@
   {
    "q": "What is not an animal or a plant, but is alive? A: Pizza B: Mushrooms C: Computers",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 245.75
   },
   {
    "q": "How do mushrooms talk? A: By screaming really loudly B: They use electric messages C: They use cell phones",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.53
   },
   {
    "q": "What do scientists think they found? A: They think they found a mushroom language B: They think they found some jelly beans C: They think they found a dancing dog",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 271.61
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.825
 }

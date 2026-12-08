@@ -27,7 +27,47 @@
      "Stay tuned to learn more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     15.99
+    ],
+    [
+     20.91
+    ],
+    [
+     22.17
+    ],
+    [
+     24.03
+    ],
+    [
+     25.35
+    ],
+    [
+     33.97
+    ]
+   ],
+   "e": [
+    [
+     20.76
+    ],
+    [
+     22.16
+    ],
+    [
+     23.52
+    ],
+    [
+     25.24
+    ],
+    [
+     33.24
+    ],
+    [
+     38.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +92,41 @@
     "en": "Grandpa Uses Granddaughter to Defend Against Geese",
     "zh": "爺爺用孫女防鵝",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     47.85
+    ],
+    [
+     55.65
+    ],
+    [
+     69.16
+    ],
+    [
+     79.26
+    ],
+    [
+     92.22
+    ]
+   ],
+   "e": [
+    [
+     55.2
+    ],
+    [
+     69.03
+    ],
+    [
+     78.27
+    ],
+    [
+     91.73
+    ],
+    [
+     101.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +146,41 @@
      "Some people who saw the video said it looked like the grandfather was using his granddaughter as a weapon to protect himself."
     ]
    ],
-   "zh": "看起來像是爺爺用他的孫女作為保護自己的武器。"
+   "zh": "看起來像是爺爺用他的孫女作為保護自己的武器。",
+   "t": [
+    [
+     102.32
+    ],
+    [
+     117.54
+    ],
+    [
+     125.76
+    ],
+    [
+     134.94
+    ],
+    [
+     137.1
+    ]
+   ],
+   "e": [
+    [
+     115.37
+    ],
+    [
+     125.57
+    ],
+    [
+     133.05
+    ],
+    [
+     136.93
+    ],
+    [
+     148.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +191,23 @@
      "And while the poor grandfather may be getting teased (被取笑), it's also a chance for park officials to remind visitors not to go near the geese."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     153.56
+    ],
+    [
+     160.0
+    ]
+   ],
+   "e": [
+    [
+     159.85
+    ],
+    [
+     171.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -102,7 +226,29 @@
     "en": "What Happens to Candy Wrappers after Halloween?",
     "zh": "萬聖節後糖果包裝紙怎麼辦？",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     182.9
+    ],
+    [
+     188.28
+    ],
+    [
+     194.3
+    ]
+   ],
+   "e": [
+    [
+     187.85
+    ],
+    [
+     194.3
+    ],
+    [
+     200.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -113,7 +259,23 @@
      "They even become a contaminant to other recyclable material because candy wrappers stick to them when they are being sorted."
     ]
    ],
-   "zh": "它們甚至成為其他可回收材料的污染物，因為糖果包裝紙在分類時會粘在它們上面。"
+   "zh": "它們甚至成為其他可回收材料的污染物，因為糖果包裝紙在分類時會粘在它們上面。",
+   "t": [
+    [
+     205.22
+    ],
+    [
+     216.16
+    ]
+   ],
+   "e": [
+    [
+     213.45
+    ],
+    [
+     225.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -124,7 +286,23 @@
      "They are made with a combination of plastic and aluminum, or paper and aluminum, so the wrapper becomes impossible to recycle."
     ]
    ],
-   "zh": "它們是由塑料和鋁或紙和鋁的組合製成的，因此包裝紙無法回收。"
+   "zh": "它們是由塑料和鋁或紙和鋁的組合製成的，因此包裝紙無法回收。",
+   "t": [
+    [
+     233.82
+    ],
+    [
+     242.8
+    ]
+   ],
+   "e": [
+    [
+     242.47
+    ],
+    [
+     252.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -141,7 +319,35 @@
      "But recyclers want you to know that if you're not sure about your candy wrapper, it's probably better to treat it like regular trash and throw it away."
     ]
    ],
-   "zh": "回收商希望你知道，如果你不確定你的糖果包裝紙是用什麼做的，最好把它當作一般垃圾扔掉。"
+   "zh": "回收商希望你知道，如果你不確定你的糖果包裝紙是用什麼做的，最好把它當作一般垃圾扔掉。",
+   "t": [
+    [
+     259.34
+    ],
+    [
+     265.12
+    ],
+    [
+     274.58
+    ],
+    [
+     277.44
+    ]
+   ],
+   "e": [
+    [
+     264.23
+    ],
+    [
+     274.15
+    ],
+    [
+     277.44
+    ],
+    [
+     289.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -160,7 +366,29 @@
     "en": "Strong Winds Turn Christmas Balls into Christmas Hazards",
     "zh": "強風把聖誕球變成聖誕危害",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     310.3
+    ],
+    [
+     328.88
+    ],
+    [
+     336.66
+    ]
+   ],
+   "e": [
+    [
+     318.57
+    ],
+    [
+     336.37
+    ],
+    [
+     344.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -168,7 +396,17 @@
      "They didn't tie down their giant Christmas balls securely enough."
     ]
    ],
-   "zh": "他們沒有把巨大的聖誕球綁得夠牢固。"
+   "zh": "他們沒有把巨大的聖誕球綁得夠牢固。",
+   "t": [
+    [
+     349.98
+    ]
+   ],
+   "e": [
+    [
+     355.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -188,7 +426,41 @@
      "Some people wanted to know why stores put up their Christmas decorations so early, since it is only November."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     359.52
+    ],
+    [
+     369.02
+    ],
+    [
+     371.48
+    ],
+    [
+     381.58
+    ],
+    [
+     386.2
+    ]
+   ],
+   "e": [
+    [
+     368.77
+    ],
+    [
+     371.48
+    ],
+    [
+     380.03
+    ],
+    [
+     386.11
+    ],
+    [
+     394.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -209,7 +481,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     400.26
+    ],
+    [
+     402.86
+    ],
+    [
+     410.08
+    ],
+    [
+     417.64
+    ]
+   ],
+   "e": [
+    [
+     402.61
+    ],
+    [
+     409.87
+    ],
+    [
+     417.51
+    ],
+    [
+     422.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -220,7 +520,23 @@
      "That's because the wrappers are too small, and made from different materials."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     422.66
+    ],
+    [
+     429.74
+    ]
+   ],
+   "e": [
+    [
+     429.51
+    ],
+    [
+     434.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -234,7 +550,29 @@
      "It looked like an action movie!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     434.1
+    ],
+    [
+     441.3
+    ],
+    [
+     445.28
+    ]
+   ],
+   "e": [
+    [
+     440.93
+    ],
+    [
+     445.23
+    ],
+    [
+     447.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -242,7 +580,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     447.98
+    ]
+   ],
+   "e": [
+    [
+     450.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -266,7 +614,41 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     455.61
+    ],
+    [
+     459.91,
+     464.01,
+     468.63,
+     472.31
+    ],
+    [
+     476.25
+    ],
+    [
+     486.31
+    ]
+   ],
+   "e": [
+    [
+     459.56
+    ],
+    [
+     464.01,
+     467.74,
+     472.06,
+     475.92
+    ],
+    [
+     486.16
+    ],
+    [
+     515.08
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -278,5 +660,6 @@
  "zhSum": "爺爺用孫女防鵝／萬聖節後糖果包裝紙怎麼辦？／強風把聖誕球變成聖誕危害",
  "k": 3,
  "show": "nb",
- "rssTitle": "Grandpa vs Geese, Candy Wrappers, Christmas Balls"
+ "rssTitle": "Grandpa vs Geese, Candy Wrappers, Christmas Balls",
+ "aligned": 0.989
 }

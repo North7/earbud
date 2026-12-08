@@ -19,7 +19,29 @@
      "In a tiny airplane?"
     ]
    ],
-   "zh": "你能想像19歲的女孩單獨開飛機嗎？"
+   "zh": "你能想像19歲的女孩單獨開飛機嗎？",
+   "t": [
+    [
+     19.55,
+     24.41
+    ],
+    [
+     34.29,
+     41.25,
+     42.21
+    ]
+   ],
+   "e": [
+    [
+     24.41,
+     33.48
+    ],
+    [
+     41.02,
+     42.21,
+     44.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +51,21 @@
      "She started learning to fly small airplanes when she was in junior high school!"
     ]
    ],
-   "zh": "Zara在國中的時候就開始學習開小飛機。"
+   "zh": "Zara在國中的時候就開始學習開小飛機。",
+   "t": [
+    [
+     48.95,
+     52.69,
+     57.23
+    ]
+   ],
+   "e": [
+    [
+     52.14,
+     56.96,
+     63.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +74,19 @@
      "\"Solo\" means \"alone\"… no one in the airplane but Zara."
     ]
    ],
-   "zh": "\"Solo\"中文意思是「單獨一人」。Zara想要當自駕小飛機環遊世界最年輕的女生。"
+   "zh": "\"Solo\"中文意思是「單獨一人」。Zara想要當自駕小飛機環遊世界最年輕的女生。",
+   "t": [
+    [
+     68.77,
+     77.88
+    ]
+   ],
+   "e": [
+    [
+     77.59,
+     83.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +95,19 @@
      "It took Zara 155 days."
     ]
    ],
-   "zh": "她花了155天終於做到了！"
+   "zh": "她花了155天終於做到了！",
+   "t": [
+    [
+     93.64,
+     99.04
+    ]
+   ],
+   "e": [
+    [
+     98.93,
+     102.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +123,33 @@
      "She says we need more young women to become scientists, or pilots, or designers… and she hopes girls will see what she did and decide to follow her!"
     ]
    ],
-   "zh": "Zara說，這個世界需要更多女性科學家、飛行員、設計師，也希望女生們會想要跟她一樣！"
+   "zh": "Zara說，這個世界需要更多女性科學家、飛行員、設計師，也希望女生們會想要跟她一樣！",
+   "t": [
+    [
+     107.36,
+     114.2,
+     118.68
+    ],
+    [
+     124.0
+    ],
+    [
+     127.62
+    ]
+   ],
+   "e": [
+    [
+     114.01,
+     118.59,
+     123.91
+    ],
+    [
+     127.62
+    ],
+    [
+     140.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +158,19 @@
      "Wanna fly around the world?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.76,
+     152.9
+    ]
+   ],
+   "e": [
+    [
+     146.43,
+     154.83
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +192,8 @@
       "en": "I understand. That would be lonely.",
       "zh": "我懂。那會很寂寞的。"
      }
-    ]
+    ],
+    "t": 161.36
    },
    {
     "word": "Fly",
@@ -116,7 +215,8 @@
       "en": "That's right.",
       "zh": "你說對了。"
      }
-    ]
+    ],
+    "t": 177.0
    },
    {
     "word": "Pilot",
@@ -130,7 +230,8 @@
       "en": "Yeah, you get to go to many places.",
       "zh": "對呀，你可以去好多地方。"
      }
-    ]
+    ],
+    "t": 193.54
    },
    {
     "word": "Young",
@@ -168,7 +269,8 @@
       "en": "young",
       "zh": "年輕的，youngest 最年輕的"
      }
-    ]
+    ],
+    "t": 205.0
    }
   ]
  },
@@ -176,18 +278,22 @@
   {
    "q": "How old was Zara when she flew solo around the world? A: 5-years-old B: 14-years-old C: 19-years-old",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 240.6
   },
   {
    "q": "How long did it take Zara to fly around the world? A: 4 hours B: 1000 days C: 155 days",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 255.41
   },
   {
    "q": "Why did Zara fly around the world? A: She wants more girls to study math, science, and flying B: She doesn't like to walk C: She wants more boys to become pilots",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.98
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.949
 }

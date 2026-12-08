@@ -13,7 +13,17 @@
      "Do you know that scientists are trying to talk to whales?"
     ]
    ],
-   "zh": "你知道科學家正在試著跟鯨魚說話嗎？"
+   "zh": "你知道科學家正在試著跟鯨魚說話嗎？",
+   "t": [
+    [
+     21.89
+    ]
+   ],
+   "e": [
+    [
+     27.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +36,27 @@
      "The computer listens to thousands and thousands of hours of clicking sounds… and maybe soon, the computer will figure out what the clicks mean!"
     ]
    ],
-   "zh": "鯨魚會發出像打字一樣的聲音。科學家把那些聲音錄下來輸入電腦，希望電腦能夠找出它們的意義。"
+   "zh": "鯨魚會發出像打字一樣的聲音。科學家把那些聲音錄下來輸入電腦，希望電腦能夠找出它們的意義。",
+   "t": [
+    [
+     31.37
+    ],
+    [
+     34.33,
+     39.85,
+     47.25
+    ]
+   ],
+   "e": [
+    [
+     34.02
+    ],
+    [
+     39.16,
+     47.25,
+     60.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +66,21 @@
      "Maybe whales have different languages!"
     ]
    ],
-   "zh": "這是很困難的工作。而且大海中不同地區的鯨魚，可能講不一樣的語言。"
+   "zh": "這是很困難的工作。而且大海中不同地區的鯨魚，可能講不一樣的語言。",
+   "t": [
+    [
+     73.39,
+     76.67,
+     85.53
+    ]
+   ],
+   "e": [
+    [
+     76.24,
+     85.53,
+     89.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,21 @@
      "Cool!"
     ]
    ],
-   "zh": "電腦運用人工智慧來分析鯨魚的聲音，科學家說應該很快就能了解鯨魚想表達什麼。"
+   "zh": "電腦運用人工智慧來分析鯨魚的聲音，科學家說應該很快就能了解鯨魚想表達什麼。",
+   "t": [
+    [
+     93.09,
+     106.83,
+     119.93
+    ]
+   ],
+   "e": [
+    [
+     106.2,
+     119.6,
+     120.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +117,27 @@
      "Hmm… what would you talk to a whale about?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.77,
+     139.57,
+     142.15
+    ],
+    [
+     143.69
+    ]
+   ],
+   "e": [
+    [
+     139.16,
+     141.66,
+     142.8
+    ],
+    [
+     147.16
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -85,7 +163,8 @@
       "en": "Yes, they also make sounds to find each other.",
       "zh": "是的，而且也用聲音來找到對方。"
      }
-    ]
+    ],
+    "t": 156.99
    },
    {
     "word": "Listen to",
@@ -107,7 +186,8 @@
       "en": "",
       "zh": "你仔細聽就會發現不同鯨魚族群聲音也不同。"
      }
-    ]
+    ],
+    "t": 174.41
    },
    {
     "word": "Different",
@@ -121,7 +201,8 @@
       "en": "I have a different idea. Let's go out to eat.",
       "zh": "我有個不同的主意，我們出去吃。"
      }
-    ]
+    ],
+    "t": 198.13
    },
    {
     "word": "Understand",
@@ -155,7 +236,8 @@
       "en": "understand",
       "zh": "了解"
      }
-    ]
+    ],
+    "t": 208.37
    }
   ]
  },
@@ -163,7 +245,8 @@
   {
    "q": "What kind of sounds do whales make? A: Clicking noises B: They bark like dogs C: They say 'cock-a-doodle-doo'",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 234.29
   },
   {
    "q": "How are scientists trying to understand what whales are saying?",
@@ -172,13 +255,16 @@
     "They are screaming into the ocean",
     "They are showing the whales cartoons, like Finding Nemo"
    ],
-   "a": 0
+   "a": 0,
+   "t": 249.19
   },
   {
    "q": "New computers have a special tool called AI. What does AI mean? A: Artificial intelligence B: Apple igloo C: Airplane ice-cream",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.9
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.919
 }

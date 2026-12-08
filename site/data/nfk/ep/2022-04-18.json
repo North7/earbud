@@ -15,7 +15,21 @@
      "I'm exhausted."
     ]
    ],
-   "zh": "我快累死了！"
+   "zh": "我快累死了！",
+   "t": [
+    [
+     11.28,
+     22.55,
+     25.09
+    ]
+   ],
+   "e": [
+    [
+     22.55,
+     25.02,
+     26.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "I don't like working out."
     ]
    ],
-   "zh": "我不喜歡運動。"
+   "zh": "我不喜歡運動。",
+   "t": [
+    [
+     26.13
+    ]
+   ],
+   "e": [
+    [
+     30.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +58,23 @@
      "I wish there was an easier way I could get stronger, without spending all this time at the gym."
     ]
    ],
-   "zh": "真希望有更簡單的方法變得更壯，而不用上健身房。"
+   "zh": "真希望有更簡單的方法變得更壯，而不用上健身房。",
+   "t": [
+    [
+     32.17
+    ],
+    [
+     38.09
+    ]
+   ],
+   "e": [
+    [
+     37.52
+    ],
+    [
+     45.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "There is new research that says if people flex their biceps as hard as they can, for just three seconds a day, they can get stronger."
     ]
    ],
-   "zh": "你聽說了嗎？每天用力縮緊肱二頭肌三秒鐘，就可以更強壯。"
+   "zh": "你聽說了嗎？每天用力縮緊肱二頭肌三秒鐘，就可以更強壯。",
+   "t": [
+    [
+     51.25,
+     54.51
+    ]
+   ],
+   "e": [
+    [
+     54.1,
+     66.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "Flexing is when you make your muscles tight."
     ]
    ],
-   "zh": "\"Flex\"就是收縮肌肉的意思。"
+   "zh": "\"Flex\"就是收縮肌肉的意思。",
+   "t": [
+    [
+     75.05
+    ]
+   ],
+   "e": [
+    [
+     78.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,17 @@
      "And biceps are the round muscle in your upper arm."
     ]
    ],
-   "zh": "上手臂圓圓的肌肉就是肱二頭肌。"
+   "zh": "上手臂圓圓的肌肉就是肱二頭肌。",
+   "t": [
+    [
+     81.57
+    ]
+   ],
+   "e": [
+    [
+     87.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +142,23 @@
      "Three seconds seems like such a short time to \"exercise,\" but according to the research, it really works!"
     ]
    ],
-   "zh": "但是研究人員說，動動你的肱二頭肌真的有用！"
+   "zh": "但是研究人員說，動動你的肱二頭肌真的有用！",
+   "t": [
+    [
+     92.35
+    ],
+    [
+     103.21
+    ]
+   ],
+   "e": [
+    [
+     102.88
+    ],
+    [
+     112.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +167,19 @@
      "It's easier than going to the gym every day, and exercising for hours and hours!"
     ]
    ],
-   "zh": "比每天去健身房鍛鍊好幾個鐘頭要簡單多了！"
+   "zh": "比每天去健身房鍛鍊好幾個鐘頭要簡單多了！",
+   "t": [
+    [
+     112.49,
+     120.35
+    ]
+   ],
+   "e": [
+    [
+     120.2,
+     126.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +193,29 @@
      "Wish me luck!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.55
+    ],
+    [
+     145.84,
+     147.52,
+     149.66,
+     155.12
+    ]
+   ],
+   "e": [
+    [
+     140.2
+    ],
+    [
+     147.33,
+     149.35,
+     154.85,
+     156.37
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -119,7 +241,8 @@
       "en": "Yeah.",
       "zh": "會。"
      }
-    ]
+    ],
+    "t": 164.84
    },
    {
     "word": "Work out",
@@ -137,7 +260,8 @@
       "en": "I know. The cheesecake is just too good!",
       "zh": "我知道，那個起司蛋糕太美味了！"
      }
-    ]
+    ],
+    "t": 181.8
    },
    {
     "word": "Gym",
@@ -155,7 +279,8 @@
       "en": "I don't like the gym either.",
       "zh": "我也不喜歡健身房。"
      }
-    ]
+    ],
+    "t": 199.54
    },
    {
     "word": "Stronger",
@@ -189,7 +314,8 @@
       "en": "stronger",
       "zh": "更強壯"
      }
-    ]
+    ],
+    "t": 213.68
    }
   ]
  },
@@ -201,7 +327,8 @@
     "Loosening your muscles",
     "Massaging your muscles"
    ],
-   "a": 0
+   "a": 0,
+   "t": 242.64
   },
   {
    "q": "How long should you flex your biceps every day to get stronger?",
@@ -210,7 +337,8 @@
     "3 minutes",
     "3 hours"
    ],
-   "a": 0
+   "a": 0,
+   "t": 256.65
   },
   {
    "q": "How much stronger did people who did this get?",
@@ -219,8 +347,10 @@
     "20% stronger",
     "They didn't get stronger"
    ],
-   "a": 0
+   "a": 0,
+   "t": 270.47
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.927
 }

@@ -19,7 +19,29 @@
      "He stopped playing basketball 34 years ago!"
     ]
    ],
-   "zh": "我好愛看籃球！我最愛的NBA球員是賈霸，你可能不認識他，因為他已經34年沒有打球了。"
+   "zh": "我好愛看籃球！我最愛的NBA球員是賈霸，你可能不認識他，因為他已經34年沒有打球了。",
+   "t": [
+    [
+     7.77,
+     15.54
+    ],
+    [
+     25.84,
+     31.26,
+     34.42
+    ]
+   ],
+   "e": [
+    [
+     15.54,
+     25.53
+    ],
+    [
+     31.26,
+     34.25,
+     38.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +51,21 @@
      "Until now…"
     ]
    ],
-   "zh": "賈霸一直是NBA得分紀錄的保持人，但現在不一樣囉。"
+   "zh": "賈霸一直是NBA得分紀錄的保持人，但現在不一樣囉。",
+   "t": [
+    [
+     49.78,
+     56.32,
+     62.36
+    ]
+   ],
+   "e": [
+    [
+     56.32,
+     62.36,
+     63.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,25 @@
      "Now he is the new highest scoring NBA basketball player!"
     ]
    ],
-   "zh": "另外一個我也很喜歡的球員是洛杉磯湖人隊的詹皇，他今年破了賈霸的紀錄！"
+   "zh": "另外一個我也很喜歡的球員是洛杉磯湖人隊的詹皇，他今年破了賈霸的紀錄！",
+   "t": [
+    [
+     70.82,
+     74.2,
+     77.12,
+     79.08,
+     89.29
+    ]
+   ],
+   "e": [
+    [
+     73.99,
+     76.63,
+     79.08,
+     86.43,
+     95.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,27 @@
      "Kareem Abdul-Jabbar!"
     ]
    ],
-   "zh": "詹皇破紀錄的那一刻，整場比賽暫停，大家為他起立鼓掌。而拍手最用力的，就是賈霸。"
+   "zh": "詹皇破紀錄的那一刻，整場比賽暫停，大家為他起立鼓掌。而拍手最用力的，就是賈霸。",
+   "t": [
+    [
+     102.35,
+     108.13,
+     109.29,
+     116.82,
+     121.36,
+     122.78
+    ]
+   ],
+   "e": [
+    [
+     107.96,
+     109.29,
+     116.41,
+     120.83,
+     122.39,
+     124.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +138,21 @@
      "Which player do you think is the best?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.6,
+     142.06,
+     144.12
+    ]
+   ],
+   "e": [
+    [
+     142.06,
+     143.59,
+     146.49
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +178,8 @@
       "en": "Golden State Warriors.",
       "zh": "金州勇士隊。"
      }
-    ]
+    ],
+    "t": 156.72
    },
    {
     "word": "player",
@@ -104,7 +193,8 @@
       "en": "Not as great as James, but good enough.",
       "zh": "沒有詹皇那麼棒，不過也夠好了。"
      }
-    ]
+    ],
+    "t": 171.96
    },
    {
     "word": "beat",
@@ -122,7 +212,8 @@
       "en": "",
       "zh": "好啊，我買漢堡飲料，要是你贏的話。"
      }
-    ]
+    ],
+    "t": 187.18
    },
    {
     "word": "score",
@@ -160,7 +251,8 @@
       "en": "score",
       "zh": "得分"
      }
-    ]
+    ],
+    "t": 203.42
    }
   ]
  },
@@ -168,18 +260,22 @@
   {
    "q": "When did Kareem Abdul-Jabbar stop playing basketball? A: 54 years ago B: 44 years ago C: 34 years ago",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 235.16
   },
   {
    "q": "Which NBA record did LeBron James beat this year? A: The all-time snoring record B: The all-time scoring record C: The all-time storing record",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 251.15
   },
   {
    "q": "Which NBA team does LeBron James play for now? A: The Cleveland Cavaliers B: The Miami Heat C: The LA Lakers",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 268.94
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

@@ -18,7 +18,27 @@
      "The coolest thing about an elephant is its trunk."
     ]
    ],
-   "zh": "大象最酷的地方，就是牠的長鼻子。"
+   "zh": "大象最酷的地方，就是牠的長鼻子。",
+   "t": [
+    [
+     19.86,
+     21.58,
+     27.8
+    ],
+    [
+     31.06
+    ]
+   ],
+   "e": [
+    [
+     21.05,
+     26.87,
+     30.07
+    ],
+    [
+     35.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +49,23 @@
      "And, they use them to suck water."
     ]
    ],
-   "zh": "不但能聞東西，還能搬重物跟吸水！"
+   "zh": "不但能聞東西，還能搬重物跟吸水！",
+   "t": [
+    [
+     40.08,
+     44.18,
+     48.97,
+     53.81
+    ]
+   ],
+   "e": [
+    [
+     43.77,
+     46.61,
+     53.44,
+     56.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +75,21 @@
      "They put the water from their trunks into their mouths."
     ]
    ],
-   "zh": "可是牠們的長鼻子不像吸管喔！牠們是用鼻子把水放進嘴巴裡喝。"
+   "zh": "可是牠們的長鼻子不像吸管喔！牠們是用鼻子把水放進嘴巴裡喝。",
+   "t": [
+    [
+     63.69,
+     67.35,
+     70.63
+    ]
+   ],
+   "e": [
+    [
+     67.22,
+     70.48,
+     74.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,25 @@
      "One thing they found was that Kelly uses her trunk to suck up food, not just water."
     ]
    ],
-   "zh": "Kelly還會用鼻子吸食物。"
+   "zh": "Kelly還會用鼻子吸食物。",
+   "t": [
+    [
+     83.03,
+     89.05
+    ],
+    [
+     95.09
+    ]
+   ],
+   "e": [
+    [
+     88.76,
+     94.74
+    ],
+    [
+     102.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +128,19 @@
      "Kelly can even pick up a chip without breaking it!"
     ]
    ],
-   "zh": "Kelly還可以吸起整片的洋芋片，都不會弄破！"
+   "zh": "Kelly還可以吸起整片的洋芋片，都不會弄破！",
+   "t": [
+    [
+     105.47,
+     112.85
+    ]
+   ],
+   "e": [
+    [
+     112.5,
+     117.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,23 @@
      "This could help robots do more things."
     ]
    ],
-   "zh": "也許科學家希望機器人也能吸東西，就跟大象一樣，這樣就可以做更多事情。"
+   "zh": "也許科學家希望機器人也能吸東西，就跟大象一樣，這樣就可以做更多事情。",
+   "t": [
+    [
+     122.07,
+     126.67,
+     131.09,
+     136.79
+    ]
+   ],
+   "e": [
+    [
+     126.36,
+     131.09,
+     136.46,
+     140.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +175,17 @@
      "Elephants are great, aren't they?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.31
+    ]
+   ],
+   "e": [
+    [
+     150.54
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -101,7 +207,8 @@
       "en": "Well, I can use my fingers to pick up an ant.",
       "zh": "我可以用手指捏起螞蟻。"
      }
-    ]
+    ],
+    "t": 156.09
    },
    {
     "word": "Mouth",
@@ -119,7 +226,8 @@
       "en": "I'll get it out of his mouth.",
       "zh": "我來把它拿出來。"
      }
-    ]
+    ],
+    "t": 175.25
    },
    {
     "word": "Find out",
@@ -133,7 +241,8 @@
       "en": "He can find that out when he has teeth.",
       "zh": "他可以等有牙齒之後再去發現。"
      }
-    ]
+    ],
+    "t": 190.55
    },
    {
     "word": "Interested in",
@@ -167,7 +276,8 @@
       "en": "interested in",
       "zh": "有興趣"
      }
-    ]
+    ],
+    "t": 205.17
    }
   ]
  },
@@ -175,18 +285,22 @@
   {
    "q": "How do elephants drink water? A: They drink it through their trunk like a straw. B: They suck it into their trunk and put it in their mouth. C: They blow into the water and catch it with their mouth.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 236.25
   },
   {
    "q": "What is the name of the elephant that scientists studied? A: Kelly B: Sally C: Betty",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.88
   },
   {
    "q": "Why are scientists interested in elephant trunks? A: To make elephants more healthy B: To make better robots C: To help elephants drink water better",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.48
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.98
 }

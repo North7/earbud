@@ -14,7 +14,19 @@
      "Let me get out of here first so I don't bother anybody."
     ]
    ],
-   "zh": "我先離開這裡，才不會吵到人家。"
+   "zh": "我先離開這裡，才不會吵到人家。",
+   "t": [
+    [
+     21.91,
+     24.93
+    ]
+   ],
+   "e": [
+    [
+     23.98,
+     28.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "It's my favorite hobby."
     ]
    ],
-   "zh": "我剛剛在圖書館看書，這是我最大的嗜好。"
+   "zh": "我剛剛在圖書館看書，這是我最大的嗜好。",
+   "t": [
+    [
+     34.1,
+     37.48,
+     40.48,
+     44.96
+    ]
+   ],
+   "e": [
+    [
+     37.29,
+     40.13,
+     44.83,
+     46.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "I love reading fantasy stories and imagining the characters' adventures in my head."
     ]
    ],
-   "zh": "奇幻故事是我最喜歡的。"
+   "zh": "奇幻故事是我最喜歡的。",
+   "t": [
+    [
+     51.04
+    ]
+   ],
+   "e": [
+    [
+     58.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,17 @@
      "I have always wanted to write my own book, but writing is hard!"
     ]
    ],
-   "zh": "我也想自己寫書，但是寫作好難喔！"
+   "zh": "我也想自己寫書，但是寫作好難喔！",
+   "t": [
+    [
+     61.1
+    ]
+   ],
+   "e": [
+    [
+     66.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +99,21 @@
      "That's impressive!"
     ]
    ],
-   "zh": "不過對於 Jayce 來說，寫作不難，他三歲就開始寫了。"
+   "zh": "不過對於 Jayce 來說，寫作不難，他三歲就開始寫了。",
+   "t": [
+    [
+     71.2,
+     76.28,
+     80.7
+    ]
+   ],
+   "e": [
+    [
+     75.85,
+     80.59,
+     82.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,17 @@
      "Now, Jayce is four years old, and he has already written two books!"
     ]
    ],
-   "zh": "現在他才四歲，已經寫了兩本書耶！"
+   "zh": "現在他才四歲，已經寫了兩本書耶！",
+   "t": [
+    [
+     90.62
+    ]
+   ],
+   "e": [
+    [
+     96.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +143,25 @@
      "The stories are about Jayce's trips to the park, museum and zoo."
     ]
    ],
-   "zh": "這兩本書叫做「沒有海的海灘」跟「Jayce愛吃糖」，講的是他去公園、博物館，跟動物園的故事，三月會出版。"
+   "zh": "這兩本書叫做「沒有海的海灘」跟「Jayce愛吃糖」，講的是他去公園、博物館，跟動物園的故事，三月會出版。",
+   "t": [
+    [
+     100.38,
+     104.58
+    ],
+    [
+     111.02
+    ]
+   ],
+   "e": [
+    [
+     104.05,
+     110.33
+    ],
+    [
+     116.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +170,19 @@
      "I don't think I have ever read a book written by a four year old boy before."
     ]
    ],
-   "zh": "聽起來很有趣！我以前從來沒有看過四歲小孩寫的書。"
+   "zh": "聽起來很有趣！我以前從來沒有看過四歲小孩寫的書。",
+   "t": [
+    [
+     130.56,
+     133.9
+    ]
+   ],
+   "e": [
+    [
+     133.87,
+     138.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +192,21 @@
      "Or maybe you could write one yourself!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.2,
+     150.58,
+     153.68
+    ]
+   ],
+   "e": [
+    [
+     150.51,
+     153.51,
+     156.15
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +228,8 @@
       "en": "About a crocodile going on an adventure in Paris.",
       "zh": "講一隻鱷魚在巴黎探險。"
      }
-    ]
+    ],
+    "t": 163.58
    },
    {
     "word": "fun",
@@ -130,7 +247,8 @@
       "en": "But I feel I've read it before.",
       "zh": "可是我覺得我以前看過。"
      }
-    ]
+    ],
+    "t": 179.98
    },
    {
     "word": "start",
@@ -148,7 +266,8 @@
       "en": "Perhaps someone else has?",
       "zh": "也許別人寫過了？"
      }
-    ]
+    ],
+    "t": 195.84
    },
    {
     "word": "story",
@@ -190,7 +309,8 @@
       "en": "story",
       "zh": "故事"
      }
-    ]
+    ],
+    "t": 208.34
    }
   ]
  },
@@ -202,7 +322,8 @@
     "Four",
     "Five"
    ],
-   "a": 1
+   "a": 1,
+   "t": 246.32
   },
   {
    "q": "What does he like to do?",
@@ -211,7 +332,8 @@
     "Sing",
     "Run"
    ],
-   "a": 0
+   "a": 0,
+   "t": 258.04
   },
   {
    "q": "How many books has he written?",
@@ -220,8 +342,10 @@
     "Three",
     "None"
    ],
-   "a": 0
+   "a": 0,
+   "t": 269.11
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.922
 }

@@ -15,7 +15,21 @@
      "Scientists say crows are about as smart as 7-year-old children!"
     ]
    ],
-   "zh": "烏鴉超級聰明，智商大概跟7歲小孩一樣！"
+   "zh": "烏鴉超級聰明，智商大概跟7歲小孩一樣！",
+   "t": [
+    [
+     20.46,
+     24.68,
+     27.96
+    ]
+   ],
+   "e": [
+    [
+     24.11,
+     27.51,
+     33.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "Crows love to play games and they can make tools!"
     ]
    ],
-   "zh": "牠們喜歡玩遊戲，也會製作工具！"
+   "zh": "牠們喜歡玩遊戲，也會製作工具！",
+   "t": [
+    [
+     39.2
+    ]
+   ],
+   "e": [
+    [
+     43.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +56,19 @@
      "They sometimes take things and fly away… and they sometimes find a way to get into garbage cans and they make a big mess!"
     ]
    ],
-   "zh": "他們喜歡偷東西然後飛走，有時候，烏鴉也會想辦法進到垃圾桶，然後弄得一團亂。"
+   "zh": "他們喜歡偷東西然後飛走，有時候，烏鴉也會想辦法進到垃圾桶，然後弄得一團亂。",
+   "t": [
+    [
+     48.16,
+     54.32
+    ]
+   ],
+   "e": [
+    [
+     54.03,
+     64.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +80,25 @@
      "Maybe we can teach them to pick up litter!\""
     ]
    ],
-   "zh": "瑞典有人想到，可以教烏鴉去撿垃圾。"
+   "zh": "瑞典有人想到，可以教烏鴉去撿垃圾。",
+   "t": [
+    [
+     73.88,
+     79.1,
+     80.6,
+     82.9,
+     84.86
+    ]
+   ],
+   "e": [
+    [
+     78.89,
+     80.6,
+     82.87,
+     84.83,
+     88.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +106,17 @@
      "\"Litter\" is the English word for garbage people throw on the ground.\"Litter\""
     ]
    ],
-   "zh": "和 \"garbage\" 中文的意思都是垃圾，但 \"Litter\" 是特別指丟在地上的垃圾。"
+   "zh": "和 \"garbage\" 中文的意思都是垃圾，但 \"Litter\" 是特別指丟在地上的垃圾。",
+   "t": [
+    [
+     92.94
+    ]
+   ],
+   "e": [
+    [
+     98.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +133,35 @@
      "Yeah!"
     ]
    ],
-   "zh": "烏鴉只要把垃圾撿起來丟進盒子，就會有零食掉出來。"
+   "zh": "烏鴉只要把垃圾撿起來丟進盒子，就會有零食掉出來。",
+   "t": [
+    [
+     105.5,
+     107.08
+    ],
+    [
+     113.0
+    ],
+    [
+     120.76,
+     125.44,
+     131.84
+    ]
+   ],
+   "e": [
+    [
+     107.08,
+     113.0
+    ],
+    [
+     120.45
+    ],
+    [
+     124.99,
+     131.57,
+     132.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +170,19 @@
      "The crows are really good at finding litter!"
     ]
    ],
-   "zh": "烏鴉很喜歡這個遊戲，而且街道也因為這樣變得更乾淨。"
+   "zh": "烏鴉很喜歡這個遊戲，而且街道也因為這樣變得更乾淨。",
+   "t": [
+    [
+     138.8,
+     144.22
+    ]
+   ],
+   "e": [
+    [
+     143.91,
+     147.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +192,21 @@
      "Maybe we should try that in Taiwan, too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.44,
+     154.74,
+     162.04
+    ]
+   ],
+   "e": [
+    [
+     154.74,
+     162.04,
+     164.78
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +232,8 @@
       "en": "I hate picking things up from the ground.",
       "zh": "我討厭從地上撿東西。"
      }
-    ]
+    ],
+    "t": 164.78
    },
    {
     "word": "Game",
@@ -132,7 +251,8 @@
       "en": "And besides, there's no snack.",
       "zh": "而且也沒有零食。"
      }
-    ]
+    ],
+    "t": 190.16
    },
    {
     "word": "Street",
@@ -150,7 +270,8 @@
       "en": "",
       "zh": "街道兩邊還有可愛的咖啡館。"
      }
-    ]
+    ],
+    "t": 204.4
    },
    {
     "word": "Children",
@@ -184,7 +305,8 @@
       "en": "children",
       "zh": "兒童"
      }
-    ]
+    ],
+    "t": 218.2
    }
   ]
  },
@@ -192,18 +314,22 @@
   {
    "q": "What is \"litter\"? A: Something to send to Santa Claus B: A kind of bird C: Garbage people throw on the ground",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 247.54
   },
   {
    "q": "Where are they teaching crows to clean-up the streets? A: Sweden B: Switzerland C: Swaziland",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 261.17
   },
   {
    "q": "How smart are crows? A: As smart as a dog! B: As smart as the American president! C: As smart as a 7-year-old child",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 273.5
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.954
 }

@@ -14,7 +14,19 @@
      "I can watch it on my TV, my computer, my phone, my tablet… *gasp* The battery's run out!"
     ]
    ],
-   "zh": "我可以用電視、電腦、手機，或是我的平板電腦??電池沒電，我就不能看我最愛的節目了！"
+   "zh": "我可以用電視、電腦、手機，或是我的平板電腦??電池沒電，我就不能看我最愛的節目了！",
+   "t": [
+    [
+     20.78,
+     23.1
+    ]
+   ],
+   "e": [
+    [
+     22.87,
+     32.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +43,35 @@
      "It's really hard to put them down!"
     ]
    ],
-   "zh": "我花太多時間在電子產品上，但就是忍不住。"
+   "zh": "我花太多時間在電子產品上，但就是忍不住。",
+   "t": [
+    [
+     44.56,
+     47.68,
+     49.16,
+     51.04
+    ],
+    [
+     52.5,
+     56.84,
+     58.74,
+     60.38
+    ]
+   ],
+   "e": [
+    [
+     47.57,
+     49.16,
+     50.99,
+     52.47
+    ],
+    [
+     56.65,
+     58.74,
+     60.25,
+     62.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +81,21 @@
      "It's especially bad if you're a kid."
     ]
    ],
-   "zh": "你知道用太多電子產品對大腦不好嗎？對兒童的腦袋來說特別不好。"
+   "zh": "你知道用太多電子產品對大腦不好嗎？對兒童的腦袋來說特別不好。",
+   "t": [
+    [
+     66.4,
+     71.02,
+     78.18
+    ]
+   ],
+   "e": [
+    [
+     70.89,
+     78.15,
+     81.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,27 @@
      "They couldn't stay focused, remember things, follow instructions, or control themselves well."
     ]
    ],
-   "zh": "科學家發現，看太多螢光幕的小孩很難專心、很健忘、不聽指示，也不太會控制自己。"
+   "zh": "科學家發現，看太多螢光幕的小孩很難專心、很健忘、不聽指示，也不太會控制自己。",
+   "t": [
+    [
+     89.8,
+     92.9
+    ],
+    [
+     101.38,
+     105.58
+    ]
+   ],
+   "e": [
+    [
+     92.71,
+     101.15
+    ],
+    [
+     105.58,
+     113.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +137,19 @@
      "That means they weren't very good at noticing things around them."
     ]
    ],
-   "zh": "他們對周圍環境也沒有甚麼警覺心。"
+   "zh": "他們對周圍環境也沒有甚麼警覺心。",
+   "t": [
+    [
+     122.88,
+     127.4
+    ]
+   ],
+   "e": [
+    [
+     127.4,
+     132.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,23 @@
      "I should probably think of other things to do."
     ]
    ],
-   "zh": "我應該要找其他的事情來做了。"
+   "zh": "我應該要找其他的事情來做了。",
+   "t": [
+    [
+     135.24,
+     139.66,
+     142.12,
+     146.68
+    ]
+   ],
+   "e": [
+    [
+     139.61,
+     142.11,
+     146.53,
+     149.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +184,17 @@
      "Hm… maybe I should go outside or read a book instead!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.24
+    ]
+   ],
+   "e": [
+    [
+     159.03
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +212,8 @@
       "en": "I know. But this show is so much fun!",
       "zh": "我知道。不過這個表演很好玩！"
      }
-    ]
+    ],
+    "t": 166.74
    },
    {
     "word": "watch",
@@ -114,7 +227,8 @@
       "en": "My TV is not connected to the internet.",
       "zh": "我的電視不能上網。"
      }
-    ]
+    ],
+    "t": 180.18
    },
    {
     "word": "spend",
@@ -128,7 +242,8 @@
       "en": "Your brain must be fried.",
       "zh": "你的腦袋一定累壞了。"
      }
-    ]
+    ],
+    "t": 192.1
    },
    {
     "word": "brain",
@@ -174,7 +289,8 @@
       "en": "brain",
       "zh": "腦袋"
      }
-    ]
+    ],
+    "t": 205.0
    }
   ]
  },
@@ -182,18 +298,22 @@
   {
    "q": "What does it mean if someone is \"less alert\"? A: They don't like devices B: They are very good at focusing C: They don't notice things around them",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 244.62
   },
   {
    "q": "What is too much screen time bad for? A: Your devices B: Your brain C: Your hair",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.54
   },
   {
    "q": "Which activity does not use a device? A: Watching TV B: Playing a video game C: Swimming in a pool",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 273.78
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.972
 }

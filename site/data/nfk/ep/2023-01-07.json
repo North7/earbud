@@ -13,7 +13,17 @@
      "Last month in America an airline flight was cancelled."
     ]
    ],
-   "zh": "上個月美國有一架班機被取消，不能飛。"
+   "zh": "上個月美國有一架班機被取消，不能飛。",
+   "t": [
+    [
+     19.85
+    ]
+   ],
+   "e": [
+    [
+     24.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "Until one very clever traveler, called Renee, had a very clever idea…"
     ]
    ],
-   "zh": "大家都以為他們將會晚到目的地，但名叫 Renee 的旅客想了一個好點子。"
+   "zh": "大家都以為他們將會晚到目的地，但名叫 Renee 的旅客想了一個好點子。",
+   "t": [
+    [
+     30.85,
+     33.93
+    ]
+   ],
+   "e": [
+    [
+     33.72,
+     40.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +52,17 @@
      "Instead of flying, Renee thought she and her daughter could drive home!"
     ]
    ],
-   "zh": "Renee 覺得她跟她女兒可以開車回家！"
+   "zh": "Renee 覺得她跟她女兒可以開車回家！",
+   "t": [
+    [
+     46.89
+    ]
+   ],
+   "e": [
+    [
+     53.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +72,21 @@
      "So Renee asked them all to drive with them!"
     ]
    ],
-   "zh": "她知道其他人也因為班機取消不能飛，於是邀請他們一起坐車！"
+   "zh": "她知道其他人也因為班機取消不能飛，於是邀請他們一起坐車！",
+   "t": [
+    [
+     58.29,
+     63.51,
+     71.85
+    ]
+   ],
+   "e": [
+    [
+     63.44,
+     71.36,
+     76.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,19 @@
      "One big enough for 15 people!"
     ]
    ],
-   "zh": "因為很多人要一起，所以他們最後租了一個可以坐15個人的超大廂型車！"
+   "zh": "因為很多人要一起，所以他們最後租了一個可以坐15個人的超大廂型車！",
+   "t": [
+    [
+     80.99,
+     91.21
+    ]
+   ],
+   "e": [
+    [
+     91.06,
+     94.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +119,25 @@
      "650 miles… or about one thousand kilometers!"
     ]
    ],
-   "zh": "他們從奧蘭多開到諾克斯維爾，一共650英里，將近1000公里！"
+   "zh": "他們從奧蘭多開到諾克斯維爾，一共650英里，將近1000公里！",
+   "t": [
+    [
+     102.53
+    ],
+    [
+     110.69,
+     112.99
+    ]
+   ],
+   "e": [
+    [
+     110.69
+    ],
+    [
+     112.82,
+     117.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +146,19 @@
      "By the time they'd arrived they were all best friends."
     ]
    ],
-   "zh": "這趟旅程花了十個鐘頭，一路上玩遊戲聊天，到達目的地時他們都成了好朋友！"
+   "zh": "這趟旅程花了十個鐘頭，一路上玩遊戲聊天，到達目的地時他們都成了好朋友！",
+   "t": [
+    [
+     127.41,
+     135.31
+    ]
+   ],
+   "e": [
+    [
+     135.26,
+     139.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +170,25 @@
      "All thanks to Renee, and her very clever idea."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.61
+    ],
+    [
+     154.89,
+     156.75
+    ]
+   ],
+   "e": [
+    [
+     154.89
+    ],
+    [
+     156.6,
+     160.78
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +214,8 @@
       "en": "Now we won't make it to the final game.",
       "zh": "現在我們趕不上決賽了。"
      }
-    ]
+    ],
+    "t": 170.65
    },
    {
     "word": "game",
@@ -126,7 +233,8 @@
       "en": "",
       "zh": "我知道。我來問問能不能明天一早飛去。"
      }
-    ]
+    ],
+    "t": 190.77
    },
    {
     "word": "agree",
@@ -140,7 +248,8 @@
       "en": "Will we still be late for the game?",
       "zh": "我們看比賽仍然會遲到嗎？"
      }
-    ]
+    ],
+    "t": 206.67
    },
    {
     "word": "late",
@@ -174,7 +283,8 @@
       "en": "late",
       "zh": "遲到"
      }
-    ]
+    ],
+    "t": 219.33
    }
   ]
  },
@@ -182,18 +292,22 @@
   {
    "q": "What kind of vehicle did the group rent? A: A cancelled airplane B: A tall ship C: A huge van",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 244.37
   },
   {
    "q": "How far is the journey from Orlando to Knoxville? A: 640 miles B: 650 miles C: 1630 miles",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.88
   },
   {
    "q": "How long did the journey take? A: 10 hours B: 2 hours C: 12 hours",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.23
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.958
 }

@@ -15,7 +15,21 @@
      "Or 200?"
     ]
    ],
-   "zh": "你想要活到幾歲呢？"
+   "zh": "你想要活到幾歲呢？",
+   "t": [
+    [
+     19.96,
+     22.61,
+     23.94
+    ]
+   ],
+   "e": [
+    [
+     22.43,
+     23.94,
+     25.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "We know for sure that a woman in France really lived for 122 years and 164 days!"
     ]
    ],
-   "zh": "法國有一個老奶奶活了122歲！"
+   "zh": "法國有一個老奶奶活了122歲！",
+   "t": [
+    [
+     25.26,
+     34.78,
+     36.18
+    ]
+   ],
+   "e": [
+    [
+     34.71,
+     35.69,
+     44.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +69,33 @@
      "10 years for a big dog is about 65 human years."
     ]
    ],
-   "zh": "大多數的狗可以活10年左右，10歲的小狗可以換算成人類的55歲，10歲的大狗可以換算成65歲。"
+   "zh": "大多數的狗可以活10年左右，10歲的小狗可以換算成人類的55歲，10歲的大狗可以換算成65歲。",
+   "t": [
+    [
+     49.38
+    ],
+    [
+     50.5
+    ],
+    [
+     56.48,
+     60.02,
+     66.38
+    ]
+   ],
+   "e": [
+    [
+     50.5
+    ],
+    [
+     55.87
+    ],
+    [
+     59.61,
+     65.87,
+     71.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "Some dogs can live longer… like, maybe 15 years."
     ]
    ],
-   "zh": "有一些狗可能可以活15年。"
+   "zh": "有一些狗可能可以活15年。",
+   "t": [
+    [
+     85.2
+    ]
+   ],
+   "e": [
+    [
+     91.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +124,23 @@
      "And, it's a chihuahua!"
     ]
    ],
-   "zh": "美國有一隻吉娃娃，是目前世界上最老的狗！"
+   "zh": "美國有一隻吉娃娃，是目前世界上最老的狗！",
+   "t": [
+    [
+     93.92
+    ],
+    [
+     100.42
+    ]
+   ],
+   "e": [
+    [
+     100.42
+    ],
+    [
+     103.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +153,27 @@
      "Wow!"
     ]
    ],
-   "zh": "牠名叫TobyKeith，2001年出生，所以現在已經21歲了。"
+   "zh": "牠名叫TobyKeith，2001年出生，所以現在已經21歲了。",
+   "t": [
+    [
+     109.52,
+     113.38
+    ],
+    [
+     117.7,
+     124.5
+    ]
+   ],
+   "e": [
+    [
+     112.43,
+     117.47
+    ],
+    [
+     124.27,
+     125.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +181,17 @@
      "It's hard to say exactly, but if this chihuahua was a human, he would be about 100 years old!"
     ]
    ],
-   "zh": "他換算成人類的年齡，大概有100歲！"
+   "zh": "他換算成人類的年齡，大概有100歲！",
+   "t": [
+    [
+     133.18
+    ]
+   ],
+   "e": [
+    [
+     141.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +201,21 @@
      "I don't think I will be barking though!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.86,
+     147.8,
+     151.56
+    ]
+   ],
+   "e": [
+    [
+     147.75,
+     151.56,
+     155.03
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -117,7 +241,8 @@
       "en": "That's how long she lived.",
       "zh": "她活了那麼久。"
      }
-    ]
+    ],
+    "t": 162.64
    },
    {
     "word": "true",
@@ -135,7 +260,8 @@
       "en": "It's also true that she was not happy.",
       "zh": "她不開心也是真的。"
      }
-    ]
+    ],
+    "t": 181.3
    },
    {
     "word": "oldest",
@@ -149,7 +275,8 @@
       "en": "Yeah, she's one of my oldest friends.",
       "zh": "是，她是我最老的朋友之一。"
      }
-    ]
+    ],
+    "t": 194.0
    },
    {
     "word": "born",
@@ -183,7 +310,8 @@
       "en": "born",
       "zh": "出生"
      }
-    ]
+    ],
+    "t": 204.7
    }
   ]
  },
@@ -191,18 +319,22 @@
   {
    "q": "How old is the world's oldest dog? A: 250 years old B: 75 years old C: 21 years old",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.96
   },
   {
    "q": "What kind of dog is the world's oldest dog? A: A chihuahua B: A Taiwan black dog C: A poodle",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.51
   },
   {
    "q": "In the story, it says a woman in France lived for how many years? A: 122 B: 1035 C: 102",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.14
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.938
 }

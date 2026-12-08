@@ -17,7 +17,25 @@
      "So how do they talk with other people?"
     ]
    ],
-   "zh": "耳朵聽不見的人，要怎麼跟別人溝通呢？"
+   "zh": "耳朵聽不見的人，要怎麼跟別人溝通呢？",
+   "t": [
+    [
+     20.33
+    ],
+    [
+     32.98,
+     36.82
+    ]
+   ],
+   "e": [
+    [
+     32.07
+    ],
+    [
+     36.23,
+     40.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +47,25 @@
      "This is called \"sign language\"."
     ]
    ],
-   "zh": "其中一種方法是用手語！譬如說，用手碰嘴巴代表謝謝，揮手可以代表再見。"
+   "zh": "其中一種方法是用手語！譬如說，用手碰嘴巴代表謝謝，揮手可以代表再見。",
+   "t": [
+    [
+     45.7,
+     49.18,
+     52.92,
+     57.0,
+     61.68
+    ]
+   ],
+   "e": [
+    [
+     48.57,
+     52.17,
+     57.0,
+     60.75,
+     63.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "In fact, today is International Day of Sign Languages!"
     ]
    ],
-   "zh": "今天是國際手語日！"
+   "zh": "今天是國際手語日！",
+   "t": [
+    [
+     75.64
+    ]
+   ],
+   "e": [
+    [
+     80.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +93,21 @@
      "Do you know what this"
     ]
    ],
-   "zh": "means? This means \"love\". 把你的手放在心上，意思就是「愛」。"
+   "zh": "means? This means \"love\". 把你的手放在心上，意思就是「愛」。",
+   "t": [
+    [
+     83.0,
+     85.74,
+     88.42
+    ]
+   ],
+   "e": [
+    [
+     85.41,
+     87.99,
+     89.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +117,21 @@
      "Many people use one."
     ]
    ],
-   "zh": "另一種方法是用助聽器。"
+   "zh": "另一種方法是用助聽器。",
+   "t": [
+    [
+     96.94,
+     102.12,
+     107.78
+    ]
+   ],
+   "e": [
+    [
+     101.59,
+     107.03,
+     109.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +140,19 @@
      "This doll was made to show kids that it is okay to use a hearing aid."
     ]
    ],
-   "zh": "現在有一個戴助聽器的娃娃，讓孩子們知道戴助聽器是很正常的。"
+   "zh": "現在有一個戴助聽器的娃娃，讓孩子們知道戴助聽器是很正常的。",
+   "t": [
+    [
+     112.74,
+     117.44
+    ]
+   ],
+   "e": [
+    [
+     116.95,
+     123.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +161,19 @@
      "Some use sign language, some use a hearing aid, but we all love to talk and be heard."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.82,
+     143.74
+    ]
+   ],
+   "e": [
+    [
+     143.13,
+     152.41
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +191,8 @@
       "en": "This means thank you.",
       "zh": "這表示謝謝你。"
      }
-    ]
+    ],
+    "t": 159.11
    },
    {
     "word": "language",
@@ -111,7 +210,8 @@
       "en": "We're all learning sign language now.",
       "zh": "我們現在都在學。"
      }
-    ]
+    ],
+    "t": 174.48
    },
    {
     "word": "ear",
@@ -129,7 +229,8 @@
       "en": "And it means \"listen.\"",
       "zh": "意思是「注意聽」。"
      }
-    ]
+    ],
+    "t": 189.52
    },
    {
     "word": "wave",
@@ -167,7 +268,8 @@
       "en": "wave",
       "zh": "揮舞"
      }
-    ]
+    ],
+    "t": 204.92
    }
   ]
  },
@@ -175,18 +277,22 @@
   {
    "q": "What day is today? A: Christmas Day B: Valentine's Day C: International Sign Language Day",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 239.96
   },
   {
    "q": "How do people use sign language? A: They use their feet B: They use their hands C: They use their voice",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 253.96
   },
   {
    "q": "What is special about the new doll? A: It is a robot B: It can speak English C: It has a hearing aid",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 267.93
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

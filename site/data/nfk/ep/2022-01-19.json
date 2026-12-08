@@ -17,7 +17,25 @@
      "But not just any baby, a baby sloth."
     ]
    ],
-   "zh": "是一個樹懶寶寶！"
+   "zh": "是一個樹懶寶寶！",
+   "t": [
+    [
+     20.15,
+     22.32
+    ],
+    [
+     26.78
+    ]
+   ],
+   "e": [
+    [
+     21.33,
+     26.69
+    ],
+    [
+     31.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +44,19 @@
      "It's a kind of animal that moves very… very… slowly."
     ]
    ],
-   "zh": "樹懶的動作非... 常... 非... 常... 的... 慢。"
+   "zh": "樹懶的動作非... 常... 非... 常... 的... 慢。",
+   "t": [
+    [
+     33.74,
+     35.56
+    ]
+   ],
+   "e": [
+    [
+     35.56,
+     42.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +67,23 @@
      "It has a very protective mother who has been taking very good care of it."
     ]
    ],
-   "zh": "牠的媽媽很照顧牠。"
+   "zh": "牠的媽媽很照顧牠。",
+   "t": [
+    [
+     49.76
+    ],
+    [
+     62.72
+    ]
+   ],
+   "e": [
+    [
+     62.72
+    ],
+    [
+     69.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,25 @@
      "The zoo is being renovated, which means they're improving some parts of the zoo."
     ]
    ],
-   "zh": "動物園目前還在整修，所以遊客看不到樹懶寶寶。"
+   "zh": "動物園目前還在整修，所以遊客看不到樹懶寶寶。",
+   "t": [
+    [
+     71.46
+    ],
+    [
+     77.66,
+     82.6
+    ]
+   ],
+   "e": [
+    [
+     77.45
+    ],
+    [
+     82.31,
+     88.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +121,17 @@
      "The renovation is focused on upgrading the environments, to be more similar to the animals' natural habitats."
     ]
    ],
-   "zh": "整修工作著重於改善環境，要接近動物的自然棲息地。"
+   "zh": "整修工作著重於改善環境，要接近動物的自然棲息地。",
+   "t": [
+    [
+     95.16
+    ]
+   ],
+   "e": [
+    [
+     103.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +142,23 @@
      "But good news, everything is ahead of schedule, which means the construction should be finished sooner than expected."
     ]
    ],
-   "zh": "好消息是目前進度超前。"
+   "zh": "好消息是目前進度超前。",
+   "t": [
+    [
+     111.94
+    ],
+    [
+     116.36
+    ]
+   ],
+   "e": [
+    [
+     116.36
+    ],
+    [
+     127.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +167,19 @@
      "And it should be fully open by September of this year."
     ]
    ],
-   "zh": "動物園四月會部分開放，九月應該就完全開放了。"
+   "zh": "動物園四月會部分開放，九月應該就完全開放了。",
+   "t": [
+    [
+     131.84,
+     138.88
+    ]
+   ],
+   "e": [
+    [
+     138.67,
+     143.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +187,17 @@
      "When the zoo is finally reopened, I want to go visit the baby sloth."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.38
+    ]
+   ],
+   "e": [
+    [
+     155.89
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +219,8 @@
       "en": "We can't see it until 2 weeks after it is born.",
       "zh": "牠出生之後兩星期我們才能看牠。"
      }
-    ]
+    ],
+    "t": 158.14
    },
    {
     "word": "Natural",
@@ -117,7 +230,8 @@
       "en": "These rocks are a natural bridge.",
       "zh": "這些石頭是天然橋梁。"
      }
-    ]
+    ],
+    "t": 186.78
    },
    {
     "word": "Good news",
@@ -131,7 +245,8 @@
       "en": "That's really good news!",
       "zh": "那真的是好消息！"
      }
-    ]
+    ],
+    "t": 192.86
    },
    {
     "word": "April, September, October",
@@ -173,7 +288,8 @@
       "en": "October",
       "zh": "十月"
      }
-    ]
+    ],
+    "t": 205.7
    }
   ]
  },
@@ -185,7 +301,8 @@
     "A sloth",
     "A monkey"
    ],
-   "a": 1
+   "a": 1,
+   "t": 246.86
   },
   {
    "q": "At which zoo was it born?",
@@ -194,7 +311,8 @@
     "New York City's the Bronx Zoo",
     "Taipei City Zoo"
    ],
-   "a": 0
+   "a": 0,
+   "t": 258.1
   },
   {
    "q": "When will the zoo fully reopen?",
@@ -203,8 +321,10 @@
     "September",
     "It's already open"
    ],
-   "a": 1
+   "a": 1,
+   "t": 273.58
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

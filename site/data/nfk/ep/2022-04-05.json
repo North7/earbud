@@ -18,7 +18,27 @@
      "People in Taiwan mark this festival every year, usually on April 5th."
     ]
    ],
-   "zh": "清明節通常在四月五號。"
+   "zh": "清明節通常在四月五號。",
+   "t": [
+    [
+     21.7,
+     27.18
+    ],
+    [
+     28.3,
+     30.5
+    ]
+   ],
+   "e": [
+    [
+     27.18,
+     28.3
+    ],
+    [
+     30.5,
+     37.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +50,25 @@
      "Ancestors are the people in a family who have already passed on, and are no longer with the people who are alive."
     ]
    ],
-   "zh": "\"Ancestor\" 就是祖先。清明節是一個懷念祖先的日子。"
+   "zh": "\"Ancestor\" 就是祖先。清明節是一個懷念祖先的日子。",
+   "t": [
+    [
+     40.78
+    ],
+    [
+     49.6,
+     55.12
+    ]
+   ],
+   "e": [
+    [
+     49.09
+    ],
+    [
+     54.25,
+     64.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,25 @@
      "It's important for everything to be clean when you are honoring your ancestors."
     ]
    ],
-   "zh": "要怎麼做呢？首先，祖先的墓園一定要清乾淨！"
+   "zh": "要怎麼做呢？首先，祖先的墓園一定要清乾淨！",
+   "t": [
+    [
+     70.6
+    ],
+    [
+     78.72,
+     84.96
+    ]
+   ],
+   "e": [
+    [
+     78.65
+    ],
+    [
+     84.75,
+     90.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +107,19 @@
      "Doesn't that sound delicious?"
     ]
    ],
-   "zh": "人們也會在那天吃草仔粿，好好吃！"
+   "zh": "人們也會在那天吃草仔粿，好好吃！",
+   "t": [
+    [
+     97.88,
+     103.72
+    ]
+   ],
+   "e": [
+    [
+     103.57,
+     105.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +128,19 @@
      "By burning joss paper, you are sending money to the afterlife for your ancestors."
     ]
    ],
-   "zh": "Joss paper 就是紙錢。人們只要燒金紙，就可以把錢送給祖先。"
+   "zh": "Joss paper 就是紙錢。人們只要燒金紙，就可以把錢送給祖先。",
+   "t": [
+    [
+     110.18,
+     117.06
+    ]
+   ],
+   "e": [
+    [
+     116.53,
+     123.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +149,19 @@
      "On Tomb Sweeping Day people honor their ancestors… oh, that reminds me, I better make sure I put out the fire from the joss paper before leaving."
     ]
    ],
-   "zh": "記得把火熄滅才離開喔。"
+   "zh": "記得把火熄滅才離開喔。",
+   "t": [
+    [
+     132.34,
+     134.5
+    ]
+   ],
+   "e": [
+    [
+     133.75,
+     146.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +169,17 @@
      "Well, I'd better get back to cleaning!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.54
+    ]
+   ],
+   "e": [
+    [
+     151.89
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +201,8 @@
       "en": "No, because it's not allowed.",
       "zh": "沒有，因為不准許。"
      }
-    ]
+    ],
+    "t": 158.32
    },
    {
     "word": "Bury",
@@ -117,7 +220,8 @@
       "en": "Right.",
       "zh": "對。"
      }
-    ]
+    ],
+    "t": 174.42
    },
    {
     "word": "Celebrate",
@@ -135,7 +239,8 @@
       "en": "Wonderful!",
       "zh": "太棒了！"
      }
-    ]
+    ],
+    "t": 187.54
    },
    {
     "word": "Burn",
@@ -173,7 +278,8 @@
       "en": "burn",
       "zh": "燃燒"
      }
-    ]
+    ],
+    "t": 201.84
    }
   ]
  },
@@ -185,7 +291,8 @@
     "Mid-autumn Festival",
     "Tomb Sweeping Day"
    ],
-   "a": 2
+   "a": 2,
+   "t": 235.46
   },
   {
    "q": "What is the paper you burn for your ancestors called?",
@@ -194,7 +301,8 @@
     "Gold paper",
     "Fake paper"
    ],
-   "a": 0
+   "a": 0,
+   "t": 248.79
   },
   {
    "q": "What day is Tomb Sweeping Day celebrated in Taiwan this year?",
@@ -203,8 +311,10 @@
     "April 25th",
     "May 4th"
    ],
-   "a": 0
+   "a": 0,
+   "t": 263.03
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.969
 }

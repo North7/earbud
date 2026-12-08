@@ -20,7 +20,31 @@
      "Those old ships had sails to catch the wind and push the ship forward."
     ]
    ],
-   "zh": "以前的人靠著風力，開著帆船橫越海洋。"
+   "zh": "以前的人靠著風力，開著帆船橫越海洋。",
+   "t": [
+    [
+     19.59,
+     20.87,
+     25.11,
+     29.65
+    ],
+    [
+     34.17,
+     40.47
+    ]
+   ],
+   "e": [
+    [
+     20.8,
+     24.98,
+     29.04,
+     33.9
+    ],
+    [
+     39.22,
+     46.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +52,17 @@
      "Now they're doing the same thing with ships in outer space!"
     ]
    ],
-   "zh": "現在，科學家做了太空帆船！"
+   "zh": "現在，科學家做了太空帆船！",
+   "t": [
+    [
+     52.13
+    ]
+   ],
+   "e": [
+    [
+     57.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "But… there isn't any wind in outer space."
     ]
    ],
-   "zh": "可是，太空沒有風，太空帆船要怎麼動呢？"
+   "zh": "可是，太空沒有風，太空帆船要怎麼動呢？",
+   "t": [
+    [
+     61.31
+    ]
+   ],
+   "e": [
+    [
+     65.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "Sun power pushes the sails…"
     ]
    ],
-   "zh": "答案是太陽的力量！"
+   "zh": "答案是太陽的力量！",
+   "t": [
+    [
+     71.11,
+     74.13
+    ]
+   ],
+   "e": [
+    [
+     73.84,
+     76.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +114,27 @@
      "It takes about 8 minutes for the waves of sunlight from the sun to reach the earth."
     ]
    ],
-   "zh": "太陽的光線傳到地球大約要八分鐘。"
+   "zh": "太陽的光線傳到地球大約要八分鐘。",
+   "t": [
+    [
+     80.31,
+     81.85,
+     85.69
+    ],
+    [
+     92.01
+    ]
+   ],
+   "e": [
+    [
+     81.85,
+     85.2,
+     91.84
+    ],
+    [
+     98.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +142,17 @@
      "And… those waves of sunlight can push a space sail."
     ]
    ],
-   "zh": "陽光可以推動太空帆船。"
+   "zh": "陽光可以推動太空帆船。",
+   "t": [
+    [
+     104.07
+    ]
+   ],
+   "e": [
+    [
+     109.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,17 @@
      "A spaceship from Japan used a small sun sail to go all the way to Venus in 2010!"
     ]
    ],
-   "zh": "日本的太空帆船在2010年到過金星。"
+   "zh": "日本的太空帆船在2010年到過金星。",
+   "t": [
+    [
+     112.97
+    ]
+   ],
+   "e": [
+    [
+     121.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +178,17 @@
      "Now, a French company wants to test a super big sun sail… it will sail around the earth… high up in outer space!"
     ]
    ],
-   "zh": "現在，法國有一家公司準備讓太空帆船環繞地球。"
+   "zh": "現在，法國有一家公司準備讓太空帆船環繞地球。",
+   "t": [
+    [
+     126.73
+    ]
+   ],
+   "e": [
+    [
+     136.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +199,23 @@
      "Maybe one day super huge sun sails will push spaceships with people far into space… then we could vacation on Mars!"
     ]
    ],
-   "zh": "未來有機會去火星度假囉！"
+   "zh": "未來有機會去火星度假囉！",
+   "t": [
+    [
+     143.73
+    ],
+    [
+     151.05
+    ]
+   ],
+   "e": [
+    [
+     150.36
+    ],
+    [
+     161.64
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -115,7 +237,8 @@
       "en": "I think it's possible only in space.",
       "zh": "我想只有在太空中才能吧。"
      }
-    ]
+    ],
+    "t": 173.95
    },
    {
     "word": "spaceship",
@@ -133,7 +256,8 @@
       "en": "That's a kite.",
       "zh": "那是風箏。"
      }
-    ]
+    ],
+    "t": 191.83
    },
    {
     "word": "sail",
@@ -147,7 +271,8 @@
       "en": "Yeah, if you have 3 to 5 years.",
       "zh": "是，要是你有三年到五年的時間。"
      }
-    ]
+    ],
+    "t": 204.85
    },
    {
     "word": "wind",
@@ -181,7 +306,8 @@
       "en": "wind",
       "zh": "風"
      }
-    ]
+    ],
+    "t": 217.5
    }
   ]
  },
@@ -189,18 +315,22 @@
   {
    "q": "How can the sun push a spaceship's sun sails? A: Waves of light and heat push the sun sails B: Waves of ice and water push the sun sails C: Waves of wind push the sun sails",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 247.54
   },
   {
    "q": "What is the sun? A: A planet B: A star C: A moon",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 266.08
   },
   {
    "q": "In 2010, where did a spaceship go using sun sails? A: Japan B: Venus C: Jupiter",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 275.54
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.954
 }

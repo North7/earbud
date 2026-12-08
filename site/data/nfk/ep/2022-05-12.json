@@ -20,7 +20,31 @@
      "That's crazy!"
     ]
    ],
-   "zh": "吃老虎、獅子、大象？！太瘋狂了吧？"
+   "zh": "吃老虎、獅子、大象？！太瘋狂了吧？",
+   "t": [
+    [
+     19.42,
+     23.28,
+     25.7
+    ],
+    [
+     31.2,
+     32.4,
+     35.78
+    ]
+   ],
+   "e": [
+    [
+     22.83,
+     25.51,
+     30.67
+    ],
+    [
+     32.05,
+     35.41,
+     36.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +52,17 @@
      "We need to save those animals… not eat them!"
     ]
    ],
-   "zh": "我們要保護這些動物，而不是吃掉牠們。"
+   "zh": "我們要保護這些動物，而不是吃掉牠們。",
+   "t": [
+    [
+     41.56
+    ]
+   ],
+   "e": [
+    [
+     45.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "No tiger or lion or elephant is REALLY going to be eaten… but, with a special kind of science… we could eat animals without hurting them!"
     ]
    ],
-   "zh": "其實不用傷害動物，也可以吃到牠們的肉。"
+   "zh": "其實不用傷害動物，也可以吃到牠們的肉。",
+   "t": [
+    [
+     49.88
+    ]
+   ],
+   "e": [
+    [
+     63.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +91,23 @@
      "We are made from over 75 trillion cells!"
     ]
    ],
-   "zh": "生物是由細胞組成的，人也是。人身上有75兆個細胞。"
+   "zh": "生物是由細胞組成的，人也是。人身上有75兆個細胞。",
+   "t": [
+    [
+     69.02,
+     73.0,
+     78.54,
+     80.66
+    ]
+   ],
+   "e": [
+    [
+     73.0,
+     78.25,
+     80.21,
+     84.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +119,25 @@
      "Scientists have already done it with cow and pig cells without any animals getting hurt!"
     ]
    ],
-   "zh": "科學家已經試過用乳牛跟豬的細胞來製造牛肉和豬肉了。"
+   "zh": "科學家已經試過用乳牛跟豬的細胞來製造牛肉和豬肉了。",
+   "t": [
+    [
+     93.36
+    ],
+    [
+     100.22,
+     103.5
+    ]
+   ],
+   "e": [
+    [
+     100.22
+    ],
+    [
+     103.37,
+     110.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "Maybe people would like to know what an elephant tastes like!\""
     ]
    ],
-   "zh": "有一家公司想到，人們可能會想吃大象、長頸鹿，或是其他野生動物。"
+   "zh": "有一家公司想到，人們可能會想吃大象、長頸鹿，或是其他野生動物。",
+   "t": [
+    [
+     119.06,
+     122.76
+    ]
+   ],
+   "e": [
+    [
+     122.53,
+     127.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +170,25 @@
      "Anyone want some Gorilla McNuggets?"
     ]
    ],
-   "zh": "想吃吃看嗎？"
+   "zh": "想吃吃看嗎？",
+   "t": [
+    [
+     133.16,
+     138.52
+    ],
+    [
+     142.38
+    ]
+   ],
+   "e": [
+    [
+     138.11,
+     142.19
+    ],
+    [
+     144.81
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -102,7 +210,8 @@
       "en": "They already made ears out of cells.",
       "zh": "他們已經用細胞做出耳朵。"
      }
-    ]
+    ],
+    "t": 161.94
    },
    {
     "word": "tiger",
@@ -116,7 +225,8 @@
       "en": "Maybe it tastes great!",
       "zh": "也許味道很棒呢!"
      }
-    ]
+    ],
+    "t": 176.82
    },
    {
     "word": "lion",
@@ -130,7 +240,8 @@
       "en": "No, yew, that sounds terrible!",
       "zh": "不了，聽起來真難吃！"
      }
-    ]
+    ],
+    "t": 188.26
    },
    {
     "word": "made of",
@@ -164,7 +275,8 @@
       "en": "made of",
       "zh": "組成"
      }
-    ]
+    ],
+    "t": 203.0
    }
   ]
  },
@@ -172,18 +284,22 @@
   {
    "q": "How can scientists make meat without hurting an animal? A: Take cells from the animal, copy them, and grow them B: They ask them nicely C: They take hair from the animal and copy it",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 232.3
   },
   {
    "q": "What does one company want to do? A: They want to eat vegetables B: They want to copy lions C: They want to make meat without hurting animals.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 250.16
   },
   {
    "q": "Is the idea of making meat with cells possible? A: Yes. Scientists have already done it! B: No, but it's a cool idea C: Maybe, but we can only make hippo hamburgers",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.01
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.936
 }

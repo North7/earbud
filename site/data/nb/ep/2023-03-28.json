@@ -28,7 +28,49 @@
      "Stay tuned and we'll tell you more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.81,
+     17.32
+    ],
+    [
+     20.26
+    ],
+    [
+     21.52
+    ],
+    [
+     23.5
+    ],
+    [
+     24.86
+    ],
+    [
+     32.22
+    ]
+   ],
+   "e": [
+    [
+     17.32,
+     20.26
+    ],
+    [
+     21.52
+    ],
+    [
+     23.31
+    ],
+    [
+     24.86
+    ],
+    [
+     32.22
+    ],
+    [
+     36.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +107,65 @@
     "en": "Taipei Zoo's Happy Chicken Village",
     "zh": "台北動物園打造快樂雞莊",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     45.58
+    ],
+    [
+     57.96
+    ],
+    [
+     64.64
+    ],
+    [
+     72.1
+    ],
+    [
+     77.9
+    ],
+    [
+     82.24
+    ],
+    [
+     92.1
+    ],
+    [
+     95.98
+    ],
+    [
+     106.0
+    ]
+   ],
+   "e": [
+    [
+     56.97
+    ],
+    [
+     64.07
+    ],
+    [
+     71.91
+    ],
+    [
+     77.79
+    ],
+    [
+     82.24
+    ],
+    [
+     92.1
+    ],
+    [
+     95.81
+    ],
+    [
+     102.59
+    ],
+    [
+     118.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +179,29 @@
      "We hope that more people will learn from the zoo and take care of their chickens the same way."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     128.16
+    ],
+    [
+     135.6
+    ],
+    [
+     144.04
+    ]
+   ],
+   "e": [
+    [
+     134.61
+    ],
+    [
+     144.04
+    ],
+    [
+     149.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -95,7 +217,23 @@
     "en": "Spanish Church Emerges from Drought",
     "zh": "水庫水位降低 西班牙教堂現身",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     163.76
+    ],
+    [
+     173.62
+    ]
+   ],
+   "e": [
+    [
+     173.62
+    ],
+    [
+     183.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -109,7 +247,29 @@
      "The ancient church was flooded in the 1960s when a dam was built nearby to supply water."
     ]
    ],
-   "zh": "1960年代這座老教堂附近蓋了一座水壩，水位升高淹沒了教堂。"
+   "zh": "1960年代這座老教堂附近蓋了一座水壩，水位升高淹沒了教堂。",
+   "t": [
+    [
+     183.48
+    ],
+    [
+     192.58
+    ],
+    [
+     201.24
+    ]
+   ],
+   "e": [
+    [
+     191.19
+    ],
+    [
+     200.45
+    ],
+    [
+     207.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -126,7 +286,35 @@
      "Fishermen and wildlife workers are having to remove fish from the lake to save them and keep the reservoir clean because there is not enough water."
     ]
    ],
-   "zh": "漁民和動物保育人員必須從湖中捕捉魚類以拯救它們，並且保持水庫清潔，因為水量不足。"
+   "zh": "漁民和動物保育人員必須從湖中捕捉魚類以拯救它們，並且保持水庫清潔，因為水量不足。",
+   "t": [
+    [
+     207.52
+    ],
+    [
+     219.14
+    ],
+    [
+     230.76
+    ],
+    [
+     240.72
+    ]
+   ],
+   "e": [
+    [
+     219.14
+    ],
+    [
+     230.76
+    ],
+    [
+     240.69
+    ],
+    [
+     249.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -134,7 +322,17 @@
      "The dry weather in Spain is also increasing the risk of wildfires (也增加了野火的風險), so officials in Catalonia are asking people to cut down (減少) on their water use."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     258.2
+    ]
+   ],
+   "e": [
+    [
+     273.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -177,7 +375,77 @@
     "en": "Dinosaur with World's Longest Neck",
     "zh": "世界上脖子最長的恐龍",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     282.74
+    ],
+    [
+     286.7
+    ],
+    [
+     294.5
+    ],
+    [
+     300.02
+    ],
+    [
+     307.26
+    ],
+    [
+     314.96
+    ],
+    [
+     325.28
+    ],
+    [
+     328.62
+    ],
+    [
+     337.5
+    ],
+    [
+     349.74
+    ],
+    [
+     354.1
+    ]
+   ],
+   "e": [
+    [
+     286.23
+    ],
+    [
+     291.63
+    ],
+    [
+     298.91
+    ],
+    [
+     307.13
+    ],
+    [
+     313.03
+    ],
+    [
+     323.53
+    ],
+    [
+     328.37
+    ],
+    [
+     337.5
+    ],
+    [
+     349.45
+    ],
+    [
+     354.1
+    ],
+    [
+     361.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -185,7 +453,17 @@
      "The new findings (新發現) about Mamenchisaurus sinocanadorum show how much scientists can discover about dinosaurs from incomplete fossils (不完整的化石)."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     361.44
+    ]
+   ],
+   "e": [
+    [
+     378.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -206,7 +484,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     384.76
+    ],
+    [
+     387.06
+    ],
+    [
+     393.64
+    ],
+    [
+     397.62
+    ]
+   ],
+   "e": [
+    [
+     387.06
+    ],
+    [
+     393.64
+    ],
+    [
+     397.55
+    ],
+    [
+     401.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -220,7 +526,29 @@
      "Lots of people are visiting the Sau Reservoir to see the church."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     402.64
+    ],
+    [
+     409.78
+    ],
+    [
+     416.1
+    ]
+   ],
+   "e": [
+    [
+     409.75
+    ],
+    [
+     415.89
+    ],
+    [
+     420.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -237,7 +565,35 @@
      "The new findings show how much scientists can discover about dinosaur evolution from incomplete fossils."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     420.02
+    ],
+    [
+     420.86
+    ],
+    [
+     426.98
+    ],
+    [
+     432.06
+    ]
+   ],
+   "e": [
+    [
+     420.86
+    ],
+    [
+     425.73
+    ],
+    [
+     432.06
+    ],
+    [
+     438.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -245,7 +601,17 @@
      "And that's all for today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     439.06
+    ]
+   ],
+   "e": [
+    [
+     439.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -268,7 +634,39 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     439.06
+    ],
+    [
+     439.06,
+     439.06,
+     439.06
+    ],
+    [
+     439.06
+    ],
+    [
+     439.06
+    ]
+   ],
+   "e": [
+    [
+     439.56
+    ],
+    [
+     439.56,
+     439.56,
+     439.56
+    ],
+    [
+     439.56
+    ],
+    [
+     443.06
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -280,5 +678,6 @@
  "zhSum": "台北動物園打造快樂雞莊／水庫水位降低 西班牙教堂現身／世界上脖子最長的恐龍",
  "k": 3,
  "show": "nb",
- "rssTitle": "Chicken Village, Surprise Church, Long Dinosaur"
+ "rssTitle": "Chicken Village, Surprise Church, Long Dinosaur",
+ "aligned": 0.824
 }

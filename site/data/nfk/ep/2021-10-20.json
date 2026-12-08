@@ -14,7 +14,19 @@
      "Wutai is a small village in the mountains of"
     ]
    ],
-   "zh": "Pingtung County. 霧台是屏東山區的小村落。"
+   "zh": "Pingtung County. 霧台是屏東山區的小村落。",
+   "t": [
+    [
+     8.0,
+     15.99
+    ]
+   ],
+   "e": [
+    [
+     15.99,
+     26.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +40,29 @@
      "In the spring, the tree's cherry flowers were so pretty, people from many places would come to see the tree's"
     ]
    ],
-   "zh": "flowers. 櫻花盛開時，人們會從四面八方來這裡欣賞。"
+   "zh": "flowers. 櫻花盛開時，人們會從四面八方來這裡欣賞。",
+   "t": [
+    [
+     31.21,
+     37.17
+    ],
+    [
+     40.99,
+     45.39,
+     54.69
+    ]
+   ],
+   "e": [
+    [
+     36.96,
+     40.74
+    ],
+    [
+     45.0,
+     54.4,
+     64.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,23 @@
      "Then more people will visit!\""
     ]
    ],
-   "zh": "霧台居民得到靈感，開始種更多櫻花樹來吸引遊客。"
+   "zh": "霧台居民得到靈感，開始種更多櫻花樹來吸引遊客。",
+   "t": [
+    [
+     71.33,
+     75.41,
+     76.37,
+     80.75
+    ]
+   ],
+   "e": [
+    [
+     75.02,
+     76.04,
+     80.14,
+     82.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +99,21 @@
      "The people in Wutai can make money from the visitors and that helps them."
     ]
    ],
-   "zh": "遊客帶動經濟，改善霧台人的生活。"
+   "zh": "遊客帶動經濟，改善霧台人的生活。",
+   "t": [
+    [
+     88.71,
+     90.35,
+     102.57
+    ]
+   ],
+   "e": [
+    [
+     90.06,
+     101.8,
+     107.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +126,27 @@
      "Xie Xie ni!\""
     ]
    ],
-   "zh": "大家想紀念這棵最老的櫻花樹。"
+   "zh": "大家想紀念這棵最老的櫻花樹。",
+   "t": [
+    [
+     112.19,
+     118.59,
+     124.97,
+     128.75,
+     131.83,
+     135.81
+    ]
+   ],
+   "e": [
+    [
+     118.12,
+     124.54,
+     128.38,
+     131.1,
+     133.08,
+     139.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +155,19 @@
      "Now I want to go to Wutai next spring and see the cherry flowers, too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     139.79,
+     142.27
+    ]
+   ],
+   "e": [
+    [
+     141.9,
+     147.6
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +189,8 @@
       "en": "Nice, I like spring!",
       "zh": "真好，我喜歡春天！"
      }
-    ]
+    ],
+    "t": 157.03
    },
    {
     "word": "Special",
@@ -111,7 +208,8 @@
       "en": "at school.",
       "zh": "我們要開始新學期。"
      }
-    ]
+    ],
+    "t": 173.23
    },
    {
     "word": "Sad",
@@ -129,7 +227,8 @@
       "en": "There's no ice cream in the refrigerator!",
       "zh": "冰箱裡沒有冰淇淋了！"
      }
-    ]
+    ],
+    "t": 191.11
    },
    {
     "word": "Pretty",
@@ -163,7 +262,8 @@
       "en": "pretty",
       "zh": "美麗的"
      }
-    ]
+    ],
+    "t": 206.59
    }
   ]
  },
@@ -171,18 +271,22 @@
   {
    "q": "Where is the cherry tree in this story? A: In Yangminshan, Taipei B: In Wutai, Pingtung County C: In Chiayi City",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 235.43
   },
   {
    "q": "Why is the cherry tree special? A: The tree helped the people think of a good idea B: The tree can talk and sing C: The tree doesn't have any flowers",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 250.6
   },
   {
    "q": "Why do people visit Wutai in the springtime? A: To see the cherry trees and flowers B: Because Wutai has yummy chou dou fu C: To see the monkeys and elephants there",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 268.45
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.904
 }

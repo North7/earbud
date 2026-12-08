@@ -16,7 +16,23 @@
      "It's true!"
     ]
    ],
-   "zh": "你有看過藍色的牛嗎？"
+   "zh": "你有看過藍色的牛嗎？",
+   "t": [
+    [
+     19.78,
+     24.74,
+     27.28,
+     35.7
+    ]
+   ],
+   "e": [
+    [
+     23.51,
+     27.28,
+     34.51,
+     36.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "Some of them are light blue and some are dark blue."
     ]
    ],
-   "zh": "歐洲有一個國家叫拉脫維亞，那裡就有藍色的牛，而且有深有淺。"
+   "zh": "歐洲有一個國家叫拉脫維亞，那裡就有藍色的牛，而且有深有淺。",
+   "t": [
+    [
+     39.66,
+     44.0,
+     50.32
+    ]
+   ],
+   "e": [
+    [
+     43.39,
+     49.77,
+     55.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "When the blue cows are babies, they have curly fur on their bodies... and the fur is blue, too!"
     ]
    ],
-   "zh": "牠們剛出生的時候，身上有一層捲毛，也是藍色的。"
+   "zh": "牠們剛出生的時候，身上有一層捲毛，也是藍色的。",
+   "t": [
+    [
+     65.1
+    ]
+   ],
+   "e": [
+    [
+     73.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +86,25 @@
      "The cows in that part of the world are just… blue."
     ]
    ],
-   "zh": "這種牛怎麼會是藍色的呢？沒人知道為什麼。"
+   "zh": "這種牛怎麼會是藍色的呢？沒人知道為什麼。",
+   "t": [
+    [
+     80.2,
+     83.28,
+     89.08,
+     90.16,
+     91.92
+    ]
+   ],
+   "e": [
+    [
+     83.01,
+     88.71,
+     89.97,
+     91.39,
+     95.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "Some people in Latvia say the blue cow is their country's special animal… just like the special Taiwan Black Bear we have here."
     ]
    ],
-   "zh": "二十年前藍色的牛很少見，現在拉脫維亞有很多，當地人說那是他們國家的特色，就像台灣黑熊一樣。"
+   "zh": "二十年前藍色的牛很少見，現在拉脫維亞有很多，當地人說那是他們國家的特色，就像台灣黑熊一樣。",
+   "t": [
+    [
+     101.54,
+     105.98,
+     110.18
+    ]
+   ],
+   "e": [
+    [
+     105.75,
+     110.18,
+     121.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +142,29 @@
      "I'm bluuuue!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     135.56,
+     138.36
+    ],
+    [
+     148.42,
+     156.71,
+     160.85
+    ]
+   ],
+   "e": [
+    [
+     138.36,
+     147.75
+    ],
+    [
+     151.43,
+     160.85,
+     165.0
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +186,8 @@
       "en": "It's a small country.",
       "zh": "它是個小國。"
      }
-    ]
+    ],
+    "t": 165.0
    },
    {
     "word": "Country",
@@ -110,7 +205,8 @@
       "en": "But it only has 2 million people.",
       "zh": "但是它只有兩百萬人。"
      }
-    ]
+    ],
+    "t": 179.1
    },
    {
     "word": "Cow",
@@ -124,7 +220,8 @@
       "en": "It's a nice place for cows.",
       "zh": "它是個養牛的好地方。"
      }
-    ]
+    ],
+    "t": 194.48
    },
    {
     "word": "Special",
@@ -162,7 +259,8 @@
       "en": "special",
       "zh": "特別的"
      }
-    ]
+    ],
+    "t": 203.52
    }
   ]
  },
@@ -170,18 +268,22 @@
   {
    "q": "Where can you find blue cows? A: Los Angeles B: Latvia C: Greenland",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 243.96
   },
   {
    "q": "Why are the cows blue? A: Who knows? Nature does interesting things B: People painted them C: They are sad",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 256.31
   },
   {
    "q": "What's one special animal we have in Taiwan? A: The Taiwan hippo B: The Taiwanese elephant C: The Taiwan Black Bear",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 269.77
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.947
 }

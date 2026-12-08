@@ -14,7 +14,19 @@
      "Of course, it's lunchtime!"
     ]
    ],
-   "zh": "你知道學生早上到學校之後，都在想甚麼呢？當然是午餐要吃甚麼呢！"
+   "zh": "你知道學生早上到學校之後，都在想甚麼呢？當然是午餐要吃甚麼呢！",
+   "t": [
+    [
+     19.16,
+     26.16
+    ]
+   ],
+   "e": [
+    [
+     26.01,
+     28.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "Maybe your family makes it, or maybe the school's cook."
     ]
    ],
-   "zh": "肚子餓的學生每天都得吃飯，可是是誰做他們的午餐？"
+   "zh": "肚子餓的學生每天都得吃飯，可是是誰做他們的午餐？",
+   "t": [
+    [
+     36.4,
+     40.94,
+     42.7
+    ]
+   ],
+   "e": [
+    [
+     40.81,
+     42.37,
+     46.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "In some elementary schools, children only eat fast food, like hamburgers and french fries."
     ]
    ],
-   "zh": "有一些學校的學生只吃速食，比如不健康的漢堡跟薯條。"
+   "zh": "有一些學校的學生只吃速食，比如不健康的漢堡跟薯條。",
+   "t": [
+    [
+     53.74
+    ]
+   ],
+   "e": [
+    [
+     58.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +81,27 @@
      "They are helped by a new program called \"Chefs in Schools\"."
     ]
    ],
-   "zh": "在其他的學校，有一個新社團幫學生自己做午餐，吃得健康。"
+   "zh": "在其他的學校，有一個新社團幫學生自己做午餐，吃得健康。",
+   "t": [
+    [
+     58.62,
+     63.5
+    ],
+    [
+     72.9,
+     79.24
+    ]
+   ],
+   "e": [
+    [
+     63.5,
+     66.25
+    ],
+    [
+     78.77,
+     84.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,19 @@
      "The students take care of their garden every day."
     ]
    ],
-   "zh": "這個社團就是幫這些學生們自己種菜，每天照顧菜園。"
+   "zh": "這個社團就是幫這些學生們自己種菜，每天照顧菜園。",
+   "t": [
+    [
+     88.64,
+     100.24
+    ]
+   ],
+   "e": [
+    [
+     95.67,
+     105.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +135,27 @@
      "It makes the students happy and strong."
     ]
    ],
-   "zh": "學生們把蔬菜煮成可口的飯菜。他們還種麥子，用它來做自己的麵包。"
+   "zh": "學生們把蔬菜煮成可口的飯菜。他們還種麥子，用它來做自己的麵包。",
+   "t": [
+    [
+     105.92
+    ],
+    [
+     113.32,
+     117.16,
+     121.36
+    ]
+   ],
+   "e": [
+    [
+     113.32
+    ],
+    [
+     116.79,
+     120.95,
+     124.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +163,17 @@
      "What they don't use, they give to others in the neighborhood."
     ]
    ],
-   "zh": "學生也會把蔬菜給附近的鄰居。"
+   "zh": "學生也會把蔬菜給附近的鄰居。",
+   "t": [
+    [
+     128.74
+    ]
+   ],
+   "e": [
+    [
+     136.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "When those children grow up, they will know how to feed themselves, their families, and their friends."
     ]
    ],
-   "zh": "孩子們長大以後，就知道如何養活自己、家人，還有朋友！"
+   "zh": "孩子們長大以後，就知道如何養活自己、家人，還有朋友！",
+   "t": [
+    [
+     141.02
+    ]
+   ],
+   "e": [
+    [
+     149.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +199,17 @@
      "If children learn to make healthy food, they will also learn to help themselves and others."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     156.2
+    ]
+   ],
+   "e": [
+    [
+     163.17
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -113,7 +231,8 @@
       "en": "Tomato and green pepper.",
       "zh": "番茄和青椒。"
      }
-    ]
+    ],
+    "t": 173.06
    },
    {
     "word": "take care of",
@@ -127,7 +246,8 @@
       "en": "Of course, they just need sunlight and water.",
       "zh": "當然，它們只需要陽光和水。"
      }
-    ]
+    ],
+    "t": 184.52
    },
    {
     "word": "hungry",
@@ -149,7 +269,8 @@
       "en": "No! Let's have something healthy.",
       "zh": "不行，我們要吃得健康。"
      }
-    ]
+    ],
+    "t": 200.04
    },
    {
     "word": "meal",
@@ -183,7 +304,8 @@
       "en": "meal",
       "zh": "餐食"
      }
-    ]
+    ],
+    "t": 217.42
    }
   ]
  },
@@ -191,18 +313,22 @@
   {
    "q": "What is \"fast food\"? A: Hamburgers and french fries B: Bread and water C: Fruits and vegetables",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 244.3
   },
   {
    "q": "How does the \"Chefs in Schools\" program help students? A: It helps them make fast food B: It helps them grow vegetables C: It helps them get books",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.68
   },
   {
    "q": "What do students do with the vegetables? A: Sell them for money B: Feed them to animals C: Feed themselves and their community",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 273.72
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.938
 }

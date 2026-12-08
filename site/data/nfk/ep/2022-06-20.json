@@ -18,7 +18,27 @@
      "But do you know about energy from algae?"
     ]
    ],
-   "zh": "你有聽說過藻類也可以發電嗎？"
+   "zh": "你有聽說過藻類也可以發電嗎？",
+   "t": [
+    [
+     19.75,
+     21.51
+    ],
+    [
+     25.79,
+     31.75
+    ]
+   ],
+   "e": [
+    [
+     21.32,
+     25.79
+    ],
+    [
+     31.48,
+     35.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +47,19 @@
      "You can find them in all kinds of water, like lakes and the ocean."
     ]
    ],
-   "zh": "你常常可以在湖面上或是海面上看到綠色的藻類。"
+   "zh": "你常常可以在湖面上或是海面上看到綠色的藻類。",
+   "t": [
+    [
+     39.57,
+     44.81
+    ]
+   ],
+   "e": [
+    [
+     44.44,
+     49.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "But, algae can also be used to make clean energy."
     ]
    ],
-   "zh": "藻類黏糊糊的，在裡面游泳很噁心。不過它們可以提供乾淨的能源！"
+   "zh": "藻類黏糊糊的，在裡面游泳很噁心。不過它們可以提供乾淨的能源！",
+   "t": [
+    [
+     56.83,
+     63.63
+    ]
+   ],
+   "e": [
+    [
+     63.56,
+     68.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "All plants use photosynthesis."
     ]
    ],
-   "zh": "藻類是植物，會行光合作用。"
+   "zh": "藻類是植物，會行光合作用。",
+   "t": [
+    [
+     77.59,
+     79.77
+    ]
+   ],
+   "e": [
+    [
+     79.48,
+     82.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +112,23 @@
      "It's like a battery that keeps making power!"
     ]
    ],
-   "zh": "植物經由光合作用產生能量，幫助生長。現在人們可以用這種能量來發電！"
+   "zh": "植物經由光合作用產生能量，幫助生長。現在人們可以用這種能量來發電！",
+   "t": [
+    [
+     87.27,
+     92.61,
+     98.27,
+     99.33
+    ]
+   ],
+   "e": [
+    [
+     92.3,
+     97.06,
+     99.22,
+     103.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "And it's still making enough energy to power a small computer!"
     ]
    ],
-   "zh": "科學家用藻類發電已經一年多了，電力足夠供應一台小電腦。"
+   "zh": "科學家用藻類發電已經一年多了，電力足夠供應一台小電腦。",
+   "t": [
+    [
+     106.75,
+     117.23
+    ]
+   ],
+   "e": [
+    [
+     117.23,
+     123.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "Well, algae doesn't cost anything, you can get it almost everywhere!"
     ]
    ],
-   "zh": "而且藻類到處都有！"
+   "zh": "而且藻類到處都有！",
+   "t": [
+    [
+     128.95,
+     132.39,
+     133.85
+    ]
+   ],
+   "e": [
+    [
+     132.22,
+     133.12,
+     138.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +183,21 @@
      "It can help make the world a cleaner place!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     141.39,
+     144.93,
+     148.23
+    ]
+   ],
+   "e": [
+    [
+     144.78,
+     148.1,
+     151.64
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +219,8 @@
       "en": "Let me get you some chocolate ice cream.",
       "zh": "我去給你弄點巧克力冰淇淋。"
      }
-    ]
+    ],
+    "t": 159.31
    },
    {
     "word": "use",
@@ -125,7 +238,8 @@
       "en": "",
       "zh": "為什麼不？它是我們現在能用的最佳能源。"
      }
-    ]
+    ],
+    "t": 175.71
    },
    {
     "word": "cost",
@@ -139,7 +253,8 @@
       "en": "No, it only costs 200 NT.",
       "zh": "對，只花了兩百塊。"
      }
-    ]
+    ],
+    "t": 193.35
    },
    {
     "word": "battery",
@@ -177,7 +292,8 @@
       "en": "battery",
       "zh": "電池"
      }
-    ]
+    ],
+    "t": 202.13
    }
   ]
  },
@@ -185,18 +301,22 @@
   {
    "q": "Where can you find algae? A: Only in lakes B: Only in oceans C: In all kinds of water",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 236.2
   },
   {
    "q": "What did scientists use algae to do? A: Build a small computer B: Give power to a small computer C: Clean the ocean",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.13
   },
   {
    "q": "Why is energy from algae like energy from the wind and sun? A: They are all clean energy B: They are all easy to use C: They all use photosynthesis",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 263.29
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.963
 }

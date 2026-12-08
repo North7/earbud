@@ -15,7 +15,21 @@
      "It does cool things!"
     ]
    ],
-   "zh": "你知道台灣有太空總署 TASA 嗎? 他們會做些很酷的事情。"
+   "zh": "你知道台灣有太空總署 TASA 嗎? 他們會做些很酷的事情。",
+   "t": [
+    [
+     19.48,
+     23.0,
+     24.78
+    ]
+   ],
+   "e": [
+    [
+     22.85,
+     24.78,
+     26.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "They get information or help with communication."
     ]
    ],
-   "zh": "TASA 發射了兩枚人造衛星到太空，它們環繞地球，收集各項資料或是協助通訊。"
+   "zh": "TASA 發射了兩枚人造衛星到太空，它們環繞地球，收集各項資料或是協助通訊。",
+   "t": [
+    [
+     28.96,
+     38.34,
+     41.24
+    ]
+   ],
+   "e": [
+    [
+     37.77,
+     40.97,
+     45.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "They're thirty centimeters long, ten centimeters tall, and ten centimeters wide!"
     ]
    ],
-   "zh": "這些人造衛星非常小，只有 30 公分長、10 公分高，10 公分寬!"
+   "zh": "這些人造衛星非常小，只有 30 公分長、10 公分高，10 公分寬!",
+   "t": [
+    [
+     53.9,
+     58.94
+    ]
+   ],
+   "e": [
+    [
+     58.59,
+     64.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,21 @@
      "Two and a half hours later, the satellites were going around and around the Earth!"
     ]
    ],
-   "zh": "TASA 請了一個公司用火箭發射衛星，火箭起飛後短短的 2個半小時，衛星就開始繞著地球轉!"
+   "zh": "TASA 請了一個公司用火箭發射衛星，火箭起飛後短短的 2個半小時，衛星就開始繞著地球轉!",
+   "t": [
+    [
+     72.72,
+     79.34,
+     82.8
+    ]
+   ],
+   "e": [
+    [
+     79.11,
+     82.75,
+     89.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "If their satellites work well, maybe they can!"
     ]
    ],
-   "zh": "這些衛星是台灣公司製造，他們想進入太空產業。如果衛星運作良好，他們就有機會！"
+   "zh": "這些衛星是台灣公司製造，他們想進入太空產業。如果衛星運作良好，他們就有機會！",
+   "t": [
+    [
+     100.78,
+     104.44,
+     107.48
+    ]
+   ],
+   "e": [
+    [
+     104.09,
+     107.11,
+     111.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +134,25 @@
      "Finding where fish eat helps Taiwan's fishermen."
     ]
    ],
-   "zh": "其中一個衛星觀察海洋的顏色，找出魚群都在哪裡覓食。這個資訊對台灣漁民很重要。"
+   "zh": "其中一個衛星觀察海洋的顏色，找出魚群都在哪裡覓食。這個資訊對台灣漁民很重要。",
+   "t": [
+    [
+     121.8,
+     125.5
+    ],
+    [
+     129.26
+    ]
+   ],
+   "e": [
+    [
+     125.27,
+     128.61
+    ],
+    [
+     133.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,17 @@
      "The other satellite sees if satellites in space are communicating with machines on Earth."
     ]
    ],
-   "zh": "另一個衛星確保太空的衛星與地球通訊良好。"
+   "zh": "另一個衛星確保太空的衛星與地球通訊良好。",
+   "t": [
+    [
+     134.02
+    ]
+   ],
+   "e": [
+    [
+     153.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +182,25 @@
      "Taiwan!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     159.52,
+     164.04
+    ],
+    [
+     165.06
+    ]
+   ],
+   "e": [
+    [
+     163.83,
+     165.06
+    ],
+    [
+     166.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +222,8 @@
       "en": "It's a satellite.",
       "zh": "是一顆人造衛星。"
      }
-    ]
+    ],
+    "t": 168.44
    },
    {
     "word": "go around",
@@ -130,7 +245,8 @@
       "en": "It goes around the Earth.",
       "zh": "它環繞地球運行。"
      }
-    ]
+    ],
+    "t": 187.04
    },
    {
     "word": "make",
@@ -156,7 +272,8 @@
       "en": "I think so too.",
       "zh": "我也覺得。"
      }
-    ]
+    ],
+    "t": 205.02
    },
    {
     "word": "do",
@@ -182,7 +299,8 @@
       "en": "satellite",
       "zh": "衛星 go around環繞 make製造 do做"
      }
-    ]
+    ],
+    "t": 225.82
    }
   ]
  },
@@ -194,7 +312,8 @@
     "TAISA",
     "TASA"
    ],
-   "a": 2
+   "a": 2,
+   "t": 247.19
   },
   {
    "q": "What sent the Taiwanese satellites into space?",
@@ -203,7 +322,8 @@
     "A Taiwan space agency rocket",
     "A plane"
    ],
-   "a": 0
+   "a": 0,
+   "t": 268.56
   },
   {
    "q": "What does one of the satellites do?",
@@ -212,8 +332,10 @@
     "Look at the ocean's color",
     "Send rockets into space"
    ],
-   "a": 1
+   "a": 1,
+   "t": 283.13
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

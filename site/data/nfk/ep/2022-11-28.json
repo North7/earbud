@@ -13,7 +13,17 @@
      "Everyone always talks about how bad plastic garbage is for the environment, but did you know glass is bad for the environment too?"
     ]
    ],
-   "zh": "你知道，除了塑膠之外，玻璃也對環境不好嗎？"
+   "zh": "你知道，除了塑膠之外，玻璃也對環境不好嗎？",
+   "t": [
+    [
+     20.32
+    ]
+   ],
+   "e": [
+    [
+     32.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +35,25 @@
      "glass is made out of sand!"
     ]
    ],
-   "zh": "為什麼玻璃可以變成沙子？因為玻璃就是用沙子做的！"
+   "zh": "為什麼玻璃可以變成沙子？因為玻璃就是用沙子做的！",
+   "t": [
+    [
+     38.88,
+     43.58
+    ],
+    [
+     44.72
+    ]
+   ],
+   "e": [
+    [
+     43.21,
+     44.72
+    ],
+    [
+     47.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "They take old, used glass bottles and they grind them up into sand!"
     ]
    ],
-   "zh": "美國的路易斯安那州，有一間叫做 \"Glass Half Full\"的公司，會把玻璃瓶磨碎變成沙子！"
+   "zh": "美國的路易斯安那州，有一間叫做 \"Glass Half Full\"的公司，會把玻璃瓶磨碎變成沙子！",
+   "t": [
+    [
+     53.8,
+     61.0
+    ]
+   ],
+   "e": [
+    [
+     60.63,
+     67.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,21 @@
      "This means the sand by the ocean is slowly being washed away over a long, long time."
     ]
    ],
-   "zh": "在路易斯安那州，因為海邊的沙子一直被沖走，海岸線正在退後。"
+   "zh": "在路易斯安那州，因為海邊的沙子一直被沖走，海岸線正在退後。",
+   "t": [
+    [
+     78.84,
+     83.48,
+     89.32
+    ]
+   ],
+   "e": [
+    [
+     83.03,
+     88.83,
+     96.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +109,23 @@
      "So the animals and people who were there before won't have any place to live."
     ]
    ],
-   "zh": "太多土地被沖走，動物跟人就沒有地方可以住了！"
+   "zh": "太多土地被沖走，動物跟人就沒有地方可以住了！",
+   "t": [
+    [
+     105.38
+    ],
+    [
+     112.64
+    ]
+   ],
+   "e": [
+    [
+     112.15
+    ],
+    [
+     118.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +134,19 @@
      "Then, they can use this sand to fix Louisiana's eroding coastlines."
     ]
    ],
-   "zh": "這間公司打算用這些玻璃磨成的沙子，減緩海岸線退後的速度。"
+   "zh": "這間公司打算用這些玻璃磨成的沙子，減緩海岸線退後的速度。",
+   "t": [
+    [
+     124.64,
+     130.8
+    ]
+   ],
+   "e": [
+    [
+     130.51,
+     137.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,19 @@
      "And remember to recycle!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.28,
+     155.3
+    ]
+   ],
+   "e": [
+    [
+     154.83,
+     157.61
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +189,8 @@
       "en": "I'll send them to a special factory.",
       "zh": "我會把它送到一家特殊的工廠。"
      }
-    ]
+    ],
+    "t": 165.0
    },
    {
     "word": "glass",
@@ -109,7 +204,8 @@
       "en": "You'll use the sand in your yard?",
       "zh": "你會把這些沙子用在院子裡嗎？"
      }
-    ]
+    ],
+    "t": 180.78
    },
    {
     "word": "sand",
@@ -123,7 +219,8 @@
       "en": "Glass sand doesn't get washed away by the rain.",
       "zh": "玻璃砂不會被雨水沖走。"
      }
-    ]
+    ],
+    "t": 195.66
    },
    {
     "word": "recycle",
@@ -161,7 +258,8 @@
       "en": "recycle",
       "zh": "回收"
      }
-    ]
+    ],
+    "t": 208.58
    }
   ]
  },
@@ -169,18 +267,22 @@
   {
    "q": "What problem is Louisiana facing? A: Eroding coastlines B: Disappearing trees C: Disappearing oceans",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 241.2
   },
   {
    "q": "What does the company Glass Half Full do? A: Recycle glass bottles B: Recycle plastic bottles C: Recycle sand",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.48
   },
   {
    "q": "How does the company recycle? A: By grinding glass bottles into sand B: By turning sand into plastic C: By turning sand into glass",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.6
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.943
 }

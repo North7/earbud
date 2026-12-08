@@ -17,7 +17,23 @@
      "But today, in Laguna San Ignacio in Mexico, these whales are not just safe, they're super friendly!"
     ]
    ],
-   "zh": "灰鯨以前差一點絕種，但是現在在墨西哥聖伊格納西奧潟湖，牠們不僅很安全，還可以跟人近距離接觸!"
+   "zh": "灰鯨以前差一點絕種，但是現在在墨西哥聖伊格納西奧潟湖，牠們不僅很安全，還可以跟人近距離接觸!",
+   "t": [
+    [
+     20.02
+    ],
+    [
+     26.96
+    ]
+   ],
+   "e": [
+    [
+     26.96
+    ],
+    [
+     37.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +46,27 @@
      "A local guide says the whales are curious about us."
     ]
    ],
-   "zh": "想像一下坐在小船裡，灰鯨游向你，而且可以看到牠們像棒球一樣大的眼睛，墨西哥當地導遊說，鯨魚對人類很好奇，常常游近小船旁，說哈囉!"
+   "zh": "想像一下坐在小船裡，灰鯨游向你，而且可以看到牠們像棒球一樣大的眼睛，墨西哥當地導遊說，鯨魚對人類很好奇，常常游近小船旁，說哈囉!",
+   "t": [
+    [
+     47.16
+    ],
+    [
+     57.26,
+     62.31,
+     67.36
+    ]
+   ],
+   "e": [
+    [
+     57.26
+    ],
+    [
+     62.31,
+     67.36,
+     71.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +75,19 @@
      "They go there to have their babies because it's a safe place for them."
     ]
    ],
-   "zh": "每一年，這些灰鯨都會從寒冷的北極海，來到溫暖的墨西哥生小寶寶，那裏對牠們來說很安全。"
+   "zh": "每一年，這些灰鯨都會從寒冷的北極海，來到溫暖的墨西哥生小寶寶，那裏對牠們來說很安全。",
+   "t": [
+    [
+     89.64,
+     97.26
+    ]
+   ],
+   "e": [
+    [
+     97.26,
+     103.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +97,21 @@
      "But don't worry … the whales are never bothered."
     ]
    ],
-   "zh": "Laguna，潟湖，就是海邊被沙堤圍住的水域，通常跟大海連在一起。很多人會到墨西哥的San Ignacio 潟湖近距離看鯨魚，不過別擔心，牠們不會被打擾。"
+   "zh": "Laguna，潟湖，就是海邊被沙堤圍住的水域，通常跟大海連在一起。很多人會到墨西哥的San Ignacio 潟湖近距離看鯨魚，不過別擔心，牠們不會被打擾。",
+   "t": [
+    [
+     114.56,
+     118.76,
+     122.04
+    ]
+   ],
+   "e": [
+    [
+     118.51,
+     121.83,
+     125.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +122,23 @@
      "They let the whales decide if they want to come closer."
     ]
    ],
-   "zh": "當灰鯨接近時，人們會關掉船的引擎並安靜地等候，然後讓鯨魚自己決定要不要靠近。"
+   "zh": "當灰鯨接近時，人們會關掉船的引擎並安靜地等候，然後讓鯨魚自己決定要不要靠近。",
+   "t": [
+    [
+     143.28
+    ],
+    [
+     150.56
+    ]
+   ],
+   "e": [
+    [
+     150.11
+    ],
+    [
+     154.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,17 @@
      "It's an amazing way for both people and whales to learn from each other!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     166.1
+    ]
+   ],
+   "e": [
+    [
+     174.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +178,8 @@
       "en": "You don't like swimming in the sea?",
       "zh": "你不喜歡在海裡游泳?"
      }
-    ]
+    ],
+    "t": 180.94
    },
    {
     "word": "warm",
@@ -112,7 +201,8 @@
       "en": "No, not in winter time.",
       "zh": "冬天時可不暖。"
      }
-    ]
+    ],
+    "t": 199.2
    },
    {
     "word": "close",
@@ -126,7 +216,8 @@
       "en": "It's pretty.",
       "zh": "風景美啊。"
      }
-    ]
+    ],
+    "t": 217.68
    },
    {
     "word": "friendly",
@@ -152,7 +243,8 @@
       "en": "safe",
       "zh": "安全的 warm溫暖的 close靠近的 friendly友善的"
      }
-    ]
+    ],
+    "t": 229.26
    }
   ]
  },
@@ -164,7 +256,8 @@
     "They got lost",
     "They couldn't find food"
    ],
-   "a": 0
+   "a": 0,
+   "t": 262.34
   },
   {
    "q": "Why do gray whales go to Mexico?",
@@ -173,7 +266,8 @@
     "To see people",
     "To have babies"
    ],
-   "a": 2
+   "a": 2,
+   "t": 277.47
   },
   {
    "q": "What do people do when the whales come near their boats?",
@@ -182,8 +276,10 @@
     "Turn off the motors",
     "Hunt whales"
    ],
-   "a": 1
+   "a": 1,
+   "t": 292.43
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.841
 }

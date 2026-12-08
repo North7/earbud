@@ -17,7 +17,25 @@
      "That's bad!"
     ]
    ],
-   "zh": "環境污染到處都是，空氣、土地、河流都會被污染，很糟糕！"
+   "zh": "環境污染到處都是，空氣、土地、河流都會被污染，很糟糕！",
+   "t": [
+    [
+     19.12,
+     20.66,
+     26.08,
+     27.34,
+     30.0
+    ]
+   ],
+   "e": [
+    [
+     20.37,
+     25.79,
+     27.13,
+     29.83,
+     31.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +45,21 @@
      "In England, scientists are helping to make a river called the River Mersey much cleaner."
     ]
    ],
-   "zh": "但也有人努力清理環境。英國的科學家想讓一條叫做梅西河的河流變乾淨。"
+   "zh": "但也有人努力清理環境。英國的科學家想讓一條叫做梅西河的河流變乾淨。",
+   "t": [
+    [
+     39.36,
+     42.64,
+     47.14
+    ]
+   ],
+   "e": [
+    [
+     42.25,
+     46.67,
+     54.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "Scientists even said the river was \"dead\", because it had so much pollution."
     ]
    ],
-   "zh": "梅西河是全歐洲最骯髒的河流之一，科學家甚至說這條河流已經死了。"
+   "zh": "梅西河是全歐洲最骯髒的河流之一，科學家甚至說這條河流已經死了。",
+   "t": [
+    [
+     63.46,
+     71.14
+    ]
+   ],
+   "e": [
+    [
+     69.93,
+     76.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "For a long time, factories put dangerous chemicals into the River Mersey."
     ]
    ],
-   "zh": "為什麼它污染這麼嚴重呢？因為工廠一直把廢棄化學物排進河裡。"
+   "zh": "為什麼它污染這麼嚴重呢？因為工廠一直把廢棄化學物排進河裡。",
+   "t": [
+    [
+     87.08,
+     90.42
+    ]
+   ],
+   "e": [
+    [
+     90.11,
+     96.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +111,21 @@
      "Yuck!"
     ]
    ],
-   "zh": "很多下水道也把汙水排進去，所以很臭，很噁心！"
+   "zh": "很多下水道也把汙水排進去，所以很臭，很噁心！",
+   "t": [
+    [
+     102.98,
+     106.68,
+     110.26
+    ]
+   ],
+   "e": [
+    [
+     106.35,
+     110.01,
+     111.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +134,19 @@
      "And it is working!"
     ]
    ],
-   "zh": "英國政府從 1985 年以來，花了大錢清理梅西河，結果奏效了！"
+   "zh": "英國政府從 1985 年以來，花了大錢清理梅西河，結果奏效了！",
+   "t": [
+    [
+     118.46,
+     125.16
+    ]
+   ],
+   "e": [
+    [
+     125.16,
+     127.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +156,21 @@
      "That's a lot more fish!"
     ]
    ],
-   "zh": "20 年前河裡只有 15 種魚，去年已經有 37 種了！"
+   "zh": "20 年前河裡只有 15 種魚，去年已經有 37 種了！",
+   "t": [
+    [
+     136.5,
+     144.08,
+     147.26
+    ]
+   ],
+   "e": [
+    [
+     143.85,
+     146.65,
+     149.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +182,25 @@
      "Let's all wish those scientists good luck, it sounds like they are doing a great job!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     156.5,
+     161.18
+    ],
+    [
+     166.04
+    ]
+   ],
+   "e": [
+    [
+     160.85,
+     165.45
+    ],
+    [
+     171.81
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +222,8 @@
       "en": "Because it's dangerous?",
       "zh": "因為它很危險嗎？"
      }
-    ]
+    ],
+    "t": 181.48
    },
    {
     "word": "polluted",
@@ -126,7 +241,8 @@
       "en": "It is.",
       "zh": "是很糟。"
      }
-    ]
+    ],
+    "t": 197.0
    },
    {
     "word": "clean up",
@@ -144,7 +260,8 @@
       "en": "I don't even want to clean my room!",
       "zh": "我甚至不想清我的房間！"
      }
-    ]
+    ],
+    "t": 208.06
    },
    {
     "word": "year",
@@ -182,7 +299,8 @@
       "en": "year",
       "zh": "年"
      }
-    ]
+    ],
+    "t": 226.86
    }
   ]
  },
@@ -190,18 +308,22 @@
   {
    "q": "Where is the River Mersey? A: America B: England C: Germany",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 258.48
   },
   {
    "q": "Why did scientists call the River Mersey \"dead\"? A: It had too much pollution B: It was too dry C: It had no fish",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.67
   },
   {
    "q": "How many kinds of fish were in the River Mersey last year? A: 15 B: 37 C: 55",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 283.13
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.937
 }

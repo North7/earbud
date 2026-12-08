@@ -15,7 +15,21 @@
      "When the music is as good as this I just have to get up and dance, I can't stop myself!"
     ]
    ],
-   "zh": "我好愛這首歌，它讓我忍不住跳起舞來！"
+   "zh": "我好愛這首歌，它讓我忍不住跳起舞來！",
+   "t": [
+    [
+     22.95,
+     23.79,
+     25.87
+    ]
+   ],
+   "e": [
+    [
+     23.7,
+     25.48,
+     31.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +40,23 @@
      "Tremors happen when the ground shakes, like an earthquake!"
     ]
    ],
-   "zh": "不過，如果太多人同時跳起來，會造成小地震。"
+   "zh": "不過，如果太多人同時跳起來，會造成小地震。",
+   "t": [
+    [
+     33.23,
+     42.45,
+     48.71,
+     51.17
+    ]
+   ],
+   "e": [
+    [
+     42.0,
+     48.26,
+     50.8,
+     55.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +66,21 @@
      "So the Taipei Arena was full of people."
     ]
    ],
-   "zh": "上個月，流行天后阿妹的小巨蛋演唱會門票全部賣完。"
+   "zh": "上個月，流行天后阿妹的小巨蛋演唱會門票全部賣完。",
+   "t": [
+    [
+     62.57,
+     66.55,
+     73.87
+    ]
+   ],
+   "e": [
+    [
+     66.22,
+     73.38,
+     77.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,21 @@
      "At the end of her show they all started jumping up and down!"
     ]
    ],
-   "zh": "演唱會快結束的時候，大家隨著阿妹的歌開始站起來跳。"
+   "zh": "演唱會快結束的時候，大家隨著阿妹的歌開始站起來跳。",
+   "t": [
+    [
+     85.49,
+     88.27,
+     89.87
+    ]
+   ],
+   "e": [
+    [
+     88.16,
+     89.78,
+     95.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +112,17 @@
      "But everyone jumping at the same time made the ground shake, and all the people living nearby could feel the tremors in their homes!"
     ]
    ],
-   "zh": "大家一起同時跳躍會讓地面震動，附近的居民在家都可以感覺到。"
+   "zh": "大家一起同時跳躍會讓地面震動，附近的居民在家都可以感覺到。",
+   "t": [
+    [
+     102.49
+    ]
+   ],
+   "e": [
+    [
+     115.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "Maybe they didn't like their houses shaking around, or maybe they just didn't like A-mei's songs!"
     ]
    ],
-   "zh": "有一些人對這樣的情形很不開心。"
+   "zh": "有一些人對這樣的情形很不開心。",
+   "t": [
+    [
+     115.77,
+     126.01
+    ]
+   ],
+   "e": [
+    [
+     126.01,
+     134.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "Now there are signs up in the Taipei Arena asking people not to jump up and down anymore… hopefully that will stop the tremors."
     ]
    ],
-   "zh": "現在小巨蛋已經公告，希望大家不要蹦蹦跳。"
+   "zh": "現在小巨蛋已經公告，希望大家不要蹦蹦跳。",
+   "t": [
+    [
+     138.95
+    ]
+   ],
+   "e": [
+    [
+     150.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +169,17 @@
      "Do you think the signs would stop you from jumping up and down at a concert?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.99
+    ]
+   ],
+   "e": [
+    [
+     162.28
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -101,7 +201,8 @@
       "en": "No, I can't dance now. I'm too full.",
       "zh": "我現在不能跳舞。我吃太飽了。"
      }
-    ]
+    ],
+    "t": 171.13
    },
    {
     "word": "jump",
@@ -115,7 +216,8 @@
       "en": "They can jump all they want, but not me.",
       "zh": "他們怎麼蹦跳都可以，但是我不跳。"
      }
-    ]
+    ],
+    "t": 186.29
    },
    {
     "word": "up and down",
@@ -129,7 +231,8 @@
       "en": "And the floor is shaking too.",
       "zh": "而且地板也在震動。"
      }
-    ]
+    ],
+    "t": 200.81
    },
    {
     "word": "earthquake",
@@ -163,7 +266,8 @@
       "en": "earthquake",
       "zh": "地震"
      }
-    ]
+    ],
+    "t": 214.11
    }
   ]
  },
@@ -171,18 +275,22 @@
   {
    "q": "Where was A-mei performing her concert? A: In her kitchen B: In a 7-11 C: At The Taipei Arena",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 245.01
   },
   {
    "q": "What happens when there are 'tremors'? A: The air gets really hot B: The ground shakes C: The clouds go red",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.05
   },
   {
    "q": "How many tickets did A-mei sell for her show? A: None of the tickets B: All of the tickets C: 2 of the tickets",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.77
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.902
 }

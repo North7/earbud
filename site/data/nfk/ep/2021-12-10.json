@@ -16,7 +16,23 @@
      "You know that movie, right?"
     ]
    ],
-   "zh": "大家知道阿湯哥吧? 他是電影[不可能任務]的男主角。"
+   "zh": "大家知道阿湯哥吧? 他是電影[不可能任務]的男主角。",
+   "t": [
+    [
+     20.36,
+     21.98,
+     25.18,
+     28.42
+    ]
+   ],
+   "e": [
+    [
+     21.63,
+     24.93,
+     28.19,
+     32.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +43,23 @@
      "Tom Cruise wants to be the first person to make a movie in space."
     ]
    ],
-   "zh": "他想要成為第一個在太空拍電影的人。"
+   "zh": "他想要成為第一個在太空拍電影的人。",
+   "t": [
+    [
+     37.72,
+     41.76,
+     42.92,
+     51.7
+    ]
+   ],
+   "e": [
+    [
+     41.25,
+     42.73,
+     47.33,
+     56.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "The Russians are going to do it first."
     ]
    ],
-   "zh": "但是俄羅斯人搶先了一步。"
+   "zh": "但是俄羅斯人搶先了一步。",
+   "t": [
+    [
+     61.54,
+     63.48
+    ]
+   ],
+   "e": [
+    [
+     63.25,
+     66.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +93,27 @@
      "They blasted off in October."
     ]
    ],
-   "zh": "十月份有俄羅斯的演員跟導演已經飛到太空拍電影。"
+   "zh": "十月份有俄羅斯的演員跟導演已經飛到太空拍電影。",
+   "t": [
+    [
+     69.76,
+     73.9
+    ],
+    [
+     79.1,
+     83.78
+    ]
+   ],
+   "e": [
+    [
+     73.41,
+     78.65
+    ],
+    [
+     83.78,
+     86.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,21 @@
      "Then they came back to Earth."
     ]
    ],
-   "zh": "他們在國際太空站待了十二天才回到地球。"
+   "zh": "他們在國際太空站待了十二天才回到地球。",
+   "t": [
+    [
+     97.68,
+     103.24,
+     107.38
+    ]
+   ],
+   "e": [
+    [
+     102.75,
+     106.99,
+     109.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,17 @@
      "The movie is about a doctor who saves an astronaut in space."
     ]
    ],
-   "zh": "電影是有關一個醫生在外太空救了一個太空人。"
+   "zh": "電影是有關一個醫生在外太空救了一個太空人。",
+   "t": [
+    [
+     114.24
+    ]
+   ],
+   "e": [
+    [
+     120.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +164,19 @@
      "But this movie really was!"
     ]
    ],
-   "zh": "太空電影通常在地球拍，但這部電影真的是上太空了！"
+   "zh": "太空電影通常在地球拍，但這部電影真的是上太空了！",
+   "t": [
+    [
+     126.22,
+     131.4
+    ]
+   ],
+   "e": [
+    [
+     131.11,
+     133.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +186,21 @@
      "But I hope Tom Cruise makes a movie in space, too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     139.84,
+     141.0,
+     144.3
+    ]
+   ],
+   "e": [
+    [
+     141.0,
+     144.13,
+     148.15
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +222,8 @@
       "en": "But I love space movies.",
       "zh": "不過我很愛看太空電影。"
      }
-    ]
+    ],
+    "t": 154.78
    },
    {
     "word": "Rocket",
@@ -122,7 +237,8 @@
       "en": "Rockets can be used as weapons too.",
       "zh": "火箭也可以用來當武器。"
      }
-    ]
+    ],
+    "t": 170.64
    },
    {
     "word": "Shoot a movie",
@@ -136,7 +252,8 @@
       "en": "He has shot many movies in strange places.",
       "zh": "他在很多奇怪地方都拍過電影。"
      }
-    ]
+    ],
+    "t": 184.32
    },
    {
     "word": "Russia",
@@ -174,7 +291,8 @@
       "en": "Russian",
       "zh": "俄國人"
      }
-    ]
+    ],
+    "t": 203.58
    }
   ]
  },
@@ -182,18 +300,22 @@
   {
    "q": "What is this story mostly about? A: Mission Impossible B: A station in space C: A movie shot in space",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 239.32
   },
   {
    "q": "When did the actor and director go into space? A: In September B: In October C: In November",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 256.07
   },
   {
    "q": "How long did they spend in space? A: One week B: 12 days C: 20 days",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.92
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.966
 }

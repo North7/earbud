@@ -13,7 +13,17 @@
      "What is the most interesting piece of art you have ever seen?"
     ]
    ],
-   "zh": "你看過最有趣的藝術品是甚麼呢？"
+   "zh": "你看過最有趣的藝術品是甚麼呢？",
+   "t": [
+    [
+     20.74
+    ]
+   ],
+   "e": [
+    [
+     25.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +38,31 @@
      "A museum in Denmark is not happy with an artist named Jenns Haaning because of what he did."
     ]
    ],
-   "zh": "丹麥有一個博物館對藝術家Haaning很不高興。"
+   "zh": "丹麥有一個博物館對藝術家Haaning很不高興。",
+   "t": [
+    [
+     29.8,
+     32.04
+    ],
+    [
+     34.48
+    ],
+    [
+     36.94
+    ]
+   ],
+   "e": [
+    [
+     31.91,
+     34.19
+    ],
+    [
+     36.77
+    ],
+    [
+     45.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "Actually, they're unhappy with him because of what he didn't do."
     ]
    ],
-   "zh": "對他不開心不是因為他做了什麼，而是因為他甚麼都沒做。"
+   "zh": "對他不開心不是因為他做了什麼，而是因為他甚麼都沒做。",
+   "t": [
+    [
+     51.8
+    ]
+   ],
+   "e": [
+    [
+     57.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,21 @@
      "That is over two million NT dollars!"
     ]
    ],
-   "zh": "博物館付給他超過兩百萬台幣！"
+   "zh": "博物館付給他超過兩百萬台幣！",
+   "t": [
+    [
+     63.92,
+     72.0,
+     74.78
+    ]
+   ],
+   "e": [
+    [
+     71.79,
+     74.51,
+     78.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +113,19 @@
      "Then they wanted to show this art at their gallery."
     ]
    ],
-   "zh": "他們希望他用這筆錢創作藝術品，然後放在他們的博物館展示。"
+   "zh": "他們希望他用這筆錢創作藝術品，然後放在他們的博物館展示。",
+   "t": [
+    [
+     82.92,
+     89.16
+    ]
+   ],
+   "e": [
+    [
+     89.16,
+     95.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +133,17 @@
      "But when the museum looked at the canvases he sent back… they were blank!"
     ]
    ],
-   "zh": "但是這個藝術家交回去的兩張畫布，都是空白的！"
+   "zh": "但是這個藝術家交回去的兩張畫布，都是空白的！",
+   "t": [
+    [
+     103.34
+    ]
+   ],
+   "e": [
+    [
+     110.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "The artist didn't draw, or paint, or create anything!"
     ]
    ],
-   "zh": "他什麼都沒有做！"
+   "zh": "他什麼都沒有做！",
+   "t": [
+    [
+     116.26
+    ]
+   ],
+   "e": [
+    [
+     122.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +172,23 @@
      "Now the museum wants their money back, of course."
     ]
    ],
-   "zh": "博物館當然希望把錢拿回來。"
+   "zh": "博物館當然希望把錢拿回來。",
+   "t": [
+    [
+     125.46
+    ],
+    [
+     130.82
+    ]
+   ],
+   "e": [
+    [
+     130.15
+    ],
+    [
+     135.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +196,17 @@
      "But… it doesn't look like Jenns Haaning is going to give it back!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     139.58
+    ]
+   ],
+   "e": [
+    [
+     145.27
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -116,7 +232,8 @@
       "en": "",
       "zh": "人體彩繪是很有趣的藝術形式。"
      }
-    ]
+    ],
+    "t": 154.44
    },
    {
     "word": "Artist",
@@ -134,7 +251,8 @@
       "en": "I hope I can be one in the future.",
       "zh": "我希望將來是。"
      }
-    ]
+    ],
+    "t": 176.0
    },
    {
     "word": "Draw",
@@ -152,7 +270,8 @@
       "en": "Try flowers or trees next time.",
       "zh": "你下次試試看畫花草樹木。"
      }
-    ]
+    ],
+    "t": 192.4
    },
    {
     "word": "Museum",
@@ -186,7 +305,8 @@
       "en": "museum",
       "zh": "博物館"
      }
-    ]
+    ],
+    "t": 209.3
    }
   ]
  },
@@ -198,7 +318,8 @@
     "Denmark",
     "The U.S."
    ],
-   "a": 1
+   "a": 1,
+   "t": 238.8
   },
   {
    "q": "How much money did the museum give the artist?",
@@ -207,7 +328,8 @@
     "83,000 NT",
     "83,000 kroner"
    ],
-   "a": 0
+   "a": 0,
+   "t": 251.28
   },
   {
    "q": "What did the artist do?",
@@ -216,8 +338,10 @@
     "He painted two big pictures",
     "He bought art"
    ],
-   "a": 0
+   "a": 0,
+   "t": 268.71
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.869
 }

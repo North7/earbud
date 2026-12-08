@@ -16,7 +16,23 @@
      "The Tamsui Fisherman's Wharf Station in northern Taiwan, is decorated like"
     ]
    ],
-   "zh": "it's still summer! 雖然現在是秋天，淡水漁人碼頭車站仍然被裝飾得像夏天。"
+   "zh": "it's still summer! 雖然現在是秋天，淡水漁人碼頭車站仍然被裝飾得像夏天。",
+   "t": [
+    [
+     20.72
+    ],
+    [
+     28.42
+    ]
+   ],
+   "e": [
+    [
+     28.42
+    ],
+    [
+     35.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +43,23 @@
      "All of these things are fake, of course."
     ]
    ],
-   "zh": "整個車站都讓人覺得像在海邊，有冰淇淋店，泳衣店跟淋浴間。當然,這些東西都是假的。"
+   "zh": "整個車站都讓人覺得像在海邊，有冰淇淋店，泳衣店跟淋浴間。當然,這些東西都是假的。",
+   "t": [
+    [
+     45.5,
+     51.56,
+     55.22,
+     63.02
+    ]
+   ],
+   "e": [
+    [
+     51.33,
+     55.22,
+     62.35,
+     65.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +76,35 @@
      "So if you live in New Taipei or Taipei City, you can easily ride that line all the way to the station to see all these fun things."
     ]
    ],
-   "zh": "這個車站就在淡海輕軌旁，要是你住在大台北地區，可以很容易地來這裡玩。"
+   "zh": "這個車站就在淡海輕軌旁，要是你住在大台北地區，可以很容易地來這裡玩。",
+   "t": [
+    [
+     76.9,
+     81.72
+    ],
+    [
+     84.58,
+     87.8
+    ],
+    [
+     99.78,
+     104.22
+    ]
+   ],
+   "e": [
+    [
+     81.49,
+     82.67
+    ],
+    [
+     87.35,
+     94.63
+    ],
+    [
+     104.22,
+     118.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +113,19 @@
      "These decorations will be there all through December. 這些裝飾會維持到年底。So you can pretend that it is still summer for the rest of this year!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     128.22,
+     131.8
+    ]
+   ],
+   "e": [
+    [
+     131.8,
+     146.09
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -71,7 +143,8 @@
       "en": "Not really. Summer in Taipei is too hot.",
       "zh": "不會，台北的夏天太熱了。"
      }
-    ]
+    ],
+    "t": 155.38
    },
    {
     "word": "Fake",
@@ -93,7 +166,8 @@
       "en": "Well, it's fake so I'm going to eat it.",
       "zh": "它是假的，所以我要吃了。"
      }
-    ]
+    ],
+    "t": 166.74
    },
    {
     "word": "Run out",
@@ -107,7 +181,8 @@
       "en": "Don't look at me. I don't have enough for two.",
       "zh": "別看我。我的錢也不夠兩個人。"
      }
-    ]
+    ],
+    "t": 190.9
    },
    {
     "word": "Station",
@@ -145,7 +220,8 @@
       "en": "station",
       "zh": "車站"
      }
-    ]
+    ],
+    "t": 202.24
    }
   ]
  },
@@ -157,7 +233,8 @@
     "Tamsui Fisherman's Wharf Station",
     "Zhongxiao-Fuxing Station"
    ],
-   "a": 1
+   "a": 1,
+   "t": 235.46
   },
   {
    "q": "What does the station look like right now?",
@@ -166,7 +243,8 @@
     "Like you're in the mountains",
     "It looks the same as always"
    ],
-   "a": 0
+   "a": 0,
+   "t": 250.47
   },
   {
    "q": "How many popsicle flavors are there?",
@@ -175,8 +253,10 @@
     "One",
     "Ten"
    ],
-   "a": 0
+   "a": 0,
+   "t": 267.99
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

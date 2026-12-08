@@ -14,7 +14,19 @@
      "It's fun to see him run around with other dogs and enjoy the space outdoors."
     ]
    ],
-   "zh": "看著我的狗狗在室外跑來跑去，真好玩！"
+   "zh": "看著我的狗狗在室外跑來跑去，真好玩！",
+   "t": [
+    [
+     20.79,
+     24.69
+    ]
+   ],
+   "e": [
+    [
+     24.28,
+     30.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "Such as restaurants, museums … and school!"
     ]
    ],
-   "zh": "我也想帶狗狗到一些室內的地方，例如餐廳、博物館，還有學校。"
+   "zh": "我也想帶狗狗到一些室內的地方，例如餐廳、博物館，還有學校。",
+   "t": [
+    [
+     36.39,
+     39.73,
+     45.91
+    ]
+   ],
+   "e": [
+    [
+     39.24,
+     45.5,
+     49.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "But I guess most indoor places won't let dogs in."
     ]
    ],
-   "zh": "但很多地方不准狗進去。"
+   "zh": "但很多地方不准狗進去。",
+   "t": [
+    [
+     57.73
+    ]
+   ],
+   "e": [
+    [
+     62.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +78,21 @@
      "And if a place is designed to be better for people, it is probably not that comfortable for dogs."
     ]
    ],
-   "zh": "很多設計給人使用的空間不太適合狗。"
+   "zh": "很多設計給人使用的空間不太適合狗。",
+   "t": [
+    [
+     66.63,
+     70.31,
+     72.37
+    ]
+   ],
+   "e": [
+    [
+     69.9,
+     72.26,
+     79.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +102,21 @@
      "This place is actually a school for dogs."
     ]
    ],
-   "zh": "不過在西班牙，有一所給狗狗上的學校。"
+   "zh": "不過在西班牙，有一所給狗狗上的學校。",
+   "t": [
+    [
+     84.93,
+     87.21,
+     93.01
+    ]
+   ],
+   "e": [
+    [
+     87.2,
+     92.42,
+     96.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +125,19 @@
      "For example, the floors are made of a material that is comfortable for a dog's feet."
     ]
    ],
-   "zh": "學校裡面地板的材質，不會讓狗的腳不舒服。"
+   "zh": "學校裡面地板的材質，不會讓狗的腳不舒服。",
+   "t": [
+    [
+     101.85,
+     105.83
+    ]
+   ],
+   "e": [
+    [
+     105.3,
+     112.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,17 @@
      "Everything is lowered too so dogs can see better when they're walking around."
     ]
    ],
-   "zh": "所有設備的高度都比較矮，讓狗看得更清楚。"
+   "zh": "所有設備的高度都比較矮，讓狗看得更清楚。",
+   "t": [
+    [
+     118.15
+    ]
+   ],
+   "e": [
+    [
+     124.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +164,19 @@
      "So the building is also made of material to help make sure noise levels aren't too high."
     ]
    ],
-   "zh": "狗狗很愛叫，聽覺也很敏感，所以他們使用可以減少噪音的材質。"
+   "zh": "狗狗很愛叫，聽覺也很敏感，所以他們使用可以減少噪音的材質。",
+   "t": [
+    [
+     130.19,
+     134.77
+    ]
+   ],
+   "e": [
+    [
+     134.77,
+     143.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +184,17 @@
      "There should be a comfortable school for dogs in Taiwan, I would take my dog there!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.49
+    ]
+   ],
+   "e": [
+    [
+     157.62
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +216,8 @@
       "en": "Yeah, I designed it myself.",
       "zh": "對，我自己設計的。"
      }
-    ]
+    ],
+    "t": 166.21
    },
    {
     "word": "Comfortable",
@@ -122,7 +231,8 @@
       "en": "I find it comfortable!",
       "zh": "我都覺得它很舒服了。"
      }
-    ]
+    ],
+    "t": 181.97
    },
    {
     "word": "Lower",
@@ -140,7 +250,8 @@
       "en": "Sorry. I'll turn it off.",
       "zh": "真抱歉，我來把它關掉。"
      }
-    ]
+    ],
+    "t": 196.47
    },
    {
     "word": "Material",
@@ -182,7 +293,8 @@
       "en": "material",
       "zh": "材質"
      }
-    ]
+    ],
+    "t": 206.83
    }
   ]
  },
@@ -194,7 +306,8 @@
     "Spain",
     "The U.S."
    ],
-   "a": 1
+   "a": 1,
+   "t": 240.87
   },
   {
    "q": "What is special about this school?",
@@ -203,7 +316,8 @@
     "It's designed for people",
     "It's designed for insects"
    ],
-   "a": 0
+   "a": 0,
+   "t": 253.35
   },
   {
    "q": "The building is made of a special material to reduce…",
@@ -212,8 +326,10 @@
     "The number of cats",
     "The amount of barking"
    ],
-   "a": 0
+   "a": 0,
+   "t": 268.18
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.919
 }

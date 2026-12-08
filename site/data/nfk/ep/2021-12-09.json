@@ -14,7 +14,19 @@
      "I finally finished my drawing."
     ]
    ],
-   "zh": "終於畫完了。"
+   "zh": "終於畫完了。",
+   "t": [
+    [
+     15.72,
+     22.44
+    ]
+   ],
+   "e": [
+    [
+     16.22,
+     23.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "I drew a picture of a dog because I like dogs."
     ]
    ],
-   "zh": "我畫了一隻狗。"
+   "zh": "我畫了一隻狗。",
+   "t": [
+    [
+     23.58
+    ],
+    [
+     24.72
+    ]
+   ],
+   "e": [
+    [
+     24.72
+    ],
+    [
+     32.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +69,33 @@
      "And humans from a very long time ago would often draw their pictures on cave walls."
     ]
    ],
-   "zh": "人類很久以前，就開始在山洞裏面的牆壁畫畫。"
+   "zh": "人類很久以前，就開始在山洞裏面的牆壁畫畫。",
+   "t": [
+    [
+     34.48
+    ],
+    [
+     51.1,
+     57.76
+    ],
+    [
+     63.3,
+     69.04
+    ]
+   ],
+   "e": [
+    [
+     50.35
+    ],
+    [
+     57.76,
+     62.83
+    ],
+    [
+     68.41,
+     76.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "Whenever experts find art on cave walls made by people, we call them \"cave paintings\"."
     ]
    ],
-   "zh": "這叫作石洞壁畫。"
+   "zh": "這叫作石洞壁畫。",
+   "t": [
+    [
+     83.72
+    ]
+   ],
+   "e": [
+    [
+     90.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,21 @@
      "They found them in Indonesia."
     ]
    ],
-   "zh": "專家在印尼找到最古老的壁畫。"
+   "zh": "專家在印尼找到最古老的壁畫。",
+   "t": [
+    [
+     93.68,
+     96.26,
+     103.6
+    ]
+   ],
+   "e": [
+    [
+     96.01,
+     103.6,
+     106.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,17 @@
      "And the picture they found is a picture of a wild pig."
     ]
    ],
-   "zh": "畫的是一頭野豬。"
+   "zh": "畫的是一頭野豬。",
+   "t": [
+    [
+     111.02
+    ]
+   ],
+   "e": [
+    [
+     116.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +163,17 @@
      "These experts think this picture of a wild pig was drawn 45,500 years ago."
     ]
    ],
-   "zh": "這可能是四萬五千五百年前畫的壁畫。"
+   "zh": "這可能是四萬五千五百年前畫的壁畫。",
+   "t": [
+    [
+     118.66
+    ]
+   ],
+   "e": [
+    [
+     128.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +186,27 @@
      "That would be pretty cool!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     132.92,
+     135.06
+    ],
+    [
+     138.68,
+     146.72
+    ]
+   ],
+   "e": [
+    [
+     134.01,
+     138.11
+    ],
+    [
+     146.45,
+     148.85
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +232,8 @@
       "en": "",
       "zh": "是的，我把所有的畫都放在地下室。"
      }
-    ]
+    ],
+    "t": 156.59
    },
    {
     "word": "Draw",
@@ -132,7 +251,8 @@
       "en": "A friend of mine drew it for my birthday.",
       "zh": "是我一個朋友為了我的生日畫的。"
      }
-    ]
+    ],
+    "t": 171.85
    },
    {
     "word": "Wild",
@@ -146,7 +266,8 @@
       "en": "I guess wild animals were the easiest to draw.",
       "zh": "我猜野生動物是最容易畫的。"
      }
-    ]
+    ],
+    "t": 191.73
    },
    {
     "word": "Indonesia",
@@ -180,7 +301,8 @@
       "en": "Indonesia",
       "zh": "印尼"
      }
-    ]
+    ],
+    "t": 207.47
    }
   ]
  },
@@ -192,7 +314,8 @@
     "Caveman language",
     "Cave doodles"
    ],
-   "a": 0
+   "a": 0,
+   "t": 239.05
   },
   {
    "q": "In what country did experts find a very old cave painting?",
@@ -201,7 +324,8 @@
     "The U.S.",
     "Indonesia"
    ],
-   "a": 2
+   "a": 2,
+   "t": 254.67
   },
   {
    "q": "What was the cave painting a picture of?",
@@ -210,8 +334,10 @@
     "An elephant",
     "A wild pig"
    ],
-   "a": 2
+   "a": 2,
+   "t": 269.3
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.949
 }

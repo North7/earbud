@@ -24,7 +24,39 @@
      "No matter what you add, it's all delicious!"
     ]
    ],
-   "zh": "我超喜歡吃熱狗！不管你加什麼配料，都非常美味！"
+   "zh": "我超喜歡吃熱狗！不管你加什麼配料，都非常美味！",
+   "t": [
+    [
+     21.27
+    ],
+    [
+     26.3,
+     29.3
+    ],
+    [
+     34.52,
+     39.1
+    ],
+    [
+     43.72
+    ]
+   ],
+   "e": [
+    [
+     26.3
+    ],
+    [
+     29.13,
+     34.19
+    ],
+    [
+     38.71,
+     43.45
+    ],
+    [
+     47.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +70,29 @@
      "Hotdogs are bad for you?"
     ]
    ],
-   "zh": "Who told you that? 什麼？吃熱狗會傷害身體？誰說的？"
+   "zh": "Who told you that? 什麼？吃熱狗會傷害身體？誰說的？",
+   "t": [
+    [
+     53.8
+    ],
+    [
+     56.2
+    ],
+    [
+     57.78
+    ]
+   ],
+   "e": [
+    [
+     55.07
+    ],
+    [
+     57.31
+    ],
+    [
+     59.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +110,37 @@
      "It doesn't mean you'll die faster if you eat hotdogs, but you'll have less healthy time."
     ]
    ],
-   "zh": "某一所大學的研究顯示，如果你吃一個熱狗，你的健康壽命會縮短36分鐘！"
+   "zh": "某一所大學的研究顯示，如果你吃一個熱狗，你的健康壽命會縮短36分鐘！",
+   "t": [
+    [
+     67.82
+    ],
+    [
+     70.4
+    ],
+    [
+     74.02,
+     81.1
+    ],
+    [
+     91.08
+    ]
+   ],
+   "e": [
+    [
+     69.91
+    ],
+    [
+     71.61
+    ],
+    [
+     81.1,
+     90.41
+    ],
+    [
+     97.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +165,51 @@
      "It says here that a peanut butter and jelly sandwich adds 33 minutes of healthy life!"
     ]
    ],
-   "zh": "等等！這個研究也說，一個花生醬加果醬的三明治， 可以增加33分鐘的健康壽命!"
+   "zh": "等等！這個研究也說，一個花生醬加果醬的三明治， 可以增加33分鐘的健康壽命!",
+   "t": [
+    [
+     108.38,
+     109.58
+    ],
+    [
+     118.7
+    ],
+    [
+     119.9
+    ],
+    [
+     123.84
+    ],
+    [
+     127.1,
+     128.42
+    ],
+    [
+     132.85
+    ]
+   ],
+   "e": [
+    [
+     109.21,
+     113.87
+    ],
+    [
+     119.65
+    ],
+    [
+     122.81
+    ],
+    [
+     127.09
+    ],
+    [
+     128.07,
+     130.67
+    ],
+    [
+     139.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +217,17 @@
      "I'll eat those more often!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.89
+    ]
+   ],
+   "e": [
+    [
+     164.93
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +241,8 @@
       "en": "try the sushi.",
       "zh": "你應該嚐一嚐壽司。 It's even more delicious! 它更好吃。"
      }
-    ]
+    ],
+    "t": 164.93
    },
    {
     "word": "Taste",
@@ -117,7 +256,8 @@
       "en": "",
       "zh": "等一下你嚐嚐我做的三明治。"
      }
-    ]
+    ],
+    "t": 178.93
    },
    {
     "word": "Better",
@@ -131,7 +271,8 @@
       "en": "",
       "zh": "很多種點心都比熱狗好。"
      }
-    ]
+    ],
+    "t": 192.93
    },
    {
     "word": "Healthy",
@@ -153,7 +294,8 @@
       "en": "healthy",
       "zh": "健康的"
      }
-    ]
+    ],
+    "t": 217.89
    }
   ]
  },
@@ -161,18 +303,22 @@
   {
    "q": "What food item is this story talking about? A: Hotdogs B: Hamburgers C: Ice cream",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 240.59
   },
   {
    "q": "How are hotdogs bad for you? A: They shorten your healthy lifespan B: They cost too much C: They are food for real dogs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.12
   },
   {
    "q": "What is a healthier alternative to hot dogs? A: Pizza B: Peanut butter and jelly sandwiches C: Beef noodle soup",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.82
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

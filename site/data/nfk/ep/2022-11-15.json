@@ -20,7 +20,31 @@
      "They use their noses to smell things that people shouldn't be carrying onto airplanes, which helps to keep everyone safe."
     ]
    ],
-   "zh": "機場就會有狗狗去聞聞看，有沒有人帶違法的東西上飛機。"
+   "zh": "機場就會有狗狗去聞聞看，有沒有人帶違法的東西上飛機。",
+   "t": [
+    [
+     15.69,
+     24.49,
+     27.37
+    ],
+    [
+     37.39,
+     41.13,
+     43.53
+    ]
+   ],
+   "e": [
+    [
+     23.08,
+     27.37,
+     32.74
+    ],
+    [
+     41.04,
+     42.94,
+     53.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "It says dogs can also smell when people feel stress."
     ]
    ],
-   "zh": "現在一個英國的大學說，狗狗可以聞到人類的壓力！"
+   "zh": "現在一個英國的大學說，狗狗可以聞到人類的壓力！",
+   "t": [
+    [
+     60.29,
+     64.47
+    ]
+   ],
+   "e": [
+    [
+     63.94,
+     69.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,25 @@
      "Wow, that's hard!"
     ]
    ],
-   "zh": "有36個人跟4隻狗參加這個研究。這些人要做一件壓力很大的事情，他們要從九千倒數回去。"
+   "zh": "有36個人跟4隻狗參加這個研究。這些人要做一件壓力很大的事情，他們要從九千倒數回去。",
+   "t": [
+    [
+     76.49,
+     81.03,
+     85.01,
+     88.61,
+     92.09
+    ]
+   ],
+   "e": [
+    [
+     81.03,
+     84.42,
+     87.78,
+     92.04,
+     93.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "Then they also smelled the people's breath after they had counted, so the scientists could test the dog's noses."
     ]
    ],
-   "zh": "狗狗在人們數數的前後都去聞他們的呼吸跟汗味。然後科學家會去檢查狗狗的鼻子。"
+   "zh": "狗狗在人們數數的前後都去聞他們的呼吸跟汗味。然後科學家會去檢查狗狗的鼻子。",
+   "t": [
+    [
+     105.07,
+     113.53
+    ]
+   ],
+   "e": [
+    [
+     112.44,
+     122.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +126,21 @@
      "They knew from their breath and sweat who was stressed and who was not!"
     ]
    ],
-   "zh": "結果他們發現，狗狗可以透過聞呼吸跟汗味，知道誰有壓力誰沒有！"
+   "zh": "結果他們發現，狗狗可以透過聞呼吸跟汗味，知道誰有壓力誰沒有！",
+   "t": [
+    [
+     133.71,
+     136.29,
+     139.51
+    ]
+   ],
+   "e": [
+    [
+     135.8,
+     139.04,
+     145.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +149,19 @@
      "Dogs are really great!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.47,
+     155.59
+    ]
+   ],
+   "e": [
+    [
+     155.52,
+     157.24
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +187,8 @@
       "en": "He can smell everything in your bag.",
       "zh": "他可以聞到你袋子裡所有東西。"
      }
-    ]
+    ],
+    "t": 160.75
    },
    {
     "word": "nose",
@@ -109,7 +202,8 @@
       "en": "I think my nose is good enough.",
       "zh": "我覺得我的鼻子夠好了。"
      }
-    ]
+    ],
+    "t": 182.97
    },
    {
     "word": "stress",
@@ -127,7 +221,8 @@
       "en": "That really sounds stressful.",
       "zh": "聽起來真的很有壓力。"
      }
-    ]
+    ],
+    "t": 195.31
    },
    {
     "word": "at least",
@@ -169,7 +264,8 @@
       "en": "at least",
       "zh": "至少"
      }
-    ]
+    ],
+    "t": 210.47
    }
   ]
  },
@@ -177,18 +273,22 @@
   {
    "q": "What did the dogs smell in the test? A: People's blood B: People's sweat C: People's feet",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 242.23
   },
   {
    "q": "How did the people become stressed? A: They counted backwards B: They ran very fast C: They got bitten by a dog",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.96
   },
   {
    "q": "What did the experiment show? A: Dogs feel stress like people do B: Dogs like people who don't feel stress C: Dogs can smell stress",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 269.32
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.91
 }

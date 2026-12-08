@@ -13,7 +13,19 @@
      "The food they eat changes the color of their feathers to pink."
     ]
    ],
-   "zh": "紅鶴剛出生的時候其實是灰色的，牠們吃的食物讓牠們有粉紅色的羽毛。"
+   "zh": "紅鶴剛出生的時候其實是灰色的，牠們吃的食物讓牠們有粉紅色的羽毛。",
+   "t": [
+    [
+     24.5,
+     42.53
+    ]
+   ],
+   "e": [
+    [
+     29.75,
+     51.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,19 @@
      "It eats red berries and so its feathers also turn red."
     ]
    ],
-   "zh": "交嘴雀吃的紅莓也會讓牠們的羽毛變紅。"
+   "zh": "交嘴雀吃的紅莓也會讓牠們的羽毛變紅。",
+   "t": [
+    [
+     51.54,
+     56.05
+    ]
+   ],
+   "e": [
+    [
+     56.05,
+     60.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +54,17 @@
      "But scientists in Spain looked at some crossbills and said, \"Hey, why is that bird more red than that other Crossbill bird?\""
     ]
    ],
-   "zh": "但是，西班牙的科學家發現，有一些交嘴雀比其他同伴更紅。"
+   "zh": "但是，西班牙的科學家發現，有一些交嘴雀比其他同伴更紅。",
+   "t": [
+    [
+     60.56
+    ]
+   ],
+   "e": [
+    [
+     72.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +72,17 @@
      "So, they studied the birds and found out that only the male Crossbills got redder."
     ]
    ],
-   "zh": "只有公的交嘴雀會變比較紅。"
+   "zh": "只有公的交嘴雀會變比較紅。",
+   "t": [
+    [
+     80.0
+    ]
+   ],
+   "e": [
+    [
+     87.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,17 @@
      "Then… the scientists saw that the male Crossbills that were flying the most… got redder than the other male Crossbills."
     ]
    ],
-   "zh": "而且最常飛的公雀比其他的還要紅。"
+   "zh": "而且最常飛的公雀比其他的還要紅。",
+   "t": [
+    [
+     90.68
+    ]
+   ],
+   "e": [
+    [
+     100.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +109,19 @@
      "It's not only the food they eat that makes them red, but also how much exercise they do!"
     ]
    ],
-   "zh": "這代表最常運動的交嘴雀會變得最紅。"
+   "zh": "這代表最常運動的交嘴雀會變得最紅。",
+   "t": [
+    [
+     106.0,
+     112.56
+    ]
+   ],
+   "e": [
+    [
+     112.56,
+     120.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +130,19 @@
      "That's how they show they could be a good daddy!"
     ]
    ],
-   "zh": "越常飛的交嘴雀就越強壯，所以變紅代表他們會成為好爸爸。"
+   "zh": "越常飛的交嘴雀就越強壯，所以變紅代表他們會成為好爸爸。",
+   "t": [
+    [
+     125.34,
+     132.82
+    ]
+   ],
+   "e": [
+    [
+     132.82,
+     136.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +152,21 @@
      "I turn red when I exercise too!"
     ]
    ],
-   "zh": "我運動的時候也會全身發紅！"
+   "zh": "我運動的時候也會全身發紅！",
+   "t": [
+    [
+     152.54,
+     162.4,
+     167.33
+    ]
+   ],
+   "e": [
+    [
+     162.4,
+     167.33,
+     169.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +175,19 @@
      "Even if it also makes you turn a little red."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     169.8,
+     171.03
+    ]
+   ],
+   "e": [
+    [
+     171.03,
+     172.26
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +209,8 @@
       "en": "Yeah, how do you like red hair?",
       "zh": "對啊，你覺得紅色頭髮怎麼樣？"
      }
-    ]
+    ],
+    "t": 172.26
    },
    {
     "word": "feather",
@@ -123,7 +228,8 @@
       "en": "But it's only for this season.",
       "zh": "但是只有這個季節才有。"
      }
-    ]
+    ],
+    "t": 188.18
    },
    {
     "word": "most",
@@ -137,7 +243,8 @@
       "en": "I don't fly, but I run.",
       "zh": "我不飛，但是我跑步。"
      }
-    ]
+    ],
+    "t": 202.7
    },
    {
     "word": "turn",
@@ -175,7 +282,8 @@
       "en": "turn",
       "zh": "變成"
      }
-    ]
+    ],
+    "t": 216.66
    }
   ]
  },
@@ -183,19 +291,23 @@
   {
    "q": "What is the name of the bird in the story? A: The Crossfit B: The Crosseye C: The Crossbill",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 247.44
   },
   {
    "q": "Why are these birds red? A: They eat red things, and their food turns their feathers red B: They paint themselves red C: They eat red birds, so they turn red too",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 258.96
   },
   {
    "q": "Why are some of the male birds more red? A: They eat more red food B: They sleep more C: They exercise more",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 275.73
   }
  ],
  "show": "nfk",
- "rssTitle": "Bird Changes Colors as it Exercises"
+ "rssTitle": "Bird Changes Colors as it Exercises",
+ "aligned": 0.77
 }

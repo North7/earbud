@@ -14,7 +14,19 @@
      "It can actually fit in the palms of your mom or dad's hands!"
     ]
    ],
-   "zh": "你知道全世界最小的兔子，比你爸爸媽媽的手掌還要小！"
+   "zh": "你知道全世界最小的兔子，比你爸爸媽媽的手掌還要小！",
+   "t": [
+    [
+     15.81,
+     24.01
+    ]
+   ],
+   "e": [
+    [
+     23.9,
+     29.12
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +38,25 @@
      "Gone, forever!"
     ]
    ],
-   "zh": "科學家說，美國只有一個地區有這種兔子，而且二十年前，他們就以為這種兔子像恐龍一樣絕種了！"
+   "zh": "科學家說，美國只有一個地區有這種兔子，而且二十年前，他們就以為這種兔子像恐龍一樣絕種了！",
+   "t": [
+    [
+     37.59,
+     50.23,
+     51.07,
+     53.97,
+     55.51
+    ]
+   ],
+   "e": [
+    [
+     49.96,
+     51.06,
+     53.92,
+     55.34,
+     56.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +66,21 @@
      "Cool, right?"
     ]
    ],
-   "zh": "後來他們找到14隻這種迷你兔，送到一個特別的動物園。現在這些兔子已經重返野外。"
+   "zh": "後來他們找到14隻這種迷你兔，送到一個特別的動物園。現在這些兔子已經重返野外。",
+   "t": [
+    [
+     69.09,
+     76.67,
+     83.73
+    ]
+   ],
+   "e": [
+    [
+     76.48,
+     83.54,
+     84.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +91,23 @@
      "To this rabbit, a human must look like a scary giant!"
     ]
    ],
-   "zh": "有一些人想要這種兔子當做寵物，但是牠們太小隻了，很容易被嚇到。對牠們來說，人類就像恐怖的巨人。"
+   "zh": "有一些人想要這種兔子當做寵物，但是牠們太小隻了，很容易被嚇到。對牠們來說，人類就像恐怖的巨人。",
+   "t": [
+    [
+     94.83,
+     103.51,
+     108.89,
+     112.77
+    ]
+   ],
+   "e": [
+    [
+     103.16,
+     108.82,
+     112.77,
+     117.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +122,31 @@
      "Good luck, tiny rabbit!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     120.47,
+     130.99
+    ],
+    [
+     138.33
+    ],
+    [
+     147.33
+    ]
+   ],
+   "e": [
+    [
+     130.98,
+     138.2
+    ],
+    [
+     147.24
+    ],
+    [
+     149.06
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -88,7 +172,8 @@
       "en": "Actually most of them are not.",
       "zh": "其實大部分都不可愛。"
      }
-    ]
+    ],
+    "t": 158.91
    },
    {
     "word": "tiny",
@@ -106,7 +191,8 @@
       "en": "It's just amazing!",
       "zh": "滿驚人的。"
      }
-    ]
+    ],
+    "t": 174.27
    },
    {
     "word": "pet",
@@ -120,7 +206,8 @@
       "en": "No, I'm done keeping pets.",
       "zh": "不了，我不養寵物了。"
      }
-    ]
+    ],
+    "t": 189.67
    },
    {
     "word": "fit",
@@ -154,7 +241,8 @@
       "en": "fit",
       "zh": "適合"
      }
-    ]
+    ],
+    "t": 200.47
    }
   ]
  },
@@ -162,18 +250,22 @@
   {
    "q": "What is the story about? A: The world's smallest scientist B: The world's biggest rabbit C: The world's smallest rabbit",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 231.99
   },
   {
    "q": "What almost happened to the tiny rabbits? A: They almost went extinct B: They almost went to the moon C: They almost got much bigger",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 247.71
   },
   {
    "q": "Why are tiny rabbits NOT good pets? A: They eat too much B: They will bite you C: They get scared very easily",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 264.3
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.967
 }

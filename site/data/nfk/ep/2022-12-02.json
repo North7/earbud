@@ -15,7 +15,21 @@
      "Easy, right?"
     ]
    ],
-   "zh": "你今天有刷牙嗎？有喝水嗎？這些事情都很容易做，對吧？"
+   "zh": "你今天有刷牙嗎？有喝水嗎？這些事情都很容易做，對吧？",
+   "t": [
+    [
+     19.03,
+     22.43,
+     25.19
+    ]
+   ],
+   "e": [
+    [
+     21.72,
+     24.32,
+     26.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +40,23 @@
      "If it finds things harder to do, you could be less able, or \"dis-abled\"."
     ]
    ],
-   "zh": "有一些人要做這些事很不容易，可能是因為他們是身心障礙者。\"disabled\"就是身心障礙。"
+   "zh": "有一些人要做這些事很不容易，可能是因為他們是身心障礙者。\"disabled\"就是身心障礙。",
+   "t": [
+    [
+     33.59,
+     37.59,
+     40.75,
+     45.73
+    ]
+   ],
+   "e": [
+    [
+     37.38,
+     40.48,
+     45.64,
+     52.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "People can be disabled for lots of reasons."
     ]
    ],
-   "zh": "身心障礙有很多原因。"
+   "zh": "身心障礙有很多原因。",
+   "t": [
+    [
+     65.63
+    ]
+   ],
+   "e": [
+    [
+     69.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "For blind people who like to read, they made a book that you can feel instead of see!"
     ]
    ],
-   "zh": "對於看不見，但喜歡看書的人，他們做了一種點字書，用手摸就可以讀！"
+   "zh": "對於看不見，但喜歡看書的人，他們做了一種點字書，用手摸就可以讀！",
+   "t": [
+    [
+     72.79,
+     76.21
+    ]
+   ],
+   "e": [
+    [
+     76.21,
+     83.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +104,19 @@
      "They have to use big, heavy, metal things to move, which is not very easy, or comfortable!"
     ]
    ],
-   "zh": "也有一些身心障礙者不方便活動，要使用很大很重的輔助器具，很不舒服！"
+   "zh": "也有一些身心障礙者不方便活動，要使用很大很重的輔助器具，很不舒服！",
+   "t": [
+    [
+     92.34,
+     96.71
+    ]
+   ],
+   "e": [
+    [
+     96.66,
+     103.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +125,19 @@
      "And it has a super-smart robot!"
     ]
    ],
-   "zh": "科學家現在做了一種新的袖套。這個袖套很軟很舒服，而且裡面還有機器人！"
+   "zh": "科學家現在做了一種新的袖套。這個袖套很軟很舒服，而且裡面還有機器人！",
+   "t": [
+    [
+     112.15,
+     120.03
+    ]
+   ],
+   "e": [
+    [
+     119.86,
+     122.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,17 @@
      "This sleeve uses small balloons that fill with air to help people move their arms comfortably and easily!"
     ]
    ],
-   "zh": "袖套裡面有很多超級小的氣球。氣球充氣後，就可以幫助他們移動手臂！"
+   "zh": "袖套裡面有很多超級小的氣球。氣球充氣後，就可以幫助他們移動手臂！",
+   "t": [
+    [
+     133.79
+    ]
+   ],
+   "e": [
+    [
+     142.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +164,19 @@
      "So let's wish disabled people everywhere a great day!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.83,
+     156.75
+    ]
+   ],
+   "e": [
+    [
+     156.52,
+     162.54
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +198,8 @@
       "en": "It's much easier than cooking.",
       "zh": "它比做飯菜容易多了。"
      }
-    ]
+    ],
+    "t": 170.57
    },
    {
     "word": "easy",
@@ -122,7 +221,8 @@
       "en": "",
       "zh": "也許你該買個洗碗機，會讓你的生活容易很多。"
      }
-    ]
+    ],
+    "t": 184.47
    },
    {
     "word": "move",
@@ -168,7 +268,8 @@
       "en": "move",
       "zh": "活動"
      }
-    ]
+    ],
+    "t": 205.8
    }
   ]
  },
@@ -176,18 +277,22 @@
   {
    "q": "How is a blind person disabled? A: They can't move B: They can't see C: They can't hear",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 246.07
   },
   {
    "q": "What is inside the new, comfortable sleeve? A: A glass of water B: A new kind of book C: Lots of small balloons",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 259.88
   },
   {
    "q": "What day is tomorrow? A: International Talk Like A Pirate Day B: International Day of Persons with Disabilities C: International Hot and Spicy Food Day",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 275.1
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.974
 }

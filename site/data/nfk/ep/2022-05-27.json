@@ -20,7 +20,31 @@
      "Some people can earn a lot of money from"
     ]
    ],
-   "zh": "just one big fish! 你們喜歡釣魚嗎？有一些人可以靠著釣魚賺大錢！"
+   "zh": "just one big fish! 你們喜歡釣魚嗎？有一些人可以靠著釣魚賺大錢！",
+   "t": [
+    [
+     1.7,
+     21.6,
+     27.49,
+     33.47
+    ],
+    [
+     36.57,
+     39.31
+    ]
+   ],
+   "e": [
+    [
+     21.6,
+     27.49,
+     31.4,
+     36.34
+    ],
+    [
+     39.1,
+     42.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "Wow, that's a lot of money!"
     ]
    ],
-   "zh": "屏東有個漁夫，因為一條大魚賺了兩百多萬台幣！"
+   "zh": "屏東有個漁夫，因為一條大魚賺了兩百多萬台幣！",
+   "t": [
+    [
+     52.03,
+     60.05
+    ]
+   ],
+   "e": [
+    [
+     59.98,
+     64.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +78,27 @@
      "(SFX: a crowd gasping in awe)."
     ]
    ],
-   "zh": "他釣到一條兩百一十公斤的黑鮪魚。"
+   "zh": "他釣到一條兩百一十公斤的黑鮪魚。",
+   "t": [
+    [
+     71.23,
+     74.37,
+     77.09,
+     79.75,
+     81.33,
+     85.45
+    ]
+   ],
+   "e": [
+    [
+     74.06,
+     76.68,
+     79.5,
+     81.1,
+     83.6,
+     89.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,25 @@
      "In the end, someone bid more than NT$2 million for the"
     ]
    ],
-   "zh": "fish. 在拍賣市場，買家喊價越喊越高，最後以兩百多萬成交。"
+   "zh": "fish. 在拍賣市場，買家喊價越喊越高，最後以兩百多萬成交。",
+   "t": [
+    [
+     89.57,
+     90.29,
+     92.93,
+     95.47,
+     101.73
+    ]
+   ],
+   "e": [
+    [
+     90.29,
+     92.28,
+     94.94,
+     100.8,
+     107.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +138,21 @@
      "It is the first time a bluefin tuna has ever sold for so much money!"
     ]
    ],
-   "zh": "它的價格破了紀錄！"
+   "zh": "它的價格破了紀錄！",
+   "t": [
+    [
+     115.75,
+     118.73,
+     122.59
+    ]
+   ],
+   "e": [
+    [
+     118.4,
+     122.59,
+     129.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +161,19 @@
      "It was the owner of a seafood"
     ]
    ],
-   "zh": "restaurant in Pingtung County. 一位屏東的海鮮餐廳老闆買下了這條魚。"
+   "zh": "restaurant in Pingtung County. 一位屏東的海鮮餐廳老闆買下了這條魚。",
+   "t": [
+    [
+     131.81,
+     135.55
+    ]
+   ],
+   "e": [
+    [
+     135.08,
+     137.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +181,17 @@
      "I guess his customers really like to eat bluefin tuna!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.71
+    ]
+   ],
+   "e": [
+    [
+     148.74
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +209,8 @@
       "en": "",
       "zh": "什麼啊，你對釣魚一無所知!"
      }
-    ]
+    ],
+    "t": 156.23
    },
    {
     "word": "catch",
@@ -113,7 +224,8 @@
       "en": "",
       "zh": "對，但是你不是漁夫。"
      }
-    ]
+    ],
+    "t": 173.94
    },
    {
     "word": "earn",
@@ -127,7 +239,8 @@
       "en": "selling ice cream.",
       "zh": "我們賣冰淇淋已經賺很多了。"
      }
-    ]
+    ],
+    "t": 191.65
    },
    {
     "word": "price",
@@ -149,7 +262,8 @@
       "en": "earn",
       "zh": "賺錢 price價錢"
      }
-    ]
+    ],
+    "t": 214.39
    }
   ]
  },
@@ -157,18 +271,22 @@
   {
    "q": "How much did the fish weigh? A: 220 kilograms B: 210 kilograms C: 230 kilograms",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 236.87
   },
   {
    "q": "Who bought the big fish? A: A fisherman B: A salesman C: A restaurant owner",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 251.49
   },
   {
    "q": "What did the man probably do with the big fish? A: Eat it all himself B: Serve it to customers C: Keep it as a pet",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 263.49
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.906
 }

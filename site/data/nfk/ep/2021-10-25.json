@@ -18,7 +18,27 @@
      "They want to make robot unicorns for kids to ride on!"
     ]
    ],
-   "zh": "中國有一家公司準備推出機器獨角獸讓小孩騎。"
+   "zh": "中國有一家公司準備推出機器獨角獸讓小孩騎。",
+   "t": [
+    [
+     19.2
+    ],
+    [
+     23.46,
+     27.02,
+     34.22
+    ]
+   ],
+   "e": [
+    [
+     22.27
+    ],
+    [
+     27.02,
+     33.89,
+     39.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "The company in China says their robot unicorn will have a supercomputer inside it, so it will be very smart."
     ]
    ],
-   "zh": "這些機器獨角獸內建超級電腦，所以是非常聰明的獨角獸。"
+   "zh": "這些機器獨角獸內建超級電腦，所以是非常聰明的獨角獸。",
+   "t": [
+    [
+     40.06
+    ]
+   ],
+   "e": [
+    [
+     56.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "This robot will almost be like one of those fancy cars that don't need a driver."
     ]
    ],
-   "zh": "獨角獸還有眼睛，走路或是爬山的時候，它不會跌倒。"
+   "zh": "獨角獸還有眼睛，走路或是爬山的時候，它不會跌倒。",
+   "t": [
+    [
+     59.42,
+     75.74
+    ]
+   ],
+   "e": [
+    [
+     75.74,
+     83.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +85,17 @@
      "And… they say the unicorn will be able to talk to you… so it can be … your"
     ]
    ],
-   "zh": "friend! 而且它還能跟你講話！"
+   "zh": "friend! 而且它還能跟你講話！",
+   "t": [
+    [
+     90.88
+    ]
+   ],
+   "e": [
+    [
+     98.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "The first robot unicorns will be very expensive… but after a few years, maybe they will be cheap enough for lots of kids to get one!"
     ]
    ],
-   "zh": "機器獨角獸剛開始會很貴，但是以後也許會降價，讓很多小孩都可以有。"
+   "zh": "機器獨角獸剛開始會很貴，但是以後也許會降價，讓很多小孩都可以有。",
+   "t": [
+    [
+     102.52
+    ]
+   ],
+   "e": [
+    [
+     117.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +123,21 @@
      "Can you imagine riding to school on a robot unicorn?"
     ]
    ],
-   "zh": "你能想像騎著獨角獸去上學嗎？"
+   "zh": "你能想像騎著獨角獸去上學嗎？",
+   "t": [
+    [
+     128.8,
+     130.08,
+     131.34
+    ]
+   ],
+   "e": [
+    [
+     130.05,
+     131.09,
+     136.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +148,23 @@
      "I'm not a kid... can they make a big one for adults?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.72,
+     143.62,
+     148.1,
+     148.34
+    ]
+   ],
+   "e": [
+    [
+     143.62,
+     147.77,
+     148.6,
+     152.79
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +182,8 @@
       "en": "My robot has to know how to cook.",
       "zh": "我的機器人一定要會做菜。"
      }
-    ]
+    ],
+    "t": 161.14
    },
    {
     "word": "Talk",
@@ -112,7 +205,8 @@
       "en": "My dad talks a lot!",
       "zh": "我爸爸很愛講話。"
      }
-    ]
+    ],
+    "t": 174.82
    },
    {
     "word": "Expensive",
@@ -130,7 +224,8 @@
       "en": "I think it's more than that.",
       "zh": "應該比那個還貴。"
      }
-    ]
+    ],
+    "t": 190.22
    },
    {
     "word": "Cheap",
@@ -168,7 +263,8 @@
       "en": "cheap",
       "zh": "便宜的"
      }
-    ]
+    ],
+    "t": 204.48
    }
   ]
  },
@@ -176,18 +272,22 @@
   {
    "q": "Where is the company that wants to make robot unicorns? A: India B: Japan C: China",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 239.72
   },
   {
    "q": "Why will the robot unicorn be \"smart\"? A: Because it went to school for a long time B: Because all unicorns are super smart! C: Because it has special computers and cameras inside",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 253.91
   },
   {
    "q": "What else might the robot unicorn be able to do? A: Fly B: Swim C: Talk",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 274.02
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.951
 }

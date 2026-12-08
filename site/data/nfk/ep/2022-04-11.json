@@ -16,7 +16,23 @@
      "Today, I want to tell you a cool story and teach you an idiom."
     ]
    ],
-   "zh": "我今天要跟你們講一個很有趣的故事，也要教你們一句諺語。"
+   "zh": "我今天要跟你們講一個很有趣的故事，也要教你們一句諺語。",
+   "t": [
+    [
+     19.63
+    ],
+    [
+     20.05
+    ]
+   ],
+   "e": [
+    [
+     20.13
+    ],
+    [
+     26.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +43,23 @@
      "It means that it is better to do something late than to never do it at all."
     ]
    ],
-   "zh": "這一句話的意思是，遲到總比沒到好。"
+   "zh": "這一句話的意思是，遲到總比沒到好。",
+   "t": [
+    [
+     32.79
+    ],
+    [
+     40.31
+    ]
+   ],
+   "e": [
+    [
+     40.06
+    ],
+    [
+     46.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +79,41 @@
      "She learned to read!"
     ]
    ],
-   "zh": "印度有一個104歲，叫做Kuttiyamma的老奶奶最近才學會閱讀！"
+   "zh": "印度有一個104歲，叫做Kuttiyamma的老奶奶最近才學會閱讀！",
+   "t": [
+    [
+     51.83
+    ],
+    [
+     56.59
+    ],
+    [
+     63.01
+    ],
+    [
+     68.75
+    ],
+    [
+     74.93
+    ]
+   ],
+   "e": [
+    [
+     56.5
+    ],
+    [
+     62.2
+    ],
+    [
+     68.7
+    ],
+    [
+     74.54
+    ],
+    [
+     77.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +127,29 @@
      "They would work hard cleaning, cooking and feeding the chickens."
     ]
    ],
-   "zh": "Kuttiyamma是住在印度的一個很小又很窮的小鎮。以前在印度女生很少有機會去上學。她們需要在家裡幫忙打掃，煮飯，餵雞等等。"
+   "zh": "Kuttiyamma是住在印度的一個很小又很窮的小鎮。以前在印度女生很少有機會去上學。她們需要在家裡幫忙打掃，煮飯，餵雞等等。",
+   "t": [
+    [
+     86.71
+    ],
+    [
+     92.47
+    ],
+    [
+     100.27
+    ]
+   ],
+   "e": [
+    [
+     92.18
+    ],
+    [
+     100.08
+    ],
+    [
+     105.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +160,23 @@
      "She didn't know what was happening in the world."
     ]
    ],
-   "zh": "不會讀報紙一直讓Kuttiyamma覺得很難過，她不知道世界發生了什麼事。"
+   "zh": "不會讀報紙一直讓Kuttiyamma覺得很難過，她不知道世界發生了什麼事。",
+   "t": [
+    [
+     125.57
+    ],
+    [
+     129.87
+    ]
+   ],
+   "e": [
+    [
+     129.26
+    ],
+    [
+     132.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +184,17 @@
      "So, she decided to learn to read."
     ]
    ],
-   "zh": "所以她決定她要學會讀書。"
+   "zh": "所以她決定她要學會讀書。",
+   "t": [
+    [
+     140.97
+    ]
+   ],
+   "e": [
+    [
+     144.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +202,17 @@
      "Now, at 104 years old, she can finally read a newspaper every morning."
     ]
    ],
-   "zh": "現在她能每天早上讀報紙了！"
+   "zh": "現在她能每天早上讀報紙了！",
+   "t": [
+    [
+     148.81
+    ]
+   ],
+   "e": [
+    [
+     171.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -96,7 +220,17 @@
      "Better late than never!"
     ]
    ],
-   "zh": "晚做總比沒做好！"
+   "zh": "晚做總比沒做好！",
+   "t": [
+    [
+     171.19
+    ]
+   ],
+   "e": [
+    [
+     182.38
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +248,8 @@
       "en": "",
       "zh": "你錯了，我的才比較好。"
      }
-    ]
+    ],
+    "t": 182.38
    },
    {
     "word": "Than",
@@ -124,7 +259,8 @@
       "en": "yours costs more than mine.",
       "zh": "但是你花的錢會比我多。"
      }
-    ]
+    ],
+    "t": 193.57
    },
    {
     "word": "Read",
@@ -138,7 +274,8 @@
       "en": "to learn reading.",
       "zh": "有的人沒機會學閱讀。"
      }
-    ]
+    ],
+    "t": 212.37
    },
    {
     "word": "Newspaper",
@@ -152,7 +289,8 @@
       "en": "",
       "zh": "今天的單字很有用，你記住了嗎? Better更好 than比 read閱讀 newspaper報紙"
      }
-    ]
+    ],
+    "t": 220.09
    }
   ]
  },
@@ -160,18 +298,22 @@
   {
    "q": "Where does the 104-year-old woman live? A: India B: Canada C: America",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.03
   },
   {
    "q": "What does, \"Better late than never\" mean? A: It is good to take a long time to do something. B: It is better to be safe than to take a chance. C: It is better to do something late than to not do it.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 259.06
   },
   {
    "q": "Why was the woman sad before? A: She couldn't read a newspaper. B: She was very poor. C: She was old.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 277.49
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.93
 }

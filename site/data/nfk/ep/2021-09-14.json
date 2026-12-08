@@ -27,7 +27,45 @@
      "In Canada, there's a man called Zach, who must really like skating."
     ]
    ],
-   "zh": "加拿大有個叫Zach的人超愛溜直排輪。"
+   "zh": "加拿大有個叫Zach的人超愛溜直排輪。",
+   "t": [
+    [
+     19.8,
+     21.68,
+     24.68
+    ],
+    [
+     27.34,
+     29.44
+    ],
+    [
+     32.52,
+     35.86,
+     36.96
+    ],
+    [
+     41.92
+    ]
+   ],
+   "e": [
+    [
+     21.07,
+     24.11,
+     26.97
+    ],
+    [
+     29.44,
+     32.37
+    ],
+    [
+     33.75,
+     36.83,
+     40.79
+    ],
+    [
+     49.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +77,25 @@
      "Zach's sister, Rachel, went with him, she was driving behind him in a van."
     ]
    ],
-   "zh": "Zach 的家人開車跟在後面。"
+   "zh": "Zach 的家人開車跟在後面。",
+   "t": [
+    [
+     54.2,
+     60.44
+    ],
+    [
+     73.34
+    ]
+   ],
+   "e": [
+    [
+     60.41,
+     72.53
+    ],
+    [
+     79.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +103,17 @@
      "From start to finish, their journey took almost 3 months, and was over 10,000"
     ]
    ],
-   "zh": "kilometers! 他們這趟旅行全程超過一萬公里，花了3個月。"
+   "zh": "kilometers! 他們這趟旅行全程超過一萬公里，花了3個月。",
+   "t": [
+    [
+     83.3
+    ]
+   ],
+   "e": [
+    [
+     92.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,25 @@
      "The first was to have fun!"
     ]
    ],
-   "zh": "他們想這麼做，原因之一就是為了好玩！"
+   "zh": "他們想這麼做，原因之一就是為了好玩！",
+   "t": [
+    [
+     99.66
+    ],
+    [
+     105.46,
+     107.58
+    ]
+   ],
+   "e": [
+    [
+     102.37
+    ],
+    [
+     107.58,
+     111.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +151,17 @@
      "The second reason was to raise awareness for the environment and for bees."
     ]
    ],
-   "zh": "第二個原因是提升大家對環境保護和蜜蜂的認知。"
+   "zh": "第二個原因是提升大家對環境保護和蜜蜂的認知。",
+   "t": [
+    [
+     116.16
+    ]
+   ],
+   "e": [
+    [
+     123.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +174,27 @@
      "And congratulations on breaking the skating record!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.18,
+     136.32
+    ],
+    [
+     141.06,
+     143.58
+    ]
+   ],
+   "e": [
+    [
+     135.75,
+     140.45
+    ],
+    [
+     143.11,
+     147.83
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +220,8 @@
       "en": "",
       "zh": "我也是。我以為那趟行程至少要半年。"
      }
-    ]
+    ],
+    "t": 149.04
    },
    {
     "word": "Reason",
@@ -128,7 +243,8 @@
       "en": "",
       "zh": "為了好玩，也為了提升大家對蜜蜂的意識。"
      }
-    ]
+    ],
+    "t": 180.6
    },
    {
     "word": "West",
@@ -174,7 +290,8 @@
       "en": "east",
       "zh": "東邊"
      }
-    ]
+    ],
+    "t": 196.6
    }
   ]
  },
@@ -186,7 +303,8 @@
     "In-line skates",
     "A bicycle"
    ],
-   "a": -1
+   "a": -1,
+   "t": 233.58
   },
   {
    "q": "What journey did Zach make?",
@@ -195,7 +313,8 @@
     "He went from Taipei to Kaohsiung",
     "He went all the way around Hong Kong"
    ],
-   "a": -1
+   "a": -1,
+   "t": 249.74
   },
   {
    "q": "Why did he make the journey?",
@@ -204,8 +323,10 @@
     "To help bees and the environment, and to have fun",
     "Because he didn't have a car"
    ],
-   "a": -1
+   "a": -1,
+   "t": 268.35
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.946
 }

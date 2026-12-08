@@ -20,7 +20,31 @@
      "This device can help people sing better."
     ]
    ],
-   "zh": "日本的公司做了一個裝置，讓人唱歌更好聽。"
+   "zh": "日本的公司做了一個裝置，讓人唱歌更好聽。",
+   "t": [
+    [
+     8.16,
+     23.7,
+     28.12,
+     36.2
+    ],
+    [
+     40.92,
+     45.66
+    ]
+   ],
+   "e": [
+    [
+     23.01,
+     26.03,
+     30.89,
+     40.13
+    ],
+    [
+     45.11,
+     49.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "It looks like that thing parents give babies to suck on, to stop them from crying."
     ]
    ],
-   "zh": "它要放在嘴巴裡面，有一點像奶嘴。"
+   "zh": "它要放在嘴巴裡面，有一點像奶嘴。",
+   "t": [
+    [
+     54.34,
+     58.12
+    ]
+   ],
+   "e": [
+    [
+     57.91,
+     63.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +74,19 @@
      "They just put it in their mouth and do other things for three minutes."
     ]
    ],
-   "zh": "只要每天放在嘴巴裡三分鐘就可以了。"
+   "zh": "只要每天放在嘴巴裡三分鐘就可以了。",
+   "t": [
+    [
+     68.56,
+     75.48
+    ]
+   ],
+   "e": [
+    [
+     75.17,
+     80.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +98,25 @@
      "At the back, there is a soft part."
     ]
    ],
-   "zh": "怎麼做到的呢？我們的嘴巴上面有一個硬硬的跟一個軟軟的地方。"
+   "zh": "怎麼做到的呢？我們的嘴巴上面有一個硬硬的跟一個軟軟的地方。",
+   "t": [
+    [
+     84.66,
+     87.16,
+     93.9,
+     99.2,
+     102.4
+    ]
+   ],
+   "e": [
+    [
+     87.16,
+     93.57,
+     98.69,
+     102.05,
+     105.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "This device pushes the soft part of your mouth up."
     ]
    ],
-   "zh": "唱歌或是打哈欠時，軟軟的那塊會往上跑。這個裝置會幫你把它推上去。"
+   "zh": "唱歌或是打哈欠時，軟軟的那塊會往上跑。這個裝置會幫你把它推上去。",
+   "t": [
+    [
+     116.08,
+     123.8
+    ]
+   ],
+   "e": [
+    [
+     123.13,
+     128.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +151,29 @@
      "My ears!\""
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     139.2,
+     141.2,
+     145.32
+    ],
+    [
+     152.8,
+     156.54
+    ]
+   ],
+   "e": [
+    [
+     140.79,
+     144.87,
+     150.09
+    ],
+    [
+     156.54,
+     160.28
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +199,8 @@
       "en": "",
       "zh": "我一開口唱歌我的朋友總是抱怨。"
      }
-    ]
+    ],
+    "t": 160.28
    },
    {
     "word": "better",
@@ -113,7 +214,8 @@
       "en": "Yeah, I have. But nothing seems to work.",
       "zh": "有啊，可是好像沒什麼用。"
      }
-    ]
+    ],
+    "t": 176.88
    },
    {
     "word": "device",
@@ -131,7 +233,8 @@
       "en": "Wow, this is really helpful!",
       "zh": "哇，真的有幫助耶！"
      }
-    ]
+    ],
+    "t": 186.74
    },
    {
     "word": "japan",
@@ -169,7 +272,8 @@
       "en": "Japan",
       "zh": "日本"
      }
-    ]
+    ],
+    "t": 205.56
    }
   ]
  },
@@ -177,18 +281,22 @@
   {
    "q": "Which is true about the device? A: It was made by a company in Japan B: It is made of gold C: It tastes like strawberries",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 237.78
   },
   {
    "q": "How long should people use the special device? A: 3 minutes a day B: 13 minutes a week C: 30 minutes a month",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.2
   },
   {
    "q": "What does the device do? A: It makes the mouth wider B: It lifts the top of the mouth C: It pushes people's tongues up",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.47
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.952
 }

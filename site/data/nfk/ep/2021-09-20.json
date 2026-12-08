@@ -14,7 +14,19 @@
      "I've got another interesting story for you today, but first, I"
     ]
    ],
-   "zh": "want to ask you a quick question. 講故事之前，我先問你們一個問題。"
+   "zh": "want to ask you a quick question. 講故事之前，我先問你們一個問題。",
+   "t": [
+    [
+     19.91,
+     21.45
+    ]
+   ],
+   "e": [
+    [
+     21.1,
+     27.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +39,27 @@
      "A lot of people would have trouble remembering"
     ]
    ],
-   "zh": "all that. 你們上星期每天吃什麼? 忘記了嗎？沒關係。"
+   "zh": "all that. 你們上星期每天吃什麼? 忘記了嗎？沒關係。",
+   "t": [
+    [
+     34.45
+    ],
+    [
+     43.13,
+     45.17,
+     46.37
+    ]
+   ],
+   "e": [
+    [
+     41.7
+    ],
+    [
+     44.42,
+     46.28,
+     49.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "An animal called a"
     ]
    ],
-   "zh": "cuttlefish. 但是烏賊就會記得喔！"
+   "zh": "cuttlefish. 但是烏賊就會記得喔！",
+   "t": [
+    [
+     56.87,
+     62.69
+    ]
+   ],
+   "e": [
+    [
+     62.32,
+     65.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +92,25 @@
      "Cuttlefish have great memories!"
     ]
    ],
-   "zh": "科學家測驗烏賊記不記得，之前吃過什麼，在哪裡吃的，還有什麼時候吃的.烏賊都答得出來!牠們的記憶力很強！"
+   "zh": "科學家測驗烏賊記不記得，之前吃過什麼，在哪裡吃的，還有什麼時候吃的.烏賊都答得出來!牠們的記憶力很強！",
+   "t": [
+    [
+     69.31,
+     72.81,
+     81.93,
+     84.09,
+     85.95
+    ]
+   ],
+   "e": [
+    [
+     72.48,
+     81.9,
+     83.86,
+     85.18,
+     88.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +122,25 @@
      "Our memories usually get worse as we get older."
     ]
    ],
-   "zh": "人類老化，記憶力通常會減退。"
+   "zh": "人類老化，記憶力通常會減退。",
+   "t": [
+    [
+     101.91,
+     105.79,
+     108.01,
+     110.21,
+     112.75
+    ]
+   ],
+   "e": [
+    [
+     105.5,
+     107.9,
+     110.21,
+     112.75,
+     118.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +157,35 @@
      "In the test the scientists gave them, the older cuttlefish did just as well"
     ]
    ],
-   "zh": "as the young cuttlefish! 但是烏賊不論年老還是年輕，記憶力一樣好！"
+   "zh": "as the young cuttlefish! 但是烏賊不論年老還是年輕，記憶力一樣好！",
+   "t": [
+    [
+     123.49,
+     124.29,
+     127.49,
+     129.19
+    ],
+    [
+     130.41
+    ],
+    [
+     135.59
+    ]
+   ],
+   "e": [
+    [
+     124.22,
+     126.86,
+     129.04,
+     130.06
+    ],
+    [
+     135.59
+    ],
+    [
+     143.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +194,19 @@
      "So don't forget it!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.73,
+     155.23
+    ]
+   ],
+   "e": [
+    [
+     154.72,
+     157.12
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +224,8 @@
       "en": "I know that elephants' memories stay strong.",
       "zh": "我知道大象可以維持很強的記憶。"
      }
-    ]
+    ],
+    "t": 165.29
    },
    {
     "word": "Remember",
@@ -118,7 +239,8 @@
       "en": "I can only remember some of them.",
       "zh": "我只記得其中幾個。"
      }
-    ]
+    ],
+    "t": 179.99
    },
    {
     "word": "Ask",
@@ -132,7 +254,8 @@
       "en": "Because I can't remember any of my old classmates.",
       "zh": "因為我記不起來任何老同學。"
      }
-    ]
+    ],
+    "t": 191.17
    },
    {
     "word": "Question",
@@ -166,7 +289,8 @@
       "en": "question",
       "zh": "問題"
      }
-    ]
+    ],
+    "t": 206.21
    }
   ]
  },
@@ -178,7 +302,8 @@
     "Goldfish",
     "Cuttlefish"
    ],
-   "a": -1
+   "a": -1,
+   "t": 238.87
   },
   {
    "q": "What did scientists do with these animals?",
@@ -187,7 +312,8 @@
     "They talked to them",
     "They gave them cool hairstyles"
    ],
-   "a": -1
+   "a": -1,
+   "t": 252.05
   },
   {
    "q": "What did they find out about these animals?",
@@ -196,8 +322,10 @@
     "They can eat a lot",
     "Their memories stay strong even when they are old"
    ],
-   "a": -1
+   "a": -1,
+   "t": 269.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.962
 }

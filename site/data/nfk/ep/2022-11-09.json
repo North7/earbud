@@ -16,7 +16,23 @@
      "Sleeping outside in a tent can be fun."
     ]
    ],
-   "zh": "你們喜歡露營嗎？露營很有趣，你可以聽到大自然的聲音。"
+   "zh": "你們喜歡露營嗎？露營很有趣，你可以聽到大自然的聲音。",
+   "t": [
+    [
+     18.76,
+     24.67,
+     26.59,
+     29.63
+    ]
+   ],
+   "e": [
+    [
+     24.32,
+     26.2,
+     29.2,
+     32.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "How about a year?"
     ]
    ],
-   "zh": "通常你會在帳棚裡面睡一兩個晚上或是一個禮拜，但在帳篷裡面睡一年會是甚麼感覺呢？"
+   "zh": "通常你會在帳棚裡面睡一兩個晚上或是一個禮拜，但在帳篷裡面睡一年會是甚麼感覺呢？",
+   "t": [
+    [
+     45.8,
+     53.89,
+     57.93
+    ]
+   ],
+   "e": [
+    [
+     53.89,
+     57.93,
+     61.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +67,23 @@
      "No, he did it to help dogs."
     ]
    ],
-   "zh": "有一個叫做 Ashley 的小朋友就這樣做，只為了幫助狗狗。"
+   "zh": "有一個叫做 Ashley 的小朋友就這樣做，只為了幫助狗狗。",
+   "t": [
+    [
+     61.97,
+     66.09,
+     71.25,
+     72.87
+    ]
+   ],
+   "e": [
+    [
+     65.72,
+     71.2,
+     72.48,
+     75.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +97,29 @@
      "This charity helps dogs."
     ]
    ],
-   "zh": "大家捐錢給 Ashley ，然後Ashley再捐給幫助狗狗的慈善機構。"
+   "zh": "大家捐錢給 Ashley ，然後Ashley再捐給幫助狗狗的慈善機構。",
+   "t": [
+    [
+     81.95
+    ],
+    [
+     88.31,
+     93.15,
+     99.75,
+     102.27
+    ]
+   ],
+   "e": [
+    [
+     88.31
+    ],
+    [
+     92.64,
+     99.02,
+     102.06,
+     104.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +127,17 @@
      "Ashley wants to raise more than $1 million NT."
     ]
    ],
-   "zh": "他希望可以募到一百萬新台幣。"
+   "zh": "他希望可以募到一百萬新台幣。",
+   "t": [
+    [
+     108.59
+    ]
+   ],
+   "e": [
+    [
+     116.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +147,21 @@
      "He says he likes it more than sleeping in his bed!"
     ]
    ],
-   "zh": "Ashley 睡在家裡後院的帳篷裡面。他說比起睡床上，他比較喜歡睡帳篷 。"
+   "zh": "Ashley 睡在家裡後院的帳篷裡面。他說比起睡床上，他比較喜歡睡帳篷 。",
+   "t": [
+    [
+     120.87,
+     123.83,
+     127.65
+    ]
+   ],
+   "e": [
+    [
+     123.62,
+     127.6,
+     131.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +171,21 @@
      "Good dog, Bertie!"
     ]
    ],
-   "zh": "有時候會很冷，但是他的狗狗 Bertie 幫助他保暖。"
+   "zh": "有時候會很冷，但是他的狗狗 Bertie 幫助他保暖。",
+   "t": [
+    [
+     140.61,
+     142.75,
+     148.41
+    ]
+   ],
+   "e": [
+    [
+     142.75,
+     148.06,
+     149.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +194,19 @@
      "I hope you raise a lot of money for those dogs."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.61,
+     157.15
+    ]
+   ],
+   "e": [
+    [
+     157.0,
+     160.76
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +228,8 @@
       "en": "I don't know if I can fall asleep.",
       "zh": "我不知道能不能睡著。"
      }
-    ]
+    ],
+    "t": 167.29
    },
    {
     "word": "nature",
@@ -128,7 +247,8 @@
       "en": "Like birds chirping, crickets singing….",
       "zh": "比如說鳥叫聲，蟋蟀唱歌..."
      }
-    ]
+    ],
+    "t": 185.57
    },
    {
     "word": "backyard",
@@ -142,7 +262,8 @@
       "en": "This is my backyard, remember?",
       "zh": "這是我家後院，記得吧?"
      }
-    ]
+    ],
+    "t": 203.05
    },
    {
     "word": "camp",
@@ -176,7 +297,8 @@
       "en": "camp",
       "zh": "露營"
      }
-    ]
+    ],
+    "t": 214.49
    }
   ]
  },
@@ -184,18 +306,22 @@
   {
    "q": "Why did Ashley sleep in a tent for over a year? A: He doesn't like sleeping in a house. B: He wants to play with his dog. C: He wants to get money to help dogs.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.41
   },
   {
    "q": "What will Ashley do with the money? A: Put it in the bank B: Give it to a charity C: Buy a bigger tent",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 259.29
   },
   {
    "q": "Who or what is Bertie? A: Ashley's pet dog B: Ashley's school friend C: A charity that helps dogs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 271.64
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.88
 }

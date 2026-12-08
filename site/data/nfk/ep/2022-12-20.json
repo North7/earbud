@@ -18,7 +18,27 @@
      "Boxing looks like it really hurts!"
     ]
    ],
-   "zh": "拳擊比賽看起來好痛！"
+   "zh": "拳擊比賽看起來好痛！",
+   "t": [
+    [
+     10.77,
+     21.54
+    ],
+    [
+     23.26,
+     24.52
+    ]
+   ],
+   "e": [
+    [
+     21.54,
+     22.99
+    ],
+    [
+     24.13,
+     26.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +47,19 @@
      "It's a sport where two people fight with their fists."
     ]
    ],
-   "zh": "你看過拳擊比賽嗎？兩個很強壯的人，會在擂台上用拳頭打架！"
+   "zh": "你看過拳擊比賽嗎？兩個很強壯的人，會在擂台上用拳頭打架！",
+   "t": [
+    [
+     28.78,
+     33.02
+    ]
+   ],
+   "e": [
+    [
+     32.63,
+     37.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,25 @@
      "Because she has trained so well, and has won so many times, people now call her \"Taiwan's Boxing Queen\"!"
     ]
    ],
-   "zh": "陳念琴是一個來自花蓮的拳擊手。她很強、贏過很多比賽，被大家叫做「拳擊女王」。"
+   "zh": "陳念琴是一個來自花蓮的拳擊手。她很強、贏過很多比賽，被大家叫做「拳擊女王」。",
+   "t": [
+    [
+     45.64
+    ],
+    [
+     53.02,
+     58.12
+    ]
+   ],
+   "e": [
+    [
+     53.02
+    ],
+    [
+     58.05,
+     67.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,17 @@
      "In 2016 she won a bronze medal at the Olympics, when she was only 19 years old!"
     ]
    ],
-   "zh": "2016年，她在奧運得到銅牌，當時她才19歲！"
+   "zh": "2016年，她在奧運得到銅牌，當時她才19歲！",
+   "t": [
+    [
+     77.9
+    ]
+   ],
+   "e": [
+    [
+     86.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "Then in 2018, when she was 21, she won the Women's World Boxing Championship, making her one of the best female boxers in the whole world!"
     ]
    ],
-   "zh": "2018年，她21歲的時候，贏得全世界女子拳擊錦標賽的金牌，成為世界最頂尖的女拳擊手！"
+   "zh": "2018年，她21歲的時候，贏得全世界女子拳擊錦標賽的金牌，成為世界最頂尖的女拳擊手！",
+   "t": [
+    [
+     92.6
+    ]
+   ],
+   "e": [
+    [
+     106.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +135,21 @@
      "Chen beat a boxer from Thailand, and is now one of the best boxers in all of Asia!"
     ]
    ],
-   "zh": "她在這一次的亞洲拳擊錦標賽，打敗泰國的拳擊手，又拿到了一面金牌，成為全亞洲最厲害的拳擊手之一！"
+   "zh": "她在這一次的亞洲拳擊錦標賽，打敗泰國的拳擊手，又拿到了一面金牌，成為全亞洲最厲害的拳擊手之一！",
+   "t": [
+    [
+     118.9,
+     123.3,
+     128.12
+    ]
+   ],
+   "e": [
+    [
+     123.25,
+     127.99,
+     135.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "So let's all cheer for Chen Nien-Chin, Taiwan's Boxing Queen!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.24,
+     153.64
+    ]
+   ],
+   "e": [
+    [
+     153.61,
+     159.45
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -96,7 +192,8 @@
       "en": "He thinks there's no money to be made.",
       "zh": "他覺得沒有錢賺。"
      }
-    ]
+    ],
+    "t": 169.04
    },
    {
     "word": "medal",
@@ -118,7 +215,8 @@
       "en": "",
       "zh": "我知道，就算銅牌也有五百萬獎金。"
      }
-    ]
+    ],
+    "t": 184.56
    },
    {
     "word": "train",
@@ -136,7 +234,8 @@
       "en": "Training for golf is not that hard.",
       "zh": "高爾夫球訓練沒那麼難。"
      }
-    ]
+    ],
+    "t": 202.5
    },
    {
     "word": "win",
@@ -170,7 +269,8 @@
       "en": "win",
       "zh": "贏得"
      }
-    ]
+    ],
+    "t": 218.54
    }
   ]
  },
@@ -178,18 +278,22 @@
   {
    "q": "Who is Chen Nien-Chin? A: Taiwan's Skipping King B: Taiwan's Hopping Prince C: Taiwan's Boxing Queen",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 246.56
   },
   {
    "q": "What did Chen Nien-Chin win in 2018? A: The Women's World Boxing Championship B: The Asian Elite Boxing Championship C: The Olympics",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 260.18
   },
   {
    "q": "Who did Chen Nien-Chin beat last month? A: A beagle from Swaziland B: A bulldog from Ireland C: A boxer from Thailand",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 276.31
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.905
 }

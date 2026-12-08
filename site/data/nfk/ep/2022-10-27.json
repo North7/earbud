@@ -15,7 +15,21 @@
      "What if you found an animal from thousands of years ago?"
     ]
    ],
-   "zh": "如果你在地底下發現了幾千年前的動物，怎麼辦呢？"
+   "zh": "如果你在地底下發現了幾千年前的動物，怎麼辦呢？",
+   "t": [
+    [
+     19.32,
+     23.32,
+     27.86
+    ]
+   ],
+   "e": [
+    [
+     22.83,
+     27.86,
+     33.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +41,25 @@
      "In fact, it was a baby mammoth."
     ]
    ],
-   "zh": "加拿大就有一個工人，挖洞想要找黃金，結果發現了一頭小長毛象！"
+   "zh": "加拿大就有一個工人，挖洞想要找黃金，結果發現了一頭小長毛象！",
+   "t": [
+    [
+     40.36,
+     43.26,
+     47.02,
+     49.76,
+     53.44
+    ]
+   ],
+   "e": [
+    [
+     43.03,
+     46.19,
+     49.17,
+     53.13,
+     56.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "They lived in really cold places, so they needed lots of fur to help them keep warm, like they were wearing a big sweater!"
     ]
    ],
-   "zh": "長毛象長得像大象，因為住在很冷的地方，所以全身長滿毛來保暖，像是穿了一件毛衣。"
+   "zh": "長毛象長得像大象，因為住在很冷的地方，所以全身長滿毛來保暖，像是穿了一件毛衣。",
+   "t": [
+    [
+     67.16,
+     72.92
+    ]
+   ],
+   "e": [
+    [
+     72.53,
+     83.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "Later, he found it had lived thirty thousand years ago."
     ]
    ],
-   "zh": "這個工人看到他所發現的動物有毛，而且是三萬年前的生物！"
+   "zh": "這個工人看到他所發現的動物有毛，而且是三萬年前的生物！",
+   "t": [
+    [
+     92.62,
+     98.98
+    ]
+   ],
+   "e": [
+    [
+     98.79,
+     103.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +111,21 @@
      "The scientists found the mammoth was a baby girl."
     ]
    ],
-   "zh": "因為現今已經沒有長毛象活著。科學家發現那隻長毛象是母的。"
+   "zh": "因為現今已經沒有長毛象活著。科學家發現那隻長毛象是母的。",
+   "t": [
+    [
+     111.95,
+     115.0,
+     120.42
+    ]
+   ],
+   "e": [
+    [
+     114.83,
+     120.05,
+     124.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +133,17 @@
      "Now the worker is digging for gold again, but he will always remember the mammoth he found."
     ]
    ],
-   "zh": "這個工人現在又回去挖黃金了，但他永遠不會忘記他找到的長毛象。"
+   "zh": "這個工人現在又回去挖黃金了，但他永遠不會忘記他找到的長毛象。",
+   "t": [
+    [
+     133.7
+    ]
+   ],
+   "e": [
+    [
+     141.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "He thinks one day he may even find the baby mammoth's momma."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.66
+    ]
+   ],
+   "e": [
+    [
+     156.39
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +187,8 @@
       "en": "I know you do.",
       "zh": "我知道你愛。"
      }
-    ]
+    ],
+    "t": 163.86
    },
    {
     "word": "find",
@@ -115,7 +206,8 @@
       "en": "No, it's right on a table.",
       "zh": "不，就在桌子上。"
      }
-    ]
+    ],
+    "t": 178.24
    },
    {
     "word": "dig",
@@ -133,7 +225,8 @@
       "en": "No, you're too late.",
       "zh": "不行了，你太遲了。"
      }
-    ]
+    ],
+    "t": 195.84
    },
    {
     "word": "coin",
@@ -171,7 +264,8 @@
       "en": "coin",
       "zh": "硬幣"
      }
-    ]
+    ],
+    "t": 213.9
    }
   ]
  },
@@ -179,18 +273,22 @@
   {
    "q": "What did the worker find? A: A cow B: A mammoth C: A dinosaur",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 245.64
   },
   {
    "q": "How old was the animal? A: Ten thousand years old B: Thirty thousand years old C: A million years old",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.59
   },
   {
    "q": "What did scientists learn about the animal? A: It was a baby girl B: It was a momma C: It was a teenager",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.39
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.937
 }

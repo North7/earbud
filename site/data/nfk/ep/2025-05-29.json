@@ -15,7 +15,19 @@
      "Doing this when we're exercising, having fun, and helping others feels GREAT!"
     ]
    ],
-   "zh": "在太陽下跟朋友玩很享受，如果可以同時運動跟幫助人，感覺更棒!"
+   "zh": "在太陽下跟朋友玩很享受，如果可以同時運動跟幫助人，感覺更棒!",
+   "t": [
+    [
+     22.6,
+     26.58
+    ]
+   ],
+   "e": [
+    [
+     26.58,
+     33.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +41,29 @@
      "There were hundreds of exercise bikes!"
     ]
    ],
-   "zh": "有一天，300 個大人小孩聚在一起運動，還有學校派學生參加，現場有好幾百台腳踏車。"
+   "zh": "有一天，300 個大人小孩聚在一起運動，還有學校派學生參加，現場有好幾百台腳踏車。",
+   "t": [
+    [
+     43.62,
+     47.64
+    ],
+    [
+     52.54,
+     54.82,
+     59.82
+    ]
+   ],
+   "e": [
+    [
+     47.23,
+     51.33
+    ],
+    [
+     54.82,
+     58.81,
+     63.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,21 @@
      "These exercise bikes make electricity!"
     ]
    ],
-   "zh": "但這些腳踏車不是一般健身房那種，它們可以發電!"
+   "zh": "但這些腳踏車不是一般健身房那種，它們可以發電!",
+   "t": [
+    [
+     76.68,
+     82.42,
+     92.56
+    ]
+   ],
+   "e": [
+    [
+     82.42,
+     91.81,
+     96.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +98,23 @@
      "The more the people pedaled, the more electricity they made!"
     ]
    ],
-   "zh": "這些人坐上腳踏車猛踩踏板，這些踏板會發電，所以越多人踩踏板，就能製造越多電力!"
+   "zh": "這些人坐上腳踏車猛踩踏板，這些踏板會發電，所以越多人踩踏板，就能製造越多電力!",
+   "t": [
+    [
+     102.68,
+     108.48,
+     110.02,
+     118.2
+    ]
+   ],
+   "e": [
+    [
+     108.23,
+     110.02,
+     115.79,
+     123.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +124,21 @@
      "They gave the electricity they made to people who need it."
     ]
    ],
-   "zh": "他們製造超過 1 萬瓦電力，可以供兩個家庭使用 24 小時，最後電力送給需要的人。"
+   "zh": "他們製造超過 1 萬瓦電力，可以供兩個家庭使用 24 小時，最後電力送給需要的人。",
+   "t": [
+    [
+     135.76,
+     143.68,
+     148.94
+    ]
+   ],
+   "e": [
+    [
+     143.25,
+     148.94,
+     155.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +147,19 @@
      "Together with their friends, they exercised, had fun, and helped others!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     166.08,
+     169.2
+    ]
+   ],
+   "e": [
+    [
+     168.85,
+     175.77
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +185,8 @@
       "en": "I hope I burned at least 500 calories.",
       "zh": "我希望至少燒掉了五百卡路里。"
      }
-    ]
+    ],
+    "t": 183.8
    },
    {
     "word": "gym",
@@ -109,7 +200,8 @@
       "en": "Totally. Fresh air and sunshine win every time!",
       "zh": "當然輸給新鮮空氣跟陽光。"
      }
-    ]
+    ],
+    "t": 210.85
    },
    {
     "word": "together",
@@ -123,7 +215,8 @@
       "en": "Good idea. Let's do it together with the kids.",
       "zh": "好主意，來跟小孩一起騎。"
      }
-    ]
+    ],
+    "t": 224.85
    },
    {
     "word": "pedal",
@@ -145,7 +238,8 @@
       "en": "exercise",
       "zh": "運動 gym健身房 together一起 pedal踩踏板"
      }
-    ]
+    ],
+    "t": 237.53
    }
   ]
  },
@@ -157,7 +251,8 @@
     "Lots of students",
     "Lots of adults"
    ],
-   "a": 1
+   "a": 1,
+   "t": 268.45
   },
   {
    "q": "How much electricity did the big group make?",
@@ -166,7 +261,8 @@
     "Three hundred watts",
     "Ten thousand watts"
    ],
-   "a": 2
+   "a": 2,
+   "t": 282.88
   },
   {
    "q": "Where was the electricity sent?",
@@ -175,8 +271,10 @@
     "To a bike in a living room",
     "Outside"
    ],
-   "a": 0
+   "a": 0,
+   "t": 297.6
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.921
 }

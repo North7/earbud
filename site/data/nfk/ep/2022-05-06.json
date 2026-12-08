@@ -19,7 +19,29 @@
      "I always drop them on the floor!"
     ]
    ],
-   "zh": "我根本不會洗撲克牌，每一次都撒了滿地。"
+   "zh": "我根本不會洗撲克牌，每一次都撒了滿地。",
+   "t": [
+    [
+     21.84,
+     24.0
+    ],
+    [
+     26.28,
+     29.62,
+     32.96
+    ]
+   ],
+   "e": [
+    [
+     23.79,
+     25.67
+    ],
+    [
+     29.62,
+     32.51,
+     34.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +49,17 @@
      "Did you know there is a dog who is really good at keeping cards in order?"
     ]
    ],
-   "zh": "有一隻狗很會按照次序排撲克牌。"
+   "zh": "有一隻狗很會按照次序排撲克牌。",
+   "t": [
+    [
+     40.18
+    ]
+   ],
+   "e": [
+    [
+     45.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,25 @@
      "And he understands all of them."
     ]
    ],
-   "zh": "Parks住在美國，牠學會了很多主人教牠的把戲。"
+   "zh": "Parks住在美國，牠學會了很多主人教牠的把戲。",
+   "t": [
+    [
+     50.42,
+     53.82,
+     55.0,
+     57.76,
+     61.4
+    ]
+   ],
+   "e": [
+    [
+     53.29,
+     55.0,
+     57.27,
+     60.89,
+     64.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,23 @@
      "But he also knows how to turn on lights, open doors, and help with laundry!"
     ]
    ],
-   "zh": "牠也會開燈、開門，也會幫忙洗衣服。"
+   "zh": "牠也會開燈、開門，也會幫忙洗衣服。",
+   "t": [
+    [
+     70.86,
+     73.56,
+     77.6,
+     80.94
+    ]
+   ],
+   "e": [
+    [
+     72.77,
+     77.01,
+     80.94,
+     89.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +124,17 @@
      "But what is really cool is that he knows how to deal cards!"
     ]
    ],
-   "zh": "牠還會發撲克牌！"
+   "zh": "牠還會發撲克牌！",
+   "t": [
+    [
+     94.86
+    ]
+   ],
+   "e": [
+    [
+     100.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +144,21 @@
      "So, he has to use his mouth!"
     ]
    ],
-   "zh": "牠會發牌給玩家，聽起來很簡單，但不要忘記，狗沒有手指，所以牠是用嘴！"
+   "zh": "牠會發牌給玩家，聽起來很簡單，但不要忘記，狗沒有手指，所以牠是用嘴！",
+   "t": [
+    [
+     102.82,
+     106.54,
+     112.22
+    ]
+   ],
+   "e": [
+    [
+     106.54,
+     112.13,
+     115.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +167,19 @@
      "He helps make sick children feel better by cuddling them, and walks with them around the hospital."
     ]
    ],
-   "zh": "Parks在醫院工作，牠會陪小朋友玩，跟他們一起散步。"
+   "zh": "Parks在醫院工作，牠會陪小朋友玩，跟他們一起散步。",
+   "t": [
+    [
+     120.3,
+     128.38
+    ]
+   ],
+   "e": [
+    [
+     128.38,
+     137.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +187,17 @@
      "Maybe he could help teach me how to keep my cards in order too!"
     ]
    ],
-   "zh": "也許牠可以教我洗牌！"
+   "zh": "也許牠可以教我洗牌！",
+   "t": [
+    [
+     143.78
+    ]
+   ],
+   "e": [
+    [
+     149.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -95,7 +207,21 @@
      "Hey, where's that dog?!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     153.2,
+     155.17,
+     157.14
+    ]
+   ],
+   "e": [
+    [
+     154.43,
+     157.14,
+     159.01
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -125,7 +251,8 @@
       "en": "I taught him.",
       "zh": "我教牠的。"
      }
-    ]
+    ],
+    "t": 166.83
    },
    {
     "word": "owner",
@@ -139,7 +266,8 @@
       "en": "I am, and I'm also the owner of three cats.",
       "zh": "我是，並且我還是三隻貓的主人。"
      }
-    ]
+    ],
+    "t": 186.61
    },
    {
     "word": "trick",
@@ -153,7 +281,8 @@
       "en": "Yeah, he gets me my bag every day.",
       "zh": "有，牠每天把我的包包拿給我。"
      }
-    ]
+    ],
+    "t": 200.47
    },
    {
     "word": "hospital",
@@ -191,7 +320,8 @@
       "en": "hospital",
       "zh": "醫院"
      }
-    ]
+    ],
+    "t": 213.13
    }
   ]
  },
@@ -199,18 +329,22 @@
   {
    "q": "What kind of animal is Parks? A: A dog B: A bird C: A monkey",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 245.47
   },
   {
    "q": "Where does Parks work? A: At a veterinarian's office B: At an animal shelter C: At a hospital",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 256.22
   },
   {
    "q": "What can Parks do with cards? A: Choose cards to give to players B: Make a mess C: Count cards",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.9
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

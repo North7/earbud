@@ -17,7 +17,25 @@
      "No sand… but lots and lots of stones!"
     ]
    ],
-   "zh": "在花蓮，有一些海灘沒有沙子，而是有很多很多的石頭。"
+   "zh": "在花蓮，有一些海灘沒有沙子，而是有很多很多的石頭。",
+   "t": [
+    [
+     19.98
+    ],
+    [
+     25.46,
+     32.6
+    ]
+   ],
+   "e": [
+    [
+     25.07
+    ],
+    [
+     32.13,
+     36.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +44,19 @@
      "The stones are beautiful… but… we shouldn't take any stones home if we visit the beach, right?"
     ]
    ],
-   "zh": "這些石頭很漂亮，但是我們不應該把它們帶回家。"
+   "zh": "這些石頭很漂亮，但是我們不應該把它們帶回家。",
+   "t": [
+    [
+     43.9,
+     48.58
+    ]
+   ],
+   "e": [
+    [
+     48.35,
+     55.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "If everyone takes just one stone… one day they will all be gone."
     ]
    ],
-   "zh": "假如每個人都帶走一顆石頭，總有一天所有石頭都沒了。"
+   "zh": "假如每個人都帶走一顆石頭，總有一天所有石頭都沒了。",
+   "t": [
+    [
+     61.54,
+     69.14
+    ]
+   ],
+   "e": [
+    [
+     68.79,
+     74.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +88,23 @@
      "Someone took a stone from the Hualien beach… but after a few months, they sent it back!"
     ]
    ],
-   "zh": "有人在花蓮把石頭撿走，幾個月之後，又把石頭寄回來。"
+   "zh": "有人在花蓮把石頭撿走，幾個月之後，又把石頭寄回來。",
+   "t": [
+    [
+     82.38
+    ],
+    [
+     85.32
+    ]
+   ],
+   "e": [
+    [
+     85.11
+    ],
+    [
+     92.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +119,31 @@
      "The person made a mistake… but later, they felt sorry… so they did the right thing and sent the stone back."
     ]
    ],
-   "zh": "他們犯了錯，之後覺得很不好意思，所以乖乖把石頭寄回來了。"
+   "zh": "他們犯了錯，之後覺得很不好意思，所以乖乖把石頭寄回來了。",
+   "t": [
+    [
+     99.28,
+     102.64,
+     107.2,
+     112.92
+    ],
+    [
+     116.08,
+     117.9
+    ]
+   ],
+   "e": [
+    [
+     102.35,
+     106.87,
+     112.61,
+     115.63
+    ],
+    [
+     117.71,
+     127.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,25 @@
      "We all make mistakes… but if we do something wrong, we should try to say sorry and do the right thing."
     ]
    ],
-   "zh": "大家都會犯錯，我們應該要學會說對不起，而且做對的事。"
+   "zh": "大家都會犯錯，我們應該要學會說對不起，而且做對的事。",
+   "t": [
+    [
+     134.26,
+     142.54
+    ],
+    [
+     144.08
+    ]
+   ],
+   "e": [
+    [
+     141.57,
+     143.49
+    ],
+    [
+     152.81
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -91,7 +191,8 @@
       "en": "Penghu. It has the most beautiful sand beaches.",
       "zh": "澎湖，那兒有最美麗的沙灘。"
      }
-    ]
+    ],
+    "t": 168.18
    },
    {
     "word": "Stone",
@@ -105,7 +206,8 @@
       "en": "It's a pretty house.",
       "zh": "是很美的房子。"
      }
-    ]
+    ],
+    "t": 182.78
    },
    {
     "word": "Mistake",
@@ -123,7 +225,8 @@
       "en": "I put salt in the cake, not sugar.",
       "zh": "我在蛋糕裡放了鹽而不是糖。"
      }
-    ]
+    ],
+    "t": 195.36
    },
    {
     "word": "Sorry",
@@ -157,7 +260,8 @@
       "en": "sorry",
       "zh": "抱歉"
      }
-    ]
+    ],
+    "t": 209.48
    }
   ]
  },
@@ -165,18 +269,22 @@
   {
    "q": "What is special about some beaches in Hualien? A: There isn't any water B: There are lots of stones C: There is too much sand",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 240.08
   },
   {
    "q": "What did a person send to Hualien in a letter? A: They sent back a stone B: They sent some sand C: They sent some bananas",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 255.7
   },
   {
    "q": "What should we do when we make a mistake? A: Say \"sorry\" and try to make things right B: Stay home and eat a pizza C: Say nothing and go to sleep",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 268.54
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.969
 }

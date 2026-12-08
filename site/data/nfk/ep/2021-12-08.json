@@ -17,7 +17,25 @@
      "I am moving into a new apartment today."
     ]
    ],
-   "zh": "我今天要搬到新的公寓。"
+   "zh": "我今天要搬到新的公寓。",
+   "t": [
+    [
+     11.1,
+     22.19
+    ],
+    [
+     26.78
+    ]
+   ],
+   "e": [
+    [
+     22.19,
+     26.78
+    ],
+    [
+     30.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +46,23 @@
      "Carrying heavy things all day has made me so tired."
     ]
    ],
-   "zh": "整天搬重重的東西好累。"
+   "zh": "整天搬重重的東西好累。",
+   "t": [
+    [
+     33.54
+    ],
+    [
+     43.7
+    ]
+   ],
+   "e": [
+    [
+     43.23
+    ],
+    [
+     48.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,25 @@
      "That's what happened to an elk in the U.S."
     ]
    ],
-   "zh": "這個狀況就發生在一頭麋鹿的身上。"
+   "zh": "這個狀況就發生在一頭麋鹿的身上。",
+   "t": [
+    [
+     51.4,
+     54.66
+    ],
+    [
+     58.88
+    ]
+   ],
+   "e": [
+    [
+     54.55,
+     58.75
+    ],
+    [
+     62.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,19 @@
      "This elk carried a very heavy car tire around its neck for two years!"
     ]
    ],
-   "zh": "這頭麋鹿脖子上掛著一個大輪胎已經兩年了！"
+   "zh": "這頭麋鹿脖子上掛著一個大輪胎已經兩年了！",
+   "t": [
+    [
+     75.06,
+     83.15
+    ]
+   ],
+   "e": [
+    [
+     83.15,
+     87.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +122,19 @@
      "And as the elk grew bigger and its horns grew larger, the tire got stuck around its neck, and he couldn't get the tire off."
     ]
    ],
-   "zh": "輪胎一定是以前，意外地套在麋鹿的脖子，隨著牠長大頭上的角變大，就卡住了。"
+   "zh": "輪胎一定是以前，意外地套在麋鹿的脖子，隨著牠長大頭上的角變大，就卡住了。",
+   "t": [
+    [
+     87.2,
+     91.24
+    ]
+   ],
+   "e": [
+    [
+     91.24,
+     102.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +146,25 @@
      "This way, they could pull the tire off the elk's neck."
     ]
    ],
-   "zh": "終於有人抓到這一隻麋鹿，把牠的角割掉，然後把輪胎拿掉。不要擔心!這樣做鹿不會受傷。"
+   "zh": "終於有人抓到這一隻麋鹿，把牠的角割掉，然後把輪胎拿掉。不要擔心!這樣做鹿不會受傷。",
+   "t": [
+    [
+     113.6,
+     120.3,
+     124.34,
+     125.36,
+     128.54
+    ]
+   ],
+   "e": [
+    [
+     120.3,
+     124.05,
+     125.19,
+     128.43,
+     132.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +176,25 @@
      "He must have felt so much better after getting that tire off his neck!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.6
+    ],
+    [
+     147.36,
+     150.86
+    ]
+   ],
+   "e": [
+    [
+     147.36
+    ],
+    [
+     150.86,
+     156.61
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +216,8 @@
       "en": "That's why I need to carry these to my car.",
       "zh": "這是為什麼我得把這些拿上車。"
      }
-    ]
+    ],
+    "t": 162.76
    },
    {
     "word": "Neck",
@@ -122,7 +235,8 @@
       "en": "Don't worry. My neck should be fine.",
       "zh": "別擔心，我的脖子應該還好。"
      }
-    ]
+    ],
+    "t": 179.86
    },
    {
     "word": "Heavy",
@@ -144,7 +258,8 @@
       "en": "It's not heavy for me.",
       "zh": "對我來說不重。"
      }
-    ]
+    ],
+    "t": 193.26
    },
    {
     "word": "Cut off",
@@ -182,7 +297,8 @@
       "en": "cut off",
       "zh": "切斷"
      }
-    ]
+    ],
+    "t": 209.94
    }
   ]
  },
@@ -194,7 +310,8 @@
     "A moose",
     "An elephant"
    ],
-   "a": 0
+   "a": 0,
+   "t": 241.84
   },
   {
    "q": "What did the elk have around its neck?",
@@ -203,7 +320,8 @@
     "A hoolahoop",
     "A collar"
    ],
-   "a": 0
+   "a": 0,
+   "t": 254.84
   },
   {
    "q": "How did people help the elk?",
@@ -212,8 +330,10 @@
     "They cut off its horns",
     "They gave it instructions"
    ],
-   "a": 1
+   "a": 1,
+   "t": 267.14
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.852
 }

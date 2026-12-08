@@ -14,7 +14,19 @@
      "I really want my friends to come to Taiwan and visit me!"
     ]
    ],
-   "zh": "很希望疫情快點結束，我希望我的朋友來台灣找我玩！"
+   "zh": "很希望疫情快點結束，我希望我的朋友來台灣找我玩！",
+   "t": [
+    [
+     18.48,
+     24.24
+    ]
+   ],
+   "e": [
+    [
+     23.87,
+     28.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "Some penguins do, too!"
     ]
    ],
-   "zh": "有些企鵝也很想念遊客。"
+   "zh": "有些企鵝也很想念遊客。",
+   "t": [
+    [
+     34.42,
+     39.04
+    ]
+   ],
+   "e": [
+    [
+     38.67,
+     40.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +56,19 @@
      "I'm talking about penguins at a zoo in Thailand."
     ]
    ],
-   "zh": "不是南極的企鵝，而是泰國動物園裡面的企鵝。"
+   "zh": "不是南極的企鵝，而是泰國動物園裡面的企鵝。",
+   "t": [
+    [
+     44.72,
+     50.88
+    ]
+   ],
+   "e": [
+    [
+     50.17,
+     54.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,19 @@
      "And the penguins at the zoo missed seeing people!"
     ]
    ],
-   "zh": "這座動物園去年因為疫情關閉了，動物園裡面的企鵝都很想念遊客。"
+   "zh": "這座動物園去年因為疫情關閉了，動物園裡面的企鵝都很想念遊客。",
+   "t": [
+    [
+     61.74,
+     66.68
+    ]
+   ],
+   "e": [
+    [
+     66.47,
+     70.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +97,17 @@
      "The zookeepers at the zoo in Thailand say when the zoo was closed because of COVID… every day… the penguins woke up and looked for people."
     ]
    ],
-   "zh": "動物園的管理員說，園區關閉後，企鵝每天醒來都會到處找遊客。"
+   "zh": "動物園的管理員說，園區關閉後，企鵝每天醒來都會到處找遊客。",
+   "t": [
+    [
+     79.0
+    ]
+   ],
+   "e": [
+    [
+     91.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +115,17 @@
      "When the penguins didn't see anyone… they walked around… looking and looking… and they seemed lonely."
     ]
    ],
-   "zh": "當牠們發現都沒人時，就會走來走去，看起來很寂寞。"
+   "zh": "當牠們發現都沒人時，就會走來走去，看起來很寂寞。",
+   "t": [
+    [
+     100.48
+    ]
+   ],
+   "e": [
+    [
+     109.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +140,31 @@
      "The zookeeper's say the penguins seem much happier!"
     ]
    ],
-   "zh": "好消息是，動物園重新開放，人們回來後，這些企鵝看起來開心多了。"
+   "zh": "好消息是，動物園重新開放，人們回來後，這些企鵝看起來開心多了。",
+   "t": [
+    [
+     109.0,
+     117.52
+    ],
+    [
+     122.88,
+     124.76,
+     127.68,
+     132.12
+    ]
+   ],
+   "e": [
+    [
+     117.52,
+     122.61
+    ],
+    [
+     124.43,
+     127.37,
+     132.12,
+     136.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +175,23 @@
      "But for now, don't forget to go to the zoo and visit the penguins!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.32
+    ],
+    [
+     155.28
+    ]
+   ],
+   "e": [
+    [
+     154.65
+    ],
+    [
+     160.37
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -109,7 +217,8 @@
       "en": "At least 2 years ago.",
       "zh": "至少兩年前。"
      }
-    ]
+    ],
+    "t": 167.46
    },
    {
     "word": "Miss",
@@ -123,7 +232,8 @@
       "en": "Oh yes, I miss the cute pandas!",
       "zh": "對，我想念可愛的大熊貓！"
      }
-    ]
+    ],
+    "t": 185.9
    },
    {
     "word": "Look for",
@@ -137,7 +247,8 @@
       "en": "The biggest turtle in the zoo.",
       "zh": "動物園裡面最大的烏龜。"
      }
-    ]
+    ],
+    "t": 195.64
    },
    {
     "word": "Because of",
@@ -175,7 +286,8 @@
       "en": "because of",
       "zh": "因為"
      }
-    ]
+    ],
+    "t": 206.16
    }
   ]
  },
@@ -183,18 +295,22 @@
   {
    "q": "Where is the zoo in the story? A: In Tainan B: In Thailand C: In Muzha",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 241.38
   },
   {
    "q": "Why was the zoo closed? A: Because the penguins don't like people B: Because of COVID-19 C: Because the South Pole is too cold",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 254.62
   },
   {
    "q": "What did the zookeepers say about the penguins? A: They said the penguins missed people B: They said the penguins wanted to eat strawberries C: They said the monkeys were angry at the penguins",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 269.83
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.928
 }

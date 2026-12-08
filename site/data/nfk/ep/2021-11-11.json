@@ -18,7 +18,27 @@
      "I like digging in the sand and dirt, because you can find interesting things buried in the ground."
     ]
    ],
-   "zh": "我喜歡挖泥土，因為地底下可以找到有趣的東西。"
+   "zh": "我喜歡挖泥土，因為地底下可以找到有趣的東西。",
+   "t": [
+    [
+     11.29,
+     22.58,
+     25.82
+    ],
+    [
+     28.32
+    ]
+   ],
+   "e": [
+    [
+     22.58,
+     25.23,
+     28.07
+    ],
+    [
+     35.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +52,29 @@
      "These bones are extra special because they are from dinosaurs that experts have never seen before."
     ]
    ],
-   "zh": "專家從來沒有看過這種恐龍的化石。"
+   "zh": "專家從來沒有看過這種恐龍的化石。",
+   "t": [
+    [
+     42.26
+    ],
+    [
+     48.36
+    ],
+    [
+     58.44
+    ]
+   ],
+   "e": [
+    [
+     47.87
+    ],
+    [
+     58.17
+    ],
+    [
+     67.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,25 @@
      "It also had horns and bumps around its forehead."
     ]
    ],
-   "zh": "其中一隻的臉像鱷魚，頭上還長了角。"
+   "zh": "其中一隻的臉像鱷魚，頭上還長了角。",
+   "t": [
+    [
+     73.76
+    ],
+    [
+     79.44,
+     83.48
+    ]
+   ],
+   "e": [
+    [
+     78.79
+    ],
+    [
+     83.47,
+     87.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +112,17 @@
      "The other dinosaur also had a very long face, and it had many teeth."
     ]
    ],
-   "zh": "另外一隻的臉很長，有很多牙齒！"
+   "zh": "另外一隻的臉很長，有很多牙齒！",
+   "t": [
+    [
+     93.38
+    ]
+   ],
+   "e": [
+    [
+     100.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +130,17 @@
      "And both were very large... about 9 meters long."
     ]
    ],
-   "zh": "兩隻都有九公尺長。"
+   "zh": "兩隻都有九公尺長。",
+   "t": [
+    [
+     105.32
+    ]
+   ],
+   "e": [
+    [
+     110.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +148,17 @@
      "That is about the size of a bus!"
     ]
    ],
-   "zh": "跟中型巴士一樣大！"
+   "zh": "跟中型巴士一樣大！",
+   "t": [
+    [
+     113.98
+    ]
+   ],
+   "e": [
+    [
+     117.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +166,17 @@
      "It took the experts a few years to dig up all of these bones."
     ]
    ],
-   "zh": "把這些骨頭挖出來花了專家好幾年的時間。"
+   "zh": "把這些骨頭挖出來花了專家好幾年的時間。",
+   "t": [
+    [
+     117.8
+    ]
+   ],
+   "e": [
+    [
+     125.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +190,29 @@
      "Do you want to go and see the dinosaur bones?"
     ]
    ],
-   "zh": "你想去看看嗎？"
+   "zh": "你想去看看嗎？",
+   "t": [
+    [
+     129.92,
+     134.2,
+     138.2
+    ],
+    [
+     147.84,
+     149.56
+    ]
+   ],
+   "e": [
+    [
+     133.95,
+     138.2,
+     147.21
+    ],
+    [
+     149.21,
+     152.75
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +234,8 @@
       "en": "I hope to see a new kind of T-rex.",
       "zh": "我希望看到新種的暴龍。"
      }
-    ]
+    ],
+    "t": 160.9
    },
    {
     "word": "Dig",
@@ -126,7 +249,8 @@
       "en": "They need to dig in the right place.",
       "zh": "他們需要在對的地方挖。"
      }
-    ]
+    ],
+    "t": 177.82
    },
    {
     "word": "Belong to",
@@ -144,7 +268,8 @@
       "en": "But the blue one belongs to my sister.",
       "zh": "但是藍色包包是我妹妹的。"
      }
-    ]
+    ],
+    "t": 187.06
    },
    {
     "word": "Bone",
@@ -178,7 +303,8 @@
       "en": "bone",
       "zh": "骨頭"
      }
-    ]
+    ],
+    "t": 207.76
    }
   ]
  },
@@ -190,7 +316,8 @@
     "Rocks",
     "Dinosaur bones"
    ],
-   "a": 2
+   "a": 2,
+   "t": 239.2
   },
   {
    "q": "Where were these bones found?",
@@ -199,7 +326,8 @@
     "Australia",
     "England"
    ],
-   "a": 2
+   "a": 2,
+   "t": 253.98
   },
   {
    "q": "About how big were the animals mentioned in this story?",
@@ -208,8 +336,10 @@
     "The size of a bus",
     "The size of a bicycle"
    ],
-   "a": 1
+   "a": 1,
+   "t": 265.62
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.944
 }

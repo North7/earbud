@@ -29,7 +29,51 @@
      "Stay tuned and we'll tell you more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     15.11,
+     17.68,
+     20.06
+    ],
+    [
+     21.12
+    ],
+    [
+     22.22
+    ],
+    [
+     23.82
+    ],
+    [
+     25.24
+    ],
+    [
+     33.64
+    ]
+   ],
+   "e": [
+    [
+     17.68,
+     20.06,
+     21.11
+    ],
+    [
+     22.22
+    ],
+    [
+     23.63
+    ],
+    [
+     25.15
+    ],
+    [
+     33.57
+    ],
+    [
+     37.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +104,53 @@
     "en": "Kaohsiung Elementary Students' Win Gold for Innovative Invention",
     "zh": "高雄學童新發明 榮獲創新發明金牌",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     52.17
+    ],
+    [
+     56.15
+    ],
+    [
+     58.75
+    ],
+    [
+     68.81
+    ],
+    [
+     83.73
+    ],
+    [
+     96.85
+    ],
+    [
+     107.43
+    ]
+   ],
+   "e": [
+    [
+     56.04
+    ],
+    [
+     58.75
+    ],
+    [
+     68.56
+    ],
+    [
+     83.73
+    ],
+    [
+     96.32
+    ],
+    [
+     105.82
+    ],
+    [
+     116.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +164,29 @@
      "The school's principal says the invention was inspired by the students' daily observations and their concerns for the safety of ambulances on the road."
     ]
    ],
-   "zh": "校長說這項發明的靈感來自於學生的日常觀察，以及他們對路上救護車安全的擔憂。"
+   "zh": "校長說這項發明的靈感來自於學生的日常觀察，以及他們對路上救護車安全的擔憂。",
+   "t": [
+    [
+     123.97
+    ],
+    [
+     132.83
+    ],
+    [
+     137.41
+    ]
+   ],
+   "e": [
+    [
+     132.78
+    ],
+    [
+     135.18
+    ],
+    [
+     148.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +194,17 @@
      "He praised (稱讚) the students for their thoughtful and innovative ideas."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.35
+    ]
+   ],
+   "e": [
+    [
+     162.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -107,7 +229,41 @@
     "en": "Chocolate Factory Fined Over After Workers Fall Into Mixing Container",
     "zh": "工人掉進攪拌器 巧克力工廠被罰款",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     174.77
+    ],
+    [
+     185.33
+    ],
+    [
+     191.09
+    ],
+    [
+     198.49
+    ],
+    [
+     204.15
+    ]
+   ],
+   "e": [
+    [
+     185.14
+    ],
+    [
+     190.8
+    ],
+    [
+     197.6
+    ],
+    [
+     204.15
+    ],
+    [
+     209.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -121,7 +277,29 @@
      "Now, a safety organization called the Occupational Safety and Health Administration, or OSHA, is saying the accident was \"serious.\""
     ]
    ],
-   "zh": "現在，職業安全與健康管理局表示這起事故【很嚴重】。"
+   "zh": "現在，職業安全與健康管理局表示這起事故【很嚴重】。",
+   "t": [
+    [
+     213.61
+    ],
+    [
+     219.85
+    ],
+    [
+     225.17
+    ]
+   ],
+   "e": [
+    [
+     219.8
+    ],
+    [
+     224.42
+    ],
+    [
+     236.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -132,7 +310,23 @@
      "They had to pay a fine of more than $14,500 US dollars because of the accident."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     242.23
+    ],
+    [
+     251.65
+    ]
+   ],
+   "e": [
+    [
+     251.65
+    ],
+    [
+     260.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -157,7 +351,41 @@
     "en": "Never-Before-Seen Footage of Titanic Released",
     "zh": "豪華郵輪鐵達尼號 前所未見影片公諸於世",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     272.95
+    ],
+    [
+     275.53
+    ],
+    [
+     285.69
+    ],
+    [
+     297.03
+    ],
+    [
+     302.87
+    ]
+   ],
+   "e": [
+    [
+     275.53
+    ],
+    [
+     285.6
+    ],
+    [
+     295.96
+    ],
+    [
+     302.54
+    ],
+    [
+     308.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -174,7 +402,35 @@
      "The video was recorded in 1986 by a group from the Woods Hole Oceanographic Institution and a French ocean exploration team."
     ]
    ],
-   "zh": "這段影片是 1986 年由伍茲霍爾海洋研究所的一個小組和一個法國海洋勘探隊拍攝的。"
+   "zh": "這段影片是 1986 年由伍茲霍爾海洋研究所的一個小組和一個法國海洋勘探隊拍攝的。",
+   "t": [
+    [
+     311.61
+    ],
+    [
+     317.37
+    ],
+    [
+     321.85
+    ],
+    [
+     325.97
+    ]
+   ],
+   "e": [
+    [
+     316.68
+    ],
+    [
+     321.85
+    ],
+    [
+     325.97
+    ],
+    [
+     340.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -189,7 +445,31 @@
      "And it's being shared to celebrate the 25th anniversary (25 週年) of the famous movie \"Titanic.\""
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     349.47,
+     354.25
+    ],
+    [
+     359.03
+    ],
+    [
+     363.33
+    ]
+   ],
+   "e": [
+    [
+     354.25,
+     359.03
+    ],
+    [
+     362.64
+    ],
+    [
+     371.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -207,7 +487,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     376.48
+    ],
+    [
+     378.76
+    ],
+    [
+     388.3
+    ]
+   ],
+   "e": [
+    [
+     378.65
+    ],
+    [
+     388.07
+    ],
+    [
+     396.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -218,7 +520,23 @@
      "The chocolate company had to pay a fine of more than $14,500 US dollars because of the accident."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     397.16
+    ],
+    [
+     407.26
+    ]
+   ],
+   "e": [
+    [
+     407.17
+    ],
+    [
+     415.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -232,7 +550,29 @@
      "The video was recorded in 1986 and the video is being shared to celebrate the 25th anniversary of the famous movie \"Titanic.\""
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     415.9
+    ],
+    [
+     417.06
+    ],
+    [
+     423.38
+    ]
+   ],
+   "e": [
+    [
+     417.06
+    ],
+    [
+     423.33
+    ],
+    [
+     432.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -240,7 +580,17 @@
      "And that's all for today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     432.78
+    ]
+   ],
+   "e": [
+    [
+     433.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -264,7 +614,41 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     432.78
+    ],
+    [
+     432.78,
+     432.78,
+     432.78,
+     432.78
+    ],
+    [
+     432.78
+    ],
+    [
+     432.78
+    ]
+   ],
+   "e": [
+    [
+     433.28
+    ],
+    [
+     433.28,
+     433.28,
+     433.28,
+     433.28
+    ],
+    [
+     433.28
+    ],
+    [
+     436.78
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -276,5 +660,6 @@
  "zhSum": "高雄學童新發明 榮獲創新發明金牌／工人掉進攪拌器 巧克力工廠被罰款／豪華郵輪鐵達尼號 前所未見影片公諸於世",
  "k": 3,
  "show": "nb",
- "rssTitle": "Kaohsiung Student Inventors, Chocolate Fine, Titanic Video"
+ "rssTitle": "Kaohsiung Student Inventors, Chocolate Fine, Titanic Video",
+ "aligned": 0.854
 }

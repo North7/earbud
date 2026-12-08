@@ -17,7 +17,25 @@
      "But there is a cabbage that was grown in Kaohsiung… and it's 10 times bigger than most cabbages... and weighs almost 15 kilos!"
     ]
    ],
-   "zh": "在高雄有一顆將近15公斤重的高麗菜，比一般的高麗菜大十倍！"
+   "zh": "在高雄有一顆將近15公斤重的高麗菜，比一般的高麗菜大十倍！",
+   "t": [
+    [
+     19.78,
+     25.82
+    ],
+    [
+     29.1
+    ]
+   ],
+   "e": [
+    [
+     25.51,
+     29.1
+    ],
+    [
+     40.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +44,19 @@
      "The Kaohsiung farmers found some land that was very clean... no pollution... and they didn't use any chemicals when they were growing it."
     ]
    ],
-   "zh": "農夫說他們找到一塊沒有汙染的土地，也不使用任何化學藥劑，才會種出這麼大的高麗菜。"
+   "zh": "農夫說他們找到一塊沒有汙染的土地，也不使用任何化學藥劑，才會種出這麼大的高麗菜。",
+   "t": [
+    [
+     50.28,
+     52.52
+    ]
+   ],
+   "e": [
+    [
+     52.52,
+     64.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "And… the farmers played music to the cabbage!"
     ]
    ],
-   "zh": "他們還放音樂給高麗菜聽！"
+   "zh": "他們還放音樂給高麗菜聽！",
+   "t": [
+    [
+     64.3
+    ]
+   ],
+   "e": [
+    [
+     79.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,17 @@
      "Some people think talking to plants and playing music to plants makes plants happy… and, well, it might be true!"
     ]
    ],
-   "zh": "有人認為對植物說話或放音樂，會讓它們高興，這有可能是真的。"
+   "zh": "有人認為對植物說話或放音樂，會讓它們高興，這有可能是真的。",
+   "t": [
+    [
+     84.02
+    ]
+   ],
+   "e": [
+    [
+     94.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +104,25 @@
      "And the farmers say if we use clean land with no pollution and don't use chemicals… we could grow better and bigger vegetables."
     ]
    ],
-   "zh": "農夫說只要土地沒有污染，也不用化學藥劑，蔬菜就會長得又大又好。"
+   "zh": "農夫說只要土地沒有污染，也不用化學藥劑，蔬菜就會長得又大又好。",
+   "t": [
+    [
+     104.37,
+     108.86
+    ],
+    [
+     113.16
+    ]
+   ],
+   "e": [
+    [
+     108.27,
+     112.29
+    ],
+    [
+     125.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "Maybe we should think about how we grow our fruits and vegetables… not just to make them big, but to make them healthier for us!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     125.11,
+     137.06
+    ]
+   ],
+   "e": [
+    [
+     137.06,
+     147.23
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -85,7 +165,8 @@
       "en": "And your cabbage is growing big!",
       "zh": "而你的高麗菜長好大了！"
      }
-    ]
+    ],
+    "t": 155.68
    },
    {
     "word": "Amazing",
@@ -103,7 +184,8 @@
       "en": "I hope it tastes good.",
       "zh": "希望它好吃。"
      }
-    ]
+    ],
+    "t": 169.78
    },
    {
     "word": "Grow",
@@ -121,7 +203,8 @@
       "en": "I'm also growing tomatoes and potatoes.",
       "zh": "我也在種番茄和馬鈴薯。"
      }
-    ]
+    ],
+    "t": 185.2
    },
    {
     "word": "Farmer",
@@ -155,7 +238,8 @@
       "en": "farmer",
       "zh": "農夫"
      }
-    ]
+    ],
+    "t": 203.02
    }
   ]
  },
@@ -163,18 +247,22 @@
   {
    "q": "How much does the big Kaohsiung cabbage weigh? A: Almost 150 kilos B: Almost 5 kilos C: Almost 15 kilos",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 233.23
   },
   {
    "q": "What's one special thing the farmers did for the cabbage? A: They played music for it B: They played video games with it C: They screamed at it",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 249.17
   },
   {
    "q": "What do the farmers hope we can learn? A: How to grow better vegetables with no chemicals B: How to swim C: How to listen to music",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 263.61
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.929
 }

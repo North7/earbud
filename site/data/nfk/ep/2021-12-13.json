@@ -16,7 +16,23 @@
      "Chocolate might be my favorite kind of candy."
     ]
    ],
-   "zh": "巧克力大概是我最喜歡吃的糖果。"
+   "zh": "巧克力大概是我最喜歡吃的糖果。",
+   "t": [
+    [
+     9.22,
+     18.45,
+     24.65,
+     27.01
+    ]
+   ],
+   "e": [
+    [
+     18.45,
+     23.82,
+     26.66,
+     30.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +41,19 @@
      "That would be so much fun!"
     ]
    ],
-   "zh": "我很想去參觀巧克力工廠，一定很好玩！"
+   "zh": "我很想去參觀巧克力工廠，一定很好玩！",
+   "t": [
+    [
+     34.87,
+     42.33
+    ]
+   ],
+   "e": [
+    [
+     41.82,
+     44.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +67,29 @@
      "And this chocolate factory is very special because it is the largest chocolate factory in the world."
     ]
    ],
-   "zh": "比利時這家工廠是全世界最大的巧克力工廠。"
+   "zh": "比利時這家工廠是全世界最大的巧克力工廠。",
+   "t": [
+    [
+     44.87
+    ],
+    [
+     57.95
+    ],
+    [
+     63.89
+    ]
+   ],
+   "e": [
+    [
+     57.95
+    ],
+    [
+     63.52
+    ],
+    [
+     72.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,17 @@
      "It's as big as 12 soccer fields!"
     ]
    ],
-   "zh": "有十二個足球場那麼大！"
+   "zh": "有十二個足球場那麼大！",
+   "t": [
+    [
+     75.15
+    ]
+   ],
+   "e": [
+    [
+     86.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +121,29 @@
      "They make so much chocolate because they send it to 140 countries around the world."
     ]
    ],
-   "zh": "這一家工廠的產品送到世界各地的140個國家。"
+   "zh": "這一家工廠的產品送到世界各地的140個國家。",
+   "t": [
+    [
+     86.41,
+     88.35,
+     96.29
+    ],
+    [
+     99.85,
+     104.69
+    ]
+   ],
+   "e": [
+    [
+     87.84,
+     96.12,
+     99.26
+    ],
+    [
+     104.18,
+     112.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,25 @@
      "Maybe I'll become a chocolate maker, and I can go there to learn how to make chocolate."
     ]
    ],
-   "zh": "或許我可以成為巧克力師傅。"
+   "zh": "或許我可以成為巧克力師傅。",
+   "t": [
+    [
+     119.05
+    ],
+    [
+     123.57,
+     127.87
+    ]
+   ],
+   "e": [
+    [
+     122.98
+    ],
+    [
+     127.52,
+     134.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +182,19 @@
      "Yum!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     137.41,
+     143.31
+    ]
+   ],
+   "e": [
+    [
+     143.0,
+     144.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +216,8 @@
       "en": "",
       "zh": "是東京。Tokyo is the largest city. 東京最大。"
      }
-    ]
+    ],
+    "t": 152.9
    },
    {
     "word": "World",
@@ -118,7 +231,8 @@
       "en": "will I.",
       "zh": "我也會。I love World Cup games. 我喜歡世界盃足球賽。"
      }
-    ]
+    ],
+    "t": 175.86
    },
    {
     "word": "Factory",
@@ -132,7 +246,8 @@
       "en": "factory.",
       "zh": "可是我想看玩具工廠。"
      }
-    ]
+    ],
+    "t": 193.36
    },
    {
     "word": "Visit",
@@ -166,7 +281,8 @@
       "en": "visit",
       "zh": "訪問"
      }
-    ]
+    ],
+    "t": 205.16
    }
   ]
  },
@@ -178,7 +294,8 @@
     "Bubble gum",
     "Chocolate"
    ],
-   "a": 2
+   "a": 2,
+   "t": 239.4
   },
   {
    "q": "Where is the biggest chocolate factory in the world?",
@@ -187,7 +304,8 @@
     "Belgium",
     "Botswana"
    ],
-   "a": 1
+   "a": 1,
+   "t": 252.57
   },
   {
    "q": "How big is the factory?",
@@ -196,8 +314,10 @@
     "As big as 12 ping pong tables",
     "As big as 12 swimming pools"
    ],
-   "a": 0
+   "a": 0,
+   "t": 265.97
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

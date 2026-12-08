@@ -14,7 +14,19 @@
      "25 years ago... way, way, way before some of you were born… a container ship got hit by a huge wave!"
     ]
    ],
-   "zh": "25年前，有一艘貨櫃輪被大浪打中！"
+   "zh": "25年前，有一艘貨櫃輪被大浪打中！",
+   "t": [
+    [
+     19.82,
+     22.0
+    ]
+   ],
+   "e": [
+    [
+     21.15,
+     31.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "It didn't sink… but more than 60 containers fell off the ship and into the ocean."
     ]
    ],
-   "zh": "這艘船當時很靠近英國海岸，它沒有沉沒，但是60多個貨櫃掉進了海裡。"
+   "zh": "這艘船當時很靠近英國海岸，它沒有沉沒，但是60多個貨櫃掉進了海裡。",
+   "t": [
+    [
+     33.72,
+     44.36,
+     46.38
+    ]
+   ],
+   "e": [
+    [
+     43.63,
+     46.11,
+     54.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +60,21 @@
      "There were about 5 million Lego pieces in that container."
     ]
    ],
-   "zh": "其中一個貨櫃裡面裝了大概500萬個樂高積木！"
+   "zh": "其中一個貨櫃裡面裝了大概500萬個樂高積木！",
+   "t": [
+    [
+     63.72,
+     68.08,
+     70.04
+    ]
+   ],
+   "e": [
+    [
+     67.99,
+     69.93,
+     74.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +86,25 @@
      "UK."
     ]
    ],
-   "zh": "從那時候開始，每年都有樂高積木被沖到英國的海灘。"
+   "zh": "從那時候開始，每年都有樂高積木被沖到英國的海灘。",
+   "t": [
+    [
+     80.64,
+     85.32
+    ],
+    [
+     94.88
+    ]
+   ],
+   "e": [
+    [
+     84.99,
+     94.88
+    ],
+    [
+     95.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "The hunters like to show each other what Legos they found… and hunting for Legos is kind of fun."
     ]
    ],
-   "zh": "每年都會有人去海邊尋找，然後給同好看他們找到的積木。"
+   "zh": "每年都會有人去海邊尋找，然後給同好看他們找到的積木。",
+   "t": [
+    [
+     102.76,
+     109.76,
+     113.88
+    ]
+   ],
+   "e": [
+    [
+     109.11,
+     113.61,
+     122.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "There is a lot of plastic in the ocean… and the problem is that plastic doesn't go away."
     ]
    ],
-   "zh": "這些積木是塑膠做的，對海洋來說有一點不妙，因為它們不會被分解。"
+   "zh": "這些積木是塑膠做的，對海洋來說有一點不妙，因為它們不會被分解。",
+   "t": [
+    [
+     128.56,
+     132.52
+    ]
+   ],
+   "e": [
+    [
+     132.31,
+     139.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +157,17 @@
      "So… make sure you don't throw any plastic into the ocean!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.48
+    ]
+   ],
+   "e": [
+    [
+     152.03
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +189,8 @@
       "en": "Then I fell into the sea!",
       "zh": "然後我掉到了海裡！"
      }
-    ]
+    ],
+    "t": 158.56
    },
    {
     "word": "Beach",
@@ -117,7 +212,8 @@
       "en": "I swam to the beach.",
       "zh": "我游到了海灘。"
      }
-    ]
+    ],
+    "t": 175.32
    },
    {
     "word": "Float",
@@ -135,7 +231,8 @@
       "en": "That's right.",
       "zh": "對的。"
      }
-    ]
+    ],
+    "t": 191.82
    },
    {
     "word": "Sink",
@@ -173,7 +270,8 @@
       "en": "sink",
       "zh": "下沉"
      }
-    ]
+    ],
+    "t": 204.58
    }
   ]
  },
@@ -181,18 +279,22 @@
   {
    "q": "Why did the Legos fall into the ocean? A: A kid threw them in B: A wave pushed containers off a ship C: An airplane full of Legos crashed into it",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 238.5
   },
   {
    "q": "What do some people in the UK like to do? A: They like to hunt for Legos on the beach B: They like to play with Legos under the ocean C: They like to find huge waves of Legos",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.16
   },
   {
    "q": "How long can plastic stay in the ocean? A: Not long. Maybe for one year B: Super long. Maybe for 1000 years! C: A little long. Maybe 25 years",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 271.58
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.958
 }

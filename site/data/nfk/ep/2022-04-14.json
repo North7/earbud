@@ -18,7 +18,27 @@
      "It is even scarier if you're all alone."
     ]
    ],
-   "zh": "迷路很可怕，尤其是只有你一個人的時候。"
+   "zh": "迷路很可怕，尤其是只有你一個人的時候。",
+   "t": [
+    [
+     19.72,
+     22.96
+    ],
+    [
+     27.38,
+     33.96
+    ]
+   ],
+   "e": [
+    [
+     22.29,
+     27.38
+    ],
+    [
+     33.63,
+     37.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +47,19 @@
      "He was playing outside his grandmother's house, when he went a little bit too far into the woods."
     ]
    ],
-   "zh": "美國有個叫做Casey的三歲男孩，在外婆家外面玩，結果他跑進了森林裡面。"
+   "zh": "美國有個叫做Casey的三歲男孩，在外婆家外面玩，結果他跑進了森林裡面。",
+   "t": [
+    [
+     43.58,
+     50.86
+    ]
+   ],
+   "e": [
+    [
+     50.53,
+     59.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +69,21 @@
      "Casey's family was very worried about him."
     ]
    ],
-   "zh": "他在森林裡走失了整整兩天！他的家人非常擔心。"
+   "zh": "他在森林裡走失了整整兩天！他的家人非常擔心。",
+   "t": [
+    [
+     69.54,
+     73.86,
+     77.7
+    ]
+   ],
+   "e": [
+    [
+     73.33,
+     77.03,
+     81.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +91,17 @@
      "Thankfully, somebody was there to protect Casey … a wild bear!"
     ]
    ],
-   "zh": "幸好，有一頭熊保護了Casey！"
+   "zh": "幸好，有一頭熊保護了Casey！",
+   "t": [
+    [
+     89.37
+    ]
+   ],
+   "e": [
+    [
+     101.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,25 @@
      "But this bear kept Casey warm and safe until people found him."
     ]
    ],
-   "zh": "一般來說，野生的熊很危險，不可以靠近，不過這頭熊一直保護著Casey。"
+   "zh": "一般來說，野生的熊很危險，不可以靠近，不過這頭熊一直保護著Casey。",
+   "t": [
+    [
+     101.04,
+     104.5
+    ],
+    [
+     114.28
+    ]
+   ],
+   "e": [
+    [
+     104.5,
+     113.97
+    ],
+    [
+     121.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +140,19 @@
      "And even though Casey was very cold and very hungry, he was healthy when he returned home."
     ]
    ],
-   "zh": "Casey回到家時，雖然又冷又餓，但是沒有受傷。"
+   "zh": "Casey回到家時，雖然又冷又餓，但是沒有受傷。",
+   "t": [
+    [
+     131.64,
+     134.72
+    ]
+   ],
+   "e": [
+    [
+     134.13,
+     142.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,17 @@
      "I'm glad for Casey, but remember, even though his story turned out okay, you still shouldn't try to make friends with wild bears!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.78
+    ]
+   ],
+   "e": [
+    [
+     160.45
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +200,8 @@
       "en": "Uh…I'm not sure.",
       "zh": "我不確定。"
      }
-    ]
+    ],
+    "t": 166.54
    },
    {
     "word": "Bear",
@@ -122,7 +219,8 @@
       "en": "Don't be scared. I know how to handle bears.",
       "zh": "別怕，我知道怎麼對付熊。"
      }
-    ]
+    ],
+    "t": 191.94
    },
    {
     "word": "Dangerous",
@@ -136,7 +234,8 @@
       "en": "They are not dangerous if we stay away from them.",
       "zh": "只要我們保持距離就不危險。"
      }
-    ]
+    ],
+    "t": 207.36
    },
    {
     "word": "Return",
@@ -170,7 +269,8 @@
       "en": "return",
       "zh": "回到"
      }
-    ]
+    ],
+    "t": 215.62
    }
   ]
  },
@@ -182,7 +282,8 @@
     "Cady",
     "Candy"
    ],
-   "a": 0
+   "a": 0,
+   "t": 247.8
   },
   {
    "q": "What kind of animal protected him while he was lost?",
@@ -191,7 +292,8 @@
     "A deer",
     "A gorilla"
    ],
-   "a": 0
+   "a": 0,
+   "t": 259.08
   },
   {
    "q": "How long was he lost for?",
@@ -200,8 +302,10 @@
     "2 days",
     "2 weeks"
    ],
-   "a": 1
+   "a": 1,
+   "t": 271.06
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.921
 }

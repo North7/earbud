@@ -20,7 +20,31 @@
      "Why are there shoes floating in the water?"
     ]
    ],
-   "zh": "海裡怎麼會有鞋子飄著呢？"
+   "zh": "海裡怎麼會有鞋子飄著呢？",
+   "t": [
+    [
+     19.31
+    ],
+    [
+     26.94,
+     34.46
+    ],
+    [
+     36.1
+    ]
+   ],
+   "e": [
+    [
+     26.13
+    ],
+    [
+     34.46,
+     35.15
+    ],
+    [
+     40.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +52,17 @@
      "How can they be floating in the ocean for so long, and still look almost new??!"
     ]
    ],
-   "zh": "鞋子為甚麼能在海上漂這麼久，看起來還這麼新？"
+   "zh": "鞋子為甚麼能在海上漂這麼久，看起來還這麼新？",
+   "t": [
+    [
+     44.02
+    ]
+   ],
+   "e": [
+    [
+     49.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,23 @@
      "\"Biodegradable\" means something that turns back into nature after time."
     ]
    ],
-   "zh": "因為它不能被生物分解！生物分解就是東西會隨著時間回歸大自然。"
+   "zh": "因為它不能被生物分解！生物分解就是東西會隨著時間回歸大自然。",
+   "t": [
+    [
+     55.34
+    ],
+    [
+     59.5
+    ]
+   ],
+   "e": [
+    [
+     59.11
+    ],
+    [
+     65.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,17 @@
      "So, wood is biodegradable, many clothes are biodegradable, and even some kinds of metal are biodegradable."
     ]
    ],
-   "zh": "木頭是會被分解的，有一些衣服也是，甚至有一些金屬也會被分解的。"
+   "zh": "木頭是會被分解的，有一些衣服也是，甚至有一些金屬也會被分解的。",
+   "t": [
+    [
+     74.78
+    ]
+   ],
+   "e": [
+    [
+     85.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "Things that are not biodegradable can take hundreds and hundreds of years to break down into tiny pieces, and that's bad for the earth!"
     ]
    ],
-   "zh": "過了好幾百年都不會被分解的東西，對環境不好！"
+   "zh": "過了好幾百年都不會被分解的東西，對環境不好！",
+   "t": [
+    [
+     94.6
+    ]
+   ],
+   "e": [
+    [
+     106.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +136,23 @@
      "When you throw them away, they become part of the earth again in just one year!"
     ]
    ],
-   "zh": "但現在你能買得到百分百可以被生物分解的鞋子，他們被丟掉後，一年就會被分解！"
+   "zh": "但現在你能買得到百分百可以被生物分解的鞋子，他們被丟掉後，一年就會被分解！",
+   "t": [
+    [
+     113.28
+    ],
+    [
+     120.82
+    ]
+   ],
+   "e": [
+    [
+     120.49
+    ],
+    [
+     126.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +163,23 @@
      "Ok, let me get those shoes out of the ocean."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     137.74
+    ],
+    [
+     145.78
+    ]
+   ],
+   "e": [
+    [
+     144.55
+    ],
+    [
+     148.59
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +201,8 @@
       "en": "",
       "zh": "有一家鞋店賣可以生物分解的鞋子."
      }
-    ]
+    ],
+    "t": 157.35
    },
    {
     "word": "break down",
@@ -117,7 +220,8 @@
       "en": "Yeah, they usually break down in a year.",
       "zh": "對，通常一年之內就會分解"
      }
-    ]
+    ],
+    "t": 171.37
    },
    {
     "word": "throw away",
@@ -135,7 +239,8 @@
       "en": "",
       "zh": "但是我可不想在爬山時發生那種事。"
      }
-    ]
+    ],
+    "t": 188.71
    },
    {
     "word": "earth",
@@ -169,7 +274,8 @@
       "en": "earth",
       "zh": "地球"
      }
-    ]
+    ],
+    "t": 205.49
    }
   ]
  },
@@ -177,18 +283,22 @@
   {
    "q": "What is \"biodegradable\"? A: Something that becomes part of nature B: Something that lives for 400 years C: Something for dogs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 235.57
   },
   {
    "q": "What can you buy now? A: 100% biodegradable shoes! B: Shoes for fish! C: 100% plastic shoes!",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.37
   },
   {
    "q": "When do biodegradable shoes go back to nature? A: In one year B: In 500 years C: In ten years",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.24
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.958
 }

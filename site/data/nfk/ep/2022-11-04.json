@@ -16,7 +16,23 @@
      "It even has its own rhyme"
     ]
    ],
-   "zh": "…明天在英國是一個很重要的節日，會有營火、煙火秀，它還有一句俗語："
+   "zh": "…明天在英國是一個很重要的節日，會有營火、煙火秀，它還有一句俗語：",
+   "t": [
+    [
+     20.76,
+     26.18,
+     30.86,
+     35.88
+    ]
+   ],
+   "e": [
+    [
+     25.87,
+     30.13,
+     34.49,
+     38.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +45,27 @@
      "A plot is a very bad plan."
     ]
    ],
-   "zh": "這一切開始在很久以前，有一些人不喜歡當時的國王，打算要殺掉他！"
+   "zh": "這一切開始在很久以前，有一些人不喜歡當時的國王，打算要殺掉他！",
+   "t": [
+    [
+     46.46
+    ],
+    [
+     50.88,
+     54.2,
+     60.84
+    ]
+   ],
+   "e": [
+    [
+     50.27
+    ],
+    [
+     54.2,
+     60.59,
+     63.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "Back then if you tried to kill a king they could chop off your head!"
     ]
    ],
-   "zh": "殺國王是違法的，會被砍頭！"
+   "zh": "殺國王是違法的，會被砍頭！",
+   "t": [
+    [
+     71.98
+    ]
+   ],
+   "e": [
+    [
+     78.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +96,27 @@
      "But the police stopped him, and everyone was safe."
     ]
    ],
-   "zh": "一些壞人請 Guy Fawkes 幫他們去炸掉國王！但是警察及時阻止他，救了大家。"
+   "zh": "一些壞人請 Guy Fawkes 幫他們去炸掉國王！但是警察及時阻止他，救了大家。",
+   "t": [
+    [
+     82.26
+    ],
+    [
+     85.57,
+     88.88,
+     91.7
+    ]
+   ],
+   "e": [
+    [
+     85.57
+    ],
+    [
+     88.88,
+     91.09,
+     96.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "And they call this holiday Guy Fawkes Night."
     ]
    ],
-   "zh": "因為沒有人受傷，所以現在每年都會慶祝，叫做Guy Fawkes之夜。"
+   "zh": "因為沒有人受傷，所以現在每年都會慶祝，叫做Guy Fawkes之夜。",
+   "t": [
+    [
+     105.58,
+     111.98
+    ]
+   ],
+   "e": [
+    [
+     111.98,
+     115.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "And, they have to check for animals before lighting any fires."
     ]
    ],
-   "zh": "今年，英國有新規定，例如只能燒木頭，不能燒垃圾，並且確保動物的安全。"
+   "zh": "今年，英國有新規定，例如只能燒木頭，不能燒垃圾，並且確保動物的安全。",
+   "t": [
+    [
+     123.44,
+     136.04
+    ]
+   ],
+   "e": [
+    [
+     135.85,
+     141.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +168,21 @@
      "Stay safe this Guy Fawkes night everyone!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.34,
+     152.94,
+     158.46
+    ]
+   ],
+   "e": [
+    [
+     152.91,
+     158.29,
+     161.55
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -96,7 +200,8 @@
       "en": "Double Ten Day, for sure.",
       "zh": "肯定是雙十節。"
      }
-    ]
+    ],
+    "t": 164.92
    },
    {
     "word": "fireworks",
@@ -122,7 +227,8 @@
       "en": "",
       "zh": "它每年在不同的城市，而我每一次都到場。"
      }
-    ]
+    ],
+    "t": 179.98
    },
    {
     "word": "night",
@@ -136,7 +242,8 @@
       "en": "Exactly. You would forget it's night time.",
       "zh": "完全正確。你根本忘記那是晚上。"
      }
-    ]
+    ],
+    "t": 203.04
    },
    {
     "word": "U.K.",
@@ -170,7 +277,8 @@
       "en": "U.K.",
       "zh": "英國"
      }
-    ]
+    ],
+    "t": 220.96
    }
   ]
  },
@@ -178,18 +286,22 @@
   {
    "q": "What is a 'plot'? A: A very big fire B: A very bad plan C: A long time ago",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 253.52
   },
   {
    "q": "What do people do on Guy Fawkes night? A: Light fires and fireworks B: Wear scary clothes C: Plant a big tree",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 263.6
   },
   {
    "q": "What should people use to make fire? A: Books B: Trash C: Wood",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 278.48
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.892
 }

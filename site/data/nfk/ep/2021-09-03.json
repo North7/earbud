@@ -20,7 +20,31 @@
      "In China, there is a group of Asian elephants who became famous for going on"
     ]
    ],
-   "zh": "a very, very long walk! 中國有一群大象很紅喔。"
+   "zh": "a very, very long walk! 中國有一群大象很紅喔。",
+   "t": [
+    [
+     26.54,
+     29.08,
+     32.06
+    ],
+    [
+     35.8,
+     38.88,
+     46.98
+    ]
+   ],
+   "e": [
+    [
+     28.47,
+     31.67,
+     35.03
+    ],
+    [
+     38.43,
+     46.07,
+     54.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +52,17 @@
      "There are a total of 14 elephants in the group. 總共有十四頭。There are older, bigger elephants, and smaller, younger elephants."
     ]
    ],
-   "zh": "牠們老少都有，體型也有大有小。"
+   "zh": "牠們老少都有，體型也有大有小。",
+   "t": [
+    [
+     60.24
+    ]
+   ],
+   "e": [
+    [
+     74.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,25 @@
      "Their journey was so famous that newspapers all over the world wrote about"
     ]
    ],
-   "zh": "it. 世界各地的新聞都報導了這群大象的旅程。"
+   "zh": "it. 世界各地的新聞都報導了這群大象的旅程。",
+   "t": [
+    [
+     74.54,
+     99.72
+    ],
+    [
+     102.46
+    ]
+   ],
+   "e": [
+    [
+     99.72,
+     101.53
+    ],
+    [
+     109.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +105,27 @@
      "What is the longest distance you have ever walked? 你走過最長的路有多遠？"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     114.94,
+     122.42,
+     136.3
+    ],
+    [
+     140.18
+    ]
+   ],
+   "e": [
+    [
+     122.03,
+     134.15,
+     139.39
+    ],
+    [
+     143.97
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -71,7 +143,8 @@
       "en": "They walk to find food, so I think they do.",
       "zh": "牠們走去尋找食物，所以我想喜歡。"
      }
-    ]
+    ],
+    "t": 157.66
    },
    {
     "word": "Famous",
@@ -85,7 +158,8 @@
       "en": "Yeah, I've heard of them.",
       "zh": "是啊，我有聽過牠們。"
      }
-    ]
+    ],
+    "t": 172.68
    },
    {
     "word": "Walk",
@@ -107,7 +181,8 @@
       "en": "Not really.",
       "zh": "其實沒什麼用。"
      }
-    ]
+    ],
+    "t": 186.12
    },
    {
     "word": "Kilometer",
@@ -145,7 +220,8 @@
       "en": "kilometer",
       "zh": "公里"
      }
-    ]
+    ],
+    "t": 202.54
    }
   ]
  },
@@ -157,7 +233,8 @@
     "Mice",
     "Monkeys"
    ],
-   "a": 0
+   "a": 0,
+   "t": 237.47
   },
   {
    "q": "What are these animals famous for?",
@@ -166,7 +243,8 @@
     "Going on a long walk",
     "Eating a lot"
    ],
-   "a": 1
+   "a": 1,
+   "t": 251.84
   },
   {
    "q": "Where does this story take place?",
@@ -175,8 +253,10 @@
     "Taiwan",
     "USA"
    ],
-   "a": 0
+   "a": 0,
+   "t": 266.93
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.936
 }

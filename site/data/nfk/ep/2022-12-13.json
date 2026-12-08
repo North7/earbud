@@ -14,7 +14,19 @@
      "It's a scary fish with lots of sharp teeth."
     ]
    ],
-   "zh": "你看過鯊魚嗎？他們有讓人害怕的尖銳牙齒。"
+   "zh": "你看過鯊魚嗎？他們有讓人害怕的尖銳牙齒。",
+   "t": [
+    [
+     19.82,
+     22.96
+    ]
+   ],
+   "e": [
+    [
+     22.43,
+     26.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "Recently, sharks have helped scientists find a forest on the ocean floor."
     ]
    ],
-   "zh": "但是最近，鯊魚幫助科學家找到一個海底森林！"
+   "zh": "但是最近，鯊魚幫助科學家找到一個海底森林！",
+   "t": [
+    [
+     32.52
+    ]
+   ],
+   "e": [
+    [
+     39.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +54,21 @@
      "That means it's not easy to study."
     ]
    ],
-   "zh": "科學家當時在尋找海草，海草長在深海中，要研究它很不容易。"
+   "zh": "科學家當時在尋找海草，海草長在深海中，要研究它很不容易。",
+   "t": [
+    [
+     47.02,
+     51.84,
+     57.0
+    ]
+   ],
+   "e": [
+    [
+     51.25,
+     56.29,
+     60.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +78,21 @@
      "Then they let the sharks go in the ocean."
     ]
    ],
-   "zh": "他們在鯊魚身上裝上攝影機，這樣子他們就可以看到鯊魚看到的東西，然後把鯊魚放回海中。"
+   "zh": "他們在鯊魚身上裝上攝影機，這樣子他們就可以看到鯊魚看到的東西，然後把鯊魚放回海中。",
+   "t": [
+    [
+     69.76,
+     73.16,
+     79.8
+    ]
+   ],
+   "e": [
+    [
+     72.93,
+     79.53,
+     83.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,19 @@
      "They saw a huge forest of seagrass on the ocean floor, the largest seagrass forest in the world."
     ]
    ],
-   "zh": "結果，他們在海底找到了一個全世界最大的海草森林！"
+   "zh": "結果，他們在海底找到了一個全世界最大的海草森林！",
+   "t": [
+    [
+     94.4,
+     101.06
+    ]
+   ],
+   "e": [
+    [
+     100.23,
+     110.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +122,19 @@
      "Too much CO2 in the air and water is the main cause of global warming."
     ]
    ],
-   "zh": "海草很重要，因為他們可以吸收二氧化碳。太多二氧化碳會讓地球暖化。"
+   "zh": "海草很重要，因為他們可以吸收二氧化碳。太多二氧化碳會讓地球暖化。",
+   "t": [
+    [
+     118.82,
+     125.48
+    ]
+   ],
+   "e": [
+    [
+     125.21,
+     131.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +143,19 @@
      "Now that we have found this seagrass forest, we can learn a lot, all thanks to those helpful sharks!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.98,
+     149.3
+    ]
+   ],
+   "e": [
+    [
+     148.95,
+     157.31
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +185,8 @@
       "en": "Okay, I'm going in.",
       "zh": "那我下水了。"
      }
-    ]
+    ],
+    "t": 169.88
    },
    {
     "word": "ocean",
@@ -113,7 +200,8 @@
       "en": "It's good, but there's something on the ocean floor.",
       "zh": "很好，但是海床上有東西。"
      }
-    ]
+    ],
+    "t": 190.96
    },
    {
     "word": "scary",
@@ -131,7 +219,8 @@
       "en": "Sounds scary.",
       "zh": "聽起來有點可怕。"
      }
-    ]
+    ],
+    "t": 204.54
    },
    {
     "word": "plant",
@@ -165,7 +254,8 @@
       "en": "plant",
       "zh": "植物"
      }
-    ]
+    ],
+    "t": 220.24
    }
   ]
  },
@@ -173,18 +263,22 @@
   {
    "q": "Where does seagrass grow? A: In the ocean B: On mountains C: On trees",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.5
   },
   {
    "q": "Why is seagrass important to study? A: It's interesting B: It's delicious C: It absorbs CO2",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 261.86
   },
   {
    "q": "What does CO2 cause? A: Seagrass B: Global warming C: Sharp teeth",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 276.41
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.919
 }

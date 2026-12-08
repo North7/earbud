@@ -15,7 +15,19 @@
      "It's also called ghost money."
     ]
    ],
-   "zh": "紙錢是活人燒給神明和已經過世的人使用，又叫做冥紙。"
+   "zh": "紙錢是活人燒給神明和已經過世的人使用，又叫做冥紙。",
+   "t": [
+    [
+     21.51,
+     26.13
+    ]
+   ],
+   "e": [
+    [
+     26.13,
+     28.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,21 @@
      "They burn silver joss paper for people who have passed away."
     ]
    ],
-   "zh": "金色的紙錢獻給神明，銀色的則獻給已經過世的人。"
+   "zh": "金色的紙錢獻給神明，銀色的則獻給已經過世的人。",
+   "t": [
+    [
+     36.27,
+     39.69,
+     43.19
+    ]
+   ],
+   "e": [
+    [
+     39.5,
+     42.84,
+     48.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +61,21 @@
      "It has been making joss paper for more than 100 years."
     ]
    ],
-   "zh": "大部分紙錢用機器做成，但新北市有一間店，堅持純手工製作超過 100 年。"
+   "zh": "大部分紙錢用機器做成，但新北市有一間店，堅持純手工製作超過 100 年。",
+   "t": [
+    [
+     55.13,
+     58.35,
+     62.41
+    ]
+   ],
+   "e": [
+    [
+     57.68,
+     62.04,
+     66.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,19 @@
      "But the workers put foil, paint, and red seals on each paper by hand."
     ]
    ],
-   "zh": "他們只用機器裁切紙張，其他包括一張張上錫箔、塗漆或蓋印，都是純手工!"
+   "zh": "他們只用機器裁切紙張，其他包括一張張上錫箔、塗漆或蓋印，都是純手工!",
+   "t": [
+    [
+     76.85,
+     81.79
+    ]
+   ],
+   "e": [
+    [
+     81.64,
+     88.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +108,25 @@
      "Tomb Sweeping Festival, Ghost Month, and other times, many people burn joss paper."
     ]
    ],
-   "zh": "每到新年、清明和鬼月，人們都需要燒紙錢，重視環保的老闆想到個好妙招!"
+   "zh": "每到新年、清明和鬼月，人們都需要燒紙錢，重視環保的老闆想到個好妙招!",
+   "t": [
+    [
+     99.53,
+     104.23
+    ],
+    [
+     106.27
+    ]
+   ],
+   "e": [
+    [
+     103.7,
+     106.27
+    ],
+    [
+     113.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +138,25 @@
      "Then less joss paper is burned!"
     ]
    ],
-   "zh": "用竹子做紙和特殊錫箔比較環保，紙上貼大張的錫箔代表金額更高，這樣就少燒一點紙錢。"
+   "zh": "用竹子做紙和特殊錫箔比較環保，紙上貼大張的錫箔代表金額更高，這樣就少燒一點紙錢。",
+   "t": [
+    [
+     121.41,
+     129.85,
+     132.73,
+     136.81,
+     140.77
+    ]
+   ],
+   "e": [
+    [
+     129.58,
+     132.36,
+     136.56,
+     140.77,
+     144.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +164,17 @@
      "This 100-year-old shop is making its joss paper better and better!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     156.17
+    ]
+   ],
+   "e": [
+    [
+     163.24
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +192,8 @@
       "en": "Because I want to give gods a bonus.",
       "zh": "因為我想給神明獎金。"
      }
-    ]
+    ],
+    "t": 172.27
    },
    {
     "word": "better",
@@ -112,7 +211,8 @@
       "en": "You did all the work and they got the money?",
       "zh": "你做所有的工作，拿錢卻是他們?"
      }
-    ]
+    ],
+    "t": 183.27
    },
    {
     "word": "ghost",
@@ -130,7 +230,8 @@
       "en": "You're right. My bad.",
       "zh": "你說得對。是我錯了。"
      }
-    ]
+    ],
+    "t": 199.09
    },
    {
     "word": "use",
@@ -156,7 +257,8 @@
       "en": "god",
       "zh": "神明 better更好的 ghost鬼魂 use使用"
      }
-    ]
+    ],
+    "t": 212.91
    }
   ]
  },
@@ -168,7 +270,8 @@
     "Money",
     "People"
    ],
-   "a": 0
+   "a": 0,
+   "t": 247.47
   },
   {
    "q": "What does the shop use a machine for?",
@@ -177,7 +280,8 @@
     "To cut many papers",
     "To dry many papers"
    ],
-   "a": 1
+   "a": 1,
+   "t": 258.54
   },
   {
    "q": "What does the shop do to help the environment?",
@@ -186,8 +290,10 @@
     "It uses bamboo paper.",
     "It grows bamboo."
    ],
-   "a": 1
+   "a": 1,
+   "t": 274.6
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

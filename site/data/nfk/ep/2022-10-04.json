@@ -15,7 +15,21 @@
      "Sometimes, you can see animals."
     ]
    ],
-   "zh": "你們喜歡搭火車嗎？搭火車可以看到山、森林，有時候還有動物。"
+   "zh": "你們喜歡搭火車嗎？搭火車可以看到山、森林，有時候還有動物。",
+   "t": [
+    [
+     19.71,
+     23.51,
+     29.19
+    ]
+   ],
+   "e": [
+    [
+     22.76,
+     29.19,
+     32.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,19 @@
      "A tortoise is a kind of turtle."
     ]
    ],
-   "zh": "在英國，有人搭火車的時候看到一隻陸龜！"
+   "zh": "在英國，有人搭火車的時候看到一隻陸龜！",
+   "t": [
+    [
+     39.39,
+     46.17
+    ]
+   ],
+   "e": [
+    [
+     45.96,
+     49.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +63,27 @@
      "You know what would happen if a train hits a tortoise?"
     ]
    ],
-   "zh": "這個人叫 Diane Akers，她搭火車的時候，看到一隻陸龜在鐵軌上。"
+   "zh": "這個人叫 Diane Akers，她搭火車的時候，看到一隻陸龜在鐵軌上。",
+   "t": [
+    [
+     54.69
+    ],
+    [
+     61.83,
+     65.07,
+     66.23
+    ]
+   ],
+   "e": [
+    [
+     61.36
+    ],
+    [
+     64.74,
+     65.94,
+     69.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +96,27 @@
      "Akers."
     ]
    ],
-   "zh": "別擔心，因為Diane，陸龜沒事！"
+   "zh": "別擔心，因為Diane，陸龜沒事！",
+   "t": [
+    [
+     78.54,
+     79.69,
+     81.83
+    ],
+    [
+     84.81
+    ]
+   ],
+   "e": [
+    [
+     79.6,
+     81.83,
+     84.81
+    ],
+    [
+     86.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +126,21 @@
      "When she got off the train, she talked to some railway workers."
     ]
    ],
-   "zh": "當她看到陸龜的時候，把牠拍照發上推特，下車以後也跟鐵路員工說了這件事。"
+   "zh": "當她看到陸龜的時候，把牠拍照發上推特，下車以後也跟鐵路員工說了這件事。",
+   "t": [
+    [
+     90.4,
+     94.72,
+     97.47
+    ]
+   ],
+   "e": [
+    [
+     94.56,
+     97.47,
+     103.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +150,21 @@
      "A piece was missing."
     ]
    ],
-   "zh": "後來他們在鐵軌上找到陸龜，牠的龜殼缺了一塊，有一點受傷。"
+   "zh": "後來他們在鐵軌上找到陸龜，牠的龜殼缺了一塊，有一點受傷。",
+   "t": [
+    [
+     103.63,
+     119.01,
+     121.59
+    ]
+   ],
+   "e": [
+    [
+     118.64,
+     121.3,
+     123.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +175,23 @@
      "But Clyde got out of the pet shop and went for a walk on the train tracks."
     ]
    ],
-   "zh": "後來他們發現這一隻陸龜叫做 Clyde，從寵物店逃走跑來這裡。"
+   "zh": "後來他們發現這一隻陸龜叫做 Clyde，從寵物店逃走跑來這裡。",
+   "t": [
+    [
+     130.99,
+     135.35,
+     136.33,
+     139.35
+    ]
+   ],
+   "e": [
+    [
+     135.16,
+     135.94,
+     139.22,
+     145.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +200,19 @@
      "I bet Clyde is glad too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     152.99,
+     155.67
+    ]
+   ],
+   "e": [
+    [
+     155.2,
+     157.6
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +234,8 @@
       "en": "Good idea! Let's go to a pet shop tonight.",
       "zh": "好主意，我們今晚就去寵物店吧。"
      }
-    ]
+    ],
+    "t": 166.23
    },
    {
     "word": "save",
@@ -134,7 +257,8 @@
       "en": "Absolutely!",
       "zh": "一定要的！"
      }
-    ]
+    ],
+    "t": 182.73
    },
    {
     "word": "train",
@@ -152,7 +276,8 @@
       "en": "It tells you which platform to go to.",
       "zh": "它會告訴你去哪個月台。"
      }
-    ]
+    ],
+    "t": 199.13
    },
    {
     "word": "get off",
@@ -190,7 +315,8 @@
       "en": "get off",
       "zh": "下車"
      }
-    ]
+    ],
+    "t": 213.97
    }
   ]
  },
@@ -198,18 +324,22 @@
   {
    "q": "Who first saw the tortoise named Clyde? A: A woman on a train B: A man working for the railway C: A woman in an animal hospital",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 246.35
   },
   {
    "q": "Where was the tortoise? A: On train tracks B: On a train C: In a forest",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.96
   },
   {
    "q": "Where does Clyde usually live? A: In the mountains B: In a railway station C: In a store that sells pets",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 275.08
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.914
 }

@@ -15,7 +15,21 @@
      "Thailand has spicy food, hot weather, and beautiful beaches."
     ]
    ],
-   "zh": "你有去過泰國嗎？泰國有辛辣的料理、炎熱天氣，還有美麗的海灘，很適合度假。"
+   "zh": "你有去過泰國嗎？泰國有辛辣的料理、炎熱天氣，還有美麗的海灘，很適合度假。",
+   "t": [
+    [
+     19.84,
+     21.9,
+     24.58
+    ]
+   ],
+   "e": [
+    [
+     21.61,
+     24.09,
+     29.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "It's a little car with only three wheels."
     ]
    ],
-   "zh": "泰國到處都有嘟嘟車。嘟嘟車是一種只有三個輪子的小車。"
+   "zh": "泰國到處都有嘟嘟車。嘟嘟車是一種只有三個輪子的小車。",
+   "t": [
+    [
+     39.36,
+     43.92,
+     45.22
+    ]
+   ],
+   "e": [
+    [
+     43.49,
+     45.11,
+     48.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "It's easy to find a tuk-tuk, and the driver will take you anywhere you want."
     ]
    ],
-   "zh": "嘟嘟車讓旅客來去方便快速，它很好找，而且司機會帶你去任何你想去的地方。"
+   "zh": "嘟嘟車讓旅客來去方便快速，它很好找，而且司機會帶你去任何你想去的地方。",
+   "t": [
+    [
+     56.42,
+     60.22
+    ]
+   ],
+   "e": [
+    [
+     59.89,
+     66.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "But they have two big problems..."
     ]
    ],
-   "zh": "嘟嘟車很有用，但它們有兩個大問題。"
+   "zh": "嘟嘟車很有用，但它們有兩個大問題。",
+   "t": [
+    [
+     75.34,
+     77.78
+    ]
+   ],
+   "e": [
+    [
+     77.67,
+     80.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +107,25 @@
      "That's why they're called \"tuk-tuks\"."
     ]
    ],
-   "zh": "第一，他們很吵！它們會發出「嘟嘟嘟」的噪音，所以才叫嘟嘟車。"
+   "zh": "第一，他們很吵！它們會發出「嘟嘟嘟」的噪音，所以才叫嘟嘟車。",
+   "t": [
+    [
+     82.58,
+     87.96
+    ],
+    [
+     91.58
+    ]
+   ],
+   "e": [
+    [
+     87.69,
+     91.58
+    ],
+    [
+     93.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +135,21 @@
      "These engines are noisy and dirty."
     ]
    ],
-   "zh": "它們會污染環境。 因為嘟嘟車的引擎又吵又髒，才會有這些問題。"
+   "zh": "它們會污染環境。 因為嘟嘟車的引擎又吵又髒，才會有這些問題。",
+   "t": [
+    [
+     98.66,
+     104.78,
+     108.12
+    ]
+   ],
+   "e": [
+    [
+     104.67,
+     108.12,
+     111.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "These tuk-tuks use electricity, not gas."
     ]
    ],
-   "zh": "但現在嘟嘟車變環保了，它們不再用汽油，而是電動的！"
+   "zh": "但現在嘟嘟車變環保了，它們不再用汽油，而是電動的！",
+   "t": [
+    [
+     119.1,
+     123.3
+    ]
+   ],
+   "e": [
+    [
+     123.11,
+     127.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +179,19 @@
      "Now people enjoy cleaner, fresher air, and they can enjoy the quieter sounds of Thailand, too."
     ]
    ],
-   "zh": "有了新的環保嘟嘟車，大家現在可以在泰國享受更新鮮的空氣，以及更安靜的環境了！"
+   "zh": "有了新的環保嘟嘟車，大家現在可以在泰國享受更新鮮的空氣，以及更安靜的環境了！",
+   "t": [
+    [
+     133.9,
+     137.28
+    ]
+   ],
+   "e": [
+    [
+     137.28,
+     145.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +200,19 @@
      "If you visit Thailand, give one of their new green tuk-tuks a try!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     153.4,
+     158.74
+    ]
+   ],
+   "e": [
+    [
+     158.74,
+     163.53
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +234,8 @@
       "en": "Are you talking about Vietnam?",
       "zh": "你在講越南嗎？"
      }
-    ]
+    ],
+    "t": 172.12
    },
    {
     "word": "problem",
@@ -136,7 +257,8 @@
       "en": "The problem is I'm too busy to take time off.",
       "zh": "問題是我太忙了，沒時間休假。"
      }
-    ]
+    ],
+    "t": 185.16
    },
    {
     "word": "air",
@@ -154,7 +276,8 @@
       "en": "So go and enjoy the sea air.",
       "zh": "所以去享受海風吧。"
      }
-    ]
+    ],
+    "t": 204.22
    },
    {
     "word": "anywhere",
@@ -188,7 +311,8 @@
       "en": "anywhere",
       "zh": "任何地方"
      }
-    ]
+    ],
+    "t": 216.64
    }
   ]
  },
@@ -196,18 +320,22 @@
   {
    "q": "How many wheels does a tuk-tuk have? A: Two wheels B: Three wheels C: Four wheels",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.59
   },
   {
    "q": "What are the new green tuk-tuks like? A: Clean and quiet B: Dirty and loud C: Big and slow",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.6
   },
   {
    "q": "What do the new green tuk-tuks use instead of gas? A: Pollution B: Spicy food C: Electricity",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 276.14
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.947
 }

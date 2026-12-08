@@ -17,7 +17,25 @@
      "Yes, there is a day for eating healthy!"
     ]
    ],
-   "zh": "今天是健康飲食日！"
+   "zh": "今天是健康飲食日！",
+   "t": [
+    [
+     19.49,
+     21.69
+    ],
+    [
+     24.81
+    ]
+   ],
+   "e": [
+    [
+     20.9,
+     24.24
+    ],
+    [
+     27.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +46,23 @@
      "Vegetables and fruits are great."
     ]
    ],
-   "zh": "你可以多吃蔬菜水果。"
+   "zh": "你可以多吃蔬菜水果。",
+   "t": [
+    [
+     33.09
+    ],
+    [
+     36.13
+    ]
+   ],
+   "e": [
+    [
+     35.64
+    ],
+    [
+     38.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +76,29 @@
      "Fruit juices - like orange juice and apple juice - also have lots and lots of sugar."
     ]
    ],
-   "zh": "要少喝汽水或果汁，裡面都有很多糖。"
+   "zh": "要少喝汽水或果汁，裡面都有很多糖。",
+   "t": [
+    [
+     41.67
+    ],
+    [
+     45.55
+    ],
+    [
+     48.17
+    ]
+   ],
+   "e": [
+    [
+     45.3
+    ],
+    [
+     47.92
+    ],
+    [
+     54.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +112,29 @@
      "Water is much better for you."
     ]
    ],
-   "zh": "太多糖對身體不好，會胖！喝水比較健康。"
+   "zh": "太多糖對身體不好，會胖！喝水比較健康。",
+   "t": [
+    [
+     59.83
+    ],
+    [
+     62.93
+    ],
+    [
+     68.03
+    ]
+   ],
+   "e": [
+    [
+     62.92
+    ],
+    [
+     67.66
+    ],
+    [
+     70.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +166,65 @@
      "They tried it in France too, but it didn't work there either."
     ]
    ],
-   "zh": "許多國家曾經試過對含糖飲料課稅。像墨西哥就沒有成功，因為人開始用巧克力跟糖果代替蘇打水。法國也曾經試過，也沒有用。"
+   "zh": "許多國家曾經試過對含糖飲料課稅。像墨西哥就沒有成功，因為人開始用巧克力跟糖果代替蘇打水。法國也曾經試過，也沒有用。",
+   "t": [
+    [
+     77.05
+    ],
+    [
+     81.87
+    ],
+    [
+     84.01
+    ],
+    [
+     86.21
+    ],
+    [
+     90.71
+    ],
+    [
+     93.21
+    ],
+    [
+     98.29
+    ],
+    [
+     102.49
+    ],
+    [
+     107.89
+    ]
+   ],
+   "e": [
+    [
+     81.62
+    ],
+    [
+     83.58
+    ],
+    [
+     85.34
+    ],
+    [
+     89.98
+    ],
+    [
+     92.66
+    ],
+    [
+     98.29
+    ],
+    [
+     102.22
+    ],
+    [
+     107.74
+    ],
+    [
+     113.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -99,7 +235,23 @@
      "We all have to try harder to eat healthier."
     ]
    ],
-   "zh": "加拿大的一個省九月開始對含糖飲料課稅了。"
+   "zh": "加拿大的一個省九月開始對含糖飲料課稅了。",
+   "t": [
+    [
+     131.35
+    ],
+    [
+     137.35
+    ]
+   ],
+   "e": [
+    [
+     137.0
+    ],
+    [
+     139.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -111,7 +263,25 @@
      "What do you think?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     162.55
+    ],
+    [
+     163.13,
+     163.42
+    ]
+   ],
+   "e": [
+    [
+     163.13
+    ],
+    [
+     163.63,
+     163.92
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -137,7 +307,8 @@
       "en": "I know, but I can't help it.",
       "zh": "我知道，就是忍不住。"
      }
-    ]
+    ],
+    "t": 163.71
    },
    {
     "word": "sugary",
@@ -151,7 +322,8 @@
       "en": "Well, sugar makes me happy.",
       "zh": "糖就是讓我開心。"
      }
-    ]
+    ],
+    "t": 182.13
    },
    {
     "word": "expensive",
@@ -169,7 +341,8 @@
       "en": "Yes, I would.",
       "zh": "會，我會。"
      }
-    ]
+    ],
+    "t": 194.55
    },
    {
     "word": "tax",
@@ -207,7 +380,8 @@
       "en": "tax",
       "zh": "稅"
      }
-    ]
+    ],
+    "t": 208.43
    }
   ]
  },
@@ -215,18 +389,22 @@
   {
    "q": "Why should people drink less soda to be healthy? A: Soda hurts the environment. B: Soda is expensive. C: Soda has lots of sugar.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 240.05
   },
   {
    "q": "What is true about orange juice? A: It has a lot of sugar. B: It has very little sugar. C: It has no sugar.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.85
   },
   {
    "q": "What did a province in Canada do? A: Make a new kind of sugary drink B: Stop selling sugary drinks C: Charge people more for sugary drinks",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 270.25
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.902
 }

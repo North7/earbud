@@ -14,7 +14,19 @@
      "The forest has flowers and grass, birds and animals, and lots and lots of.... trees."
     ]
    ],
-   "zh": "森林裡可以看到甚麼？有花、草、鳥兒、動物，還有很多很多樹。"
+   "zh": "森林裡可以看到甚麼？有花、草、鳥兒、動物，還有很多很多樹。",
+   "t": [
+    [
+     19.91,
+     22.97
+    ]
+   ],
+   "e": [
+    [
+     22.44,
+     30.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "In fact, scientists have just found the tallest tree in Taiwan."
     ]
    ],
-   "zh": "科學家最近發現了全台灣最高的樹！"
+   "zh": "科學家最近發現了全台灣最高的樹！",
+   "t": [
+    [
+     40.27,
+     47.37
+    ]
+   ],
+   "e": [
+    [
+     46.68,
+     53.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +62,31 @@
      "Right away, the tree hunters knew this tree was special."
     ]
    ],
-   "zh": "科學家們在新竹附近發現了一棵超高的樹，它叫「桃山神木」。"
+   "zh": "科學家們在新竹附近發現了一棵超高的樹，它叫「桃山神木」。",
+   "t": [
+    [
+     58.57,
+     60.09,
+     61.79,
+     66.11,
+     69.93
+    ],
+    [
+     73.39
+    ]
+   ],
+   "e": [
+    [
+     59.66,
+     61.68,
+     65.7,
+     69.2,
+     73.08
+    ],
+    [
+     78.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +96,21 @@
      "Finally, the climbers reached the top."
     ]
    ],
-   "zh": "他們決定爬樹，爬著爬著，穿過了綠葉和霧氣，終於登上了樹頂。"
+   "zh": "他們決定爬樹，爬著爬著，穿過了綠葉和霧氣，終於登上了樹頂。",
+   "t": [
+    [
+     86.33,
+     88.95,
+     91.89
+    ]
+   ],
+   "e": [
+    [
+     88.78,
+     91.62,
+     95.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +120,21 @@
      "That means it is not only the tallest tree in Taiwan, but also the tallest tree in all of East Asia!"
     ]
    ],
-   "zh": "測量的結果，這棵樹幾乎有80公尺高，它不只是全台灣最高的樹，而且是全東亞最高的！"
+   "zh": "測量的結果，這棵樹幾乎有80公尺高，它不只是全台灣最高的樹，而且是全東亞最高的！",
+   "t": [
+    [
+     103.47,
+     106.47,
+     110.25
+    ]
+   ],
+   "e": [
+    [
+     106.47,
+     110.0,
+     120.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +146,25 @@
      "No way!"
     ]
    ],
-   "zh": "這棵樹會被科學家砍下來嗎？不會！"
+   "zh": "這棵樹會被科學家砍下來嗎？不會！",
+   "t": [
+    [
+     132.43
+    ],
+    [
+     140.65,
+     143.37
+    ]
+   ],
+   "e": [
+    [
+     137.64
+    ],
+    [
+     143.14,
+     144.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +173,19 @@
      "In fact, they think there are even taller trees hidden in Taiwan's forests."
     ]
    ],
-   "zh": "科學家會保護還要研究這棵樹，他們也認為台灣的森林裡面可能還有更高的樹。"
+   "zh": "科學家會保護還要研究這棵樹，他們也認為台灣的森林裡面可能還有更高的樹。",
+   "t": [
+    [
+     147.95,
+     152.35
+    ]
+   ],
+   "e": [
+    [
+     152.26,
+     158.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +193,17 @@
      "Who knows what they will find?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     165.47
+    ]
+   ],
+   "e": [
+    [
+     178.59
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -113,7 +229,8 @@
       "en": "",
       "zh": "真不知道要幾年才長這麼高。"
      }
-    ]
+    ],
+    "t": 178.59
    },
    {
     "word": "top",
@@ -127,7 +244,8 @@
       "en": "No way! I could never reach the top.",
       "zh": "不想，我根本爬不到最上面。"
      }
-    ]
+    ],
+    "t": 197.19
    },
    {
     "word": "animal",
@@ -145,7 +263,8 @@
       "en": "Yeah, and bats and hawks.",
       "zh": "對，還有蝙蝠跟老鷹。"
      }
-    ]
+    ],
+    "t": 211.49
    },
    {
     "word": "tallest",
@@ -183,7 +302,8 @@
       "en": "tallest",
       "zh": "最高的"
      }
-    ]
+    ],
+    "t": 226.99
    }
   ]
  },
@@ -191,18 +311,22 @@
   {
    "q": "Where did scientists find the tallest tree? A: Near Hsinchu B: Near Hualien C: Near Alishan",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.69
   },
   {
    "q": "About how tall was the tree? A: 30 meters B: 50 meters C: 80 meters",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 268.01
   },
   {
    "q": "What will they do with the tree? A: Study it B: Cut it down C: Build a tree house",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 279.74
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

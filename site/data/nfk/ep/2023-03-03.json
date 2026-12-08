@@ -14,7 +14,19 @@
      "Let's talk about a wild animal that lives in a cold, icy place... the emperor penguin."
     ]
    ],
-   "zh": "今天是世界野生動物日。我們來談談生活在冷冰冰地方的野生動物... 皇帝企鵝。"
+   "zh": "今天是世界野生動物日。我們來談談生活在冷冰冰地方的野生動物... 皇帝企鵝。",
+   "t": [
+    [
+     19.54,
+     23.04
+    ]
+   ],
+   "e": [
+    [
+     22.81,
+     30.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "How can we learn more about these wild animals?"
     ]
    ],
-   "zh": "皇帝企鵝生活在南極洲。這是他們的家，那裡對人類來說太冷了。我們要怎麼樣做才能更了解這些野生動物呢？"
+   "zh": "皇帝企鵝生活在南極洲。這是他們的家，那裡對人類來說太冷了。我們要怎麼樣做才能更了解這些野生動物呢？",
+   "t": [
+    [
+     42.12,
+     45.2,
+     49.86
+    ]
+   ],
+   "e": [
+    [
+     44.63,
+     49.47,
+     53.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +60,21 @@
      "It can take photos of Earth."
     ]
    ],
-   "zh": "我們可以使用衛星。衛星高飛在天空中，可以拍攝地球的照片。"
+   "zh": "我們可以使用衛星。衛星高飛在天空中，可以拍攝地球的照片。",
+   "t": [
+    [
+     68.02,
+     70.62,
+     73.72
+    ]
+   ],
+   "e": [
+    [
+     70.19,
+     73.49,
+     75.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,21 @@
      "What was it?"
     ]
    ],
-   "zh": "科學家最近在查看南極洲的衛星照片時，看到一些奇怪的東西。他們在冰上看到一個小黑點，到底是什麼？"
+   "zh": "科學家最近在查看南極洲的衛星照片時，看到一些奇怪的東西。他們在冰上看到一個小黑點，到底是什麼？",
+   "t": [
+    [
+     83.16,
+     91.74,
+     94.74
+    ]
+   ],
+   "e": [
+    [
+     91.21,
+     94.45,
+     95.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "They were living on the ice together, catching fish to feed their babies."
     ]
    ],
-   "zh": "仔細看過之後，發現那個小點其實是一大群企鵝，大約有一千隻。他們一起生活在冰上，捕魚餵養企鵝寶寶。"
+   "zh": "仔細看過之後，發現那個小點其實是一大群企鵝，大約有一千隻。他們一起生活在冰上，捕魚餵養企鵝寶寶。",
+   "t": [
+    [
+     107.94,
+     116.1,
+     119.26
+    ]
+   ],
+   "e": [
+    [
+     115.61,
+     119.23,
+     123.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "There are fewer and fewer emperor penguins every year, so it's good news to find more."
     ]
    ],
-   "zh": "科學家很高興。皇帝企鵝的數量一年比一年少，所以能找到更多是個好消息。"
+   "zh": "科學家很高興。皇帝企鵝的數量一年比一年少，所以能找到更多是個好消息。",
+   "t": [
+    [
+     123.82,
+     139.06
+    ]
+   ],
+   "e": [
+    [
+     137.21,
+     146.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "Now scientists can study this wildlife, all thanks to the satellite photos!"
     ]
    ],
-   "zh": "現在科學家可以研究這種野生動物，這都要感謝衛星照片！"
+   "zh": "現在科學家可以研究這種野生動物，這都要感謝衛星照片！",
+   "t": [
+    [
+     156.96
+    ]
+   ],
+   "e": [
+    [
+     163.93
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +187,8 @@
       "en": "I have to get ready.",
       "zh": "我得要準備。"
      }
-    ]
+    ],
+    "t": 178.46
    },
    {
     "word": "mean",
@@ -111,7 +202,8 @@
       "en": "I mean we can't do that today.",
       "zh": "我意思是我們今天沒辦法上山。"
      }
-    ]
+    ],
+    "t": 200.62
    },
    {
     "word": "ice",
@@ -125,7 +217,8 @@
       "en": "I know. I told you it's not easy.",
       "zh": "我知道。我就跟你說這不容易。"
      }
-    ]
+    ],
+    "t": 215.48
    },
    {
     "word": "take photos",
@@ -159,7 +252,8 @@
       "en": "take photos",
       "zh": "拍照"
      }
-    ]
+    ],
+    "t": 226.52
    }
   ]
  },
@@ -167,18 +261,22 @@
   {
    "q": "Where do emperor penguins live? A: Australia B: Antarctica C: America",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 255.22
   },
   {
    "q": "What did scientists use to find the penguins? A: A satellite B: A submarine C: A soccer ball",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 266.02
   },
   {
    "q": "What day is today? A: Icy Cold Day B: Happy Penguin Day C: World Wildlife Day",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 278.5
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.939
 }

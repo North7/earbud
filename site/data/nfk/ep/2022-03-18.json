@@ -14,7 +14,19 @@
      "And you especially should never, ever draw on the paintings!"
     ]
    ],
-   "zh": "大家都知道不可以碰美術館裡面的東西，更不該在藝術品上畫畫！"
+   "zh": "大家都知道不可以碰美術館裡面的東西，更不該在藝術品上畫畫！",
+   "t": [
+    [
+     19.67,
+     27.37
+    ]
+   ],
+   "e": [
+    [
+     27.22,
+     34.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "Apparently, a guard decided to use a pen to draw on a painting that was hanging in the museum."
     ]
    ],
-   "zh": "在俄羅斯，有一間美術館的警衛，用原子筆在藝術品上畫畫。"
+   "zh": "在俄羅斯，有一間美術館的警衛，用原子筆在藝術品上畫畫。",
+   "t": [
+    [
+     42.17,
+     47.83,
+     58.37
+    ]
+   ],
+   "e": [
+    [
+     47.58,
+     58.06,
+     66.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "This painting was painted in the 1930s, which means it is very old, and it is worth about one-million U.S. dollars!"
     ]
    ],
-   "zh": "這幅畫價值大約一百萬美金。"
+   "zh": "這幅畫價值大約一百萬美金。",
+   "t": [
+    [
+     74.57
+    ]
+   ],
+   "e": [
+    [
+     86.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +77,19 @@
      "According to some newspapers, they say the guard did it because he was… bored."
     ]
    ],
-   "zh": "這個警衛會畫畫，竟然是因為太無聊！"
+   "zh": "這個警衛會畫畫，竟然是因為太無聊！",
+   "t": [
+    [
+     91.35,
+     96.75
+    ]
+   ],
+   "e": [
+    [
+     96.46,
+     103.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +101,25 @@
      "Fixing the painting will cost them about three thousand four hundred dollars though."
     ]
    ],
-   "zh": "幸好，專家說畫的痕跡不明顯，還可以修復，大概要花3400塊美金。"
+   "zh": "幸好，專家說畫的痕跡不明顯，還可以修復，大概要花3400塊美金。",
+   "t": [
+    [
+     109.01
+    ],
+    [
+     124.43,
+     134.51
+    ]
+   ],
+   "e": [
+    [
+     123.88
+    ],
+    [
+     134.51,
+     139.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +130,23 @@
      "Remember, no matter how bored you are at a museum, you are not allowed to draw on any of the artwork!"
     ]
    ],
-   "zh": "不可以唷！"
+   "zh": "不可以唷！",
+   "t": [
+    [
+     150.87
+    ],
+    [
+     155.95
+    ]
+   ],
+   "e": [
+    [
+     155.28
+    ],
+    [
+     165.74
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +168,8 @@
       "en": "I open the refrigerator.",
       "zh": "我打開冰箱。"
      }
-    ]
+    ],
+    "t": 172.21
    },
    {
     "word": "Draw",
@@ -108,7 +191,8 @@
       "en": "I'm drawing the sky over a forest fire.",
       "zh": "我在畫森林大火的天空。"
      }
-    ]
+    ],
+    "t": 185.45
    },
    {
     "word": "Problem",
@@ -130,7 +214,8 @@
       "en": "That is a big problem!",
       "zh": "確實是個大問題！"
      }
-    ]
+    ],
+    "t": 209.29
    },
    {
     "word": "Painting",
@@ -164,7 +249,8 @@
       "en": "painting",
       "zh": "油畫"
      }
-    ]
+    ],
+    "t": 220.31
    }
   ]
  },
@@ -176,7 +262,8 @@
     "South Africa",
     "Russia"
    ],
-   "a": 2
+   "a": 2,
+   "t": 250.77
   },
   {
    "q": "What happened to one of the paintings?",
@@ -185,7 +272,8 @@
     "Someone stole it",
     "Someone bought it"
    ],
-   "a": 0
+   "a": 0,
+   "t": 261.83
   },
   {
    "q": "Who drew on the painting?",
@@ -194,8 +282,10 @@
     "A visitor",
     "A thief"
    ],
-   "a": 0
+   "a": 0,
+   "t": 273.93
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

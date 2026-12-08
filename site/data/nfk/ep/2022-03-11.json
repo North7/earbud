@@ -17,7 +17,25 @@
      "A lot of restaurants sell fried chicken nuggets... it's a very popular food!"
     ]
    ],
-   "zh": "很多餐廳都有賣雞塊。"
+   "zh": "很多餐廳都有賣雞塊。",
+   "t": [
+    [
+     23.25,
+     24.83
+    ],
+    [
+     28.07
+    ]
+   ],
+   "e": [
+    [
+     24.46,
+     28.07
+    ],
+    [
+     34.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +45,21 @@
      "They made special chicken nuggets."
     ]
    ],
-   "zh": "現在有很多人不吃肉，所以有炸雞餐廳做了特別的雞塊。"
+   "zh": "現在有很多人不吃肉，所以有炸雞餐廳做了特別的雞塊。",
+   "t": [
+    [
+     35.79,
+     42.57,
+     47.81
+    ]
+   ],
+   "e": [
+    [
+     42.14,
+     47.4,
+     50.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +74,31 @@
      "They just say the nuggets are made from plants, and not animals."
     ]
    ],
-   "zh": "這個餐廳不用雞肉，而是用植物類的食材來做雞塊。"
+   "zh": "這個餐廳不用雞肉，而是用植物類的食材來做雞塊。",
+   "t": [
+    [
+     58.57,
+     61.41,
+     64.25,
+     65.31,
+     68.65,
+     73.15,
+     75.19,
+     83.91
+    ]
+   ],
+   "e": [
+    [
+     61.41,
+     64.25,
+     65.12,
+     68.34,
+     72.52,
+     75.04,
+     83.36,
+     88.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +107,19 @@
      "They also said they were similar to regular nuggets in texture."
     ]
    ],
-   "zh": "大家說這種雞塊的口感跟味道跟一般的雞塊差不多。"
+   "zh": "大家說這種雞塊的口感跟味道跟一般的雞塊差不多。",
+   "t": [
+    [
+     94.81,
+     101.11
+    ]
+   ],
+   "e": [
+    [
+     101.11,
+     106.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,23 @@
      "Maybe other restaurants will try this, too."
     ]
    ],
-   "zh": "餐廳還在測試，看看大家喜不喜歡吃，之後其他餐廳也有可能也會賣這種雞塊。"
+   "zh": "餐廳還在測試，看看大家喜不喜歡吃，之後其他餐廳也有可能也會賣這種雞塊。",
+   "t": [
+    [
+     112.79,
+     116.17,
+     120.01,
+     123.55
+    ]
+   ],
+   "e": [
+    [
+     115.66,
+     119.86,
+     122.56,
+     126.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +160,29 @@
      "What do you think?"
     ]
    ],
-   "zh": "也許是個好主意，你認為呢？"
+   "zh": "也許是個好主意，你認為呢？",
+   "t": [
+    [
+     135.59,
+     139.87,
+     141.71
+    ],
+    [
+     145.33,
+     152.51
+    ]
+   ],
+   "e": [
+    [
+     139.42,
+     141.26,
+     145.33
+    ],
+    [
+     152.26,
+     153.46
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +204,8 @@
       "en": "",
       "zh": "喜歡，我上星期也吃了好多炸雞。"
      }
-    ]
+    ],
+    "t": 165.19
    },
    {
     "word": "Popular",
@@ -112,7 +219,8 @@
       "en": "Well, the most popular snack is still French fries.",
       "zh": "最受歡迎的還是炸薯條。"
      }
-    ]
+    ],
+    "t": 179.73
    },
    {
     "word": "Plant",
@@ -130,7 +238,8 @@
       "en": "Exactly.",
       "zh": "正是。"
      }
-    ]
+    ],
+    "t": 192.67
    },
    {
     "word": "Similar",
@@ -164,7 +273,8 @@
       "en": "similar",
       "zh": "相似的"
      }
-    ]
+    ],
+    "t": 205.09
    }
   ]
  },
@@ -172,18 +282,22 @@
   {
    "q": "What did a fried chicken restaurant do? A: Stop selling all chicken B: Change its name C: Introduce some new food",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.52
   },
   {
    "q": "What did people say about the new chicken nuggets? A: They tasted like regular nuggets. B: They were very different from regular chicken. C: They didn't taste very good.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 252.71
   },
   {
    "q": "Which is true about the new chicken nuggets? A: This restaurant will sell them forever. B: They are not very healthy. C: The restaurant only sold them for a short time.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 268.71
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.953
 }

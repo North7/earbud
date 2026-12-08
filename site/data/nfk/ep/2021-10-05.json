@@ -16,7 +16,23 @@
      "Walrus... 海象。 They have long teeth called tusks, a bit like an elephant."
     ]
    ],
-   "zh": "海象有長長的牙齒，有點兒像大象。"
+   "zh": "海象有長長的牙齒，有點兒像大象。",
+   "t": [
+    [
+     20.43
+    ],
+    [
+     32.41
+    ]
+   ],
+   "e": [
+    [
+     28.58
+    ],
+    [
+     38.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +40,17 @@
      "They love the water and swimming, and they can grow really big!"
     ]
    ],
-   "zh": "牠們非常的愛玩水，游泳，而且身體會長很大ㄛ！"
+   "zh": "牠們非常的愛玩水，游泳，而且身體會長很大ㄛ！",
+   "t": [
+    [
+     44.57
+    ]
+   ],
+   "e": [
+    [
+     52.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "One walrus called Wally the Walrus, likes to visit a harbor in Ireland."
     ]
    ],
-   "zh": "有一頭名叫Wally的海象，喜歡去愛爾蘭的海港。"
+   "zh": "有一頭名叫Wally的海象，喜歡去愛爾蘭的海港。",
+   "t": [
+    [
+     63.31
+    ]
+   ],
+   "e": [
+    [
+     72.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +84,33 @@
      "Wally"
     ]
    ],
-   "zh": "累了想要休息，會爬上一艘船，但是牠太重了，有時候會把船弄破，甚至把船弄沉！"
+   "zh": "累了想要休息，會爬上一艘船，但是牠太重了，有時候會把船弄破，甚至把船弄沉！",
+   "t": [
+    [
+     72.68
+    ],
+    [
+     82.05,
+     90.53
+    ],
+    [
+     94.23,
+     104.69
+    ]
+   ],
+   "e": [
+    [
+     82.05
+    ],
+    [
+     90.18,
+     93.96
+    ],
+    [
+     102.64,
+     115.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,23 @@
      "So next time Wally comes to the harbor, they will give him a special sofa"
     ]
    ],
-   "zh": "that floats on the water! Wally下次再來海港，要給牠會漂浮的沙發！"
+   "zh": "that floats on the water! Wally下次再來海港，要給牠會漂浮的沙發！",
+   "t": [
+    [
+     115.15
+    ],
+    [
+     124.05
+    ]
+   ],
+   "e": [
+    [
+     123.26
+    ],
+    [
+     131.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "I think I'll take a little nap."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     134.55,
+     149.29
+    ]
+   ],
+   "e": [
+    [
+     148.26,
+     153.0
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +184,8 @@
       "en": "",
       "zh": "我想要坐在游泳池裡的漂浮沙發上。"
      }
-    ]
+    ],
+    "t": 165.19
    },
    {
     "word": "Rest",
@@ -112,7 +203,8 @@
       "en": "",
       "zh": "好啊，就在這裡有海景的地方休息吧。"
      }
-    ]
+    ],
+    "t": 182.75
    },
    {
     "word": "Boat",
@@ -134,7 +226,8 @@
       "en": "I hope it doesn't sink.",
       "zh": "希望它不要沉下去。"
      }
-    ]
+    ],
+    "t": 199.13
    },
    {
     "word": "Take a nap",
@@ -168,7 +261,8 @@
       "en": "take a nap",
       "zh": "小睡一下"
      }
-    ]
+    ],
+    "t": 216.83
    }
   ]
  },
@@ -180,7 +274,8 @@
     "A walrus",
     "A whale"
    ],
-   "a": -1
+   "a": -1,
+   "t": 242.15
   },
   {
    "q": "What is the animal's name?",
@@ -189,7 +284,8 @@
     "William",
     "Lucy"
    ],
-   "a": -1
+   "a": -1,
+   "t": 255.05
   },
   {
    "q": "What are people giving the animal?",
@@ -198,8 +294,10 @@
     "A floating sofa",
     "A soft bed"
    ],
-   "a": -1
+   "a": -1,
+   "t": 267.23
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.867
 }

@@ -17,7 +17,25 @@
      "Then, you can get money from the machine!"
     ]
    ],
-   "zh": "你有看過爸爸媽媽用提款機嗎？把卡片插進去，再打密碼，就可以把錢領出來！"
+   "zh": "你有看過爸爸媽媽用提款機嗎？把卡片插進去，再打密碼，就可以把錢領出來！",
+   "t": [
+    [
+     19.22
+    ],
+    [
+     25.32,
+     29.62
+    ]
+   ],
+   "e": [
+    [
+     24.45
+    ],
+    [
+     29.21,
+     32.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +49,29 @@
      "I don't think you can find an ATM on Yushan or Alishan or Hehuanshan…"
     ]
    ],
-   "zh": "台灣到處都有提款機，但是山裡面應該沒有吧！"
+   "zh": "台灣到處都有提款機，但是山裡面應該沒有吧！",
+   "t": [
+    [
+     42.48
+    ],
+    [
+     50.0
+    ],
+    [
+     58.74
+    ]
+   ],
+   "e": [
+    [
+     49.45
+    ],
+    [
+     58.74
+    ],
+    [
+     63.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +86,31 @@
      "4,500 meters is higher than Yushan or Alishan…it's higher than any mountain in Taiwan."
     ]
    ],
-   "zh": "可是在巴基斯坦的一座山上，有世界最高的提款機，它位在超過4500公尺高的地方！比台灣的所有山都還要高！"
+   "zh": "可是在巴基斯坦的一座山上，有世界最高的提款機，它位在超過4500公尺高的地方！比台灣的所有山都還要高！",
+   "t": [
+    [
+     73.06,
+     78.74
+    ],
+    [
+     80.7
+    ],
+    [
+     91.42
+    ]
+   ],
+   "e": [
+    [
+     78.29,
+     80.7
+    ],
+    [
+     91.13
+    ],
+    [
+     99.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,27 @@
      "Actually, that ATM is for Pakistan's soldiers."
     ]
    ],
-   "zh": "這種地方要提款機做甚麼呢？原來是給阿兵哥用的。"
+   "zh": "這種地方要提款機做甚麼呢？原來是給阿兵哥用的。",
+   "t": [
+    [
+     113.82,
+     118.14,
+     120.1
+    ],
+    [
+     122.06
+    ]
+   ],
+   "e": [
+    [
+     117.83,
+     120.1,
+     122.06
+    ],
+    [
+     125.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +151,17 @@
      "One side of the mountain is in Pakistan and the other side of the mountain is in China."
     ]
    ],
-   "zh": "這座山一邊屬於巴基斯坦，一邊是中國的。"
+   "zh": "這座山一邊屬於巴基斯坦，一邊是中國的。",
+   "t": [
+    [
+     131.68
+    ]
+   ],
+   "e": [
+    [
+     137.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +169,17 @@
      "The soldiers from Pakistan have to stay on the mountain, so the ATM is for them to get paid for their job."
     ]
    ],
-   "zh": "山上的阿兵哥，就用這台提款機領薪水。"
+   "zh": "山上的阿兵哥，就用這台提款機領薪水。",
+   "t": [
+    [
+     143.54
+    ]
+   ],
+   "e": [
+    [
+     150.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +188,19 @@
      "Cool!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.74,
+     163.5
+    ]
+   ],
+   "e": [
+    [
+     163.17,
+     164.57
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +226,8 @@
       "en": "But of course, Jade Mountain is the highest.",
       "zh": "不過當然玉山是最高的。"
      }
-    ]
+    ],
+    "t": 175.4
    },
    {
     "word": "bank card",
@@ -160,7 +277,8 @@
       "en": "bank card",
       "zh": "銀行卡"
      }
-    ]
+    ],
+    "t": 198.32
    }
   ]
  },
@@ -168,18 +286,22 @@
   {
    "q": "Where is the ATM in this story? A: On a mountain in Pakistan B: On a beach in China C: On a hill in Taichung",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.1
   },
   {
    "q": "What can you get from an ATM? A: Soldiers B: Money C: Goats",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.95
   },
   {
    "q": "How tall is the mountain in Pakistan? A: More than 4,500 meters B: Less than 4,500 meters C: Nearly 4,500 meters",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.26
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.901
 }

@@ -16,7 +16,21 @@
      "Dropping to the floor can keep us safe."
     ]
    ],
-   "zh": "地震不能預測，但我們知道怎麼應對，要趕快蹲到地上，找東西掩護並抓緊!"
+   "zh": "地震不能預測，但我們知道怎麼應對，要趕快蹲到地上，找東西掩護並抓緊!",
+   "t": [
+    [
+     22.38,
+     26.6,
+     36.1
+    ]
+   ],
+   "e": [
+    [
+     26.23,
+     35.81,
+     39.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +43,27 @@
      "They lie down together!"
     ]
    ],
-   "zh": "一個男人拍攝魚群，他拍到在地震發生的時候，魚群迅速下降，一起躺在海底。"
+   "zh": "一個男人拍攝魚群，他拍到在地震發生的時候，魚群迅速下降，一起躺在海底。",
+   "t": [
+    [
+     47.96,
+     51.88,
+     55.24,
+     57.64,
+     58.64,
+     63.0
+    ]
+   ],
+   "e": [
+    [
+     51.49,
+     54.51,
+     56.91,
+     58.64,
+     62.53,
+     64.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,21 @@
      "Dropping to the ocean floor can keep fish safe from these waves."
     ]
    ],
-   "zh": "地震來的時候會掀起大浪，魚貼近海底會比較安全，和我們蹲到地上一樣。"
+   "zh": "地震來的時候會掀起大浪，魚貼近海底會比較安全，和我們蹲到地上一樣。",
+   "t": [
+    [
+     75.42,
+     81.48,
+     86.54
+    ]
+   ],
+   "e": [
+    [
+     80.67,
+     86.13,
+     91.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +98,23 @@
      "They don't lie on the ocean floor together."
     ]
    ],
-   "zh": "這個現象非常奇怪，魚群平常每天一起移動，但絕不會躺著休息。"
+   "zh": "這個現象非常奇怪，魚群平常每天一起移動，但絕不會躺著休息。",
+   "t": [
+    [
+     92.84,
+     108.7,
+     112.02,
+     115.02
+    ]
+   ],
+   "e": [
+    [
+     108.7,
+     111.93,
+     114.63,
+     118.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +124,21 @@
      "Maybe they will learn how fish feel an earthquake coming."
     ]
    ],
-   "zh": "科學家認為魚可能可以預測地震，也許我們能向牠們學習!"
+   "zh": "科學家認為魚可能可以預測地震，也許我們能向牠們學習!",
+   "t": [
+    [
+     127.1,
+     134.22,
+     135.76
+    ]
+   ],
+   "e": [
+    [
+     133.85,
+     135.76,
+     142.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,17 @@
      "If scientists can tell us when earthquakes are coming, we'll be safer, thanks to fish!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.22
+    ]
+   ],
+   "e": [
+    [
+     157.67
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +182,8 @@
       "en": "Should we get under the desk?",
       "zh": "我們要躲在桌子底下嗎?"
      }
-    ]
+    ],
+    "t": 166.62
    },
    {
     "word": "lie down",
@@ -116,7 +205,8 @@
       "en": "I think I need to lie down.",
       "zh": "我覺得我需要躺下來。"
      }
-    ]
+    ],
+    "t": 179.7
    },
    {
     "word": "strange",
@@ -134,7 +224,8 @@
       "en": "No, it's not. It's what the scientists say.",
       "zh": "不會，科學家都那樣說。"
      }
-    ]
+    ],
+    "t": 194.04
    },
    {
     "word": "happen",
@@ -156,7 +247,8 @@
       "en": "feel",
       "zh": "感覺 lie down躺下來 strange奇怪的 happen發生"
      }
-    ]
+    ],
+    "t": 210.91
    }
   ]
  },
@@ -168,7 +260,8 @@
     "Drop, cover, and make waves",
     "Drop, cover, and hold on"
    ],
-   "a": 2
+   "a": 2,
+   "t": 243.28
   },
   {
    "q": "What was a man doing when an earthquake happened?",
@@ -177,7 +270,8 @@
     "Filming fish",
     "Dropping fish"
    ],
-   "a": 1
+   "a": 1,
+   "t": 261.76
   },
   {
    "q": "What do these fish do every day?",
@@ -186,8 +280,10 @@
     "Lie together at night",
     "Lie on the ocean floor"
    ],
-   "a": 0
+   "a": 0,
+   "t": 274.81
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.974
 }

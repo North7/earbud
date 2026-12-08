@@ -17,7 +17,25 @@
      "The Olympics has many different events and many of the world's most amazing athletes go to compete for medals."
     ]
    ],
-   "zh": "世界上最強的運動員，都想參加奧運比賽，爭取獎牌。"
+   "zh": "世界上最強的運動員，都想參加奧運比賽，爭取獎牌。",
+   "t": [
+    [
+     20.54,
+     21.38
+    ],
+    [
+     27.06
+    ]
+   ],
+   "e": [
+    [
+     21.13,
+     25.05
+    ],
+    [
+     38.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +45,21 @@
      "And people that come third get bronze medals. 第一名會得到金牌,"
     ]
    ],
-   "zh": "第二名銀牌, 第三名銅牌。"
+   "zh": "第二名銀牌, 第三名銅牌。",
+   "t": [
+    [
+     44.4,
+     49.14,
+     54.24
+    ]
+   ],
+   "e": [
+    [
+     49.14,
+     53.73,
+     58.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,25 @@
      "This summer's Olympics was the best ever for athletes from"
     ]
    ],
-   "zh": "Taiwan! 本屆奧運，是台灣得到最多獎牌的一次！"
+   "zh": "Taiwan! 本屆奧運，是台灣得到最多獎牌的一次！",
+   "t": [
+    [
+     60.1
+    ],
+    [
+     65.96,
+     68.54
+    ]
+   ],
+   "e": [
+    [
+     65.96
+    ],
+    [
+     68.43,
+     74.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,17 @@
      "They won two gold medals, four silver medals and six bronze medals."
     ]
    ],
-   "zh": "我們榮獲兩面金牌, 四面銀牌, 還有六面銅牌！"
+   "zh": "我們榮獲兩面金牌, 四面銀牌, 還有六面銅牌！",
+   "t": [
+    [
+     79.32
+    ]
+   ],
+   "e": [
+    [
+     88.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "They won medals in 贏得獎牌的項目有 taekwondo 跆拳道 and karate 空手道, gymnastics 體操, and table tennis 桌球, judo 柔道 and boxing 拳擊, weightlifting 舉重, and badminton 羽球, and in archery 射箭, and golf"
     ]
    ],
-   "zh": "高爾夫球！"
+   "zh": "高爾夫球！",
+   "t": [
+    [
+     93.58
+    ]
+   ],
+   "e": [
+    [
+     132.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +134,19 @@
      "I already can't wait until the next Olympics in Paris in 2024! 我已經等不及想看2024年巴黎奧運了！"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     135.0,
+     140.74
+    ]
+   ],
+   "e": [
+    [
+     140.37,
+     146.97
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +168,8 @@
       "en": "Boxing.",
       "zh": "拳擊。"
      }
-    ]
+    ],
+    "t": 162.68
    },
    {
     "word": "Silver",
@@ -100,7 +183,8 @@
       "en": "Yeah, she won a silver medal, didn't she?",
       "zh": "她獲得銀牌，不是嗎？"
      }
-    ]
+    ],
+    "t": 182.6
    },
    {
     "word": "Win",
@@ -114,7 +198,8 @@
       "en": "Okay, Ryan, you're just lucky!",
       "zh": "好啦，萊恩，你只是運氣好。"
      }
-    ]
+    ],
+    "t": 193.46
    },
    {
     "word": "Olympics",
@@ -148,7 +233,8 @@
       "en": "Olympics",
       "zh": "奧運"
      }
-    ]
+    ],
+    "t": 205.24
    }
   ]
  },
@@ -160,7 +246,8 @@
     "A silver medal",
     "A bronze medal"
    ],
-   "a": -1
+   "a": -1,
+   "t": 239.48
   },
   {
    "q": "In which of these events did an athlete from Taiwan win a medal?",
@@ -169,7 +256,8 @@
     "Badminton",
     "Cycling"
    ],
-   "a": -1
+   "a": -1,
+   "t": 255.36
   },
   {
    "q": "Where will the next Olympics be held?",
@@ -178,8 +266,10 @@
     "New York",
     "Sydney"
    ],
-   "a": -1
+   "a": -1,
+   "t": 269.07
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.857
 }

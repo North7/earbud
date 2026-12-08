@@ -15,7 +15,21 @@
      "Have you ever heard of a poisonous bird?"
     ]
    ],
-   "zh": "你們有聽過有毒的鳥嗎？"
+   "zh": "你們有聽過有毒的鳥嗎？",
+   "t": [
+    [
+     19.06,
+     21.2,
+     23.64
+    ]
+   ],
+   "e": [
+    [
+     20.43,
+     22.87,
+     27.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,19 @@
      "It lives in a country called Papua New Guinea."
     ]
    ],
-   "zh": "這種鳥小小的，有黑色跟橘色的毛，住在一個叫做巴布亞紐幾內亞的國家。"
+   "zh": "這種鳥小小的，有黑色跟橘色的毛，住在一個叫做巴布亞紐幾內亞的國家。",
+   "t": [
+    [
+     31.34,
+     34.88
+    ]
+   ],
+   "e": [
+    [
+     34.49,
+     39.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +65,31 @@
      "But he got the poisonous orange and black bird instead."
     ]
    ],
-   "zh": "這一隻鳥是怎麼被發現的呢？科學家本來要抓另外一種鳥，結果抓到這一隻有毒的鳥。"
+   "zh": "這一隻鳥是怎麼被發現的呢？科學家本來要抓另外一種鳥，結果抓到這一隻有毒的鳥。",
+   "t": [
+    [
+     44.55,
+     54.22
+    ],
+    [
+     57.5,
+     62.04,
+     66.52,
+     70.36
+    ]
+   ],
+   "e": [
+    [
+     54.22,
+     56.85
+    ],
+    [
+     61.61,
+     66.25,
+     69.99,
+     74.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,23 @@
      "Ouch!"
     ]
    ],
-   "zh": "當他要把這一隻鳥從網子抓出來時，他被咬又被抓傷。"
+   "zh": "當他要把這一隻鳥從網子抓出來時，他被咬又被抓傷。",
+   "t": [
+    [
+     84.9,
+     88.1,
+     91.48,
+     95.72
+    ]
+   ],
+   "e": [
+    [
+     87.47,
+     90.89,
+     95.37,
+     96.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,25 @@
      "That's how he found out the bird was poisonous."
     ]
    ],
-   "zh": "科學家把受了傷的手放進嘴巴舔，結果嘴巴變得麻麻燙燙的。"
+   "zh": "科學家把受了傷的手放進嘴巴舔，結果嘴巴變得麻麻燙燙的。",
+   "t": [
+    [
+     104.64
+    ],
+    [
+     115.36,
+     119.38
+    ]
+   ],
+   "e": [
+    [
+     115.07
+    ],
+    [
+     118.73,
+     122.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +154,17 @@
      "Luckily, the bird wasn't very poisonous, so he wasn't hurt badly."
     ]
    ],
-   "zh": "幸好這隻鳥沒有很毒，他才沒有怎樣。"
+   "zh": "幸好這隻鳥沒有很毒，他才沒有怎樣。",
+   "t": [
+    [
+     132.86
+    ]
+   ],
+   "e": [
+    [
+     139.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +172,17 @@
      "Remember, if you go to Papua New Guinea, don't touch that orange and black bird!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.38
+    ]
+   ],
+   "e": [
+    [
+     151.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +204,8 @@
       "en": "Very good!",
       "zh": "很棒喔！"
      }
-    ]
+    ],
+    "t": 160.2
    },
    {
     "word": "poisonous",
@@ -118,7 +223,8 @@
       "en": "You're right again!",
       "zh": "你又答對了！"
      }
-    ]
+    ],
+    "t": 177.04
    },
    {
     "word": "catch",
@@ -136,7 +242,8 @@
       "en": "I can catch mosquitos.",
       "zh": "我會抓蚊子。"
      }
-    ]
+    ],
+    "t": 193.46
    },
    {
     "word": "net",
@@ -174,7 +281,8 @@
       "en": "net",
       "zh": "網子"
      }
-    ]
+    ],
+    "t": 205.12
    }
   ]
  },
@@ -182,18 +290,22 @@
   {
    "q": "Where was the poisonous bird caught? A: In a nest B: In a tree C: In the mountains",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 241.92
   },
   {
    "q": "In which country was the poisonous bird found? A: Taiwan B: Papua New Guinea C: Canada",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 254.24
   },
   {
    "q": "How did the scientist know the bird was poisonous? A: It bit his fingers B: It bit his mouth C: It licked his hand",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 267.38
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.936
 }

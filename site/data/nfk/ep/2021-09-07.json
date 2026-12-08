@@ -18,7 +18,27 @@
      "Hmm… pizza might"
     ]
    ],
-   "zh": "be a good idea! 吃披薩應該不錯吧！"
+   "zh": "be a good idea! 吃披薩應該不錯吧！",
+   "t": [
+    [
+     21.85,
+     24.75
+    ],
+    [
+     33.15,
+     47.74
+    ]
+   ],
+   "e": [
+    [
+     23.12,
+     28.58
+    ],
+    [
+     44.92,
+     48.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +50,25 @@
      "They're trying to gather information on customers to guess what people feel like eating before"
     ]
    ],
-   "zh": "they even order anything! 你還沒有點餐，餐廳已經知道你想吃甚麼了。"
+   "zh": "they even order anything! 你還沒有點餐，餐廳已經知道你想吃甚麼了。",
+   "t": [
+    [
+     53.3
+    ],
+    [
+     62.4,
+     68.88
+    ]
+   ],
+   "e": [
+    [
+     62.09
+    ],
+    [
+     68.37,
+     77.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,23 @@
      "And if the restaurant learns that I like to order pepperoni pizza on rainy days, then when it rains in the future, the restaurant might offer me pepperoni pizza… before I even ask!"
     ]
    ],
-   "zh": "以後每次碰到下雨，那家餐廳就知道我要點披薩了，我都不用講。"
+   "zh": "以後每次碰到下雨，那家餐廳就知道我要點披薩了，我都不用講。",
+   "t": [
+    [
+     87.82
+    ],
+    [
+     102.26
+    ]
+   ],
+   "e": [
+    [
+     101.75
+    ],
+    [
+     119.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "How cool is that? 很酷吧？ If more restaurants do this, I won't have to think about what I want in the future, they can just tell me!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     128.3
+    ]
+   ],
+   "e": [
+    [
+     140.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -75,7 +139,8 @@
       "en": "",
       "zh": "我也是，不過那些餐廳可能很貴。"
      }
-    ]
+    ],
+    "t": 141.88
    },
    {
     "word": "Order",
@@ -89,7 +154,8 @@
       "en": "Uh… Grilled fish looks nice.",
       "zh": "烤魚看起來很不錯。"
      }
-    ]
+    ],
+    "t": 171.06
    },
    {
     "word": "Information",
@@ -107,7 +173,8 @@
       "en": "No. On where to eat it.",
       "zh": "不，是要去哪裡吃。"
      }
-    ]
+    ],
+    "t": 183.36
    },
    {
     "word": "Rain",
@@ -141,7 +208,8 @@
       "en": "rain",
       "zh": "下雨"
      }
-    ]
+    ],
+    "t": 203.12
    }
   ]
  },
@@ -153,7 +221,8 @@
     "A pizza restaurant",
     "A hamburger restaurant"
    ],
-   "a": 1
+   "a": 1,
+   "t": 231.1
   },
   {
    "q": "What does the restaurant want to do?",
@@ -162,7 +231,8 @@
     "Put more cheese on pizza",
     "Serve more Coke"
    ],
-   "a": 0
+   "a": 0,
+   "t": 248.21
   },
   {
    "q": "What does the narrator decide to order in this story?",
@@ -171,8 +241,10 @@
     "Thai food",
     "Pizza"
    ],
-   "a": 2
+   "a": 2,
+   "t": 266.27
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.912
 }

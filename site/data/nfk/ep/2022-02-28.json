@@ -14,7 +14,19 @@
      "Planes are very fast and convenient."
     ]
    ],
-   "zh": "搭飛機旅行很快而且很方便。"
+   "zh": "搭飛機旅行很快而且很方便。",
+   "t": [
+    [
+     19.66,
+     27.71
+    ]
+   ],
+   "e": [
+    [
+     24.19,
+     30.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "Jet fuel creates a lot of pollution."
     ]
    ],
-   "zh": "但是飛機使用的燃料會製造很多污染。"
+   "zh": "但是飛機使用的燃料會製造很多污染。",
+   "t": [
+    [
+     36.09,
+     40.35,
+     43.11,
+     45.73
+    ]
+   ],
+   "e": [
+    [
+     40.04,
+     42.32,
+     45.54,
+     49.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "Companies are making a special jet fuel from plants."
     ]
    ],
-   "zh": "有公司用植物來做噴射機的燃料。"
+   "zh": "有公司用植物來做噴射機的燃料。",
+   "t": [
+    [
+     55.21,
+     57.87
+    ]
+   ],
+   "e": [
+    [
+     57.66,
+     62.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,21 @@
      "Yes, corn... the yellow vegetable a lot of people like to eat."
     ]
    ],
-   "zh": "這些燃料是用玉米做的。"
+   "zh": "這些燃料是用玉米做的。",
+   "t": [
+    [
+     67.23,
+     73.67,
+     77.49
+    ]
+   ],
+   "e": [
+    [
+     73.12,
+     76.58,
+     82.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "It was the first time a plane used jet fuel made from a plant."
     ]
    ],
-   "zh": "這是第一次有飛機使用植物做的燃料。"
+   "zh": "這是第一次有飛機使用植物做的燃料。",
+   "t": [
+    [
+     86.84,
+     95.5
+    ]
+   ],
+   "e": [
+    [
+     94.97,
+     100.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,19 @@
      "If something \"makes history,\" it is the first time it is ever done."
     ]
    ],
-   "zh": "這架飛機創造了歷史。"
+   "zh": "這架飛機創造了歷史。",
+   "t": [
+    [
+     101.14,
+     107.96
+    ]
+   ],
+   "e": [
+    [
+     107.96,
+     114.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +149,19 @@
      "This means it doesn't hurt the environment."
     ]
    ],
-   "zh": "植物做的噴射機燃料乾淨又環保。"
+   "zh": "植物做的噴射機燃料乾淨又環保。",
+   "t": [
+    [
+     118.68,
+     123.42
+    ]
+   ],
+   "e": [
+    [
+     122.83,
+     126.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +171,21 @@
      "That would be great!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     132.5,
+     136.56,
+     144.68
+    ]
+   ],
+   "e": [
+    [
+     136.56,
+     144.29,
+     146.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +203,8 @@
       "en": "By plane? Most people are taking trains now.",
       "zh": "搭飛機？大部分人現在都坐火車了。"
      }
-    ]
+    ],
+    "t": 159.54
    },
    {
     "word": "Fuel",
@@ -113,7 +218,8 @@
       "en": "Well, it's cleaner than gasoline.",
       "zh": "這個嘛，它比汽油乾淨。"
      }
-    ]
+    ],
+    "t": 175.86
    },
    {
     "word": "Plant",
@@ -131,7 +237,8 @@
       "en": "Like corn, sunflower and soybean.",
       "zh": "例如玉米，向日葵和大豆。"
      }
-    ]
+    ],
+    "t": 189.78
    },
    {
     "word": "Clean",
@@ -169,7 +276,8 @@
       "en": "clean",
       "zh": "乾淨的"
      }
-    ]
+    ],
+    "t": 206.6
    }
   ]
  },
@@ -177,18 +285,22 @@
   {
    "q": "What was the special jet fuel made from? A: A drink B: A meat C: A vegetable",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 240.76
   },
   {
    "q": "What country did the plane fly in? A: The United States B: Canada C: Mexico",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 252.8
   },
   {
    "q": "What does \"make history\" mean? A: Study the past B: Do something for the first time C: Help the environment",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 264.58
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.926
 }

@@ -13,7 +13,17 @@
      "Today is Public Radio Broadcasting Day."
     ]
    ],
-   "zh": "今天是世界無線電日！"
+   "zh": "今天是世界無線電日！",
+   "t": [
+    [
+     19.24
+    ]
+   ],
+   "e": [
+    [
+     22.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "The radio has many programs: music, news, and education."
     ]
    ],
-   "zh": "收音機會播放音樂、新聞，還有教育節目。"
+   "zh": "收音機會播放音樂、新聞，還有教育節目。",
+   "t": [
+    [
+     25.56
+    ]
+   ],
+   "e": [
+    [
+     32.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +52,23 @@
      "Afghanistan."
     ]
    ],
-   "zh": "我們來聊聊阿富汗的廣播節目！"
+   "zh": "我們來聊聊阿富汗的廣播節目！",
+   "t": [
+    [
+     32.8
+    ],
+    [
+     44.24
+    ]
+   ],
+   "e": [
+    [
+     44.24
+    ],
+    [
+     45.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +80,25 @@
      "The law says girls can't go to school."
     ]
    ],
-   "zh": "最近，阿富汗的新法律規定女孩不能上學。"
+   "zh": "最近，阿富汗的新法律規定女孩不能上學。",
+   "t": [
+    [
+     49.34,
+     52.7
+    ],
+    [
+     57.24
+    ]
+   ],
+   "e": [
+    [
+     52.7,
+     56.97
+    ],
+    [
+     60.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "If they can't go to school, how can they keep learning?"
     ]
    ],
-   "zh": "女孩子們想推翻這項法律，但是現在她們必須待在家裡，但如果不去上學，要怎麼學習呢？"
+   "zh": "女孩子們想推翻這項法律，但是現在她們必須待在家裡，但如果不去上學，要怎麼學習呢？",
+   "t": [
+    [
+     66.98,
+     73.02
+    ]
+   ],
+   "e": [
+    [
+     72.69,
+     76.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +129,21 @@
      "Students can listen to the radio at home to learn math, science and other subjects."
     ]
    ],
-   "zh": "答案是收音機廣播！有一些阿富汗的電台開始每天開課，只要打開收音機就可以學數學、科學等等的科目。"
+   "zh": "答案是收音機廣播！有一些阿富汗的電台開始每天開課，只要打開收音機就可以學數學、科學等等的科目。",
+   "t": [
+    [
+     87.26,
+     89.68,
+     95.5
+    ]
+   ],
+   "e": [
+    [
+     89.29,
+     95.35,
+     102.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +152,19 @@
      "Girls can even call in to the stations to talk about their problems."
     ]
    ],
-   "zh": "有時候會在節目中讀課文，教大家閱讀。這些女孩子們還可以打電話到電台問問題。"
+   "zh": "有時候會在節目中讀課文，教大家閱讀。這些女孩子們還可以打電話到電台問問題。",
+   "t": [
+    [
+     115.92,
+     121.48
+    ]
+   ],
+   "e": [
+    [
+     121.11,
+     126.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +175,23 @@
      "Afghanistan."
     ]
    ],
-   "zh": "管理電台的女士們說，想要給女孩子們一個機會，因為她們的未來就是阿富汗的未來。"
+   "zh": "管理電台的女士們說，想要給女孩子們一個機會，因為她們的未來就是阿富汗的未來。",
+   "t": [
+    [
+     136.32
+    ],
+    [
+     142.16
+    ]
+   ],
+   "e": [
+    [
+     142.16
+    ],
+    [
+     143.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +199,17 @@
      "Today, on Public Radio Broadcasting Day, let's remember that radio can make a difference."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     152.92
+    ]
+   ],
+   "e": [
+    [
+     160.23
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -109,7 +227,8 @@
       "en": "No, I'm staying at home.",
       "zh": "對，我待在家。"
      }
-    ]
+    ],
+    "t": 170.64
    },
    {
     "word": "math",
@@ -131,7 +250,8 @@
       "en": "No, I listen to the radio.",
       "zh": "不，我會聽收音機。"
      }
-    ]
+    ],
+    "t": 182.86
    },
    {
     "word": "program",
@@ -149,7 +269,8 @@
       "en": "Are you kidding? Of course I can.",
       "zh": "開玩笑，當然可以。"
      }
-    ]
+    ],
+    "t": 201.64
    },
    {
     "word": "learn",
@@ -183,7 +304,8 @@
       "en": "learn",
       "zh": "學習"
      }
-    ]
+    ],
+    "t": 211.02
    }
   ]
  },
@@ -191,18 +313,22 @@
   {
    "q": "What country does not let girls go to school? A: Australia B: Argentina C: Afghanistan",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 248.66
   },
   {
    "q": "What do these radio stations want to give girls? A: A house B: An education C: A rest",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.72
   },
   {
    "q": "What day is today? A: Public Radio Broadcasting Day B: World Computer Day C: Valentine's Day",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.77
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.908
 }

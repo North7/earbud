@@ -15,7 +15,21 @@
      "An asteroid is a big rock in space."
     ]
    ],
-   "zh": "我們今天來聊聊小行星！"
+   "zh": "我們今天來聊聊小行星！",
+   "t": [
+    [
+     18.89,
+     20.87,
+     24.45
+    ]
+   ],
+   "e": [
+    [
+     20.22,
+     23.66,
+     27.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "If it were big enough, it would cause lots of trouble!"
     ]
    ],
-   "zh": "學家擔心小行星未來會撞到地球。如果小行星太大，我們就有麻煩了！"
+   "zh": "學家擔心小行星未來會撞到地球。如果小行星太大，我們就有麻煩了！",
+   "t": [
+    [
+     31.53,
+     37.59,
+     41.75
+    ]
+   ],
+   "e": [
+    [
+     36.64,
+     41.75,
+     45.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "Scientists think an asteroid hit the earth about 66 million years ago and killed them."
     ]
    ],
-   "zh": "科學家認為有一顆小行星在六千六百萬年前撞到地球，把恐龍殺死了。"
+   "zh": "科學家認為有一顆小行星在六千六百萬年前撞到地球，把恐龍殺死了。",
+   "t": [
+    [
+     54.11,
+     57.79
+    ]
+   ],
+   "e": [
+    [
+     56.2,
+     65.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "But what about in the future?"
     ]
    ],
-   "zh": "現在沒有小行星會撞到地球，但是以後呢？"
+   "zh": "現在沒有小行星會撞到地球，但是以後呢？",
+   "t": [
+    [
+     74.83,
+     80.65
+    ]
+   ],
+   "e": [
+    [
+     80.36,
+     83.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +105,21 @@
      "NASA sent a rocket to hit an asteroid in space as a test."
     ]
    ],
-   "zh": "不用擔心，美國太空總署 NASA 測試了用火箭撞擊小行星。"
+   "zh": "不用擔心，美國太空總署 NASA 測試了用火箭撞擊小行星。",
+   "t": [
+    [
+     87.87,
+     94.67,
+     97.13
+    ]
+   ],
+   "e": [
+    [
+     94.4,
+     96.4,
+     102.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +129,21 @@
      "The purpose of the test was to hit the asteroid to change its direction."
     ]
    ],
-   "zh": "花了 10個月的時間火箭才擊中小行星，而且爆炸了，但小行星沒有。測試的目的是要撞擊小行星，改變他的方向。"
+   "zh": "花了 10個月的時間火箭才擊中小行星，而且爆炸了，但小行星沒有。測試的目的是要撞擊小行星，改變他的方向。",
+   "t": [
+    [
+     110.23,
+     114.43,
+     118.57
+    ]
+   ],
+   "e": [
+    [
+     114.08,
+     118.52,
+     124.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +157,29 @@
      "Now, I feel safer!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.97,
+     143.99,
+     150.33
+    ],
+    [
+     152.5,
+     154.67
+    ]
+   ],
+   "e": [
+    [
+     143.68,
+     150.33,
+     152.5
+    ],
+    [
+     154.67,
+     156.9
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +201,8 @@
       "en": "Not really. But I hope I can see it.",
       "zh": "不會，不過我希望能看到。"
      }
-    ]
+    ],
+    "t": 172.39
    },
    {
     "word": "earth",
@@ -117,7 +220,8 @@
       "en": "Yeah, it would be interesting to watch.",
       "zh": "對啊，會很有趣吧。"
      }
-    ]
+    ],
+    "t": 185.57
    },
    {
     "word": "kill",
@@ -139,7 +243,8 @@
       "en": "We won't be killed.",
       "zh": "我們不會完蛋。"
      }
-    ]
+    ],
+    "t": 199.71
    },
    {
     "word": "future",
@@ -173,7 +278,8 @@
       "en": "future",
       "zh": "未來"
      }
-    ]
+    ],
+    "t": 220.13
    }
   ]
  },
@@ -181,18 +287,22 @@
   {
    "q": "What is an asteroid? A: A type of rocket B: A big rock in space C: A kind of bomb",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 248.29
   },
   {
    "q": "How long did it take the rocket to hit the asteroid? A: 10 days B: 10 weeks C: 10 months",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 261.98
   },
   {
    "q": "What happened when the rocket hit the asteroid? A: The rocket exploded. B: The asteroid exploded. C: The asteroid almost hit Earth.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 275.44
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.91
 }

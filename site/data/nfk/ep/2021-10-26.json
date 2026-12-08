@@ -16,7 +16,23 @@
      "How is that possible?"
     ]
    ],
-   "zh": "五歲小孩開賽車，怎麼可能？"
+   "zh": "五歲小孩開賽車，怎麼可能？",
+   "t": [
+    [
+     20.52,
+     26.96,
+     28.22,
+     33.4
+    ]
+   ],
+   "e": [
+    [
+     25.75,
+     27.71,
+     33.17,
+     34.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +41,19 @@
      "Deserts are big, open, and sandy … so you won't really crash into anything."
     ]
    ],
-   "zh": "埃及有廣大的沙漠，寬廣的空間讓汽車駕駛不會撞上東西。"
+   "zh": "埃及有廣大的沙漠，寬廣的空間讓汽車駕駛不會撞上東西。",
+   "t": [
+    [
+     39.58,
+     44.54
+    ]
+   ],
+   "e": [
+    [
+     43.39,
+     51.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "The desert race cars have special wheels and they look like the cars you see"
     ]
    ],
-   "zh": "on the beaches in Taiwan. 這種沙漠賽車很特別，輪胎比較像台灣的沙灘車。"
+   "zh": "on the beaches in Taiwan. 這種沙漠賽車很特別，輪胎比較像台灣的沙灘車。",
+   "t": [
+    [
+     60.2
+    ]
+   ],
+   "e": [
+    [
+     66.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +82,23 @@
      "Sounds like fun,"
     ]
    ],
-   "zh": "yeah? 這個小孩開車的時候爸爸會在旁邊，兩個人都戴頭盔，在沙漠裡開快車。"
+   "zh": "yeah? 這個小孩開車的時候爸爸會在旁邊，兩個人都戴頭盔，在沙漠裡開快車。",
+   "t": [
+    [
+     74.84,
+     79.84,
+     82.84,
+     85.94
+    ]
+   ],
+   "e": [
+    [
+     79.07,
+     82.67,
+     85.59,
+     87.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "You have to learn how to not get"
     ]
    ],
-   "zh": "stuck! 雖然沙漠裡沒有樹木，但是汽車有可能陷進沙子裡。"
+   "zh": "stuck! 雖然沙漠裡沒有樹木，但是汽車有可能陷進沙子裡。",
+   "t": [
+    [
+     96.18,
+     99.12,
+     107.16
+    ]
+   ],
+   "e": [
+    [
+     99.05,
+     106.77,
+     109.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,21 @@
      "No wonder the boy loves racing!"
     ]
    ],
-   "zh": "小孩的爸爸也是賽車手，難怪他喜歡賽車。"
+   "zh": "小孩的爸爸也是賽車手，難怪他喜歡賽車。",
+   "t": [
+    [
+     115.68,
+     121.58,
+     125.48
+    ]
+   ],
+   "e": [
+    [
+     121.19,
+     125.17,
+     128.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +157,23 @@
      "What sports adventure would you like to try?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     132.92
+    ],
+    [
+     153.78
+    ]
+   ],
+   "e": [
+    [
+     150.33
+    ],
+    [
+     157.01
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +191,8 @@
       "en": "I've read a lot of stories about the desert.",
       "zh": "我讀過很多關於沙漠的故事。"
      }
-    ]
+    ],
+    "t": 160.56
    },
    {
     "word": "Race",
@@ -111,7 +210,8 @@
       "en": "At the children's park.",
       "zh": "去兒童樂園。"
      }
-    ]
+    ],
+    "t": 169.66
    },
    {
     "word": "Crash",
@@ -125,7 +225,8 @@
       "en": "It looks like the car crashed into a wall!",
       "zh": "看起來是那輛汽車撞到牆了。"
      }
-    ]
+    ],
+    "t": 193.3
    },
    {
     "word": "Adventure",
@@ -163,7 +264,8 @@
       "en": "adventure",
       "zh": "冒險"
      }
-    ]
+    ],
+    "t": 205.72
    }
   ]
  },
@@ -171,18 +273,22 @@
   {
    "q": "What is a desert? A: A big, hot, open area with lots of sand B: A place with lots of trees and elephants C: A place in the sky, near the moon",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 241.2
   },
   {
    "q": "What country is the young race car driver from? A: India B: South Africa C: Egypt",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 259.41
   },
   {
    "q": "Who helps the race car driver? A: His father. B: His mother. C: His neighbor.",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 272.71
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

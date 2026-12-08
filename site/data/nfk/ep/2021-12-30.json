@@ -17,7 +17,25 @@
      "Taipei 101 is famous for being one of the tallest buildings in the world, so the view up here is awesome!"
     ]
    ],
-   "zh": "台北101很高，風景也很漂亮！"
+   "zh": "台北101很高，風景也很漂亮！",
+   "t": [
+    [
+     13.07,
+     21.85
+    ],
+    [
+     27.71
+    ]
+   ],
+   "e": [
+    [
+     14.74,
+     27.14
+    ],
+    [
+     38.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +43,17 @@
      "What other famous buildings have you heard of?"
     ]
    ],
-   "zh": "你還知道哪些有名的建築物？"
+   "zh": "你還知道哪些有名的建築物？",
+   "t": [
+    [
+     42.91
+    ]
+   ],
+   "e": [
+    [
+     47.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "What about the Eiffel Tower in France?"
     ]
    ],
-   "zh": "法國的艾菲爾鐵塔？"
+   "zh": "法國的艾菲爾鐵塔？",
+   "t": [
+    [
+     50.67
+    ]
+   ],
+   "e": [
+    [
+     53.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +79,17 @@
      "Or the Pyramids in Egypt?"
     ]
    ],
-   "zh": "埃及的金字塔？"
+   "zh": "埃及的金字塔？",
+   "t": [
+    [
+     56.71
+    ]
+   ],
+   "e": [
+    [
+     58.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +97,17 @@
      "Or what about the Taj Mahal in India?"
     ]
    ],
-   "zh": "那印度的泰姬瑪哈陵呢？"
+   "zh": "那印度的泰姬瑪哈陵呢？",
+   "t": [
+    [
+     61.21
+    ]
+   ],
+   "e": [
+    [
+     65.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +115,17 @@
      "The Taj Mahal was built almost 400 years ago when a heartbroken emperor decided to build it for his wife after she died."
     ]
    ],
-   "zh": "400年前，一位印度皇帝因為太太死了很難過，所以蓋了泰姬瑪哈陵。"
+   "zh": "400年前，一位印度皇帝因為太太死了很難過，所以蓋了泰姬瑪哈陵。",
+   "t": [
+    [
+     69.35
+    ]
+   ],
+   "e": [
+    [
+     80.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +134,19 @@
      "The whole thing took 22 years and thousands of workers to build."
     ]
    ],
-   "zh": "幾千個人花了22年才蓋好。"
+   "zh": "幾千個人花了22年才蓋好。",
+   "t": [
+    [
+     90.11,
+     94.31
+    ]
+   ],
+   "e": [
+    [
+     93.92,
+     100.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +155,19 @@
      "This gave another man the idea to build another Taj Mahal for his wife!"
     ]
    ],
-   "zh": "一位印度人也想蓋一座泰姬瑪哈給他的太太！"
+   "zh": "一位印度人也想蓋一座泰姬瑪哈給他的太太！",
+   "t": [
+    [
+     103.93,
+     109.03
+    ]
+   ],
+   "e": [
+    [
+     108.62,
+     115.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +175,17 @@
      "This one's for him and his wife to live in though!"
     ]
    ],
-   "zh": "不過這是要給他自己跟愛妻共同居住的。"
+   "zh": "不過這是要給他自己跟愛妻共同居住的。",
+   "t": [
+    [
+     122.13
+    ]
+   ],
+   "e": [
+    [
+     125.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -95,7 +197,25 @@
      "It's not as big as the real one but it's still pretty special!"
     ]
    ],
-   "zh": "雖然比較小但還是很特別！"
+   "zh": "雖然比較小但還是很特別！",
+   "t": [
+    [
+     126.09,
+     135.11
+    ],
+    [
+     140.21
+    ]
+   ],
+   "e": [
+    [
+     134.8,
+     139.56
+    ],
+    [
+     146.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -104,7 +224,19 @@
      "And maybe one day I'll visit one of the Taj Mahals!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.33,
+     156.31
+    ]
+   ],
+   "e": [
+    [
+     155.96,
+     161.3
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -126,7 +258,8 @@
       "en": "",
       "zh": "有點兒太特別了。"
      }
-    ]
+    ],
+    "t": 171.97
    },
    {
     "word": "Wife",
@@ -140,7 +273,8 @@
       "en": "it shows love.",
       "zh": "對，他說那表示愛。"
      }
-    ]
+    ],
+    "t": 188.13
    },
    {
     "word": "Heartbroken",
@@ -154,7 +288,8 @@
       "en": "hope they stay together forever.",
       "zh": "我們希望他們永遠在一起。"
      }
-    ]
+    ],
+    "t": 199.75
    },
    {
     "word": "As big as",
@@ -188,7 +323,8 @@
       "en": "as big as",
       "zh": "一樣大"
      }
-    ]
+    ],
+    "t": 212.49
    }
   ]
  },
@@ -196,18 +332,22 @@
   {
    "q": "What famous building is the story about? A: The White House B: Tokyo Tower C: The Taj Mahal",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 245.05
   },
   {
    "q": "Who did the emperor build it for? A: His mother B: His best friend C: His wife",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 258.69
   },
   {
    "q": "The famous building gave a man the idea to do what? A: Build a new one for him and his wife B: Knock down a building C: Paint his house",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.31
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.965
 }

@@ -18,7 +18,27 @@
      "But, does your gym teacher teach you how to climb trees like a monkey?"
     ]
    ],
-   "zh": "你們的體育老師會教你像猴子一樣爬樹嗎？"
+   "zh": "你們的體育老師會教你像猴子一樣爬樹嗎？",
+   "t": [
+    [
+     20.52,
+     23.1,
+     24.56
+    ],
+    [
+     25.84
+    ]
+   ],
+   "e": [
+    [
+     23.1,
+     24.45,
+     25.63
+    ],
+    [
+     31.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "Maybe this idea sounds silly to you, but there are people in a city in Spain who go to a monkey tree-climbing class!"
     ]
    ],
-   "zh": "你也許覺得這個很傻，但是在西班牙一個城市，有人跑去上猴子爬樹課！"
+   "zh": "你也許覺得這個很傻，但是在西班牙一個城市，有人跑去上猴子爬樹課！",
+   "t": [
+    [
+     36.08
+    ]
+   ],
+   "e": [
+    [
+     47.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +73,35 @@
      "But monkeys and other apes are very good at climbing trees."
     ]
    ],
-   "zh": "人類跟猴子是同一個動物家族，但我們是人猿，不太會爬樹。其他猿跟猴子很會爬樹。"
+   "zh": "人類跟猴子是同一個動物家族，但我們是人猿，不太會爬樹。其他猿跟猴子很會爬樹。",
+   "t": [
+    [
+     56.16
+    ],
+    [
+     61.6
+    ],
+    [
+     71.08
+    ],
+    [
+     75.96
+    ]
+   ],
+   "e": [
+    [
+     61.13
+    ],
+    [
+     70.25
+    ],
+    [
+     75.71
+    ],
+    [
+     81.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +109,17 @@
      "The teacher in Spain says people can learn to climb trees like monkeys, but we have to learn to move and climb in a new way."
     ]
    ],
-   "zh": "那個老師說，我們可以跟猴子一樣學會爬樹，但是要學習新的移動方式跟爬樹。"
+   "zh": "那個老師說，我們可以跟猴子一樣學會爬樹，但是要學習新的移動方式跟爬樹。",
+   "t": [
+    [
+     82.46
+    ]
+   ],
+   "e": [
+    [
+     103.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +127,17 @@
      "This climb-like-a-monkey teacher is now famous!"
     ]
    ],
-   "zh": "People call him \"Tarzan.\" 這個老師現在變得很有名，大家叫他「泰山」！"
+   "zh": "People call him \"Tarzan.\" 這個老師現在變得很有名，大家叫他「泰山」！",
+   "t": [
+    [
+     113.86
+    ]
+   ],
+   "e": [
+    [
+     118.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +154,35 @@
      "Ouch!"
     ]
    ],
-   "zh": "爬樹很危險，如果掉下來會很痛喔！"
+   "zh": "爬樹很危險，如果掉下來會很痛喔！",
+   "t": [
+    [
+     124.92,
+     127.82
+    ],
+    [
+     132.72,
+     137.12
+    ],
+    [
+     142.64,
+     147.92
+    ]
+   ],
+   "e": [
+    [
+     127.43,
+     131.87
+    ],
+    [
+     136.71,
+     142.13
+    ],
+    [
+     144.83,
+     150.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +191,19 @@
      "Maybe I'll just go hiking instead …"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.55,
+     153.19
+    ]
+   ],
+   "e": [
+    [
+     153.19,
+     156.9
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +225,8 @@
       "en": "Maybe you want to pick mangoes someday.",
       "zh": "也許你有一天會想摘芒果。"
      }
-    ]
+    ],
+    "t": 163.95
    },
    {
     "word": "famous",
@@ -125,7 +244,8 @@
       "en": "",
       "zh": "我知道，但是我可不會為了有名的水果去爬樹。"
      }
-    ]
+    ],
+    "t": 179.95
    },
    {
     "word": "silly",
@@ -139,7 +259,8 @@
       "en": "No, mango is not silly.",
       "zh": "芒果並不笨。"
      }
-    ]
+    ],
+    "t": 199.03
    },
    {
     "word": "teach",
@@ -177,7 +298,8 @@
       "en": "teach",
       "zh": "教導"
      }
-    ]
+    ],
+    "t": 209.29
    }
   ]
  },
@@ -185,18 +307,22 @@
   {
    "q": "Where are people learning to climb trees like monkeys? A: Kaohsiung B: South Africa C: Spain",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 244.25
   },
   {
    "q": "Are people monkeys? A: No, we are fish! B: No, we are a kind of ape! C: No, we are trees!",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.07
   },
   {
    "q": "What do people call the climb-like-a-monkey teacher? A: Tarzan B: Zoltan C: He-Man",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 271.68
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.909
 }

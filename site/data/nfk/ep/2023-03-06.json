@@ -14,7 +14,19 @@
      "You can sit on the sand and enjoy the warm sun, or go for a swim in the sea."
     ]
    ],
-   "zh": "海灘是放鬆的地方。你可以坐在沙灘上曬太陽，或者去海裡游泳。"
+   "zh": "海灘是放鬆的地方。你可以坐在沙灘上曬太陽，或者去海裡游泳。",
+   "t": [
+    [
+     21.85,
+     25.95
+    ]
+   ],
+   "e": [
+    [
+     25.46,
+     32.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "But what would you do if you found an ancient shark tooth?"
     ]
    ],
-   "zh": "海灘上還可以找到很酷的東西，比如說螃蟹，海星，還有貝殼。但如果你發現了一顆古老的鯊魚牙齒，你會怎麼辦？"
+   "zh": "海灘上還可以找到很酷的東西，比如說螃蟹，海星，還有貝殼。但如果你發現了一顆古老的鯊魚牙齒，你會怎麼辦？",
+   "t": [
+    [
+     46.92,
+     57.4,
+     62.65,
+     65.27
+    ]
+   ],
+   "e": [
+    [
+     57.4,
+     62.65,
+     65.27,
+     67.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +63,21 @@
      "They like to look for shark teeth on the beach near their home in the USA."
     ]
    ],
-   "zh": "Molly 是一位九歲的美國女孩，她們家喜歡在家裡附近的海灘上找鯊魚牙齒。"
+   "zh": "Molly 是一位九歲的美國女孩，她們家喜歡在家裡附近的海灘上找鯊魚牙齒。",
+   "t": [
+    [
+     67.89,
+     71.33,
+     76.45
+    ]
+   ],
+   "e": [
+    [
+     71.22,
+     76.24,
+     81.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +91,29 @@
      "Molly"
     ]
    ],
-   "zh": "平常都能找到幾顆小牙齒，她會把它們做成項鍊。但最近，她找到了一顆超大的牙齒，超過三百萬年。"
+   "zh": "平常都能找到幾顆小牙齒，她會把它們做成項鍊。但最近，她找到了一顆超大的牙齒，超過三百萬年。",
+   "t": [
+    [
+     90.21,
+     95.91,
+     98.63,
+     102.81
+    ],
+    [
+     107.47
+    ]
+   ],
+   "e": [
+    [
+     95.5,
+     98.46,
+     102.81,
+     107.47
+    ],
+    [
+     107.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +126,27 @@
      "Molly"
     ]
    ],
-   "zh": "很興奮，她喜歡研究古生物，所以她知道這是巨齒鯊的牙齒。以前，這個鯊魚是世界上最大的鯊魚！"
+   "zh": "很興奮，她喜歡研究古生物，所以她知道這是巨齒鯊的牙齒。以前，這個鯊魚是世界上最大的鯊魚！",
+   "t": [
+    [
+     107.71,
+     107.95,
+     131.57
+    ],
+    [
+     141.63
+    ]
+   ],
+   "e": [
+    [
+     108.21,
+     131.57,
+     137.6
+    ],
+    [
+     151.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +154,17 @@
      "There are no Megalodons alive today, so it is very unusual to find one of their teeth."
     ]
    ],
-   "zh": "現在巨齒鯊已經絕種了，所以不容易找到牠們的牙齒。"
+   "zh": "現在巨齒鯊已經絕種了，所以不容易找到牠們的牙齒。",
+   "t": [
+    [
+     151.69
+    ]
+   ],
+   "e": [
+    [
+     159.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +172,17 @@
      "That's why Molly was so happy, and why everyone was surprised by the tooth she found!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     165.87
+    ]
+   ],
+   "e": [
+    [
+     173.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +204,8 @@
       "en": "You're lucky to find it.",
       "zh": "你很幸運找到它。"
      }
-    ]
+    ],
+    "t": 180.85
    },
    {
     "word": "tooth",
@@ -122,7 +227,8 @@
       "en": "Yeah, like a great white shark.",
       "zh": "對，比如說大白鯊。"
      }
-    ]
+    ],
+    "t": 195.59
    },
    {
     "word": "sea",
@@ -136,7 +242,8 @@
       "en": "I don't think so, but you never know.",
       "zh": "我想沒有，不過這很難說。"
      }
-    ]
+    ],
+    "t": 214.45
    },
    {
     "word": "swim",
@@ -174,7 +281,8 @@
       "en": "swim",
       "zh": "游泳"
      }
-    ]
+    ],
+    "t": 227.05
    }
   ]
  },
@@ -182,18 +290,22 @@
   {
    "q": "Where is Molly's home? A: Ukraine B: The USA C: Uruguay",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 257.59
   },
   {
    "q": "Where did Molly find the tooth? A: On the beach B: At the park C: In the river",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.16
   },
   {
    "q": "What animal did the tooth come from? A: A big elephant B: A small fish C: An ancient shark",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 279.55
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.835
 }

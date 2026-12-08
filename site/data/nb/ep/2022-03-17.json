@@ -27,7 +27,47 @@
      "All that and more, coming up next."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     15.33
+    ],
+    [
+     20.25
+    ],
+    [
+     21.69
+    ],
+    [
+     23.49
+    ],
+    [
+     24.83
+    ],
+    [
+     30.85
+    ]
+   ],
+   "e": [
+    [
+     20.1
+    ],
+    [
+     21.46
+    ],
+    [
+     23.04
+    ],
+    [
+     24.8
+    ],
+    [
+     30.82
+    ],
+    [
+     32.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +93,43 @@
     "en": "New School Start Time for High School Students",
     "zh": "高中生晚一點上課",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     45.08,
+     46.1,
+     47.44,
+     48.84
+    ],
+    [
+     52.84
+    ],
+    [
+     60.2,
+     62.0
+    ],
+    [
+     72.62
+    ]
+   ],
+   "e": [
+    [
+     46.1,
+     47.41,
+     48.83,
+     52.45
+    ],
+    [
+     60.2
+    ],
+    [
+     61.81,
+     72.45
+    ],
+    [
+     77.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +155,53 @@
      "It comes after there was a lot of \"heated discussion\" online last year, when people said students don't have enough free time."
     ]
    ],
-   "zh": "去年網路上引發很激烈的論辯，有些人覺得學生休閒時間不夠。"
+   "zh": "去年網路上引發很激烈的論辯，有些人覺得學生休閒時間不夠。",
+   "t": [
+    [
+     81.28
+    ],
+    [
+     88.64
+    ],
+    [
+     96.06
+    ],
+    [
+     101.18
+    ],
+    [
+     111.42
+    ],
+    [
+     120.04
+    ],
+    [
+     127.68
+    ]
+   ],
+   "e": [
+    [
+     88.64
+    ],
+    [
+     94.95
+    ],
+    [
+     101.03
+    ],
+    [
+     111.42
+    ],
+    [
+     119.55
+    ],
+    [
+     127.13
+    ],
+    [
+     136.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +212,23 @@
      "Well, I'm happy I can spend an extra few minutes in bed!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.16
+    ],
+    [
+     160.14
+    ]
+   ],
+   "e": [
+    [
+     156.47
+    ],
+    [
+     164.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -113,7 +251,37 @@
     "en": "Video Games Now Used as Educational Platforms",
     "zh": "電動也許有教育的用途",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     171.08,
+     182.02
+    ],
+    [
+     184.58
+    ],
+    [
+     193.92
+    ],
+    [
+     202.0
+    ]
+   ],
+   "e": [
+    [
+     182.02,
+     184.23
+    ],
+    [
+     193.92
+    ],
+    [
+     201.11
+    ],
+    [
+     205.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -133,7 +301,41 @@
      "So Yeungnam University decided to open a lecture hall (演講廳) in Minecraft, and the block characters of the teachers welcomed the block characters of the students to the university entirely online!"
     ]
    ],
-   "zh": "韓國的一所大學決定利用Minecraft開演講廳歡迎新生。"
+   "zh": "韓國的一所大學決定利用Minecraft開演講廳歡迎新生。",
+   "t": [
+    [
+     208.34
+    ],
+    [
+     214.36
+    ],
+    [
+     218.88
+    ],
+    [
+     232.31
+    ],
+    [
+     238.93
+    ]
+   ],
+   "e": [
+    [
+     214.03
+    ],
+    [
+     218.88
+    ],
+    [
+     231.46
+    ],
+    [
+     238.68
+    ],
+    [
+     254.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -147,7 +349,29 @@
      "The makers of Minecraft even gave free lessons that kids could use during lockdowns."
     ]
    ],
-   "zh": "Minecraft的製作者曾經辦免費的課程給封城中的學生參加。"
+   "zh": "Minecraft的製作者曾經辦免費的課程給封城中的學生參加。",
+   "t": [
+    [
+     261.63
+    ],
+    [
+     268.43
+    ],
+    [
+     275.01
+    ]
+   ],
+   "e": [
+    [
+     268.26
+    ],
+    [
+     274.36
+    ],
+    [
+     281.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -158,7 +382,23 @@
      "So playing video games can be fun… and educational!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     289.89
+    ],
+    [
+     295.69
+    ]
+   ],
+   "e": [
+    [
+     295.2
+    ],
+    [
+     299.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -175,7 +415,35 @@
      "During a recent interview (面試) Cox admitted (承認) when she sees all of the episodes on TV, she says she stops, and then says \"I don't remember this at all.\""
     ]
    ],
-   "zh": "當她看到電視上播出，她說完全不記得有演到這些。"
+   "zh": "當她看到電視上播出，她說完全不記得有演到這些。",
+   "t": [
+    [
+     302.69
+    ],
+    [
+     311.99
+    ],
+    [
+     319.85
+    ],
+    [
+     334.25
+    ]
+   ],
+   "e": [
+    [
+     307.26
+    ],
+    [
+     319.26
+    ],
+    [
+     334.25
+    ],
+    [
+     354.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -189,7 +457,29 @@
      "Just so you know, entertainment magazine Variety says there were 236 episodes all in all."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     364.61
+    ],
+    [
+     380.57
+    ],
+    [
+     397.05
+    ]
+   ],
+   "e": [
+    [
+     380.57
+    ],
+    [
+     395.98
+    ],
+    [
+     408.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -207,7 +497,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     411.68
+    ],
+    [
+     415.22
+    ],
+    [
+     420.68
+    ]
+   ],
+   "e": [
+    [
+     414.89
+    ],
+    [
+     420.63
+    ],
+    [
+     428.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -224,7 +536,35 @@
      "The makers of Minecraft even gave free lessons that kids could use during lockdowns."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     428.98
+    ],
+    [
+     429.28
+    ],
+    [
+     434.82
+    ],
+    [
+     439.4
+    ]
+   ],
+   "e": [
+    [
+     429.48
+    ],
+    [
+     434.55
+    ],
+    [
+     439.4
+    ],
+    [
+     445.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -241,7 +581,35 @@
      "Just so you know, entertainment magazine Variety says there were 236 episodes all in all."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     445.98
+    ],
+    [
+     446.06
+    ],
+    [
+     452.14
+    ],
+    [
+     460.24
+    ]
+   ],
+   "e": [
+    [
+     446.48
+    ],
+    [
+     452.01
+    ],
+    [
+     460.11
+    ],
+    [
+     466.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -249,7 +617,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     466.54
+    ]
+   ],
+   "e": [
+    [
+     469.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -272,7 +650,39 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     500.98
+    ],
+    [
+     505.28,
+     507.43,
+     508.5
+    ],
+    [
+     509.58
+    ],
+    [
+     509.58
+    ]
+   ],
+   "e": [
+    [
+     504.55
+    ],
+    [
+     507.43,
+     508.5,
+     509.58
+    ],
+    [
+     510.08
+    ],
+    [
+     513.58
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -284,5 +694,6 @@
  "zhSum": "高中生晚一點上課／電動也許有教育的用途",
  "k": 2,
  "show": "nb",
- "rssTitle": "Later School, Gaming Class, Monica's Friends"
+ "rssTitle": "Later School, Gaming Class, Monica's Friends",
+ "aligned": 0.865
 }

@@ -13,7 +13,17 @@
      "Humans are a kind of ape."
     ]
    ],
-   "zh": "人類是猩猩的一種。"
+   "zh": "人類是猩猩的一種。",
+   "t": [
+    [
+     19.34
+    ]
+   ],
+   "e": [
+    [
+     21.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "Chimpanzees, orangutans, and my favorite, gorillas!"
     ]
    ],
-   "zh": "其他猩猩還有黑猩猩、紅毛猩猩、跟大猩猩！"
+   "zh": "其他猩猩還有黑猩猩、紅毛猩猩、跟大猩猩！",
+   "t": [
+    [
+     24.96,
+     28.44
+    ]
+   ],
+   "e": [
+    [
+     27.31,
+     32.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "But the world's oldest gorilla just had a birthday."
     ]
    ],
-   "zh": "野生大猩猩只能活40年左右。但是世界上最老的猩猩才剛過生日！"
+   "zh": "野生大猩猩只能活40年左右。但是世界上最老的猩猩才剛過生日！",
+   "t": [
+    [
+     39.94,
+     45.78
+    ]
+   ],
+   "e": [
+    [
+     45.51,
+     50.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,19 @@
      "Fatou the gorilla is 65 years old!"
     ]
    ],
-   "zh": "名叫 Fatou 的母猩猩今年65歲了！她住在德國的動物園裡面。"
+   "zh": "名叫 Fatou 的母猩猩今年65歲了！她住在德國的動物園裡面。",
+   "t": [
+    [
+     59.92,
+     67.74
+    ]
+   ],
+   "e": [
+    [
+     67.17,
+     71.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +99,27 @@
      "The zookeepers in Germany said Fatou loved the cake!"
     ]
    ],
-   "zh": "她的生日蛋糕是用米、蔬菜，跟莓果做的，她很喜歡！"
+   "zh": "她的生日蛋糕是用米、蔬菜，跟莓果做的，她很喜歡！",
+   "t": [
+    [
+     79.48
+    ],
+    [
+     81.94,
+     84.52,
+     89.28
+    ]
+   ],
+   "e": [
+    [
+     81.07
+    ],
+    [
+     84.29,
+     88.65,
+     93.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,19 @@
      "But there are not very many left in the wild!"
     ]
    ],
-   "zh": "大猩猩是體型最大的猩猩，不過現在數量不多了。"
+   "zh": "大猩猩是體型最大的猩猩，不過現在數量不多了。",
+   "t": [
+    [
+     100.82,
+     103.48
+    ]
+   ],
+   "e": [
+    [
+     103.43,
+     107.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +151,23 @@
      "No trees, no space, no food... no gorillas!"
     ]
    ],
-   "zh": "人類砍伐雨林中的樹木，破壞大猩猩的家，這樣牠們可能會絕種！"
+   "zh": "人類砍伐雨林中的樹木，破壞大猩猩的家，這樣牠們可能會絕種！",
+   "t": [
+    [
+     113.72,
+     120.1,
+     125.2,
+     126.36
+    ]
+   ],
+   "e": [
+    [
+     119.83,
+     124.77,
+     126.36,
+     132.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +176,19 @@
      "We need to stop cutting down trees in the rainforest!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     132.92,
+     142.64
+    ]
+   ],
+   "e": [
+    [
+     142.41,
+     146.15
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +210,8 @@
       "en": "No, I can't do it. I'm a city girl.",
       "zh": "我不行。我是都市女郎。"
      }
-    ]
+    ],
+    "t": 156.58
    },
    {
     "word": "rainforest",
@@ -126,7 +233,8 @@
       "en": "I only want to see them on TV.",
       "zh": "我只想在電視上看牠們。"
      }
-    ]
+    ],
+    "t": 169.1
    },
    {
     "word": "birthday cake",
@@ -144,7 +252,8 @@
       "en": "Maybe we can put in an apple too.",
       "zh": "也許可以放一個蘋果進去。"
      }
-    ]
+    ],
+    "t": 187.86
    },
    {
     "word": "food",
@@ -178,7 +287,8 @@
       "en": "food",
       "zh": "食物"
      }
-    ]
+    ],
+    "t": 207.84
    }
   ]
  },
@@ -186,18 +296,22 @@
   {
    "q": "How old is the world's oldest gorilla? A: 25 years old B: 600 years old C: 65 years old",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 235.66
   },
   {
    "q": "Where does the oldest gorilla live? A: At a zoo in Germany B: At a zoo in Malaysia C: At a zoo in South Africa",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 250.54
   },
   {
    "q": "How can people help save wild gorillas? A: Stop cutting down trees in the rainforest B: Stop eating candy C: Stop doing your homework",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.67
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.917
 }

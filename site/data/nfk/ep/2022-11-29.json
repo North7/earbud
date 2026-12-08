@@ -23,7 +23,37 @@
      "I'm glad I found him."
     ]
    ],
-   "zh": "這是我的貓咪，我找他找了一整天！"
+   "zh": "這是我的貓咪，我找他找了一整天！",
+   "t": [
+    [
+     22.24,
+     23.1,
+     24.36,
+     26.18
+    ],
+    [
+     28.06,
+     29.62,
+     31.46,
+     32.02,
+     35.92
+    ]
+   ],
+   "e": [
+    [
+     23.1,
+     23.97,
+     25.93,
+     27.63
+    ],
+    [
+     29.49,
+     30.85,
+     32.02,
+     35.27,
+     37.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +62,19 @@
      "It doesn't matter if you lose them for only a few minutes or a few hours, or a few days… it's still very scary!"
     ]
    ],
-   "zh": "你的寵物有失蹤過嗎？不見了幾分鐘或幾個小時可能還好，但是如果牠不見好幾天就很恐怖了！"
+   "zh": "你的寵物有失蹤過嗎？不見了幾分鐘或幾個小時可能還好，但是如果牠不見好幾天就很恐怖了！",
+   "t": [
+    [
+     42.14,
+     45.22
+    ]
+   ],
+   "e": [
+    [
+     44.81,
+     54.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,25 @@
      "The owner must have been very scared."
     ]
    ],
-   "zh": "美國有一位婦人，她的貓咪失蹤了整整九年！"
+   "zh": "美國有一位婦人，她的貓咪失蹤了整整九年！",
+   "t": [
+    [
+     65.72
+    ],
+    [
+     72.94,
+     75.06
+    ]
+   ],
+   "e": [
+    [
+     72.51
+    ],
+    [
+     74.83,
+     77.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +113,19 @@
      "After searching for a long time, the woman and her husband thought the cat was gone forever."
     ]
    ],
-   "zh": "這隻貓咪在美國加州走失，他們找了好久都找不到，以為貓咪永遠不見了。"
+   "zh": "這隻貓咪在美國加州走失，他們找了好久都找不到，以為貓咪永遠不見了。",
+   "t": [
+    [
+     84.64,
+     88.18
+    ]
+   ],
+   "e": [
+    [
+     87.49,
+     94.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +135,21 @@
      "I wonder how the cat got so far away?"
     ]
    ],
-   "zh": "九年後，他們接到一通來自愛達荷州的寵物收容所電話，愛達荷州離加州超級遠！"
+   "zh": "九年後，他們接到一通來自愛達荷州的寵物收容所電話，愛達荷州離加州超級遠！",
+   "t": [
+    [
+     104.12,
+     112.12,
+     117.52
+    ]
+   ],
+   "e": [
+    [
+     112.12,
+     116.83,
+     120.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +158,19 @@
      "That's how they found out who the owner was and who to call."
     ]
    ],
-   "zh": "動物收容所的人查了那隻貓咪的寵物晶片，才找到主人。"
+   "zh": "動物收容所的人查了那隻貓咪的寵物晶片，才找到主人。",
+   "t": [
+    [
+     132.22,
+     136.6
+    ]
+   ],
+   "e": [
+    [
+     136.33,
+     141.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +179,19 @@
      "So, if you have a pet, make sure you get them a microchip!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.38,
+     156.32
+    ]
+   ],
+   "e": [
+    [
+     155.79,
+     161.57
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +213,8 @@
       "en": "What should I do?",
       "zh": "我該怎麼辦？"
      }
-    ]
+    ],
+    "t": 169.2
    },
    {
     "word": "find",
@@ -121,7 +232,8 @@
       "en": "Then let's go to the Lost and Found.",
       "zh": "那我們去失物招領處吧。"
      }
-    ]
+    ],
+    "t": 182.62
    },
    {
     "word": "look for",
@@ -139,7 +251,8 @@
       "en": "But you don't even know where to begin.",
       "zh": "但是你甚至不知道從哪裡開始。"
      }
-    ]
+    ],
+    "t": 195.5
    },
    {
     "word": "not matter",
@@ -177,7 +290,8 @@
       "en": "not matter",
       "zh": "沒關係"
      }
-    ]
+    ],
+    "t": 212.14
    }
   ]
  },
@@ -185,18 +299,22 @@
   {
    "q": "What kind of animal did the woman lose in this story? A: A dog B: A cat C: A bird",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 245.09
   },
   {
    "q": "How long was the pet missing? A: Nine days B: Nine years C: Nine hours",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 258.48
   },
   {
    "q": "Where was the pet found? A: In California B: In Idaho C: In Mexico",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.57
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.951
 }

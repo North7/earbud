@@ -24,7 +24,39 @@
      "I have good news!"
     ]
    ],
-   "zh": "高雄的動物園已經有四十年了，一些動物的家太小了，但是我有好消息！"
+   "zh": "高雄的動物園已經有四十年了，一些動物的家太小了，但是我有好消息！",
+   "t": [
+    [
+     22.76
+    ],
+    [
+     26.1
+    ],
+    [
+     33.42
+    ],
+    [
+     39.5,
+     43.9,
+     48.66
+    ]
+   ],
+   "e": [
+    [
+     25.71
+    ],
+    [
+     31.23
+    ],
+    [
+     36.77
+    ],
+    [
+     43.49,
+     48.66,
+     51.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +66,21 @@
      "After one year, the old Kaohsiung Zoo will look very new … all the cages and spaces for animals will be bigger and nicer!"
     ]
    ],
-   "zh": "高雄壽山動物園開始整修了，一年之後它會改頭換面！動物住的地方都會變大變好。"
+   "zh": "高雄壽山動物園開始整修了，一年之後它會改頭換面！動物住的地方都會變大變好。",
+   "t": [
+    [
+     61.22,
+     65.92,
+     69.4
+    ]
+   ],
+   "e": [
+    [
+     65.69,
+     68.97,
+     81.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +90,21 @@
      "You can eat your lunch in a big monkey cage!"
     ]
    ],
-   "zh": "還會有一家餐廳，就在超大的獼猴籠子裡面，你就可以在裡面吃飯了。"
+   "zh": "還會有一家餐廳，就在超大的獼猴籠子裡面，你就可以在裡面吃飯了。",
+   "t": [
+    [
+     93.4,
+     97.78,
+     109.98
+    ]
+   ],
+   "e": [
+    [
+     97.39,
+     109.53,
+     114.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +114,21 @@
      "It's coming in September 2022."
     ]
    ],
-   "zh": "整修過後的壽山動物園，明年九月開放喔！"
+   "zh": "整修過後的壽山動物園，明年九月開放喔！",
+   "t": [
+    [
+     122.2,
+     126.02,
+     130.48
+    ]
+   ],
+   "e": [
+    [
+     125.59,
+     130.48,
+     134.27
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -80,7 +154,8 @@
       "en": "That really needs fixing.",
       "zh": "那真的需要修。"
      }
-    ]
+    ],
+    "t": 144.02
    },
    {
     "word": "Space",
@@ -98,7 +173,8 @@
       "en": "I agree. But the school's space is limited.",
       "zh": "我同意，但是學校的空間有限。"
      }
-    ]
+    ],
+    "t": 163.32
    },
    {
     "word": "Cage",
@@ -112,7 +188,8 @@
       "en": "So they don't fly away.",
       "zh": "牠們才不會飛走。"
      }
-    ]
+    ],
+    "t": 180.54
    },
    {
     "word": "Happy",
@@ -150,7 +227,8 @@
       "en": "happier",
       "zh": "更快樂"
      }
-    ]
+    ],
+    "t": 191.56
    }
   ]
  },
@@ -158,18 +236,22 @@
   {
    "q": "Where are the two big zoos in Taiwan? A: Jinmen and Tainan B: Changhua and Pingtung C: Taipei and Kaohsiung",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 219.88
   },
   {
    "q": "Why are they fixing the Kaohsiung Zoo? A: Because it's too old and the animals need more space B: Because the zoo is too big C: Because the zoo has too many elephants",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.19
   },
   {
    "q": "Where will a restaurant be at the Kaohsiung Zoo? A: Next to the lions B: In a big monkey cage C: In the trees",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.86
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.863
 }

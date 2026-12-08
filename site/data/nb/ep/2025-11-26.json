@@ -28,7 +28,47 @@
      "And in this episode's News Flash: to promote."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     16.56
+    ],
+    [
+     20.26
+    ],
+    [
+     21.64
+    ],
+    [
+     23.26
+    ],
+    [
+     32.44
+    ],
+    [
+     33.02
+    ]
+   ],
+   "e": [
+    [
+     20.09
+    ],
+    [
+     21.45
+    ],
+    [
+     23.03
+    ],
+    [
+     27.61
+    ],
+    [
+     33.02
+    ],
+    [
+     35.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,23 @@
     "en": "San Jose, California, makes October 25th \"Taiwanese Day\"",
     "zh": "加州的聖荷西宣布10月25號為\"台灣日\"",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     51.52
+    ],
+    [
+     56.82
+    ]
+   ],
+   "e": [
+    [
+     56.61
+    ],
+    [
+     64.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +133,67 @@
      "But, the garden had many broken things and other problems because it wasn't cared for very well."
     ]
    ],
-   "zh": "這個公園是七十年代建立的，但它最近的狀況很差，因?沒有人照顧。"
+   "zh": "這個公園是七十年代建立的，但它最近的狀況很差，因?沒有人照顧。",
+   "t": [
+    [
+     70.92
+    ],
+    [
+     81.58
+    ],
+    [
+     90.2,
+     95.67
+    ],
+    [
+     101.14
+    ],
+    [
+     109.98
+    ],
+    [
+     116.9
+    ],
+    [
+     119.9
+    ],
+    [
+     126.2
+    ],
+    [
+     131.62
+    ]
+   ],
+   "e": [
+    [
+     81.09
+    ],
+    [
+     89.77
+    ],
+    [
+     95.67,
+     101.14
+    ],
+    [
+     107.31
+    ],
+    [
+     116.25
+    ],
+    [
+     118.93
+    ],
+    [
+     125.45
+    ],
+    [
+     131.41
+    ],
+    [
+     137.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +204,23 @@
      "But the park is very important to the community; people say that it shows the spirit and contributions of residents."
     ]
    ],
-   "zh": "這座公園對旅居聖荷西的台灣人很重要，因?它代表居民的貢獻和精神。"
+   "zh": "這座公園對旅居聖荷西的台灣人很重要，因?它代表居民的貢獻和精神。",
+   "t": [
+    [
+     145.4
+    ],
+    [
+     150.64
+    ]
+   ],
+   "e": [
+    [
+     150.53
+    ],
+    [
+     157.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -96,7 +228,17 @@
      "Ortiz says that the event reminds us that diversity makes the community"
     ]
    ],
-   "zh": "stronger. Ortiz議員說，[台灣日]儀式提醒大家，社會越多元，力量越強大。"
+   "zh": "stronger. Ortiz議員說，[台灣日]儀式提醒大家，社會越多元，力量越強大。",
+   "t": [
+    [
+     165.54
+    ]
+   ],
+   "e": [
+    [
+     170.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -122,7 +264,53 @@
      "In fact, there are some pretty famous Taiwanese Americans from there, including Jensen Huang (黃仁勳) and Jeremy Lin (林書豪)."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     173.52
+    ],
+    [
+     190.36
+    ],
+    [
+     194.26
+    ],
+    [
+     196.5
+    ],
+    [
+     199.22
+    ],
+    [
+     212.76
+    ],
+    [
+     219.84
+    ]
+   ],
+   "e": [
+    [
+     190.13
+    ],
+    [
+     193.93
+    ],
+    [
+     196.23
+    ],
+    [
+     199.22
+    ],
+    [
+     212.47
+    ],
+    [
+     218.41
+    ],
+    [
+     227.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -141,7 +329,29 @@
     "en": "Suwon, South Korea, encourages businesses to use Korean signs",
     "zh": "韓國水原市提供現金 鼓勵商店用韓文招牌",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     246.04
+    ],
+    [
+     251.88
+    ],
+    [
+     261.64
+    ]
+   ],
+   "e": [
+    [
+     251.49
+    ],
+    [
+     260.91
+    ],
+    [
+     271.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -158,7 +368,35 @@
      "Or, they can just add Korean Hangul next to the foreign text."
     ]
    ],
-   "zh": "想要申請的商店有兩個選擇：可以換全韓文的招牌，或者是把韓文加上去，兩種語言都有。"
+   "zh": "想要申請的商店有兩個選擇：可以換全韓文的招牌，或者是把韓文加上去，兩種語言都有。",
+   "t": [
+    [
+     276.84
+    ],
+    [
+     285.14
+    ],
+    [
+     290.98
+    ],
+    [
+     295.38
+    ]
+   ],
+   "e": [
+    [
+     284.65
+    ],
+    [
+     290.73
+    ],
+    [
+     295.11
+    ],
+    [
+     299.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -169,7 +407,23 @@
      "In recent years, there are more people trying to promote cultural identity and language in Korea."
     ]
    ],
-   "zh": "這幾年，越來越多韓國人想要推廣韓國本土文化和語言。"
+   "zh": "這幾年，越來越多韓國人想要推廣韓國本土文化和語言。",
+   "t": [
+    [
+     308.88
+    ],
+    [
+     314.9
+    ]
+   ],
+   "e": [
+    [
+     314.61
+    ],
+    [
+     321.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -177,7 +431,17 @@
      "Some people think that having only English-language signs is confusing and difficult for people who can't speak English."
     ]
    ],
-   "zh": "有些人認?，英文招牌會讓不懂英文的人很困惑。"
+   "zh": "有些人認?，英文招牌會讓不懂英文的人很困惑。",
+   "t": [
+    [
+     327.32
+    ]
+   ],
+   "e": [
+    [
+     336.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -191,7 +455,29 @@
      "A few years ago, The Korea Times said that in 2019, nearly one fourth of store signs in Seoul were in foreign languages."
     ]
    ],
-   "zh": "有媒體指出，2019那年，大約四分之一的首爾招牌全部用外文。"
+   "zh": "有媒體指出，2019那年，大約四分之一的首爾招牌全部用外文。",
+   "t": [
+    [
+     341.76
+    ],
+    [
+     352.16
+    ],
+    [
+     360.7
+    ]
+   ],
+   "e": [
+    [
+     351.55
+    ],
+    [
+     359.99
+    ],
+    [
+     370.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -205,7 +491,29 @@
      "Especially if you have food allergies!"
     ]
    ],
-   "zh": "不過餐廳提供英文菜單給外國人也很重要，尤其對那些會食物過敏的人來說！"
+   "zh": "不過餐廳提供英文菜單給外國人也很重要，尤其對那些會食物過敏的人來說！",
+   "t": [
+    [
+     378.36
+    ],
+    [
+     380.48
+    ],
+    [
+     389.22
+    ]
+   ],
+   "e": [
+    [
+     380.01
+    ],
+    [
+     389.09
+    ],
+    [
+     391.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -217,7 +525,25 @@
      "Let us know by recording your message and sending it to newsbites@icrt.com.tw, and you could be featured on a future episode!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     397.06,
+     400.94
+    ],
+    [
+     405.8
+    ]
+   ],
+   "e": [
+    [
+     400.87,
+     405.45
+    ],
+    [
+     414.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -244,7 +570,47 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     418.9
+    ],
+    [
+     421.0
+    ],
+    [
+     424.88
+    ],
+    [
+     431.46
+    ],
+    [
+     431.6
+    ],
+    [
+     437.38
+    ]
+   ],
+   "e": [
+    [
+     421.0
+    ],
+    [
+     424.65
+    ],
+    [
+     431.09
+    ],
+    [
+     431.96
+    ],
+    [
+     436.77
+    ],
+    [
+     444.85
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -294,7 +660,8 @@
       "en": "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!",
       "zh": ""
      }
-    ]
+    ],
+    "t": 449.71
    }
   ],
   "label": "NEWS FLASH 今日單字"
@@ -302,5 +669,6 @@
  "quiz": [],
  "zhSum": "加州的聖荷西宣布10月25號為\"台灣日\"／韓國水原市提供現金 鼓勵商店用韓文招牌",
  "k": 2,
- "show": "nb"
+ "show": "nb",
+ "aligned": 0.945
 }

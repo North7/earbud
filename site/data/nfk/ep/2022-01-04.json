@@ -13,7 +13,17 @@
      "What would you do if you found a box of diamonds and rubies?"
     ]
    ],
-   "zh": "你如果找到一盒裡面有鑽石或是紅寶石之類的珠寶，你會怎麼做呢？"
+   "zh": "你如果找到一盒裡面有鑽石或是紅寶石之類的珠寶，你會怎麼做呢？",
+   "t": [
+    [
+     13.09
+    ]
+   ],
+   "e": [
+    [
+     25.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "They are very expensive."
     ]
    ],
-   "zh": "在英文裡面，這種石頭叫做gems，價值很高。"
+   "zh": "在英文裡面，這種石頭叫做gems，價值很高。",
+   "t": [
+    [
+     35.03,
+     39.35
+    ]
+   ],
+   "e": [
+    [
+     38.92,
+     41.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "The climber could have kept them and not told anyone, but this man was honest."
     ]
    ],
-   "zh": "有一位法國的登山客在山上發現了珠寶盒。他可以留下來，不告訴別人。但他很誠實。"
+   "zh": "有一位法國的登山客在山上發現了珠寶盒。他可以留下來，不告訴別人。但他很誠實。",
+   "t": [
+    [
+     47.07,
+     52.61
+    ]
+   ],
+   "e": [
+    [
+     52.61,
+     60.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +78,27 @@
      "Finally, after a long search, the police say they think the box came from an airplane that crashed in the mountains more than 50 years ago!"
     ]
    ],
-   "zh": "但是他把盒子送到警察局，警察調查了很久，才知道它來自五十年前墜毀在山上的一架飛機。"
+   "zh": "但是他把盒子送到警察局，警察調查了很久，才知道它來自五十年前墜毀在山上的一架飛機。",
+   "t": [
+    [
+     71.61,
+     75.67
+    ],
+    [
+     77.83,
+     85.29
+    ]
+   ],
+   "e": [
+    [
+     75.46,
+     77.83
+    ],
+    [
+     84.56,
+     97.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "That's a lot of money!"
     ]
    ],
-   "zh": "沒人知道珠寶盒是誰的，所以法國政府保留一半，一半給了登山客，相當於四百萬台幣。"
+   "zh": "沒人知道珠寶盒是誰的，所以法國政府保留一半，一半給了登山客，相當於四百萬台幣。",
+   "t": [
+    [
+     109.35,
+     123.39,
+     129.27
+    ]
+   ],
+   "e": [
+    [
+     123.39,
+     128.98,
+     130.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +134,25 @@
      "Would you be that honest?"
     ]
    ],
-   "zh": "你會這麼的誠實嗎？"
+   "zh": "你會這麼的誠實嗎？",
+   "t": [
+    [
+     143.45,
+     145.79
+    ],
+    [
+     150.67
+    ]
+   ],
+   "e": [
+    [
+     145.5,
+     150.22
+    ],
+    [
+     152.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,17 @@
      "You would?"
     ]
    ],
-   "zh": "你會嗎？"
+   "zh": "你會嗎？",
+   "t": [
+    [
+     155.53
+    ]
+   ],
+   "e": [
+    [
+     156.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +178,17 @@
      "That's great!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     157.43
+    ]
+   ],
+   "e": [
+    [
+     158.86
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +206,8 @@
       "en": "That's a miracle!",
       "zh": "真是奇蹟！"
      }
-    ]
+    ],
+    "t": 167.95
    },
    {
     "word": "Treasure",
@@ -118,7 +225,8 @@
       "en": "No diamonds or other gems.",
       "zh": "沒有鑽石，也沒有別的寶石。"
      }
-    ]
+    ],
+    "t": 179.19
    },
    {
     "word": "Worth",
@@ -136,7 +244,8 @@
       "en": "It's worth a lot to me.",
       "zh": "它對我很有價值。"
      }
-    ]
+    ],
+    "t": 194.09
    },
    {
     "word": "Honest",
@@ -174,7 +283,8 @@
       "en": "honest",
       "zh": "誠實的"
      }
-    ]
+    ],
+    "t": 208.55
    }
   ]
  },
@@ -182,18 +292,22 @@
   {
    "q": "What did the mountain climber find? A: A box of tissue B: A box of pizza C: A box of gems",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 242.43
   },
   {
    "q": "What did the climber do after he found the box? A: He kept it all for himself B: He ate it C: He told the police",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 256.23
   },
   {
    "q": "What do we call people who tell the truth? A: Naughty B: Hungry C: Honest",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 270.73
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.944
 }

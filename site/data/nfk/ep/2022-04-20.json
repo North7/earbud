@@ -15,7 +15,21 @@
      "These kinds of monkeys are called Formosan macaques."
     ]
    ],
-   "zh": "這是台灣獼猴的叫聲。"
+   "zh": "這是台灣獼猴的叫聲。",
+   "t": [
+    [
+     22.36,
+     24.22,
+     26.98
+    ]
+   ],
+   "e": [
+    [
+     23.73,
+     26.98,
+     32.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +42,27 @@
      "This is why you need to be very careful if you ever see one close by."
     ]
    ],
-   "zh": "台灣獼猴有灰色、棕色的毛，還有粉紅色的臉。而且牠們大多不怕人！"
+   "zh": "台灣獼猴有灰色、棕色的毛，還有粉紅色的臉。而且牠們大多不怕人！",
+   "t": [
+    [
+     35.46,
+     39.16
+    ],
+    [
+     41.78,
+     51.04
+    ]
+   ],
+   "e": [
+    [
+     38.75,
+     41.37
+    ],
+    [
+     51.04,
+     58.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "Because even though these monkeys might look cute, they can be a little dangerous!"
     ]
    ],
-   "zh": "也許牠們看起來很可愛，但是可能會有危險喔！"
+   "zh": "也許牠們看起來很可愛，但是可能會有危險喔！",
+   "t": [
+    [
+     65.14
+    ]
+   ],
+   "e": [
+    [
+     72.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,21 @@
      "For example, a group of these Formosan macaques attacked a neighborhood in Yunlin County last month!"
     ]
    ],
-   "zh": "牠們喜歡搶人們的食物，還攻擊過雲林的居民。"
+   "zh": "牠們喜歡搶人們的食物，還攻擊過雲林的居民。",
+   "t": [
+    [
+     78.06,
+     80.84,
+     84.06
+    ]
+   ],
+   "e": [
+    [
+     80.61,
+     83.95,
+     92.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +112,17 @@
      "About thirty monkeys broke into houses to take peoples' vegetables and fruits from their gardens."
     ]
    ],
-   "zh": "三十多隻猴子偷了居民的蔬菜水果。"
+   "zh": "三十多隻猴子偷了居民的蔬菜水果。",
+   "t": [
+    [
+     97.94
+    ]
+   ],
+   "e": [
+    [
+     106.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "They were so scared that they protected themselves using sticks and bats."
     ]
    ],
-   "zh": "居民只能用棍子跟球棒保護自己。"
+   "zh": "居民只能用棍子跟球棒保護自己。",
+   "t": [
+    [
+     109.78,
+     113.16
+    ]
+   ],
+   "e": [
+    [
+     113.16,
+     119.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +152,19 @@
      "But these monkeys were very tough, and they weren't scared at all!"
     ]
    ],
-   "zh": "還有人拿BB槍，想嚇跑猴子，但是猴子完全不怕！"
+   "zh": "還有人拿BB槍，想嚇跑猴子，但是猴子完全不怕！",
+   "t": [
+    [
+     123.4,
+     129.94
+    ]
+   ],
+   "e": [
+    [
+     129.69,
+     135.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +173,19 @@
      "But it must have been very scary to see monkeys attacking your neighborhood."
     ]
    ],
-   "zh": "幸好沒有人受傷。"
+   "zh": "幸好沒有人受傷。",
+   "t": [
+    [
+     142.12,
+     146.3
+    ]
+   ],
+   "e": [
+    [
+     146.3,
+     152.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +194,19 @@
      "A monkey might try to take them from you!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.86,
+     160.54
+    ]
+   ],
+   "e": [
+    [
+     160.54,
+     165.67
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +224,8 @@
       "en": "Only if you take out your sandwich.",
       "zh": "只有你拿出三明治才會。"
      }
-    ]
+    ],
+    "t": 172.84
    },
    {
     "word": "Even though",
@@ -122,7 +239,8 @@
       "en": "Probably not. But let's just keep away from it.",
       "zh": "也許不會，但我們和牠保持距離。"
      }
-    ]
+    ],
+    "t": 182.82
    },
    {
     "word": "Scare",
@@ -140,7 +258,8 @@
       "en": "You just need to be careful.",
       "zh": "你只需要小心一點。"
      }
-    ]
+    ],
+    "t": 199.34
    },
    {
     "word": "Careful",
@@ -178,7 +297,8 @@
       "en": "careful",
       "zh": "小心的"
      }
-    ]
+    ],
+    "t": 214.82
    }
   ]
  },
@@ -186,18 +306,22 @@
   {
    "q": "What kind of animal attacked people in this story? A: Monkeys B: Dogs C: Elephants",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.04
   },
   {
    "q": "Where did this attack take place? A: Pingtung B: Yunlin C: Kinmen",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 260.28
   },
   {
    "q": "How many were there? A: Two B: Three C: Thirty",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 271.03
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

@@ -16,7 +16,23 @@
      "We don't get much snow here, but some places get a lot of it."
     ]
    ],
-   "zh": "台灣不太下雪, 但是有一些地方會下很多！"
+   "zh": "台灣不太下雪, 但是有一些地方會下很多！",
+   "t": [
+    [
+     11.38,
+     22.77,
+     25.35,
+     26.91
+    ]
+   ],
+   "e": [
+    [
+     22.77,
+     25.2,
+     26.76,
+     32.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +43,23 @@
      "In Denmark recently, some customers were doing some shopping when heavy snow trapped them and staff inside a couple of stores all night!"
     ]
    ],
-   "zh": "最近在丹麥，有一些顧客跟員工被大雪困在兩家店裡一整晚！"
+   "zh": "最近在丹麥，有一些顧客跟員工被大雪困在兩家店裡一整晚！",
+   "t": [
+    [
+     36.95
+    ],
+    [
+     45.05
+    ]
+   ],
+   "e": [
+    [
+     44.56
+    ],
+    [
+     57.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "One was a furniture store, and the other was a toy store!"
     ]
    ],
-   "zh": "好險那兩家店一家賣傢俱，另一家賣玩具。"
+   "zh": "好險那兩家店一家賣傢俱，另一家賣玩具。",
+   "t": [
+    [
+     66.33,
+     70.57
+    ]
+   ],
+   "e": [
+    [
+     70.32,
+     76.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "And getting trapped in a toy store could be pretty fun!"
     ]
    ],
-   "zh": "被困在傢俱店的人愛睡哪一張床都可以，另外，被困在玩具店應該也很有趣！"
+   "zh": "被困在傢俱店的人愛睡哪一張床都可以，另外，被困在玩具店應該也很有趣！",
+   "t": [
+    [
+     81.65,
+     87.21
+    ]
+   ],
+   "e": [
+    [
+     86.88,
+     91.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,19 @@
      "The snow there trapped customers in a pub!"
     ]
    ],
-   "zh": "在英國，有人因為大雪被困在酒館！"
+   "zh": "在英國，有人因為大雪被困在酒館！",
+   "t": [
+    [
+     101.13,
+     104.75
+    ]
+   ],
+   "e": [
+    [
+     104.24,
+     108.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +130,17 @@
      "The pub had a band to play music, they had quizzes and movies, and of course food and drink, too!"
     ]
    ],
-   "zh": "酒館裡有現場樂團、還可以看電影、吃吃喝喝！"
+   "zh": "酒館裡有現場樂團、還可以看電影、吃吃喝喝！",
+   "t": [
+    [
+     113.29
+    ]
+   ],
+   "e": [
+    [
+     121.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +150,21 @@
      "One lady said she didn't want to leave!"
     ]
    ],
-   "zh": "他們在那裡待了三天，但是過得很開心！"
+   "zh": "他們在那裡待了三天，但是過得很開心！",
+   "t": [
+    [
+     127.01,
+     129.61,
+     132.41
+    ]
+   ],
+   "e": [
+    [
+     129.28,
+     132.32,
+     135.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +175,23 @@
      "Which would you prefer to be stuck in?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.09
+    ],
+    [
+     150.55
+    ]
+   ],
+   "e": [
+    [
+     150.44
+    ],
+    [
+     153.38
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -113,7 +221,8 @@
       "en": "",
       "zh": "好，我知道春天路上一家不錯的傢俱行。"
      }
-    ]
+    ],
+    "t": 160.09
    },
    {
     "word": "Trap",
@@ -127,7 +236,8 @@
       "en": "Don't worry. We can wait there.",
       "zh": "別擔心，我們可以在那裡等。"
      }
-    ]
+    ],
+    "t": 183.79
    },
    {
     "word": "Store",
@@ -145,7 +255,8 @@
       "en": "",
       "zh": "對啊，我喜歡賣咖啡也賣書的店。"
      }
-    ]
+    ],
+    "t": 198.97
    },
    {
     "word": "Snow",
@@ -179,7 +290,8 @@
       "en": "snow",
       "zh": "雪"
      }
-    ]
+    ],
+    "t": 210.41
    }
   ]
  },
@@ -187,18 +299,22 @@
   {
    "q": "Why were the customers trapped? A: They couldn't find the key B: Because of snow C: Because it was too hot",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 240.85
   },
   {
    "q": "Customers in Denmark were trapped in what places? A: A shoe store and a candy store B: A supermarket and a school C: A furniture store and a toy store",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 254.03
   },
   {
    "q": "Where were customers stuck in a pub? A: In England B: In South Africa C: In Germany",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.42
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.923
 }

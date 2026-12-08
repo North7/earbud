@@ -13,7 +13,17 @@
      "How do you spell the word \"Taiwan\"?"
     ]
    ],
-   "zh": "你知道「台灣」用英文要怎麼拼嗎？"
+   "zh": "你知道「台灣」用英文要怎麼拼嗎？",
+   "t": [
+    [
+     19.54
+    ]
+   ],
+   "e": [
+    [
+     22.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +37,29 @@
      "Winners can go to state and national spelling bees."
     ]
    ],
-   "zh": "拼字比賽在美國很受歡迎，學校比賽的冠軍可以參加全國拼字比賽。有一個女生因為拼出台灣，得到了冠軍！"
+   "zh": "拼字比賽在美國很受歡迎，學校比賽的冠軍可以參加全國拼字比賽。有一個女生因為拼出台灣，得到了冠軍！",
+   "t": [
+    [
+     25.8
+    ],
+    [
+     32.2,
+     33.94,
+     37.02,
+     39.12
+    ]
+   ],
+   "e": [
+    [
+     31.99
+    ],
+    [
+     33.83,
+     36.45,
+     39.09,
+     43.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +69,21 @@
      "But some English words are hard to spell."
     ]
    ],
-   "zh": "參賽的學生需要說出單字的正確拼法，但有一些英語單字很難拼。"
+   "zh": "參賽的學生需要說出單字的正確拼法，但有一些英語單字很難拼。",
+   "t": [
+    [
+     57.44,
+     61.92,
+     63.82
+    ]
+   ],
+   "e": [
+    [
+     61.61,
+     63.61,
+     67.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,25 @@
      "But she didn't think she would win."
     ]
    ],
-   "zh": "愛達荷州的國二學生 Kayla 參加了這項比賽，她覺得自己不會贏。"
+   "zh": "愛達荷州的國二學生 Kayla 參加了這項比賽，她覺得自己不會贏。",
+   "t": [
+    [
+     80.09,
+     88.22,
+     92.29,
+     94.33,
+     95.34
+    ]
+   ],
+   "e": [
+    [
+     88.22,
+     92.29,
+     94.33,
+     95.34,
+     96.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +127,29 @@
      "If she spelled it right, she would win."
     ]
    ],
-   "zh": "但是單字越來越難，競爭對手一個一個被淘汰，剩下 Kayla 跟另外一個學生，Kayla只要拼對最後一個字就會獲勝。"
+   "zh": "但是單字越來越難，競爭對手一個一個被淘汰，剩下 Kayla 跟另外一個學生，Kayla只要拼對最後一個字就會獲勝。",
+   "t": [
+    [
+     96.36,
+     99.52
+    ],
+    [
+     103.62,
+     107.74,
+     110.9
+    ]
+   ],
+   "e": [
+    [
+     99.51,
+     103.13
+    ],
+    [
+     107.45,
+     110.85,
+     114.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +159,21 @@
      "It was Taiwan!"
     ]
    ],
-   "zh": "Kayla 深呼吸，然後開始拼出 T-A-I-W-A-N。"
+   "zh": "Kayla 深呼吸，然後開始拼出 T-A-I-W-A-N。",
+   "t": [
+    [
+     129.21,
+     136.11,
+     141.33
+    ]
+   ],
+   "e": [
+    [
+     136.11,
+     141.33,
+     145.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +184,23 @@
      "And now she can go to the national spelling bee."
     ]
    ],
-   "zh": "她答對了！Kayla 獲得冠軍，有一千美元獎金！現在她可以參加全國拼字大賽了。"
+   "zh": "她答對了！Kayla 獲得冠軍，有一千美元獎金！現在她可以參加全國拼字大賽了。",
+   "t": [
+    [
+     152.17,
+     153.53,
+     154.83,
+     157.49
+    ]
+   ],
+   "e": [
+    [
+     153.26,
+     154.83,
+     156.36,
+     161.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +208,17 @@
      "Good luck at the national spelling bee, Kayla!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     171.25
+    ]
+   ],
+   "e": [
+    [
+     174.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -118,7 +244,8 @@
       "en": "I know. I'm just saying.",
       "zh": "我知道，我只是說說。"
      }
-    ]
+    ],
+    "t": 181.53
    },
    {
     "word": "harder",
@@ -136,7 +263,8 @@
       "en": "That's because you're learning something new.",
       "zh": "那是因為你在學新的東西。"
      }
-    ]
+    ],
+    "t": 202.61
    },
    {
     "word": "mistake",
@@ -150,7 +278,8 @@
       "en": "Of course. How else can you learn?",
       "zh": "當然啦，要不然怎麼學？"
      }
-    ]
+    ],
+    "t": 217.19
    },
    {
     "word": "contest",
@@ -184,7 +313,8 @@
       "en": "contest",
       "zh": "比賽"
      }
-    ]
+    ],
+    "t": 227.89
    }
   ]
  },
@@ -192,18 +322,22 @@
   {
    "q": "Which U.S. state is Kayla from? A: Iowa B: Texas C: Idaho",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 260.28
   },
   {
    "q": "Where can Kayla go next? A: The Iowa State Spelling Bee B: The National Spelling Bee C: The World Spelling Bee",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 271.3
   },
   {
    "q": "At spelling bees, how do students spell words? A: They write letters B: They say letters C: They read letters",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 285.94
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.873
 }

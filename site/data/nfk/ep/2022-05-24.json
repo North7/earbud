@@ -14,7 +14,19 @@
      "Have you ever seen a volcano erupt?"
     ]
    ],
-   "zh": "你看過火山爆發嗎？"
+   "zh": "你看過火山爆發嗎？",
+   "t": [
+    [
+     19.28,
+     21.04
+    ]
+   ],
+   "e": [
+    [
+     20.53,
+     23.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "When a volcano erupts, it spits out very hot lava."
     ]
    ],
-   "zh": "火山爆發，會噴出滾燙的岩漿。"
+   "zh": "火山爆發，會噴出滾燙的岩漿。",
+   "t": [
+    [
+     28.73
+    ]
+   ],
+   "e": [
+    [
+     34.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "One strange kind is a mud volcano."
     ]
    ],
-   "zh": "火山有很多種，有一種奇怪的火山叫做泥火山。"
+   "zh": "火山有很多種，有一種奇怪的火山叫做泥火山。",
+   "t": [
+    [
+     39.71,
+     44.31
+    ]
+   ],
+   "e": [
+    [
+     44.04,
+     47.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,17 @@
      "They spit out… mud!"
     ]
    ],
-   "zh": "這種火山不會噴出岩漿，而是噴泥巴！"
+   "zh": "這種火山不會噴出岩漿，而是噴泥巴！",
+   "t": [
+    [
+     54.35
+    ]
+   ],
+   "e": [
+    [
+     56.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +96,27 @@
      "The mud and water flew up as high as the second floor of the temple!"
     ]
    ],
-   "zh": "四月份，屏東有一座寺廟有泥火山爆發。水跟泥巴噴了兩層樓高。"
+   "zh": "四月份，屏東有一座寺廟有泥火山爆發。水跟泥巴噴了兩層樓高。",
+   "t": [
+    [
+     62.59,
+     68.07
+    ],
+    [
+     70.05,
+     73.85
+    ]
+   ],
+   "e": [
+    [
+     67.84,
+     69.8
+    ],
+    [
+     73.46,
+     79.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +126,21 @@
      "But there was a lot of mud and water around the temple and on the road!"
     ]
    ],
-   "zh": "沒有人受傷，不過寺廟的周圍跟路上，到處都是泥巴。"
+   "zh": "沒有人受傷，不過寺廟的周圍跟路上，到處都是泥巴。",
+   "t": [
+    [
+     89.33,
+     90.73,
+     92.31
+    ]
+   ],
+   "e": [
+    [
+     90.66,
+     92.08,
+     98.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +150,21 @@
      "They make big muddy bubbles that float up, and pop!"
     ]
    ],
-   "zh": "泥火山怎麼爆發的？天然氣跟水在地底下接觸後，會形成泥巴泡泡浮上來，然後爆開！"
+   "zh": "泥火山怎麼爆發的？天然氣跟水在地底下接觸後，會形成泥巴泡泡浮上來，然後爆開！",
+   "t": [
+    [
+     105.13,
+     107.51,
+     112.17
+    ]
+   ],
+   "e": [
+    [
+     107.51,
+     111.9,
+     116.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +174,21 @@
      "They didn't want the temple to burn!"
     ]
    ],
-   "zh": "平常人們會在泥巴上點火，但是這次他們害怕波及到寺廟，沒有點火。"
+   "zh": "平常人們會在泥巴上點火，但是這次他們害怕波及到寺廟，沒有點火。",
+   "t": [
+    [
+     128.13,
+     132.65,
+     136.67
+    ]
+   ],
+   "e": [
+    [
+     132.65,
+     136.67,
+     140.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +197,19 @@
      "If you want to check out pictures or video from the mud volcano, just google \"Pingtung mud volcano,\" and I'm sure you'll find it."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.91,
+     151.21
+    ]
+   ],
+   "e": [
+    [
+     151.02,
+     160.64
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -117,7 +235,8 @@
       "en": "",
       "zh": "沒錯，不過其中只有一百一十一座是活火山。"
      }
-    ]
+    ],
+    "t": 168.79
    },
    {
     "word": "mud",
@@ -135,7 +254,8 @@
       "en": "Right, no fire or lava.",
       "zh": "對，沒有火也沒有熔岩。"
      }
-    ]
+    ],
+    "t": 185.57
    },
    {
     "word": "gas",
@@ -153,7 +273,8 @@
       "en": "A little. But farmers just burn it.",
       "zh": "有一點，不過農夫就把它燒掉。"
      }
-    ]
+    ],
+    "t": 203.19
    },
    {
     "word": "burn",
@@ -187,7 +308,8 @@
       "en": "burn",
       "zh": "燃燒"
      }
-    ]
+    ],
+    "t": 218.97
    }
   ]
  },
@@ -195,18 +317,22 @@
   {
    "q": "How does a mud volcano happen? A: An earthquake opens up the ground B: People dig too deep into the ground C: Gas and water meet under the ground",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 244.85
   },
   {
    "q": "Where did the volcano erupt? A: On a mountain B: In the sea C: At a temple",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 260.33
   },
   {
    "q": "What is NOT inside the mud of a mud volcano? A: Lava B: Gas C: Water",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.11
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

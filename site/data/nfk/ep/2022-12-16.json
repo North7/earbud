@@ -14,7 +14,19 @@
      "There are \"Happy New Year\" cards, 'Merry Christmas' cards… and there are \"Happy Hanukkah\" cards, too!"
     ]
    ],
-   "zh": "過節的時候，很多人會送卡片！有新年賀卡、有聖誕賀卡，還有光明節賀卡！"
+   "zh": "過節的時候，很多人會送卡片！有新年賀卡、有聖誕賀卡，還有光明節賀卡！",
+   "t": [
+    [
+     18.43,
+     25.77
+    ]
+   ],
+   "e": [
+    [
+     25.77,
+     41.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "Hanukkah is an 8 day Jewish holiday, based on a story from long ago…"
     ]
    ],
-   "zh": "光明節是一個八天的猶太節日。這個節日源自於一個古老的故事..."
+   "zh": "光明節是一個八天的猶太節日。這個節日源自於一個古老的故事...",
+   "t": [
+    [
+     41.6
+    ]
+   ],
+   "e": [
+    [
+     57.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "Inside the temple was a lamp, with only enough oil to burn for one evening, but it stayed lit for 8 whole nights!"
     ]
    ],
-   "zh": "在一場大戰後，猶太人要重建他們的聖殿。聖殿裡面的油燈原本只能燒一天，但最後竟然燒了整整八天！"
+   "zh": "在一場大戰後，猶太人要重建他們的聖殿。聖殿裡面的油燈原本只能燒一天，但最後竟然燒了整整八天！",
+   "t": [
+    [
+     57.43,
+     63.35
+    ]
+   ],
+   "e": [
+    [
+     62.98,
+     74.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +78,27 @@
      "It has 8 branches for all the candles to go in, one for every night."
     ]
    ],
-   "zh": "在光明節的時候，他們會用一種特殊的燭台【menorah】，上面可以插8支蠟燭。他們每一晚都會點一支蠟燭。"
+   "zh": "在光明節的時候，他們會用一種特殊的燭台【menorah】，上面可以插8支蠟燭。他們每一晚都會點一支蠟燭。",
+   "t": [
+    [
+     89.73,
+     95.67
+    ],
+    [
+     102.11,
+     102.61
+    ]
+   ],
+   "e": [
+    [
+     95.3,
+     102.11
+    ],
+    [
+     102.61,
+     109.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "They're printing over 10 million Hanukkah stamps, and one of them will even be hung in a museum!"
     ]
    ],
-   "zh": "今年美國為了慶祝光明節，做了一款新的郵票！上面的圖案就是光明節燭台。他們做了一千萬張郵票，其中有一張郵票會掛在博物館！"
+   "zh": "今年美國為了慶祝光明節，做了一款新的郵票！上面的圖案就是光明節燭台。他們做了一千萬張郵票，其中有一張郵票會掛在博物館！",
+   "t": [
+    [
+     122.15,
+     128.15,
+     131.71
+    ]
+   ],
+   "e": [
+    [
+     127.94,
+     131.66,
+     139.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +131,19 @@
      "Happy Hanukkah everyone!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     157.41,
+     165.03
+    ]
+   ],
+   "e": [
+    [
+     164.66,
+     166.6
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -81,7 +161,8 @@
       "en": "Yeah, I think it was built 200 years ago.",
       "zh": "對，我想是兩百年前建的。"
      }
-    ]
+    ],
+    "t": 175.65
    },
    {
     "word": "lamp",
@@ -99,7 +180,8 @@
       "en": "Those are for peace and a bright future.",
       "zh": "那些是為了祈求平安和光明未來。"
      }
-    ]
+    ],
+    "t": 188.39
    },
    {
     "word": "stamp",
@@ -125,7 +207,8 @@
       "en": "I do.",
       "zh": "我用。"
      }
-    ]
+    ],
+    "t": 204.31
    },
    {
     "word": "card",
@@ -163,7 +246,8 @@
       "en": "card",
       "zh": "卡片"
      }
-    ]
+    ],
+    "t": 224.73
    }
   ]
  },
@@ -171,18 +255,22 @@
   {
    "q": "How long is Hanukkah? A: 88 days B: 8 days C: 18 days",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 254.05
   },
   {
    "q": "What is a menorah? A: An oil lamp B: A Happy New Year card C: A special candlestick",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 266.36
   },
   {
    "q": "How many Hanukkah stamps will be printed? A: Over 10 million B: Over 10 billion C: Over 10 trillion",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 278.96
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.905
 }

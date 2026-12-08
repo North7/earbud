@@ -18,7 +18,27 @@
      "Many people don't get enough sleep."
     ]
    ],
-   "zh": "睡眠很重要，但是很多人都睡太少。"
+   "zh": "睡眠很重要，但是很多人都睡太少。",
+   "t": [
+    [
+     19.23,
+     21.17
+    ],
+    [
+     28.25,
+     30.67
+    ]
+   ],
+   "e": [
+    [
+     20.64,
+     26.54
+    ],
+    [
+     30.67,
+     34.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +54,33 @@
      "That's a lot of sleep."
     ]
    ],
-   "zh": "大人需要睡八個小時，嬰兒要睡12到16個小時。"
+   "zh": "大人需要睡八個小時，嬰兒要睡12到16個小時。",
+   "t": [
+    [
+     35.21
+    ],
+    [
+     43.41,
+     47.17,
+     49.35,
+     51.89,
+     55.65,
+     56.45
+    ]
+   ],
+   "e": [
+    [
+     42.9
+    ],
+    [
+     46.92,
+     48.36,
+     51.48,
+     55.36,
+     56.2,
+     57.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,25 @@
      "If you are a teenager, you should get from 8 to 10 hours of sleep."
     ]
    ],
-   "zh": "6到12歲，應該要睡9到12小時。青少年應該要睡8到10個小時。"
+   "zh": "6到12歲，應該要睡9到12小時。青少年應該要睡8到10個小時。",
+   "t": [
+    [
+     64.35
+    ],
+    [
+     66.13,
+     73.57
+    ]
+   ],
+   "e": [
+    [
+     65.82
+    ],
+    [
+     73.38,
+     79.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +122,25 @@
      "I know you guys have to wake up early for school."
     ]
    ],
-   "zh": "我當然知道你們要早起去上學。"
+   "zh": "我當然知道你們要早起去上學。",
+   "t": [
+    [
+     87.87,
+     90.77
+    ],
+    [
+     94.35
+    ]
+   ],
+   "e": [
+    [
+     90.5,
+     93.68
+    ],
+    [
+     97.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +150,21 @@
      "Second, it helps you to think well."
     ]
    ],
-   "zh": "充足的睡眠會讓你更健康，想事情也可以更清楚。"
+   "zh": "充足的睡眠會讓你更健康，想事情也可以更清楚。",
+   "t": [
+    [
+     101.61,
+     106.23,
+     108.29
+    ]
+   ],
+   "e": [
+    [
+     105.82,
+     108.29,
+     112.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +177,27 @@
      "That's because people who don't sleep long enough are hungrier."
     ]
    ],
-   "zh": "另外，睡不夠的人會吃得更多，因為他們更容易覺得餓。"
+   "zh": "另外，睡不夠的人會吃得更多，因為他們更容易覺得餓。",
+   "t": [
+    [
+     112.05
+    ],
+    [
+     122.59,
+     126.05,
+     130.97
+    ]
+   ],
+   "e": [
+    [
+     122.16
+    ],
+    [
+     125.48,
+     129.9,
+     135.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +210,27 @@
      "It's time for me to take a nap!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.65,
+     147.51
+    ],
+    [
+     151.75,
+     156.71
+    ]
+   ],
+   "e": [
+    [
+     147.2,
+     151.75
+    ],
+    [
+     156.08,
+     160.34
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -116,7 +252,8 @@
       "en": "I can only sleep 4 hours.",
       "zh": "我只能睡四個鐘頭。"
      }
-    ]
+    ],
+    "t": 167.15
    },
    {
     "word": "Tired",
@@ -134,7 +271,8 @@
       "en": "But I'm never too tired to have a good lunch.",
       "zh": "不過從來不會累到沒辦法吃中飯。"
      }
-    ]
+    ],
+    "t": 182.91
    },
    {
     "word": "Sleep",
@@ -148,7 +286,8 @@
       "en": "I have too much work to do.",
       "zh": "我有太多工作要做。"
      }
-    ]
+    ],
+    "t": 197.37
    },
    {
     "word": "hungry",
@@ -182,7 +321,8 @@
       "en": "hungry",
       "zh": "飢餓的"
      }
-    ]
+    ],
+    "t": 205.51
    }
   ]
  },
@@ -190,18 +330,22 @@
   {
    "q": "What is this story mainly about? A: Why people don't get enough sleep B: Why sleep is important C: Why people eat so much food",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 239.99
   },
   {
    "q": "If you are between 6 and 12 years, how much sleep do you need? A: 6 to 8 hours B: 8 to 10 hours C: 9 to 12 hours",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 255.18
   },
   {
    "q": "What happens if you don't get enough sleep? A: You don't eat as much food. B You don't eat healthy food. C: You are hungrier.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 272.43
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.955
 }

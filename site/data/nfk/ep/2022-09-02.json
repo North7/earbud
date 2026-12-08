@@ -14,7 +14,19 @@
      "Today, We're at an auction house!"
     ]
    ],
-   "zh": "我們今天在拍賣會場！"
+   "zh": "我們今天在拍賣會場！",
+   "t": [
+    [
+     18.45,
+     20.05
+    ]
+   ],
+   "e": [
+    [
+     20.05,
+     22.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +38,25 @@
      "In an auction house, they only have one very special hat, and lots of people want to buy it!"
     ]
    ],
-   "zh": "如果你想要買帽子，在拍賣會只會有一頂特別的，而且大家都搶著要！"
+   "zh": "如果你想要買帽子，在拍賣會只會有一頂特別的，而且大家都搶著要！",
+   "t": [
+    [
+     25.09
+    ],
+    [
+     31.61,
+     34.33
+    ]
+   ],
+   "e": [
+    [
+     31.42
+    ],
+    [
+     34.0,
+     42.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +67,23 @@
      "Whoever bids the most money gets the hat!"
     ]
    ],
-   "zh": "大家會競標，願意付最多錢的人就可以買到。"
+   "zh": "大家會競標，願意付最多錢的人就可以買到。",
+   "t": [
+    [
+     47.97,
+     55.67,
+     61.33,
+     63.51
+    ]
+   ],
+   "e": [
+    [
+     55.42,
+     60.98,
+     63.16,
+     67.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +93,21 @@
      "You can't get that at the mall!"
     ]
    ],
-   "zh": "但如果你想買恐龍化石，大賣場就不會有了！"
+   "zh": "但如果你想買恐龍化石，大賣場就不會有了！",
+   "t": [
+    [
+     71.33,
+     77.11,
+     81.25
+    ]
+   ],
+   "e": [
+    [
+     76.76,
+     80.74,
+     83.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "Well, a famous auction house in New York just sold a dinosaur skeleton for LOTS of money: nearly 6 million dollars!"
     ]
    ],
-   "zh": "紐約的一個拍賣會上，一個恐龍化石賣了將近六百萬元！"
+   "zh": "紐約的一個拍賣會上，一個恐龍化石賣了將近六百萬元！",
+   "t": [
+    [
+     89.65
+    ]
+   ],
+   "e": [
+    [
+     100.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +134,19 @@
      "They think it is nearly 77 million years old!"
     ]
    ],
-   "zh": "這頭恐龍叫做蛇髮女怪龍，有七千七百萬年的歷史！"
+   "zh": "這頭恐龍叫做蛇髮女怪龍，有七千七百萬年的歷史！",
+   "t": [
+    [
+     108.63,
+     113.29
+    ]
+   ],
+   "e": [
+    [
+     112.14,
+     118.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,19 @@
      "This is the first one ever to be sold to just one person!"
     ]
    ],
-   "zh": "這種恐龍化石是第一次賣給一般人！"
+   "zh": "這種恐龍化石是第一次賣給一般人！",
+   "t": [
+    [
+     126.25,
+     138.21
+    ]
+   ],
+   "e": [
+    [
+     137.84,
+     143.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +176,19 @@
      "Or do you think it would be fun to have one in your house just for you?"
     ]
    ],
-   "zh": "你覺得化石在博物館比較好，還是放在自己家收藏？"
+   "zh": "你覺得化石在博物館比較好，還是放在自己家收藏？",
+   "t": [
+    [
+     144.25,
+     156.07
+    ]
+   ],
+   "e": [
+    [
+     155.72,
+     160.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +196,17 @@
      "What would you do with it?!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     166.69
+    ]
+   ],
+   "e": [
+    [
+     168.48
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +228,8 @@
       "en": "I'd like to check out something.",
       "zh": "我想去找些東西。"
      }
-    ]
+    ],
+    "t": 175.07
    },
    {
     "word": "spend",
@@ -130,7 +247,8 @@
       "en": "I don't think they sell hats there.",
       "zh": "我想那裏不賣帽子。"
      }
-    ]
+    ],
+    "t": 189.01
    },
    {
     "word": "sell",
@@ -148,7 +266,8 @@
       "en": "Yeah, I forgot there is a hat store.",
       "zh": "對，我忘了有一家帽子店。"
      }
-    ]
+    ],
+    "t": 203.17
    },
    {
     "word": "museum",
@@ -186,7 +305,8 @@
       "en": "museum",
       "zh": "博物館"
      }
-    ]
+    ],
+    "t": 218.01
    }
   ]
  },
@@ -194,18 +314,22 @@
   {
    "q": "How do you buy things at an auction house? A: By bidding the least money B: By bidding the most money C: By baking a cake",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 249.43
   },
   {
    "q": "What was a Gorgosaurus? A: A dinosaur B: A bowl of soup C: A big fat cat",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.25
   },
   {
    "q": "How old do they think this Gorgosaurus skeleton is? A: 7 hundred years old B: 17 thousand years old C: 77 million years old",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 274.16
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.933
 }

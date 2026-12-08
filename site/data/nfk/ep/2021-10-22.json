@@ -14,7 +14,19 @@
      "That's a whale call!"
     ]
    ],
-   "zh": "那個聲音就是鯨魚。"
+   "zh": "那個聲音就是鯨魚。",
+   "t": [
+    [
+     16.12,
+     24.19
+    ]
+   ],
+   "e": [
+    [
+     24.19,
+     32.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "But it's funny, many of the biggest whales only eat tiny things."
     ]
    ],
-   "zh": "很好玩的是，體型最大的鯨魚，只吃最小的東西。"
+   "zh": "很好玩的是，體型最大的鯨魚，只吃最小的東西。",
+   "t": [
+    [
+     32.25,
+     35.53
+    ]
+   ],
+   "e": [
+    [
+     34.8,
+     42.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +59,25 @@
      "But one man found out you shouldn't get too close to a"
     ]
    ],
-   "zh": "whale that's eating.有人發現鯨魚在吃東西的時候不要太靠近。"
+   "zh": "whale that's eating.有人發現鯨魚在吃東西的時候不要太靠近。",
+   "t": [
+    [
+     49.31
+    ],
+    [
+     64.58,
+     68.46
+    ]
+   ],
+   "e": [
+    [
+     62.48
+    ],
+    [
+     68.43,
+     73.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "One day, when he was catching lobsters, he suddenly felt a big bump and everything went dark."
     ]
    ],
-   "zh": "有一天他下海抓龍蝦時，周圍突然一片黑暗。"
+   "zh": "有一天他下海抓龍蝦時，周圍突然一片黑暗。",
+   "t": [
+    [
+     79.72,
+     83.6
+    ]
+   ],
+   "e": [
+    [
+     83.6,
+     94.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +108,21 @@
      "That's when he realized he was in a whale's mouth!"
     ]
    ],
-   "zh": "他以為自己被鯊魚吃掉了！但是他摸索了半天發現沒有牙齒. 原來他在鯨魚的嘴裡！"
+   "zh": "他以為自己被鯊魚吃掉了！但是他摸索了半天發現沒有牙齒. 原來他在鯨魚的嘴裡！",
+   "t": [
+    [
+     94.7,
+     105.76,
+     108.98
+    ]
+   ],
+   "e": [
+    [
+     105.43,
+     108.98,
+     114.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +133,23 @@
      "So the whale shook its head and spat the diver back into the sea."
     ]
    ],
-   "zh": "大概30秒之後，鯨魚覺得這個人不好吃.，就把他吐回海裡！"
+   "zh": "大概30秒之後，鯨魚覺得這個人不好吃.，就把他吐回海裡！",
+   "t": [
+    [
+     125.28
+    ],
+    [
+     136.72
+    ]
+   ],
+   "e": [
+    [
+     133.83
+    ],
+    [
+     144.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "And the whale escaped with just a bad taste in its mouth!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.72,
+     160.24
+    ]
+   ],
+   "e": [
+    [
+     160.24,
+     165.91
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +188,8 @@
       "en": "Maybe because they need to eat a lot of food?",
       "zh": "也許是因為牠們需要吃很多食物？"
      }
-    ]
+    ],
+    "t": 174.3
    },
    {
     "word": "Mouth",
@@ -106,7 +203,8 @@
       "en": "But there's nothing in my mouth.",
       "zh": "可是我嘴裡沒東西。"
      }
-    ]
+    ],
+    "t": 187.4
    },
    {
     "word": "Eat",
@@ -120,7 +218,8 @@
       "en": "Okay. I know they have good hamburgers here.",
       "zh": "好，我知道這裡有好吃的漢堡。"
      }
-    ]
+    ],
+    "t": 197.84
    },
    {
     "word": "Catch",
@@ -158,7 +257,8 @@
       "en": "catch",
       "zh": "抓"
      }
-    ]
+    ],
+    "t": 211.68
    }
   ]
  },
@@ -170,7 +270,8 @@
     "A whale",
     "An octopus"
    ],
-   "a": -1
+   "a": -1,
+   "t": 243.8
   },
   {
    "q": "Who was almost swallowed?",
@@ -179,7 +280,8 @@
     "A sailor",
     "A teacher"
    ],
-   "a": -1
+   "a": -1,
+   "t": 256.6
   },
   {
    "q": "What was the person doing when they were almost swallowed?",
@@ -188,8 +290,10 @@
     "Swimming",
     "Rowing a boat"
    ],
-   "a": -1
+   "a": -1,
+   "t": 268.4
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.909
 }

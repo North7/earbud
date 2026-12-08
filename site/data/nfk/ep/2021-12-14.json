@@ -13,7 +13,17 @@
      "I love a good cup of coffee."
     ]
    ],
-   "zh": "我好喜歡喝咖啡。"
+   "zh": "我好喜歡喝咖啡。",
+   "t": [
+    [
+     20.98
+    ]
+   ],
+   "e": [
+    [
+     26.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +34,23 @@
      "But every time I make a pot of coffee, I have a bunch of coffee grounds that I have to throw away afterward."
     ]
    ],
-   "zh": "但每次煮咖啡後都留很多咖啡渣。"
+   "zh": "但每次煮咖啡後都留很多咖啡渣。",
+   "t": [
+    [
+     26.8
+    ],
+    [
+     43.14
+    ]
+   ],
+   "e": [
+    [
+     34.69
+    ],
+    [
+     57.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +62,25 @@
      "This company turns coffee grounds into shoes!"
     ]
    ],
-   "zh": "有一家公司把咖啡渣變成鞋子！"
+   "zh": "有一家公司把咖啡渣變成鞋子！",
+   "t": [
+    [
+     57.64,
+     59.5
+    ],
+    [
+     69.06
+    ]
+   ],
+   "e": [
+    [
+     59.27,
+     69.06
+    ],
+    [
+     74.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +88,17 @@
      "Experts at this company studied for many, many years to come up with a way to reuse the waste that comes from making coffee."
     ]
    ],
-   "zh": "專家花了很多年研究再利用咖啡渣的方法。"
+   "zh": "專家花了很多年研究再利用咖啡渣的方法。",
+   "t": [
+    [
+     78.86
+    ]
+   ],
+   "e": [
+    [
+     89.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +109,23 @@
      "Five cups of coffee grounds can be put into a pair of sneakers."
     ]
    ],
-   "zh": "五杯的咖啡渣可以做一雙球鞋。"
+   "zh": "五杯的咖啡渣可以做一雙球鞋。",
+   "t": [
+    [
+     95.32
+    ],
+    [
+     104.44
+    ]
+   ],
+   "e": [
+    [
+     104.01
+    ],
+    [
+     109.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +133,17 @@
      "Two cups of coffee grounds can be used to make slippers."
     ]
    ],
-   "zh": "兩杯可以做拖鞋。"
+   "zh": "兩杯可以做拖鞋。",
+   "t": [
+    [
+     113.34
+    ]
+   ],
+   "e": [
+    [
+     117.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "And waste from fifteen cups of coffee can make a pair of rain boots!"
     ]
    ],
-   "zh": "煮十五杯咖啡剩下的咖啡渣可以做雨鞋！"
+   "zh": "煮十五杯咖啡剩下的咖啡渣可以做雨鞋！",
+   "t": [
+    [
+     119.98
+    ]
+   ],
+   "e": [
+    [
+     126.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +170,19 @@
      "It would be so great if all the grounds that come from the coffee I drink could be turned into something useful."
     ]
    ],
-   "zh": "不浪費咖啡渣，真的很棒。"
+   "zh": "不浪費咖啡渣，真的很棒。",
+   "t": [
+    [
+     131.82,
+     134.2
+    ]
+   ],
+   "e": [
+    [
+     134.03,
+     142.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +190,17 @@
      "I wonder if these shoes smell like coffee, too."
     ]
    ],
-   "zh": "這種鞋子會不會有咖啡香味呢？"
+   "zh": "這種鞋子會不會有咖啡香味呢？",
+   "t": [
+    [
+     145.32
+    ]
+   ],
+   "e": [
+    [
+     150.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -96,7 +208,17 @@
      "Would you like a pair?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     153.14
+    ]
+   ],
+   "e": [
+    [
+     155.77
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -122,7 +244,8 @@
       "en": "Just get up and practice every day.",
       "zh": "你就每天早起練習啊。"
      }
-    ]
+    ],
+    "t": 160.64
    },
    {
     "word": "Useful",
@@ -136,7 +259,8 @@
       "en": "Yeah, I often use them to clean my oven.",
       "zh": "對啊，我經常用它們來清理烤箱。"
      }
-    ]
+    ],
+    "t": 179.18
    },
    {
     "word": "Shoes",
@@ -154,7 +278,8 @@
       "en": "I'm already wearing eco-friendly shoes.",
       "zh": "我已經在穿環保鞋。"
      }
-    ]
+    ],
+    "t": 192.3
    },
    {
     "word": "Reuse",
@@ -192,7 +317,8 @@
       "en": "reuse",
       "zh": "再利用"
      }
-    ]
+    ],
+    "t": 209.38
    }
   ]
  },
@@ -204,7 +330,8 @@
     "Disposable cups",
     "Plastic straws"
    ],
-   "a": 0
+   "a": 0,
+   "t": 245.52
   },
   {
    "q": "What is made out of the waste in this story?",
@@ -213,7 +340,8 @@
     "Shirts",
     "Pants"
    ],
-   "a": 0
+   "a": 0,
+   "t": 259.77
   },
   {
    "q": "Where is the company mentioned in this story based?",
@@ -222,8 +350,10 @@
     "Japan",
     "South Korea"
    ],
-   "a": 0
+   "a": 0,
+   "t": 272.67
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.951
 }

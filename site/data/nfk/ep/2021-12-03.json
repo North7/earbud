@@ -16,7 +16,23 @@
      "You see them performing on the street in cities all over the world."
     ]
    ],
-   "zh": "世界各地都會看到在街上表演的人。"
+   "zh": "世界各地都會看到在街上表演的人。",
+   "t": [
+    [
+     20.17
+    ],
+    [
+     23.07
+    ]
+   ],
+   "e": [
+    [
+     22.96
+    ],
+    [
+     28.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +40,17 @@
      "Sometimes they play the guitar and sing… other times they do magic tricks... or they might do a cool show with a yo-yo!"
     ]
    ],
-   "zh": "有一些表演者會自彈自唱，或表演魔術，甚至耍溜溜球特技！"
+   "zh": "有一些表演者會自彈自唱，或表演魔術，甚至耍溜溜球特技！",
+   "t": [
+    [
+     31.95
+    ]
+   ],
+   "e": [
+    [
+     42.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +65,31 @@
      "It was so interesting."
     ]
    ],
-   "zh": "最近在台北有一場街頭藝術嘉年華，很多街頭藝人都去表演，非常有趣！"
+   "zh": "最近在台北有一場街頭藝術嘉年華，很多街頭藝人都去表演，非常有趣！",
+   "t": [
+    [
+     50.41
+    ],
+    [
+     53.87
+    ],
+    [
+     59.97,
+     68.59
+    ]
+   ],
+   "e": [
+    [
+     53.87
+    ],
+    [
+     59.28
+    ],
+    [
+     68.4,
+     70.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,17 @@
      "Many buskers play music or do magic… but some buskers stand super still, and pretend to be a statue!"
     ]
    ],
-   "zh": "有一些街頭藝人會假裝自己是雕像。"
+   "zh": "有一些街頭藝人會假裝自己是雕像。",
+   "t": [
+    [
+     83.6
+    ]
+   ],
+   "e": [
+    [
+     98.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +116,19 @@
      "If you see a busker and you like their music or their show, you can give them a little money."
     ]
    ],
-   "zh": "如果喜歡他們的表演，你可以拿錢給他們。"
+   "zh": "如果喜歡他們的表演，你可以拿錢給他們。",
+   "t": [
+    [
+     98.61,
+     102.65
+    ]
+   ],
+   "e": [
+    [
+     102.16,
+     110.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "It doesn't have to be a lot .... you could give them 50 NT, or 100 NT, or whatever you choose… then the busker can keep doing their shows!"
     ]
    ],
-   "zh": "一點點錢就可以支持街頭藝人繼續表演喔！"
+   "zh": "一點點錢就可以支持街頭藝人繼續表演喔！",
+   "t": [
+    [
+     118.22,
+     123.0
+    ]
+   ],
+   "e": [
+    [
+     122.95,
+     137.65
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +171,8 @@
       "en": "He's good. He should perform on TV.",
       "zh": "他真不錯! 應該上電視表演。"
      }
-    ]
+    ],
+    "t": 155.2
    },
    {
     "word": "Make money",
@@ -101,7 +186,8 @@
       "en": "I believe he can.",
       "zh": "我相信他可以。"
      }
-    ]
+    ],
+    "t": 162.51
    },
    {
     "word": "All kinds of",
@@ -119,7 +205,8 @@
       "en": "Yeah, that and many others.",
       "zh": "對，還有很多其他的。"
      }
-    ]
+    ],
+    "t": 169.82
    },
    {
     "word": "Festival",
@@ -157,7 +244,8 @@
       "en": "festival",
       "zh": "節慶"
      }
-    ]
+    ],
+    "t": 195.42
    }
   ]
  },
@@ -165,18 +253,22 @@
   {
    "q": "What is a 'busker'? A: A bus driver B: A person who plays music at home C: A person who does a show on the street",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 235.76
   },
   {
    "q": "What kind of shows can you see on the street? A: Music shows, magic shows, and human statues! B: Dancing elephants C: Swimming and scuba diving",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.58
   },
   {
    "q": "How do buskers make money? A: If people like the show, they give the busker money B: Their mommy and daddy give them money C: The city government gives them money",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 266.96
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.743
 }

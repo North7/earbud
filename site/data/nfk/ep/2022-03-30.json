@@ -16,7 +16,23 @@
      "For example, loud noises make me feel stress."
     ]
    ],
-   "zh": "很多事情可以給人壓力。"
+   "zh": "很多事情可以給人壓力。",
+   "t": [
+    [
+     19.59,
+     20.93,
+     23.71,
+     26.29
+    ]
+   ],
+   "e": [
+    [
+     20.64,
+     23.24,
+     26.29,
+     31.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +40,17 @@
      "Did you know that monkeys also feel stress?"
     ]
    ],
-   "zh": "你知道猴子也會有壓力嗎？"
+   "zh": "你知道猴子也會有壓力嗎？",
+   "t": [
+    [
+     34.91
+    ]
+   ],
+   "e": [
+    [
+     38.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +60,21 @@
      "That's right - they are going bald!"
     ]
    ],
-   "zh": "有人發現，高雄的猴子在掉毛，正在慢慢變禿！"
+   "zh": "有人發現，高雄的猴子在掉毛，正在慢慢變禿！",
+   "t": [
+    [
+     39.91,
+     46.85,
+     51.47
+    ]
+   ],
+   "e": [
+    [
+     46.72,
+     51.14,
+     54.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +85,23 @@
      "Poor monkeys!"
     ]
    ],
-   "zh": "科學家一開始以為他們生病了，但是後來發現是因為壓力！"
+   "zh": "科學家一開始以為他們生病了，但是後來發現是因為壓力！",
+   "t": [
+    [
+     59.27,
+     67.77,
+     73.59,
+     76.79
+    ]
+   ],
+   "e": [
+    [
+     67.38,
+     73.02,
+     76.06,
+     77.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +114,27 @@
      "More monkeys came because of the food."
     ]
    ],
-   "zh": "因為人們餵猴子吃東西，所以越來越多猴子到那裡。"
+   "zh": "因為人們餵猴子吃東西，所以越來越多猴子到那裡。",
+   "t": [
+    [
+     92.09,
+     99.74
+    ],
+    [
+     103.56,
+     105.48
+    ]
+   ],
+   "e": [
+    [
+     99.74,
+     103.56
+    ],
+    [
+     105.48,
+     107.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +145,23 @@
      "That also makes the monkeys feel even more stress."
     ]
    ],
-   "zh": "高雄市政府希望大家不要再餵猴子了，但是食物不夠讓猴子更有壓力了。"
+   "zh": "高雄市政府希望大家不要再餵猴子了，但是食物不夠讓猴子更有壓力了。",
+   "t": [
+    [
+     107.39,
+     113.71,
+     118.91,
+     120.07
+    ]
+   ],
+   "e": [
+    [
+     113.3,
+     118.5,
+     119.88,
+     124.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +174,27 @@
      "I hope they feel better soon!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     134.67,
+     136.53,
+     140.45,
+     142.97,
+     145.15,
+     147.79
+    ]
+   ],
+   "e": [
+    [
+     136.53,
+     139.96,
+     142.94,
+     144.98,
+     147.68,
+     149.76
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +212,8 @@
       "en": "I know. There are too many tests.",
       "zh": "我知道，太多考試了。"
      }
-    ]
+    ],
+    "t": 157.61
    },
    {
     "word": "Stress",
@@ -122,7 +235,8 @@
       "en": "Okay!",
       "zh": "好啊！"
      }
-    ]
+    ],
+    "t": 173.09
    },
    {
     "word": "Crowded",
@@ -140,7 +254,8 @@
       "en": "We are here, aren't we?",
       "zh": "我們也在這裡，不是嗎？"
      }
-    ]
+    ],
+    "t": 189.01
    },
    {
     "word": "Feed",
@@ -178,7 +293,8 @@
       "en": "feed",
       "zh": "餵食"
      }
-    ]
+    ],
+    "t": 203.17
    }
   ]
  },
@@ -186,18 +302,22 @@
   {
    "q": "What is happening to the monkeys in Kaohsiung? A: They have a bad disease. B: They are losing their hair. C: They are being hurt by visitors.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 238.34
   },
   {
    "q": "What has caused this problem? A: People are now feeding them too much. B: It is too noisy where they live. C: They feel too much stress.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 253.07
   },
   {
    "q": "What does \"crowded\" mean? A: Many people, animals, or things together B: Not enough food to eat C: Loud noise that causes stress",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.76
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.885
 }

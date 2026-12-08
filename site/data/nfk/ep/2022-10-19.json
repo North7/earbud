@@ -14,7 +14,19 @@
      "Today we're talking about electric vehicles."
     ]
    ],
-   "zh": "我們今天要講的是電動交通工具。"
+   "zh": "我們今天要講的是電動交通工具。",
+   "t": [
+    [
+     20.02,
+     21.8
+    ]
+   ],
+   "e": [
+    [
+     21.23,
+     25.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "The world is changing: now, there is even an electric airplane!"
     ]
    ],
-   "zh": "現在有電動腳踏車、電動車、電動巴士，甚至還有電動飛機！"
+   "zh": "現在有電動腳踏車、電動車、電動巴士，甚至還有電動飛機！",
+   "t": [
+    [
+     29.68,
+     37.36
+    ]
+   ],
+   "e": [
+    [
+     36.57,
+     43.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +62,31 @@
      "It can carry just 11 people."
     ]
    ],
-   "zh": "現在美國在測試電動飛機。這台飛機很小，只能載11個人。"
+   "zh": "現在美國在測試電動飛機。這台飛機很小，只能載11個人。",
+   "t": [
+    [
+     53.3,
+     54.62,
+     56.66
+    ],
+    [
+     59.54,
+     63.4,
+     66.52
+    ]
+   ],
+   "e": [
+    [
+     54.62,
+     55.69,
+     58.81
+    ],
+    [
+     62.77,
+     66.23,
+     69.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +94,17 @@
      "And after testing, if everything is safe, some companies will start using small electric airplanes for short trips with only a few people."
     ]
    ],
-   "zh": "經過測試，如果一切安全，有一些公司就會用來進行短程旅行！"
+   "zh": "經過測試，如果一切安全，有一些公司就會用來進行短程旅行！",
+   "t": [
+    [
+     76.54
+    ]
+   ],
+   "e": [
+    [
+     89.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +118,29 @@
      "Maybe one day you'll fly to Europe or America in an electric plane!"
     ]
    ],
-   "zh": "也許有一天，我們就可以搭電動飛機去歐洲或美國了！"
+   "zh": "也許有一天，我們就可以搭電動飛機去歐洲或美國了！",
+   "t": [
+    [
+     97.1
+    ],
+    [
+     104.38
+    ],
+    [
+     111.32
+    ]
+   ],
+   "e": [
+    [
+     103.95
+    ],
+    [
+     110.89
+    ],
+    [
+     117.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +150,21 @@
      "And it would be much, much better for the environment!"
     ]
    ],
-   "zh": "它們很安靜，而且對環境也很好！"
+   "zh": "它們很安靜，而且對環境也很好！",
+   "t": [
+    [
+     124.4,
+     126.98,
+     128.5
+    ]
+   ],
+   "e": [
+    [
+     126.55,
+     128.5,
+     133.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +175,23 @@
      "Soon, maybe every kind of vehicle in the world will use electric power!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     134.3
+    ],
+    [
+     142.76
+    ]
+   ],
+   "e": [
+    [
+     142.76
+    ],
+    [
+     149.37
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -99,7 +209,8 @@
       "en": "I can't believe it! It's a plane!",
       "zh": "真不敢相信！是一架飛機！"
      }
-    ]
+    ],
+    "t": 157.44
    },
    {
     "word": "electric",
@@ -121,7 +232,8 @@
       "en": "",
       "zh": "我的電動腳踏車聲音比它還大。"
      }
-    ]
+    ],
+    "t": 170.08
    },
    {
     "word": "safe",
@@ -139,7 +251,8 @@
       "en": "No, I mean the plane.",
       "zh": "不，我是說飛機。"
      }
-    ]
+    ],
+    "t": 187.82
    },
    {
     "word": "company",
@@ -177,7 +290,8 @@
       "en": "company",
       "zh": "公司"
      }
-    ]
+    ],
+    "t": 204.06
    }
   ]
  },
@@ -185,18 +299,22 @@
   {
    "q": "What are they testing in America? A: An electric garbage truck B: An electric airplane C: An electric monkey",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 235.56
   },
   {
    "q": "How big is the airplane in the story? A: Small. It can carry 11 people B: Small. It can only carry 2 people C: Super big! It can carry 500 people",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.78
   },
   {
    "q": "Electric cars, buses, and airplanes are… A: …quiet, and good for the environment B: …noisy and ugly C: …funny and stinky",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.06
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.961
 }

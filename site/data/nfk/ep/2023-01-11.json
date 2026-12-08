@@ -14,7 +14,19 @@
      "I hear an owl."
     ]
    ],
-   "zh": "我聽到貓頭鷹的聲音。"
+   "zh": "我聽到貓頭鷹的聲音。",
+   "t": [
+    [
+     10.28,
+     20.56
+    ]
+   ],
+   "e": [
+    [
+     20.56,
+     22.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +44,37 @@
      "But, one owl in Scotland flew too far!"
     ]
    ],
-   "zh": "貓頭鷹住在森林裡面，牠們有時候還會飛得離家很遠。但有一隻蘇格蘭的貓頭鷹不小心飛太遠了！"
+   "zh": "貓頭鷹住在森林裡面，牠們有時候還會飛得離家很遠。但有一隻蘇格蘭的貓頭鷹不小心飛太遠了！",
+   "t": [
+    [
+     25.22
+    ],
+    [
+     27.32
+    ],
+    [
+     30.4,
+     35.12
+    ],
+    [
+     40.54
+    ]
+   ],
+   "e": [
+    [
+     26.55
+    ],
+    [
+     30.13
+    ],
+    [
+     34.35,
+     40.13
+    ],
+    [
+     44.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +83,19 @@
      "The poor owl was being attacked by seagulls, so it landed on a fishing boat."
     ]
    ],
-   "zh": "牠飛過大海，被海鷗攻擊，最後停在一艘漁船上。"
+   "zh": "牠飛過大海，被海鷗攻擊，最後停在一艘漁船上。",
+   "t": [
+    [
+     57.36,
+     63.5
+    ]
+   ],
+   "e": [
+    [
+     62.51,
+     70.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "They took it inside the boat, gave it some meat, and found a warm place for it to rest."
     ]
    ],
-   "zh": "漁夫把牠帶進船艙裡面，餵牠吃肉，還給牠溫暖的地方休息。"
+   "zh": "漁夫把牠帶進船艙裡面，餵牠吃肉，還給牠溫暖的地方休息。",
+   "t": [
+    [
+     74.86,
+     83.22
+    ]
+   ],
+   "e": [
+    [
+     83.22,
+     91.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "It sat on the fishermen's arms and almost looked like a pet!"
     ]
    ],
-   "zh": "貓頭鷹很快變得很親近人，還會坐在漁民的手臂上，像寵物一樣！"
+   "zh": "貓頭鷹很快變得很親近人，還會坐在漁民的手臂上，像寵物一樣！",
+   "t": [
+    [
+     99.84,
+     102.68
+    ]
+   ],
+   "e": [
+    [
+     102.43,
+     107.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,17 @@
      "The fishing boat finally took the owl back to Scotland, and now it is back flying and hunting in the forest."
     ]
    ],
-   "zh": "這艘船後來把貓頭鷹帶回蘇格蘭，現在牠又回到森林裡面打獵了。"
+   "zh": "這艘船後來把貓頭鷹帶回蘇格蘭，現在牠又回到森林裡面打獵了。",
+   "t": [
+    [
+     115.34
+    ]
+   ],
+   "e": [
+    [
+     124.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +163,17 @@
      "Owls fly far sometimes, but maybe this owl got caught in some strong wind and couldn't fly home."
     ]
    ],
-   "zh": "貓頭鷹有時候飛得很遠，但這一隻貓頭鷹有可能是被大風吹走，才回不了家。"
+   "zh": "貓頭鷹有時候飛得很遠，但這一隻貓頭鷹有可能是被大風吹走，才回不了家。",
+   "t": [
+    [
+     134.06
+    ]
+   ],
+   "e": [
+    [
+     142.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +184,23 @@
      "Now it's back in the forest in Scotland!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     152.96,
+     153.74,
+     156.16,
+     160.16
+    ]
+   ],
+   "e": [
+    [
+     153.74,
+     156.05,
+     159.89,
+     163.35
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +226,8 @@
       "en": "",
       "zh": "對，湯姆會把船開出去，我們要去抓小管。"
      }
-    ]
+    ],
+    "t": 175.2
    },
    {
     "word": "boat",
@@ -130,7 +245,8 @@
       "en": "Didn't you know that he has a boat?",
       "zh": "你不知道他有船？"
      }
-    ]
+    ],
+    "t": 187.76
    },
    {
     "word": "fisherman",
@@ -148,7 +264,8 @@
       "en": "And you'll be far away from land.",
       "zh": "而且你會距離陸地很遠。"
      }
-    ]
+    ],
+    "t": 205.84
    },
    {
     "word": "far away",
@@ -178,7 +295,8 @@
       "en": "far away",
       "zh": "很遠"
      }
-    ]
+    ],
+    "t": 222.38
    }
   ]
  },
@@ -186,18 +304,22 @@
   {
    "q": "Where does this owl live? A: In Tainan B: In South Africa C: In Scotland",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 249.22
   },
   {
    "q": "What happened to the owl in this story? A: It flew too far B: It ate too much C: It slept too long",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 261.74
   },
   {
    "q": "Who saved the owl? A: Some seagulls B: A dolphin C: Some fishermen",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 276.73
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.954
 }

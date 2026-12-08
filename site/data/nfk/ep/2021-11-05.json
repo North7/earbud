@@ -14,7 +14,19 @@
      "You might see the moon and pretty stars all the way out in space!"
     ]
    ],
-   "zh": "晚上看天空很美吧。"
+   "zh": "晚上看天空很美吧。",
+   "t": [
+    [
+     19.94,
+     24.62
+    ]
+   ],
+   "e": [
+    [
+     23.91,
+     29.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "People who study space are called astronomers."
     ]
    ],
-   "zh": "研究太空科學的人叫天文學家。"
+   "zh": "研究太空科學的人叫天文學家。",
+   "t": [
+    [
+     32.6
+    ],
+    [
+     39.02
+    ]
+   ],
+   "e": [
+    [
+     38.45
+    ],
+    [
+     43.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "But one little 8-year-old girl in Brazil could become the world's youngest astronomer!"
     ]
    ],
-   "zh": "巴西一個八歲女孩，可能會成為世界最年輕的天文學家。"
+   "zh": "巴西一個八歲女孩，可能會成為世界最年輕的天文學家。",
+   "t": [
+    [
+     48.15,
+     52.86
+    ]
+   ],
+   "e": [
+    [
+     52.86,
+     62.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +84,21 @@
      "For Nicole's fourth birthday, she even asked her parents for a telescope!"
     ]
    ],
-   "zh": "妮可兩歲開始就對太空非常有興趣，四歲的時候她就想要一具天文望遠鏡！"
+   "zh": "妮可兩歲開始就對太空非常有興趣，四歲的時候她就想要一具天文望遠鏡！",
+   "t": [
+    [
+     62.4,
+     70.78,
+     77.28
+    ]
+   ],
+   "e": [
+    [
+     70.78,
+     77.28,
+     83.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +106,17 @@
      "If you look into a telescope you can see a long way away, all the way into space!"
     ]
    ],
-   "zh": "天文望遠鏡可以看得很遠，看到太空的深處。"
+   "zh": "天文望遠鏡可以看得很遠，看到太空的深處。",
+   "t": [
+    [
+     94.04
+    ]
+   ],
+   "e": [
+    [
+     101.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +129,27 @@
      "Nicole says she'll name the asteroids she finds after Brazilian scientists and her family!"
     ]
    ],
-   "zh": "妮可到現在已經找到18顆，要是那些真的是小行星，妮可就會成為世界上最年輕的天文學家，還可以替那些小行星取名字。"
+   "zh": "妮可到現在已經找到18顆，要是那些真的是小行星，妮可就會成為世界上最年輕的天文學家，還可以替那些小行星取名字。",
+   "t": [
+    [
+     107.98,
+     114.92
+    ],
+    [
+     122.82,
+     128.22
+    ]
+   ],
+   "e": [
+    [
+     114.27,
+     122.33
+    ],
+    [
+     127.45,
+     136.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +158,19 @@
      "Keep doing what you love!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.86,
+     153.38
+    ]
+   ],
+   "e": [
+    [
+     153.38,
+     155.67
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +188,8 @@
       "en": "Yeah, like on the International Space Station.",
       "zh": "對啊，可以住在國際太空站上面。"
      }
-    ]
+    ],
+    "t": 164.62
    },
    {
     "word": "Telescope",
@@ -110,7 +207,8 @@
       "en": "I would love to see them.",
       "zh": "很想看呢！"
      }
-    ]
+    ],
+    "t": 179.88
    },
    {
     "word": "Astronomer",
@@ -124,7 +222,8 @@
       "en": "An astronomer? That sounds so serious.",
       "zh": "天文學家？聽起來好嚴肅！"
      }
-    ]
+    ],
+    "t": 191.98
    },
    {
     "word": "Young",
@@ -162,7 +261,8 @@
       "en": "youngest",
       "zh": "最年輕的"
      }
-    ]
+    ],
+    "t": 209.16
    }
   ]
  },
@@ -174,7 +274,8 @@
     "Mexico",
     "France"
    ],
-   "a": -1
+   "a": -1,
+   "t": 244.56
   },
   {
    "q": "What might she soon become?",
@@ -183,7 +284,8 @@
     "The world's tallest doctor",
     "The world's oldest farmer"
    ],
-   "a": -1
+   "a": -1,
+   "t": 257.74
   },
   {
    "q": "What can you use to help you see far into space?",
@@ -192,8 +294,10 @@
     "A rolled up piece of paper",
     "A telescope"
    ],
-   "a": -1
+   "a": -1,
+   "t": 273.61
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.942
 }

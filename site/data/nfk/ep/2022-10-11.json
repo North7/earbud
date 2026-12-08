@@ -19,7 +19,29 @@
      "Tigers are special animals."
     ]
    ],
-   "zh": "今年是虎年！"
+   "zh": "今年是虎年！",
+   "t": [
+    [
+     11.92,
+     20.74,
+     22.88,
+     24.46,
+     28.36,
+     29.54,
+     33.82
+    ]
+   ],
+   "e": [
+    [
+     20.13,
+     22.53,
+     24.46,
+     28.15,
+     29.54,
+     33.43,
+     36.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,25 @@
      "That means tigers are in danger of becoming extinct."
     ]
    ],
-   "zh": "老虎、獅子、豹都是大貓咪，但是現在老虎快要絕種了。"
+   "zh": "老虎、獅子、豹都是大貓咪，但是現在老虎快要絕種了。",
+   "t": [
+    [
+     38.36,
+     41.54,
+     44.52,
+     46.26,
+     49.06
+    ]
+   ],
+   "e": [
+    [
+     41.15,
+     44.09,
+     45.75,
+     48.31,
+     53.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +81,21 @@
      "It's illegal to hunt tigers, but some bad people still do it."
     ]
    ],
-   "zh": "為甚麼會快要絕種呢？因為有一些人會去獵老虎，這是不合法的！"
+   "zh": "為甚麼會快要絕種呢？因為有一些人會去獵老虎，這是不合法的！",
+   "t": [
+    [
+     61.3,
+     63.96,
+     68.62
+    ]
+   ],
+   "e": [
+    [
+     63.33,
+     68.21,
+     73.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "But today, there are fewer than 4,000."
     ]
    ],
-   "zh": "一百年前，亞洲還有十萬隻老虎，現在剩下不到四千隻了！"
+   "zh": "一百年前，亞洲還有十萬隻老虎，現在剩下不到四千隻了！",
+   "t": [
+    [
+     80.52,
+     87.74
+    ]
+   ],
+   "e": [
+    [
+     87.49,
+     91.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +132,33 @@
      "That's almost three times as many tigers!"
     ]
    ],
-   "zh": "有一些人想要保護老虎。像在尼泊爾，2009年的時候，只有120隻老虎，現在已經有355隻了！"
+   "zh": "有一些人想要保護老虎。像在尼泊爾，2009年的時候，只有120隻老虎，現在已經有355隻了！",
+   "t": [
+    [
+     99.72,
+     105.06,
+     109.28,
+     111.96,
+     118.04,
+     123.18
+    ],
+    [
+     124.18
+    ]
+   ],
+   "e": [
+    [
+     104.87,
+     108.51,
+     111.63,
+     117.53,
+     122.79,
+     123.85
+    ],
+    [
+     126.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +168,21 @@
      "They also protected the places tigers live."
     ]
    ],
-   "zh": "尼泊爾怎麼讓老虎數量增加呢？他們禁止大家獵老虎，也保護老虎住的地方。"
+   "zh": "尼泊爾怎麼讓老虎數量增加呢？他們禁止大家獵老虎，也保護老虎住的地方。",
+   "t": [
+    [
+     134.14,
+     144.1,
+     149.3
+    ]
+   ],
+   "e": [
+    [
+     144.1,
+     149.23,
+     153.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +190,17 @@
      "Good job, Nepal!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     162.64
+    ]
+   ],
+   "e": [
+    [
+     164.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +222,8 @@
       "en": "Yeah, and rats, ants and spiders.",
       "zh": "對啊，還有老鼠，螞蟻和蜘蛛。"
      }
-    ]
+    ],
+    "t": 172.38
    },
    {
     "word": "in danger of",
@@ -120,7 +237,8 @@
       "en": "No, they are not.",
       "zh": "是沒有。"
      }
-    ]
+    ],
+    "t": 188.54
    },
    {
     "word": "extinct",
@@ -134,7 +252,8 @@
       "en": "Sometimes it's because the environment changed.",
       "zh": "有時候是因為環境改變了。"
      }
-    ]
+    ],
+    "t": 201.92
    },
    {
     "word": "hunt",
@@ -172,7 +291,8 @@
       "en": "hunt",
       "zh": "狩獵"
      }
-    ]
+    ],
+    "t": 209.98
    }
   ]
  },
@@ -180,18 +300,22 @@
   {
    "q": "What are tigers, lions, and leopards called? A: Asian cats B: Danger cats C: Big cats",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 248.6
   },
   {
    "q": "If an animal is \"endangered\" what does that mean? A: It could die out B: It is a dangerous animal C: It has a disease",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.2
   },
   {
    "q": "Why are there more tigers in Nepal now? A: More tigers moved there B: Nepal helped to protect them C: Some new zoos opened in Nepal",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 277.73
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

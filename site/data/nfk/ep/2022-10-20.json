@@ -20,7 +20,31 @@
      "The world would be in big trouble then."
     ]
    ],
-   "zh": "蝴蝶跟蜜蜂會幫忙授粉，沒有牠們，就種不出足夠的食物。這樣世界就糟糕了！"
+   "zh": "蝴蝶跟蜜蜂會幫忙授粉，沒有牠們，就種不出足夠的食物。這樣世界就糟糕了！",
+   "t": [
+    [
+     19.08,
+     20.4
+    ],
+    [
+     24.74,
+     26.98,
+     29.78,
+     36.06
+    ]
+   ],
+   "e": [
+    [
+     20.33,
+     24.15
+    ],
+    [
+     26.51,
+     29.78,
+     35.71,
+     38.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "One reason is that cities are growing."
     ]
    ],
-   "zh": "但蜜蜂跟蝴蝶越來越少了，其中一個原因是城市變大了。"
+   "zh": "但蜜蜂跟蝴蝶越來越少了，其中一個原因是城市變大了。",
+   "t": [
+    [
+     47.86,
+     51.86
+    ]
+   ],
+   "e": [
+    [
+     51.71,
+     54.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "When cities get bigger, there are fewer places for bees and butterflies to visit flowers and other plants safely."
     ]
    ],
-   "zh": "城市變大後，越來越少地方可以讓蜜蜂跟蝴蝶安全地授粉。"
+   "zh": "城市變大後，越來越少地方可以讓蜜蜂跟蝴蝶安全地授粉。",
+   "t": [
+    [
+     60.86
+    ]
+   ],
+   "e": [
+    [
+     70.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,19 @@
      "They have little gardens on top of them."
     ]
    ],
-   "zh": "現在，有人蓋了特別的公車亭，上面有一個小花園。"
+   "zh": "現在，有人蓋了特別的公車亭，上面有一個小花園。",
+   "t": [
+    [
+     77.62,
+     84.44
+    ]
+   ],
+   "e": [
+    [
+     83.93,
+     86.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +115,23 @@
      "There are some in France and Belgium also."
     ]
    ],
-   "zh": "荷蘭是第一個有這種公車亭的國家，另外，英國、法國、比利時也有。"
+   "zh": "荷蘭是第一個有這種公車亭的國家，另外，英國、法國、比利時也有。",
+   "t": [
+    [
+     93.24,
+     97.76,
+     100.92,
+     105.34
+    ]
+   ],
+   "e": [
+    [
+     97.76,
+     100.83,
+     104.93,
+     108.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,17 @@
      "These bus shelters need to be stronger than regular bus shelters because the dirt and water on top of them is heavy."
     ]
    ],
-   "zh": "這種公車亭必須要很堅固，因為上面的泥土跟水都很重。"
+   "zh": "這種公車亭必須要很堅固，因為上面的泥土跟水都很重。",
+   "t": [
+    [
+     117.34
+    ]
+   ],
+   "e": [
+    [
+     125.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "Or, maybe I should call them BUZZ-shelters."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     132.64,
+     135.74,
+     140.7
+    ]
+   ],
+   "e": [
+    [
+     135.43,
+     140.27,
+     145.43
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +195,8 @@
       "en": "It's so nice to have butterflies waiting with me!",
       "zh": "有蝴蝶跟我一起等車真棒！"
      }
-    ]
+    ],
+    "t": 148.92
    },
    {
     "word": "grow",
@@ -111,7 +210,8 @@
       "en": "Right, the city would look so much better.",
       "zh": "對啊，城市會好看很多。"
      }
-    ]
+    ],
+    "t": 170.2
    },
    {
     "word": "plant",
@@ -129,7 +229,8 @@
       "en": "It's very eco-friendly.",
       "zh": "它對環境很友善。"
      }
-    ]
+    ],
+    "t": 183.62
    },
    {
     "word": "the Netherlands",
@@ -171,7 +272,8 @@
       "en": "the Netherlands",
       "zh": "荷蘭"
      }
-    ]
+    ],
+    "t": 198.36
    }
   ]
  },
@@ -179,18 +281,22 @@
   {
    "q": "Why did people build the bus shelters? A:So people could see more bees and butterflies B: So bees and butterflies wouldn't bother people C: So bees and butterflies could visit more places",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 237.34
   },
   {
    "q": "Why are there fewer bees and butterflies? A: They have moved away from cities B: They can't visit as many places C: They are getting killed by buses",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 256.59
   },
   {
    "q": "Which place first made the special bus shelters? A: England B: France C: The Netherlands",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 272.26
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.973
 }

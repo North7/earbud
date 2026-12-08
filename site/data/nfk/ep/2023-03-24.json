@@ -19,7 +19,29 @@
      "We get air pollution from many things, like cars."
     ]
    ],
-   "zh": "Pollution 就是汙染。很多東西都會汙染空氣，像是汽車。"
+   "zh": "Pollution 就是汙染。很多東西都會汙染空氣，像是汽車。",
+   "t": [
+    [
+     19.53,
+     20.21,
+     22.75
+    ],
+    [
+     25.65,
+     29.37
+    ]
+   ],
+   "e": [
+    [
+     20.21,
+     22.75,
+     25.3
+    ],
+    [
+     29.37,
+     33.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,25 @@
      "You can't see it, but it helps us a lot."
     ]
    ],
-   "zh": "空氣汙染會破壞臭氧層。臭氧層是在比雲還要高的地方，我們看不到它，但是它幫了我們很大的忙。"
+   "zh": "空氣汙染會破壞臭氧層。臭氧層是在比雲還要高的地方，我們看不到它，但是它幫了我們很大的忙。",
+   "t": [
+    [
+     40.85,
+     42.75,
+     45.35,
+     50.19,
+     53.99
+    ]
+   ],
+   "e": [
+    [
+     42.46,
+     44.76,
+     50.0,
+     53.56,
+     57.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,23 @@
      "We would have more problems with our eyes too."
     ]
    ],
-   "zh": "臭氧層幫我們抵擋太陽，沒有它，我們的皮膚跟眼睛都會受到傷害。"
+   "zh": "臭氧層幫我們抵擋太陽，沒有它，我們的皮膚跟眼睛都會受到傷害。",
+   "t": [
+    [
+     68.95,
+     73.31,
+     77.09,
+     79.93
+    ]
+   ],
+   "e": [
+    [
+     73.0,
+     76.94,
+     79.7,
+     82.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,23 @@
      "The ozone layer is getting better!"
     ]
    ],
-   "zh": "空氣汙染讓臭氧層破了一個洞，不過好消息是，它的情況正在好轉！"
+   "zh": "空氣汙染讓臭氧層破了一個洞，不過好消息是，它的情況正在好轉！",
+   "t": [
+    [
+     91.49,
+     94.97,
+     96.99,
+     99.63
+    ]
+   ],
+   "e": [
+    [
+     94.82,
+     96.7,
+     99.26,
+     102.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +138,27 @@
      "The cut goes away."
     ]
    ],
-   "zh": "有的時候你跌倒，皮膚會擦傷。然後它會慢慢地復原，傷口也就不見了。"
+   "zh": "有的時候你跌倒，皮膚會擦傷。然後它會慢慢地復原，傷口也就不見了。",
+   "t": [
+    [
+     110.69,
+     112.77,
+     114.09,
+     116.97,
+     119.39,
+     120.43
+    ]
+   ],
+   "e": [
+    [
+     112.5,
+     113.88,
+     116.76,
+     119.14,
+     120.18,
+     121.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +167,19 @@
      "The hole in the ozone layer is getting smaller."
     ]
    ],
-   "zh": "臭氧層的狀況就像人類的皮膚，它的洞也在慢慢地變小。"
+   "zh": "臭氧層的狀況就像人類的皮膚，它的洞也在慢慢地變小。",
+   "t": [
+    [
+     130.81,
+     134.85
+    ]
+   ],
+   "e": [
+    [
+     134.52,
+     138.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +189,21 @@
      "Maybe one day, the hole in the ozone layer will go away."
     ]
    ],
-   "zh": "會這樣是因為空氣變得更乾淨，也許有一天，臭氧層的破洞會完全消失。"
+   "zh": "會這樣是因為空氣變得更乾淨，也許有一天，臭氧層的破洞會完全消失。",
+   "t": [
+    [
+     146.19,
+     148.17,
+     151.49
+    ]
+   ],
+   "e": [
+    [
+     147.8,
+     151.1,
+     155.42
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -111,7 +229,8 @@
       "en": "But now it's getting better.",
       "zh": "現在就好些了。"
      }
-    ]
+    ],
+    "t": 175.65
    },
    {
     "word": "fall",
@@ -125,7 +244,8 @@
       "en": "I know, and hit my head on the cabinet.",
       "zh": "我知道，並且還撞到櫃子。"
      }
-    ]
+    ],
+    "t": 188.21
    },
    {
     "word": "help",
@@ -139,7 +259,8 @@
       "en": "You're lucky to have me help you with cooking.",
       "zh": "你很幸運有我幫你做飯。"
      }
-    ]
+    ],
+    "t": 204.79
    },
    {
     "word": "safe",
@@ -173,7 +294,8 @@
       "en": "safe",
       "zh": "安全的"
      }
-    ]
+    ],
+    "t": 216.75
    }
   ]
  },
@@ -181,18 +303,22 @@
   {
    "q": "What does the ozone layer do? A: It makes the air dirty B: It makes problems with our skin C: It keeps us safe from the sun",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.53
   },
   {
    "q": "What made the hole in the ozone layer? A: Pollution B: The sun C: Clouds",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 258.36
   },
   {
    "q": "What is the great news about the ozone layer? A: It is getting bigger B: It is not changing C: It is healing",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 269.84
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.964
 }

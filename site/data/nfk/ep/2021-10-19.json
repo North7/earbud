@@ -27,7 +27,45 @@
      "It has a lot of people, a lot of tourists, and a lot of taxis."
     ]
    ],
-   "zh": "曼谷是一個大城市，人多，觀光客也多，還有很多計程車。"
+   "zh": "曼谷是一個大城市，人多，觀光客也多，還有很多計程車。",
+   "t": [
+    [
+     24.34,
+     25.62
+    ],
+    [
+     30.29
+    ],
+    [
+     33.81
+    ],
+    [
+     38.05
+    ],
+    [
+     48.03,
+     55.11
+    ]
+   ],
+   "e": [
+    [
+     25.62,
+     26.55
+    ],
+    [
+     33.42
+    ],
+    [
+     37.38
+    ],
+    [
+     42.32
+    ],
+    [
+     54.38,
+     61.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +74,19 @@
      "That means there are a lot of taxis that don't have any customers."
     ]
    ],
-   "zh": "但是自從疫情開始，觀光客大減，計程車多半沒客人。"
+   "zh": "但是自從疫情開始，觀光客大減，計程車多半沒客人。",
+   "t": [
+    [
+     70.51,
+     78.07
+    ]
+   ],
+   "e": [
+    [
+     77.8,
+     83.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,23 @@
      "So now one taxi company had the bright idea of growing vegetables on top of"
     ]
    ],
-   "zh": "the taxis! 一家公司想出來好主意，決定在車頂上種菜！"
+   "zh": "the taxis! 一家公司想出來好主意，決定在車頂上種菜！",
+   "t": [
+    [
+     91.25
+    ],
+    [
+     100.43
+    ]
+   ],
+   "e": [
+    [
+     95.54
+    ],
+    [
+     109.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +124,23 @@
      "And if there are any vegetables left over, the drivers can sell them at a"
     ]
    ],
-   "zh": "market! 失業的計程車司機可以自己吃，也可以把菜拿去市場賣！"
+   "zh": "market! 失業的計程車司機可以自己吃，也可以把菜拿去市場賣！",
+   "t": [
+    [
+     116.63
+    ],
+    [
+     124.15
+    ]
+   ],
+   "e": [
+    [
+     123.76
+    ],
+    [
+     131.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +149,19 @@
      "The drivers can now grow some food, make some money, they don't waste space, and it's good for the environment!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.69,
+     140.53
+    ]
+   ],
+   "e": [
+    [
+     140.36,
+     150.08
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +187,8 @@
       "en": "Vegetables need sunlight.",
       "zh": "蔬菜需要陽光。"
      }
-    ]
+    ],
+    "t": 158.55
    },
    {
     "word": "Space",
@@ -111,7 +206,8 @@
       "en": "And vegetables don't need a lot of space.",
       "zh": "蔬菜也不需要很大的空間。"
      }
-    ]
+    ],
+    "t": 175.99
    },
    {
     "word": "Tourist",
@@ -125,7 +221,8 @@
       "en": "They can't go there anymore.",
       "zh": "他們現在沒辦法去了。"
      }
-    ]
+    ],
+    "t": 190.29
    },
    {
     "word": "City",
@@ -163,7 +260,8 @@
       "en": "city",
       "zh": "城市"
      }
-    ]
+    ],
+    "t": 202.95
    }
   ]
  },
@@ -175,7 +273,8 @@
     "China",
     "Thailand"
    ],
-   "a": -1
+   "a": -1,
+   "t": 237.06
   },
   {
    "q": "Bangkok now has a lot of unused what?",
@@ -184,7 +283,8 @@
     "Schools",
     "Taxis"
    ],
-   "a": -1
+   "a": -1,
+   "t": 252.25
   },
   {
    "q": "What are some of them now being used for?",
@@ -193,8 +293,10 @@
     "Growing vegetables",
     "Driving"
    ],
-   "a": -1
+   "a": -1,
+   "t": 267.31
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

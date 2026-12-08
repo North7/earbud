@@ -25,7 +25,43 @@
      "Keep on listening to learn more about these stories, right after -"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     11.79,
+     17.7
+    ],
+    [
+     20.32
+    ],
+    [
+     21.64
+    ],
+    [
+     23.42
+    ],
+    [
+     31.32
+    ]
+   ],
+   "e": [
+    [
+     13.18,
+     20.32
+    ],
+    [
+     21.64
+    ],
+    [
+     23.31
+    ],
+    [
+     31.32
+    ],
+    [
+     35.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +80,29 @@
     "en": "Taipei Donates YouBikes to St. Kitts and Nevis",
     "zh": "台北向聖克里斯多福和尼維斯島捐贈 YouBike",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     48.48
+    ],
+    [
+     52.46
+    ],
+    [
+     58.64
+    ]
+   ],
+   "e": [
+    [
+     52.07
+    ],
+    [
+     58.64
+    ],
+    [
+     65.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +125,47 @@
      "They are also part of a larger effort to help our environment and health."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     65.09
+    ],
+    [
+     71.54
+    ],
+    [
+     84.44
+    ],
+    [
+     92.12
+    ],
+    [
+     101.74
+    ],
+    [
+     104.32
+    ]
+   ],
+   "e": [
+    [
+     71.54
+    ],
+    [
+     84.44
+    ],
+    [
+     91.41
+    ],
+    [
+     101.39
+    ],
+    [
+     104.25
+    ],
+    [
+     109.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,23 @@
     "en": "Endangered Plant Found in Japan",
     "zh": "日本發現瀕危植物",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     120.06
+    ],
+    [
+     127.42
+    ]
+   ],
+   "e": [
+    [
+     127.03
+    ],
+    [
+     130.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -100,7 +214,35 @@
      "This free-floating plant catches insects with traps like a Venus Fly Trap."
     ]
    ],
-   "zh": "這種自由浮動的植物用陷阱捕捉昆蟲，就像捕蠅草一樣。"
+   "zh": "這種自由浮動的植物用陷阱捕捉昆蟲，就像捕蠅草一樣。",
+   "t": [
+    [
+     134.08
+    ],
+    [
+     136.18
+    ],
+    [
+     148.12
+    ],
+    [
+     157.14
+    ]
+   ],
+   "e": [
+    [
+     136.18
+    ],
+    [
+     147.85
+    ],
+    [
+     156.07
+    ],
+    [
+     161.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -117,7 +259,35 @@
      "They found that the pond, once used for paddy fields, was no longer needed and allowed to return to its natural state."
     ]
    ],
-   "zh": "他們發現，這個曾經是稻田的池塘漸漸恢復了自然狀態。"
+   "zh": "他們發現，這個曾經是稻田的池塘漸漸恢復了自然狀態。",
+   "t": [
+    [
+     166.5
+    ],
+    [
+     176.58
+    ],
+    [
+     181.06
+    ],
+    [
+     183.86
+    ]
+   ],
+   "e": [
+    [
+     176.51
+    ],
+    [
+     181.06
+    ],
+    [
+     183.86
+    ],
+    [
+     200.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -137,7 +307,41 @@
      "As the pond conditions improved, the seeds sprouted, leading to the sudden appearance of these plants."
     ]
    ],
-   "zh": "隨著池塘環境的改善，種子開始發芽，導致這些植物的突然出現。"
+   "zh": "隨著池塘環境的改善，種子開始發芽，導致這些植物的突然出現。",
+   "t": [
+    [
+     200.15
+    ],
+    [
+     208.3
+    ],
+    [
+     212.37
+    ],
+    [
+     214.4
+    ],
+    [
+     216.44
+    ]
+   ],
+   "e": [
+    [
+     208.3
+    ],
+    [
+     212.37
+    ],
+    [
+     214.4
+    ],
+    [
+     216.44
+    ],
+    [
+     222.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -145,7 +349,17 @@
      "So, it looks like Japan has regained a wild population of this unique plant!"
     ]
    ],
-   "zh": "看來日本已經恢復了這種獨特植物的野生種群！"
+   "zh": "看來日本已經恢復了這種獨特植物的野生種群！",
+   "t": [
+    [
+     227.32
+    ]
+   ],
+   "e": [
+    [
+     233.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -158,7 +372,17 @@
     "en": "Scientists Discover Ancient Shipwrecks",
     "zh": "科學家發現古老的沉船",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     247.98
+    ]
+   ],
+   "e": [
+    [
+     253.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -166,7 +390,17 @@
      "In the Mediterranean Sea, right off the Tunisian coast, is a dangerous sea route that's swallowed up hundreds of vessels over thousands of years."
     ]
    ],
-   "zh": "位於地中海，就在突尼斯海岸的正對面，這是一條危險的海路，數千年來吞噬了數百艘船。"
+   "zh": "位於地中海，就在突尼斯海岸的正對面，這是一條危險的海路，數千年來吞噬了數百艘船。",
+   "t": [
+    [
+     257.36
+    ]
+   ],
+   "e": [
+    [
+     266.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -198,7 +432,65 @@
      "Finding these sunken secrets was exciting, but the main goal of the mission was to protect them."
     ]
    ],
-   "zh": "這些沉沒的秘密確實令人興奮，但這次任務的主要目標是要保護它們。"
+   "zh": "這些沉沒的秘密確實令人興奮，但這次任務的主要目標是要保護它們。",
+   "t": [
+    [
+     274.42
+    ],
+    [
+     283.44
+    ],
+    [
+     293.86
+    ],
+    [
+     297.38
+    ],
+    [
+     300.52
+    ],
+    [
+     306.26
+    ],
+    [
+     312.26
+    ],
+    [
+     324.32
+    ],
+    [
+     329.74
+    ]
+   ],
+   "e": [
+    [
+     283.21
+    ],
+    [
+     293.86
+    ],
+    [
+     296.65
+    ],
+    [
+     300.47
+    ],
+    [
+     306.26
+    ],
+    [
+     312.26
+    ],
+    [
+     324.32
+    ],
+    [
+     329.57
+    ],
+    [
+     336.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -206,7 +498,17 @@
      "You see, these underwater treasures are at risk from fishing, climate change, and people who might want to take artefacts away."
     ]
    ],
-   "zh": "這些水下寶藏正面臨著被捕魚、氣候變化，以及可能想要帶走文物的人的威脅。"
+   "zh": "這些水下寶藏正面臨著被捕魚、氣候變化，以及可能想要帶走文物的人的威脅。",
+   "t": [
+    [
+     341.08
+    ]
+   ],
+   "e": [
+    [
+     350.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -223,7 +525,35 @@
      "Every discovery helps us learn more about history."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     359.62
+    ],
+    [
+     367.56
+    ],
+    [
+     375.3
+    ],
+    [
+     380.38
+    ]
+   ],
+   "e": [
+    [
+     366.45
+    ],
+    [
+     375.3
+    ],
+    [
+     380.23
+    ],
+    [
+     383.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -241,7 +571,29 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     390.29
+    ],
+    [
+     392.67
+    ],
+    [
+     399.85
+    ]
+   ],
+   "e": [
+    [
+     392.6
+    ],
+    [
+     399.85
+    ],
+    [
+     404.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -258,7 +610,35 @@
      "But Japan has regained a wild population of this unique plant!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     404.57
+    ],
+    [
+     405.61
+    ],
+    [
+     412.23
+    ],
+    [
+     415.89
+    ]
+   ],
+   "e": [
+    [
+     405.61
+    ],
+    [
+     411.96
+    ],
+    [
+     415.89
+    ],
+    [
+     420.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -272,7 +652,29 @@
      "And three were completely new discoveries!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     421.39
+    ],
+    [
+     427.59
+    ],
+    [
+     429.57
+    ]
+   ],
+   "e": [
+    [
+     426.98
+    ],
+    [
+     429.57
+    ],
+    [
+     432.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -280,7 +682,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     432.17
+    ]
+   ],
+   "e": [
+    [
+     432.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -305,7 +717,43 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     432.17
+    ],
+    [
+     432.17,
+     432.17
+    ],
+    [
+     432.17
+    ],
+    [
+     432.17
+    ],
+    [
+     432.17
+    ]
+   ],
+   "e": [
+    [
+     432.67
+    ],
+    [
+     432.67,
+     432.67
+    ],
+    [
+     432.67
+    ],
+    [
+     432.67
+    ],
+    [
+     436.17
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -317,5 +765,6 @@
  "zhSum": "台北向聖克里斯多福和尼維斯島捐贈 YouBike／日本發現瀕危植物／科學家發現古老的沉船",
  "k": 3,
  "show": "nb",
- "rssTitle": "YouBike Donation, Waterwheel Plant, Sunken Ships"
+ "rssTitle": "YouBike Donation, Waterwheel Plant, Sunken Ships",
+ "aligned": 0.765
 }

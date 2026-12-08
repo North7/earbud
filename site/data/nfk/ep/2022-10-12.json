@@ -13,7 +13,17 @@
      "Mushrooms are part of a group of amazing living things that are not really an animal and not really a plant."
     ]
    ],
-   "zh": "香菇不是動物也不是植物，它們是菇類！"
+   "zh": "香菇不是動物也不是植物，它們是菇類！",
+   "t": [
+    [
+     19.84
+    ]
+   ],
+   "e": [
+    [
+     28.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "But you can also make leather from them."
     ]
    ],
-   "zh": "它們不只很好吃，還可以做成皮革！"
+   "zh": "它們不只很好吃，還可以做成皮革！",
+   "t": [
+    [
+     33.08,
+     37.36
+    ]
+   ],
+   "e": [
+    [
+     37.17,
+     40.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "I have a leather belt and leather shoes."
     ]
    ],
-   "zh": "皮革可以做成很多東西，像是我自己有皮帶或跟皮鞋。"
+   "zh": "皮革可以做成很多東西，像是我自己有皮帶或跟皮鞋。",
+   "t": [
+    [
+     44.74,
+     47.96
+    ]
+   ],
+   "e": [
+    [
+     47.63,
+     50.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,17 @@
      "But some people say we should try to stop making things with leather."
     ]
    ],
-   "zh": "有人說我們不應該再用皮革做東西。"
+   "zh": "有人說我們不應該再用皮革做東西。",
+   "t": [
+    [
+     57.04
+    ]
+   ],
+   "e": [
+    [
+     61.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +97,29 @@
      "They cause pollution."
     ]
    ],
-   "zh": "第一個原因是，做皮革要用很多化學藥劑，對人跟地球都不好。"
+   "zh": "第一個原因是，做皮革要用很多化學藥劑，對人跟地球都不好。",
+   "t": [
+    [
+     66.54,
+     67.56
+    ],
+    [
+     70.22,
+     74.4,
+     80.4
+    ]
+   ],
+   "e": [
+    [
+     67.37,
+     69.53
+    ],
+    [
+     73.69,
+     80.15,
+     81.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,19 @@
      "Many people think we need to stop eating so much meat and stop using things made from animals."
     ]
    ],
-   "zh": "第二個原因是，很多皮革都是用牛做的。有人覺得我們不要再吃這麼多肉，也不要再用動物做東西！"
+   "zh": "第二個原因是，很多皮革都是用牛做的。有人覺得我們不要再吃這麼多肉，也不要再用動物做東西！",
+   "t": [
+    [
+     89.18,
+     96.16
+    ]
+   ],
+   "e": [
+    [
+     95.43,
+     104.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +149,19 @@
      "It looks almost exactly like leather from animals, and it's strong too."
     ]
    ],
-   "zh": "所以科學家要用菇類做皮革！它很像用動物做的皮革，也是很堅固！"
+   "zh": "所以科學家要用菇類做皮革！它很像用動物做的皮革，也是很堅固！",
+   "t": [
+    [
+     115.04,
+     120.36
+    ]
+   ],
+   "e": [
+    [
+     119.85,
+     126.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +172,23 @@
      "Using mushroom leather means we can say goodbye to bad chemicals, and it means we don't need to use animals."
     ]
    ],
-   "zh": "這樣子我們可以遠離化學藥劑，也不用動物做東西。"
+   "zh": "這樣子我們可以遠離化學藥劑，也不用動物做東西。",
+   "t": [
+    [
+     134.86
+    ],
+    [
+     140.0
+    ]
+   ],
+   "e": [
+    [
+     139.81
+    ],
+    [
+     148.99
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -108,7 +214,8 @@
       "en": "They are light and comfortable.",
       "zh": "它們很輕，又很舒服。"
      }
-    ]
+    ],
+    "t": 161.04
    },
    {
     "word": "strong",
@@ -122,7 +229,8 @@
       "en": "That's true. So I don't wear them on rainy days.",
       "zh": "這是真的，所以我雨天不穿。"
      }
-    ]
+    ],
+    "t": 180.64
    },
    {
     "word": "use",
@@ -144,7 +252,8 @@
       "en": "Yeah, I use cotton for many things.",
       "zh": "我用棉布做很多東西。"
      }
-    ]
+    ],
+    "t": 194.3
    },
    {
     "word": "company",
@@ -178,7 +287,8 @@
       "en": "company",
       "zh": "公司"
      }
-    ]
+    ],
+    "t": 210.84
    }
   ]
  },
@@ -186,18 +296,22 @@
   {
    "q": "How does animal leather hurt the earth? A: Making it uses bad chemicals B: Making it takes 100 years C: Making it means bigger typhoons",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 244.76
   },
   {
    "q": "What are scientists using to make new leather? A: Mushrooms B: Fried rice C: Frogs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 261.86
   },
   {
    "q": "Where does leather come from? A: Mostly cows B: Mostly clouds C: Mostly clowns",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.98
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

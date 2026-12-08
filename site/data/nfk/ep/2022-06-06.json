@@ -16,7 +16,23 @@
      "I think a snake is a cool animal… but I don't really want to get close to one!"
     ]
    ],
-   "zh": "我覺得蛇很酷，但是我可不想靠近牠！"
+   "zh": "我覺得蛇很酷，但是我可不想靠近牠！",
+   "t": [
+    [
+     19.71
+    ],
+    [
+     21.91
+    ]
+   ],
+   "e": [
+    [
+     21.6
+    ],
+    [
+     27.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +40,17 @@
      "And I definitely don't want to be on a train with a snake!"
     ]
    ],
-   "zh": "更不希望在火車上碰到蛇！"
+   "zh": "更不希望在火車上碰到蛇！",
+   "t": [
+    [
+     32.31
+    ]
+   ],
+   "e": [
+    [
+     37.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "But that's what happened to some people on a train here in Taiwan!"
     ]
    ],
-   "zh": "但是在台灣就發生這種事！"
+   "zh": "但是在台灣就發生這種事！",
+   "t": [
+    [
+     40.47
+    ]
+   ],
+   "e": [
+    [
+     45.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +92,49 @@
      "The firefighters are coming to catch the snake.\""
     ]
    ],
-   "zh": "列車長打電話給消防隊，並且在宜蘭停車。他請大家下車，讓消防員抓蛇。"
+   "zh": "列車長打電話給消防隊，並且在宜蘭停車。他請大家下車，讓消防員抓蛇。",
+   "t": [
+    [
+     48.97,
+     51.79,
+     52.77
+    ],
+    [
+     54.27,
+     56.43,
+     59.51,
+     60.65,
+     61.27,
+     62.53
+    ],
+    [
+     64.47,
+     70.09,
+     72.03,
+     73.49
+    ]
+   ],
+   "e": [
+    [
+     51.79,
+     52.76,
+     54.0
+    ],
+    [
+     56.43,
+     59.48,
+     60.54,
+     61.22,
+     62.46,
+     64.34
+    ],
+    [
+     69.8,
+     71.96,
+     73.36,
+     85.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +144,21 @@
      "A boa constrictor is not a poisonous snake… but that kind of snake doesn't live in Taiwan."
     ]
    ],
-   "zh": "牠是一條紅尾蚺，雖然沒有毒，但牠不是台灣本地的蛇。"
+   "zh": "牠是一條紅尾蚺，雖然沒有毒，但牠不是台灣本地的蛇。",
+   "t": [
+    [
+     85.41,
+     89.83,
+     92.11
+    ]
+   ],
+   "e": [
+    [
+     89.8,
+     92.0,
+     98.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +166,17 @@
      "The firefighters said they think it was someone's pet!"
     ]
    ],
-   "zh": "消防隊員認為是某人飼養的寵物！"
+   "zh": "消防隊員認為是某人飼養的寵物！",
+   "t": [
+    [
+     105.09
+    ]
+   ],
+   "e": [
+    [
+     109.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +184,17 @@
      "They think the pet snake got away, climbed up to the place above the seats… and hid behind the bags."
     ]
    ],
-   "zh": "牠跑出來之後，爬到座位上面的地方，而且躲在包包後面。"
+   "zh": "牠跑出來之後，爬到座位上面的地方，而且躲在包包後面。",
+   "t": [
+    [
+     113.05
+    ]
+   ],
+   "e": [
+    [
+     121.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +206,25 @@
      "And it doesn't have a ticket!\""
     ]
    ],
-   "zh": "我如果看到蛇，應該也會尖叫。"
+   "zh": "我如果看到蛇，應該也會尖叫。",
+   "t": [
+    [
+     127.81,
+     132.21,
+     134.41,
+     135.51,
+     136.61
+    ]
+   ],
+   "e": [
+    [
+     132.21,
+     134.41,
+     135.51,
+     136.61,
+     139.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -103,7 +233,19 @@
      "Nobody wants to ride a train with a snake!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.69,
+     153.85
+    ]
+   ],
+   "e": [
+    [
+     153.72,
+     156.82
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -125,7 +267,8 @@
       "en": "I can walk around on a train.",
       "zh": "我可以在火車上走來走去。"
      }
-    ]
+    ],
+    "t": 163.59
    },
    {
     "word": "fire department",
@@ -143,7 +286,8 @@
       "en": "No, you need to call the police.",
       "zh": "不對，你得打給警察。"
      }
-    ]
+    ],
+    "t": 176.83
    },
    {
     "word": "firefighter",
@@ -157,7 +301,8 @@
       "en": "I think they save people too.",
       "zh": "我想他們也救人。"
      }
-    ]
+    ],
+    "t": 194.89
    },
    {
     "word": "catch",
@@ -199,7 +344,8 @@
       "en": "catch",
       "zh": "捕捉"
      }
-    ]
+    ],
+    "t": 203.99
    }
   ]
  },
@@ -207,18 +353,22 @@
   {
    "q": "What kind of snake was on the train? A: A green snake B: A cobra C: A boa constrictor",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 244.11
   },
   {
    "q": "What did the conductor do? A: Called the firefighters and stopped the train B: Called for some pizza and ice cream C: Called the zoo and asked them what to do",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.71
   },
   {
    "q": "What did the firefighters say? A: They said they think the snake was someone's pet B: They said, \"That's not a snake! That's a cat!\" C: They said, \"Call someone else! We're afraid of snakes.\"",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 271.83
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.967
 }

@@ -25,7 +25,41 @@
      "But they're so heavy!"
     ]
    ],
-   "zh": "蓋房子要用到木頭、磚塊，還有鋼鐵。這些材料可以讓房子更堅固，但是它們很重！"
+   "zh": "蓋房子要用到木頭、磚塊，還有鋼鐵。這些材料可以讓房子更堅固，但是它們很重！",
+   "t": [
+    [
+     20.45
+    ],
+    [
+     24.15
+    ],
+    [
+     26.99
+    ],
+    [
+     32.61
+    ],
+    [
+     36.97
+    ]
+   ],
+   "e": [
+    [
+     23.88
+    ],
+    [
+     26.99
+    ],
+    [
+     32.2
+    ],
+    [
+     36.66
+    ],
+    [
+     39.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,23 @@
      "Then, the house would fall down."
     ]
    ],
-   "zh": "如果材料太薄或太輕，房子就很容易倒。"
+   "zh": "如果材料太薄或太輕，房子就很容易倒。",
+   "t": [
+    [
+     50.19
+    ],
+    [
+     59.09
+    ]
+   ],
+   "e": [
+    [
+     58.74
+    ],
+    [
+     61.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,29 @@
      "Isn't that amazing?"
     ]
    ],
-   "zh": "科學家發明了一種材料，跟鋼鐵一樣堅固，但是像塑膠一樣輕。"
+   "zh": "科學家發明了一種材料，跟鋼鐵一樣堅固，但是像塑膠一樣輕。",
+   "t": [
+    [
+     67.03
+    ],
+    [
+     78.35
+    ],
+    [
+     88.97
+    ]
+   ],
+   "e": [
+    [
+     78.0
+    ],
+    [
+     88.7
+    ],
+    [
+     90.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +136,29 @@
      "It can also be used to build strong bridges."
     ]
    ],
-   "zh": "它可以用來做車子或是造橋。"
+   "zh": "它可以用來做車子或是造橋。",
+   "t": [
+    [
+     100.01
+    ],
+    [
+     100.01
+    ],
+    [
+     109.41
+    ]
+   ],
+   "e": [
+    [
+     100.51
+    ],
+    [
+     109.1
+    ],
+    [
+     113.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +169,23 @@
      "In fact, they say this material is so strong, it is actually stronger than bulletproof glass!"
     ]
    ],
-   "zh": "科學家說這種材料比防彈玻璃還要堅固！"
+   "zh": "科學家說這種材料比防彈玻璃還要堅固！",
+   "t": [
+    [
+     117.37
+    ],
+    [
+     129.53
+    ]
+   ],
+   "e": [
+    [
+     128.98
+    ],
+    [
+     137.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +194,19 @@
      "That would make building houses so much easier!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.69,
+     149.57
+    ]
+   ],
+   "e": [
+    [
+     149.2,
+     152.84
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -102,7 +224,8 @@
       "en": "you get?",
       "zh": "所以你要買什麼? Wood and nails. 木頭和釘子。"
      }
-    ]
+    ],
+    "t": 172.57
    },
    {
     "word": "Build",
@@ -112,7 +235,8 @@
       "en": "I'll build part of it on the ground first.",
       "zh": "我會先在地上蓋一部分。"
      }
-    ]
+    ],
+    "t": 185.41
    },
    {
     "word": "Steel",
@@ -122,7 +246,8 @@
       "en": "the most common material in a car.",
       "zh": "對，鋼鐵是汽車最普遍的材料。"
      }
-    ]
+    ],
+    "t": 199.01
    },
    {
     "word": "heavy",
@@ -140,7 +265,8 @@
       "en": "heavy",
       "zh": "沉重的"
      }
-    ]
+    ],
+    "t": 212.87
    }
   ]
  },
@@ -152,7 +278,8 @@
     "A new color",
     "A new chemical"
    ],
-   "a": 0
+   "a": 0,
+   "t": 238.55
   },
   {
    "q": "What is special about this material?",
@@ -161,7 +288,8 @@
     "It is very heavy but very weak",
     "It is very heavy but it is very strong"
    ],
-   "a": 0
+   "a": 0,
+   "t": 251.52
   },
   {
    "q": "What can this material be used for?",
@@ -170,8 +298,10 @@
     "Making rope",
     "Cleaning the air"
    ],
-   "a": 0
+   "a": 0,
+   "t": 269.49
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.933
 }

@@ -14,7 +14,19 @@
      "We can't help it, it's one"
     ]
    ],
-   "zh": "of our favorite foods! 大家都很喜歡吃披薩吧！"
+   "zh": "of our favorite foods! 大家都很喜歡吃披薩吧！",
+   "t": [
+    [
+     20.64,
+     25.48
+    ]
+   ],
+   "e": [
+    [
+     25.13,
+     28.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "But the bad part about ordering pizza... is waiting"
     ]
    ],
-   "zh": "half an hour for it to arrive! 披薩超好吃，但每次都要等上半小時,太久了！"
+   "zh": "half an hour for it to arrive! 披薩超好吃，但每次都要等上半小時,太久了！",
+   "t": [
+    [
+     33.7,
+     37.24
+    ]
+   ],
+   "e": [
+    [
+     36.61,
+     42.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +59,25 @@
      "And it only takes about 3 minutes!"
     ]
    ],
-   "zh": "義大利有人發明了披薩販賣機，只要三分鍾就可以吃到披薩！"
+   "zh": "義大利有人發明了披薩販賣機，只要三分鍾就可以吃到披薩！",
+   "t": [
+    [
+     53.56,
+     60.5,
+     65.1,
+     69.18,
+     73.56
+    ]
+   ],
+   "e": [
+    [
+     60.5,
+     64.47,
+     68.63,
+     73.56,
+     78.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "Plus, there's a window in the machine, so you can see your pizza being made!"
     ]
    ],
-   "zh": "可以選你要的口味！販賣機也有玻璃窗，讓你看它做披薩！"
+   "zh": "可以選你要的口味！販賣機也有玻璃窗，讓你看它做披薩！",
+   "t": [
+    [
+     89.05,
+     94.57
+    ]
+   ],
+   "e": [
+    [
+     94.08,
+     101.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "They think the pizza it"
     ]
    ],
-   "zh": "makes isn't very good. 有些義大利人不喜歡這個販賣機，覺得它做的披薩不好吃。"
+   "zh": "makes isn't very good. 有些義大利人不喜歡這個販賣機，覺得它做的披薩不好吃。",
+   "t": [
+    [
+     109.77,
+     113.73
+    ]
+   ],
+   "e": [
+    [
+     113.6,
+     115.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,19 @@
      "Maybe someone will make a machine"
     ]
    ],
-   "zh": "like that in Taiwan! 你願意吃販賣機做的披薩嗎？或許有一天台灣也開始賣！"
+   "zh": "like that in Taiwan! 你願意吃販賣機做的披薩嗎？或許有一天台灣也開始賣！",
+   "t": [
+    [
+     129.32,
+     133.48
+    ]
+   ],
+   "e": [
+    [
+     132.71,
+     136.25
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -88,7 +166,8 @@
       "en": "Five minutes is too long.",
       "zh": "五分鐘太久了。"
      }
-    ]
+    ],
+    "t": 155.34
    },
    {
     "word": "Whenever",
@@ -106,7 +185,8 @@
       "en": "I want a seafood pizza.",
       "zh": "我想要一個海鮮披薩。"
      }
-    ]
+    ],
+    "t": 172.68
    },
    {
     "word": "Choose",
@@ -120,7 +200,8 @@
       "en": "I'll choose a Margherita.",
       "zh": "我選瑪格麗特披薩。"
      }
-    ]
+    ],
+    "t": 192.18
    },
    {
     "word": "Everyone",
@@ -162,7 +243,8 @@
       "en": "everyone",
       "zh": "每個人"
      }
-    ]
+    ],
+    "t": 200.32
    }
   ]
  },
@@ -174,7 +256,8 @@
     "Hotdogs",
     "Pizza"
    ],
-   "a": 2
+   "a": 2,
+   "t": 236.74
   },
   {
    "q": "Where is the pizza vending machine?",
@@ -183,7 +266,8 @@
     "In Italy",
     "In Japan"
    ],
-   "a": 1
+   "a": 1,
+   "t": 249.99
   },
   {
    "q": "What do Italians think about the vending machine pizza?",
@@ -192,8 +276,10 @@
     "They love it!",
     "They wish they had popsicles instead."
    ],
-   "a": 0
+   "a": 0,
+   "t": 263.72
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.919
 }

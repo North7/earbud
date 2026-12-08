@@ -14,7 +14,19 @@
      "Don't swallow your toothbrush!"
     ]
    ],
-   "zh": "不要吞掉你的牙刷！"
+   "zh": "不要吞掉你的牙刷！",
+   "t": [
+    [
+     23.36,
+     24.68
+    ]
+   ],
+   "e": [
+    [
+     24.68,
+     27.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +38,25 @@
      "Well, one woman in Pingtung did!"
     ]
    ],
-   "zh": "屏東有一位婦人吞了一支牙刷！"
+   "zh": "屏東有一位婦人吞了一支牙刷！",
+   "t": [
+    [
+     29.66,
+     31.72
+    ],
+    [
+     35.0
+    ]
+   ],
+   "e": [
+    [
+     30.37,
+     34.49
+    ],
+    [
+     37.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "They said they never heard of someone swallowing a toothbrush before."
     ]
    ],
-   "zh": "醫生從來沒聽過有人吞下牙刷。"
+   "zh": "醫生從來沒聽過有人吞下牙刷。",
+   "t": [
+    [
+     42.86,
+     47.18
+    ]
+   ],
+   "e": [
+    [
+     46.33,
+     52.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +88,23 @@
      "It was an accident!\""
     ]
    ],
-   "zh": "那名婦女說，她刷牙的時候太累了，不小心把牙刷吞進肚子裡。"
+   "zh": "那名婦女說，她刷牙的時候太累了，不小心把牙刷吞進肚子裡。",
+   "t": [
+    [
+     57.32,
+     60.64,
+     65.92,
+     67.8
+    ]
+   ],
+   "e": [
+    [
+     60.27,
+     65.53,
+     67.55,
+     69.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +119,31 @@
      "They saw the toothbrush inside the woman."
     ]
    ],
-   "zh": "醫生問了好幾次確認，後來照X光，發現牙刷果真在她肚子裡。"
+   "zh": "醫生問了好幾次確認，後來照X光，發現牙刷果真在她肚子裡。",
+   "t": [
+    [
+     77.74,
+     85.0,
+     87.32
+    ],
+    [
+     90.2,
+     92.98,
+     95.14
+    ]
+   ],
+   "e": [
+    [
+     84.59,
+     87.03,
+     89.65
+    ],
+    [
+     92.98,
+     94.69,
+     98.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +151,17 @@
      "They helped her and took the toothbrush out of her body."
     ]
    ],
-   "zh": "他們幫婦人把牙刷拿出來。"
+   "zh": "他們幫婦人把牙刷拿出來。",
+   "t": [
+    [
+     106.3
+    ]
+   ],
+   "e": [
+    [
+     111.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +174,27 @@
      "We shouldn't run or play when we are holding a toothbrush… because we might fall and get hurt."
     ]
    ],
-   "zh": "刷牙的時候不要跑跳或玩耍，因為可能會跌倒而受傷。"
+   "zh": "刷牙的時候不要跑跳或玩耍，因為可能會跌倒而受傷。",
+   "t": [
+    [
+     114.78,
+     120.84
+    ],
+    [
+     122.72,
+     128.6
+    ]
+   ],
+   "e": [
+    [
+     120.53,
+     122.13
+    ],
+    [
+     128.03,
+     135.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +202,17 @@
      "And… if you feel really tired in the morning… maybe splash some water on your face and wake up a bit before you brush your teeth!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.9
+    ]
+   ],
+   "e": [
+    [
+     153.01
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +234,8 @@
       "en": "Well, tigers don't have a sweet tooth.",
       "zh": "老虎不愛吃甜食。"
      }
-    ]
+    ],
+    "t": 161.86
    },
    {
     "word": "accident",
@@ -130,7 +253,8 @@
       "en": "He fell from his bike and broke his leg.",
       "zh": "他從腳踏車摔下來，折斷了腿。"
      }
-    ]
+    ],
+    "t": 178.52
    },
    {
     "word": "tired",
@@ -144,7 +268,8 @@
       "en": "No. I think he was too tired.",
       "zh": "不是，我想他是太累了。"
      }
-    ]
+    ],
+    "t": 192.9
    },
    {
     "word": "hospital",
@@ -178,7 +303,8 @@
       "en": "hospital",
       "zh": "醫院"
      }
-    ]
+    ],
+    "t": 202.78
    }
   ]
  },
@@ -186,18 +312,22 @@
   {
    "q": "Why did the woman swallow her toothbrush? A: She said it was an accident B: Because toothbrushes are yummy C: She said she forgot why she did it",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 236.12
   },
   {
    "q": "Where did this story happen? A: Taitung B: Taichung C: Pingtung",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 252.27
   },
   {
    "q": "What did the doctors do? A: They told her to go away B: They took an X-ray and helped the woman C: They swallowed their toothbrushes",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 264.72
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

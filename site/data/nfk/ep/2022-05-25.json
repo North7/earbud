@@ -13,7 +13,17 @@
      "Some people love going to museums… but other people think art museums are… um… a little boring."
     ]
    ],
-   "zh": "有人喜歡，也有人覺得美術館有一點無聊。"
+   "zh": "有人喜歡，也有人覺得美術館有一點無聊。",
+   "t": [
+    [
+     19.37
+    ]
+   ],
+   "e": [
+    [
+     27.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +41,37 @@
      "In fact, this museum has nothing on the walls!"
     ]
    ],
-   "zh": "瑞典有一座美術館，牆壁上什麼都沒有掛！"
+   "zh": "瑞典有一座美術館，牆壁上什麼都沒有掛！",
+   "t": [
+    [
+     32.63,
+     34.69
+    ],
+    [
+     37.21
+    ],
+    [
+     45.19
+    ],
+    [
+     51.35
+    ]
+   ],
+   "e": [
+    [
+     34.36,
+     36.56
+    ],
+    [
+     44.6
+    ],
+    [
+     50.9
+    ],
+    [
+     56.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +79,17 @@
      "This museum has rooms filled with giant balls, huge pillows, and other cool things… like a room full of pink washing machines!"
     ]
    ],
-   "zh": "裡面每一個房間有不同東西，有大球，或是大枕頭。還有一間，它裡面都是粉紅色的洗衣機！"
+   "zh": "裡面每一個房間有不同東西，有大球，或是大枕頭。還有一間，它裡面都是粉紅色的洗衣機！",
+   "t": [
+    [
+     61.33
+    ]
+   ],
+   "e": [
+    [
+     72.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,25 @@
      "The museum wants you to be the art."
     ]
    ],
-   "zh": "這座美術館希望你照相、錄影，或是自拍，成為藝術的一部份。"
+   "zh": "這座美術館希望你照相、錄影，或是自拍，成為藝術的一部份。",
+   "t": [
+    [
+     84.43,
+     85.49
+    ],
+    [
+     92.51
+    ]
+   ],
+   "e": [
+    [
+     85.24,
+     91.76
+    ],
+    [
+     95.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +129,21 @@
      "Art made by you…for you!"
     ]
    ],
-   "zh": "這些照片跟影片就變成你自己的藝術作品！"
+   "zh": "這些照片跟影片就變成你自己的藝術作品！",
+   "t": [
+    [
+     104.99,
+     111.23,
+     114.35
+    ]
+   ],
+   "e": [
+    [
+     111.23,
+     114.35,
+     117.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +152,19 @@
      "I like art museums... but, I have to say, sometimes they can be a little boring."
     ]
    ],
-   "zh": "感覺很有趣！普通的美術館有時候真的有一點無聊。"
+   "zh": "感覺很有趣！普通的美術館有時候真的有一點無聊。",
+   "t": [
+    [
+     117.47,
+     120.71
+    ]
+   ],
+   "e": [
+    [
+     120.58,
+     127.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +174,21 @@
      "BE the art!"
     ]
    ],
-   "zh": "不要只敬佩藝術，要成為藝術的一部份。"
+   "zh": "不要只敬佩藝術，要成為藝術的一部份。",
+   "t": [
+    [
+     134.01,
+     136.47,
+     138.25
+    ]
+   ],
+   "e": [
+    [
+     136.18,
+     137.86,
+     139.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +198,21 @@
      "Would you like to make art and BE art?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.55,
+     146.09,
+     149.55
+    ]
+   ],
+   "e": [
+    [
+     145.78,
+     148.88,
+     152.64
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +234,8 @@
       "en": "The best kind, movies.",
       "zh": "最好的一種，電影。"
      }
-    ]
+    ],
+    "t": 159.89
    },
    {
     "word": "museum",
@@ -134,7 +257,8 @@
       "en": "We're going to watch many movies.",
       "zh": "我們要看很多電影。"
      }
-    ]
+    ],
+    "t": 175.29
    },
    {
     "word": "take photo",
@@ -152,7 +276,8 @@
       "en": "Yeah, we can take it right here.",
       "zh": "對，我們可以就在這裡拍。"
      }
-    ]
+    ],
+    "t": 192.51
    },
    {
     "word": "full of",
@@ -186,7 +311,8 @@
       "en": "full of",
       "zh": "充滿"
      }
-    ]
+    ],
+    "t": 206.63
    }
   ]
  },
@@ -194,18 +320,22 @@
   {
    "q": "Where is the museum in the story? A: Switzerland B: South Korea C: Sweden",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 240.03
   },
   {
    "q": "What is hanging on the walls of this museum? A: Old art from China and Japan B: Pictures of monkeys and pizza C: Nothing!",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 250.89
   },
   {
    "q": "What does this museum want you to do? A: Take pictures, selfies, or videos in the museum B: Be quiet! C: Look at art for 10 hours",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.36
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.906
 }

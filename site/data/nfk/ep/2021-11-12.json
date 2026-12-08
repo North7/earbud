@@ -19,7 +19,29 @@
      "One euro is equal to about 32 NT dollars."
     ]
    ],
-   "zh": "一歐元等於32塊台幣左右。"
+   "zh": "一歐元等於32塊台幣左右。",
+   "t": [
+    [
+     20.2,
+     22.16,
+     25.1,
+     27.64
+    ],
+    [
+     33.74
+    ]
+   ],
+   "e": [
+    [
+     21.43,
+     24.01,
+     27.47,
+     33.41
+    ],
+    [
+     38.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,25 @@
      "But in Italy, there is a town where you can buy a house for just 1 euro, or 32 NT!"
     ]
    ],
-   "zh": "義大利有個地方，你用一歐元就可以買一棟房子。"
+   "zh": "義大利有個地方，你用一歐元就可以買一棟房子。",
+   "t": [
+    [
+     43.32,
+     46.02
+    ],
+    [
+     51.12
+    ]
+   ],
+   "e": [
+    [
+     45.61,
+     51.12
+    ],
+    [
+     61.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,23 @@
      "No one has lived in them for a long, long time."
     ]
    ],
-   "zh": "這個靠近羅馬的小鎮叫做Maenza,那裡的房子非常古老，有好幾百年的歷史，而且很久很久沒有人住了。"
+   "zh": "這個靠近羅馬的小鎮叫做Maenza,那裡的房子非常古老，有好幾百年的歷史，而且很久很久沒有人住了。",
+   "t": [
+    [
+     67.86,
+     74.58,
+     77.24,
+     80.54
+    ]
+   ],
+   "e": [
+    [
+     74.11,
+     76.87,
+     80.15,
+     85.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,25 @@
      "Or, they can use them for a business, like a restaurant or a store."
     ]
    ],
-   "zh": "想住在那裡的話要先整修房子，整修費用有可能是天價喔。不過修理好了之後可以住在那裡或者開店開餐廳。"
+   "zh": "想住在那裡的話要先整修房子，整修費用有可能是天價喔。不過修理好了之後可以住在那裡或者開店開餐廳。",
+   "t": [
+    [
+     99.24,
+     103.74,
+     107.98,
+     111.5,
+     118.18
+    ]
+   ],
+   "e": [
+    [
+     103.43,
+     107.49,
+     111.5,
+     117.89,
+     123.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,23 @@
      "I think Italian food is great!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     132.04,
+     140.52,
+     145.68,
+     146.98
+    ]
+   ],
+   "e": [
+    [
+     133.41,
+     145.29,
+     146.69,
+     149.39
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -83,7 +173,8 @@
       "en": "old.",
       "zh": "一百歲，那真的很老。"
      }
-    ]
+    ],
+    "t": 162.98
    },
    {
     "word": "House",
@@ -93,7 +184,8 @@
       "en": "it's the kind of house you'd like to live in.",
       "zh": "沒錯，它就是你想住的那種房子。"
      }
-    ]
+    ],
+    "t": 176.2
    },
    {
     "word": "Fix",
@@ -107,7 +199,8 @@
       "en": "",
       "zh": "而且要找到恰當的人來修也很難。"
      }
-    ]
+    ],
+    "t": 192.86
    },
    {
     "word": "Restaurant",
@@ -141,7 +234,8 @@
       "en": "restaurant",
       "zh": "餐廳"
      }
-    ]
+    ],
+    "t": 209.52
    }
   ]
  },
@@ -149,18 +243,22 @@
   {
    "q": "What is a euro? A: A type of money B: A city in Europe C: An old building",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 238.92
   },
   {
    "q": "What country are the cheap houses in? A: Germany B: Turkey C: Italy",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 252.48
   },
   {
    "q": "What must people do with the cheap houses? A: Repair them B: Live in them C: Use them for a business",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.07
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.927
 }

@@ -19,7 +19,29 @@
      "I played video"
     ]
    ],
-   "zh": "games all night! 天啊！我玩電動玩了一整個晚上！"
+   "zh": "games all night! 天啊！我玩電動玩了一整個晚上！",
+   "t": [
+    [
+     25.5
+    ],
+    [
+     30.48,
+     31.44,
+     37.7,
+     43.74
+    ]
+   ],
+   "e": [
+    [
+     27.71
+    ],
+    [
+     31.44,
+     37.7,
+     43.03,
+     45.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +52,23 @@
      "The parents say too much time staring at screens is bad for their kids'"
     ]
    ],
-   "zh": "health. 中國的父母說小孩玩太多電動遊戲，而且一直盯著螢幕看對身體很不健康。"
+   "zh": "health. 中國的父母說小孩玩太多電動遊戲，而且一直盯著螢幕看對身體很不健康。",
+   "t": [
+    [
+     51.72
+    ],
+    [
+     66.38
+    ]
+   ],
+   "e": [
+    [
+     65.77
+    ],
+    [
+     72.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +76,17 @@
      "I guess they want their kids to spend more time playing outdoors."
     ]
    ],
-   "zh": "他們大概想要小孩多多到戶外去玩。"
+   "zh": "他們大概想要小孩多多到戶外去玩。",
+   "t": [
+    [
+     83.48
+    ]
+   ],
+   "e": [
+    [
+     89.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +98,25 @@
      "Weekdays are Mondays through Fridays."
     ]
    ],
-   "zh": "18歲以下的人，星期一到星期五不能打電動。"
+   "zh": "18歲以下的人，星期一到星期五不能打電動。",
+   "t": [
+    [
+     94.28
+    ],
+    [
+     100.22,
+     109.08
+    ]
+   ],
+   "e": [
+    [
+     99.71
+    ],
+    [
+     108.39,
+     111.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +124,17 @@
      "Kids can play video games on the weekends, but only for three hours."
     ]
    ],
-   "zh": "到了週末小孩可以玩，但只能打三個小時。"
+   "zh": "到了週末小孩可以玩，但只能打三個小時。",
+   "t": [
+    [
+     118.54
+    ]
+   ],
+   "e": [
+    [
+     124.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +142,17 @@
      "I don't think anything like that will happen in Taiwan…"
     ]
    ],
-   "zh": "台灣應該不會發生這種事情。"
+   "zh": "台灣應該不會發生這種事情。",
+   "t": [
+    [
+     129.82
+    ]
+   ],
+   "e": [
+    [
+     134.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,17 @@
      "But we should really try to control ourselves… don't be like me and forget"
     ]
    ],
-   "zh": "to go to sleep. 要去上班了，我完蛋了。"
+   "zh": "to go to sleep. 要去上班了，我完蛋了。",
+   "t": [
+    [
+     138.1
+    ]
+   ],
+   "e": [
+    [
+     145.07
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +188,8 @@
       "en": "They are not mine. I prefer weekdays.",
       "zh": "對我來說不是。我比較喜歡平日。"
      }
-    ]
+    ],
+    "t": 164.3
    },
    {
     "word": "Weekday",
@@ -106,7 +203,8 @@
       "en": "Maybe you should do some of it on weekdays.",
       "zh": "也許你應該在平日做一些。"
      }
-    ]
+    ],
+    "t": 172.6
    },
    {
     "word": "A lot of",
@@ -120,7 +218,8 @@
       "en": "I don't. I play video games.",
       "zh": "我不去，我打電動。"
      }
-    ]
+    ],
+    "t": 187.38
    },
    {
     "word": "Go to sleep",
@@ -154,7 +253,8 @@
       "en": "go to sleep",
       "zh": "去睡覺"
      }
-    ]
+    ],
+    "t": 199.14
    }
   ]
  },
@@ -166,7 +266,8 @@
     "Playing video games",
     "Sleeping"
    ],
-   "a": 1
+   "a": 1,
+   "t": 235.96
   },
   {
    "q": "What is the Chinese government going to do?",
@@ -175,7 +276,8 @@
     "Tell kids to play more video games",
     "Tell parents to play video games"
    ],
-   "a": 0
+   "a": 0,
+   "t": 251.67
   },
   {
    "q": "Will kids be allowed to play on weekdays?",
@@ -184,8 +286,10 @@
     "No",
     "Yes, but only if they finish their homework first"
    ],
-   "a": 1
+   "a": 1,
+   "t": 270.81
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.955
 }

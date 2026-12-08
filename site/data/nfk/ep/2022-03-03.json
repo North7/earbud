@@ -16,7 +16,23 @@
      "Okay… that might not be a good donkey sound, but there is a donkey in England that thinks it's a dog!"
     ]
    ],
-   "zh": "狗狗跟驢子很不一樣，但是英國有一頭驢子認為自己是一條狗！"
+   "zh": "狗狗跟驢子很不一樣，但是英國有一頭驢子認為自己是一條狗！",
+   "t": [
+    [
+     19.63,
+     23.25,
+     27.07,
+     33.32
+    ]
+   ],
+   "e": [
+    [
+     23.08,
+     26.42,
+     32.06,
+     43.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +46,29 @@
      "But it's a donkey."
     ]
    ],
-   "zh": "這隻驢子像狗一樣追著人或是汽車跑，睡在沙發上，還會接球。"
+   "zh": "這隻驢子像狗一樣追著人或是汽車跑，睡在沙發上，還會接球。",
+   "t": [
+    [
+     50.85,
+     55.07,
+     56.71,
+     60.53,
+     63.51,
+     66.23,
+     69.75
+    ]
+   ],
+   "e": [
+    [
+     54.88,
+     56.71,
+     60.24,
+     63.22,
+     66.04,
+     69.75,
+     71.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +76,17 @@
      "When the donkey was born, its mother didn't want it."
     ]
    ],
-   "zh": "這頭驢子出生之後，牠的媽媽不要牠了。"
+   "zh": "這頭驢子出生之後，牠的媽媽不要牠了。",
+   "t": [
+    [
+     80.29
+    ]
+   ],
+   "e": [
+    [
+     82.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +95,19 @@
      "He took it away from its mother, and he fed it milk every two hours."
     ]
    ],
-   "zh": "農夫John救走了這隻小驢子，每兩個小時還餵牠喝一次奶。"
+   "zh": "農夫John救走了這隻小驢子，每兩個小時還餵牠喝一次奶。",
+   "t": [
+    [
+     82.13,
+     84.41
+    ]
+   ],
+   "e": [
+    [
+     84.41,
+     98.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +118,23 @@
      "I wouldn't want that, either!"
     ]
    ],
-   "zh": "農夫還幫驢子包尿布，因為他不希望驢子在家裡面排便！"
+   "zh": "農夫還幫驢子包尿布，因為他不希望驢子在家裡面排便！",
+   "t": [
+    [
+     98.97,
+     109.51,
+     110.93,
+     114.89
+    ]
+   ],
+   "e": [
+    [
+     109.12,
+     110.93,
+     114.7,
+     117.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +144,21 @@
      "That's when it started acting just like a dog."
     ]
    ],
-   "zh": "小驢子比較大之後，農夫讓牠跟農場上的狗狗在一起，於是牠的行為開始很像狗。"
+   "zh": "小驢子比較大之後，農夫讓牠跟農場上的狗狗在一起，於是牠的行為開始很像狗。",
+   "t": [
+    [
+     124.43,
+     127.27,
+     131.87
+    ]
+   ],
+   "e": [
+    [
+     126.88,
+     131.54,
+     135.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +168,21 @@
      "Because it's a donkey, not a dog!"
     ]
    ],
-   "zh": "但是驢子終究沒辦法學狗叫。"
+   "zh": "但是驢子終究沒辦法學狗叫。",
+   "t": [
+    [
+     145.51,
+     148.69,
+     150.15
+    ]
+   ],
+   "e": [
+    [
+     148.69,
+     149.86,
+     153.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +190,17 @@
      "Hmm... do you think it eats dog food, too?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     157.39
+    ]
+   ],
+   "e": [
+    [
+     160.26
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +218,8 @@
       "en": "No, it acts like a dog.",
       "zh": "不像，牠的行為像狗。"
      }
-    ]
+    ],
+    "t": 169.05
    },
    {
     "word": "Like",
@@ -118,7 +233,8 @@
       "en": "Indeed, some birds look like dinosaurs, too.",
       "zh": "的確是，有的鳥還看起來像恐龍。"
      }
-    ]
+    ],
+    "t": 181.35
    },
    {
     "word": "Feed",
@@ -136,7 +252,8 @@
       "en": "My rabbit loves carrots.",
       "zh": "我的兔子很愛吃胡蘿蔔。"
      }
-    ]
+    ],
+    "t": 196.09
    },
    {
     "word": "Food",
@@ -170,7 +287,8 @@
       "en": "food",
       "zh": "食物"
      }
-    ]
+    ],
+    "t": 212.67
    }
   ]
  },
@@ -178,18 +296,23 @@
   {
    "q": "Why did John take the donkey away from its mother? A: Its mother died B: The mother didn't want it C: He liked the donkey so much",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 244.77
   },
   {
    "q": "How often did John have to give the donkey milk? A: Every hour B: Every two hours C: Every four hours",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 258.03
   },
   {
    "q": "Why did the donkey think it was a dog? A: It lived around dogs. B: John taught it to be a dog. C: It ate dog food.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 271.07
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.895,
+ "align_fail": 1
 }

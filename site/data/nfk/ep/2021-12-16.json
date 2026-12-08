@@ -13,7 +13,17 @@
      "Playgrounds are fun!"
     ]
    ],
-   "zh": "遊樂場真好玩！"
+   "zh": "遊樂場真好玩！",
+   "t": [
+    [
+     22.5
+    ]
+   ],
+   "e": [
+    [
+     23.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +35,25 @@
      "The swings are broken… the slides are broken… and the monkey bars are broken."
     ]
    ],
-   "zh": "高雄有些遊樂場很老舊，設備都壞了。"
+   "zh": "高雄有些遊樂場很老舊，設備都壞了。",
+   "t": [
+    [
+     26.92
+    ],
+    [
+     30.94,
+     36.8
+    ]
+   ],
+   "e": [
+    [
+     30.65
+    ],
+    [
+     36.39,
+     43.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "Kaohsiung will soon open new parks… with new playgrounds!"
     ]
    ],
-   "zh": "不過馬上就有新的公園和遊樂場了！"
+   "zh": "不過馬上就有新的公園和遊樂場了！",
+   "t": [
+    [
+     48.8,
+     51.5
+    ]
+   ],
+   "e": [
+    [
+     50.55,
+     56.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +85,23 @@
      "One big new playground park is now open in the Auzidi Park."
     ]
    ],
-   "zh": "新的遊樂場在凹子底公園。"
+   "zh": "新的遊樂場在凹子底公園。",
+   "t": [
+    [
+     60.12
+    ],
+    [
+     68.88
+    ]
+   ],
+   "e": [
+    [
+     68.31
+    ],
+    [
+     74.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +112,23 @@
      "There are some small slides and one really big slide!"
     ]
    ],
-   "zh": "有小溜滑梯，也有超大的溜滑梯！"
+   "zh": "有小溜滑梯，也有超大的溜滑梯！",
+   "t": [
+    [
+     75.16
+    ],
+    [
+     82.48
+    ]
+   ],
+   "e": [
+    [
+     82.48
+    ],
+    [
+     88.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +142,29 @@
      "And of course, lots of monkey bars and other things for exercise and play!"
     ]
    ],
-   "zh": "有好多遊樂器材可以玩！"
+   "zh": "有好多遊樂器材可以玩！",
+   "t": [
+    [
+     93.22
+    ],
+    [
+     98.76
+    ],
+    [
+     105.4
+    ]
+   ],
+   "e": [
+    [
+     98.31
+    ],
+    [
+     105.15
+    ],
+    [
+     111.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +173,19 @@
      "And all the playground equipment is new!"
     ]
    ],
-   "zh": "高雄的小朋友，未來有好多新的地方可以玩，設備也都是新的。"
+   "zh": "高雄的小朋友，未來有好多新的地方可以玩，設備也都是新的。",
+   "t": [
+    [
+     115.1,
+     121.08
+    ]
+   ],
+   "e": [
+    [
+     120.49,
+     123.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +197,25 @@
      "It's wet and cold in Taipei in the winter, but it's usually warm and sunny in Kaohsiung!"
     ]
    ],
-   "zh": "台北的冬天濕冷，但高雄溫暖又晴朗。"
+   "zh": "台北的冬天濕冷，但高雄溫暖又晴朗。",
+   "t": [
+    [
+     131.28,
+     133.44
+    ],
+    [
+     135.2
+    ]
+   ],
+   "e": [
+    [
+     132.99,
+     134.79
+    ],
+    [
+     142.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -99,7 +223,17 @@
      "Perfect weather for going to the park!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.5
+    ]
+   ],
+   "e": [
+    [
+     150.79
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -125,7 +259,8 @@
       "en": "",
       "zh": "而且景觀很棒。"
      }
-    ]
+    ],
+    "t": 158.62
    },
    {
     "word": "Broken",
@@ -147,7 +282,8 @@
       "en": "",
       "zh": "對啊，他們怎麼沒有修這些壞掉的東西？"
      }
-    ]
+    ],
+    "t": 175.4
    },
    {
     "word": "Sunny",
@@ -161,7 +297,8 @@
       "en": "Let's go out and have some fun!",
       "zh": "我們出去玩兒吧！"
      }
-    ]
+    ],
+    "t": 195.74
    },
    {
     "word": "Open",
@@ -199,7 +336,8 @@
       "en": "open",
       "zh": "打開"
      }
-    ]
+    ],
+    "t": 202.12
    }
   ]
  },
@@ -207,18 +345,22 @@
   {
    "q": "What is a 'playground'? A: A videogame B: A place to park your car C: A place to play on swings, slides, and monkey bars!",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 237.58
   },
   {
    "q": "Why are they opening new playgrounds in Kaohsiung? A: Things in the old parks are broken B: It's wet and cold in Kaohsiung C: The city wants children to stay home",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.68
   },
   {
    "q": "What was one park in the story? A: Auozidi Park B: Monkey Park C: Lala Park",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.28
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.934
 }

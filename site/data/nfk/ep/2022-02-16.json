@@ -13,7 +13,17 @@
      "Have you ever wondered what it would be like to be a king or a queen?"
     ]
    ],
-   "zh": "你有沒有想過當國王或女王會怎麼樣呢？"
+   "zh": "你有沒有想過當國王或女王會怎麼樣呢？",
+   "t": [
+    [
+     23.93
+    ]
+   ],
+   "e": [
+    [
+     29.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +35,25 @@
      "There isn't much there apart from a castle and a pub."
     ]
    ],
-   "zh": "皮爾島是一個英格蘭的小島，除了一座城堡跟小酒館以外，那裡沒有什麼東西。"
+   "zh": "皮爾島是一個英格蘭的小島，除了一座城堡跟小酒館以外，那裡沒有什麼東西。",
+   "t": [
+    [
+     34.51
+    ],
+    [
+     40.61,
+     45.03
+    ]
+   ],
+   "e": [
+    [
+     40.48
+    ],
+    [
+     44.7,
+     49.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "The island does get some visitors though, and someone needs to take care of the island and also serve customers in the pub."
     ]
    ],
-   "zh": "不過確實有觀光客會去，所以需要有人管理小島，並且在小酒館招呼顧客。"
+   "zh": "不過確實有觀光客會去，所以需要有人管理小島，並且在小酒館招呼顧客。",
+   "t": [
+    [
+     58.27
+    ]
+   ],
+   "e": [
+    [
+     69.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +82,23 @@
      "The king or queen even has a throne."
     ]
    ],
-   "zh": "這個小島的傳統是讓酒館老闆當國王或女王，還有寶座喔！"
+   "zh": "這個小島的傳統是讓酒館老闆當國王或女王，還有寶座喔！",
+   "t": [
+    [
+     79.43,
+     88.69,
+     91.11,
+     93.51
+    ]
+   ],
+   "e": [
+    [
+     88.69,
+     90.96,
+     92.98,
+     96.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +111,27 @@
      "Sounds pretty cool, right?"
     ]
    ],
-   "zh": "很棒吧！擁有自己的城堡和大自然的美景。"
+   "zh": "很棒吧！擁有自己的城堡和大自然的美景。",
+   "t": [
+    [
+     103.55
+    ],
+    [
+     111.01,
+     115.79,
+     120.87
+    ]
+   ],
+   "e": [
+    [
+     111.01
+    ],
+    [
+     115.52,
+     120.36,
+     122.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +140,19 @@
      "Most of the island doesn't have electricity, and a lot of the time you'll be the only person there!"
     ]
    ],
-   "zh": "但是島上沒有商店，也大部分都沒電，還有你幾乎都是一個人！"
+   "zh": "但是島上沒有商店，也大部分都沒電，還有你幾乎都是一個人！",
+   "t": [
+    [
+     128.99,
+     135.53
+    ]
+   ],
+   "e": [
+    [
+     135.53,
+     144.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +162,21 @@
      "Would you want to be King or Queen of Piel Island?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.92,
+     154.31,
+     155.83
+    ]
+   ],
+   "e": [
+    [
+     154.31,
+     155.6,
+     159.32
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +194,8 @@
       "en": "A castle is a big house, with many rooms.",
       "zh": "城堡是一棟有很多房間的大房子。"
      }
-    ]
+    ],
+    "t": 166.65
    },
    {
     "word": "Inconvenient",
@@ -112,7 +213,8 @@
       "en": "It usually doesn't have electricity.",
       "zh": "通常沒有電。"
      }
-    ]
+    ],
+    "t": 179.31
    },
    {
     "word": "Pretty",
@@ -134,7 +236,8 @@
       "en": "Maybe I'd get a dog.",
       "zh": "也許我會養一隻狗。"
      }
-    ]
+    ],
+    "t": 194.77
    },
    {
     "word": "Lonely",
@@ -172,7 +275,8 @@
       "en": "lonely",
       "zh": "寂寞的"
      }
-    ]
+    ],
+    "t": 213.23
    }
   ]
  },
@@ -180,18 +284,22 @@
   {
    "q": "What is the name of the island in the story? A: Pear Island B: Piel Island C: Lonely Island",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 247.17
   },
   {
    "q": "Where is the island? A: In France B: In England C: In South Korea",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 260.59
   },
   {
    "q": "Which of these does the island have? A: A farm B: A castle C: A school",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 271.67
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.959
 }

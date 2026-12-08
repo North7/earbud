@@ -17,7 +17,25 @@
      "Yes, lots and lots and lots of money."
     ]
    ],
-   "zh": "如果你中大樂透，你會想做什麼？"
+   "zh": "如果你中大樂透，你會想做什麼？",
+   "t": [
+    [
+     18.41,
+     23.09,
+     26.41,
+     31.73,
+     35.57
+    ]
+   ],
+   "e": [
+    [
+     22.66,
+     26.41,
+     31.28,
+     34.56,
+     40.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +45,21 @@
      "Or a big house with a big swimming pool?"
     ]
    ],
-   "zh": "你會買跑車嗎？買飛機、或是有游泳池的大房子？"
+   "zh": "你會買跑車嗎？買飛機、或是有游泳池的大房子？",
+   "t": [
+    [
+     44.19,
+     48.23,
+     53.15
+    ]
+   ],
+   "e": [
+    [
+     47.48,
+     50.58,
+     56.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,25 @@
      "France did."
     ]
    ],
-   "zh": "有一個法國人決定捐錢來幫助拯救地球。"
+   "zh": "有一個法國人決定捐錢來幫助拯救地球。",
+   "t": [
+    [
+     64.13,
+     70.81
+    ],
+    [
+     72.57
+    ]
+   ],
+   "e": [
+    [
+     68.46,
+     72.57
+    ],
+    [
+     73.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,23 @@
      "He wants to use the money to help protect forests and plant trees, especially in France."
     ]
    ],
-   "zh": "他中了兩億兩千萬美元的樂透，決定把大部分捐出去保護森林，栽種樹木。"
+   "zh": "他中了兩億兩千萬美元的樂透，決定把大部分捐出去保護森林，栽種樹木。",
+   "t": [
+    [
+     78.97,
+     86.07,
+     89.23,
+     94.67
+    ]
+   ],
+   "e": [
+    [
+     85.5,
+     88.96,
+     94.08,
+     101.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +126,21 @@
      "He thinks planting trees and protecting forests can really help the world."
     ]
    ],
-   "zh": "這個法國人覺得地球有很多問題，比如說空氣汙染還有氣候變遷，他相信種樹跟保護森林會大有幫助。"
+   "zh": "這個法國人覺得地球有很多問題，比如說空氣汙染還有氣候變遷，他相信種樹跟保護森林會大有幫助。",
+   "t": [
+    [
+     104.22,
+     113.77,
+     122.43
+    ]
+   ],
+   "e": [
+    [
+     113.77,
+     121.64,
+     128.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +150,21 @@
      "What a great guy!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     143.57,
+     147.11,
+     151.49
+    ]
+   ],
+   "e": [
+    [
+     147.11,
+     150.7,
+     152.62
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +186,8 @@
       "en": "I just put it in my pocket.",
       "zh": "我就只把它放進口袋裡。"
      }
-    ]
+    ],
+    "t": 159.81
    },
    {
     "word": "million",
@@ -114,7 +209,8 @@
       "en": "Like a burger store.",
       "zh": "比如買一家漢堡店。"
      }
-    ]
+    ],
+    "t": 177.31
    },
    {
     "word": "give away",
@@ -128,7 +224,8 @@
       "en": "I do. But I want to give away some burgers too.",
       "zh": "對，但是我也要送一些漢堡給人。"
      }
-    ]
+    ],
+    "t": 190.75
    },
    {
     "word": "buy",
@@ -166,7 +263,8 @@
       "en": "buy",
       "zh": "購買"
      }
-    ]
+    ],
+    "t": 206.35
    }
   ]
  },
@@ -174,18 +272,22 @@
   {
    "q": "How much money did the man win? A: Almost $2 million dollars B: Almost $20 million dollars C: Almost $220 million dollars",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.39
   },
   {
    "q": "What did the man do with the money? A: He bought an airplane B: He bought a sports car C: He gave it away",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 254.28
   },
   {
    "q": "Where does the man live? A: In the United States B: In France C: In Spain",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.56
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

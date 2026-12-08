@@ -14,7 +14,19 @@
      "Cockroach!!"
     ]
    ],
-   "zh": "有蟑螂！！"
+   "zh": "有蟑螂！！",
+   "t": [
+    [
+     10.01,
+     20.03
+    ]
+   ],
+   "e": [
+    [
+     20.03,
+     20.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "I have tried every kind of bug spray, but they keep coming back!"
     ]
    ],
-   "zh": "蟑螂怎麼樣都殺不死！"
+   "zh": "蟑螂怎麼樣都殺不死！",
+   "t": [
+    [
+     24.12,
+     26.42,
+     28.7
+    ]
+   ],
+   "e": [
+    [
+     26.21,
+     28.7,
+     35.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "That's because cockroaches are very good survivors."
     ]
    ],
-   "zh": "蟑螂是很厲害的生存專家。"
+   "zh": "蟑螂是很厲害的生存專家。",
+   "t": [
+    [
+     35.62
+    ]
+   ],
+   "e": [
+    [
+     41.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +76,17 @@
      "Dinosaurs lived on Earth 66 million years ago, but they all died when a giant asteroid crashed into our planet."
     ]
    ],
-   "zh": "六千六百萬年前，恐龍住在地球上，直到一顆小行星撞到地球，讓牠們毀滅了。"
+   "zh": "六千六百萬年前，恐龍住在地球上，直到一顆小行星撞到地球，讓牠們毀滅了。",
+   "t": [
+    [
+     48.02
+    ]
+   ],
+   "e": [
+    [
+     60.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +95,19 @@
      "That's right, cockroaches!"
     ]
    ],
-   "zh": "但是蟑螂活了下來！"
+   "zh": "但是蟑螂活了下來！",
+   "t": [
+    [
+     69.55,
+     73.83
+    ]
+   ],
+   "e": [
+    [
+     73.42,
+     76.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +117,21 @@
      "This means they can squeeze into smaller, tighter places."
     ]
    ],
-   "zh": "蟑螂的身體很扁，可以擠進很小的地方。"
+   "zh": "蟑螂的身體很扁，可以擠進很小的地方。",
+   "t": [
+    [
+     78.87,
+     82.51,
+     87.67
+    ]
+   ],
+   "e": [
+    [
+     82.32,
+     87.67,
+     92.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +139,17 @@
      "This helps cockroaches hide almost everywhere, and protects them from things like asteroids… and my slippers!"
     ]
    ],
-   "zh": "牠們可以躲在任何地方，小行星沒有讓牠完蛋，我的拖鞋也沒有！"
+   "zh": "牠們可以躲在任何地方，小行星沒有讓牠完蛋，我的拖鞋也沒有！",
+   "t": [
+    [
+     96.95
+    ]
+   ],
+   "e": [
+    [
+     106.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +162,27 @@
      "That's gross, but it helps them stay alive."
     ]
    ],
-   "zh": "牠們會吃植物、動物遺體、厚紙板、衣服，甚至大便都吃，很噁心！但是這樣可以讓牠們活下來。"
+   "zh": "牠們會吃植物、動物遺體、厚紙板、衣服，甚至大便都吃，很噁心！但是這樣可以讓牠們活下來。",
+   "t": [
+    [
+     116.37,
+     120.87
+    ],
+    [
+     124.64,
+     128.41
+    ]
+   ],
+   "e": [
+    [
+     120.86,
+     124.64
+    ],
+    [
+     128.41,
+     133.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +193,23 @@
      "Oh no, I see a cockroach now!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.49
+    ],
+    [
+     154.19
+    ]
+   ],
+   "e": [
+    [
+     154.19
+    ],
+    [
+     157.46
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -109,7 +227,8 @@
       "en": "I believe it's more than that.",
       "zh": "我相信比好幾百萬多。"
      }
-    ]
+    ],
+    "t": 166.5
    },
    {
     "word": "alive",
@@ -131,7 +250,8 @@
       "en": "",
       "zh": "不是，牠們幾乎什麼都吃來保持活著。"
      }
-    ]
+    ],
+    "t": 178.32
    },
    {
     "word": "hide",
@@ -149,7 +269,8 @@
       "en": "Maybe it's a coffee drinker?",
       "zh": "也許牠習慣喝咖啡？"
      }
-    ]
+    ],
+    "t": 194.48
    },
    {
     "word": "protect",
@@ -187,7 +308,8 @@
       "en": "protect",
       "zh": "保護"
      }
-    ]
+    ],
+    "t": 210.82
    }
   ]
  },
@@ -195,18 +317,22 @@
   {
    "q": "What killed the dinosaurs on Earth? A: Aliens B: An asteroid C: Cockroaches",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 241.64
   },
   {
    "q": "Why can cockroaches hide in small spaces? A: They are very flat B: They are very fat C: They are very shy",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.16
   },
   {
    "q": "Why are cockroaches good survivors? A: They will eat anything B: They can see the future and avoid problems C: They are stronger than dinosaurs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.94
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.939
 }

@@ -17,7 +17,25 @@
      "But when your mommy and daddy were young people, the trains in Taiwan were"
     ]
    ],
-   "zh": "very different. 你爸爸媽媽小時候坐的火車，跟現在的火車很不一樣喔。"
+   "zh": "very different. 你爸爸媽媽小時候坐的火車，跟現在的火車很不一樣喔。",
+   "t": [
+    [
+     18.58,
+     25.73
+    ],
+    [
+     29.45
+    ]
+   ],
+   "e": [
+    [
+     25.52,
+     29.45
+    ],
+    [
+     37.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +46,23 @@
      "But, you could open the windows on the train!"
     ]
    ],
-   "zh": "老火車是藍色的，速度很慢，而且還沒有冷氣! 但是旅客可以打開窗戶。"
+   "zh": "老火車是藍色的，速度很慢，而且還沒有冷氣! 但是旅客可以打開窗戶。",
+   "t": [
+    [
+     46.31,
+     49.41,
+     53.53,
+     56.91
+    ]
+   ],
+   "e": [
+    [
+     49.14,
+     53.53,
+     56.9,
+     60.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +73,23 @@
      "So, if mommy and daddy want to feel young again, they can get a ticket and go ride on the old blue trains."
     ]
    ],
-   "zh": "好消息，藍皮老火車要回來了! 雖然是特別的班次，但只要買了票就可以搭乘。"
+   "zh": "好消息，藍皮老火車要回來了! 雖然是特別的班次，但只要買了票就可以搭乘。",
+   "t": [
+    [
+     70.87,
+     78.97,
+     84.07,
+     87.57
+    ]
+   ],
+   "e": [
+    [
+     78.97,
+     83.86,
+     87.08,
+     96.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +99,21 @@
      "Although, remember... you can open the windows."
     ]
    ],
-   "zh": "你想去坐一下沒有冷氣的火車嗎? 記住可以打開窗戶喔！"
+   "zh": "你想去坐一下沒有冷氣的火車嗎? 記住可以打開窗戶喔！",
+   "t": [
+    [
+     103.79,
+     108.41,
+     113.15
+    ]
+   ],
+   "e": [
+    [
+     108.32,
+     112.78,
+     116.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +128,31 @@
      "Taiwan's new trains are much more comfortable."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     118.03,
+     122.91,
+     128.33
+    ],
+    [
+     131.73,
+     133.89,
+     144.27
+    ]
+   ],
+   "e": [
+    [
+     122.91,
+     128.16,
+     129.92
+    ],
+    [
+     133.76,
+     140.62,
+     147.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -82,7 +170,8 @@
       "en": "No, not really. I prefer fast new trains.",
       "zh": "不會，我比較喜歡快捷的新火車。"
      }
-    ]
+    ],
+    "t": 154.37
    },
    {
     "word": "Air conditioning",
@@ -100,7 +189,8 @@
       "en": "Well, there's air pollution outside.",
       "zh": "外面有空氣汙染。"
      }
-    ]
+    ],
+    "t": 169.43
    },
    {
     "word": "Miss",
@@ -118,7 +208,8 @@
       "en": "",
       "zh": "我會想念一部份，比如說到哪裡都騎腳踏車。"
      }
-    ]
+    ],
+    "t": 185.15
    },
    {
     "word": "Young",
@@ -152,7 +243,8 @@
       "en": "young",
       "zh": "年輕的"
      }
-    ]
+    ],
+    "t": 200.65
    }
   ]
  },
@@ -160,18 +252,22 @@
   {
    "q": "What color were the old trains in Taiwan? A: Pink B: Purple C: Blue",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 232.77
   },
   {
    "q": "What DIDN'T the old trains have? A: They didn't have wheels B: They didn't have air conditioning C: They didn't have windows",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 246.77
   },
   {
    "q": "What are the new trains in Taiwan like? A: They are fast and have air conditioning. B: They are pink and yellow. C: Taiwan doesn't have trains anymore!",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 263.22
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.937
 }

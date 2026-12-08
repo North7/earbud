@@ -17,7 +17,25 @@
      "It"
     ]
    ],
-   "zh": "tastes horrible! 大海景色優美又好玩，但是海水的味道真的很糟糕。 Yuck!"
+   "zh": "tastes horrible! 大海景色優美又好玩，但是海水的味道真的很糟糕。 Yuck!",
+   "t": [
+    [
+     21.03,
+     24.28,
+     27.53,
+     50.66,
+     62.22
+    ]
+   ],
+   "e": [
+    [
+     23.48,
+     27.53,
+     31.46,
+     62.22,
+     68.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +48,27 @@
      "So no matter how thirsty you are, never drink from the sea!"
     ]
    ],
-   "zh": "海水很鹹，不只難喝，還會讓你更口渴，因為我們的身體沒有辦法處理那麼多鹽。"
+   "zh": "海水很鹹，不只難喝，還會讓你更口渴，因為我們的身體沒有辦法處理那麼多鹽。",
+   "t": [
+    [
+     68.01,
+     70.9,
+     72.34
+    ],
+    [
+     73.07
+    ]
+   ],
+   "e": [
+    [
+     70.9,
+     72.34,
+     73.07
+    ],
+    [
+     73.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +76,17 @@
      "We have so much water on earth, but 97% is salty seawater that we can't drink."
     ]
    ],
-   "zh": "地球有很多水但是97%是不能喝的海水。"
+   "zh": "地球有很多水但是97%是不能喝的海水。",
+   "t": [
+    [
+     73.79
+    ]
+   ],
+   "e": [
+    [
+     84.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +95,19 @@
      "They invented something really cool called a WaterPod."
     ]
    ],
-   "zh": "馬來西亞一群學生發明了很酷的東西叫做WaterPod。"
+   "zh": "馬來西亞一群學生發明了很酷的東西叫做WaterPod。",
+   "t": [
+    [
+     92.19,
+     98.93
+    ]
+   ],
+   "e": [
+    [
+     98.7,
+     103.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +118,23 @@
      "People can then come to the WaterPod and pump out fresh water!"
     ]
    ],
-   "zh": "這個WaterPod漂浮在海面上，過濾海水中的鹽分，變成淡水。"
+   "zh": "這個WaterPod漂浮在海面上，過濾海水中的鹽分，變成淡水。",
+   "t": [
+    [
+     112.55
+    ],
+    [
+     119.47
+    ]
+   ],
+   "e": [
+    [
+     119.47
+    ],
+    [
+     125.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +142,17 @@
      "If they can make more WaterPods, they could help so many people that live near the sea but don't have easy access to clean, fresh water that they can drink."
     ]
    ],
-   "zh": "要是能夠做出很多WaterPod,那些住在海邊的人就有乾淨淡水可以喝了。"
+   "zh": "要是能夠做出很多WaterPod,那些住在海邊的人就有乾淨淡水可以喝了。",
+   "t": [
+    [
+     132.45
+    ]
+   ],
+   "e": [
+    [
+     146.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +160,17 @@
      "This is a really great invention!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.03
+    ]
+   ],
+   "e": [
+    [
+     157.54
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -96,7 +192,8 @@
       "en": "",
       "zh": "我想鹽是來自被沖進海水裡的物質。"
      }
-    ]
+    ],
+    "t": 165.93
    },
    {
     "word": "Seawater",
@@ -110,7 +207,8 @@
       "en": "No, it's not a good idea.",
       "zh": "對，那不是好主意。"
      }
-    ]
+    ],
+    "t": 179.95
    },
    {
     "word": "Invent",
@@ -124,7 +222,8 @@
       "en": "I hope I can invent something useful.",
       "zh": "我希望我能發明有用的東西。"
      }
-    ]
+    ],
+    "t": 192.49
    },
    {
     "word": "Thirsty",
@@ -162,7 +261,8 @@
       "en": "thirsty",
       "zh": "口渴的"
      }
-    ]
+    ],
+    "t": 208.55
    }
   ]
  },
@@ -170,18 +270,22 @@
   {
    "q": "What is the invention called? A: A Sea Drinker B: An Ocean Swimmer C: A WaterPod",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.21
   },
   {
    "q": "Who invented it? A: Students from Malaysia B: Kids from South Korea C: Fishermen from Australia",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 256.89
   },
   {
    "q": "What does the invention do? A: It turns seawater into drinking water B: It makes seawater saltier C: It turns seawater pink",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.15
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.783
 }

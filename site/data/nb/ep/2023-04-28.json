@@ -28,7 +28,49 @@
      "Stay tuned for more on those stories, coming up next."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.75,
+     17.54
+    ],
+    [
+     20.3
+    ],
+    [
+     21.46
+    ],
+    [
+     23.26
+    ],
+    [
+     24.82
+    ],
+    [
+     31.28
+    ]
+   ],
+   "e": [
+    [
+     17.54,
+     20.3
+    ],
+    [
+     21.46
+    ],
+    [
+     23.09
+    ],
+    [
+     24.82
+    ],
+    [
+     31.28
+    ],
+    [
+     35.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +83,17 @@
     "en": "Taiwanese Chef Squad Embarks on Tasty World Tour!",
     "zh": "台灣大廚 展開美食環遊世界之旅",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     46.28
+    ]
+   ],
+   "e": [
+    [
+     53.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,17 @@
      "Three-cup chicken, soup dumplings, pineapple cake."
     ]
    ],
-   "zh": "三杯雞、湯包、鳳梨酥。"
+   "zh": "三杯雞、湯包、鳳梨酥。",
+   "t": [
+    [
+     53.78
+    ]
+   ],
+   "e": [
+    [
+     61.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +125,29 @@
      "Their mission is to share delicious Taiwanese food and meet people from different countries."
     ]
    ],
-   "zh": "他們的使命是分享台灣美食，還有認識來自不同國家的朋友。"
+   "zh": "他們的使命是分享台灣美食，還有認識來自不同國家的朋友。",
+   "t": [
+    [
+     61.28
+    ],
+    [
+     64.94
+    ],
+    [
+     74.82
+    ]
+   ],
+   "e": [
+    [
+     64.55
+    ],
+    [
+     74.55
+    ],
+    [
+     80.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +164,35 @@
      "They'll be giving cooking demonstrations, chatting with restaurant owners, and visiting catering businesses."
     ]
    ],
-   "zh": "他們會教大家做菜，跟餐館老闆聊天，還去參觀餐飲業。"
+   "zh": "他們會教大家做菜，跟餐館老闆聊天，還去參觀餐飲業。",
+   "t": [
+    [
+     80.64
+    ],
+    [
+     94.32
+    ],
+    [
+     108.08
+    ],
+    [
+     114.66
+    ]
+   ],
+   "e": [
+    [
+     94.19
+    ],
+    [
+     107.93
+    ],
+    [
+     114.57
+    ],
+    [
+     121.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +200,17 @@
      "This tasty tour will bring everyone closer through the universal language of deliciousness!"
     ]
    ],
-   "zh": "這一趟美味之旅藉著美食這個共同語言，拉近彼此的距離！"
+   "zh": "這一趟美味之旅藉著美食這個共同語言，拉近彼此的距離！",
+   "t": [
+    [
+     126.46
+    ]
+   ],
+   "e": [
+    [
+     133.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -107,7 +229,29 @@
     "en": "Hidden Corridor Discovered in Egypt's Great Pyramid",
     "zh": "埃及大金字塔內 發現隱藏的通道",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     151.16
+    ],
+    [
+     157.66
+    ],
+    [
+     161.0
+    ]
+   ],
+   "e": [
+    [
+     157.59
+    ],
+    [
+     161.0
+    ],
+    [
+     168.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -118,7 +262,23 @@
      "The project is supervised by archaeologist Zahi Hawass, Egypt's former antiquities minister."
     ]
    ],
-   "zh": "這個計畫由考古學家扎希·哈瓦斯（Zahi Hawass）主持，他曾經是埃及文物部部長。"
+   "zh": "這個計畫由考古學家扎希·哈瓦斯（Zahi Hawass）主持，他曾經是埃及文物部部長。",
+   "t": [
+    [
+     175.54
+    ],
+    [
+     188.86
+    ]
+   ],
+   "e": [
+    [
+     188.86
+    ],
+    [
+     197.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -132,7 +292,29 @@
      "It's the only remaining structure of the seven wonders of the ancient world."
     ]
    ],
-   "zh": "它是古代世界七大奇蹟中唯一仍然存在的建築。"
+   "zh": "它是古代世界七大奇蹟中唯一仍然存在的建築。",
+   "t": [
+    [
+     200.68
+    ],
+    [
+     214.22
+    ],
+    [
+     221.0
+    ]
+   ],
+   "e": [
+    [
+     214.22
+    ],
+    [
+     220.97
+    ],
+    [
+     225.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -147,7 +329,31 @@
      "Hawass believes the hidden tunnel might have been built to protect the burial chamber of King Khufu (為了保護胡夫法老王的墓室而建了隱藏的通道)."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     229.82
+    ],
+    [
+     239.48
+    ],
+    [
+     247.78,
+     248.86
+    ]
+   ],
+   "e": [
+    [
+     238.37
+    ],
+    [
+     245.57
+    ],
+    [
+     248.86,
+     255.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -163,7 +369,23 @@
     "en": "Google's New AI Chatbot",
     "zh": "谷歌的新 AI 聊天機器人",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     267.32
+    ],
+    [
+     274.6
+    ]
+   ],
+   "e": [
+    [
+     274.49
+    ],
+    [
+     280.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -186,7 +408,47 @@
      "Bard has a \"Google it\" button that lets users check facts and see the sources used, like Wikipedia."
     ]
    ],
-   "zh": "Bard有一個【谷歌一下】按鈕，讓用戶核對事實並且查看資料來源，例如維基百科。"
+   "zh": "Bard有一個【谷歌一下】按鈕，讓用戶核對事實並且查看資料來源，例如維基百科。",
+   "t": [
+    [
+     285.4
+    ],
+    [
+     294.54
+    ],
+    [
+     302.66
+    ],
+    [
+     309.36
+    ],
+    [
+     315.14
+    ],
+    [
+     318.96
+    ]
+   ],
+   "e": [
+    [
+     294.54
+    ],
+    [
+     302.11
+    ],
+    [
+     309.36
+    ],
+    [
+     314.81
+    ],
+    [
+     318.09
+    ],
+    [
+     325.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -194,7 +456,17 @@
      "Instead of providing web pages or links like a search engine, Bard can give direct answers to questions and even write essays or poems!"
     ]
    ],
-   "zh": "Bard不像搜索引擎那樣提供網頁或連結，而是直接回答問題，甚至寫文章或詩歌！"
+   "zh": "Bard不像搜索引擎那樣提供網頁或連結，而是直接回答問題，甚至寫文章或詩歌！",
+   "t": [
+    [
+     332.26
+    ]
+   ],
+   "e": [
+    [
+     342.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -202,7 +474,17 @@
      "A Google employee says Bard is an experiment (實驗) and he hopes people will use it as a launchpad for creativity (創意的起點)."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     350.46
+    ]
+   ],
+   "e": [
+    [
+     359.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -223,7 +505,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     367.02
+    ],
+    [
+     368.84
+    ],
+    [
+     376.16
+    ],
+    [
+     381.72
+    ]
+   ],
+   "e": [
+    [
+     368.79
+    ],
+    [
+     376.16
+    ],
+    [
+     381.71
+    ],
+    [
+     387.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -240,7 +550,35 @@
      "This amazing discovery is part of a seven-year international research project called ScanPyramids."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     387.22
+    ],
+    [
+     388.36
+    ],
+    [
+     393.24
+    ],
+    [
+     396.2
+    ]
+   ],
+   "e": [
+    [
+     388.36
+    ],
+    [
+     393.05
+    ],
+    [
+     396.2
+    ],
+    [
+     402.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -257,7 +595,35 @@
      "It can answer questions like a human by getting up-to-date information from the internet."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     402.98
+    ],
+    [
+     403.24
+    ],
+    [
+     408.46
+    ],
+    [
+     413.04
+    ]
+   ],
+   "e": [
+    [
+     403.48
+    ],
+    [
+     408.33
+    ],
+    [
+     413.04
+    ],
+    [
+     418.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -265,7 +631,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     418.6
+    ]
+   ],
+   "e": [
+    [
+     419.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -292,7 +668,47 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     418.6
+    ],
+    [
+     418.6
+    ],
+    [
+     418.6
+    ],
+    [
+     418.6
+    ],
+    [
+     418.6
+    ],
+    [
+     418.6
+    ]
+   ],
+   "e": [
+    [
+     419.1
+    ],
+    [
+     419.1
+    ],
+    [
+     419.1
+    ],
+    [
+     419.1
+    ],
+    [
+     419.1
+    ],
+    [
+     422.6
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -304,5 +720,6 @@
  "zhSum": "台灣大廚 展開美食環遊世界之旅／埃及大金字塔內 發現隱藏的通道／谷歌的新 AI 聊天機器人",
  "k": 3,
  "show": "nb",
- "rssTitle": "Chef Tour, Pyramid Passage, Google's AI"
+ "rssTitle": "Chef Tour, Pyramid Passage, Google's AI",
+ "aligned": 0.839
 }

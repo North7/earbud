@@ -17,7 +17,25 @@
      "Whenever I walk my dog, I always forget to bring enough bags to pick up his poop!"
     ]
    ],
-   "zh": "我每一次遛狗，都忘記多帶一些塑膠袋裝狗的便便！"
+   "zh": "我每一次遛狗，都忘記多帶一些塑膠袋裝狗的便便！",
+   "t": [
+    [
+     25.42,
+     29.42
+    ],
+    [
+     33.22
+    ]
+   ],
+   "e": [
+    [
+     29.15,
+     32.43
+    ],
+    [
+     40.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +43,17 @@
      "It's important to clean up after your dogs when you take them for a walk, otherwise there would be doggie poop everywhere outside!"
     ]
    ],
-   "zh": "遛狗的時候要幫牠們撿便便，不然會到處都會是。"
+   "zh": "遛狗的時候要幫牠們撿便便，不然會到處都會是。",
+   "t": [
+    [
+     46.4
+    ]
+   ],
+   "e": [
+    [
+     56.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "A woman in Japan named Akari Tanaka actually had a great idea to fix this problem."
     ]
    ],
-   "zh": "有個叫做Akari的日本人想到一個辦法。"
+   "zh": "有個叫做Akari的日本人想到一個辦法。",
+   "t": [
+    [
+     63.02
+    ]
+   ],
+   "e": [
+    [
+     71.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +81,21 @@
      "People can use these bags to clean up their dog's poop."
     ]
    ],
-   "zh": "她在社區裡設了很多\"便便站\"，每一站都有塑膠袋讓狗主人使用。"
+   "zh": "她在社區裡設了很多\"便便站\"，每一站都有塑膠袋讓狗主人使用。",
+   "t": [
+    [
+     76.54,
+     80.58,
+     85.24
+    ]
+   ],
+   "e": [
+    [
+     80.58,
+     84.85,
+     89.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "There is also a trash can where they throw away the used bags."
     ]
    ],
-   "zh": "那裡也有垃圾桶可以丟掉這些袋子。"
+   "zh": "那裡也有垃圾桶可以丟掉這些袋子。",
+   "t": [
+    [
+     97.3
+    ]
+   ],
+   "e": [
+    [
+     103.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +124,23 @@
      "Akari hopes when people are walking their dogs, they will take bags from these posts to clean up after their pets, and this will help keep the neighborhood clean."
     ]
    ],
-   "zh": "Akari 希望遛狗的人可以多多利用便便站，讓社區變乾淨。"
+   "zh": "Akari 希望遛狗的人可以多多利用便便站，讓社區變乾淨。",
+   "t": [
+    [
+     107.72
+    ],
+    [
+     110.66
+    ]
+   ],
+   "e": [
+    [
+     110.17
+    ],
+    [
+     123.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +149,19 @@
      "I have seen posts like these in dog parks in Taiwan."
     ]
    ],
-   "zh": "我在台灣的公園裡面也有看過類似的便便站。"
+   "zh": "我在台灣的公園裡面也有看過類似的便便站。",
+   "t": [
+    [
+     131.86,
+     134.42
+    ]
+   ],
+   "e": [
+    [
+     133.91,
+     138.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +169,17 @@
      "But it would be a great idea if we had something like this all over the cities in Taiwan too!"
     ]
    ],
-   "zh": "真希望全台灣都可以有這種站！"
+   "zh": "真希望全台灣都可以有這種站！",
+   "t": [
+    [
+     144.14
+    ]
+   ],
+   "e": [
+    [
+     151.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +187,17 @@
      "That will really help us keep the streets clean!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.84
+    ]
+   ],
+   "e": [
+    [
+     159.11
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +215,8 @@
       "en": "No, I do it on Saturday only.",
       "zh": "不，只有星期六才這樣。"
      }
-    ]
+    ],
+    "t": 170.14
    },
    {
     "word": "Take a walk",
@@ -123,7 +234,8 @@
       "en": "Let me get my hat and coat.",
       "zh": "我去拿我的帽子和外套。"
      }
-    ]
+    ],
+    "t": 176.84
    },
    {
     "word": "Clean up",
@@ -145,7 +257,8 @@
       "en": "I'm on it.",
       "zh": "我就來做。"
      }
-    ]
+    ],
+    "t": 191.5
    },
    {
     "word": "Convenient",
@@ -179,7 +292,8 @@
       "en": "convenient",
       "zh": "方便的"
      }
-    ]
+    ],
+    "t": 211.78
    }
   ]
  },
@@ -191,7 +305,8 @@
     "Traffic posts",
     "Light posts"
    ],
-   "a": 0
+   "a": 0,
+   "t": 241.85
   },
   {
    "q": "What do these posts come with?",
@@ -200,7 +315,8 @@
     "Leashes",
     "Pet treats"
    ],
-   "a": 0
+   "a": 0,
+   "t": 255.5
   },
   {
    "q": "In which country were these posts put up?",
@@ -209,8 +325,10 @@
     "South Korea",
     "Japan"
    ],
-   "a": 2
+   "a": 2,
+   "t": 267.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.965
 }

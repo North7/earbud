@@ -14,7 +14,19 @@
      "It's so delicious when I add some salt and butter."
     ]
    ],
-   "zh": "我喜歡吃爆米花！加一點鹽跟奶油，真是美味。"
+   "zh": "我喜歡吃爆米花！加一點鹽跟奶油，真是美味。",
+   "t": [
+    [
+     20.4,
+     23.12
+    ]
+   ],
+   "e": [
+    [
+     22.69,
+     26.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "I always eat popcorn at the movies."
     ]
    ],
-   "zh": "我總是在看電影的時候吃爆米花。"
+   "zh": "我總是在看電影的時候吃爆米花。",
+   "t": [
+    [
+     31.72
+    ]
+   ],
+   "e": [
+    [
+     35.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +52,17 @@
      "When my family goes to the movie theater, we get a big bowl of popcorn to share together."
     ]
    ],
-   "zh": "我們全家去電影院的時候，總會買一大桶的爆米花來分享。"
+   "zh": "我們全家去電影院的時候，總會買一大桶的爆米花來分享。",
+   "t": [
+    [
+     35.48
+    ]
+   ],
+   "e": [
+    [
+     46.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +70,17 @@
      "In fact, did you hear what happened recently in Kaohsiung?"
     ]
    ],
-   "zh": "你有聽到最近在高雄發生的事嗎？"
+   "zh": "你有聽到最近在高雄發生的事嗎？",
+   "t": [
+    [
+     52.1
+    ]
+   ],
+   "e": [
+    [
+     56.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +91,23 @@
      "That bucket is so big, you could swim in it."
     ]
    ],
-   "zh": "幾個年輕人去一家新開張的電影院，用爆米花裝滿了一個1600 公升的水桶。那個水桶大到可以在裡面游泳。"
+   "zh": "幾個年輕人去一家新開張的電影院，用爆米花裝滿了一個1600 公升的水桶。那個水桶大到可以在裡面游泳。",
+   "t": [
+    [
+     60.88,
+     64.16,
+     69.74,
+     72.68
+    ]
+   ],
+   "e": [
+    [
+     64.01,
+     68.17,
+     72.47,
+     76.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +117,21 @@
      "The theater would fill any bowl with popcorn for only 50 NT dollars, no matter how big."
     ]
    ],
-   "zh": "他們怎麼能弄到這麼多爆米花呢？因為電影院有開幕特價，只要50元，觀眾拿來的碗不管多大都可以裝滿爆米花。"
+   "zh": "他們怎麼能弄到這麼多爆米花呢？因為電影院有開幕特價，只要50元，觀眾拿來的碗不管多大都可以裝滿爆米花。",
+   "t": [
+    [
+     89.58,
+     92.92,
+     96.96
+    ]
+   ],
+   "e": [
+    [
+     92.41,
+     96.96,
+     105.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +141,21 @@
      "The bucket was so huge, they needed a truck to carry it away."
     ]
    ],
-   "zh": "電影院沒想到有人會帶1600公升的水桶來，不過還是把它裝滿了，年輕人必須用卡車才能把爆米花運走。"
+   "zh": "電影院沒想到有人會帶1600公升的水桶來，不過還是把它裝滿了，年輕人必須用卡車才能把爆米花運走。",
+   "t": [
+    [
+     118.06,
+     125.28,
+     128.56
+    ]
+   ],
+   "e": [
+    [
+     125.25,
+     127.83,
+     133.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +165,21 @@
      "They handed out the popcorn to homeless people on the street."
     ]
    ],
-   "zh": "最後，年輕人把爆米花分發給街上無家可歸的人。"
+   "zh": "最後，年輕人把爆米花分發給街上無家可歸的人。",
+   "t": [
+    [
+     146.38,
+     149.4,
+     153.0
+    ]
+   ],
+   "e": [
+    [
+     149.09,
+     152.95,
+     157.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +188,19 @@
      "As a result, lots of people shared the tasty popcorn!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     157.72,
+     166.58
+    ]
+   ],
+   "e": [
+    [
+     166.25,
+     170.77
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +226,8 @@
       "en": "Right, with salt and butter.",
       "zh": "對，要加鹽跟奶油。"
      }
-    ]
+    ],
+    "t": 178.86
    },
    {
     "word": "huge",
@@ -132,7 +245,8 @@
       "en": "",
       "zh": "我知道。你確定你不會吃太多爆米花嗎？"
      }
-    ]
+    ],
+    "t": 198.96
    },
    {
     "word": "share",
@@ -146,7 +260,8 @@
       "en": "That's the response I'm waiting for.",
       "zh": "我就在等妳這句話。"
      }
-    ]
+    ],
+    "t": 214.92
    },
    {
     "word": "tasty",
@@ -180,7 +295,8 @@
       "en": "tasty",
       "zh": "好吃的"
      }
-    ]
+    ],
+    "t": 229.08
    }
   ]
  },
@@ -188,18 +304,22 @@
   {
    "q": "How much popcorn did the young people get? A: 6100 liters B: 16000 liters C: 1600 liters",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 256.14
   },
   {
    "q": "How did they carry the popcorn bucket away? A: With their hands B: With a truck C: With a helicopter",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 271.57
   },
   {
    "q": "Who did the young people give the popcorn to? A: Their family B: Their classmates C: Homeless people",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 284.84
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.912
 }

@@ -28,7 +28,49 @@
      "Stay tuned and we'll tell you more about these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     8.62,
+     17.24
+    ],
+    [
+     20.88
+    ],
+    [
+     22.06
+    ],
+    [
+     23.9
+    ],
+    [
+     25.2
+    ],
+    [
+     34.52
+    ]
+   ],
+   "e": [
+    [
+     17.24,
+     20.81
+    ],
+    [
+     22.06
+    ],
+    [
+     23.79
+    ],
+    [
+     25.2
+    ],
+    [
+     34.51
+    ],
+    [
+     37.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +89,29 @@
     "en": "BLACKPINK Boosts Kaohsiung's Economy",
     "zh": "人氣女團BLACKPINK刺激高雄經濟",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     47.92
+    ],
+    [
+     52.64
+    ],
+    [
+     57.76
+    ]
+   ],
+   "e": [
+    [
+     52.47
+    ],
+    [
+     57.76
+    ],
+    [
+     63.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +125,29 @@
      "They could use their concert ticket stubs (演唱會票) and use them to shop in stores and restaurants."
     ]
    ],
-   "zh": "觀眾可以憑演唱會門票，即可兌換面額 50 元的優惠券。"
+   "zh": "觀眾可以憑演唱會門票，即可兌換面額 50 元的優惠券。",
+   "t": [
+    [
+     68.02
+    ],
+    [
+     74.16
+    ],
+    [
+     81.78
+    ]
+   ],
+   "e": [
+    [
+     74.16
+    ],
+    [
+     80.01
+    ],
+    [
+     89.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +158,23 @@
      "And night market vendors sold twice as much!"
     ]
    ],
-   "zh": "夜市攤販的業績是之前的兩倍！"
+   "zh": "夜市攤販的業績是之前的兩倍！",
+   "t": [
+    [
+     95.1
+    ],
+    [
+     100.24
+    ]
+   ],
+   "e": [
+    [
+     100.17
+    ],
+    [
+     103.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +191,35 @@
      "He also thanked the workers who helped direct crowds at public transportation facilities after the concerts."
     ]
    ],
-   "zh": "他也對演唱會結束後，幫忙引導群眾搭公車捷運的人員表示感謝。"
+   "zh": "他也對演唱會結束後，幫忙引導群眾搭公車捷運的人員表示感謝。",
+   "t": [
+    [
+     106.8
+    ],
+    [
+     114.6
+    ],
+    [
+     118.66
+    ],
+    [
+     125.1
+    ]
+   ],
+   "e": [
+    [
+     114.57
+    ],
+    [
+     117.41
+    ],
+    [
+     125.09
+    ],
+    [
+     132.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -97,7 +227,17 @@
      "It looks like Kaohsiung is going to keep busy (忙個不停) with all these concerts!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.14
+    ]
+   ],
+   "e": [
+    [
+     145.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -113,7 +253,23 @@
     "en": "Plastic Pollution Goes Geologic",
     "zh": "塑膠汙染 成為大地的一部份",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     157.56
+    ],
+    [
+     169.3
+    ]
+   ],
+   "e": [
+    [
+     168.87
+    ],
+    [
+     172.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -136,7 +292,47 @@
      "Environmental pollution will forever be preserved in the Earth's geological records."
     ]
    ],
-   "zh": "環境污染將永遠保存在地球的地質記錄中。"
+   "zh": "環境污染將永遠保存在地球的地質記錄中。",
+   "t": [
+    [
+     176.26
+    ],
+    [
+     183.9
+    ],
+    [
+     187.7
+    ],
+    [
+     197.44
+    ],
+    [
+     206.54
+    ],
+    [
+     215.66
+    ]
+   ],
+   "e": [
+    [
+     183.77
+    ],
+    [
+     187.7
+    ],
+    [
+     196.39
+    ],
+    [
+     204.71
+    ],
+    [
+     215.66
+    ],
+    [
+     222.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -147,7 +343,23 @@
      "And to do our part (儘我們的一份力量) in keeping our planet clean."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     226.34
+    ],
+    [
+     234.78
+    ]
+   ],
+   "e": [
+    [
+     233.61
+    ],
+    [
+     240.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -160,7 +372,17 @@
     "en": "Meet the World's Youngest Speed Skating Gold Medalist",
     "zh": "史上最年輕 世界競速滑冰金牌得主",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     252.76
+    ]
+   ],
+   "e": [
+    [
+     262.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -168,7 +390,17 @@
      "He won gold in the men's 500 meters event at the World Single Distance Championships in the Netherlands this month."
     ]
    ],
-   "zh": "在荷蘭舉行的世界單人競速滑冰錦標賽男子 500 公尺比賽中，他榮獲金牌。"
+   "zh": "在荷蘭舉行的世界單人競速滑冰錦標賽男子 500 公尺比賽中，他榮獲金牌。",
+   "t": [
+    [
+     269.18
+    ]
+   ],
+   "e": [
+    [
+     278.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -185,7 +417,35 @@
      "He's been winning national championships since fifth grade, and in high school, he went to school online so that he could train for up to six hours a day."
     ]
    ],
-   "zh": "他從小學五年級開始就一直是全美國冠軍。高中時他用網路上學，這樣可以每天訓練六個鐘頭。"
+   "zh": "他從小學五年級開始就一直是全美國冠軍。高中時他用網路上學，這樣可以每天訓練六個鐘頭。",
+   "t": [
+    [
+     287.24
+    ],
+    [
+     297.02
+    ],
+    [
+     312.48
+    ],
+    [
+     318.58
+    ]
+   ],
+   "e": [
+    [
+     297.02
+    ],
+    [
+     310.73
+    ],
+    [
+     316.15
+    ],
+    [
+     329.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -193,7 +453,17 @@
      "His coach (教練) says one of Stolz's greatest talents is the way he takes corners on the curving track at high speeds."
     ]
    ],
-   "zh": "Stolz 最了不起的天賦就是他在彎道上高速轉彎的方式。"
+   "zh": "Stolz 最了不起的天賦就是他在彎道上高速轉彎的方式。",
+   "t": [
+    [
+     339.28
+    ]
+   ],
+   "e": [
+    [
+     347.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -207,7 +477,29 @@
      "It's incredible to see someone so young achieve (成就) so much!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     347.92
+    ],
+    [
+     356.56
+    ],
+    [
+     372.86
+    ]
+   ],
+   "e": [
+    [
+     356.56
+    ],
+    [
+     372.86
+    ],
+    [
+     378.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -228,7 +520,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     384.74
+    ],
+    [
+     386.96
+    ],
+    [
+     392.9
+    ],
+    [
+     396.4
+    ]
+   ],
+   "e": [
+    [
+     386.96
+    ],
+    [
+     392.89
+    ],
+    [
+     396.21
+    ],
+    [
+     399.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -242,7 +562,29 @@
      "Environmental pollution will forever be preserved in the Earth's geological records."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     399.92
+    ],
+    [
+     407.76
+    ],
+    [
+     411.8
+    ]
+   ],
+   "e": [
+    [
+     407.67
+    ],
+    [
+     411.33
+    ],
+    [
+     416.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -256,7 +598,29 @@
      "The 18-year-old is the first person to win both the junior championships and adult championships in three separate events in the same year."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     417.16
+    ],
+    [
+     417.38
+    ],
+    [
+     425.92
+    ]
+   ],
+   "e": [
+    [
+     417.66
+    ],
+    [
+     425.92
+    ],
+    [
+     434.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -264,7 +628,17 @@
      "And that's all for today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     435.18
+    ]
+   ],
+   "e": [
+    [
+     435.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -294,7 +668,53 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     435.18
+    ],
+    [
+     435.18
+    ],
+    [
+     435.18
+    ],
+    [
+     435.18
+    ],
+    [
+     435.18
+    ],
+    [
+     435.18
+    ],
+    [
+     435.18
+    ]
+   ],
+   "e": [
+    [
+     435.68
+    ],
+    [
+     435.68
+    ],
+    [
+     435.68
+    ],
+    [
+     435.68
+    ],
+    [
+     435.68
+    ],
+    [
+     435.68
+    ],
+    [
+     439.18
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -306,5 +726,6 @@
  "zhSum": "人氣女團BLACKPINK刺激高雄經濟／塑膠汙染 成為大地的一部份／史上最年輕 世界競速滑冰金牌得主",
  "k": 3,
  "show": "nb",
- "rssTitle": "BLACKPINK Economy, Plastic Rocks, Young Speedskater"
+ "rssTitle": "BLACKPINK Economy, Plastic Rocks, Young Speedskater",
+ "aligned": 0.83
 }

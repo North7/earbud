@@ -13,7 +13,17 @@
      "Today, I want to talk about frogs and toads."
     ]
    ],
-   "zh": "今天的主題是青蛙跟蟾蜍。"
+   "zh": "今天的主題是青蛙跟蟾蜍。",
+   "t": [
+    [
+     19.09
+    ]
+   ],
+   "e": [
+    [
+     24.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "Do you know the difference between a frog and a toad?"
     ]
    ],
-   "zh": "你知道牠們的差別嗎？"
+   "zh": "你知道牠們的差別嗎？",
+   "t": [
+    [
+     28.27
+    ]
+   ],
+   "e": [
+    [
+     32.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +53,25 @@
      "They look like they have many warts."
     ]
    ],
-   "zh": "青蛙的皮膚很光滑，看起來有一點黏黏的。蟾蜍的皮膚又乾又粗糙，上面有小小的凸起。"
+   "zh": "青蛙的皮膚很光滑，看起來有一點黏黏的。蟾蜍的皮膚又乾又粗糙，上面有小小的凸起。",
+   "t": [
+    [
+     34.97,
+     39.71,
+     43.07,
+     45.03,
+     49.97
+    ]
+   ],
+   "e": [
+    [
+     39.42,
+     43.07,
+     44.76,
+     49.97,
+     52.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,19 @@
      "Toads have short legs, and they like to crawl."
     ]
    ],
-   "zh": "青蛙的腿比蟾蜍長，所以青蛙會跳，蟾蜍比較喜歡爬。"
+   "zh": "青蛙的腿比蟾蜍長，所以青蛙會跳，蟾蜍比較喜歡爬。",
+   "t": [
+    [
+     64.05,
+     67.61
+    ]
+   ],
+   "e": [
+    [
+     67.61,
+     72.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,17 @@
      "Because their legs are short, toads move very slowly, so it is really difficult for toads to cross a busy road!"
     ]
    ],
-   "zh": "蟾蜍走得很慢，過馬路時很危險！"
+   "zh": "蟾蜍走得很慢，過馬路時很危險！",
+   "t": [
+    [
+     79.69
+    ]
+   ],
+   "e": [
+    [
+     89.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +125,31 @@
      "It takes them all about a month to get across!"
     ]
    ],
-   "zh": "英國有個小鎮，每年都會封路，讓全部的蟾蜍過完馬路大概要一個月。"
+   "zh": "英國有個小鎮，每年都會封路，讓全部的蟾蜍過完馬路大概要一個月。",
+   "t": [
+    [
+     90.45,
+     101.43,
+     105.05
+    ],
+    [
+     110.89,
+     115.17,
+     119.63
+    ]
+   ],
+   "e": [
+    [
+     101.32,
+     105.05,
+     110.74
+    ],
+    [
+     115.04,
+     119.48,
+     123.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +160,23 @@
      "I'm glad people in England are helping these toads!"
     ]
    ],
-   "zh": "如果沒有封路，車子很容易撞上蟾蜍！幸好這些居民很樂意幫忙。"
+   "zh": "如果沒有封路，車子很容易撞上蟾蜍！幸好這些居民很樂意幫忙。",
+   "t": [
+    [
+     125.89,
+     138.23,
+     143.55,
+     147.41
+    ]
+   ],
+   "e": [
+    [
+     137.42,
+     143.55,
+     147.0,
+     150.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +187,23 @@
      "And watch out for toads on the roads!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     158.81,
+     161.57,
+     165.63,
+     167.89
+    ]
+   ],
+   "e": [
+    [
+     161.57,
+     165.14,
+     167.46,
+     170.06
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -109,7 +225,8 @@
       "en": "The cars are driving very fast.",
       "zh": "車子開得非常快。"
      }
-    ]
+    ],
+    "t": 179.91
    },
    {
     "word": "road",
@@ -127,7 +244,8 @@
       "en": "That's because the police closed the road.",
       "zh": "那是因為警察把路給封閉了。"
      }
-    ]
+    ],
+    "t": 194.35
    },
    {
     "word": "close",
@@ -141,7 +259,8 @@
       "en": "Just for the two of us? I don't think so.",
       "zh": "就為了我們兩個人嗎？我想不會。"
      }
-    ]
+    ],
+    "t": 208.41
    },
    {
     "word": "skin",
@@ -175,7 +294,8 @@
       "en": "skin",
       "zh": "皮膚"
      }
-    ]
+    ],
+    "t": 223.31
    }
   ]
  },
@@ -183,18 +303,22 @@
   {
    "q": "Why do toads move so slowly? A: They are unfit B: They are lazy C: They have short legs",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 249.51
   },
   {
    "q": "How long is the road closed for toads? A: A week B: A month C: About half a year",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 262.0
   },
   {
    "q": "What is a frog's skin like? A: It is smooth, like a tomato B: It is rough, like a melon C: It is made of plastic, like a coca cola bottle",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.67
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

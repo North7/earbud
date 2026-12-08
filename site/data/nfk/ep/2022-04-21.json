@@ -18,7 +18,27 @@
      "She's been queen for 70 years!"
     ]
    ],
-   "zh": "英國女王已經在位70年！"
+   "zh": "英國女王已經在位70年！",
+   "t": [
+    [
+     19.86
+    ],
+    [
+     26.82,
+     31.98,
+     33.78
+    ]
+   ],
+   "e": [
+    [
+     26.82
+    ],
+    [
+     31.51,
+     33.35,
+     37.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +49,23 @@
      "Happy Birthday, your Majesty!"
     ]
    ],
-   "zh": "女王伊莉莎白二世今天生日，她95歲了。"
+   "zh": "女王伊莉莎白二世今天生日，她95歲了。",
+   "t": [
+    [
+     41.66,
+     50.26,
+     53.66,
+     55.46
+    ]
+   ],
+   "e": [
+    [
+     49.97,
+     53.66,
+     55.15,
+     57.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +73,17 @@
      "Queen Elizabeth the Second became queen in 1952."
     ]
    ],
-   "zh": "女王伊莉莎白二世1952年登基，也就是民國四十一年。"
+   "zh": "女王伊莉莎白二世1952年登基，也就是民國四十一年。",
+   "t": [
+    [
+     63.72
+    ]
+   ],
+   "e": [
+    [
+     68.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +91,17 @@
      "No king or queen in the history of the UK has ever been king or queen for 70 years before!"
     ]
    ],
-   "zh": "英國歷史上從來沒有國王或女王在位這麼久。"
+   "zh": "英國歷史上從來沒有國王或女王在位這麼久。",
+   "t": [
+    [
+     77.26
+    ]
+   ],
+   "e": [
+    [
+     86.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +110,19 @@
      "It will be a 4-day holiday!"
     ]
    ],
-   "zh": "今年六月，英國會大肆慶祝，還會放四天假！"
+   "zh": "今年六月，英國會大肆慶祝，還會放四天假！",
+   "t": [
+    [
+     92.9,
+     107.02
+    ]
+   ],
+   "e": [
+    [
+     107.02,
+     109.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +135,27 @@
      "Many people there say she has helped the country stay strong,even in bad times, like during a big war."
     ]
    ],
-   "zh": "英國女王很受民眾愛戴，她帶領國家度過許多難關。"
+   "zh": "英國女王很受民眾愛戴，她帶領國家度過許多難關。",
+   "t": [
+    [
+     114.9,
+     120.02
+    ],
+    [
+     121.56,
+     124.94
+    ]
+   ],
+   "e": [
+    [
+     119.89,
+     121.56
+    ],
+    [
+     124.89,
+     134.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +169,29 @@
      "a wonderful person, and a wonderful queen."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.02
+    ],
+    [
+     149.12
+    ],
+    [
+     155.62
+    ]
+   ],
+   "e": [
+    [
+     148.65
+    ],
+    [
+     155.43
+    ],
+    [
+     160.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +213,8 @@
       "en": "Of course, she's the Queen.",
       "zh": "當然啦，她是女王啊。"
      }
-    ]
+    ],
+    "t": 168.74
    },
    {
     "word": "queen",
@@ -121,7 +232,8 @@
       "en": "That's too young.",
       "zh": "太年輕了。"
      }
-    ]
+    ],
+    "t": 182.14
    },
    {
     "word": "remember",
@@ -139,7 +251,8 @@
       "en": "Not at all! I wanted to see the world.",
       "zh": "一點也不。我想看看世界。"
      }
-    ]
+    ],
+    "t": 195.64
    },
    {
     "word": "wonderful",
@@ -173,7 +286,8 @@
       "en": "wonderful",
       "zh": "很棒的"
      }
-    ]
+    ],
+    "t": 211.26
    }
   ]
  },
@@ -181,18 +295,22 @@
   {
    "q": "What's the name of the Queen of the U.K.? A: Queen Elsa B: Queen Elizabeth the First C: Queen Elizabeth the Second",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.06
   },
   {
    "q": "How long has she been the queen? A: 700 years B: 95 years C: 70 years",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 256.58
   },
   {
    "q": "Why is the queen popular with many people? A: They think she helped the U.K. stay strong, even in bad times B: Because she is young and beautiful C: They think she has a nice son",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 269.74
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

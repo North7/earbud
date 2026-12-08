@@ -18,7 +18,27 @@
      "Do you like insects?"
     ]
    ],
-   "zh": "你喜歡昆蟲嗎？昆蟲有六條腿和翅膀。"
+   "zh": "你喜歡昆蟲嗎？昆蟲有六條腿和翅膀。",
+   "t": [
+    [
+     21.26
+    ],
+    [
+     28.46,
+     30.04,
+     34.24
+    ]
+   ],
+   "e": [
+    [
+     27.59
+    ],
+    [
+     30.04,
+     33.55,
+     36.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +52,29 @@
      "Many people think that some insects taste good!"
     ]
    ],
-   "zh": "有很多人覺得昆蟲吃起來的味道很好。"
+   "zh": "有很多人覺得昆蟲吃起來的味道很好。",
+   "t": [
+    [
+     42.02,
+     46.78,
+     47.84
+    ],
+    [
+     49.06,
+     50.28
+    ]
+   ],
+   "e": [
+    [
+     45.31,
+     47.71,
+     48.65
+    ],
+    [
+     50.28,
+     54.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +97,47 @@
      "Would you like a grasshopper"
     ]
    ],
-   "zh": "snack? Or maybe a beetle? 想吃蚱蜢或是甲蟲點心嗎？"
+   "zh": "snack? Or maybe a beetle? 想吃蚱蜢或是甲蟲點心嗎？",
+   "t": [
+    [
+     59.02
+    ],
+    [
+     66.9
+    ],
+    [
+     72.82
+    ],
+    [
+     79.88
+    ],
+    [
+     99.77,
+     102.61,
+     104.33,
+     106.15
+    ]
+   ],
+   "e": [
+    [
+     66.21
+    ],
+    [
+     70.83
+    ],
+    [
+     76.21
+    ],
+    [
+     96.02
+    ],
+    [
+     102.48,
+     103.88,
+     105.7,
+     108.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +152,31 @@
      "Maybe one day we can have an insect"
     ]
    ],
-   "zh": "vending machine in Taiwan! 也許有一天，昆蟲自動販賣機會在台灣出現！"
+   "zh": "vending machine in Taiwan! 也許有一天，昆蟲自動販賣機會在台灣出現！",
+   "t": [
+    [
+     112.47,
+     115.63,
+     118.79,
+     120.53
+    ],
+    [
+     123.33,
+     127.29
+    ]
+   ],
+   "e": [
+    [
+     115.63,
+     118.79,
+     120.32,
+     122.92
+    ],
+    [
+     126.72,
+     130.94
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +198,8 @@
       "en": "I want a machine that sells hamburgers.",
       "zh": "我想要賣漢堡的機器。"
      }
-    ]
+    ],
+    "t": 143.5
    },
    {
     "word": "Snack",
@@ -110,7 +217,8 @@
       "en": "Sandwiches, popcorn and apples.",
       "zh": "三明治，爆米花和蘋果。"
      }
-    ]
+    ],
+    "t": 164.82
    },
    {
     "word": "Taste",
@@ -128,7 +236,8 @@
       "en": "Yeah, taste it yourself.",
       "zh": "真的，你自己嚐嚐看。"
      }
-    ]
+    ],
+    "t": 181.48
    },
    {
     "word": "Try",
@@ -162,7 +271,8 @@
       "en": "try",
       "zh": "試一試"
      }
-    ]
+    ],
+    "t": 197.86
    }
   ]
  },
@@ -170,18 +280,22 @@
   {
    "q": "What is another word that means a \"bug?\" A: A giraffe B: A spider C: An insect",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 227.54
   },
   {
    "q": "What is in a new vending machine in Japan? A: Soda and cookies. B: Pizza and hot dogs. C: Snacks made out of insects",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 242.71
   },
   {
    "q": "What do insects have? A: Six legs and usually wings B: Eight legs and four arms C: Two legs and eight wings",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.7
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.964
 }

@@ -27,7 +27,47 @@
      "You'll hear more on these stories, coming up next."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.65
+    ],
+    [
+     19.03
+    ],
+    [
+     19.95
+    ],
+    [
+     21.41
+    ],
+    [
+     23.33
+    ],
+    [
+     33.01
+    ]
+   ],
+   "e": [
+    [
+     18.92
+    ],
+    [
+     19.95
+    ],
+    [
+     21.41
+    ],
+    [
+     23.24
+    ],
+    [
+     32.76
+    ],
+    [
+     35.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +80,17 @@
     "en": "A Negative Cycle Endangers the Ocean Ecosystem off the Shore of Taiwan",
     "zh": "一個不良的循環正在危及台灣的海洋生態",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     52.06
+    ]
+   ],
+   "e": [
+    [
+     56.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +119,59 @@
      "The Taiwan Fisheries Association has implemented some regulations to make sure that Taiwan's fisheries are able to stay in business and provide for the families that depend on the income from mackerel catches."
     ]
    ],
-   "zh": "台灣水產工業同業公會實施了一些規定，確保台灣漁業能夠繼續經營，並為依賴鯖魚捕撈收入的家庭提供生活所需。"
+   "zh": "台灣水產工業同業公會實施了一些規定，確保台灣漁業能夠繼續經營，並為依賴鯖魚捕撈收入的家庭提供生活所需。",
+   "t": [
+    [
+     58.98
+    ],
+    [
+     66.26
+    ],
+    [
+     74.7
+    ],
+    [
+     82.7
+    ],
+    [
+     90.44
+    ],
+    [
+     95.22
+    ],
+    [
+     101.12
+    ],
+    [
+     107.28
+    ]
+   ],
+   "e": [
+    [
+     64.55
+    ],
+    [
+     74.49
+    ],
+    [
+     82.7
+    ],
+    [
+     87.19
+    ],
+    [
+     95.09
+    ],
+    [
+     100.85
+    ],
+    [
+     107.23
+    ],
+    [
+     120.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +182,23 @@
      "The government and fisheries might be able to improve Taiwan's fishing industry soon if they work together."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.9
+    ],
+    [
+     145.18
+    ]
+   ],
+   "e": [
+    [
+     145.05
+    ],
+    [
+     151.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -102,7 +220,35 @@
     "en": "9 Year Old Korean Child Genius Goes to Top High School in Seoul",
     "zh": "天才衝衝衝! 韓國天才兒童準備就讀首爾的第一志願高中",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     170.24
+    ],
+    [
+     181.0
+    ],
+    [
+     188.14
+    ],
+    [
+     197.78
+    ]
+   ],
+   "e": [
+    [
+     180.85
+    ],
+    [
+     187.99
+    ],
+    [
+     197.17
+    ],
+    [
+     207.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -124,7 +270,45 @@
      "Everyone is looking forward to (期待) what amazing things the child prodigy will be able to achieve."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     215.3
+    ],
+    [
+     225.22
+    ],
+    [
+     238.16,
+     244.94,
+     246.16
+    ],
+    [
+     253.32
+    ],
+    [
+     257.86
+    ]
+   ],
+   "e": [
+    [
+     225.03
+    ],
+    [
+     238.03
+    ],
+    [
+     244.94,
+     246.16,
+     247.49
+    ],
+    [
+     257.63
+    ],
+    [
+     264.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -137,7 +321,17 @@
     "en": "A Ray of Hope for Wage Workers in Taiwan",
     "zh": "台灣工人的一道屬光",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     274.1
+    ]
+   ],
+   "e": [
+    [
+     279.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -148,7 +342,23 @@
      "The biggest factors that go into evaluating whether or not base-level pay should increase, as well as by how much, are the Consumer Price Index and the overall growth of the economy."
     ]
    ],
-   "zh": "評估基本工資是否應該增加以及增加多少的最大因素是消費者價格指數和經濟的整體增長。"
+   "zh": "評估基本工資是否應該增加以及增加多少的最大因素是消費者價格指數和經濟的整體增長。",
+   "t": [
+    [
+     283.86
+    ],
+    [
+     295.9
+    ]
+   ],
+   "e": [
+    [
+     295.9
+    ],
+    [
+     308.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -171,7 +381,47 @@
      "This marks the 7th consecutive (連續的) base-level pay increase by President Tsai Ing-Wen's administration."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     317.56
+    ],
+    [
+     325.26
+    ],
+    [
+     333.06
+    ],
+    [
+     346.7
+    ],
+    [
+     359.22
+    ],
+    [
+     366.36
+    ]
+   ],
+   "e": [
+    [
+     323.95
+    ],
+    [
+     332.71
+    ],
+    [
+     346.7
+    ],
+    [
+     359.05
+    ],
+    [
+     366.09
+    ],
+    [
+     373.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -192,7 +442,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     378.57
+    ],
+    [
+     381.59
+    ],
+    [
+     386.27
+    ],
+    [
+     389.83
+    ]
+   ],
+   "e": [
+    [
+     381.16
+    ],
+    [
+     385.94
+    ],
+    [
+     389.36
+    ],
+    [
+     396.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -206,7 +484,29 @@
      "He will study at the prestigious Seoul Science High School."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     396.93
+    ],
+    [
+     401.95
+    ],
+    [
+     404.51
+    ]
+   ],
+   "e": [
+    [
+     401.95
+    ],
+    [
+     404.51
+    ],
+    [
+     409.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -220,7 +520,29 @@
      "It's the 7th consecutive base-level pay increase in the last seven years."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     409.65
+    ],
+    [
+     409.87
+    ],
+    [
+     416.05
+    ]
+   ],
+   "e": [
+    [
+     410.15
+    ],
+    [
+     416.0
+    ],
+    [
+     420.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -228,7 +550,17 @@
      "And that's today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     421.03
+    ]
+   ],
+   "e": [
+    [
+     423.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -253,7 +585,43 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     432.54
+    ],
+    [
+     438.29,
+     441.17
+    ],
+    [
+     442.61
+    ],
+    [
+     444.05
+    ],
+    [
+     444.05
+    ]
+   ],
+   "e": [
+    [
+     438.29
+    ],
+    [
+     441.17,
+     442.61
+    ],
+    [
+     444.05
+    ],
+    [
+     444.55
+    ],
+    [
+     448.05
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -265,5 +633,6 @@
  "zhSum": "一個不良的循環正在危及台灣的海洋生態／天才衝衝衝! 韓國天才兒童準備就讀首爾的第一志願高中／台灣工人的一道屬光",
  "k": 3,
  "show": "nb",
- "rssTitle": "Ocean Ecosystem, Korean Prodigy, Taiwan Wages"
+ "rssTitle": "Ocean Ecosystem, Korean Prodigy, Taiwan Wages",
+ "aligned": 0.841
 }

@@ -18,7 +18,27 @@
      "I'm dripping with sweat!"
     ]
    ],
-   "zh": "台灣的夏天非常熱，走路幾分鐘就滿頭大汗！"
+   "zh": "台灣的夏天非常熱，走路幾分鐘就滿頭大汗！",
+   "t": [
+    [
+     20.2
+    ],
+    [
+     23.42,
+     26.64,
+     30.5
+    ]
+   ],
+   "e": [
+    [
+     23.39
+    ],
+    [
+     26.64,
+     30.29,
+     32.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +49,23 @@
      "I want an \"air con\", or air conditioner, I can wear!"
     ]
    ],
-   "zh": "在家有冷氣可以吹，在外面怎麼辦呢？"
+   "zh": "在家有冷氣可以吹，在外面怎麼辦呢？",
+   "t": [
+    [
+     38.5,
+     42.8,
+     46.26,
+     49.74
+    ]
+   ],
+   "e": [
+    [
+     42.65,
+     45.91,
+     49.74,
+     54.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +75,21 @@
      "A company has just made the world's first air conditioner you can wear!"
     ]
    ],
-   "zh": "有一家公司做出來世界第一個可以穿戴的冷氣機！"
+   "zh": "有一家公司做出來世界第一個可以穿戴的冷氣機！",
+   "t": [
+    [
+     58.44,
+     60.24,
+     62.04
+    ]
+   ],
+   "e": [
+    [
+     60.01,
+     62.04,
+     67.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +98,19 @@
      "You wear it around your neck, and it blows cold air up to your head!"
     ]
    ],
-   "zh": "它長得像狗項圈，戴在脖子上，它會朝著你的頭吹冷風。"
+   "zh": "它長得像狗項圈，戴在脖子上，它會朝著你的頭吹冷風。",
+   "t": [
+    [
+     73.02,
+     75.76
+    ]
+   ],
+   "e": [
+    [
+     75.53,
+     81.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +123,27 @@
      "That would be too heavy to carry on your neck!"
     ]
    ],
-   "zh": "當然，它比家裡的冷氣輕巧許多。"
+   "zh": "當然，它比家裡的冷氣輕巧許多。",
+   "t": [
+    [
+     88.18,
+     91.31
+    ],
+    [
+     94.44,
+     100.48
+    ]
+   ],
+   "e": [
+    [
+     91.31,
+     94.44
+    ],
+    [
+     99.97,
+     103.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +153,21 @@
      "And, it's a smart air conditioner too!"
     ]
    ],
-   "zh": "它不只是電風扇，它真的會吹出冷風！"
+   "zh": "它不只是電風扇，它真的會吹出冷風！",
+   "t": [
+    [
+     107.68,
+     114.84,
+     120.0
+    ]
+   ],
+   "e": [
+    [
+     114.57,
+     119.93,
+     123.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +176,19 @@
      "This computer knows how hot it is… so, it will blow out cold air on hot days… not-so-cold air on not-so-hot days… and super cold air on super hot days!"
     ]
    ],
-   "zh": "這台冷氣裡有一部小電腦，會根據氣溫調整風的溫度。"
+   "zh": "這台冷氣裡有一部小電腦，會根據氣溫調整風的溫度。",
+   "t": [
+    [
+     127.9,
+     132.22
+    ]
+   ],
+   "e": [
+    [
+     132.22,
+     147.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +202,29 @@
      "I want to wear it and go to the beach!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.88,
+     155.9,
+     159.04
+    ],
+    [
+     160.38,
+     163.54
+    ]
+   ],
+   "e": [
+    [
+     155.9,
+     158.67,
+     160.38
+    ],
+    [
+     163.13,
+     166.13
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -120,7 +250,8 @@
       "en": "Yeah, I'm testing it.",
       "zh": "對，我在測試。"
      }
-    ]
+    ],
+    "t": 173.1
    },
    {
     "word": "neck",
@@ -142,7 +273,8 @@
       "en": "Yeah, it's very hot.",
       "zh": "對啊，天氣非常熱。"
      }
-    ]
+    ],
+    "t": 188.56
    },
    {
     "word": "wear",
@@ -160,7 +292,8 @@
       "en": "That's totally different.",
       "zh": "那完全不一樣。"
      }
-    ]
+    ],
+    "t": 203.46
    },
    {
     "word": "blow",
@@ -198,7 +331,8 @@
       "en": "blow",
       "zh": "吹氣"
      }
-    ]
+    ],
+    "t": 217.5
    }
   ]
  },
@@ -206,18 +340,22 @@
   {
    "q": "What is the story about? A: The world's first fan for dogs B: The world's first wearable air conditioner C: The world's first computer you can eat",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 247.42
   },
   {
    "q": "What does this new air-con look like? A: A dog collar B: A monkey tail C: A pencil case",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.98
   },
   {
    "q": "What does 'wearable' mean? A: You can wash it B: You can see it C: You can wear it",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 275.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.968
 }

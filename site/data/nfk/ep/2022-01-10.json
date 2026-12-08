@@ -19,7 +19,29 @@
      "Or you might get too close to a strong river."
     ]
    ],
-   "zh": "在野外健行有潛在的危險，可能會掉到山谷裡，或者碰到湍急的河流。"
+   "zh": "在野外健行有潛在的危險，可能會掉到山谷裡，或者碰到湍急的河流。",
+   "t": [
+    [
+     19.38
+    ],
+    [
+     22.54,
+     23.68,
+     27.56,
+     35.88
+    ]
+   ],
+   "e": [
+    [
+     21.81
+    ],
+    [
+     23.68,
+     27.47,
+     30.57,
+     40.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +50,19 @@
      "They were hiking too close to a river and got trapped."
     ]
    ],
-   "zh": "有兩個加拿大的登山客，因為河水上漲，就被困住了。"
+   "zh": "有兩個加拿大的登山客，因為河水上漲，就被困住了。",
+   "t": [
+    [
+     52.46,
+     56.0
+    ]
+   ],
+   "e": [
+    [
+     55.73,
+     60.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +75,27 @@
      "The five other men were high above them."
     ]
    ],
-   "zh": "幸運的是另外五個登山客看到了他們，但是他們的位置比困在山谷中的兩個人高了十公尺。"
+   "zh": "幸運的是另外五個登山客看到了他們，但是他們的位置比困在山谷中的兩個人高了十公尺。",
+   "t": [
+    [
+     66.98,
+     69.34,
+     71.8,
+     76.46,
+     78.78,
+     81.5
+    ]
+   ],
+   "e": [
+    [
+     69.05,
+     71.63,
+     75.91,
+     78.37,
+     81.19,
+     85.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "Some of the five men were wearing turbans."
     ]
    ],
-   "zh": "Turban 是回教徒男子頭上的頭巾。"
+   "zh": "Turban 是回教徒男子頭上的頭巾。",
+   "t": [
+    [
+     96.98,
+     102.58
+    ]
+   ],
+   "e": [
+    [
+     102.17,
+     106.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +126,21 @@
      "They made a rope from the turbans and jackets."
     ]
    ],
-   "zh": "他們脫下頭巾，和夾克綁在一起，做成一條長長的繩索。"
+   "zh": "他們脫下頭巾，和夾克綁在一起，做成一條長長的繩索。",
+   "t": [
+    [
+     110.06,
+     115.44,
+     119.16
+    ]
+   ],
+   "e": [
+    [
+     114.85,
+     118.67,
+     122.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +152,25 @@
      "And they are heroes, too!"
     ]
    ],
-   "zh": "能想到用衣物做成繩子來救人，真的很聰明！"
+   "zh": "能想到用衣物做成繩子來救人，真的很聰明！",
+   "t": [
+    [
+     123.34,
+     134.66,
+     139.72,
+     140.88,
+     143.34
+    ]
+   ],
+   "e": [
+    [
+     134.66,
+     138.97,
+     140.63,
+     142.93,
+     145.39
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +196,8 @@
       "en": "Let's go there this weekend.",
       "zh": "我們這個周末就去那兒吧。"
      }
-    ]
+    ],
+    "t": 152.92
    },
    {
     "word": "Smart",
@@ -116,7 +215,8 @@
       "en": "They are also quick.",
       "zh": "他們反應也很快。"
      }
-    ]
+    ],
+    "t": 177.42
    },
    {
     "word": "Tie",
@@ -134,7 +234,8 @@
       "en": "Right, \"tie\" also means",
       "zh": "領帶。對，它也有領帶的意思。"
      }
-    ]
+    ],
+    "t": 192.52
    },
    {
     "word": "Climb",
@@ -168,7 +269,8 @@
       "en": "climb",
       "zh": "攀爬"
      }
-    ]
+    ],
+    "t": 207.86
    }
   ]
  },
@@ -176,18 +278,22 @@
   {
    "q": "What happened to the two men in the story? A: They went hiking too close to a river. B: They fell into a waterfall. C: They fell from their boat into a river.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 237.22
   },
   {
    "q": "What did the five men want to look at? A: A strong river B: A nice waterfall C: A big mountain",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 254.14
   },
   {
    "q": "How did the five men save the two men? A: They used a large rope. B: They used a special machine. C: They used jackets and turbans.",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 267.63
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.932
 }

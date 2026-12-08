@@ -15,7 +15,21 @@
      "Actually, a lot of people have that problem!"
     ]
    ],
-   "zh": "你會不會有時候白天想睡覺，但是到了晚上就不睏了? 其實很多人都有這個問題。"
+   "zh": "你會不會有時候白天想睡覺，但是到了晚上就不睏了? 其實很多人都有這個問題。",
+   "t": [
+    [
+     20.21,
+     25.83,
+     33.19
+    ]
+   ],
+   "e": [
+    [
+     25.52,
+     32.12,
+     36.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "Do you also ever feel sleepy when sitting on the bus or the train?"
     ]
    ],
-   "zh": "你搭公車或是火車時也昏昏欲睡嗎？"
+   "zh": "你搭公車或是火車時也昏昏欲睡嗎？",
+   "t": [
+    [
+     45.25
+    ]
+   ],
+   "e": [
+    [
+     51.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +59,25 @@
      "You must have seen many people fall fast asleep on their way to school, or work, or on the way home when riding public transport."
     ]
    ],
-   "zh": "你一定看過別人在公車上熟睡。"
+   "zh": "你一定看過別人在公車上熟睡。",
+   "t": [
+    [
+     58.09,
+     59.01
+    ],
+    [
+     62.83
+    ]
+   ],
+   "e": [
+    [
+     59.0,
+     61.84
+    ],
+    [
+     72.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +92,31 @@
      "Passengers buy tickets to this tour… to get some sleep!"
     ]
    ],
-   "zh": "一家香港旅行社決定來幫忙。他們推出五小時繞來繞去的巴士行程，客人買票上車就可以睡覺了"
+   "zh": "一家香港旅行社決定來幫忙。他們推出五小時繞來繞去的巴士行程，客人買票上車就可以睡覺了",
+   "t": [
+    [
+     77.21
+    ],
+    [
+     84.65,
+     88.57
+    ],
+    [
+     93.61
+    ]
+   ],
+   "e": [
+    [
+     84.65
+    ],
+    [
+     88.32,
+     93.18
+    ],
+    [
+     98.46
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +131,31 @@
      "Some passengers even bring their own blanket, pillow, and slippers!"
     ]
    ],
-   "zh": "旅行社提供眼罩跟耳塞. 有的客人還會帶自己的棉被枕頭跟拖鞋！"
+   "zh": "旅行社提供眼罩跟耳塞. 有的客人還會帶自己的棉被枕頭跟拖鞋！",
+   "t": [
+    [
+     101.97
+    ],
+    [
+     106.15
+    ],
+    [
+     110.33,
+     120.27
+    ]
+   ],
+   "e": [
+    [
+     106.15
+    ],
+    [
+     110.33
+    ],
+    [
+     119.62,
+     126.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +164,19 @@
      "But I still think I'd prefer getting a good night's sleep in my own comfortable bed!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     134.69,
+     143.15
+    ]
+   ],
+   "e": [
+    [
+     143.15,
+     150.48
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +194,8 @@
       "en": "I'm one of those people.",
       "zh": "我就是那些人中間的一個。"
      }
-    ]
+    ],
+    "t": 158.18
    },
    {
     "word": "Sleep",
@@ -114,7 +217,8 @@
       "en": "That's why I'm always sleepy.",
       "zh": "這是為什麼我總是好睏。"
      }
-    ]
+    ],
+    "t": 172.54
    },
    {
     "word": "On their way",
@@ -128,7 +232,8 @@
       "en": "Sure, no problem.",
       "zh": "可以，沒問題。"
      }
-    ]
+    ],
+    "t": 195.86
    },
    {
     "word": "Tour",
@@ -166,7 +271,8 @@
       "en": "tour",
       "zh": "旅行"
      }
-    ]
+    ],
+    "t": 208.8
    }
   ]
  },
@@ -174,18 +280,22 @@
   {
    "q": "Where is the tour from the story happening? A: Hong Kong B: Australia C: Vietnam",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 245.5
   },
   {
    "q": "What will the passengers ride on the tour? A: A train B: A bus C: A boat",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 259.25
   },
   {
    "q": "What kind of tour is it? A: A party tour B: A history tour C: A sleepy tour",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 271.27
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

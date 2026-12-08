@@ -20,7 +20,31 @@
      "It looks like a grumpy old man!"
     ]
    ],
-   "zh": "這個動物長得好像貓，但是毛比較多，而且看起來在生氣，好像一個生氣的老頭子。"
+   "zh": "這個動物長得好像貓，但是毛比較多，而且看起來在生氣，好像一個生氣的老頭子。",
+   "t": [
+    [
+     19.68,
+     20.24,
+     22.62,
+     24.34
+    ],
+    [
+     26.88,
+     30.78
+    ]
+   ],
+   "e": [
+    [
+     20.24,
+     21.83,
+     24.09,
+     26.88
+    ],
+    [
+     30.45,
+     33.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +62,37 @@
      "Scientists found that Pallas's cats live on Mount Everest!"
     ]
    ],
-   "zh": "這種野貓叫做兔猻，牠們住在很乾燥寒冷、風很大的地方。而且科學家在世界最高峰--聖母峰上也發現牠們的蹤跡！"
+   "zh": "這種野貓叫做兔猻，牠們住在很乾燥寒冷、風很大的地方。而且科學家在世界最高峰--聖母峰上也發現牠們的蹤跡！",
+   "t": [
+    [
+     43.44
+    ],
+    [
+     51.62,
+     55.04,
+     59.42,
+     61.12
+    ],
+    [
+     67.96,
+     68.68
+    ]
+   ],
+   "e": [
+    [
+     49.79
+    ],
+    [
+     55.04,
+     58.95,
+     60.85,
+     67.63
+    ],
+    [
+     68.68,
+     73.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,25 @@
      "It's very, very cold on Mount Everest, but these cats have found a way to live there!"
     ]
    ],
-   "zh": "聖母峰比玉山還要高，上面超級寒冷，但是這些野貓卻有辦法活下去！"
+   "zh": "聖母峰比玉山還要高，上面超級寒冷，但是這些野貓卻有辦法活下去！",
+   "t": [
+    [
+     89.06
+    ],
+    [
+     98.7,
+     100.62
+    ]
+   ],
+   "e": [
+    [
+     98.25
+    ],
+    [
+     99.93,
+     107.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +134,25 @@
      "Their fur is thick to keep them warm, and it's the perfect color to help them hide in the rocky, snowy mountains."
     ]
    ],
-   "zh": "兔猻跟家貓差不多一樣大，但是長得比較像獵豹。牠們很會打獵，還有厚厚的毛可以保暖。毛的顏色也讓他們可以在山上躲起來。"
+   "zh": "兔猻跟家貓差不多一樣大，但是長得比較像獵豹。牠們很會打獵，還有厚厚的毛可以保暖。毛的顏色也讓他們可以在山上躲起來。",
+   "t": [
+    [
+     118.4
+    ],
+    [
+     126.04,
+     127.64
+    ]
+   ],
+   "e": [
+    [
+     125.59
+    ],
+    [
+     127.64,
+     138.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +162,21 @@
      "Where does your favorite animal live?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     155.86,
+     159.1,
+     165.7
+    ]
+   ],
+   "e": [
+    [
+     158.79,
+     165.45,
+     168.21
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +202,8 @@
       "en": "It lives a hard life.",
       "zh": "牠的生活很不容易呢。"
      }
-    ]
+    ],
+    "t": 176.28
    },
    {
     "word": "windy",
@@ -116,7 +221,8 @@
       "en": "",
       "zh": "是不需要，但是牠住在又冷又風大的街上。"
      }
-    ]
+    ],
+    "t": 193.38
    },
    {
     "word": "warm",
@@ -134,7 +240,8 @@
       "en": "And you also try to keep it warm.",
       "zh": "而且你還想辦法讓牠保持溫暖。"
      }
-    ]
+    ],
+    "t": 208.34
    },
    {
     "word": "maybe",
@@ -172,7 +279,8 @@
       "en": "maybe",
       "zh": "也許"
      }
-    ]
+    ],
+    "t": 222.72
    }
   ]
  },
@@ -180,18 +288,22 @@
   {
    "q": "What are these wildcats called? A: Pet cats B: Leopards C: Pallas's cats",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 252.9
   },
   {
    "q": "Where did scientists find the cats living? A: At the bottom of the ocean B: At the South Pole C: On Mount Everest",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 264.54
   },
   {
    "q": "Why do these cats need such thick fur? A: To keep cool B: To keep warm C: To hunt",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 278.22
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.924
 }

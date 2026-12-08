@@ -17,7 +17,25 @@
      "So, can you imagine a cat that loves to go surfing?"
     ]
    ],
-   "zh": "大部分的貓咪都怕水，但你能想像喜歡衝浪的貓咪嗎？"
+   "zh": "大部分的貓咪都怕水，但你能想像喜歡衝浪的貓咪嗎？",
+   "t": [
+    [
+     21.53,
+     24.17
+    ],
+    [
+     27.33
+    ]
+   ],
+   "e": [
+    [
+     23.94,
+     26.96
+    ],
+    [
+     31.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +51,33 @@
      "Hokule'a goes surfing with his owner… and the cat seems to like it!"
     ]
    ],
-   "zh": "夏威夷有一隻貓很喜歡跟主人一起衝浪。"
+   "zh": "夏威夷有一隻貓很喜歡跟主人一起衝浪。",
+   "t": [
+    [
+     40.83,
+     42.47,
+     44.33
+    ],
+    [
+     46.81,
+     50.69,
+     53.59,
+     59.51
+    ]
+   ],
+   "e": [
+    [
+     42.28,
+     43.86,
+     45.98
+    ],
+    [
+     50.14,
+     53.22,
+     55.26,
+     65.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +91,29 @@
      "Hokule'a"
     ]
    ],
-   "zh": "是一隻被領養的流浪貓，個性非常害羞，會一直跟著主人，甚至一起進淋浴間。"
+   "zh": "是一隻被領養的流浪貓，個性非常害羞，會一直跟著主人，甚至一起進淋浴間。",
+   "t": [
+    [
+     72.31,
+     77.19
+    ],
+    [
+     80.87,
+     89.19,
+     98.77
+    ]
+   ],
+   "e": [
+    [
+     76.48,
+     79.7
+    ],
+    [
+     88.12,
+     95.5,
+     108.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,25 @@
      "Hokule'a loved it!"
     ]
    ],
-   "zh": "Hokule'a 的主人帶牠去衝浪，發現牠很喜歡！"
+   "zh": "Hokule'a 的主人帶牠去衝浪，發現牠很喜歡！",
+   "t": [
+    [
+     108.35,
+     112.32,
+     116.14,
+     118.16,
+     123.26
+    ]
+   ],
+   "e": [
+    [
+     110.92,
+     115.15,
+     118.16,
+     122.65,
+     125.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +155,25 @@
      "But everyone is different… even cats!"
     ]
    ],
-   "zh": "每一個人都不一樣，貓咪也是！"
+   "zh": "每一個人都不一樣，貓咪也是！",
+   "t": [
+    [
+     125.36,
+     136.7
+    ],
+    [
+     140.6
+    ]
+   ],
+   "e": [
+    [
+     136.15,
+     140.51
+    ],
+    [
+     144.31
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -89,7 +191,8 @@
       "en": "No, I'm the manager, not the owner.",
       "zh": "不是，我是經理，不是主人。"
      }
-    ]
+    ],
+    "t": 158.8
    },
    {
     "word": "Go surfing",
@@ -107,7 +210,8 @@
       "en": "Yeah, where else can you go surfing?",
       "zh": "對啊，你還能在哪裡衝浪？"
      }
-    ]
+    ],
+    "t": 169.16
    },
    {
     "word": "Shy",
@@ -125,7 +229,8 @@
       "en": "He's very shy.",
       "zh": "他很害羞。"
      }
-    ]
+    ],
+    "t": 189.26
    },
    {
     "word": "Follow",
@@ -159,7 +264,8 @@
       "en": "follow",
       "zh": "跟隨"
      }
-    ]
+    ],
+    "t": 201.2
    }
   ]
  },
@@ -167,18 +273,22 @@
   {
    "q": "Where does the surfing cat live? A: Hokkaido, Japan B: Penghu, Taiwan C: Hawaii, USA",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 230.78
   },
   {
    "q": "What can Hokule'a the cat do? A: He can fly and drive a car B: He can swim and ride a surfboard C: He can jump higher than a kangaroo",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 244.87
   },
   {
    "q": "What is true about Hokule'a the cat? A: He was adopted by 2 people B: He swam from Taiwan to China C: He can eat more than 12 pizzas in one day",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 260.74
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.935
 }

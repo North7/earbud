@@ -17,7 +17,25 @@
      "Well, today is World Wildlife Conservation Day."
     ]
    ],
-   "zh": "今天是野生動物保育日，我們來聊聊保育動物！"
+   "zh": "今天是野生動物保育日，我們來聊聊保育動物！",
+   "t": [
+    [
+     19.37,
+     26.43
+    ],
+    [
+     27.47
+    ]
+   ],
+   "e": [
+    [
+     26.04,
+     27.12
+    ],
+    [
+     31.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +47,25 @@
      "Energy conservation means saving energy."
     ]
    ],
-   "zh": "\"Conservation\" 就是節約，或是保育。我們可以節約用水，或是節約能源。"
+   "zh": "\"Conservation\" 就是節約，或是保育。我們可以節約用水，或是節約能源。",
+   "t": [
+    [
+     37.21,
+     41.21
+    ],
+    [
+     44.33
+    ]
+   ],
+   "e": [
+    [
+     40.8,
+     44.04
+    ],
+    [
+     48.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +74,19 @@
      "An organization called the World Wildlife Fund says there are 70% fewer animals today than in 1970!"
     ]
    ],
-   "zh": "你知道，現在的動物數量，比以前少嗎？世界自然基金會說，現在比1970年少了百分之70！"
+   "zh": "你知道，現在的動物數量，比以前少嗎？世界自然基金會說，現在比1970年少了百分之70！",
+   "t": [
+    [
+     55.01,
+     62.55
+    ]
+   ],
+   "e": [
+    [
+     61.94,
+     72.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +96,21 @@
      "One reason is because people are cutting down lots of trees, especially in the Amazon."
     ]
    ],
-   "zh": "怎麼會這樣？原因之一是人類砍掉太多樹了，尤其是在亞馬遜雨林。"
+   "zh": "怎麼會這樣？原因之一是人類砍掉太多樹了，尤其是在亞馬遜雨林。",
+   "t": [
+    [
+     85.67,
+     87.47,
+     89.61
+    ]
+   ],
+   "e": [
+    [
+     87.12,
+     89.26,
+     96.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +118,17 @@
      "Animals that need the trees to live are in real trouble."
     ]
    ],
-   "zh": "需要這個雨林才能生存的動物有麻煩了。"
+   "zh": "需要這個雨林才能生存的動物有麻煩了。",
+   "t": [
+    [
+     106.33
+    ]
+   ],
+   "e": [
+    [
+     111.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +136,17 @@
      "Another problem is pollution, and climate change."
     ]
    ],
-   "zh": "其他的問題還有汙染跟氣候變遷。"
+   "zh": "其他的問題還有汙染跟氣候變遷。",
+   "t": [
+    [
+     115.71
+    ]
+   ],
+   "e": [
+    [
+     119.86
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +158,25 @@
      "Wildlife Fund talks about a type of gorilla from Brazil that's down by 80%!"
     ]
    ],
-   "zh": "有一些動物的數量減少了更多！巴西的一種猩猩少了百分之80！"
+   "zh": "有一些動物的數量減少了更多！巴西的一種猩猩少了百分之80！",
+   "t": [
+    [
+     124.47,
+     128.99
+    ],
+    [
+     132.13
+    ]
+   ],
+   "e": [
+    [
+     128.99,
+     132.13
+    ],
+    [
+     140.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +185,19 @@
      "Soon, it could be too late..."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.01,
+     151.67
+    ]
+   ],
+   "e": [
+    [
+     151.46,
+     153.94
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +215,8 @@
       "en": "I'm brushing my teeth. I need water.",
       "zh": "我在刷牙，我需要水。"
      }
-    ]
+    ],
+    "t": 164.99
    },
    {
     "word": "trouble",
@@ -125,7 +238,8 @@
       "en": "The Earth is in trouble.",
       "zh": "是地球有麻煩了。"
      }
-    ]
+    ],
+    "t": 177.65
    },
    {
     "word": "cut down",
@@ -147,7 +261,8 @@
       "en": "Because it's not there now.",
       "zh": "因為它現在不在那裏了。"
      }
-    ]
+    ],
+    "t": 192.53
    },
    {
     "word": "another",
@@ -185,7 +300,8 @@
       "en": "another",
       "zh": "另一個"
      }
-    ]
+    ],
+    "t": 210.63
    }
   ]
  },
@@ -193,18 +309,22 @@
   {
    "q": "What does \"conservation\" mean? A: Using something B: Saving something C: Wasting something",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 244.63
   },
   {
    "q": "How much have animal populations gone down? A: 7 percent B: 17 percent C: 70 percent",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 256.56
   },
   {
    "q": "Which environmental problem is NOT mentioned? A: Pollution B: Cutting down trees C: Plastic in the ocean",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 270.0
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.955
 }

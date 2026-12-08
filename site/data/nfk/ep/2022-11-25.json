@@ -22,7 +22,35 @@
      "Everyone likes shiny things."
     ]
    ],
-   "zh": "我超愛辦派對。我會在天花板掛那種迪斯可球。大家都喜歡這種閃閃亮亮的東西。"
+   "zh": "我超愛辦派對。我會在天花板掛那種迪斯可球。大家都喜歡這種閃閃亮亮的東西。",
+   "t": [
+    [
+     21.78,
+     23.68,
+     27.2
+    ],
+    [
+     28.66,
+     30.4,
+     35.0,
+     38.9,
+     40.92
+    ]
+   ],
+   "e": [
+    [
+     23.45,
+     26.35,
+     28.31
+    ],
+    [
+     30.4,
+     34.69,
+     38.55,
+     40.31,
+     42.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +63,27 @@
      "And if lights are added to traps under the ocean, the scallops swim into the traps all by themselves!"
     ]
    ],
-   "zh": "科學家發現，扇貝也喜歡閃閃亮亮的光。如果在海底的陷阱裡加上燈光，扇貝就會自己游進去！"
+   "zh": "科學家發現，扇貝也喜歡閃閃亮亮的光。如果在海底的陷阱裡加上燈光，扇貝就會自己游進去！",
+   "t": [
+    [
+     50.98,
+     56.04
+    ],
+    [
+     56.78,
+     63.88
+    ]
+   ],
+   "e": [
+    [
+     55.59,
+     56.78
+    ],
+    [
+     63.51,
+     72.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +94,23 @@
      "This is also a lot better for the environment, because fishermen don't need to use nets."
     ]
    ],
-   "zh": "現在這樣就不需要網子了，對環境比較好。"
+   "zh": "現在這樣就不需要網子了，對環境比較好。",
+   "t": [
+    [
+     86.44
+    ],
+    [
+     90.68
+    ]
+   ],
+   "e": [
+    [
+     90.27
+    ],
+    [
+     97.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +118,17 @@
      "Nets sometimes accidentally trap other fish and sea creatures that they don't want."
     ]
    ],
-   "zh": "用網子有時候會意外抓到他們不要的魚以及海裡的生物。"
+   "zh": "用網子有時候會意外抓到他們不要的魚以及海裡的生物。",
+   "t": [
+    [
+     103.14
+    ]
+   ],
+   "e": [
+    [
+     109.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +137,19 @@
      "How fun!"
     ]
    ],
-   "zh": "有一個科學家說，這樣子好像扇貝的迪斯可派對！"
+   "zh": "有一個科學家說，這樣子好像扇貝的迪斯可派對！",
+   "t": [
+    [
+     109.94,
+     124.6
+    ]
+   ],
+   "e": [
+    [
+     123.61,
+     125.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +157,17 @@
      "If the scallops like bright lights like people do, maybe scientists should try playing some disco music underwater too."
     ]
    ],
-   "zh": "如果扇貝像人一樣喜歡亮亮的東西，科學家也應該試試迪斯可音樂！"
+   "zh": "如果扇貝像人一樣喜歡亮亮的東西，科學家也應該試試迪斯可音樂！",
+   "t": [
+    [
+     131.74
+    ]
+   ],
+   "e": [
+    [
+     142.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +175,17 @@
      "I wonder if that would attract even more scallops!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.02
+    ]
+   ],
+   "e": [
+    [
+     155.79
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +211,8 @@
       "en": "But I do like these earrings.",
       "zh": "不過我真喜歡這對耳環。"
      }
-    ]
+    ],
+    "t": 161.9
    },
    {
     "word": "sea",
@@ -127,7 +234,8 @@
       "en": "But I'll buy them at the market.",
       "zh": "但是我會在菜場買。"
      }
-    ]
+    ],
+    "t": 184.04
    },
    {
     "word": "swim",
@@ -141,7 +249,8 @@
       "en": "I think it's a crab.",
       "zh": "我覺得是一隻螃蟹。"
      }
-    ]
+    ],
+    "t": 205.5
    },
    {
     "word": "net",
@@ -179,7 +288,8 @@
       "en": "net",
       "zh": "網子"
      }
-    ]
+    ],
+    "t": 215.65
    }
   ]
  },
@@ -187,18 +297,22 @@
   {
    "q": "What kind of sea creature is in the story? A: Scallops B: Fish C: Sharks",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 245.08
   },
   {
    "q": "What are these sea creatures attracted to? A: Bright lights B: Loud noises C: People",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 257.24
   },
   {
    "q": "Why is fishing like this better? A: It's better for crabs B: It's better for the environment C: It's better for scallops",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.06
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.938
 }

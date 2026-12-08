@@ -14,7 +14,19 @@
      "Do you play sports like basketball? ….Or maybe you like to"
     ]
    ],
-   "zh": "play baseball, tennis, or bowling. 你喜歡打籃球、棒球、網球，或保齡球嗎？"
+   "zh": "play baseball, tennis, or bowling. 你喜歡打籃球、棒球、網球，或保齡球嗎？",
+   "t": [
+    [
+     19.94,
+     21.82
+    ]
+   ],
+   "e": [
+    [
+     21.39,
+     27.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "And it makes them braver."
     ]
    ],
-   "zh": "運動可以讓人更堅強、更勇敢！"
+   "zh": "運動可以讓人更堅強、更勇敢！",
+   "t": [
+    [
+     39.93,
+     46.69,
+     49.37,
+     52.49
+    ]
+   ],
+   "e": [
+    [
+     46.69,
+     49.22,
+     52.36,
+     55.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +67,29 @@
      "They also asked them if they are brave and if they easily give up."
     ]
    ],
-   "zh": "美國科學家問了一些人覺得自己有多用功、有多勇敢、多不容易放棄。"
+   "zh": "美國科學家問了一些人覺得自己有多用功、有多勇敢、多不容易放棄。",
+   "t": [
+    [
+     59.71,
+     61.55
+    ],
+    [
+     67.31,
+     72.01,
+     76.97
+    ]
+   ],
+   "e": [
+    [
+     61.3,
+     67.04
+    ],
+    [
+     71.2,
+     76.46,
+     83.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,25 @@
      "They found that people who play sports are tougher than those who don't play sports."
     ]
    ],
-   "zh": "他們發現有在運動的人比沒有運動的人還更堅強。"
+   "zh": "他們發現有在運動的人比沒有運動的人還更堅強。",
+   "t": [
+    [
+     92.21
+    ],
+    [
+     99.07,
+     103.69
+    ]
+   ],
+   "e": [
+    [
+     98.58
+    ],
+    [
+     103.22,
+     110.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +133,29 @@
      "All of that is important in life."
     ]
    ],
-   "zh": "運動不只讓你更健康，也讓你更勇敢、認真，這些在生活中都很重要。"
+   "zh": "運動不只讓你更健康，也讓你更勇敢、認真，這些在生活中都很重要。",
+   "t": [
+    [
+     118.93,
+     122.49,
+     125.31,
+     128.17,
+     133.45,
+     136.51,
+     141.43
+    ]
+   ],
+   "e": [
+    [
+     122.32,
+     125.16,
+     128.06,
+     133.1,
+     136.46,
+     141.2,
+     144.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +163,17 @@
      "So, I think sports could help you be more successful in life, too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     152.99
+    ]
+   ],
+   "e": [
+    [
+     159.8
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +195,8 @@
       "en": "You work too hard.",
       "zh": "你太用力工作了。"
      }
-    ]
+    ],
+    "t": 166.51
    },
    {
     "word": "give up",
@@ -109,7 +210,8 @@
       "en": "But you've got to know when to stop.",
       "zh": "但是你得知道什麼時候要叫停"
      }
-    ]
+    ],
+    "t": 179.77
    },
    {
     "word": "Brave",
@@ -131,7 +233,8 @@
       "en": "That's not being brave!",
       "zh": "那不是勇敢。"
      }
-    ]
+    ],
+    "t": 196.33
    },
    {
     "word": "ask",
@@ -157,7 +260,8 @@
       "en": "work hard",
       "zh": "努力工作 give up放棄 ask詢問"
      }
-    ]
+    ],
+    "t": 212.35
    }
   ]
  },
@@ -165,18 +269,22 @@
   {
    "q": "What is this story about? A: The hardest sport to play B: How sports make people tough C: Why people like to play sports",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 247.83
   },
   {
    "q": "Where did the scientists work? A: A German restaurant B: An American university C: A Nigerian caf?",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.49
   },
   {
    "q": "What does give up mean? A: To quit B: To be generous C: To work harder",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.49
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.978
 }

@@ -16,7 +16,23 @@
      "It's a bus and a train… it's a BusTrain!"
     ]
    ],
-   "zh": "這台車是一輛巴士，同時也是一輛火車！"
+   "zh": "這台車是一輛巴士，同時也是一輛火車！",
+   "t": [
+    [
+     19.34,
+     22.24,
+     23.46,
+     25.92
+    ]
+   ],
+   "e": [
+    [
+     21.23,
+     23.46,
+     25.73,
+     29.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +46,29 @@
      "But very few people live in some places in the countryside of Japan... some towns only have around 100 people… but they need a way to travel."
     ]
    ],
-   "zh": "在日本，有一些鄉下地方人口很少，但是他們一樣需要到處去。"
+   "zh": "在日本，有一些鄉下地方人口很少，但是他們一樣需要到處去。",
+   "t": [
+    [
+     36.12
+    ],
+    [
+     40.38
+    ],
+    [
+     48.14
+    ]
+   ],
+   "e": [
+    [
+     39.91
+    ],
+    [
+     47.89
+    ],
+    [
+     59.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,25 @@
      "2 metal wheels come down… these two metal wheels are train wheels… so the bus can turn into a train!"
     ]
    ],
-   "zh": "這輛巴士有四個輪胎，但是開上鐵軌的時候，會有兩個金屬輪子從巴士底部降下來，巴士就變成火車了！"
+   "zh": "這輛巴士有四個輪胎，但是開上鐵軌的時候，會有兩個金屬輪子從巴士底部降下來，巴士就變成火車了！",
+   "t": [
+    [
+     67.86
+    ],
+    [
+     71.38,
+     79.16
+    ]
+   ],
+   "e": [
+    [
+     71.07
+    ],
+    [
+     79.13,
+     87.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +106,17 @@
      "These new bus-trains can pick people up in very small towns, drive to a railway, and then go into a big city as a train."
     ]
    ],
-   "zh": "小鎮的居民可以先搭這一台巴士到了有軌道的地方，然後巴士變成了火車，把他們送到大城市。"
+   "zh": "小鎮的居民可以先搭這一台巴士到了有軌道的地方，然後巴士變成了火車，把他們送到大城市。",
+   "t": [
+    [
+     100.98
+    ]
+   ],
+   "e": [
+    [
+     112.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "Driving in a bus all the way from the countryside to the big city would take too long, but building a train line to a very small town is too expensive."
     ]
    ],
-   "zh": "如果只坐巴士，從鄉下到大城市會太久，但是蓋鐵路又太貴了！"
+   "zh": "如果只坐巴士，從鄉下到大城市會太久，但是蓋鐵路又太貴了！",
+   "t": [
+    [
+     123.54,
+     125.82
+    ]
+   ],
+   "e": [
+    [
+     125.71,
+     137.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +148,23 @@
      "What an interesting idea!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.56
+    ],
+    [
+     154.88
+    ]
+   ],
+   "e": [
+    [
+     153.87
+    ],
+    [
+     156.67
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -96,7 +190,8 @@
       "en": "",
       "zh": "而火車用輪子跑，但是汽車用輪胎。"
      }
-    ]
+    ],
+    "t": 166.8
    },
    {
     "word": "Wheel",
@@ -114,7 +209,8 @@
       "en": "But I know wheels appeared 2 thousand years ago.",
       "zh": "但我知道輪子兩千年前出現。"
      }
-    ]
+    ],
+    "t": 182.6
    },
    {
     "word": "Countryside",
@@ -128,7 +224,8 @@
       "en": "Not me.",
       "zh": "我可不。"
      }
-    ]
+    ],
+    "t": 201.32
    },
    {
     "word": "City",
@@ -162,7 +259,8 @@
       "en": "city",
       "zh": "城市"
      }
-    ]
+    ],
+    "t": 207.36
    }
   ]
  },
@@ -170,18 +268,22 @@
   {
    "q": "Where can you find a bus-train? A: In America B: In Japan C: In India",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 241.62
   },
   {
    "q": "Why did they make the bus-train? A: To help people in the countryside B: To help people living in Tokyo C: To help animals get into town faster",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 253.81
   },
   {
    "q": "How many wheels does a bus-train have? A: 11 wheels and 5 wings B: 4 bus wheels, and 4 train wheels C: None! The bus-train doesn't need wheels!",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 268.94
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

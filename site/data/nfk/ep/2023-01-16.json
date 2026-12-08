@@ -14,7 +14,19 @@
      "It can be made of stone, or metal, or all kinds of things!"
     ]
    ],
-   "zh": "你看過雕像嗎？你可以用各種材料製作雕像。"
+   "zh": "你看過雕像嗎？你可以用各種材料製作雕像。",
+   "t": [
+    [
+     11.36,
+     22.72
+    ]
+   ],
+   "e": [
+    [
+     22.72,
+     26.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "And it's made of a beautiful shiny metal called bronze."
     ]
    ],
-   "zh": "昨天，有一座新雕像在波士頓落成了。這座雕像是用青銅做的，高 20 呎，寬 40 呎！"
+   "zh": "昨天，有一座新雕像在波士頓落成了。這座雕像是用青銅做的，高 20 呎，寬 40 呎！",
+   "t": [
+    [
+     32.66,
+     39.46,
+     43.44
+    ]
+   ],
+   "e": [
+    [
+     39.19,
+     43.07,
+     47.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +63,27 @@
      "He believed it was wrong to treat someone differently because of how they looked, or what they believed, or where they came from."
     ]
    ],
-   "zh": "這座雕像為了紀念馬丁路德金恩博士而製作。其實，今天正好是馬丁路德金恩日！金恩博士認為人們因為外表、信仰，或是生長地而遭到歧視，是錯誤的。"
+   "zh": "這座雕像為了紀念馬丁路德金恩博士而製作。其實，今天正好是馬丁路德金恩日！金恩博士認為人們因為外表、信仰，或是生長地而遭到歧視，是錯誤的。",
+   "t": [
+    [
+     58.08
+    ],
+    [
+     65.52,
+     69.16,
+     69.78
+    ]
+   ],
+   "e": [
+    [
+     65.21
+    ],
+    [
+     69.16,
+     69.71,
+     79.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +93,21 @@
      "There, he gave a very famous speech, called \"I Have a Dream\"."
     ]
    ],
-   "zh": "很多人贊同金恩博士的看法。有一次在美國首都華府，總共有25萬人跟他一起遊行。當天金恩博士發表了知名的演說，叫做「我有一個夢」。"
+   "zh": "很多人贊同金恩博士的看法。有一次在美國首都華府，總共有25萬人跟他一起遊行。當天金恩博士發表了知名的演說，叫做「我有一個夢」。",
+   "t": [
+    [
+     98.04,
+     101.22,
+     110.6
+    ]
+   ],
+   "e": [
+    [
+     100.87,
+     110.41,
+     115.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +116,19 @@
      "60 years later, people still celebrate him!"
     ]
    ],
-   "zh": "隔年，金恩博士獲得了諾貝爾和平獎。60年之後，大家還在紀念他。"
+   "zh": "隔年，金恩博士獲得了諾貝爾和平獎。60年之後，大家還在紀念他。",
+   "t": [
+    [
+     132.58,
+     138.64
+    ]
+   ],
+   "e": [
+    [
+     138.55,
+     140.9
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -78,7 +150,8 @@
       "en": "Really? I thought it's the Statue of Liberty.",
       "zh": "真的嗎？我以為是自由女神像。"
      }
-    ]
+    ],
+    "t": 140.9
    },
    {
     "word": "metal",
@@ -100,7 +173,8 @@
       "en": "It's made of metal.",
       "zh": "它是金屬做的。"
      }
-    ]
+    ],
+    "t": 176.98
    },
    {
     "word": "agree",
@@ -118,7 +192,8 @@
       "en": "It looks very much like a real man.",
       "zh": "它看起來很像真人。"
      }
-    ]
+    ],
+    "t": 193.3
    },
    {
     "word": "history",
@@ -152,7 +227,8 @@
       "en": "history",
       "zh": "歷史"
      }
-    ]
+    ],
+    "t": 205.36
    }
   ]
  },
@@ -160,18 +236,22 @@
   {
    "q": "Where is Martin Luther King Jr.'s new statue? A: Boston, Massachusetts B: Boston, Ontario C: Boston, Lincolnshire",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 238.9
   },
   {
    "q": "How big is the new statue? A: 30 feet tall, 20 feet wide B: 20 feet tall, 40 feet wide C: 40 feet tall, 30 feet wide",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 255.17
   },
   {
    "q": "How many people marched with King to Washington DC? A: 250,000 B: 10,050 C: 50,200",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 272.7
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.901
 }

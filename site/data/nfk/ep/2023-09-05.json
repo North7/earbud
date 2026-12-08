@@ -27,7 +27,45 @@
      "It can mean a small animal, but it also means a"
     ]
    ],
-   "zh": "computer mouse! Mouse 有兩個意思，老鼠跟滑鼠！"
+   "zh": "computer mouse! Mouse 有兩個意思，老鼠跟滑鼠！",
+   "t": [
+    [
+     21.14,
+     22.5
+    ],
+    [
+     27.16
+    ],
+    [
+     30.2
+    ],
+    [
+     36.47
+    ],
+    [
+     39.0,
+     41.46
+    ]
+   ],
+   "e": [
+    [
+     22.01,
+     26.63
+    ],
+    [
+     30.2
+    ],
+    [
+     34.65
+    ],
+    [
+     37.87
+    ],
+    [
+     40.97,
+     46.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +74,19 @@
      "But for a robot, a joke like that is super hard to understand!"
     ]
    ],
-   "zh": "我們人類聽得懂笑話，但是機器人可能很難聽懂。"
+   "zh": "我們人類聽得懂笑話，但是機器人可能很難聽懂。",
+   "t": [
+    [
+     51.94,
+     55.72
+    ]
+   ],
+   "e": [
+    [
+     55.72,
+     62.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +98,25 @@
      "So, scientists are teaching robots how to laugh - at the right things!"
     ]
    ],
-   "zh": "現在，科學家在教機器人怎麼笑，還有甚麼時候可以笑！"
+   "zh": "現在，科學家在教機器人怎麼笑，還有甚麼時候可以笑！",
+   "t": [
+    [
+     68.06,
+     76.58
+    ],
+    [
+     80.48
+    ]
+   ],
+   "e": [
+    [
+     75.99,
+     80.48
+    ],
+    [
+     86.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +125,19 @@
      "But scientists say that one-day robots will be able to learn to laugh at the right time and that robots will be able to have fun, funny, and interesting conversations with people."
     ]
    ],
-   "zh": "但是科學家說，有一天機器人會學會笑，也可以跟人類聊有趣、好玩的東西！"
+   "zh": "但是科學家說，有一天機器人會學會笑，也可以跟人類聊有趣、好玩的東西！",
+   "t": [
+    [
+     93.32,
+     96.2
+    ]
+   ],
+   "e": [
+    [
+     95.89,
+     111.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +155,37 @@
      "Hmmm…maybe not now…but one day they will!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     122.32,
+     131.26
+    ],
+    [
+     132.82,
+     136.89,
+     140.95
+    ],
+    [
+     145.01,
+     151.24
+    ]
+   ],
+   "e": [
+    [
+     130.37,
+     132.43
+    ],
+    [
+     133.85,
+     140.95,
+     145.01
+    ],
+    [
+     148.72,
+     157.47
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +207,8 @@
       "en": "I can tell you jokes.",
       "zh": "我可以講給你聽。"
      }
-    ]
+    ],
+    "t": 157.47
    },
    {
     "word": "understand",
@@ -115,7 +226,8 @@
       "en": "Even I don't get your jokes sometimes.",
       "zh": "連我有時候都聽不懂你的笑話"
      }
-    ]
+    ],
+    "t": 173.65
    },
    {
     "word": "laugh",
@@ -133,7 +245,8 @@
       "en": "Yeah, maybe I'll laugh at you.",
       "zh": "好，也許我就嘲笑你。"
      }
-    ]
+    ],
+    "t": 192.73
    },
    {
     "word": "take care of",
@@ -167,7 +280,8 @@
       "en": "take care of",
       "zh": "照顧"
      }
-    ]
+    ],
+    "t": 205.47
    }
   ]
  },
@@ -175,18 +289,22 @@
   {
    "q": "What are scientists teaching robots? A: How to laugh at the right things B: How to eat elephants C: How to do your homework",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 235.5
   },
   {
    "q": "Why is it hard to understand jokes? A: Because words have many different meanings B: Because sandwiches are yummy C: Because the chicken crossed the road",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.07
   },
   {
    "q": "What will robots be in the future? A: Our food B: Our friends and helpers C: They will be witches",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.87
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

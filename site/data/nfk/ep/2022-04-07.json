@@ -16,7 +16,23 @@
      "There are now lots of different electric vehicles."
     ]
    ],
-   "zh": "現在有各式各樣的電動交通工具。"
+   "zh": "現在有各式各樣的電動交通工具。",
+   "t": [
+    [
+     19.74
+    ],
+    [
+     26.84
+    ]
+   ],
+   "e": [
+    [
+     26.84
+    ],
+    [
+     30.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +43,23 @@
      "You can see them in other parts of Taiwan, too … but there are a lot in Kaohsiung."
     ]
    ],
-   "zh": "高雄的電動巴士有很多台。"
+   "zh": "高雄的電動巴士有很多台。",
+   "t": [
+    [
+     35.2
+    ],
+    [
+     40.82
+    ]
+   ],
+   "e": [
+    [
+     40.35
+    ],
+    [
+     46.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +70,23 @@
      "But, those electric buses are not made in Taiwan."
     ]
    ],
-   "zh": "高雄的電動巴士很安靜，但是它們不是台灣製造的。"
+   "zh": "高雄的電動巴士很安靜，但是它們不是台灣製造的。",
+   "t": [
+    [
+     49.44
+    ],
+    [
+     55.78
+    ]
+   ],
+   "e": [
+    [
+     55.78
+    ],
+    [
+     60.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +101,31 @@
      "Kaohsiung has already bought one… and the city is going to buy many, many more!"
     ]
    ],
-   "zh": "現在，台灣有一家公司推出自製的電動巴士，而且高雄要買很多台！"
+   "zh": "現在，台灣有一家公司推出自製的電動巴士，而且高雄要買很多台！",
+   "t": [
+    [
+     66.7,
+     71.78
+    ],
+    [
+     74.7
+    ],
+    [
+     76.42
+    ]
+   ],
+   "e": [
+    [
+     71.75,
+     74.55
+    ],
+    [
+     76.42
+    ],
+    [
+     92.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +136,23 @@
      "And now, these buses will be made in Taiwan!"
     ]
    ],
-   "zh": "每一次要汰換舊的公車，高雄就會買一台新的台製的電動巴士取代。"
+   "zh": "每一次要汰換舊的公車，高雄就會買一台新的台製的電動巴士取代。",
+   "t": [
+    [
+     92.26
+    ],
+    [
+     100.16
+    ]
+   ],
+   "e": [
+    [
+     99.93
+    ],
+    [
+     104.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +166,29 @@
      "But, the made in Taiwan electric bus is super strong!"
     ]
    ],
-   "zh": "這種車輛的製造不容易，因為它需要強又有力的電池。"
+   "zh": "這種車輛的製造不容易，因為它需要強又有力的電池。",
+   "t": [
+    [
+     112.86
+    ],
+    [
+     116.74
+    ],
+    [
+     122.24
+    ]
+   ],
+   "e": [
+    [
+     116.63
+    ],
+    [
+     122.07
+    ],
+    [
+     126.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +196,17 @@
      "It will take people back and forth from the High-Speed Rail Station in Zuoying to the new E Sky Land department store."
     ]
    ],
-   "zh": "這些巴士在左營高鐵站和百貨公司之間接送乘客。"
+   "zh": "這些巴士在左營高鐵站和百貨公司之間接送乘客。",
+   "t": [
+    [
+     133.96
+    ]
+   ],
+   "e": [
+    [
+     143.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +214,17 @@
      "Soon, Kaohsiung will buy more electric buses and one day - all the buses in the city will be electric!!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.44
+    ]
+   ],
+   "e": [
+    [
+     158.71
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +242,8 @@
       "en": "buses.",
       "zh": "我看看，有機車，腳踏車，汽車和巴士。"
      }
-    ]
+    ],
+    "t": 166.3
    },
    {
     "word": "Made in Taiwan",
@@ -126,7 +257,8 @@
       "en": "",
       "zh": "我知道有些是歐洲製。"
      }
-    ]
+    ],
+    "t": 181.16
    },
    {
     "word": "Battery",
@@ -136,7 +268,8 @@
       "en": "battery is out.",
       "zh": "我想是你的電池沒電了。"
      }
-    ]
+    ],
+    "t": 200.2
    },
    {
     "word": "Department store",
@@ -158,7 +291,8 @@
       "en": "battery",
       "zh": "電池 department store百貨公司"
      }
-    ]
+    ],
+    "t": 203.96
    }
   ]
  },
@@ -166,18 +300,22 @@
   {
    "q": "Where are there a lot of electric buses? A: Hualien B: Kenting C: Kaohsiung",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 240.64
   },
   {
    "q": "What is special about the new electric bus in the story? A: It is made in Taiwan! B: It can turn into a boat! C: It's super tiny!",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 251.32
   },
   {
    "q": "What is the plan in Kaohsiung City? A: When a bus gets too old, they will buy a new, electric bus B: When a bus gets too old, they will push it in the Love River C: When a bus gets too old, they will buy an airplane",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 266.76
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.949
 }

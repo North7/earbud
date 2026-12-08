@@ -28,7 +28,49 @@
      "Stay tuned for more on these stories, coming up next!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     6.38,
+     6.89
+    ],
+    [
+     7.4
+    ],
+    [
+     21.74
+    ],
+    [
+     23.18
+    ],
+    [
+     24.78
+    ],
+    [
+     34.98
+    ]
+   ],
+   "e": [
+    [
+     6.89,
+     7.4
+    ],
+    [
+     21.63
+    ],
+    [
+     23.18
+    ],
+    [
+     24.78
+    ],
+    [
+     34.49
+    ],
+    [
+     37.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +98,47 @@
     "en": "The First Professional Skatepark in Kaohsiung",
     "zh": "高雄首座專業滑板場",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     47.94
+    ],
+    [
+     52.36
+    ],
+    [
+     57.9
+    ],
+    [
+     66.14
+    ],
+    [
+     73.82
+    ],
+    [
+     84.68
+    ]
+   ],
+   "e": [
+    [
+     51.75
+    ],
+    [
+     57.69
+    ],
+    [
+     64.01
+    ],
+    [
+     73.69
+    ],
+    [
+     84.45
+    ],
+    [
+     89.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +161,47 @@
      "It can help improve the heart's function, body balance, and coordination."
     ]
    ],
-   "zh": "它也可以幫助改善心臟功能、身體平衡和協調性。"
+   "zh": "它也可以幫助改善心臟功能、身體平衡和協調性。",
+   "t": [
+    [
+     94.94
+    ],
+    [
+     100.3
+    ],
+    [
+     109.92
+    ],
+    [
+     116.52
+    ],
+    [
+     120.9
+    ],
+    [
+     131.5
+    ]
+   ],
+   "e": [
+    [
+     99.63
+    ],
+    [
+     109.92
+    ],
+    [
+     115.21
+    ],
+    [
+     119.81
+    ],
+    [
+     129.63
+    ],
+    [
+     136.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +212,23 @@
      "And lots of parents are even joining in on the fun!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     141.88
+    ],
+    [
+     146.62
+    ]
+   ],
+   "e": [
+    [
+     146.62
+    ],
+    [
+     150.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -130,7 +268,71 @@
     "en": "A Series of Unfortunate Events at Dallas Zoo",
     "zh": "達拉斯動物園的一系列不幸事件",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     161.78
+    ],
+    [
+     167.28
+    ],
+    [
+     176.86
+    ],
+    [
+     181.76
+    ],
+    [
+     187.3
+    ],
+    [
+     195.4
+    ],
+    [
+     200.96
+    ],
+    [
+     207.22
+    ],
+    [
+     211.84
+    ],
+    [
+     216.9
+    ]
+   ],
+   "e": [
+    [
+     166.81
+    ],
+    [
+     176.86
+    ],
+    [
+     181.57
+    ],
+    [
+     187.03
+    ],
+    [
+     195.27
+    ],
+    [
+     200.05
+    ],
+    [
+     207.07
+    ],
+    [
+     211.31
+    ],
+    [
+     216.73
+    ],
+    [
+     223.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -144,7 +346,29 @@
      "Other zoos also say they will learn from what happened in Dallas and try to prevent it from happening to them."
     ]
    ],
-   "zh": "其他動物園表示，他們會從達拉斯事件中吸取教訓，並努力防止這種事情發生在自己身上。"
+   "zh": "其他動物園表示，他們會從達拉斯事件中吸取教訓，並努力防止這種事情發生在自己身上。",
+   "t": [
+    [
+     227.2
+    ],
+    [
+     233.6
+    ],
+    [
+     239.62
+    ]
+   ],
+   "e": [
+    [
+     232.89
+    ],
+    [
+     239.61
+    ],
+    [
+     245.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -160,7 +384,23 @@
     "en": "Australia is Removing British Monarchy from its Bank Notes",
     "zh": "澳洲鈔票 不再有英國君主肖像",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     260.7
+    ],
+    [
+     270.26
+    ]
+   ],
+   "e": [
+    [
+     270.26
+    ],
+    [
+     276.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -171,7 +411,23 @@
      "The Commonwealth is a group of countries that used to be part of the British Empire."
     ]
    ],
-   "zh": "大英國協 是從前大英帝國中的一部分國家。"
+   "zh": "大英國協 是從前大英帝國中的一部分國家。",
+   "t": [
+    [
+     280.46
+    ],
+    [
+     286.92
+    ]
+   ],
+   "e": [
+    [
+     285.71
+    ],
+    [
+     292.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -182,7 +438,23 @@
      "Instead of having a picture of King Charles III, it will have a design that represents the Indigenous people and their culture."
     ]
    ],
-   "zh": "澳洲決定不用現在的英國查理三世國王的肖像，改用代表澳洲原住民的設計。"
+   "zh": "澳洲決定不用現在的英國查理三世國王的肖像，改用代表澳洲原住民的設計。",
+   "t": [
+    [
+     298.16
+    ],
+    [
+     310.0
+    ]
+   ],
+   "e": [
+    [
+     309.21
+    ],
+    [
+     317.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -199,7 +471,35 @@
      "The British monarchy still has a role in Australia as the head of state, but it is mostly symbolic."
     ]
    ],
-   "zh": "英國君主仍然是澳洲名義上的國家元首，但是象徵性的。"
+   "zh": "英國君主仍然是澳洲名義上的國家元首，但是象徵性的。",
+   "t": [
+    [
+     324.7
+    ],
+    [
+     330.28
+    ],
+    [
+     333.78
+    ],
+    [
+     339.5
+    ]
+   ],
+   "e": [
+    [
+     329.69
+    ],
+    [
+     333.61
+    ],
+    [
+     339.27
+    ],
+    [
+     345.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -222,7 +522,47 @@
      "Some people want Australia to become a republic (共和國) with an Australian head of state instead of the British monarchy."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     351.46
+    ],
+    [
+     358.54
+    ],
+    [
+     366.4
+    ],
+    [
+     369.9
+    ],
+    [
+     376.1
+    ],
+    [
+     381.3
+    ]
+   ],
+   "e": [
+    [
+     356.95
+    ],
+    [
+     366.29
+    ],
+    [
+     369.9
+    ],
+    [
+     375.61
+    ],
+    [
+     381.3
+    ],
+    [
+     389.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -243,7 +583,35 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     394.21
+    ],
+    [
+     396.77
+    ],
+    [
+     403.87
+    ],
+    [
+     410.59
+    ]
+   ],
+   "e": [
+    [
+     396.56
+    ],
+    [
+     403.8
+    ],
+    [
+     410.36
+    ],
+    [
+     414.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -257,7 +625,29 @@
      "Other zoos say they will learn from what happened in Dallas and try to prevent it from happening to them."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     415.59
+    ],
+    [
+     419.97
+    ],
+    [
+     425.75
+    ]
+   ],
+   "e": [
+    [
+     419.97
+    ],
+    [
+     425.75
+    ],
+    [
+     431.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -274,7 +664,35 @@
      "The new bill will have a design that represents the Indigenous people and their culture, and a picture of the Australian Parliament."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     432.43
+    ],
+    [
+     432.43
+    ],
+    [
+     436.93
+    ],
+    [
+     442.27
+    ]
+   ],
+   "e": [
+    [
+     432.93
+    ],
+    [
+     436.74
+    ],
+    [
+     442.2
+    ],
+    [
+     449.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -282,7 +700,17 @@
      "And that's all for today's episode of News Bites!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     449.55
+    ]
+   ],
+   "e": [
+    [
+     450.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -307,7 +735,43 @@
    "h": {
     "en": "Have Your Say",
     "zh": "主播每周一問"
-   }
+   },
+   "t": [
+    [
+     449.55
+    ],
+    [
+     449.55,
+     449.55
+    ],
+    [
+     449.55
+    ],
+    [
+     449.55
+    ],
+    [
+     449.55
+    ]
+   ],
+   "e": [
+    [
+     450.05
+    ],
+    [
+     450.05,
+     450.05
+    ],
+    [
+     450.05
+    ],
+    [
+     450.05
+    ],
+    [
+     453.55
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -319,5 +783,6 @@
  "zhSum": "高雄首座專業滑板場／達拉斯動物園的一系列不幸事件／澳洲鈔票 不再有英國君主肖像",
  "k": 3,
  "show": "nb",
- "rssTitle": "Kaohsiung Skatepark, Zoo Mystery, Australian Dollar"
+ "rssTitle": "Kaohsiung Skatepark, Zoo Mystery, Australian Dollar",
+ "aligned": 0.855
 }

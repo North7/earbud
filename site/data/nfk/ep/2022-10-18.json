@@ -19,7 +19,29 @@
      "You don't like them either, right?"
     ]
    ],
-   "zh": "我不喜歡蟑螂！你也是，對吧？"
+   "zh": "我不喜歡蟑螂！你也是，對吧？",
+   "t": [
+    [
+     19.72,
+     21.22,
+     21.87
+    ],
+    [
+     22.52,
+     26.54
+    ]
+   ],
+   "e": [
+    [
+     20.91,
+     21.87,
+     22.52
+    ],
+    [
+     26.37,
+     28.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +54,27 @@
      "Thanks to a super tiny computer."
     ]
    ],
-   "zh": "科學家找到讓蟑螂幫助人的方法！他們用一個超級小電腦。"
+   "zh": "科學家找到讓蟑螂幫助人的方法！他們用一個超級小電腦。",
+   "t": [
+    [
+     32.54,
+     35.12
+    ],
+    [
+     41.06,
+     46.74
+    ]
+   ],
+   "e": [
+    [
+     34.95,
+     40.45
+    ],
+    [
+     46.51,
+     49.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +84,21 @@
      "They also put a tiny solar panel on the cockroach's back to power the computer!"
     ]
    ],
-   "zh": "那個電腦長得像一個小背包。它會控制蟑螂的腿，上面還有太陽能板可以充電。"
+   "zh": "那個電腦長得像一個小背包。它會控制蟑螂的腿，上面還有太陽能板可以充電。",
+   "t": [
+    [
+     56.94,
+     61.84,
+     64.88
+    ]
+   ],
+   "e": [
+    [
+     61.31,
+     64.39,
+     71.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +106,17 @@
      "Cockroaches are very good at getting into small places, and if scientists can control them, they can use them to go into super small spaces."
     ]
    ],
-   "zh": "蟑螂很會鑽，所以科學家可以利用牠們進去很窄的空間裡面。"
+   "zh": "蟑螂很會鑽，所以科學家可以利用牠們進去很窄的空間裡面。",
+   "t": [
+    [
+     81.72
+    ]
+   ],
+   "e": [
+    [
+     92.97
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "Then they could send the cockroaches to small spaces, and with the camera, they could see things in places humans can't reach."
     ]
    ],
-   "zh": "他們以後會在蟑螂上放迷你相機，就可以看到人類看不到的地方。"
+   "zh": "他們以後會在蟑螂上放迷你相機，就可以看到人類看不到的地方。",
+   "t": [
+    [
+     100.28,
+     106.56
+    ]
+   ],
+   "e": [
+    [
+     106.35,
+     117.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,17 @@
      "Maybe these special cockroaches could help see inside a building after an earthquake or go into a place that's too dangerous for people."
     ]
    ],
-   "zh": "如果有地震發生，也許這些蟑螂可以幫我們進去建築物裡面看看，或是進到對人類來說太危險的地方。"
+   "zh": "如果有地震發生，也許這些蟑螂可以幫我們進去建築物裡面看看，或是進到對人類來說太危險的地方。",
+   "t": [
+    [
+     125.44
+    ]
+   ],
+   "e": [
+    [
+     136.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +163,17 @@
      "Hmmm… maybe one day we will think of cockroaches as helpful little heroes!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.26
+    ]
+   ],
+   "e": [
+    [
+     155.25
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -101,7 +199,8 @@
       "en": "Easy, by making sounds.",
       "zh": "很簡單，它會發出聲音。"
      }
-    ]
+    ],
+    "t": 163.76
    },
    {
     "word": "power",
@@ -115,7 +214,8 @@
       "en": "It has a tiny battery.",
       "zh": "它有個小電池。"
      }
-    ]
+    ],
+    "t": 183.0
    },
    {
     "word": "camera",
@@ -133,7 +233,8 @@
       "en": "To take photos of its home?",
       "zh": "給牠的家照相哦？"
      }
-    ]
+    ],
+    "t": 193.68
    },
    {
     "word": "small",
@@ -171,7 +272,8 @@
       "en": "small",
       "zh": "小的"
      }
-    ]
+    ],
+    "t": 208.78
    }
   ]
  },
@@ -179,18 +281,22 @@
   {
    "q": "What did the scientists do? A: They put a tiny computer on a cockroach B: They saw a cockroach and ran away C: They put a cockroach on a dog",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 242.48
   },
   {
    "q": "What does the little computer look like? A: A fish B: A sandwich C: A backpack",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 259.7
   },
   {
    "q": "How could this special cockroach help people? A: It could go places humans can't go B: It could sing and dance C: It could be a good pet",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 271.91
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.936
 }

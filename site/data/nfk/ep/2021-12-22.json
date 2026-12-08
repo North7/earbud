@@ -14,7 +14,19 @@
      "We sometimes call the first teeth: 'baby teeth.'"
     ]
    ],
-   "zh": "人的一生有兩組牙齒，第一組叫做乳牙。"
+   "zh": "人的一生有兩組牙齒，第一組叫做乳牙。",
+   "t": [
+    [
+     19.66,
+     24.42
+    ]
+   ],
+   "e": [
+    [
+     24.29,
+     25.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "As you grow up, you lose your baby teeth and get new 'adult' teeth."
     ]
    ],
-   "zh": "成長過程中，牙齒會慢慢掉光，長出來的新牙齒叫做恆齒。"
+   "zh": "成長過程中，牙齒會慢慢掉光，長出來的新牙齒叫做恆齒。",
+   "t": [
+    [
+     25.38
+    ],
+    [
+     25.86
+    ]
+   ],
+   "e": [
+    [
+     25.88
+    ],
+    [
+     26.36
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +66,27 @@
      "But I know about a fish that has 555 teeth!"
     ]
    ],
-   "zh": "有一種魚有555顆牙齒！"
+   "zh": "有一種魚有555顆牙齒！",
+   "t": [
+    [
+     26.1,
+     26.34,
+     58.4
+    ],
+    [
+     64.7
+    ]
+   ],
+   "e": [
+    [
+     26.6,
+     58.21,
+     64.45
+    ],
+    [
+     70.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +99,27 @@
      "This fish is about 50 centimeters long, and it lives in the North Pacific Ocean."
     ]
    ],
-   "zh": "這種魚長50公分，生活在北太平洋。"
+   "zh": "這種魚長50公分，生活在北太平洋。",
+   "t": [
+    [
+     74.46,
+     75.38,
+     75.78
+    ],
+    [
+     78.06
+    ]
+   ],
+   "e": [
+    [
+     75.11,
+     75.88,
+     76.97
+    ],
+    [
+     84.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,27 @@
      "Scientists found that the fish is always growing new teeth!"
     ]
    ],
-   "zh": "科學家還發現，這種魚會一直長新牙齒！"
+   "zh": "科學家還發現，這種魚會一直長新牙齒！",
+   "t": [
+    [
+     88.34,
+     94.2
+    ],
+    [
+     108.52,
+     110.66
+    ]
+   ],
+   "e": [
+    [
+     93.85,
+     108.21
+    ],
+    [
+     110.45,
+     115.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +161,19 @@
      "And… they can grow new teeth in just about one day!"
     ]
    ],
-   "zh": "牠們每天會掉20顆牙齒，一天之內新牙齒就長出來了！"
+   "zh": "牠們每天會掉20顆牙齒，一天之內新牙齒就長出來了！",
+   "t": [
+    [
+     119.0,
+     126.2
+    ]
+   ],
+   "e": [
+    [
+     126.07,
+     130.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +184,23 @@
      "It takes us years to grow all our adult teeth!"
     ]
    ],
-   "zh": "我們長出所有恆齒要好幾年呢！"
+   "zh": "我們長出所有恆齒要好幾年呢！",
+   "t": [
+    [
+     136.75
+    ],
+    [
+     141.96
+    ]
+   ],
+   "e": [
+    [
+     141.96
+    ],
+    [
+     147.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +209,19 @@
      "Cool, yeah?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.44,
+     154.88
+    ]
+   ],
+   "e": [
+    [
+     154.88,
+     155.69
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -115,7 +243,8 @@
       "en": "",
       "zh": "真的喔？我以為牙齒只幫我咀嚼食物。"
      }
-    ]
+    ],
+    "t": 158.14
    },
    {
     "word": "Hundred",
@@ -133,7 +262,8 @@
       "en": "It must have a big mouth!",
       "zh": "它一定有很大的嘴巴！"
      }
-    ]
+    ],
+    "t": 178.8
    },
    {
     "word": "Adult",
@@ -151,7 +281,8 @@
       "en": "Around 6 or 7.",
       "zh": "大約六,七歲的時候。"
      }
-    ]
+    ],
+    "t": 192.62
    },
    {
     "word": "Lose",
@@ -185,7 +316,8 @@
       "en": "lose",
       "zh": "失去"
      }
-    ]
+    ],
+    "t": 208.52
    }
   ]
  },
@@ -193,18 +325,22 @@
   {
    "q": "How many teeth does the fish in the story have? A: 5,555 B: 2 C: 555",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 239.6
   },
   {
    "q": "What is special about these fish teeth? A: About 20 fall out every day B: The teeth are blue and yellow C: The tooth fairy really likes these teeth",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.55
   },
   {
    "q": "About how many teeth do kids and adults have? A: Kids have 9 and adults have 50 B: Kids have 20 and adults have 32 C: Kids have 234 and adults have 555",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.28
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.886
 }

@@ -19,7 +19,29 @@
      "Ireland is a small country in Europe."
     ]
    ],
-   "zh": "今天是愛爾蘭的大日子，愛爾蘭是歐洲一個小國家。"
+   "zh": "今天是愛爾蘭的大日子，愛爾蘭是歐洲一個小國家。",
+   "t": [
+    [
+     11.22,
+     22.45,
+     23.59
+    ],
+    [
+     24.91,
+     28.83
+    ]
+   ],
+   "e": [
+    [
+     22.45,
+     23.54,
+     24.56
+    ],
+    [
+     28.52,
+     32.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +51,21 @@
      "Patrick's Day with big parades and fun parties!"
     ]
    ],
-   "zh": "很多美國人的祖先來自愛爾蘭。他們每一年都會慶祝聖派翠克節，舉辦盛大的遊行和好玩的派對！"
+   "zh": "很多美國人的祖先來自愛爾蘭。他們每一年都會慶祝聖派翠克節，舉辦盛大的遊行和好玩的派對！",
+   "t": [
+    [
+     39.49,
+     45.05,
+     50.75
+    ]
+   ],
+   "e": [
+    [
+     44.68,
+     50.75,
+     55.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +75,21 @@
      "All the food is green, all the drinks are green… and in the city of Chicago, even the river is green!"
     ]
    ],
-   "zh": "在一些聖派翠克節的派對，所有東西都染成綠色。所有食物、飲料，甚至在芝加哥還有一整條河都會變成綠色！"
+   "zh": "在一些聖派翠克節的派對，所有東西都染成綠色。所有食物、飲料，甚至在芝加哥還有一整條河都會變成綠色！",
+   "t": [
+    [
+     84.12,
+     100.8,
+     109.15
+    ]
+   ],
+   "e": [
+    [
+     100.8,
+     109.15,
+     113.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +99,21 @@
      "The parade has big bands playing traditional folk music."
     ]
    ],
-   "zh": "紐約有全美國最大型的聖派翠克節遊行。隊伍中有樂隊演奏傳統民間音樂。"
+   "zh": "紐約有全美國最大型的聖派翠克節遊行。隊伍中有樂隊演奏傳統民間音樂。",
+   "t": [
+    [
+     113.32,
+     115.4,
+     116.45
+    ]
+   ],
+   "e": [
+    [
+     115.4,
+     116.45,
+     117.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,21 @@
      "It started 261 years ago, in 1762!"
     ]
    ],
-   "zh": "這是美國最古老的遊行，它在1762年就開始了，已經 261 歲了！"
+   "zh": "這是美國最古老的遊行，它在1762年就開始了，已經 261 歲了！",
+   "t": [
+    [
+     117.49,
+     120.03,
+     123.81
+    ]
+   ],
+   "e": [
+    [
+     119.88,
+     123.46,
+     128.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,19 @@
      "For the first time, people all over the world can watch the party and join in!"
     ]
    ],
-   "zh": "今年的遊行在線上直播，所以全世界可以一起看！"
+   "zh": "今年的遊行在線上直播，所以全世界可以一起看！",
+   "t": [
+    [
+     137.95,
+     142.41
+    ]
+   ],
+   "e": [
+    [
+     142.41,
+     149.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +180,8 @@
       "en": "Because I'm celebrating St. Patrick's Day!",
       "zh": "因為我在慶祝聖派翠克節。"
      }
-    ]
+    ],
+    "t": 158.11
    },
    {
     "word": "grandparents",
@@ -108,7 +199,8 @@
       "en": "Yeah, my grandpa studied there.",
       "zh": "對，我阿公在那裡讀書。"
      }
-    ]
+    ],
+    "t": 182.53
    },
    {
     "word": "music",
@@ -126,7 +218,8 @@
       "en": "He was a musician.",
       "zh": "他是音樂家。"
      }
-    ]
+    ],
+    "t": 195.89
    },
    {
     "word": "parade",
@@ -164,7 +257,8 @@
       "en": "parade",
       "zh": "遊行"
      }
-    ]
+    ],
+    "t": 207.17
    }
   ]
  },
@@ -172,18 +266,22 @@
   {
    "q": "Where do Irish people come from? A: America B: Ireland C: Iceland",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 240.05
   },
   {
    "q": "Which American city dyes its river green for St. Patrick's Day? A: Chicago B: New York C: Europe",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 253.34
   },
   {
    "q": "In what year did America's oldest parade start? A: 1772 B: 1762 C: 1672",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.84
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.765
 }

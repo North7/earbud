@@ -24,7 +24,41 @@
      "This frog is about the size of a fingernail!"
     ]
    ],
-   "zh": "非洲有一種青蛙，跟指甲一樣小!"
+   "zh": "非洲有一種青蛙，跟指甲一樣小!",
+   "t": [
+    [
+     20.28
+    ],
+    [
+     24.18
+    ],
+    [
+     26.78
+    ],
+    [
+     29.24
+    ],
+    [
+     32.92
+    ]
+   ],
+   "e": [
+    [
+     23.47
+    ],
+    [
+     26.78
+    ],
+    [
+     29.24
+    ],
+    [
+     32.27
+    ],
+    [
+     36.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +76,37 @@
      "This frog was found a long way from Africa."
     ]
    ],
-   "zh": "這種青蛙通常住在非洲，但是在距離非洲很遠的地方有找到一隻！"
+   "zh": "這種青蛙通常住在非洲，但是在距離非洲很遠的地方有找到一隻！",
+   "t": [
+    [
+     42.42,
+     43.44
+    ],
+    [
+     45.12
+    ],
+    [
+     50.22
+    ],
+    [
+     54.12
+    ]
+   ],
+   "e": [
+    [
+     43.21,
+     45.12
+    ],
+    [
+     49.79
+    ],
+    [
+     53.75
+    ],
+    [
+     58.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +117,23 @@
      "Some kids in England opened a package of bananas, and found the tiny frog!"
     ]
    ],
-   "zh": "英國有一群小學生，打開一包香蕉的時候，發現這隻青蛙。"
+   "zh": "英國有一群小學生，打開一包香蕉的時候，發現這隻青蛙。",
+   "t": [
+    [
+     66.12
+    ],
+    [
+     70.0
+    ]
+   ],
+   "e": [
+    [
+     69.65
+    ],
+    [
+     76.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +150,35 @@
      "The label said the bananas came from Africa."
     ]
    ],
-   "zh": "學生會知道這隻青蛙來自非洲，是因為包裝上的標籤寫著香蕉的產地是非洲。"
+   "zh": "學生會知道這隻青蛙來自非洲，是因為包裝上的標籤寫著香蕉的產地是非洲。",
+   "t": [
+    [
+     84.6
+    ],
+    [
+     87.46
+    ],
+    [
+     93.16
+    ],
+    [
+     96.88
+    ]
+   ],
+   "e": [
+    [
+     87.03
+    ],
+    [
+     92.77
+    ],
+    [
+     96.47
+    ],
+    [
+     100.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +195,35 @@
      "Frogs like water."
     ]
    ],
-   "zh": "後來，老師把這隻青蛙放在裝了水的盒子。"
+   "zh": "後來，老師把這隻青蛙放在裝了水的盒子。",
+   "t": [
+    [
+     112.02
+    ],
+    [
+     118.28
+    ],
+    [
+     123.42
+    ],
+    [
+     127.04
+    ]
+   ],
+   "e": [
+    [
+     117.73
+    ],
+    [
+     123.13
+    ],
+    [
+     126.37
+    ],
+    [
+     128.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -101,7 +237,29 @@
      "The people who took the frog think it is a tree frog."
     ]
    ],
-   "zh": "他們請專家把青蛙帶走，專家覺得牠應該是一隻樹蛙。"
+   "zh": "他們請專家把青蛙帶走，專家覺得牠應該是一隻樹蛙。",
+   "t": [
+    [
+     132.68
+    ],
+    [
+     138.12
+    ],
+    [
+     142.48
+    ]
+   ],
+   "e": [
+    [
+     137.73
+    ],
+    [
+     142.17
+    ],
+    [
+     146.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -109,7 +267,17 @@
      "I guess the frog likes banana trees!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.56
+    ]
+   ],
+   "e": [
+    [
+     157.25
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -127,7 +295,8 @@
       "en": "bee. It's a ladybug.",
       "zh": "這不是蜜蜂，是瓢蟲。"
      }
-    ]
+    ],
+    "t": 176.32
    },
    {
     "word": "Package",
@@ -141,7 +310,8 @@
       "en": "it's frozen.",
       "zh": "對，是冷凍的。"
      }
-    ]
+    ],
+    "t": 187.68
    },
    {
     "word": "Come from",
@@ -151,7 +321,8 @@
       "en": "I do, and I'm going back soon.",
       "zh": "我是，而且我很快要回去了。"
      }
-    ]
+    ],
+    "t": 198.86
    },
    {
     "word": "Look after",
@@ -169,7 +340,8 @@
       "en": "after",
       "zh": "照顧"
      }
-    ]
+    ],
+    "t": 212.3
    }
   ]
  },
@@ -177,19 +349,23 @@
   {
    "q": "How big was the frog? A: The size of a hand B: The size of a finger C: The size of a fingernail",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 242.14
   },
   {
    "q": "Who found the frog? A: A teacher B: Some people who look after animals C: Some school children",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 255.79
   },
   {
    "q": "What happened to the frog? A: A child ate it. B: People took it away. C: It went back home.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.72
   }
  ],
  "show": "nfk",
- "rssTitle": "Tiny Frog Found on Bananas"
+ "rssTitle": "Tiny Frog Found on Bananas",
+ "aligned": 0.951
 }

@@ -18,7 +18,27 @@
      "But have you ever seen a purple tomato?"
     ]
    ],
-   "zh": "葡萄、茄子、還有某一些胡蘿蔔都是紫色的，但你看過紫色的番茄嗎？"
+   "zh": "葡萄、茄子、還有某一些胡蘿蔔都是紫色的，但你看過紫色的番茄嗎？",
+   "t": [
+    [
+     20.11
+    ],
+    [
+     24.21,
+     28.01,
+     31.57
+    ]
+   ],
+   "e": [
+    [
+     24.21
+    ],
+    [
+     27.94,
+     31.12,
+     35.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "Probably not."
     ]
    ],
-   "zh": "大概沒有吧？"
+   "zh": "大概沒有吧？",
+   "t": [
+    [
+     44.65
+    ]
+   ],
+   "e": [
+    [
+     46.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +70,29 @@
      "A purple tomato!"
     ]
    ],
-   "zh": "美國有個聰明的農夫發明了紫色番茄！"
+   "zh": "美國有個聰明的農夫發明了紫色番茄！",
+   "t": [
+    [
+     47.95,
+     53.65
+    ],
+    [
+     56.17,
+     62.63,
+     73.53
+    ]
+   ],
+   "e": [
+    [
+     53.28,
+     55.72
+    ],
+    [
+     62.16,
+     73.16,
+     75.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +101,19 @@
      "They taste just as delicious as regular red tomatoes."
     ]
    ],
-   "zh": "它們吃起來跟普通番茄一樣。"
+   "zh": "它們吃起來跟普通番茄一樣。",
+   "t": [
+    [
+     80.15,
+     85.19
+    ]
+   ],
+   "e": [
+    [
+     84.76,
+     90.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +121,17 @@
      "The other thing that makes this purple tomato special is that it seems to stay fresh twice as long as regular red tomatoes."
     ]
    ],
-   "zh": "但紫色番茄的保鮮時間是普通紅番茄的兩倍。"
+   "zh": "但紫色番茄的保鮮時間是普通紅番茄的兩倍。",
+   "t": [
+    [
+     94.27
+    ]
+   ],
+   "e": [
+    [
+     105.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +144,27 @@
      "Which means you might be able to buy a purple tomato and eat it!"
     ]
    ],
-   "zh": "未來我們也許買得到這些紫色番茄。"
+   "zh": "未來我們也許買得到這些紫色番茄。",
+   "t": [
+    [
+     113.55,
+     114.99
+    ],
+    [
+     121.29,
+     130.75
+    ]
+   ],
+   "e": [
+    [
+     114.64,
+     120.5
+    ],
+    [
+     130.22,
+     135.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +173,19 @@
      "I would like to make tomato sauce for pasta with it."
     ]
    ],
-   "zh": "我想要做一道紫色番茄義大利麵！"
+   "zh": "我想要做一道紫色番茄義大利麵！",
+   "t": [
+    [
+     141.25,
+     145.35
+    ]
+   ],
+   "e": [
+    [
+     145.35,
+     150.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +194,19 @@
      "That would be fun to eat!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.59,
+     158.51
+    ]
+   ],
+   "e": [
+    [
+     158.44,
+     161.0
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +228,8 @@
       "en": "You must love crabs a lot.",
       "zh": "你一定很愛吃螃蟹。"
      }
-    ]
+    ],
+    "t": 169.59
    },
    {
     "word": "purple",
@@ -128,7 +247,8 @@
       "en": "No, because they're purple.",
       "zh": "不，是因為它是紫色的。"
      }
-    ]
+    ],
+    "t": 184.77
    },
    {
     "word": "delicious",
@@ -146,7 +266,8 @@
       "en": "Grapes are fine.",
       "zh": "葡萄可以。"
      }
-    ]
+    ],
+    "t": 197.99
    },
    {
     "word": "buy",
@@ -180,7 +301,8 @@
       "en": "buy",
       "zh": "購買"
      }
-    ]
+    ],
+    "t": 208.97
    }
   ]
  },
@@ -188,18 +310,22 @@
   {
    "q": "What is the new kind of vegetable mentioned in this story? A: Grapes B: Eggplants C: Tomatoes",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 241.77
   },
   {
    "q": "What color is the new vegetable? A: Purple B: Yellow C: Pink",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.55
   },
   {
    "q": "What else is special about this vegetable? A: It stays fresh longer B: It does not stay fresh as long C: There's nothing else special about it",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 264.6
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.931
 }

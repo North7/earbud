@@ -13,7 +13,17 @@
      "Did you know Sweden has ice hotels?"
     ]
    ],
-   "zh": "你聽說過瑞典有冰旅館嗎？"
+   "zh": "你聽說過瑞典有冰旅館嗎？",
+   "t": [
+    [
+     19.33
+    ]
+   ],
+   "e": [
+    [
+     23.32
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "It's now been 32 years since the first one was made."
     ]
    ],
-   "zh": "它已經有32年歷史了。"
+   "zh": "它已經有32年歷史了。",
+   "t": [
+    [
+     27.23
+    ]
+   ],
+   "e": [
+    [
+     32.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +51,21 @@
      "So, every year… they build a new one."
     ]
    ],
-   "zh": "夏天的時候，旅館會融化，所以他們每一年都會蓋一座新的冰旅館。"
+   "zh": "夏天的時候，旅館會融化，所以他們每一年都會蓋一座新的冰旅館。",
+   "t": [
+    [
+     34.69,
+     39.55,
+     42.01
+    ]
+   ],
+   "e": [
+    [
+     39.18,
+     41.34,
+     45.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,19 @@
      "That was back in 1989, when your mom and dad were young people."
     ]
    ],
-   "zh": "冰旅館的點子開始在1989年，當時有人在很大的冰屋裡開展覽。"
+   "zh": "冰旅館的點子開始在1989年，當時有人在很大的冰屋裡開展覽。",
+   "t": [
+    [
+     52.33,
+     61.55
+    ]
+   ],
+   "e": [
+    [
+     61.28,
+     66.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +97,23 @@
      "Sounds like fun!\""
     ]
    ],
-   "zh": "後來，有一些不怕冷的人，想要睡在冰屋裡。"
+   "zh": "後來，有一些不怕冷的人，想要睡在冰屋裡。",
+   "t": [
+    [
+     78.48,
+     86.94,
+     91.18,
+     93.29
+    ]
+   ],
+   "e": [
+    [
+     86.94,
+     91.18,
+     93.29,
+     95.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +126,27 @@
      "And a fancy room can cost more than $25,000 Taiwan dollars for one night!"
     ]
    ],
-   "zh": "不過這間旅館不便宜，普通的房間一晚要一萬一千塊台幣，高級豪華的房間要兩萬五千塊！"
+   "zh": "不過這間旅館不便宜，普通的房間一晚要一萬一千塊台幣，高級豪華的房間要兩萬五千塊！",
+   "t": [
+    [
+     95.41
+    ],
+    [
+     99.79,
+     103.27,
+     109.19
+    ]
+   ],
+   "e": [
+    [
+     99.48
+    ],
+    [
+     103.12,
+     109.19,
+     116.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +156,21 @@
      "You have to snuggle up in special sleeping bags and wear warm clothes when you sleep."
     ]
    ],
-   "zh": "而且，房間的溫度低於零下五度！你需要穿厚衣服，還要睡在睡袋裡面。"
+   "zh": "而且，房間的溫度低於零下五度！你需要穿厚衣服，還要睡在睡袋裡面。",
+   "t": [
+    [
+     128.05,
+     133.23,
+     137.07
+    ]
+   ],
+   "e": [
+    [
+     133.02,
+     136.52,
+     143.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +181,23 @@
      "Does an ice hotel sound fun, or would you rather go stay at the beach hotel in Kenting?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.63
+    ],
+    [
+     153.77
+    ]
+   ],
+   "e": [
+    [
+     153.72
+    ],
+    [
+     160.9
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +219,8 @@
       "en": "The weather there must be very cold.",
       "zh": "那兒的天氣一定很冷。"
      }
-    ]
+    ],
+    "t": 168.85
    },
    {
     "word": "Melt",
@@ -125,7 +238,8 @@
       "en": "You really want to do it?",
       "zh": "你真的要這麼做？"
      }
-    ]
+    ],
+    "t": 186.01
    },
    {
     "word": "Sleeping bag",
@@ -143,7 +257,8 @@
       "en": "",
       "zh": "不了，我要住旅館。我不去露營。"
      }
-    ]
+    ],
+    "t": 196.71
    },
    {
     "word": "Cost",
@@ -177,7 +292,8 @@
       "en": "cost",
       "zh": "花費"
      }
-    ]
+    ],
+    "t": 213.65
    }
   ]
  },
@@ -185,18 +301,22 @@
   {
    "q": "Where is the ice hotel in the story? A: Switzerland B: Somalia C: Sweden",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.89
   },
   {
    "q": "How much does it cost to stay there for one night? A: $11,000 - $25,000 NT B: It's free! C: $500 - $5000 NT",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.1
   },
   {
    "q": "How cold are the rooms at the ice hotel? A: Not bad… about 25 C. B: Cold! -5C! C: A little cold… about 10 degrees.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.81
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.849
 }

@@ -14,7 +14,19 @@
      "I love surfing in the ocean."
     ]
    ],
-   "zh": "我好愛衝浪！"
+   "zh": "我好愛衝浪！",
+   "t": [
+    [
+     24.91,
+     26.43
+    ]
+   ],
+   "e": [
+    [
+     25.86,
+     30.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +40,29 @@
      "They just stand on the surfboard and ride the waves."
     ]
    ],
-   "zh": "狗狗也可以衝浪，它們可以站在衝浪板上。"
+   "zh": "狗狗也可以衝浪，它們可以站在衝浪板上。",
+   "t": [
+    [
+     31.13,
+     33.55
+    ],
+    [
+     36.37,
+     37.83,
+     39.87
+    ]
+   ],
+   "e": [
+    [
+     32.8,
+     36.2
+    ],
+    [
+     37.42,
+     39.6,
+     43.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +72,21 @@
      "After the dog learns, it can surf by itself."
     ]
    ],
-   "zh": "一開始，狗狗跟主人一起衝浪，狗狗學會後，就可以自己衝浪了。"
+   "zh": "一開始，狗狗跟主人一起衝浪，狗狗學會後，就可以自己衝浪了。",
+   "t": [
+    [
+     49.96,
+     53.93,
+     58.77
+    ]
+   ],
+   "e": [
+    [
+     53.82,
+     56.88,
+     62.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +96,21 @@
      "At this contest, everybody can see which dogs are best at riding the waves."
     ]
    ],
-   "zh": "每一年夏天，加州都會有狗狗衝浪比賽，看哪一隻狗狗最會衝浪！"
+   "zh": "每一年夏天，加州都會有狗狗衝浪比賽，看哪一隻狗狗最會衝浪！",
+   "t": [
+    [
+     71.03,
+     77.59,
+     83.11
+    ]
+   ],
+   "e": [
+    [
+     77.26,
+     82.34,
+     90.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,23 @@
      "Her owner said that when she was a little puppy, she was scared of many things."
     ]
    ],
-   "zh": "今年的冠軍狗狗是十歲的 Faith，她的主人說，這隻狗狗小時候很膽小。"
+   "zh": "今年的冠軍狗狗是十歲的 Faith，她的主人說，這隻狗狗小時候很膽小。",
+   "t": [
+    [
+     100.15
+    ],
+    [
+     111.3
+    ]
+   ],
+   "e": [
+    [
+     106.02
+    ],
+    [
+     117.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +151,29 @@
      "With lots of help, and lots of practice, anybody can learn something new."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     123.1,
+     134.9
+    ],
+    [
+     139.14,
+     142.64,
+     145.68
+    ]
+   ],
+   "e": [
+    [
+     134.9,
+     138.79
+    ],
+    [
+     142.21,
+     145.68,
+     152.45
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +195,8 @@
       "en": "I can teach you that too.",
       "zh": "那我也可以教你。"
      }
-    ]
+    ],
+    "t": 160.04
    },
    {
     "word": "teach",
@@ -113,7 +214,8 @@
       "en": "Okay. When can we begin?",
       "zh": "好啊，什麼時候開始？"
      }
-    ]
+    ],
+    "t": 173.52
    },
    {
     "word": "fun",
@@ -127,7 +229,8 @@
       "en": "Then we can move to the beach.",
       "zh": "然後我們可以去海灘。"
      }
-    ]
+    ],
+    "t": 189.5
    },
    {
     "word": "champion",
@@ -165,7 +268,8 @@
       "en": "champion",
       "zh": "冠軍"
      }
-    ]
+    ],
+    "t": 201.18
    }
   ]
  },
@@ -173,18 +277,22 @@
   {
    "q": "How do dogs learn to surf? A: Other dogs teach them B: They go to surfing school C: People surf together with them",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 236.32
   },
   {
    "q": "Where is the World Dog Surfing Championship? A: California B: Australia C: Hawaii",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.1
   },
   {
    "q": "This year, which dog was the best surfer? A: A 5-year-old dog named Kiss B: A 7-year-old dog named Momo C: A 10-year-old dog named Faith",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 264.3
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.956
 }

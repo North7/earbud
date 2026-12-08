@@ -14,7 +14,19 @@
      "Today might be the best holiday ever... it's International Chocolate Day!"
     ]
    ],
-   "zh": "今天是國際巧克力日！"
+   "zh": "今天是國際巧克力日！",
+   "t": [
+    [
+     19.58,
+     21.76
+    ]
+   ],
+   "e": [
+    [
+     20.89,
+     27.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +40,29 @@
      "This is their name because they want to help people learn all about chocolate!"
     ]
    ],
-   "zh": "英國有個巧克力學院！"
+   "zh": "英國有個巧克力學院！",
+   "t": [
+    [
+     27.64,
+     38.84
+    ],
+    [
+     42.16,
+     50.76,
+     53.26
+    ]
+   ],
+   "e": [
+    [
+     38.59,
+     41.39
+    ],
+    [
+     50.19,
+     53.26,
+     59.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +72,21 @@
      "And this year, Taiwan's chocolate was the best!"
     ]
    ],
-   "zh": "他們每一年都會辦巧克力比賽，今年台灣得到金牌！"
+   "zh": "他們每一年都會辦巧克力比賽，今年台灣得到金牌！",
+   "t": [
+    [
+     63.1,
+     71.46,
+     80.12
+    ]
+   ],
+   "e": [
+    [
+     70.95,
+     80.12,
+     85.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +95,19 @@
      "It starts out as a bean on a cocoa tree in Pingtung."
     ]
    ],
-   "zh": "使用的可可豆來自屏東。"
+   "zh": "使用的可可豆來自屏東。",
+   "t": [
+    [
+     91.22,
+     95.44
+    ]
+   ],
+   "e": [
+    [
+     95.44,
+     100.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +116,19 @@
      "Even pink shrimp!"
     ]
    ],
-   "zh": "後來再加上芒果葉、烏龍茶，甚至甜蝦！"
+   "zh": "後來再加上芒果葉、烏龍茶，甚至甜蝦！",
+   "t": [
+    [
+     104.42,
+     112.62
+    ]
+   ],
+   "e": [
+    [
+     112.49,
+     114.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +139,23 @@
      "Super spicy peppers?!"
     ]
    ],
-   "zh": "你覺得還能發明什麼新口味呢？"
+   "zh": "你覺得還能發明什麼新口味呢？",
+   "t": [
+    [
+     120.84,
+     125.88,
+     127.1,
+     128.66
+    ]
+   ],
+   "e": [
+    [
+     125.45,
+     126.95,
+     128.31,
+     130.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +165,21 @@
      "All the way from Taiwan!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     134.16,
+     141.0,
+     146.76
+    ]
+   ],
+   "e": [
+    [
+     140.65,
+     146.76,
+     149.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +205,8 @@
       "en": "No, not really.",
       "zh": "不大喜歡。"
      }
-    ]
+    ],
+    "t": 157.4
    },
    {
     "word": "award",
@@ -121,7 +224,8 @@
       "en": "Yes. Do you think it'll win?",
       "zh": "是的，你覺得會贏嗎？"
      }
-    ]
+    ],
+    "t": 173.9
    },
    {
     "word": "international",
@@ -139,7 +243,8 @@
       "en": "Then you will win.",
       "zh": "那你會贏。"
      }
-    ]
+    ],
+    "t": 193.34
    },
    {
     "word": "far",
@@ -177,7 +282,8 @@
       "en": "far",
       "zh": "遙遠的"
      }
-    ]
+    ],
+    "t": 208.16
    }
   ]
  },
@@ -185,18 +291,22 @@
   {
    "q": "What is an \"academy\"? A: A kind of school B: A kind of chocolate C: A kind of pepper",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 242.54
   },
   {
    "q": "What is the U.K. Academy's big competition called? A: Food Fight B: Choccy Pros C: The Golden Bean Awards",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 255.2
   },
   {
    "q": "Where do they grow cocoa trees in Taiwan? A: Pingtung B: Taipei C: Hsinchu",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.68
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.948
 }

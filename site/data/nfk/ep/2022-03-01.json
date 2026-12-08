@@ -15,7 +15,21 @@
      "We call these dogs \"search and rescue\" dogs."
     ]
    ],
-   "zh": "有一些狗狗會用嗅覺來幫忙找失蹤的人，這種狗叫做搜救犬。"
+   "zh": "有一些狗狗會用嗅覺來幫忙找失蹤的人，這種狗叫做搜救犬。",
+   "t": [
+    [
+     8.89,
+     22.87,
+     30.67
+    ]
+   ],
+   "e": [
+    [
+     22.84,
+     30.67,
+     34.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "But in the U.K., one search and rescue dog got lost…"
     ]
    ],
-   "zh": "在英國有一隻搜救犬失蹤了。"
+   "zh": "在英國有一隻搜救犬失蹤了。",
+   "t": [
+    [
+     43.27
+    ]
+   ],
+   "e": [
+    [
+     48.66
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +59,25 @@
      "Maybe she was playing."
     ]
    ],
-   "zh": "狗狗的名字叫Juno，有一天在散步時，牠跑到草叢裡面。"
+   "zh": "狗狗的名字叫Juno，有一天在散步時，牠跑到草叢裡面。",
+   "t": [
+    [
+     52.43,
+     55.01,
+     60.01,
+     61.49,
+     63.25
+    ]
+   ],
+   "e": [
+    [
+     54.64,
+     60.01,
+     61.3,
+     62.62,
+     64.78
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +88,23 @@
      "They couldn't find her for 5 days!"
     ]
    ],
-   "zh": "大家一直叫 Juno 的名字，但是花了五天還是找不到牠。"
+   "zh": "大家一直叫 Juno 的名字，但是花了五天還是找不到牠。",
+   "t": [
+    [
+     71.63,
+     76.35,
+     79.19,
+     81.05
+    ]
+   ],
+   "e": [
+    [
+     75.88,
+     78.5,
+     80.7,
+     83.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "Drones can fly high in the sky and this drone has a camera."
     ]
    ],
-   "zh": "有人想到可以用無人機來找牠，無人機會飛而且有攝影機。"
+   "zh": "有人想到可以用無人機來找牠，無人機會飛而且有攝影機。",
+   "t": [
+    [
+     89.69,
+     92.89,
+     94.71
+    ]
+   ],
+   "e": [
+    [
+     92.66,
+     94.26,
+     100.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +141,27 @@
      "Usually, a search-and-rescue dog finds people, but this time a drone found a search and rescue dog!"
     ]
    ],
-   "zh": "通常是搜救犬幫忙找人，但這一次是無人機找到搜救犬！"
+   "zh": "通常是搜救犬幫忙找人，但這一次是無人機找到搜救犬！",
+   "t": [
+    [
+     108.21,
+     111.41
+    ],
+    [
+     118.55,
+     121.07
+    ]
+   ],
+   "e": [
+    [
+     111.41,
+     118.08
+    ],
+    [
+     120.98,
+     130.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +174,27 @@
      "They can even help find and rescue people… and dogs!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.87,
+     143.51
+    ],
+    [
+     150.21,
+     151.71
+    ]
+   ],
+   "e": [
+    [
+     143.3,
+     149.96
+    ],
+    [
+     151.38,
+     155.7
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +216,8 @@
       "en": "Rivers can be dangerous, you know.",
       "zh": "河流可能很危險。"
      }
-    ]
+    ],
+    "t": 163.63
    },
    {
     "word": "Search",
@@ -126,7 +239,8 @@
       "en": "No, they didn't.",
       "zh": "沒有。"
      }
-    ]
+    ],
+    "t": 180.13
    },
    {
     "word": "Find",
@@ -144,7 +258,8 @@
       "en": "They found him after just one hour.",
       "zh": "他們只找了一小時就找到他了。"
      }
-    ]
+    ],
+    "t": 197.43
    },
    {
     "word": "Boat",
@@ -178,7 +293,8 @@
       "en": "boat",
       "zh": "船"
      }
-    ]
+    ],
+    "t": 214.05
    }
   ]
  },
@@ -186,18 +302,22 @@
   {
    "q": "What does 'rescue' mean? A: To help and save B: To eat C: To fly high in the sky",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 242.05
   },
   {
    "q": "How do some dogs help find lost people? A: They use drones B: They use their noses to smell C: They can see underwater",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 255.28
   },
   {
    "q": "How did the drone help find Juno? A: People saw Juno with the drone's camera B: The drone got a boat to rescue Juno C: The drone knows how to talk to dogs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.14
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.93
 }

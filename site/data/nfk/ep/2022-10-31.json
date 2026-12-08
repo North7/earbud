@@ -20,7 +20,31 @@
      "Or, maybe you think of bats, or witches."
     ]
    ],
-   "zh": "聽到萬聖節，你想到甚麼呢？鬼、蝙蝠，還是巫婆？"
+   "zh": "聽到萬聖節，你想到甚麼呢？鬼、蝙蝠，還是巫婆？",
+   "t": [
+    [
+     19.33,
+     20.13,
+     22.37
+    ],
+    [
+     24.05,
+     27.85,
+     31.15
+    ]
+   ],
+   "e": [
+    [
+     19.92,
+     21.78,
+     24.05
+    ],
+    [
+     27.85,
+     30.6,
+     35.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +55,23 @@
      "Today, I want to tell you about a really interesting pumpkin."
     ]
    ],
-   "zh": "我今天想要講一個南瓜的故事。"
+   "zh": "我今天想要講一個南瓜的故事。",
+   "t": [
+    [
+     41.69
+    ],
+    [
+     45.99
+    ]
+   ],
+   "e": [
+    [
+     45.62
+    ],
+    [
+     51.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,23 @@
      "If you cut a hole in that pumpkin, a person could sit in it."
     ]
    ],
-   "zh": "這個南瓜超級大，有384公斤！裡面如果挖洞，可以坐一個人。"
+   "zh": "這個南瓜超級大，有384公斤！裡面如果挖洞，可以坐一個人。",
+   "t": [
+    [
+     54.67,
+     57.09,
+     60.57,
+     64.47
+    ]
+   ],
+   "e": [
+    [
+     57.09,
+     60.06,
+     64.02,
+     69.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +112,29 @@
      "He traveled 11 hours down a river!"
     ]
    ],
-   "zh": "一個美國人 DuaneHansen把種出來的南瓜挖洞當成船，還用塑膠的槳，順著河流划了11個小時！"
+   "zh": "一個美國人 DuaneHansen把種出來的南瓜挖洞當成船，還用塑膠的槳，順著河流划了11個小時！",
+   "t": [
+    [
+     77.65
+    ],
+    [
+     82.59,
+     87.99,
+     93.51,
+     96.41
+    ]
+   ],
+   "e": [
+    [
+     82.59
+    ],
+    [
+     87.76,
+     93.32,
+     96.22,
+     100.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,25 @@
      "He floated in that pumpkin for 61 kilometers!"
     ]
    ],
-   "zh": "他為什麼要這樣做呢？因為他想要打破世界紀錄。他坐在南瓜裏面漂了 61 公里！"
+   "zh": "他為什麼要這樣做呢？因為他想要打破世界紀錄。他坐在南瓜裏面漂了 61 公里！",
+   "t": [
+    [
+     110.77,
+     116.05,
+     118.57,
+     120.27,
+     122.41
+    ]
+   ],
+   "e": [
+    [
+     115.96,
+     118.42,
+     120.27,
+     122.18,
+     126.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +173,19 @@
      "In 2016, another American man paddled for about 40 kilometers down a river."
     ]
    ],
-   "zh": "上一個世界紀錄在 2016 年，有一個人用南瓜划了 40 公里。"
+   "zh": "上一個世界紀錄在 2016 年，有一個人用南瓜划了 40 公里。",
+   "t": [
+    [
+     136.59,
+     140.87
+    ]
+   ],
+   "e": [
+    [
+     140.74,
+     147.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +194,19 @@
      "I think I'll just eat pumpkin pie instead."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.97,
+     157.55
+    ]
+   ],
+   "e": [
+    [
+     157.38,
+     160.9
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +224,8 @@
       "en": "Pumpkin soup, my favorite soup!",
       "zh": "南瓜湯，我最喜歡的湯！"
      }
-    ]
+    ],
+    "t": 168.57
    },
    {
     "word": "use",
@@ -118,7 +239,8 @@
       "en": "But I'd like to eat it, not to sit on it.",
       "zh": "但是我想吃它，而不是坐在上面。"
      }
-    ]
+    ],
+    "t": 179.59
    },
    {
     "word": "float",
@@ -136,7 +258,8 @@
       "en": "And there's a person inside!",
       "zh": "裡面還有一個人！"
      }
-    ]
+    ],
+    "t": 194.19
    },
    {
     "word": "river",
@@ -170,7 +293,8 @@
       "en": "river",
       "zh": "河流"
      }
-    ]
+    ],
+    "t": 210.57
    }
   ]
  },
@@ -178,18 +302,22 @@
   {
    "q": "Where did the man get the pumpkin from? A: He bought it at a store B: He found it near a river C: He grew it in his garden",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 243.94
   },
   {
    "q": "What record did he break? A: Growing the biggest pumpkin in America B: Traveling the farthest in a pumpkin boat C: Eating the most pumpkin pie",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 258.29
   },
   {
    "q": "How far did he paddle in the pumpkin? A: About 40 kilometers B: About 60 kilometers C: Nearly 400 kilometers",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 274.06
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.974
 }

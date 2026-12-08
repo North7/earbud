@@ -16,7 +16,25 @@
      "Weak lungs can make breathing hard!"
     ]
    ],
-   "zh": "肺是人體的呼吸器官，而髒空氣會讓肺變得虛弱，影響呼吸和日常活動。"
+   "zh": "肺是人體的呼吸器官，而髒空氣會讓肺變得虛弱，影響呼吸和日常活動。",
+   "t": [
+    [
+     20.98,
+     24.14,
+     33.22,
+     36.9,
+     40.92
+    ]
+   ],
+   "e": [
+    [
+     24.14,
+     32.51,
+     36.27,
+     40.45,
+     44.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +48,29 @@
      "They did this for five years."
     ]
    ],
-   "zh": "英國科學家研究了3400個孩童的肺部健康。這些兒童一半住在大城市，其他的住在小鎮。這個研究長達5年，每年檢測孩童的呼吸狀況。"
+   "zh": "英國科學家研究了3400個孩童的肺部健康。這些兒童一半住在大城市，其他的住在小鎮。這個研究長達5年，每年檢測孩童的呼吸狀況。",
+   "t": [
+    [
+     52.72,
+     59.8,
+     64.34,
+     67.6,
+     69.9,
+     72.7,
+     78.38
+    ]
+   ],
+   "e": [
+    [
+     59.63,
+     64.09,
+     67.35,
+     69.67,
+     72.7,
+     78.29,
+     80.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,25 @@
      "The city’s air got cleaner and cleaner!"
     ]
    ],
-   "zh": "一開始，小鎮的空氣比較乾淨，但大都市的政府開始向排放廢氣的車輛收費。這減少了開車的人數，空氣也開始變乾淨。"
+   "zh": "一開始，小鎮的空氣比較乾淨，但大都市的政府開始向排放廢氣的車輛收費。這減少了開車的人數，空氣也開始變乾淨。",
+   "t": [
+    [
+     98.5,
+     104.18,
+     109.55,
+     117.05,
+     120.97
+    ]
+   ],
+   "e": [
+    [
+     104.17,
+     107.79,
+     115.62,
+     120.8,
+     124.74
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +110,21 @@
      "Now, they can run, play, and breathe like the town kids!"
     ]
    ],
-   "zh": "現在，都市孩童的肺變得更強壯，可以跟小鎮孩童一樣自在跑跳了。"
+   "zh": "現在，都市孩童的肺變得更強壯，可以跟小鎮孩童一樣自在跑跳了。",
+   "t": [
+    [
+     139.63,
+     144.67,
+     149.07
+    ]
+   ],
+   "e": [
+    [
+     144.67,
+     148.72,
+     153.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +132,17 @@
      "So the next time you take a deep breath, remember: clean air is very important!!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     162.45
+    ]
+   ],
+   "e": [
+    [
+     171.12
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -82,7 +164,8 @@
       "en": "Ok, we can stop here.",
       "zh": "好吧，我們可以在這裡停下。"
      }
-    ]
+    ],
+    "t": 178.73
    },
    {
     "word": "stronger",
@@ -100,7 +183,8 @@
       "en": "Because we want to get stronger.",
       "zh": "因為我們想要更強壯。"
      }
-    ]
+    ],
+    "t": 198.67
    },
    {
     "word": "body",
@@ -114,7 +198,8 @@
       "en": "You're fine!",
       "zh": "你沒事啦。"
      }
-    ]
+    ],
+    "t": 213.89
    },
    {
     "word": "healthy",
@@ -140,7 +225,8 @@
       "en": "breathe",
       "zh": "呼吸    stronger更強壯    body身體    healthy健康的"
      }
-    ]
+    ],
+    "t": 224.03
    }
   ]
  },
@@ -152,7 +238,8 @@
     "Dirty cars",
     "Experts"
    ],
-   "a": 0
+   "a": 0,
+   "t": 266.05
   },
   {
    "q": "Who did the scientists study?",
@@ -161,7 +248,8 @@
     "6 to 9-year-old kids",
     "60 to 90-year-old adults"
    ],
-   "a": 1
+   "a": 1,
+   "t": 274.75
   },
   {
    "q": "What is happening to the city's air?",
@@ -170,9 +258,11 @@
     "It is getting dirtier.",
     "It is getting wetter."
    ],
-   "a": 0
+   "a": 0,
+   "t": 292.14
   }
  ],
  "rssTitle": "Clean Air Helps Kids’ Lungs",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261007NK.mp3"
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261007NK.mp3",
+ "aligned": 0.919
 }

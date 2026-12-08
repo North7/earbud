@@ -14,7 +14,19 @@
      "It's a time when some people stop driving their cars for a whole day."
     ]
    ],
-   "zh": "今天是世界無車日！"
+   "zh": "今天是世界無車日！",
+   "t": [
+    [
+     20.2,
+     24.64
+    ]
+   ],
+   "e": [
+    [
+     23.99,
+     27.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "Like in California… they want to stop selling gas cars by 2035."
     ]
    ],
-   "zh": "汽車製造了很多污染。美國加州想從2035年以後不賣燃油車了。"
+   "zh": "汽車製造了很多污染。美國加州想從2035年以後不賣燃油車了。",
+   "t": [
+    [
+     27.26,
+     29.88,
+     45.53
+    ]
+   ],
+   "e": [
+    [
+     29.88,
+     45.12,
+     52.82
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +60,21 @@
      "They will still sell cars that use electricity, of course."
     ]
    ],
-   "zh": "不是所有車都不賣了，他們還會賣電動車。"
+   "zh": "不是所有車都不賣了，他們還會賣電動車。",
+   "t": [
+    [
+     61.95,
+     66.37,
+     72.97
+    ]
+   ],
+   "e": [
+    [
+     66.08,
+     72.34,
+     76.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "This means the air in these places will be cleaner."
     ]
    ],
-   "zh": "美國有一些地方也想要不賣燃油車，這樣空氣會比較乾淨。"
+   "zh": "美國有一些地方也想要不賣燃油車，這樣空氣會比較乾淨。",
+   "t": [
+    [
+     82.27,
+     88.61
+    ]
+   ],
+   "e": [
+    [
+     87.98,
+     93.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +111,33 @@
      "California."
     ]
    ],
-   "zh": "現在台灣也想要這樣做，不過會從2040年開始，比加州慢五年。"
+   "zh": "現在台灣也想要這樣做，不過會從2040年開始，比加州慢五年。",
+   "t": [
+    [
+     102.94,
+     109.96,
+     110.92,
+     112.66,
+     117.5,
+     123.14
+    ],
+    [
+     125.14
+    ]
+   ],
+   "e": [
+    [
+     109.47,
+     110.65,
+     112.11,
+     117.17,
+     122.73,
+     125.14
+    ],
+    [
+     126.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +149,25 @@
      "Free Day everybody!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.9,
+     141.6
+    ],
+    [
+     144.66
+    ]
+   ],
+   "e": [
+    [
+     141.27,
+     144.66
+    ],
+    [
+     146.19
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +193,8 @@
       "en": "",
       "zh": "他們也賣小孩用的可愛小腳踏車。"
      }
-    ]
+    ],
+    "t": 159.04
    },
    {
     "word": "stop",
@@ -119,7 +216,8 @@
       "en": "Oh, yes.",
       "zh": "是的。"
      }
-    ]
+    ],
+    "t": 174.14
    },
    {
     "word": "drive",
@@ -137,7 +235,8 @@
       "en": "I feel free when driving.",
       "zh": "我開車的時候覺得很自由。"
      }
-    ]
+    ],
+    "t": 189.38
    },
    {
     "word": "ban",
@@ -175,7 +274,8 @@
       "en": "ban",
       "zh": "禁止"
      }
-    ]
+    ],
+    "t": 205.24
    }
   ]
  },
@@ -183,18 +283,22 @@
   {
    "q": "What happens on World Car Free Day? A: Some people stop selling cars B: Some people stop buying cars C: Some people stop driving cars",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 237.82
   },
   {
    "q": "Where do they want to stop selling gas cars? A: California B: France C: India",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.12
   },
   {
    "q": "When do they want to stop selling gas cars? A: By next August B: By 2035 C: By 2040",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.75
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.903
 }

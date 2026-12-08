@@ -13,7 +13,17 @@
      "At my grandma's house, there is a big garden, where she grows potatoes, tomatoes and greens."
     ]
    ],
-   "zh": "我奶奶家有一個大菜園，她會種馬鈴薯、番茄，跟蔬菜！"
+   "zh": "我奶奶家有一個大菜園，她會種馬鈴薯、番茄，跟蔬菜！",
+   "t": [
+    [
+     19.1
+    ]
+   ],
+   "e": [
+    [
+     28.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +33,21 @@
      "What can I do?"
     ]
    ],
-   "zh": "但我住在城市，房子很小，家裡沒有菜園怎麼辦？"
+   "zh": "但我住在城市，房子很小，家裡沒有菜園怎麼辦？",
+   "t": [
+    [
+     29.94,
+     38.04,
+     42.6
+    ]
+   ],
+   "e": [
+    [
+     31.79,
+     42.37,
+     43.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +61,29 @@
      "What can all of these people eat?"
     ]
    ],
-   "zh": "非洲有一個城市叫奈洛比，很多人從鄉下到這個城市生活，但人這麼多，很擁擠、土地很少，不夠種菜，那這些人要吃甚麼呢？"
+   "zh": "非洲有一個城市叫奈洛比，很多人從鄉下到這個城市生活，但人這麼多，很擁擠、土地很少，不夠種菜，那這些人要吃甚麼呢？",
+   "t": [
+    [
+     49.34,
+     55.3
+    ],
+    [
+     61.56,
+     64.04,
+     69.0
+    ]
+   ],
+   "e": [
+    [
+     55.3,
+     61.37
+    ],
+    [
+     63.27,
+     68.49,
+     70.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,19 @@
      "They might plant some potatoes on the balcony, or grow some tomatoes right by the kitchen window."
     ]
    ],
-   "zh": "最近，奈洛比很多人在家裡種了小菜園！他們會在陽台種馬鈴薯，或是在廚房窗戶邊種番茄。"
+   "zh": "最近，奈洛比很多人在家裡種了小菜園！他們會在陽台種馬鈴薯，或是在廚房窗戶邊種番茄。",
+   "t": [
+    [
+     86.82,
+     94.24
+    ]
+   ],
+   "e": [
+    [
+     94.11,
+     102.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "They can save time and money."
     ]
    ],
-   "zh": "這樣他們不用去超市了，很省錢又很方便！"
+   "zh": "這樣他們不用去超市了，很省錢又很方便！",
+   "t": [
+    [
+     112.82,
+     116.08,
+     121.4
+    ]
+   ],
+   "e": [
+    [
+     115.61,
+     120.93,
+     123.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "People with home gardens don't have to worry about harmful chemicals on their vegetables."
     ]
    ],
-   "zh": "而且還不用擔心蔬菜上面有農藥！"
+   "zh": "而且還不用擔心蔬菜上面有農藥！",
+   "t": [
+    [
+     129.36,
+     134.02
+    ]
+   ],
+   "e": [
+    [
+     133.49,
+     140.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +159,21 @@
      "We can grow some healthy food right in our own homes."
     ]
    ],
-   "zh": "其實不用很多空間，就可以在家裡種一些植物了。"
+   "zh": "其實不用很多空間，就可以在家裡種一些植物了。",
+   "t": [
+    [
+     145.14,
+     147.82,
+     150.34
+    ]
+   ],
+   "e": [
+    [
+     147.69,
+     150.34,
+     155.33
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +195,8 @@
       "en": "But I can grow my own food.",
       "zh": "但是我可以自己種食物。"
      }
-    ]
+    ],
+    "t": 170.28
    },
    {
     "word": "grow",
@@ -115,7 +214,8 @@
       "en": "I want to grow more.",
       "zh": "我想要種更多。"
      }
-    ]
+    ],
+    "t": 188.4
    },
    {
     "word": "garden",
@@ -129,7 +229,8 @@
       "en": "There are vegetable gardens in the city, too.",
       "zh": "城市裡也有菜園啊。"
      }
-    ]
+    ],
+    "t": 202.18
    },
    {
     "word": "space",
@@ -163,7 +264,8 @@
       "en": "space",
       "zh": "空間"
      }
-    ]
+    ],
+    "t": 214.68
    }
   ]
  },
@@ -171,18 +273,22 @@
   {
    "q": "Where is the city of Nairobi? A: Asia B: Africa C: Australia",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 248.06
   },
   {
    "q": "Where are people planting small gardens? A: By the street B: At the market C: In their homes",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 259.04
   },
   {
    "q": "Why are small gardens convenient? A: They can make your house bigger B: They can help you in school C: They save time and money",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 272.77
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

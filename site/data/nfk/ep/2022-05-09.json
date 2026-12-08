@@ -14,7 +14,19 @@
      "A judge makes decisions about important things, like new laws."
     ]
    ],
-   "zh": "法官要做出很多判決。"
+   "zh": "法官要做出很多判決。",
+   "t": [
+    [
+     17.47,
+     24.19
+    ]
+   ],
+   "e": [
+    [
+     23.96,
+     29.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,19 @@
      "They make all the final decisions."
     ]
    ],
-   "zh": "美國最高法院有九位大法官，負責做最終的判決。"
+   "zh": "美國最高法院有九位大法官，負責做最終的判決。",
+   "t": [
+    [
+     33.39,
+     40.59
+    ]
+   ],
+   "e": [
+    [
+     40.38,
+     43.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +60,27 @@
      "Women should be judges too!"
     ]
    ],
-   "zh": "有很長一段時間，大法官都是男性。這樣不公平，女性應該也可以擔任這個職位才對。"
+   "zh": "有很長一段時間，大法官都是男性。這樣不公平，女性應該也可以擔任這個職位才對。",
+   "t": [
+    [
+     50.61
+    ],
+    [
+     53.79,
+     58.33,
+     60.49
+    ]
+   ],
+   "e": [
+    [
+     53.4
+    ],
+    [
+     57.98,
+     60.28,
+     62.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "But that's not fair either!"
     ]
    ],
-   "zh": "而且這些法官都是白人，也不公平！"
+   "zh": "而且這些法官都是白人，也不公平！",
+   "t": [
+    [
+     73.59,
+     78.27
+    ]
+   ],
+   "e": [
+    [
+     78.08,
+     80.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +113,25 @@
      "Not just men… and DEFINITELY not just white men!"
     ]
    ],
-   "zh": "所以，最高法院也應該要有不同族群跟性別的法官。"
+   "zh": "所以，最高法院也應該要有不同族群跟性別的法官。",
+   "t": [
+    [
+     84.25
+    ],
+    [
+     92.67,
+     98.65
+    ]
+   ],
+   "e": [
+    [
+     92.44
+    ],
+    [
+     98.36,
+     102.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +140,19 @@
      "In 2021, there were three women on the Supreme Court… but in 2022, a new woman judge joined the court."
     ]
    ],
-   "zh": "去年最高法院有三位女性大法官。今年將有一位新的女性大法官加入。"
+   "zh": "去年最高法院有三位女性大法官。今年將有一位新的女性大法官加入。",
+   "t": [
+    [
+     110.29,
+     112.13
+    ]
+   ],
+   "e": [
+    [
+     112.13,
+     123.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +161,19 @@
      "Her name is Kentanji Brown Jackson, the first black woman Supreme Court judge!"
     ]
    ],
-   "zh": "她名字是Kentanji Brown Jackson，是第一位黑人女性大法官！"
+   "zh": "她名字是Kentanji Brown Jackson，是第一位黑人女性大法官！",
+   "t": [
+    [
+     133.33,
+     135.95
+    ]
+   ],
+   "e": [
+    [
+     135.94,
+     142.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -87,7 +185,25 @@
      "Welcome, Supreme Court Judge Jackson!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.41,
+     150.87
+    ],
+    [
+     161.27
+    ]
+   ],
+   "e": [
+    [
+     150.66,
+     161.27
+    ],
+    [
+     164.42
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +221,8 @@
       "en": "I can't. I have something important to do.",
       "zh": "不行，我有重要事情要做。"
      }
-    ]
+    ],
+    "t": 164.42
    },
    {
     "word": "fair",
@@ -127,7 +244,8 @@
       "en": "",
       "zh": "我們做同樣的工作，但是他拿到兩百塊，我只拿到一百。"
      }
-    ]
+    ],
+    "t": 167.57
    },
    {
     "word": "man",
@@ -145,7 +263,8 @@
       "en": "What? Let me take a look.",
       "zh": "什麼? 我來看看。"
      }
-    ]
+    ],
+    "t": 202.57
    },
    {
     "word": "final",
@@ -183,7 +302,8 @@
       "en": "final",
       "zh": "最後的"
      }
-    ]
+    ],
+    "t": 223.17
    }
   ]
  },
@@ -191,18 +311,22 @@
   {
    "q": "What is the Supreme Court? A: America's top court B: A place to play basketball C: A police station",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 250.05
   },
   {
    "q": "How many judges are on the Supreme Court? A: 9 B: 6 C: 906",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.19
   },
   {
    "q": "Judge Kentanji Brown Jackson is the________? A: The first black woman Supreme Court judge B: The first child Supreme Court judge C: The first white man Supreme Court judge",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.77
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.909
 }

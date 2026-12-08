@@ -13,7 +13,17 @@
      "What kind of animal or bug has the most legs?"
     ]
    ],
-   "zh": "哪一種動物有最多隻腳呢？"
+   "zh": "哪一種動物有最多隻腳呢？",
+   "t": [
+    [
+     20.02
+    ]
+   ],
+   "e": [
+    [
+     24.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "Let's see… people have two legs, dogs have four legs, cats also have four legs."
     ]
    ],
-   "zh": "人類有兩隻腳，狗跟貓有四隻腳。"
+   "zh": "人類有兩隻腳，狗跟貓有四隻腳。",
+   "t": [
+    [
+     28.68
+    ]
+   ],
+   "e": [
+    [
+     36.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +49,17 @@
      "Cockroaches… ew, I hate cockroaches… they have six legs."
     ]
    ],
-   "zh": "我討厭的蟑螂，有六隻腳。"
+   "zh": "我討厭的蟑螂，有六隻腳。",
+   "t": [
+    [
+     43.32
+    ]
+   ],
+   "e": [
+    [
+     48.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +67,17 @@
      "And spiders have eight legs."
     ]
    ],
-   "zh": "蜘蛛有八隻腳。"
+   "zh": "蜘蛛有八隻腳。",
+   "t": [
+    [
+     53.06
+    ]
+   ],
+   "e": [
+    [
+     55.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +87,21 @@
      "The bug that has over one thousand legs is called a millipede."
     ]
    ],
-   "zh": "你聽說過千足蟲嗎？這種蟲類就是馬陸。"
+   "zh": "你聽說過千足蟲嗎？這種蟲類就是馬陸。",
+   "t": [
+    [
+     58.0,
+     64.66,
+     66.06
+    ]
+   ],
+   "e": [
+    [
+     64.35,
+     65.85,
+     72.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +110,19 @@
      "They found it in Australia."
     ]
    ],
-   "zh": "科學家在澳洲發現，有一種馬陸生活在六十公尺深的地底。"
+   "zh": "科學家在澳洲發現，有一種馬陸生活在六十公尺深的地底。",
+   "t": [
+    [
+     76.6,
+     91.08
+    ]
+   ],
+   "e": [
+    [
+     90.91,
+     93.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +130,17 @@
      "This bug is less than ten centimeters long - that is shorter than the length of a pencil - but it actually has more than one thousand legs… it has one thousand and thirty-six legs."
     ]
    ],
-   "zh": "這種馬陸不到十公分長，但一共有一千零三十六隻腳！"
+   "zh": "這種馬陸不到十公分長，但一共有一千零三十六隻腳！",
+   "t": [
+    [
+     101.9
+    ]
+   ],
+   "e": [
+    [
+     119.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +152,25 @@
      "But experts say that's okay because if it lives underground, it doesn't really need them!"
     ]
    ],
-   "zh": "因為住在地底下，沒有眼睛也沒有關係！"
+   "zh": "因為住在地底下，沒有眼睛也沒有關係！",
+   "t": [
+    [
+     126.56
+    ],
+    [
+     134.52,
+     136.46
+    ]
+   ],
+   "e": [
+    [
+     134.13
+    ],
+    [
+     136.46,
+     145.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +179,19 @@
      "I can't imagine having that many legs, I would probably trip over myself all the time!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.86,
+     152.56
+    ]
+   ],
+   "e": [
+    [
+     152.56,
+     159.49
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +209,8 @@
       "en": "No, I can't. I have short legs, you know.",
       "zh": "我沒辦法。我的腿短，你要知道。"
      }
-    ]
+    ],
+    "t": 166.45
    },
    {
     "word": "Meter",
@@ -129,7 +236,8 @@
       "en": "",
       "zh": "對，不過是一千公尺賽跑，不是一百。"
      }
-    ]
+    ],
+    "t": 178.89
    },
    {
     "word": "Underground",
@@ -143,7 +251,8 @@
       "en": "Yeah, like ants and mice.",
       "zh": "對，比如說螞蟻和老鼠。"
      }
-    ]
+    ],
+    "t": 202.25
    },
    {
     "word": "Kind",
@@ -177,7 +286,8 @@
       "en": "kind",
       "zh": "種類"
      }
-    ]
+    ],
+    "t": 213.91
    }
   ]
  },
@@ -189,7 +299,8 @@
     "A centipede",
     "A millipede"
    ],
-   "a": 2
+   "a": 2,
+   "t": 245.35
   },
   {
    "q": "How many legs does the new insect have?",
@@ -198,7 +309,8 @@
     "One thousand",
     "One thousand and thirty-six"
    ],
-   "a": 2
+   "a": 2,
+   "t": 258.63
   },
   {
    "q": "What doesn't this new insect have?",
@@ -207,8 +319,10 @@
     "A mouth",
     "Legs"
    ],
-   "a": 0
+   "a": 0,
+   "t": 273.43
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.896
 }

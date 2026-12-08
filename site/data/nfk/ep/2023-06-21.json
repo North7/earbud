@@ -16,7 +16,23 @@
      "Lots of musicians sing and play music."
     ]
    ],
-   "zh": "夏天是音樂節的時候！很多歌手會在音樂節唱歌表演。"
+   "zh": "夏天是音樂節的時候！很多歌手會在音樂節唱歌表演。",
+   "t": [
+    [
+     20.4,
+     21.9,
+     29.56,
+     32.56
+    ]
+   ],
+   "e": [
+    [
+     21.67,
+     25.37,
+     32.33,
+     35.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "There are pop festivals, hip-hop festivals, jazz festivals, rock festivals, classical music festivals, folk festivals, blues festivals, reggae festivals..."
     ]
    ],
-   "zh": "音樂節有好多種，流行音樂、嘻哈、爵士樂、搖滾、古典音樂、民謠、藍調、雷鬼音樂節等等..."
+   "zh": "音樂節有好多種，流行音樂、嘻哈、爵士樂、搖滾、古典音樂、民謠、藍調、雷鬼音樂節等等...",
+   "t": [
+    [
+     41.32,
+     43.7,
+     47.16
+    ]
+   ],
+   "e": [
+    [
+     43.63,
+     47.05,
+     57.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +69,27 @@
      "But people pay to go to Ossyfest…"
     ]
    ],
-   "zh": "英國一個小鎮 Oswaldtwistle 舉辦了特別的音樂節，叫做 Ossyfest。今年有 40個音樂家會表演。他們免費表演，但是觀眾要付費。"
+   "zh": "英國一個小鎮 Oswaldtwistle 舉辦了特別的音樂節，叫做 Ossyfest。今年有 40個音樂家會表演。他們免費表演，但是觀眾要付費。",
+   "t": [
+    [
+     67.58,
+     71.08,
+     73.92,
+     78.08,
+     80.8,
+     83.7
+    ]
+   ],
+   "e": [
+    [
+     71.01,
+     72.37,
+     77.69,
+     80.8,
+     83.7,
+     86.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,23 @@
      "Ossyfest saved their parents thousands of dollars."
     ]
    ],
-   "zh": "這些錢去哪裡呢？都幫當地的孩子付了音樂課的學費，去年有 400位小朋友免費上音樂課，幫爸爸媽媽省了好多錢！"
+   "zh": "這些錢去哪裡呢？都幫當地的孩子付了音樂課的學費，去年有 400位小朋友免費上音樂課，幫爸爸媽媽省了好多錢！",
+   "t": [
+    [
+     100.48,
+     104.26,
+     108.44,
+     115.46
+    ]
+   ],
+   "e": [
+    [
+     104.19,
+     108.44,
+     114.69,
+     118.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "Maybe the kids will play at Ossyfest someday!"
     ]
    ],
-   "zh": "Ossyfest 的音樂家希望這些孩子以後也可以自己創作音樂，說不定還可以回來"
+   "zh": "Ossyfest 的音樂家希望這些孩子以後也可以自己創作音樂，說不定還可以回來",
+   "t": [
+    [
+     133.04,
+     137.6
+    ]
+   ],
+   "e": [
+    [
+     137.6,
+     141.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +153,33 @@
      "Maybe you'll play at a music festival someday too!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     145.08
+    ],
+    [
+     152.56,
+     156.1
+    ],
+    [
+     162.2,
+     165.7
+    ]
+   ],
+   "e": [
+    [
+     152.56
+    ],
+    [
+     155.47,
+     161.81
+    ],
+    [
+     165.43,
+     169.35
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -97,7 +201,8 @@
       "en": "It's a lot of fun.",
       "zh": "它很好玩的。"
      }
-    ]
+    ],
+    "t": 193.54
    },
    {
     "word": "musician",
@@ -123,7 +228,8 @@
       "en": "You can choose the one you like.",
       "zh": "你可以選喜歡的。"
      }
-    ]
+    ],
+    "t": 196.9
    },
    {
     "word": "pay",
@@ -141,7 +247,8 @@
       "en": "From about 500 to thousands of NT.",
       "zh": "從五百塊左右到好幾千台幣。"
      }
-    ]
+    ],
+    "t": 210.9
    },
    {
     "word": "someday",
@@ -175,7 +282,8 @@
       "en": "someday",
       "zh": "有一天"
      }
-    ]
+    ],
+    "t": 225.68
    }
   ]
  },
@@ -183,18 +291,22 @@
   {
    "q": "Where in the UK is Ossyfest? A: Fizzel Wizzel B: Oswaldtwistle C: Lethal Bizzle",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 254.72
   },
   {
    "q": "How many music classes did Ossyfest pay for last year? A: 40 B: 400 C: 440",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 266.8
   },
   {
    "q": "What day is today? A: Make Music Day B: Christmas Day C: Monday",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 279.56
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.828
 }

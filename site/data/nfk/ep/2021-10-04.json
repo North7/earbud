@@ -23,7 +23,37 @@
      "And now"
     ]
    ],
-   "zh": "he's five years old! 小Harvey開始登山健行時才四歲，現在五歲了。"
+   "zh": "he's five years old! 小Harvey開始登山健行時才四歲，現在五歲了。",
+   "t": [
+    [
+     21.08
+    ],
+    [
+     27.14,
+     38.64
+    ],
+    [
+     47.5,
+     50.02,
+     57.48,
+     61.48
+    ]
+   ],
+   "e": [
+    [
+     27.14
+    ],
+    [
+     38.05,
+     41.19
+    ],
+    [
+     50.01,
+     57.05,
+     60.91,
+     62.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +62,19 @@
      "The trail is in the mountains and it's more than 3,500 kilometers long!"
     ]
    ],
-   "zh": "Harvey跟他家人走過的山路一共3500多公里。 Wow! That's a long way!"
+   "zh": "Harvey跟他家人走過的山路一共3500多公里。 Wow! That's a long way!",
+   "t": [
+    [
+     72.22,
+     78.2
+    ]
+   ],
+   "e": [
+    [
+     77.19,
+     86.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +83,19 @@
      "That's a lot of work!"
     ]
    ],
-   "zh": "他們每天晚上睡在帳篷裡，白天要自己揹食物跟水走山路，很辛苦吧！"
+   "zh": "他們每天晚上睡在帳篷裡，白天要自己揹食物跟水走山路，很辛苦吧！",
+   "t": [
+    [
+     87.26,
+     106.82
+    ]
+   ],
+   "e": [
+    [
+     106.33,
+     108.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "But he says he still wants to keep hiking!"
     ]
    ],
-   "zh": "現在Harvey開始上幼稚園了，不過他還是想繼續登山健行。"
+   "zh": "現在Harvey開始上幼稚園了，不過他還是想繼續登山健行。",
+   "t": [
+    [
+     117.96,
+     124.22
+    ]
+   ],
+   "e": [
+    [
+     123.51,
+     128.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +130,29 @@
      "Harvey and his parents are really cool people!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     136.9,
+     138.82,
+     143.64
+    ],
+    [
+     146.0,
+     146.42
+    ]
+   ],
+   "e": [
+    [
+     138.37,
+     142.73,
+     144.35
+    ],
+    [
+     146.5,
+     149.75
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +174,8 @@
       "en": "No, on Big Snow Mountain.",
       "zh": "不是，是在大雪山。"
      }
-    ]
+    ],
+    "t": 159.46
    },
    {
     "word": "Month",
@@ -100,7 +189,8 @@
       "en": "I did. I want to hike there every month.",
       "zh": "沒錯，我想每個月都去那兒健行。"
      }
-    ]
+    ],
+    "t": 175.16
    },
    {
     "word": "Family",
@@ -118,7 +208,8 @@
       "en": "",
       "zh": "我也是。去新的地方跟家人一起比較好玩。"
      }
-    ]
+    ],
+    "t": 191.74
    },
    {
     "word": "Carry",
@@ -152,7 +243,8 @@
       "en": "carry",
       "zh": "攜帶"
      }
-    ]
+    ],
+    "t": 207.3
    }
   ]
  },
@@ -160,18 +252,22 @@
   {
    "q": "How long did Harvey and his family go hiking for? A: About seven days B: About seven years C: About seven months",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 235.52
   },
   {
    "q": "How long was their hike? A: More than 3,500 kilometers B: More than 500 meters C: More than 10,000 kilometers",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 252.94
   },
   {
    "q": "How old was Harvey when they started hiking? A: 40 years old B: Four years old C: Six years old",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.22
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.959
 }

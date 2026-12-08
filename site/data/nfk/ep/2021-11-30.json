@@ -14,7 +14,19 @@
      "The building is really cool… it looks like it was made by aliens!"
     ]
    ],
-   "zh": "新的高雄流行音樂中心，看起來好像外星人蓋的建築！"
+   "zh": "新的高雄流行音樂中心，看起來好像外星人蓋的建築！",
+   "t": [
+    [
+     20.73,
+     24.97
+    ]
+   ],
+   "e": [
+    [
+     24.82,
+     30.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "5,000 people can fit inside… and 8,000 people can fit outside."
     ]
    ],
-   "zh": "室內可以容納五千人，室外則可以有八千人。"
+   "zh": "室內可以容納五千人，室外則可以有八千人。",
+   "t": [
+    [
+     38.31
+    ],
+    [
+     47.29
+    ]
+   ],
+   "e": [
+    [
+     46.88
+    ],
+    [
+     54.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +63,21 @@
      "It makes the area look cool."
     ]
    ],
-   "zh": "流行音樂中心位在港口和愛河邊，晚上會有彩色燈光照射，看起來很酷！"
+   "zh": "流行音樂中心位在港口和愛河邊，晚上會有彩色燈光照射，看起來很酷！",
+   "t": [
+    [
+     62.88,
+     69.82,
+     75.14
+    ]
+   ],
+   "e": [
+    [
+     69.37,
+     74.99,
+     77.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +86,19 @@
      "Maybe some famous DJ will have a show there!"
     ]
    ],
-   "zh": "搖滾樂團、流行歌手或各種音樂表演，未來都可能會在那裡登場。"
+   "zh": "搖滾樂團、流行歌手或各種音樂表演，未來都可能會在那裡登場。",
+   "t": [
+    [
+     86.68,
+     107.42
+    ]
+   ],
+   "e": [
+    [
+     107.15,
+     111.59
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +107,19 @@
      "It is going to be a really cool place for all kinds of music shows in the city!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     122.85,
+     128.35
+    ]
+   ],
+   "e": [
+    [
+     128.1,
+     134.56
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -75,7 +141,8 @@
       "en": "",
       "zh": "我比較喜歡爵士。它是我最愛的音樂種類。"
      }
-    ]
+    ],
+    "t": 142.55
    },
    {
     "word": "Indoor",
@@ -97,7 +164,8 @@
       "en": "",
       "zh": "不過有時候室內的地方，比如說餐廳也不錯。"
      }
-    ]
+    ],
+    "t": 157.99
    },
    {
     "word": "Show",
@@ -115,7 +183,8 @@
       "en": "At the new music center.",
       "zh": "在新的音樂中心。"
      }
-    ]
+    ],
+    "t": 179.61
    },
    {
     "word": "Building",
@@ -153,7 +222,8 @@
       "en": "building",
       "zh": "建築物"
      }
-    ]
+    ],
+    "t": 191.87
    }
   ]
  },
@@ -161,18 +231,22 @@
   {
    "q": "Where is the new music center? A: In Korea B: In Kaohsiung C: In Cambodia",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 225.83
   },
   {
    "q": "What kind of music shows will people be able to hear? A: Rock concerts, pop concerts, and DJ shows B: Dolphin and whale singing C: Alien music",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 238.82
   },
   {
    "q": "How many people can fit in the music center? A: 5,000 inside and 8,000 outside B: 40 inside and 6 outside C: 100 inside and 100,000 outside",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 258.45
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.94
 }

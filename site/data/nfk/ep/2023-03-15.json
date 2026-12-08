@@ -14,7 +14,19 @@
      "If you do, you know it is crowded."
     ]
    ],
-   "zh": "你住在大城市嗎？如果是，你應該知道它很擁擠。"
+   "zh": "你住在大城市嗎？如果是，你應該知道它很擁擠。",
+   "t": [
+    [
+     19.38,
+     21.6
+    ]
+   ],
+   "e": [
+    [
+     21.47,
+     24.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,23 @@
      "They come from the countryside and from small towns."
     ]
    ],
-   "zh": "越來越多家庭移動前往城市， 他們來自鄉下跟小鎮。"
+   "zh": "越來越多家庭移動前往城市， 他們來自鄉下跟小鎮。",
+   "t": [
+    [
+     30.44
+    ],
+    [
+     38.26
+    ]
+   ],
+   "e": [
+    [
+     38.15
+    ],
+    [
+     42.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +62,19 @@
      "They hope to find these opportunities in big cities."
     ]
    ],
-   "zh": "這些家庭希望有更多機會找到好工作跟好學校。"
+   "zh": "這些家庭希望有更多機會找到好工作跟好學校。",
+   "t": [
+    [
+     48.38,
+     54.3
+    ]
+   ],
+   "e": [
+    [
+     54.19,
+     58.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "It's Tokyo, Japan."
     ]
    ],
-   "zh": "世界上最大的城市在哪裡？在日本東京。"
+   "zh": "世界上最大的城市在哪裡？在日本東京。",
+   "t": [
+    [
+     64.42,
+     67.3
+    ]
+   ],
+   "e": [
+    [
+     67.15,
+     69.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "Tokyo, in Japan, has almost 40 million people."
     ]
    ],
-   "zh": "東京擁有近 4000 萬人口。"
+   "zh": "東京擁有近 4000 萬人口。",
+   "t": [
+    [
+     72.16
+    ]
+   ],
+   "e": [
+    [
+     79.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +126,27 @@
      "Tokyo is too crowded."
     ]
    ],
-   "zh": "沒有人想留在鄉下，但是東京太擁擠了，這已經成為日本的難題。"
+   "zh": "沒有人想留在鄉下，但是東京太擁擠了，這已經成為日本的難題。",
+   "t": [
+    [
+     83.26,
+     85.64,
+     88.82
+    ],
+    [
+     89.12
+    ]
+   ],
+   "e": [
+    [
+     85.64,
+     88.59,
+     89.32
+    ],
+    [
+     91.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +155,19 @@
      "Each family will be given one million yen for every child when they move to the countryside."
     ]
    ],
-   "zh": "現在日本政府要付錢讓更多家庭離開東京。他們會給每個家庭每個孩子一百萬日元讓他們搬走，相當於22萬台幣。"
+   "zh": "現在日本政府要付錢讓更多家庭離開東京。他們會給每個家庭每個孩子一百萬日元讓他們搬走，相當於22萬台幣。",
+   "t": [
+    [
+     99.68,
+     106.14
+    ]
+   ],
+   "e": [
+    [
+     105.99,
+     112.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -82,7 +176,19 @@
      "The money is nice, but families understand the countryside has good things too."
     ]
    ],
-   "zh": "領到錢的家庭會搬到鄉下，當然除了金錢之外，他們也明白鄉村地區的優點。"
+   "zh": "領到錢的家庭會搬到鄉下，當然除了金錢之外，他們也明白鄉村地區的優點。",
+   "t": [
+    [
+     128.32,
+     132.34
+    ]
+   ],
+   "e": [
+    [
+     131.95,
+     138.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -91,7 +197,19 @@
      "Plus, children can be closer to their families who never left the countryside."
     ]
    ],
-   "zh": "不但有更多的居住空間，孩子們也可以更親近還住在老家的家人。"
+   "zh": "不但有更多的居住空間，孩子們也可以更親近還住在老家的家人。",
+   "t": [
+    [
+     146.48,
+     150.2
+    ]
+   ],
+   "e": [
+    [
+     150.03,
+     155.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -100,7 +218,19 @@
      "Would you?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     163.84,
+     168.92
+    ]
+   ],
+   "e": [
+    [
+     168.73,
+     170.05
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -122,7 +252,8 @@
       "en": "Gifu, a little place in the countryside.",
       "zh": "岐阜，在鄉下的一個小地方。"
      }
-    ]
+    ],
+    "t": 178.48
    },
    {
     "word": "crowded",
@@ -140,7 +271,8 @@
       "en": "",
       "zh": "對，我需要空間，岐阜有一些可愛的小鎮。"
      }
-    ]
+    ],
+    "t": 192.82
    },
    {
     "word": "town",
@@ -158,7 +290,8 @@
       "en": "Yes, there is!",
       "zh": "有啊！"
      }
-    ]
+    ],
+    "t": 210.14
    },
    {
     "word": "understand",
@@ -192,7 +325,8 @@
       "en": "understand",
       "zh": "了解"
      }
-    ]
+    ],
+    "t": 223.74
    }
   ]
  },
@@ -200,18 +334,22 @@
   {
    "q": "Where is the biggest city in the world? A: Russia B: America C: Japan",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 257.3
   },
   {
    "q": "How many people live in Tokyo? A: 40 thousand B: 40 million C: 40 billion",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.96
   },
   {
    "q": "Where is there more space to live? A: The city B: The countryside C: The schools",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 281.36
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.969
 }

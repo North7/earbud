@@ -13,7 +13,19 @@
      "Today I want to talk to you about a very cute new superstar."
     ]
    ],
-   "zh": "今天要跟你介紹一個新的明星。"
+   "zh": "今天要跟你介紹一個新的明星。",
+   "t": [
+    [
+     20.88,
+     22.42
+    ]
+   ],
+   "e": [
+    [
+     21.95,
+     28.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +33,17 @@
      "Thousands of people have already been to see this superstar at a farm in"
     ]
    ],
-   "zh": "Bangladesh. 好幾千人已經跑去孟加拉這個農場追星。"
+   "zh": "Bangladesh. 好幾千人已經跑去孟加拉這個農場追星。",
+   "t": [
+    [
+     32.96
+    ]
+   ],
+   "e": [
+    [
+     39.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +58,31 @@
      "It's tiny, and also really"
     ]
    ],
-   "zh": "cute! 這頭牛會出名，因為牠體型超小，又很可愛。"
+   "zh": "cute! 這頭牛會出名，因為牠體型超小，又很可愛。",
+   "t": [
+    [
+     45.7
+    ],
+    [
+     52.74
+    ],
+    [
+     60.74,
+     66.26
+    ]
+   ],
+   "e": [
+    [
+     49.35
+    ],
+    [
+     57.21
+    ],
+    [
+     65.79,
+     69.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +94,25 @@
      "That's about the size of a"
     ]
    ],
-   "zh": "dog! 農夫說 Rani 才51公分高，跟一隻狗狗差不多！"
+   "zh": "dog! 農夫說 Rani 才51公分高，跟一隻狗狗差不多！",
+   "t": [
+    [
+     77.5
+    ],
+    [
+     87.4,
+     92.86
+    ]
+   ],
+   "e": [
+    [
+     83.77
+    ],
+    [
+     92.77,
+     95.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +120,17 @@
      "If it's true, 51 centimeters would be a new world record. 如果 Rani 真的"
     ]
    ],
-   "zh": "51公分高，牠會破世界紀錄！"
+   "zh": "51公分高，牠會破世界紀錄！",
+   "t": [
+    [
+     101.74
+    ]
+   ],
+   "e": [
+    [
+     108.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +138,17 @@
      "The current record is held by a cow in India, who measured 61 centimeters"
     ]
    ],
-   "zh": "high in 2014. 目前保持紀錄的是一頭61公分高的印度牛。"
+   "zh": "high in 2014. 目前保持紀錄的是一頭61公分高的印度牛。",
+   "t": [
+    [
+     112.9
+    ]
+   ],
+   "e": [
+    [
+     121.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +156,17 @@
      "Soon people will go to Rani's farm in Bangladesh to measure her and see if"
     ]
    ],
-   "zh": "she really is that small. 很快的會有人去量Rani是否真的那麼小。"
+   "zh": "she really is that small. 很快的會有人去量Rani是否真的那麼小。",
+   "t": [
+    [
+     129.94
+    ]
+   ],
+   "e": [
+    [
+     137.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +174,17 @@
      "I can't wait to find out Rani has broken the world record!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.64
+    ]
+   ],
+   "e": [
+    [
+     150.17
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +202,8 @@
       "en": "I'm very afraid of cows even now!",
       "zh": "我到現在也很怕牛！"
      }
-    ]
+    ],
+    "t": 157.7
    },
    {
     "word": "Small",
@@ -120,7 +225,8 @@
       "en": "I prefer birds.",
       "zh": "我比較喜歡鳥類。"
      }
-    ]
+    ],
+    "t": 169.18
    },
    {
     "word": "World record",
@@ -138,7 +244,8 @@
       "en": "For eating the most mango ice cream.",
       "zh": "吃最多芒果冰淇淋的紀錄。"
      }
-    ]
+    ],
+    "t": 188.2
    },
    {
     "word": "Farm",
@@ -172,7 +279,8 @@
       "en": "farm",
       "zh": "農場"
      }
-    ]
+    ],
+    "t": 210.14
    }
   ]
  },
@@ -184,7 +292,8 @@
     "A pig",
     "A cow"
    ],
-   "a": -1
+   "a": -1,
+   "t": 242.7
   },
   {
    "q": "Where does the animal live?",
@@ -193,7 +302,8 @@
     "Brazil",
     "Japan"
    ],
-   "a": -1
+   "a": -1,
+   "t": 255.66
   },
   {
    "q": "Why is the animal getting famous?",
@@ -202,9 +312,11 @@
     "She is really small",
     "She is really fast"
    ],
-   "a": -1
+   "a": -1,
+   "t": 267.6
   }
  ],
  "show": "nfk",
- "rssTitle": "Tiny Cow Superstar"
+ "rssTitle": "Tiny Cow Superstar",
+ "aligned": 0.917
 }

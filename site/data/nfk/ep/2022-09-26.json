@@ -17,7 +17,25 @@
      "It's a Green Iguana!"
     ]
    ],
-   "zh": "是一隻綠鬣蜥耶！"
+   "zh": "是一隻綠鬣蜥耶！",
+   "t": [
+    [
+     19.7,
+     22.26,
+     23.81,
+     25.36,
+     26.98
+    ]
+   ],
+   "e": [
+    [
+     21.77,
+     23.81,
+     25.36,
+     26.21,
+     28.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +51,33 @@
      "These kinds of iguanas live in South America, and it's never a good idea to take animals to a place where they don't come from."
     ]
    ],
-   "zh": "綠鬣蜥是南美洲的動物，不應該帶進來台灣。"
+   "zh": "綠鬣蜥是南美洲的動物，不應該帶進來台灣。",
+   "t": [
+    [
+     30.9,
+     32.26,
+     33.88
+    ],
+    [
+     36.84
+    ],
+    [
+     42.92
+    ]
+   ],
+   "e": [
+    [
+     31.99,
+     33.31,
+     36.01
+    ],
+    [
+     42.11
+    ],
+    [
+     53.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +85,17 @@
      "These iguanas in Taiwan are invaders!"
     ]
    ],
-   "zh": "牠們是入侵者！ It's true!"
+   "zh": "牠們是入侵者！ It's true!",
+   "t": [
+    [
+     59.36
+    ]
+   ],
+   "e": [
+    [
+     62.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "Someone probably brought baby iguanas to Taiwan to be pets, but then the iguanas grew up and became super big lizards!"
     ]
    ],
-   "zh": "一開始應該有人把牠當寵物養，但是牠長大以後變成太大隻了！"
+   "zh": "一開始應該有人把牠當寵物養，但是牠長大以後變成太大隻了！",
+   "t": [
+    [
+     66.4
+    ]
+   ],
+   "e": [
+    [
+     78.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +124,23 @@
      "So they let them go out into the wild."
     ]
    ],
-   "zh": "然後牠的主人有可能覺得「怎麼這麼大！好可怕！」，就把牠丟到野外。"
+   "zh": "然後牠的主人有可能覺得「怎麼這麼大！好可怕！」，就把牠丟到野外。",
+   "t": [
+    [
+     87.08,
+     89.66,
+     91.74,
+     92.96
+    ]
+   ],
+   "e": [
+    [
+     88.95,
+     91.33,
+     92.77,
+     96.35
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +150,21 @@
      "They are hungry eaters!"
     ]
    ],
-   "zh": "但是綠鬣蜥對環境很不好。"
+   "zh": "但是綠鬣蜥對環境很不好。",
+   "t": [
+    [
+     105.72,
+     110.3,
+     115.5
+    ]
+   ],
+   "e": [
+    [
+     109.93,
+     114.99,
+     117.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -78,7 +172,17 @@
      "The farmers won't be able to make money if iguanas keep eating their fruit and veggies."
     ]
    ],
-   "zh": "牠們會吃農夫種的蔬菜跟水果！這樣農夫都賺不到錢。"
+   "zh": "牠們會吃農夫種的蔬菜跟水果！這樣農夫都賺不到錢。",
+   "t": [
+    [
+     122.16
+    ]
+   ],
+   "e": [
+    [
+     128.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -90,7 +194,25 @@
      "You're cool, but you don't belong in Taiwan."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     135.34
+    ],
+    [
+     144.42,
+     145.76
+    ]
+   ],
+   "e": [
+    [
+     143.85
+    ],
+    [
+     145.76,
+     148.91
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +234,8 @@
       "en": "But some of them live in Pingtung now.",
       "zh": "但是有些現在住在屏東。"
      }
-    ]
+    ],
+    "t": 157.56
    },
    {
     "word": "invader",
@@ -130,7 +253,8 @@
       "en": "No, they shouldn't.",
       "zh": "是不應該。"
      }
-    ]
+    ],
+    "t": 177.92
    },
    {
     "word": "eat",
@@ -148,7 +272,8 @@
       "en": "Like a lot of leafy veggies.",
       "zh": "比如說大量的葉菜。"
      }
-    ]
+    ],
+    "t": 190.46
    },
    {
     "word": "bad idea",
@@ -186,7 +311,8 @@
       "en": "bad idea",
       "zh": "糟糕的主意"
      }
-    ]
+    ],
+    "t": 205.98
    }
   ]
  },
@@ -194,18 +320,22 @@
   {
    "q": "Why are iguanas \"invaders\"? A: Because Taiwan is not their home B: Because iguanas like fighting C: Because of the weather in Pingtung",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 236.74
   },
   {
    "q": "Why is it bad to bring animals to a place they don't belong? A: Because the animals will miss their mommy B: Because these animals can hurt the environment C: Because they look like little dinosaurs",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.72
   },
   {
    "q": "Where do iguanas come from? A: China B: India C: South America",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 272.72
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.933
 }

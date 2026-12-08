@@ -14,7 +14,19 @@
      "That means many families will come together to eat a big meal."
     ]
    ],
-   "zh": "今天是美國的感恩節，大家會聚在一起吃大餐。"
+   "zh": "今天是美國的感恩節，大家會聚在一起吃大餐。",
+   "t": [
+    [
+     19.91,
+     24.23
+    ]
+   ],
+   "e": [
+    [
+     24.0,
+     29.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +34,17 @@
      "Do you know what people eat on Thanksgiving?"
     ]
    ],
-   "zh": "你知道大家在感恩節都吃甚麼嗎？"
+   "zh": "你知道大家在感恩節都吃甚麼嗎？",
+   "t": [
+    [
+     36.01
+    ]
+   ],
+   "e": [
+    [
+     39.22
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +52,17 @@
      "They eat mashed potatoes, pumpkin pie, and turkey!"
     ]
    ],
-   "zh": "會吃馬鈴薯泥、南瓜派，還有火雞！"
+   "zh": "會吃馬鈴薯泥、南瓜派，還有火雞！",
+   "t": [
+    [
+     40.07
+    ]
+   ],
+   "e": [
+    [
+     45.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +73,23 @@
      "A turkey has a huge tail, a red neck and a blue face."
     ]
    ],
-   "zh": "火雞有很大的尾巴、紅紅的脖子，跟藍色的臉。"
+   "zh": "火雞有很大的尾巴、紅紅的脖子，跟藍色的臉。",
+   "t": [
+    [
+     45.58,
+     51.09,
+     57.85,
+     60.93
+    ]
+   ],
+   "e": [
+    [
+     51.09,
+     57.62,
+     60.24,
+     66.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +99,21 @@
      "Instead, they let people come hug their pet turkeys!"
     ]
    ],
-   "zh": "今年，美國的一間農場不打算吃火雞，他們讓大家來抱抱他們的寵物火雞！"
+   "zh": "今年，美國的一間農場不打算吃火雞，他們讓大家來抱抱他們的寵物火雞！",
+   "t": [
+    [
+     72.15,
+     78.93,
+     80.99
+    ]
+   ],
+   "e": [
+    [
+     78.62,
+     80.48,
+     85.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +124,23 @@
      "Animals can go to that farm to heal and be happy."
     ]
    ],
-   "zh": "那個農場幫助受傷的動物，動物可以在農場裡面快樂健康。"
+   "zh": "那個農場幫助受傷的動物，動物可以在農場裡面快樂健康。",
+   "t": [
+    [
+     94.93,
+     96.89,
+     98.37,
+     102.87
+    ]
+   ],
+   "e": [
+    [
+     96.86,
+     98.37,
+     102.52,
+     107.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +150,21 @@
      "The turkeys are named \"Neptune\" and \"Smudge\"."
     ]
    ],
-   "zh": "這間農場裡面有很多動物：有豬、鴨、牛、還有兩隻火雞，牠們叫做 Neptune 跟"
+   "zh": "這間農場裡面有很多動物：有豬、鴨、牛、還有兩隻火雞，牠們叫做 Neptune 跟",
+   "t": [
+    [
+     114.91,
+     119.67,
+     124.43
+    ]
+   ],
+   "e": [
+    [
+     119.67,
+     124.43,
+     127.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -85,7 +177,27 @@
      "Listen carefully... they might even say something back!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     127.77
+    ],
+    [
+     139.87,
+     146.54,
+     151.19
+    ]
+   ],
+   "e": [
+    [
+     128.74
+    ],
+    [
+     146.18,
+     151.19,
+     156.2
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -107,7 +219,8 @@
       "en": "Same for pigs, chickens and ducks.",
       "zh": "豬啊，雞啊，鴨子也都一樣呀。"
      }
-    ]
+    ],
+    "t": 167.21
    },
    {
     "word": "pumpkin pie",
@@ -121,7 +234,8 @@
       "en": "But I only eat pumpkin pie on Thanksgiving Day.",
       "zh": "不過我在感恩節只吃南瓜派。"
      }
-    ]
+    ],
+    "t": 182.49
    },
    {
     "word": "feed",
@@ -143,7 +257,8 @@
       "en": "",
       "zh": "我小時候喜歡抱抱動物，餵牠們吃東西。"
      }
-    ]
+    ],
+    "t": 196.55
    },
    {
     "word": "animal",
@@ -181,7 +296,8 @@
       "en": "animal",
       "zh": "動物"
      }
-    ]
+    ],
+    "t": 213.49
    }
   ]
  },
@@ -189,18 +305,22 @@
   {
    "q": "What kind of animal is a turkey A: Fish B: Bird C: Mammal",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 243.61
   },
   {
    "q": "Where is the farm that lets people hug turkeys? A: New York B: Los Angeles C: St. Louis",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 254.89
   },
   {
    "q": "On this farm, what can people do with turkeys? A: Hug them B: Dance with them C: Eat them",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.27
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.921
 }

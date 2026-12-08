@@ -13,7 +13,17 @@
      "The ocean is beautiful, but there can be a lot of gross things in it."
     ]
    ],
-   "zh": "大海很美，但裡面可能有髒東西。"
+   "zh": "大海很美，但裡面可能有髒東西。",
+   "t": [
+    [
+     22.23
+    ]
+   ],
+   "e": [
+    [
+     29.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +34,23 @@
      "Sea snot is what it sounds like: a gooey, slimy thing that is in the sea."
     ]
    ],
-   "zh": "Sea snot 是海裡黏糊糊的東西, 跟鼻涕一樣。"
+   "zh": "Sea snot 是海裡黏糊糊的東西, 跟鼻涕一樣。",
+   "t": [
+    [
+     33.83
+    ],
+    [
+     40.69
+    ]
+   ],
+   "e": [
+    [
+     39.22
+    ],
+    [
+     47.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +60,21 @@
      "When this happens, tiny, little organisms that live in the water start growing out of control."
     ]
    ],
-   "zh": "氣候變遷讓海水的溫度升高，有一些區域的有機體就大量生長。"
+   "zh": "氣候變遷讓海水的溫度升高，有一些區域的有機體就大量生長。",
+   "t": [
+    [
+     53.95,
+     56.65,
+     62.87
+    ]
+   ],
+   "e": [
+    [
+     56.65,
+     62.62,
+     70.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +82,17 @@
      "Organisms are very, very, very small living creatures that you need a microscope to see."
     ]
    ],
-   "zh": "有機體是很小很小的生物，用顯微鏡才看得到。"
+   "zh": "有機體是很小很小的生物，用顯微鏡才看得到。",
+   "t": [
+    [
+     80.59
+    ]
+   ],
+   "e": [
+    [
+     88.9
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +100,17 @@
      "And sometimes these little organisms let out a sticky goo that gets all stuck together and this creates… sea snot."
     ]
    ],
-   "zh": "這些微小生物有時候會分泌黏黏的液體，形成海洋鼻涕。"
+   "zh": "這些微小生物有時候會分泌黏黏的液體，形成海洋鼻涕。",
+   "t": [
+    [
+     96.15
+    ]
+   ],
+   "e": [
+    [
+     107.92
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +118,17 @@
      "Even worse, sea snot traps all the garbage and gross things in the ocean in all of its stickiness."
     ]
    ],
-   "zh": "海洋鼻涕還會黏住垃圾，變成更噁心的汙染物。"
+   "zh": "海洋鼻涕還會黏住垃圾，變成更噁心的汙染物。",
+   "t": [
+    [
+     115.55
+    ]
+   ],
+   "e": [
+    [
+     124.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +136,17 @@
      "Right now, sea snot hasn't polluted all the seawater around the world, but that might change if we don't protect our planet."
     ]
    ],
-   "zh": "目前海洋鼻涕還沒有汙染全部大海，但是不保護地球，遲早就會發生。"
+   "zh": "目前海洋鼻涕還沒有汙染全部大海，但是不保護地球，遲早就會發生。",
+   "t": [
+    [
+     133.97
+    ]
+   ],
+   "e": [
+    [
+     152.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +154,17 @@
      "We need to work together to make sure we keep our Earth clean."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     152.39
+    ]
+   ],
+   "e": [
+    [
+     157.1
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -96,7 +186,8 @@
       "en": "",
       "zh": "比如說南海和爪哇海。"
      }
-    ]
+    ],
+    "t": 164.07
    },
    {
     "word": "Ocean",
@@ -118,7 +209,8 @@
       "en": "Taiwan is a big island in the Pacific.",
       "zh": "台灣就是太平洋中的一個大島。"
      }
-    ]
+    ],
+    "t": 176.95
    },
    {
     "word": "Sticky",
@@ -140,7 +232,8 @@
       "en": "No, I went swimming.",
       "zh": "不，我去游泳了。"
      }
-    ]
+    ],
+    "t": 197.99
    },
    {
     "word": "Garbage",
@@ -178,7 +271,8 @@
       "en": "garbage",
       "zh": "垃圾"
      }
-    ]
+    ],
+    "t": 212.35
    }
   ]
  },
@@ -190,7 +284,8 @@
     "Sea boogers",
     "Sticky snot"
    ],
-   "a": 0
+   "a": 0,
+   "t": 245.51
   },
   {
    "q": "Where is this sticky thing found?",
@@ -199,7 +294,8 @@
     "In the air",
     "In the ocean"
    ],
-   "a": 2
+   "a": 2,
+   "t": 258.82
   },
   {
    "q": "What is one cause of this sticky thing?",
@@ -208,8 +304,10 @@
     "People putting boogers in the ocean",
     "Stealing seashells from the beach"
    ],
-   "a": 0
+   "a": 0,
+   "t": 271.44
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.882
 }

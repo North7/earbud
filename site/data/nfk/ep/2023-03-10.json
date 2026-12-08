@@ -20,7 +20,31 @@
      "Dinkie Flowers"
     ]
    ],
-   "zh": "住在英國南方一個純樸的村莊，她很喜歡跳舞，從3歲就開始，到現在仍然樂此不疲。"
+   "zh": "住在英國南方一個純樸的村莊，她很喜歡跳舞，從3歲就開始，到現在仍然樂此不疲。",
+   "t": [
+    [
+     15.46,
+     25.22
+    ],
+    [
+     28.88,
+     33.1,
+     38.52,
+     46.75
+    ]
+   ],
+   "e": [
+    [
+     24.81,
+     27.09
+    ],
+    [
+     32.97,
+     37.49,
+     44.63,
+     54.98
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "As long as Dinkie was dancing, she was happy."
     ]
    ],
-   "zh": "她後來成為職業舞者。她跳舞的時候很快樂！"
+   "zh": "她後來成為職業舞者。她跳舞的時候很快樂！",
+   "t": [
+    [
+     54.98,
+     62.92
+    ]
+   ],
+   "e": [
+    [
+     62.63,
+     67.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +75,21 @@
      "She calls it \"The Dinkie Flowers Stage School\"."
     ]
    ],
-   "zh": "她甚至創辦了自己的學校來教跳舞，叫做 Dinkie Flowers 表演學校。"
+   "zh": "她甚至創辦了自己的學校來教跳舞，叫做 Dinkie Flowers 表演學校。",
+   "t": [
+    [
+     74.28,
+     77.34,
+     81.26
+    ]
+   ],
+   "e": [
+    [
+     77.17,
+     81.05,
+     85.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +98,19 @@
      "She was in a competition called \"The Greatest Dancer\"."
     ]
    ],
-   "zh": "幾年前，Dinkie 參加了一個叫做「最偉大的舞者」的電視比賽。"
+   "zh": "幾年前，Dinkie 參加了一個叫做「最偉大的舞者」的電視比賽。",
+   "t": [
+    [
+     92.76,
+     95.96
+    ]
+   ],
+   "e": [
+    [
+     95.96,
+     101.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +120,21 @@
      "When she was on TV, she was 98!"
     ]
    ],
-   "zh": "不可思議地，Dinkie 上電視的時候，她是 98歲，今年已經101歲了！她是英國人瑞的其中一位。"
+   "zh": "不可思議地，Dinkie 上電視的時候，她是 98歲，今年已經101歲了！她是英國人瑞的其中一位。",
+   "t": [
+    [
+     107.72,
+     112.9,
+     116.54
+    ]
+   ],
+   "e": [
+    [
+     112.77,
+     116.11,
+     120.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +144,21 @@
      "She says it's because she loves dancing so much!"
     ]
    ],
-   "zh": "她說她長壽的祕密就是愛跳舞。"
+   "zh": "她說她長壽的祕密就是愛跳舞。",
+   "t": [
+    [
+     126.78,
+     137.58,
+     139.12
+    ]
+   ],
+   "e": [
+    [
+     137.41,
+     138.99,
+     144.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +169,23 @@
      "Keep on dancing, Dinkie!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.94,
+     150.88,
+     152.8,
+     158.96
+    ]
+   ],
+   "e": [
+    [
+     150.53,
+     152.8,
+     158.79,
+     160.61
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +211,8 @@
       "en": "He's one of the best hip hop dancers in Taiwan.",
       "zh": "他是台灣最棒的嘻哈舞者。"
      }
-    ]
+    ],
+    "t": 169.56
    },
    {
     "word": "move",
@@ -119,7 +226,8 @@
       "en": "Yeah, and the kids loved him so much!",
       "zh": "對啊，孩子們超喜歡他！"
      }
-    ]
+    ],
+    "t": 190.38
    },
    {
     "word": "keep on",
@@ -133,7 +241,8 @@
       "en": "I wish he could come back and teach us more.",
       "zh": "我希望他能再回來教我們更多。"
      }
-    ]
+    ],
+    "t": 202.38
    },
    {
     "word": "become",
@@ -167,7 +276,8 @@
       "en": "become",
       "zh": "變成"
      }
-    ]
+    ],
+    "t": 215.22
    }
   ]
  },
@@ -175,18 +285,22 @@
   {
    "q": "Where in the south of England does Dinkie Flowers live? A: A sleepy town B: A spooky town C: A silly town",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 248.34
   },
   {
    "q": "What is Dinkie Flowers' school called? A: The Dinkie Flowers Music School B: The Dinkie Flowers Dance School C: The Dinkie Flowers Stage School",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 262.24
   },
   {
    "q": "How old was Dinkie Flowers when she was on TV? A: 96 B: 97 C: 98",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 278.41
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.921
 }

@@ -19,7 +19,29 @@
      "It just means heavy rain."
     ]
    ],
-   "zh": "意思是在下傾盆大雨，並沒有真的在下動物雨。"
+   "zh": "意思是在下傾盆大雨，並沒有真的在下動物雨。",
+   "t": [
+    [
+     12.36,
+     24.73
+    ],
+    [
+     27.99,
+     32.91,
+     35.03
+    ]
+   ],
+   "e": [
+    [
+     24.73,
+     27.32
+    ],
+    [
+     32.34,
+     35.03,
+     38.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +51,21 @@
      "And it happened not long ago in the state of Texas in the USA."
     ]
    ],
-   "zh": "美國德州最近真的發生下動物雨！"
+   "zh": "美國德州最近真的發生下動物雨！",
+   "t": [
+    [
+     43.21,
+     51.71,
+     53.01
+    ]
+   ],
+   "e": [
+    [
+     51.48,
+     52.56,
+     58.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +80,31 @@
      "This is called a waterspout."
     ]
    ],
-   "zh": "有時候龍捲風會在水上形成，叫做水龍捲。"
+   "zh": "有時候龍捲風會在水上形成，叫做水龍捲。",
+   "t": [
+    [
+     64.67
+    ],
+    [
+     75.41
+    ],
+    [
+     79.55,
+     86.33
+    ]
+   ],
+   "e": [
+    [
+     74.98
+    ],
+    [
+     77.0
+    ],
+    [
+     86.02,
+     88.3
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +113,19 @@
      "They then come back down to the ground with the rain."
     ]
    ],
-   "zh": "魚或是青蛙這些小動物，有時候會被水龍捲捲上半空，然後隨著大雨掉回地上。"
+   "zh": "魚或是青蛙這些小動物，有時候會被水龍捲捲上半空，然後隨著大雨掉回地上。",
+   "t": [
+    [
+     96.55,
+     107.31
+    ]
+   ],
+   "e": [
+    [
+     106.88,
+     111.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +138,27 @@
      "Birds, crabs, and even snakes and spiders!"
     ]
    ],
-   "zh": "也有人看過其他種類的動物，像是鳥、螃蟹、蛇跟蜘蛛，跟著雨從天而降。"
+   "zh": "也有人看過其他種類的動物，像是鳥、螃蟹、蛇跟蜘蛛，跟著雨從天而降。",
+   "t": [
+    [
+     123.19
+    ],
+    [
+     126.63,
+     128.83,
+     133.59
+    ]
+   ],
+   "e": [
+    [
+     126.02
+    ],
+    [
+     128.58,
+     133.58,
+     138.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +168,21 @@
      "And probably another reason to always bring an umbrella!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     142.83,
+     152.07,
+     154.95
+    ]
+   ],
+   "e": [
+    [
+     152.07,
+     154.32,
+     159.42
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +204,8 @@
       "en": "That's okay. I have a raincoat.",
       "zh": "沒關係，我有雨衣。"
      }
-    ]
+    ],
+    "t": 171.55
    },
    {
     "word": "Umbrella",
@@ -116,7 +223,8 @@
       "en": "But I don't like carrying an umbrella around.",
       "zh": "可是我不喜歡拿著雨傘到處走。"
      }
-    ]
+    ],
+    "t": 181.45
    },
    {
     "word": "Tornado",
@@ -134,7 +242,8 @@
       "en": "",
       "zh": "龍捲風可以把人捲起來再扔下來。"
      }
-    ]
+    ],
+    "t": 197.35
    },
    {
     "word": "Happen",
@@ -172,7 +281,8 @@
       "en": "happen",
       "zh": "發生"
      }
-    ]
+    ],
+    "t": 212.77
    }
   ]
  },
@@ -180,18 +290,22 @@
   {
    "q": "What kind of weird weather is the story about? A: Cake rain B: Animal rain C: Dry rain",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 242.01
   },
   {
    "q": "Where did this kind of weather recently happen? A: Texas B: Paris C: Singapore",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 255.95
   },
   {
    "q": "What came down with the rain? A: Fish and frogs B: Cats and frogs C: Bears and pigs",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.69
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.905
 }

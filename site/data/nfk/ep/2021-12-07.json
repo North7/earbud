@@ -28,7 +28,47 @@
      "Astronauts!"
     ]
    ],
-   "zh": "太空人也愛番茄醬。"
+   "zh": "太空人也愛番茄醬。",
+   "t": [
+    [
+     19.88,
+     20.9,
+     24.52
+    ],
+    [
+     28.14,
+     28.76,
+     29.98,
+     34.0,
+     36.24,
+     38.48,
+     39.94
+    ],
+    [
+     44.06,
+     47.54
+    ]
+   ],
+   "e": [
+    [
+     20.85,
+     24.52,
+     28.14
+    ],
+    [
+     28.76,
+     29.79,
+     33.63,
+     36.24,
+     38.48,
+     39.57,
+     41.73
+    ],
+    [
+     47.05,
+     48.55
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +76,17 @@
      "A lot of the food they bring to space is dried and flavorless, so ketchup and other sauces can help make it taste better."
     ]
    ],
-   "zh": "太空食物乾乾的，沒什麼味道，加一些醬會好吃一點。"
+   "zh": "太空食物乾乾的，沒什麼味道，加一些醬會好吃一點。",
+   "t": [
+    [
+     51.72
+    ]
+   ],
+   "e": [
+    [
+     62.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +98,25 @@
      "Scientists have created a special type of ketchup called Marz Ketchup."
     ]
    ],
-   "zh": "科學家做出火星番茄醬！"
+   "zh": "科學家做出火星番茄醬！",
+   "t": [
+    [
+     69.52
+    ],
+    [
+     76.06,
+     76.88
+    ]
+   ],
+   "e": [
+    [
+     75.39
+    ],
+    [
+     76.81,
+     82.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +127,23 @@
      "The soil, temperature, and water conditions are all different."
     ]
    ],
-   "zh": "因為火星的泥土、溫度跟水，都跟地球不一樣，所以科學家在地球上模擬了火星的環境來種番茄。"
+   "zh": "因為火星的泥土、溫度跟水，都跟地球不一樣，所以科學家在地球上模擬了火星的環境來種番茄。",
+   "t": [
+    [
+     87.48,
+     92.12,
+     97.16,
+     101.82
+    ]
+   ],
+   "e": [
+    [
+     91.85,
+     96.69,
+     101.51,
+     106.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +151,17 @@
      "But they could still grow tomatoes, they could still make ketchup, and it still tasted good!"
     ]
    ],
-   "zh": "做出來的番茄醬，一樣很好吃！"
+   "zh": "做出來的番茄醬，一樣很好吃！",
+   "t": [
+    [
+     118.8
+    ]
+   ],
+   "e": [
+    [
+     127.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +170,19 @@
      "Maybe one day, when people do go to Mars, the one thing they won't have to pack is ketchup!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     131.58,
+     133.2
+    ]
+   ],
+   "e": [
+    [
+     133.15,
+     141.01
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +204,8 @@
       "en": "It has an artificial flavor.",
       "zh": "它有一股人工的味道。"
      }
-    ]
+    ],
+    "t": 150.72
    },
    {
     "word": "Grow",
@@ -120,7 +227,8 @@
       "en": "",
       "zh": "不過電影[絕地救援]說我們可以在火星上種馬鈴薯。"
      }
-    ]
+    ],
+    "t": 165.6
    },
    {
     "word": "Mars",
@@ -134,7 +242,8 @@
       "en": "I do. Earth is twice the size of Mars.",
       "zh": "我知道，地球是火星兩倍大。"
      }
-    ]
+    ],
+    "t": 184.88
    },
    {
     "word": "Different",
@@ -168,7 +277,8 @@
       "en": "different",
       "zh": "不同的"
      }
-    ]
+    ],
+    "t": 195.82
    }
   ]
  },
@@ -176,18 +286,22 @@
   {
    "q": "What sauce is the story about? A: Mustard B: Mayonnaise C: Ketchup",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 231.9
   },
   {
    "q": "Which of these ingredients are used to make this sauce? A: Bananas B: Tomatoes C: Potatoes",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 244.34
   },
   {
    "q": "What planet's conditions were used to grow this ingredient? A: Conditions like those on Earth B: Conditions like those on Mars C: Conditions like those on Jupiter",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 259.08
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.92
 }

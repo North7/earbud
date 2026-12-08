@@ -24,7 +24,39 @@
      "They can vacuum floors and help build cars!"
     ]
    ],
-   "zh": "機器人可以幫忙掃地，也可以製造汽車。"
+   "zh": "機器人可以幫忙掃地，也可以製造汽車。",
+   "t": [
+    [
+     21.1
+    ],
+    [
+     23.3,
+     26.6
+    ],
+    [
+     28.14
+    ],
+    [
+     30.38,
+     33.2
+    ]
+   ],
+   "e": [
+    [
+     22.69
+    ],
+    [
+     26.19,
+     27.65
+    ],
+    [
+     29.91
+    ],
+    [
+     33.03,
+     37.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,25 @@
      "It's called a \"micro-robot.\""
     ]
    ],
-   "zh": "科學家做了一個迷你機器人，可以在十元硬幣的邊邊上走路！"
+   "zh": "科學家做了一個迷你機器人，可以在十元硬幣的邊邊上走路！",
+   "t": [
+    [
+     42.48
+    ],
+    [
+     51.4,
+     54.8
+    ]
+   ],
+   "e": [
+    [
+     50.87
+    ],
+    [
+     54.63,
+     57.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +98,25 @@
      "And, it is so small, it can walk on the edge of a coin!"
     ]
    ],
-   "zh": "這個迷你機器人有一點像螃蟹。"
+   "zh": "這個迷你機器人有一點像螃蟹。",
+   "t": [
+    [
+     64.48
+    ],
+    [
+     68.52,
+     73.48
+    ]
+   ],
+   "e": [
+    [
+     68.52
+    ],
+    [
+     73.48,
+     78.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +126,21 @@
      "You have to look really closely!"
     ]
    ],
-   "zh": "它是史上最小的機器人，甚至很難用肉眼看見！"
+   "zh": "它是史上最小的機器人，甚至很難用肉眼看見！",
+   "t": [
+    [
+     82.04,
+     89.08,
+     92.12
+    ]
+   ],
+   "e": [
+    [
+     88.89,
+     91.89,
+     94.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +151,23 @@
      "Tiny robots can do things people can't, like go into your body and help doctors fix something that's too small for the doctors to reach."
     ]
    ],
-   "zh": "迷你機器人可以進入人的身體，幫醫生治療病人。"
+   "zh": "迷你機器人可以進入人的身體，幫醫生治療病人。",
+   "t": [
+    [
+     100.72
+    ],
+    [
+     104.82
+    ]
+   ],
+   "e": [
+    [
+     104.45
+    ],
+    [
+     116.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +179,25 @@
      "It could crawl inside a tiny part of a spaceship engine and help fix something."
     ]
    ],
-   "zh": "它也可以幫太空人進引擎裡面修太空船。"
+   "zh": "它也可以幫太空人進引擎裡面修太空船。",
+   "t": [
+    [
+     121.96
+    ],
+    [
+     126.0,
+     130.14
+    ]
+   ],
+   "e": [
+    [
+     125.69
+    ],
+    [
+     129.43,
+     136.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -93,7 +209,25 @@
      "Scientists say one day, micro robots will be so small, you won't be able to see them without a microscope!"
     ]
    ],
-   "zh": "未來的機器人會小到要用顯微鏡才看得到！"
+   "zh": "未來的機器人會小到要用顯微鏡才看得到！",
+   "t": [
+    [
+     140.98,
+     149.5
+    ],
+    [
+     151.14
+    ]
+   ],
+   "e": [
+    [
+     149.29,
+     150.99
+    ],
+    [
+     159.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -102,7 +236,19 @@
      "That means one day we could have robots inside of almost anything!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     165.32,
+     166.22
+    ]
+   ],
+   "e": [
+    [
+     166.01,
+     171.61
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -124,7 +270,8 @@
       "en": "I want to get one for my house!",
       "zh": "我家也要買一台。"
      }
-    ]
+    ],
+    "t": 179.26
    },
    {
     "word": "look like",
@@ -142,7 +289,8 @@
       "en": "No wonder I feel like flying.",
       "zh": "難怪我覺得想飛。"
      }
-    ]
+    ],
+    "t": 198.5
    },
    {
     "word": "fix",
@@ -156,7 +304,8 @@
       "en": "No, it's too small!",
       "zh": "不會，它太小了。"
      }
-    ]
+    ],
+    "t": 216.08
    },
    {
     "word": "coin",
@@ -194,7 +343,8 @@
       "en": "coin",
       "zh": "硬幣"
      }
-    ]
+    ],
+    "t": 227.18
    }
   ]
  },
@@ -202,18 +352,22 @@
   {
    "q": "What do we call super small robots? A: Whale robots B: Master robots C: Micro robots",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 258.28
   },
   {
    "q": "What does this robot look like? A: A giraffe B: A crab C: A fish",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 270.32
   },
   {
    "q": "What could micro robots soon be saving? A: Lives B: Money C: Time",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 281.12
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.981
 }

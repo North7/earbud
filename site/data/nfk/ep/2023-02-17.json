@@ -15,7 +15,21 @@
      "It happens every year, in a city called Rio de Janeiro."
     ]
    ],
-   "zh": "里約嘉年華來了！它每年會在里約熱內盧這個城市舉辦。"
+   "zh": "里約嘉年華來了！它每年會在里約熱內盧這個城市舉辦。",
+   "t": [
+    [
+     22.18,
+     25.3,
+     28.24
+    ]
+   ],
+   "e": [
+    [
+     25.3,
+     27.79,
+     32.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,19 @@
      "So, at the Rio Carnival, everyone is samba dancing!"
     ]
    ],
-   "zh": "巴西最熱門的舞蹈是森巴舞，嘉年華的時候大家都在跳森巴！"
+   "zh": "巴西最熱門的舞蹈是森巴舞，嘉年華的時候大家都在跳森巴！",
+   "t": [
+    [
+     32.56,
+     43.4
+    ]
+   ],
+   "e": [
+    [
+     43.4,
+     48.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +62,25 @@
      "Lots of Brazilian players say samba dancing helps them play better soccer!"
     ]
    ],
-   "zh": "跳森巴舞的時候，下半身跟腿動得很快，但是上半身不動，跟踢足球有一點像！很多巴西的足球員都說，跳森巴舞讓他們的球技更好！"
+   "zh": "跳森巴舞的時候，下半身跟腿動得很快，但是上半身不動，跟踢足球有一點像！很多巴西的足球員都說，跳森巴舞讓他們的球技更好！",
+   "t": [
+    [
+     56.08,
+     60.04,
+     65.86,
+     69.42,
+     72.16
+    ]
+   ],
+   "e": [
+    [
+     60.04,
+     65.73,
+     69.09,
+     71.73,
+     78.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "When one of their team scores, Brazilians celebrate with some smooth samba steps!"
     ]
    ],
-   "zh": "巴西足球隊曾經獲得五次的世界盃冠軍，比其他所有國家還多。只要巴西球隊進球，球迷們就會跳森巴來慶祝！"
+   "zh": "巴西足球隊曾經獲得五次的世界盃冠軍，比其他所有國家還多。只要巴西球隊進球，球迷們就會跳森巴來慶祝！",
+   "t": [
+    [
+     95.84,
+     103.22
+    ]
+   ],
+   "e": [
+    [
+     103.05,
+     110.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +118,35 @@
      "Who knows, maybe you could be a big soccer star someday!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     125.64,
+     127.36,
+     130.64,
+     133.42,
+     138.94,
+     140.54
+    ],
+    [
+     143.32,
+     150.0
+    ]
+   ],
+   "e": [
+    [
+     126.99,
+     130.07,
+     132.91,
+     137.89,
+     140.54,
+     143.23
+    ],
+    [
+     149.51,
+     154.71
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -88,7 +172,8 @@
       "en": "You're a wonderful samba dancer!",
       "zh": "你的森巴舞跳得很棒呢！"
      }
-    ]
+    ],
+    "t": 161.88
    },
    {
     "word": "healthy",
@@ -102,7 +187,8 @@
       "en": "And you can join me.",
       "zh": "你可以來加入我。"
      }
-    ]
+    ],
+    "t": 185.2
    },
    {
     "word": "body",
@@ -120,7 +206,8 @@
       "en": "I also get to move my whole body.",
       "zh": "而且我可以動全身。"
      }
-    ]
+    ],
+    "t": 196.4
    },
    {
     "word": "learn",
@@ -158,7 +245,8 @@
       "en": "learn",
       "zh": "學習"
      }
-    ]
+    ],
+    "t": 209.58
    }
   ]
  },
@@ -166,18 +254,22 @@
   {
    "q": "Which city hosts the Rio Carnival every year? A: Rio Verde B: Rio Branco C: Rio de Janeiro",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 242.68
   },
   {
    "q": "What is the biggest dance in Brazil? A: Salsa B: Samba C: Rhumba",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 256.64
   },
   {
    "q": "How many times has Brazil won the FIFA World Cup? A: 3 B: 4 C: 5",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 268.48
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.915
 }

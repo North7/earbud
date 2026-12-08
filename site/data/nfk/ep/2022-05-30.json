@@ -14,7 +14,19 @@
      "Sorry about all this water, my house is flooded!"
     ]
    ],
-   "zh": "我家淹水了！"
+   "zh": "我家淹水了！",
+   "t": [
+    [
+     19.64,
+     20.98
+    ]
+   ],
+   "e": [
+    [
+     20.89,
+     25.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +41,31 @@
      "If they are big they can really hurt people, or buildings, or crops, or all sorts of things."
     ]
    ],
-   "zh": "洪水對人、建築物，或是農作物都很危險。"
+   "zh": "洪水對人、建築物，或是農作物都很危險。",
+   "t": [
+    [
+     27.28,
+     30.72,
+     37.04
+    ],
+    [
+     42.48,
+     44.02,
+     48.44
+    ]
+   ],
+   "e": [
+    [
+     30.45,
+     36.53,
+     41.49
+    ],
+    [
+     44.02,
+     47.83,
+     55.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +74,19 @@
      "And, as the planet gets hotter, scientists say there will be many more."
     ]
    ],
-   "zh": "隨著全球暖化，洪水也會更常發生。"
+   "zh": "隨著全球暖化，洪水也會更常發生。",
+   "t": [
+    [
+     62.0,
+     64.12
+    ]
+   ],
+   "e": [
+    [
+     64.12,
+     69.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +94,17 @@
      "But, some students in the UK have now found a fun way to fight floods: with a new game called 'Rivercraft'!"
     ]
    ],
-   "zh": "現在英國的一些學生找到了有趣的抗洪方法：那就是用一種叫做\"Rivercraft\"的新遊戲。"
+   "zh": "現在英國的一些學生找到了有趣的抗洪方法：那就是用一種叫做\"Rivercraft\"的新遊戲。",
+   "t": [
+    [
+     75.68
+    ]
+   ],
+   "e": [
+    [
+     81.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -57,7 +115,23 @@
      "Like Taipei 101, or your teacher!"
     ]
    ],
-   "zh": "這一款遊戲中，你住在方塊世界裡，你可以用這些方塊做出任何東西！"
+   "zh": "這一款遊戲中，你住在方塊世界裡，你可以用這些方塊做出任何東西！",
+   "t": [
+    [
+     81.11,
+     83.82,
+     86.54,
+     106.28
+    ]
+   ],
+   "e": [
+    [
+     83.82,
+     86.54,
+     106.28,
+     109.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +140,19 @@
      "Like a dam, or a ditch, or a big lake, or anything at all!"
     ]
    ],
-   "zh": "英國學生在遊戲中，必須要建造東西來阻擋洪水。"
+   "zh": "英國學生在遊戲中，必須要建造東西來阻擋洪水。",
+   "t": [
+    [
+     109.7,
+     125.04
+    ]
+   ],
+   "e": [
+    [
+     124.75,
+     130.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +161,19 @@
      "And they like learning how to help us save the planet as it gets hotter."
     ]
    ],
-   "zh": "這些學生說這個遊戲真的很有趣，他們喜歡學習怎麼拯救地球。"
+   "zh": "這些學生說這個遊戲真的很有趣，他們喜歡學習怎麼拯救地球。",
+   "t": [
+    [
+     136.46,
+     143.32
+    ]
+   ],
+   "e": [
+    [
+     142.89,
+     148.81
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +182,19 @@
      "I think I need a bucket…"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     156.04,
+     162.62
+    ]
+   ],
+   "e": [
+    [
+     162.45,
+     164.75
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +216,8 @@
       "en": "No, we can build a small bridge for bikes.",
       "zh": "不，我們可以蓋一座給腳踏車的小橋。"
      }
-    ]
+    ],
+    "t": 173.02
    },
    {
     "word": "river",
@@ -124,7 +235,8 @@
       "en": "Sunlight on the river is magic !",
       "zh": "陽光灑在河面上很魔幻！"
      }
-    ]
+    ],
+    "t": 189.52
    },
    {
     "word": "flood",
@@ -138,7 +250,8 @@
       "en": "Right, they can flood roads and houses.",
       "zh": "沒錯，它們會淹沒道路和房屋。"
      }
-    ]
+    ],
+    "t": 207.88
    },
    {
     "word": "fight",
@@ -176,7 +289,8 @@
       "en": "fight",
       "zh": "對抗"
      }
-    ]
+    ],
+    "t": 220.64
    }
   ]
  },
@@ -184,18 +298,22 @@
   {
    "q": "What is a 'flood'? A: Lots and lots of lollipops B: Lots and lots of water C: Lots and lots of panda bears",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 251.78
   },
   {
    "q": "When do scientists think there will be more floods? A: When the planet gets bigger B: When the planet gets colder C: When the planet gets hotter",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 265.62
   },
   {
    "q": "What video game are UK students playing to help them fight floods? A: Mountaincraft B: Rivercraft C: Skycraft",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 280.24
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.913
 }

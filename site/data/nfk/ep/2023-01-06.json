@@ -15,7 +15,21 @@
      "So beautiful, so peaceful, so… expensive!"
     ]
    ],
-   "zh": "小提琴聲音好好聽，可是好貴！"
+   "zh": "小提琴聲音好好聽，可是好貴！",
+   "t": [
+    [
+     10.03,
+     20.06,
+     22.4
+    ]
+   ],
+   "e": [
+    [
+     20.06,
+     21.77,
+     27.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +42,27 @@
      "But that's still a lot of money!"
     ]
    ],
-   "zh": "世界最貴的小提琴要兩千萬美金，將近六億一千五百萬台幣！初學者的小提琴大概一萬五千元台幣，但這樣還是很貴！"
+   "zh": "世界最貴的小提琴要兩千萬美金，將近六億一千五百萬台幣！初學者的小提琴大概一萬五千元台幣，但這樣還是很貴！",
+   "t": [
+    [
+     33.06,
+     43.88
+    ],
+    [
+     48.68,
+     49.6
+    ]
+   ],
+   "e": [
+    [
+     43.61,
+     48.68
+    ],
+    [
+     49.33,
+     51.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +71,19 @@
      "That's the sound of a 3D printer."
     ]
    ],
-   "zh": "這個聲音是 3D 印表機。"
+   "zh": "這個聲音是 3D 印表機。",
+   "t": [
+    [
+     66.92,
+     69.28
+    ]
+   ],
+   "e": [
+    [
+     69.03,
+     72.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,19 @@
      "Toys, tables, tennis rackets… you name it!"
     ]
    ],
-   "zh": "可以做出任何你想要的東西，像是玩具、桌子、網球拍都可以！"
+   "zh": "可以做出任何你想要的東西，像是玩具、桌子、網球拍都可以！",
+   "t": [
+    [
+     75.52,
+     78.98
+    ]
+   ],
+   "e": [
+    [
+     78.98,
+     83.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +113,19 @@
      "The plastic goes hard really fast, which means it can make lots of different shapes and sizes."
     ]
    ],
-   "zh": "只要輸入想要的東西，3D印表機就會噴出液態塑膠，很快就會乾囉。這代表我們可以做出各種形狀、大小的東西！"
+   "zh": "只要輸入想要的東西，3D印表機就會噴出液態塑膠，很快就會乾囉。這代表我們可以做出各種形狀、大小的東西！",
+   "t": [
+    [
+     90.72,
+     98.6
+    ]
+   ],
+   "e": [
+    [
+     98.47,
+     105.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +133,17 @@
      "Some clever musicians in America are now using 3D printers to make violins, so they're much cheaper!"
     ]
    ],
-   "zh": "美國有一些音樂家已經在用3D列印機製造小提琴，這樣便宜多了！"
+   "zh": "美國有一些音樂家已經在用3D列印機製造小提琴，這樣便宜多了！",
+   "t": [
+    [
+     119.38
+    ]
+   ],
+   "e": [
+    [
+     128.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "Other instruments have been 3D printed before too, like guitars and saxophones!"
     ]
    ],
-   "zh": "以前也有人用3D列印機做出吉他跟薩克斯風。"
+   "zh": "以前也有人用3D列印機做出吉他跟薩克斯風。",
+   "t": [
+    [
+     136.66
+    ]
+   ],
+   "e": [
+    [
+     143.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +169,17 @@
      "What instrument would you like to print and play?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     149.82
+    ]
+   ],
+   "e": [
+    [
+     153.31
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +205,8 @@
       "en": "I taught myself how to play last year.",
       "zh": "我去年才教我自己怎麼彈。"
      }
-    ]
+    ],
+    "t": 153.96
    },
    {
     "word": "cost",
@@ -119,7 +220,8 @@
       "en": "No, that would cost too much.",
       "zh": "不了，那花太多錢了。"
      }
-    ]
+    ],
+    "t": 184.84
    },
    {
     "word": "clever",
@@ -137,7 +239,8 @@
       "en": "Yeah, you're clever. You can learn it fast.",
       "zh": "對啊，你很聰明的，可以學很快。"
      }
-    ]
+    ],
+    "t": 196.36
    },
    {
     "word": "guitar",
@@ -171,7 +274,8 @@
       "en": "guitar",
       "zh": "吉他"
      }
-    ]
+    ],
+    "t": 213.64
    }
   ]
  },
@@ -179,18 +283,22 @@
   {
    "q": "How much is 20 million U.S. dollars in NT dollars? A: Over 615 million NT B: Exactly 615 million NT C: Nearly 615 million NT",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 242.56
   },
   {
    "q": "What does a 3D printer shoot into the air? A: Liquid plastic B: Solid water C: Gassy beans",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 263.23
   },
   {
    "q": "What other instrument has been 3D printed before? A: A saxophone B: A piano C: A church organ",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 277.32
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.911
 }

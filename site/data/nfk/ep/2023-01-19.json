@@ -14,7 +14,19 @@
      "Next week will be the start of the Year of the Rabbit!"
     ]
    ],
-   "zh": "新年快樂！下星期就是兔年的開始。"
+   "zh": "新年快樂！下星期就是兔年的開始。",
+   "t": [
+    [
+     10.97,
+     21.94
+    ]
+   ],
+   "e": [
+    [
+     21.94,
+     25.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "Rabbits are small, cute and fluffy!"
     ]
    ],
-   "zh": "老虎高大強壯而勇敢，兔子則嬌小可愛，還毛茸茸的。"
+   "zh": "老虎高大強壯而勇敢，兔子則嬌小可愛，還毛茸茸的。",
+   "t": [
+    [
+     27.38,
+     33.7,
+     37.6
+    ]
+   ],
+   "e": [
+    [
+     32.73,
+     37.09,
+     41.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +61,23 @@
      "Their choices don't always go super well, but a tiger is never afraid to try!"
     ]
    ],
-   "zh": "中國傳統故事裡，老虎是百獸之王。所以大家在虎年的時候會很勇敢地做出重大的選擇，不見得是最好的，但是老虎不怕嘗試。"
+   "zh": "中國傳統故事裡，老虎是百獸之王。所以大家在虎年的時候會很勇敢地做出重大的選擇，不見得是最好的，但是老虎不怕嘗試。",
+   "t": [
+    [
+     49.58,
+     54.84,
+     59.74,
+     62.74
+    ]
+   ],
+   "e": [
+    [
+     54.63,
+     59.49,
+     62.51,
+     68.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +87,21 @@
      "So, in the Year of the Rabbit, people like to help each other."
     ]
    ],
-   "zh": "跟現實生活一樣，那些故事中的兔子跟老虎大不相同。兔子是最溫和、最體貼的動物。所以，在兔年，人們喜歡互相幫助。"
+   "zh": "跟現實生活一樣，那些故事中的兔子跟老虎大不相同。兔子是最溫和、最體貼的動物。所以，在兔年，人們喜歡互相幫助。",
+   "t": [
+    [
+     74.14,
+     91.2,
+     95.04
+    ]
+   ],
+   "e": [
+    [
+     90.99,
+     94.89,
+     99.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,17 @@
      "The rabbit's gentle nature calms the tiger's crazy ups and downs!"
     ]
    ],
-   "zh": "兔子溫柔的天性平息了老虎瘋狂的起伏！"
+   "zh": "兔子溫柔的天性平息了老虎瘋狂的起伏！",
+   "t": [
+    [
+     113.7
+    ]
+   ],
+   "e": [
+    [
+     119.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,19 @@
      "So this year should be lucky for everyone!"
     ]
    ],
-   "zh": "雖然兔子生性和善，但牠們動作可快了，並且很聰明，這就是為什麼兔子是最幸運的動物！因此，今年對每一個人來說應該是幸運的一年！"
+   "zh": "雖然兔子生性和善，但牠們動作可快了，並且很聰明，這就是為什麼兔子是最幸運的動物！因此，今年對每一個人來說應該是幸運的一年！",
+   "t": [
+    [
+     125.14,
+     131.78
+    ]
+   ],
+   "e": [
+    [
+     131.63,
+     134.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +152,25 @@
      "See you next year!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.02
+    ],
+    [
+     157.02,
+     182.34
+    ]
+   ],
+   "e": [
+    [
+     157.02
+    ],
+    [
+     163.63,
+     186.9
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -100,7 +196,8 @@
       "en": "Because they're cute and gentle.",
       "zh": "因為牠們很可愛又很溫和。"
      }
-    ]
+    ],
+    "t": 186.9
    },
    {
     "word": "fast",
@@ -122,7 +219,8 @@
       "en": "That's okay. They're fast runners.",
       "zh": "那又沒關係，牠們跑很快。"
      }
-    ]
+    ],
+    "t": 191.46
    },
    {
     "word": "crazy",
@@ -136,7 +234,8 @@
       "en": "At home? You're crazy!",
       "zh": "養在家裡嗎？你瘋了！"
      }
-    ]
+    ],
+    "t": 209.92
    },
    {
     "word": "animal",
@@ -170,7 +269,8 @@
       "en": "animal",
       "zh": "動物"
      }
-    ]
+    ],
+    "t": 223.98
    }
   ]
  },
@@ -178,18 +278,22 @@
   {
    "q": "What New Year starts in a few days? A: The Year of the Tiger B: The Year of the Rabbit C: The Year of the Pigeon",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.28
   },
   {
    "q": "In old Chinese stories, what was the tiger? A: King of the jungle B: King of the animals C: King of the world",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 266.58
   },
   {
    "q": "What do people like to do in the Year of the Rabbit? A: Help each other B: Make big choices C: Eat carrots",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 280.98
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.861
 }

@@ -14,7 +14,21 @@
      "Climate change is melting them."
     ]
    ],
-   "zh": "在冰島，因為氣候快速變遷，巨大的冰川正在融化。"
+   "zh": "在冰島，因為氣候快速變遷，巨大的冰川正在融化。",
+   "t": [
+    [
+     18.96,
+     25.98,
+     29.04
+    ]
+   ],
+   "e": [
+    [
+     25.98,
+     28.33,
+     31.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,21 @@
      "One billion people live in these cities!"
     ]
    ],
-   "zh": "融化的冰川讓海平面升高，可能會淹沒海邊的城市！有十億個人住在這些城市裡。"
+   "zh": "融化的冰川讓海平面升高，可能會淹沒海邊的城市！有十億個人住在這些城市裡。",
+   "t": [
+    [
+     38.6,
+     44.32,
+     47.52
+    ]
+   ],
+   "e": [
+    [
+     43.21,
+     47.52,
+     51.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +63,23 @@
      "Maybe they make glaciers melt more slowly!"
     ]
    ],
-   "zh": "科學家正在研究冰川前的堆積物，它們是由泥土和岩石組成。也許能把溫暖的海水擋在冰川外面，讓冰川融化得慢一點!"
+   "zh": "科學家正在研究冰川前的堆積物，它們是由泥土和岩石組成。也許能把溫暖的海水擋在冰川外面，讓冰川融化得慢一點!",
+   "t": [
+    [
+     62.06,
+     66.98,
+     69.94,
+     74.12
+    ]
+   ],
+   "e": [
+    [
+     66.43,
+     69.53,
+     74.12,
+     78.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,23 @@
      "They moved it with a video game controller!"
     ]
    ],
-   "zh": "但是，親自調查那些堆積物很危險，隨時會有冰塊掉落！所以科學家們派了一艘機器潛水艇，並用遙控器控制！"
+   "zh": "但是，親自調查那些堆積物很危險，隨時會有冰塊掉落！所以科學家們派了一艘機器潛水艇，並用遙控器控制！",
+   "t": [
+    [
+     87.37,
+     100.62,
+     103.72,
+     107.94
+    ]
+   ],
+   "e": [
+    [
+     100.62,
+     102.85,
+     107.51,
+     110.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +116,21 @@
      "Maybe one day walls will be put in front of glaciers!"
     ]
    ],
-   "zh": "科學家現在更加了解那些堆積物，也許有一天，冰川前面會有一道高牆來保護它們!"
+   "zh": "科學家現在更加了解那些堆積物，也許有一天，冰川前面會有一道高牆來保護它們!",
+   "t": [
+    [
+     123.58,
+     128.68,
+     133.2
+    ]
+   ],
+   "e": [
+    [
+     128.37,
+     132.79,
+     137.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +139,19 @@
      "Cities will have more time to become safe from floods!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.1,
+     152.92
+    ]
+   ],
+   "e": [
+    [
+     152.67,
+     157.41
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -80,7 +166,8 @@
     "Oceans rise",
     "Rain falls"
    ],
-   "a": 1
+   "a": 1,
+   "t": 248.6
   },
   {
    "q": "What did scientists use to study the piles?",
@@ -89,7 +176,8 @@
     "A microscope",
     "A submarine"
    ],
-   "a": 2
+   "a": 2,
+   "t": 262.75
   },
   {
    "q": "What do the piles do for the glacier?",
@@ -98,9 +186,11 @@
     "Bring warm water to it",
     "Make the glacier bigger"
    ],
-   "a": 0
+   "a": 0,
+   "t": 276.89
   }
  ],
  "show": "nfk",
- "rssTitle": "As Glaciers Melt, Submarine Looks at Mud Piles"
+ "rssTitle": "As Glaciers Melt, Submarine Looks at Mud Piles",
+ "aligned": 0.906
 }

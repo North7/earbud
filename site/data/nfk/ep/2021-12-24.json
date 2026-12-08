@@ -15,7 +15,21 @@
      "I love to open gifts!"
     ]
    ],
-   "zh": "我喜歡打開耶誕節禮物！"
+   "zh": "我喜歡打開耶誕節禮物！",
+   "t": [
+    [
+     20.06,
+     21.52,
+     23.08
+    ]
+   ],
+   "e": [
+    [
+     21.03,
+     22.49,
+     25.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +42,27 @@
      "But, around Christmas, children can get a bit greedy."
     ]
    ],
-   "zh": "有些小孩會變得有點貪心。"
+   "zh": "有些小孩會變得有點貪心。",
+   "t": [
+    [
+     29.36,
+     33.32,
+     38.56
+    ],
+    [
+     42.0
+    ]
+   ],
+   "e": [
+    [
+     33.07,
+     36.05,
+     41.59
+    ],
+    [
+     46.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +75,27 @@
      "The survey also asked how much all of those presents cost."
     ]
    ],
-   "zh": "有一家玩具公司做調查，兒童向爸媽要了多少禮物，還有買禮物花了多少錢。"
+   "zh": "有一家玩具公司做調查，兒童向爸媽要了多少禮物，還有買禮物花了多少錢。",
+   "t": [
+    [
+     51.08
+    ],
+    [
+     53.46,
+     57.14,
+     63.88
+    ]
+   ],
+   "e": [
+    [
+     53.46
+    ],
+    [
+     56.91,
+     63.73,
+     69.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +104,19 @@
      "On average, kids in England tell their parents they want about 16 things for Christmas."
     ]
    ],
-   "zh": "英國小孩平均跟爸媽要求16個耶誕禮物。"
+   "zh": "英國小孩平均跟爸媽要求16個耶誕禮物。",
+   "t": [
+    [
+     78.56,
+     81.9
+    ]
+   ],
+   "e": [
+    [
+     81.73,
+     89.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "That sounds greedy!"
     ]
    ],
-   "zh": "這聽起來很貪心！"
+   "zh": "這聽起來很貪心！",
+   "t": [
+    [
+     96.28,
+     99.32
+    ]
+   ],
+   "e": [
+    [
+     98.99,
+     100.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,17 @@
      "All those presents cost more than $11,000 NT dollars."
     ]
    ],
-   "zh": "禮物加起來平均花費超過一萬一千台幣！"
+   "zh": "禮物加起來平均花費超過一萬一千台幣！",
+   "t": [
+    [
+     102.92
+    ]
+   ],
+   "e": [
+    [
+     107.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +164,19 @@
      "Almost half of the kids didn't like some presents they got from their parents."
     ]
    ],
-   "zh": "更有趣的是將近一半的小孩不喜歡爸媽送的一些禮物。"
+   "zh": "更有趣的是將近一半的小孩不喜歡爸媽送的一些禮物。",
+   "t": [
+    [
+     113.14,
+     119.58
+    ]
+   ],
+   "e": [
+    [
+     118.95,
+     125.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +188,25 @@
      "Merry Christmas!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     133.08
+    ],
+    [
+     135.34,
+     143.6
+    ]
+   ],
+   "e": [
+    [
+     135.34
+    ],
+    [
+     143.41,
+     144.75
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -114,7 +232,8 @@
       "en": "My favorite present was a toy train set.",
       "zh": "我最喜歡的禮物是一組玩具火車。"
      }
-    ]
+    ],
+    "t": 152.8
    },
    {
     "word": "Children",
@@ -128,7 +247,8 @@
       "en": "Yeah, parents find it hard to say no.",
       "zh": "對，父母很難說不。"
      }
-    ]
+    ],
+    "t": 171.0
    },
    {
     "word": "Parents",
@@ -146,7 +266,8 @@
       "en": "No, because I wanted new clothes.",
       "zh": "不是，因為我想要新衣服。"
      }
-    ]
+    ],
+    "t": 184.94
    },
    {
     "word": "Greedy",
@@ -168,7 +289,8 @@
       "en": "Not if you share them with me.",
       "zh": "你跟我分享就不會。"
      }
-    ]
+    ],
+    "t": 202.24
    }
   ]
  },
@@ -176,18 +298,22 @@
   {
    "q": "What did the toy company ask parents? A: What they want for Christmas B: If their children like Christmas C: How many gifts their kids want",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 221.12
   },
   {
    "q": "What does greedy mean? A: Feeling a little unhappy B: Wanting too much C: Being sad",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 252.42
   },
   {
    "q": "What else did the toy company find out? A: Many kids didn't like some presents they got. B: Kids in England get the most gifts C: Trains and video games are the most popular Christmas gifts.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 265.68
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.944
 }

@@ -17,7 +17,25 @@
      "It's a holiday in many places, such as the U.K., Australia, New Zealand, and Canada."
     ]
    ],
-   "zh": "在很多國家，耶誕節過後的12月26日也很特別。"
+   "zh": "在很多國家，耶誕節過後的12月26日也很特別。",
+   "t": [
+    [
+     20.74
+    ],
+    [
+     24.34,
+     30.9
+    ]
+   ],
+   "e": [
+    [
+     24.19
+    ],
+    [
+     30.9,
+     39.63
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +47,25 @@
      "Does that mean a day for boxing?"
     ]
    ],
-   "zh": "禮物日，跟拳擊有關係嗎？"
+   "zh": "禮物日，跟拳擊有關係嗎？",
+   "t": [
+    [
+     46.98
+    ],
+    [
+     51.62,
+     53.2
+    ]
+   ],
+   "e": [
+    [
+     51.49
+    ],
+    [
+     52.83,
+     55.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +74,19 @@
      "Boxing Day is almost like a second Christmas."
     ]
    ],
-   "zh": "禮物日不打拳。Boxing Day就像第二個Christmas。"
+   "zh": "禮物日不打拳。Boxing Day就像第二個Christmas。",
+   "t": [
+    [
+     62.74,
+     65.46
+    ]
+   ],
+   "e": [
+    [
+     65.41,
+     75.65
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +95,19 @@
      "Many years ago, on the day after Christmas, people would give gifts or a little money to their workers or to poor people."
     ]
    ],
-   "zh": "很久以前，人們會在耶誕節的第二天，給他們的員工或是窮人小禮物。"
+   "zh": "很久以前，人們會在耶誕節的第二天，給他們的員工或是窮人小禮物。",
+   "t": [
+    [
+     76.08,
+     80.04
+    ]
+   ],
+   "e": [
+    [
+     79.55,
+     90.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "They would put the gifts or the money in small boxes."
     ]
    ],
-   "zh": "這些禮物或是錢都放在小盒子裡。"
+   "zh": "這些禮物或是錢都放在小盒子裡。",
+   "t": [
+    [
+     100.98
+    ]
+   ],
+   "e": [
+    [
+     105.57
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +136,23 @@
      "But today, Boxing Day is mostly just a day for shopping… yeah… more shopping!"
     ]
    ],
-   "zh": "到了今天，禮物日變成大減價日。"
+   "zh": "到了今天，禮物日變成大減價日。",
+   "t": [
+    [
+     110.94
+    ],
+    [
+     114.52
+    ]
+   ],
+   "e": [
+    [
+     114.52
+    ],
+    [
+     123.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +161,19 @@
      "Maybe we should go back to the old Boxing Day idea and give gifts to people who need them."
     ]
    ],
-   "zh": "也許我們應該跟以前一樣，把錢拿去幫助需要的人。"
+   "zh": "也許我們應該跟以前一樣，把錢拿去幫助需要的人。",
+   "t": [
+    [
+     123.06,
+     131.59
+    ]
+   ],
+   "e": [
+    [
+     131.59,
+     139.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "What do you think?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.75
+    ]
+   ],
+   "e": [
+    [
+     147.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +213,8 @@
       "en": "A beautiful pair of socks. It's winter time!",
       "zh": "一雙漂亮的襪子。現在是冬天啊！"
      }
-    ]
+    ],
+    "t": 155.28
    },
    {
     "word": "Second",
@@ -127,7 +236,8 @@
       "en": "Me!",
       "zh": "是我。"
      }
-    ]
+    ],
+    "t": 176.66
    },
    {
     "word": "Gift",
@@ -149,7 +259,8 @@
       "en": "",
       "zh": "而且我已經把禮物送給她了。"
      }
-    ]
+    ],
+    "t": 187.06
    },
    {
     "word": "Tradition",
@@ -187,7 +298,8 @@
       "en": "tradition",
       "zh": "傳統"
      }
-    ]
+    ],
+    "t": 203.56
    }
   ]
  },
@@ -195,18 +307,22 @@
   {
    "q": "What day is Boxing Day on? A: December 25th B: December 26th C: December 32nd",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 235.44
   },
   {
    "q": "What's the story of Boxing Day? A: On the day after Christmas, people gave gifts to poor people B: On the day after Christmas, people went to watch boxing C: On the night before Christmas, people looked at boxes",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.88
   },
   {
    "q": "What do many people do on Boxing Day now? A: They play with boxes B: They go to church C: They go shopping",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 270.54
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.954
 }

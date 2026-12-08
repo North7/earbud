@@ -15,7 +15,21 @@
      "Or is it healthier to live near a nice, quiet park?"
     ]
    ],
-   "zh": "你覺得住在城市裡面跟公園旁邊，哪裡比較健康？"
+   "zh": "你覺得住在城市裡面跟公園旁邊，哪裡比較健康？",
+   "t": [
+    [
+     19.11,
+     20.69,
+     26.31
+    ]
+   ],
+   "e": [
+    [
+     20.36,
+     25.48,
+     32.26
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +40,23 @@
      "Scientists in Spain say that people who live close to parks are healthier."
     ]
    ],
-   "zh": "西班牙的科學家發現，住在公園附近的人比較健康。"
+   "zh": "西班牙的科學家發現，住在公園附近的人比較健康。",
+   "t": [
+    [
+     38.33
+    ],
+    [
+     43.55
+    ]
+   ],
+   "e": [
+    [
+     42.78
+    ],
+    [
+     50.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "They found that people are 16 percent less likely to have a stroke if they live close to a park."
     ]
    ],
-   "zh": "他們中風的機率大大地降低。"
+   "zh": "他們中風的機率大大地降低。",
+   "t": [
+    [
+     56.63
+    ]
+   ],
+   "e": [
+    [
+     65.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "It is a very serious thing that happens to someone when they don't get enough oxygen in their brain."
     ]
    ],
-   "zh": "當腦中氧氣不夠的時候，就可能中風。"
+   "zh": "當腦中氧氣不夠的時候，就可能中風。",
+   "t": [
+    [
+     70.24,
+     72.49
+    ]
+   ],
+   "e": [
+    [
+     71.94,
+     79.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "Oxygen is in the air, so if you live somewhere where the air is clean you will have more oxygen."
     ]
    ],
-   "zh": "如果住在空氣好的地方，氧氣就會充足。"
+   "zh": "如果住在空氣好的地方，氧氣就會充足。",
+   "t": [
+    [
+     85.05
+    ]
+   ],
+   "e": [
+    [
+     93.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +123,21 @@
      "The number is 300 meters."
     ]
    ],
-   "zh": "需要住多近才可以呢？科學家說要在三百公尺以內。"
+   "zh": "需要住多近才可以呢？科學家說要在三百公尺以內。",
+   "t": [
+    [
+     99.47,
+     103.23,
+     106.01
+    ]
+   ],
+   "e": [
+    [
+     102.66,
+     105.82,
+     108.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +150,27 @@
      "There are no cars in a park, and there are lots of trees around to help clean the air."
     ]
    ],
-   "zh": "因為車子少，還有很多樹，公園附近的空氣比較乾淨。"
+   "zh": "因為車子少，還有很多樹，公園附近的空氣比較乾淨。",
+   "t": [
+    [
+     115.71,
+     121.83
+    ],
+    [
+     124.91,
+     131.67
+    ]
+   ],
+   "e": [
+    [
+     121.4,
+     124.48
+    ],
+    [
+     129.4,
+     136.42
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +179,19 @@
      "Thinking about parks makes me feel so relaxed."
     ]
    ],
-   "zh": "我好希望可以住在公園裡面。"
+   "zh": "我好希望可以住在公園裡面。",
+   "t": [
+    [
+     143.51,
+     146.23
+    ]
+   ],
+   "e": [
+    [
+     146.02,
+     149.7
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +200,19 @@
      "But living near a park sure helps!"
     ]
    ],
-   "zh": "不用住在公園裡面，只要住在公園附近就很棒了！"
+   "zh": "不用住在公園裡面，只要住在公園附近就很棒了！",
+   "t": [
+    [
+     153.89,
+     158.23
+    ]
+   ],
+   "e": [
+    [
+     157.92,
+     161.04
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +230,8 @@
       "en": "You live near a park? Lucky you!",
       "zh": "你住在公園附近? 真幸運！"
      }
-    ]
+    ],
+    "t": 173.39
    },
    {
     "word": "clean",
@@ -136,7 +257,8 @@
       "en": "That's true.",
       "zh": "這是真的。"
      }
-    ]
+    ],
+    "t": 186.41
    },
    {
     "word": "tree",
@@ -150,7 +272,8 @@
       "en": "My favorite one is the cherry tree.",
       "zh": "我最喜歡的樹是櫻花樹。"
      }
-    ]
+    ],
+    "t": 205.59
    },
    {
     "word": "healthy",
@@ -188,7 +311,8 @@
       "en": "healthy",
       "zh": "健康的"
      }
-    ]
+    ],
+    "t": 219.43
    }
   ]
  },
@@ -196,18 +320,22 @@
   {
    "q": "Where did the scientists do their research? A: England B: Spain C: Canada",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 250.19
   },
   {
    "q": "How close must people live to a park to be healthier? A: 3 meters B: 30 meters C: 300 meters",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 261.53
   },
   {
    "q": "Why is living near a park probably healthier? A: It is quieter B: It is cleaner C: It is prettier",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 275.24
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.947
 }

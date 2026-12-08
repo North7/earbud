@@ -24,7 +24,39 @@
      "When the New Year begins, so do the fireworks!"
     ]
    ],
-   "zh": "明天是12月31號，大家都會一起倒數新年。新年一到，就會開始放煙火。"
+   "zh": "明天是12月31號，大家都會一起倒數新年。新年一到，就會開始放煙火。",
+   "t": [
+    [
+     19.49,
+     25.11
+    ],
+    [
+     33.73
+    ],
+    [
+     38.69,
+     43.41
+    ],
+    [
+     50.57
+    ]
+   ],
+   "e": [
+    [
+     24.76,
+     32.2
+    ],
+    [
+     38.22
+    ],
+    [
+     43.14,
+     46.2
+    ],
+    [
+     54.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,25 @@
      "It's so tall that people for miles around can all watch and enjoy the fireworks together."
     ]
    ],
-   "zh": "世界最有名的跨年煙火之一就在台灣的台北101！101很高，從很遠的地方也可以看到！"
+   "zh": "世界最有名的跨年煙火之一就在台灣的台北101！101很高，從很遠的地方也可以看到！",
+   "t": [
+    [
+     65.23
+    ],
+    [
+     72.81,
+     74.91
+    ]
+   ],
+   "e": [
+    [
+     72.46
+    ],
+    [
+     74.4,
+     82.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +96,21 @@
      "Instead, they have lasers!"
     ]
    ],
-   "zh": "但是有一些國家跨年不放煙火。香港已經四年沒有放煙火了，他們用雷射光！"
+   "zh": "但是有一些國家跨年不放煙火。香港已經四年沒有放煙火了，他們用雷射光！",
+   "t": [
+    [
+     86.95,
+     98.99,
+     104.37
+    ]
+   ],
+   "e": [
+    [
+     98.99,
+     104.06,
+     106.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +119,19 @@
      "As well as a local drumming group, a crazy-cool skipping rope club, and world-famous pianist Niu Niu!"
     ]
    ],
-   "zh": "他們今年會有整整十分鐘的雷射光秀！還會有打擊樂團、跳繩會、跟鋼琴家牛牛的表演！"
+   "zh": "他們今年會有整整十分鐘的雷射光秀！還會有打擊樂團、跳繩會、跟鋼琴家牛牛的表演！",
+   "t": [
+    [
+     116.39,
+     122.41
+    ]
+   ],
+   "e": [
+    [
+     122.41,
+     133.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +143,25 @@
      "See you in 2023!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.57
+    ],
+    [
+     155.31,
+     157.85
+    ]
+   ],
+   "e": [
+    [
+     155.02
+    ],
+    [
+     157.78,
+     159.52
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +187,8 @@
       "en": "It'll begin at 8 PM tonight at Riverside Park.",
       "zh": "今晚八點開始，在河濱公園。"
      }
-    ]
+    ],
+    "t": 169.11
    },
    {
     "word": "amazing",
@@ -111,7 +206,8 @@
       "en": "It'll be an amazing show!",
       "zh": "煙火秀會很棒的!"
      }
-    ]
+    ],
+    "t": 187.01
    },
    {
     "word": "loud",
@@ -125,7 +221,8 @@
       "en": "That's because it's right above us.",
       "zh": "因為就在我們頭上。"
      }
-    ]
+    ],
+    "t": 204.33
    },
    {
     "word": "together",
@@ -163,7 +260,8 @@
       "en": "together",
       "zh": "在一起"
      }
-    ]
+    ],
+    "t": 213.07
    }
   ]
  },
@@ -171,18 +269,22 @@
   {
    "q": "Where is Taiwan's famous New Year's Eve fireworks show? A: Taipei Zoo B: Taroko Gorge C: Taipei 101",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 246.55
   },
   {
    "q": "How long will Hong Kong's laser show be this year? A: 20 minutes B: 10 minutes C: 2 minutes",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.07
   },
   {
    "q": "Which world-famous pianist will play in Hong Kong? A: Mewtwo B: Niu Niu C: Winnie the Pooh",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 273.41
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.908
 }

@@ -13,7 +13,17 @@
      "Did you know there is a shrimp that can punch as fast as a bullet?!"
     ]
    ],
-   "zh": "有一種蝦子 揮拳的速度跟子彈一樣快？"
+   "zh": "有一種蝦子 揮拳的速度跟子彈一樣快？",
+   "t": [
+    [
+     19.55
+    ]
+   ],
+   "e": [
+    [
+     25.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +37,29 @@
      "There really is a shrimp with a super punch!"
     ]
    ],
-   "zh": "這種超級蝦我們把牠叫做蝦蛄。"
+   "zh": "這種超級蝦我們把牠叫做蝦蛄。",
+   "t": [
+    [
+     30.43,
+     33.79
+    ],
+    [
+     36.8,
+     39.81,
+     40.89
+    ]
+   ],
+   "e": [
+    [
+     32.06,
+     36.68
+    ],
+    [
+     39.81,
+     40.89,
+     46.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,25 @@
      "It's not super big, but it is super strong!"
     ]
    ],
-   "zh": "蝦蛄的兩隻前腳長得就像拳頭，出拳的力量是所有動物裡面最強的。"
+   "zh": "蝦蛄的兩隻前腳長得就像拳頭，出拳的力量是所有動物裡面最強的。",
+   "t": [
+    [
+     52.01
+    ],
+    [
+     63.59,
+     71.37
+    ]
+   ],
+   "e": [
+    [
+     63.36
+    ],
+    [
+     71.37,
+     77.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +103,29 @@
      "The shrimp's punch is as fast as a"
     ]
    ],
-   "zh": "bullet! 牠的揮拳可以跟子彈一樣快！ Isn't that amazing?"
+   "zh": "bullet! 牠的揮拳可以跟子彈一樣快！ Isn't that amazing?",
+   "t": [
+    [
+     87.25,
+     93.51,
+     96.83
+    ],
+    [
+     98.59,
+     104.91
+    ]
+   ],
+   "e": [
+    [
+     93.04,
+     96.52,
+     98.59
+    ],
+    [
+     104.02,
+     108.64
+    ]
+   ]
   },
   {
    "paras": [
@@ -66,7 +138,27 @@
      "Wow!"
     ]
    ],
-   "zh": "假如你想飼養蝦蛄當寵物，要小心，因為牠們甚至能打破金魚缸的玻璃！ That's one"
+   "zh": "假如你想飼養蝦蛄當寵物，要小心，因為牠們甚至能打破金魚缸的玻璃！ That's one",
+   "t": [
+    [
+     114.95,
+     122.03
+    ],
+    [
+     125.37,
+     159.38
+    ]
+   ],
+   "e": [
+    [
+     121.48,
+     124.94
+    ],
+    [
+     128.72,
+     159.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +166,17 @@
      "super strong shrimp!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     159.38
+    ]
+   ],
+   "e": [
+    [
+     159.88
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +194,8 @@
       "en": "Yes, and it only leaves home when hunting.",
       "zh": "對，而且只有在打獵的時候才離開家。"
      }
-    ]
+    ],
+    "t": 159.38
    },
    {
     "word": "Hunt",
@@ -106,7 +209,8 @@
       "en": "It hunts for fish, crabs or shellfish.",
       "zh": "牠會獵捕魚，螃蟹或是貝殼。"
      }
-    ]
+    ],
+    "t": 169.12
    },
    {
     "word": "As fast as",
@@ -128,7 +232,8 @@
       "en": "I'll slow down.",
       "zh": "我來放慢腳步。"
      }
-    ]
+    ],
+    "t": 184.64
    },
    {
     "word": "Careful",
@@ -162,7 +267,8 @@
       "en": "careful",
       "zh": "小心的"
      }
-    ]
+    ],
+    "t": 201.22
    }
   ]
  },
@@ -170,18 +276,22 @@
   {
    "q": "What is special about the shrimp in the story? A: It's super big! B: It can eat a whole elephant! C: It has a super-strong punch!",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 231.46
   },
   {
    "q": "How fast can the shrimp punch? A: As fast as a bullet. B: As fast as a train. C: As fast as a horse.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 249.72
   },
   {
    "q": "Why should you be careful if you keep this shrimp as a pet? A: It can break the glass of a fish tank! B: It can eat you! C: It likes to sing very loudly!",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 266.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.911
 }

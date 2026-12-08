@@ -15,7 +15,21 @@
      "I like eggs fried, scrambled, hard boiled, and soft boiled."
     ]
    ],
-   "zh": "我喜歡吃雞蛋，不論怎樣的做法都喜歡。Do you like eggs as much as I do?"
+   "zh": "我喜歡吃雞蛋，不論怎樣的做法都喜歡。Do you like eggs as much as I do?",
+   "t": [
+    [
+     23.13,
+     25.57,
+     28.79
+    ]
+   ],
+   "e": [
+    [
+     25.0,
+     28.79,
+     35.76
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +38,19 @@
      "Because if you don't prepare eggs correctly, you can get very sick."
     ]
    ],
-   "zh": "蛋沒有好好保存或是煮熟的話，吃了會生病。"
+   "zh": "蛋沒有好好保存或是煮熟的話，吃了會生病。",
+   "t": [
+    [
+     45.49,
+     51.79
+    ]
+   ],
+   "e": [
+    [
+     51.79,
+     59.58
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +63,27 @@
      "If you wash them too early, you wash the protection away, and germs can get into the egg."
     ]
    ],
-   "zh": "太早洗乾淨，細菌反而會跑進去。"
+   "zh": "太早洗乾淨，細菌反而會跑進去。",
+   "t": [
+    [
+     63.79,
+     75.19
+    ],
+    [
+     87.49,
+     93.35
+    ]
+   ],
+   "e": [
+    [
+     71.14,
+     87.0
+    ],
+    [
+     92.6,
+     101.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +99,33 @@
      "Yum!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     106.61,
+     115.49
+    ],
+    [
+     120.89
+    ],
+    [
+     139.97,
+     146.67
+    ]
+   ],
+   "e": [
+    [
+     115.2,
+     119.64
+    ],
+    [
+     139.7
+    ],
+    [
+     143.78,
+     147.68
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -75,7 +147,8 @@
       "en": "Yes. It takes a lot of time.",
       "zh": "對啊，很花時間。"
      }
-    ]
+    ],
+    "t": 156.91
    },
    {
     "word": "Boil",
@@ -93,7 +166,8 @@
       "en": "But I hate boiled eggs.",
       "zh": "但是我討厭水煮蛋。"
      }
-    ]
+    ],
+    "t": 174.01
    },
    {
     "word": "Sick",
@@ -107,7 +181,8 @@
       "en": "You know what? I never get sick.",
       "zh": "你知道嗎？我從來不生病。"
      }
-    ]
+    ],
+    "t": 188.71
    },
    {
     "word": "Wash",
@@ -141,7 +216,8 @@
       "en": "wash",
       "zh": "清洗"
      }
-    ]
+    ],
+    "t": 202.07
    }
   ]
  },
@@ -153,7 +229,8 @@
     "Eggs",
     "Vegetables"
    ],
-   "a": 1
+   "a": 1,
+   "t": 231.05
   },
   {
    "q": "What should you do to eggs before you put them in the refrigerator?",
@@ -162,7 +239,8 @@
     "Wipe them with a damp cloth",
     "Cook them"
    ],
-   "a": 0
+   "a": 0,
+   "t": 246.42
   },
   {
    "q": "When should you wash eggs?",
@@ -171,8 +249,10 @@
     "Before you put them in the refrigerator",
     "After you eat them"
    ],
-   "a": 0
+   "a": 0,
+   "t": 264.33
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.958
 }

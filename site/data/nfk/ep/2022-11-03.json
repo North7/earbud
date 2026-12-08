@@ -16,7 +16,23 @@
      "Do you remember their names?"
     ]
    ],
-   "zh": "世界上有七大洲，你記得是哪一些嗎？"
+   "zh": "世界上有七大洲，你記得是哪一些嗎？",
+   "t": [
+    [
+     19.99
+    ],
+    [
+     23.17
+    ]
+   ],
+   "e": [
+    [
+     22.98
+    ],
+    [
+     25.04
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +44,25 @@
      "And the super cold one where penguins live is Antarctica!"
     ]
    ],
-   "zh": "有亞洲、非洲、大洋洲、歐洲、北美洲、南美洲......還有……有企鵝那個超冷的南極洲！"
+   "zh": "有亞洲、非洲、大洋洲、歐洲、北美洲、南美洲......還有……有企鵝那個超冷的南極洲！",
+   "t": [
+    [
+     30.93
+    ],
+    [
+     35.76,
+     40.59
+    ]
+   ],
+   "e": [
+    [
+     35.76
+    ],
+    [
+     40.59,
+     46.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +70,17 @@
      "And, did you know the seven continents used to be one super big continent?"
     ]
    ],
-   "zh": "那你知道七大洲原本是一整塊的大陸地？"
+   "zh": "那你知道七大洲原本是一整塊的大陸地？",
+   "t": [
+    [
+     49.89
+    ]
+   ],
+   "e": [
+    [
+     59.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +94,29 @@
      "They almost look like puzzle pieces, they fit together!"
     ]
    ],
-   "zh": "你看看地圖，非洲跟南美洲正好可以拼在一起， 就像個拼圖一樣！"
+   "zh": "你看看地圖，非洲跟南美洲正好可以拼在一起， 就像個拼圖一樣！",
+   "t": [
+    [
+     59.19
+    ],
+    [
+     72.95
+    ],
+    [
+     77.27
+    ]
+   ],
+   "e": [
+    [
+     72.95
+    ],
+    [
+     76.56
+    ],
+    [
+     81.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +127,23 @@
      "Very, very slowly, the continents moved away from each other."
     ]
    ],
-   "zh": "幾百萬年前，在恐龍還活著的時候，只有一個超級大陸地！後來慢慢散開。"
+   "zh": "幾百萬年前，在恐龍還活著的時候，只有一個超級大陸地！後來慢慢散開。",
+   "t": [
+    [
+     87.75
+    ],
+    [
+     96.81
+    ]
+   ],
+   "e": [
+    [
+     96.81
+    ],
+    [
+     103.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +154,23 @@
      "One day, all the continents will be one super big continent again!"
     ]
    ],
-   "zh": "現在它們又慢慢地靠近，有一天又會變回一個超級大陸地！"
+   "zh": "現在它們又慢慢地靠近，有一天又會變回一個超級大陸地！",
+   "t": [
+    [
+     111.35
+    ],
+    [
+     115.27
+    ]
+   ],
+   "e": [
+    [
+     115.22
+    ],
+    [
+     120.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,23 @@
      "Well, don't worry about it, because it will take maybe 100 million years!"
     ]
    ],
-   "zh": "不過大概要一億年以後。"
+   "zh": "不過大概要一億年以後。",
+   "t": [
+    [
+     126.05
+    ],
+    [
+     129.77
+    ]
+   ],
+   "e": [
+    [
+     129.7
+    ],
+    [
+     135.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -94,7 +208,23 @@
      "Who knows?"
     ]
    ],
-   "zh": "對我們來說很久，但是對地球來說只是一下下。"
+   "zh": "對我們來說很久，但是對地球來說只是一下下。",
+   "t": [
+    [
+     139.25
+    ],
+    [
+     146.27
+    ]
+   ],
+   "e": [
+    [
+     146.14
+    ],
+    [
+     147.04
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -124,7 +254,8 @@
       "en": "They're super cute!",
       "zh": "牠們超級可愛啊!"
      }
-    ]
+    ],
+    "t": 159.23
    },
    {
     "word": "Antarctica",
@@ -138,7 +269,8 @@
       "en": "I know, from Antarctica.",
       "zh": "我知道，來自南極洲。"
      }
-    ]
+    ],
+    "t": 183.73
    },
    {
     "word": "continent",
@@ -152,7 +284,8 @@
       "en": "Yes, but it's a continent, not a country.",
       "zh": "對，不過那是一個洲，不是國家。"
      }
-    ]
+    ],
+    "t": 197.65
    },
    {
     "word": "million",
@@ -186,7 +319,8 @@
       "en": "million",
       "zh": "百萬"
      }
-    ]
+    ],
+    "t": 209.65
    }
   ]
  },
@@ -194,18 +328,22 @@
   {
    "q": "How many continents are there today? A: 17 B: 77 C: 7",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 244.37
   },
   {
    "q": "What are the continents doing now? A: Moving closer together B: Moving away from each other C: Moving to Mars",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.24
   },
   {
    "q": "When will the world be one supercontinent again? A: Next year B: In maybe 100 million years C: In about 25 years",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 268.49
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.877
 }

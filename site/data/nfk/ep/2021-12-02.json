@@ -17,7 +17,25 @@
      "Why is there so much garbage?"
     ]
    ],
-   "zh": "海邊的垃圾怎麼這麼多？"
+   "zh": "海邊的垃圾怎麼這麼多？",
+   "t": [
+    [
+     21.12
+    ],
+    [
+     26.34,
+     28.04
+    ]
+   ],
+   "e": [
+    [
+     25.19
+    ],
+    [
+     27.35,
+     30.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +43,17 @@
      "Many beaches have a lot of garbage buried in the sand."
     ]
    ],
-   "zh": "很多垃圾都被埋在沙裡面。"
+   "zh": "很多垃圾都被埋在沙裡面。",
+   "t": [
+    [
+     34.28
+    ]
+   ],
+   "e": [
+    [
+     38.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +61,17 @@
      "There is also a lot of garbage floating in the oceans."
     ]
    ],
-   "zh": "海裡的垃圾也很多。"
+   "zh": "海裡的垃圾也很多。",
+   "t": [
+    [
+     42.92
+    ]
+   ],
+   "e": [
+    [
+     46.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,19 @@
      "People call it The Great Pacific Garbage Patch."
     ]
    ],
-   "zh": "太平洋上有一堆垃圾聚集，叫做太平洋垃圾帶。"
+   "zh": "太平洋上有一堆垃圾聚集，叫做太平洋垃圾帶。",
+   "t": [
+    [
+     49.86,
+     58.52
+    ]
+   ],
+   "e": [
+    [
+     58.52,
+     63.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +101,19 @@
      "That is about three times the size of France!"
     ]
    ],
-   "zh": "它的面積比法國大三倍！"
+   "zh": "它的面積比法國大三倍！",
+   "t": [
+    [
+     70.7,
+     79.38
+    ]
+   ],
+   "e": [
+    [
+     79.01,
+     83.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +122,19 @@
      "This organization invented a kind of net that can scoop garbage out of the water."
     ]
    ],
-   "zh": "還好有一個海洋清潔團體發明了打撈垃圾的網子。"
+   "zh": "還好有一個海洋清潔團體發明了打撈垃圾的網子。",
+   "t": [
+    [
+     86.96,
+     96.0
+    ]
+   ],
+   "e": [
+    [
+     95.65,
+     103.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +146,25 @@
      "The net is designed so that sea animals don't get trapped in it."
     ]
    ],
-   "zh": "海洋動物也不會被困在網子裡。"
+   "zh": "海洋動物也不會被困在網子裡。",
+   "t": [
+    [
+     110.0
+    ],
+    [
+     118.08,
+     124.36
+    ]
+   ],
+   "e": [
+    [
+     117.65
+    ],
+    [
+     123.75,
+     129.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +173,19 @@
      "Don't put garbage in it in the first place!"
     ]
    ],
-   "zh": "最能夠保護海洋的方法，就是不要把垃圾丟進海裡！"
+   "zh": "最能夠保護海洋的方法，就是不要把垃圾丟進海裡！",
+   "t": [
+    [
+     133.84,
+     157.74
+    ]
+   ],
+   "e": [
+    [
+     139.19,
+     161.94
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -103,7 +207,8 @@
       "en": "Yeah, it's a mosquito net.",
       "zh": "對，這是個蚊帳。"
      }
-    ]
+    ],
+    "t": 161.94
    },
    {
     "word": "The best way",
@@ -121,7 +226,8 @@
       "en": "I guess that's the only way.",
       "zh": "我想那是唯一的辦法。"
      }
-    ]
+    ],
+    "t": 172.68
    },
    {
     "word": "Protect",
@@ -139,7 +245,8 @@
       "en": "That means we must protect it more.",
       "zh": "這表示我們必須更保護它。"
      }
-    ]
+    ],
+    "t": 187.02
    },
    {
     "word": "Problem",
@@ -173,7 +280,8 @@
       "en": "problem",
       "zh": "問題"
      }
-    ]
+    ],
+    "t": 209.22
    }
   ]
  },
@@ -185,7 +293,8 @@
     "The Great Atlantic Garbage Patch",
     "Garbage Mountain"
    ],
-   "a": 0
+   "a": 0,
+   "t": 236.5
   },
   {
    "q": "How big is it?",
@@ -194,7 +303,8 @@
     "Three times the size of the U.S.",
     "Three times the size of France"
    ],
-   "a": 2
+   "a": 2,
+   "t": 252.9
   },
   {
    "q": "What is the organization mentioned in this story called?",
@@ -203,8 +313,10 @@
     "The Ocean Avengers",
     "Aquaman's Super Cleanup Crew"
    ],
-   "a": 0
+   "a": 0,
+   "t": 267.98
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

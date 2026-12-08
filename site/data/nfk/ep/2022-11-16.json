@@ -13,7 +13,17 @@
      "Today, we are congratulating Nicole Mann, the first Native American to go to space!"
     ]
    ],
-   "zh": "恭喜 Nicole 成為第一個去外太空的美國原住民！"
+   "zh": "恭喜 Nicole 成為第一個去外太空的美國原住民！",
+   "t": [
+    [
+     15.66
+    ]
+   ],
+   "e": [
+    [
+     26.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +41,37 @@
      "A long time ago, there were many, many indigenous people here, but today, only about 2% of Taiwan's people are indigenous."
     ]
    ],
-   "zh": "台灣以前很多原住民，但現在剩下2%的人口了。"
+   "zh": "台灣以前很多原住民，但現在剩下2%的人口了。",
+   "t": [
+    [
+     34.02
+    ],
+    [
+     40.7,
+     43.94
+    ],
+    [
+     47.78
+    ],
+    [
+     51.34
+    ]
+   ],
+   "e": [
+    [
+     40.01
+    ],
+    [
+     43.67,
+     47.11
+    ],
+    [
+     51.34
+    ],
+    [
+     62.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +79,17 @@
      "And you know, that's the same as America!"
     ]
    ],
-   "zh": "美國現在也是這樣。"
+   "zh": "美國現在也是這樣。",
+   "t": [
+    [
+     70.0
+    ]
+   ],
+   "e": [
+    [
+     72.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +97,17 @@
      "America had many, many indigenous people before too, but today, only about 2% of Americans are Native Americans."
     ]
    ],
-   "zh": "他們以前也有很多、很多原住民，但現在大約只有2%的人口是美國原住民。"
+   "zh": "他們以前也有很多、很多原住民，但現在大約只有2%的人口是美國原住民。",
+   "t": [
+    [
+     75.04
+    ]
+   ],
+   "e": [
+    [
+     85.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +115,17 @@
      "And now, a Native American has gone into space!"
     ]
    ],
-   "zh": "現在，一位美國原住民去了外太空。"
+   "zh": "現在，一位美國原住民去了外太空。",
+   "t": [
+    [
+     95.94
+    ]
+   ],
+   "e": [
+    [
+     101.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +135,21 @@
      "She's the boss!"
     ]
    ],
-   "zh": "她叫Nicole，是這一艘太空船的指揮官！"
+   "zh": "她叫Nicole，是這一艘太空船的指揮官！",
+   "t": [
+    [
+     107.1,
+     109.24,
+     112.28
+    ]
+   ],
+   "e": [
+    [
+     108.95,
+     111.99,
+     113.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -73,7 +157,17 @@
      "It's really great, because it helps other Native Americans know that, one day, they might be able to go into space too!"
     ]
    ],
-   "zh": "這件事情讓其他的原住民知道，有一天他們也會有機會去外太空！"
+   "zh": "這件事情讓其他的原住民知道，有一天他們也會有機會去外太空！",
+   "t": [
+    [
+     119.66
+    ]
+   ],
+   "e": [
+    [
+     129.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +180,27 @@
      "The first Native American in space!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     137.72,
+     143.76
+    ],
+    [
+     146.22,
+     147.86
+    ]
+   ],
+   "e": [
+    [
+     143.65,
+     145.61
+    ],
+    [
+     147.61,
+     150.73
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -104,7 +218,8 @@
       "en": "You can watch Earth from up there.",
       "zh": "你可以從上面觀看地球。"
      }
-    ]
+    ],
+    "t": 161.76
    },
    {
     "word": "spaceship",
@@ -118,7 +233,8 @@
       "en": "But I'd like to travel around in a spaceship.",
       "zh": "但是我想搭太空船旅行。"
      }
-    ]
+    ],
+    "t": 174.42
    },
    {
     "word": "native",
@@ -136,7 +252,8 @@
       "en": "They're wonderful singers, aren't they?",
       "zh": "他們是很棒的歌手，不是嗎？"
      }
-    ]
+    ],
+    "t": 188.64
    },
    {
     "word": "people",
@@ -174,7 +291,8 @@
       "en": "people",
       "zh": "人們"
      }
-    ]
+    ],
+    "t": 204.5
    }
   ]
  },
@@ -182,18 +300,22 @@
   {
    "q": "Who are Native Americans? A: The first people to live in space B: The first people to live in Taiwan C: The first people to live in North America",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 238.78
   },
   {
    "q": "What do we call Native Taiwanese people? A: Indigestion B: Indigenous C: Indecision",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 255.04
   },
   {
    "q": "What is Nicole's job on the spaceship? A: The boss B: The doctor C: The cook",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 268.07
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.966
 }

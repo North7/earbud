@@ -13,7 +13,17 @@
      "We can use the power of water to make clean energy, without any smelly smoke or dirty pollution."
     ]
    ],
-   "zh": "我們可以用水力製造乾淨的能源，還不會製造汙染跟濃煙！"
+   "zh": "我們可以用水力製造乾淨的能源，還不會製造汙染跟濃煙！",
+   "t": [
+    [
+     15.84
+    ]
+   ],
+   "e": [
+    [
+     29.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -21,7 +31,17 @@
      "That's why, high in the mountains of Switzerland, they've just built the world's biggest water battery!"
     ]
    ],
-   "zh": "現在瑞士在一座高山上，蓋了世界最大的水電池！"
+   "zh": "現在瑞士在一座高山上，蓋了世界最大的水電池！",
+   "t": [
+    [
+     36.98
+    ]
+   ],
+   "e": [
+    [
+     45.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +50,19 @@
      "To make electricity, water moves super-fast from the high lake down to the low lake, through big long tunnels!"
     ]
    ],
-   "zh": "這個電池由兩座湖構成。水會從比較高的湖，通過隧道流到比較低的湖裡面，這樣就可以發電！"
+   "zh": "這個電池由兩座湖構成。水會從比較高的湖，通過隧道流到比較低的湖裡面，這樣就可以發電！",
+   "t": [
+    [
+     52.92,
+     59.54
+    ]
+   ],
+   "e": [
+    [
+     59.25,
+     68.67
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +71,19 @@
      "They look like the blades of a fan, but much, much bigger!"
     ]
    ],
-   "zh": "隧道裡面有很大很大的渦輪，長得很像電風扇的葉片。"
+   "zh": "隧道裡面有很大很大的渦輪，長得很像電風扇的葉片。",
+   "t": [
+    [
+     80.54,
+     86.12
+    ]
+   ],
+   "e": [
+    [
+     85.51,
+     91.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +92,19 @@
      "As the turbines spin, they make electricity!"
     ]
    ],
-   "zh": "水沖過渦輪，渦輪會開始高速轉動，就可以產生電力！"
+   "zh": "水沖過渦輪，渦輪會開始高速轉動，就可以產生電力！",
+   "t": [
+    [
+     94.22,
+     103.8
+    ]
+   ],
+   "e": [
+    [
+     103.49,
+     107.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +116,25 @@
      "Switzerland, so they want to share it with the rest of Europe."
     ]
    ],
-   "zh": "蓋這個水電池一共花了14年，生產的電力可以供應九十萬個家庭使用。因為自己用不完，瑞士打算跟其他國家分享！"
+   "zh": "蓋這個水電池一共花了14年，生產的電力可以供應九十萬個家庭使用。因為自己用不完，瑞士打算跟其他國家分享！",
+   "t": [
+    [
+     113.94,
+     127.16
+    ],
+    [
+     128.88
+    ]
+   ],
+   "e": [
+    [
+     126.91,
+     128.88
+    ],
+    [
+     133.61
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +142,17 @@
      "Lots of clean energy for folks all over Europe, for years, all thanks to the world's biggest water battery!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     148.3
+    ]
+   ],
+   "e": [
+    [
+     156.97
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +174,8 @@
       "en": "No, but I'd sure like to visit.",
       "zh": "沒有，很想去看看。"
      }
-    ]
+    ],
+    "t": 163.66
    },
    {
     "word": "lake",
@@ -112,7 +197,8 @@
       "en": "",
       "zh": "對，還有很多雪。那裏一定很冷。"
      }
-    ]
+    ],
+    "t": 180.18
    },
    {
     "word": "biggest",
@@ -134,7 +220,8 @@
       "en": "Much bigger.",
       "zh": "大多了。"
      }
-    ]
+    ],
+    "t": 197.48
    },
    {
     "word": "clean",
@@ -172,7 +259,8 @@
       "en": "clean",
       "zh": "乾淨的"
      }
-    ]
+    ],
+    "t": 214.6
    }
   ]
  },
@@ -180,18 +268,22 @@
   {
    "q": "Where is the world's biggest water battery? A: Sweden B: Swaziland C: Switzerland",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 237.98
   },
   {
    "q": "What's inside the water battery's big long tunnels? A: Smelly smoke B: Huge turbines C: Dirty pollution",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 261.35
   },
   {
    "q": "How long did this water battery take to build? A: 43 years B: 14 years C: 40 years",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 274.95
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.9
 }

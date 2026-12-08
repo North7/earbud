@@ -19,7 +19,29 @@
      "Even if we traveled at the speed of light, it would take more than 800 years to get there!"
     ]
    ],
-   "zh": "科學家發現一顆很遠的行星，就算我們用光速，也要800年才能到！"
+   "zh": "科學家發現一顆很遠的行星，就算我們用光速，也要800年才能到！",
+   "t": [
+    [
+     19.78
+    ],
+    [
+     23.54,
+     32.88,
+     37.08,
+     39.74
+    ]
+   ],
+   "e": [
+    [
+     23.54
+    ],
+    [
+     32.19,
+     36.93,
+     39.74,
+     47.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +50,19 @@
      "The planet is called WASP-121b."
     ]
    ],
-   "zh": "他們用天文望遠鏡找到這顆星球，名字叫做WASP-121b。"
+   "zh": "他們用天文望遠鏡找到這顆星球，名字叫做WASP-121b。",
+   "t": [
+    [
+     56.16,
+     59.9
+    ]
+   ],
+   "e": [
+    [
+     59.9,
+     63.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +72,21 @@
      "Metal clouds!"
     ]
    ],
-   "zh": "這顆星球比木星更大、也更熱，而且它的雲含有金屬！"
+   "zh": "這顆星球比木星更大、也更熱，而且它的雲含有金屬！",
+   "t": [
+    [
+     70.56,
+     76.78,
+     85.76
+    ]
+   ],
+   "e": [
+    [
+     76.31,
+     85.23,
+     86.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +94,17 @@
      "And, when it rains on this huge, hot planet… the rain is probably made out of gems… like rubies and other precious stones!"
     ]
    ],
-   "zh": "下雨的時候，掉下來的可能是紅寶石之類的珍貴石頭！"
+   "zh": "下雨的時候，掉下來的可能是紅寶石之類的珍貴石頭！",
+   "t": [
+    [
+     94.32
+    ]
+   ],
+   "e": [
+    [
+     106.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "So, one side is very hot… but the other side is not."
     ]
    ],
-   "zh": "這顆行星跟我們的月球一樣，有半邊會永遠面對太陽，所以非常熱；另一半完全不會。"
+   "zh": "這顆行星跟我們的月球一樣，有半邊會永遠面對太陽，所以非常熱；另一半完全不會。",
+   "t": [
+    [
+     113.05,
+     121.3,
+     128.98
+    ]
+   ],
+   "e": [
+    [
+     121.19,
+     128.98,
+     135.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -65,7 +137,19 @@
      "It's wonderful to discover new planets… like this one… with metal clouds that rain gems!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.06,
+     149.62
+    ]
+   ],
+   "e": [
+    [
+     149.47,
+     156.99
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -87,7 +171,8 @@
       "en": "That's fast!",
       "zh": "那很快！That's very very fast. 那非常非常快。"
      }
-    ]
+    ],
+    "t": 163.24
    },
    {
     "word": "Space",
@@ -105,7 +190,8 @@
       "en": "Scientists say we cannot.",
       "zh": "科學家說不行。"
      }
-    ]
+    ],
+    "t": 183.54
    },
    {
     "word": "Planet",
@@ -119,7 +205,8 @@
       "en": "Yes, there are 8 planets in the solar system.",
       "zh": "是的，太陽系有八個行星。"
      }
-    ]
+    ],
+    "t": 196.88
    },
    {
     "word": "Gem",
@@ -157,7 +244,8 @@
       "en": "gem",
       "zh": "寶石"
      }
-    ]
+    ],
+    "t": 210.42
    }
   ]
  },
@@ -165,18 +253,22 @@
   {
    "q": "How far away from Earth is the planet WASP-121b? A: 800 light-years away! B: 500 kilometers away! C: Just over by that 7-11",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 243.3
   },
   {
    "q": "What are some interesting things about planet WASP-121b? A: It's made out of candy. B: It has metal clouds. C: It has alien dogs.",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 258.89
   },
   {
    "q": "How is WASP-121b like our moon? A: One side always faces one direction B: They are both very cold places C: They are about the same size",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 273.53
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.961
 }

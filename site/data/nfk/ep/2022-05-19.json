@@ -18,7 +18,27 @@
      "Sandy was very old though, then she became very sick, and she passed away."
     ]
    ],
-   "zh": "我本來有兩隻狗：Cheeto跟Sandy。Sandy 後來生病過世了。"
+   "zh": "我本來有兩隻狗：Cheeto跟Sandy。Sandy 後來生病過世了。",
+   "t": [
+    [
+     21.02
+    ],
+    [
+     23.36,
+     25.56,
+     28.48
+    ]
+   ],
+   "e": [
+    [
+     23.05
+    ],
+    [
+     25.27,
+     28.15,
+     34.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -27,7 +47,19 @@
      "I think Cheeto misses Sandy."
     ]
    ],
-   "zh": "我覺得Cheeto也很想念Sandy。"
+   "zh": "我覺得Cheeto也很想念Sandy。",
+   "t": [
+    [
+     37.7,
+     46.5
+    ]
+   ],
+   "e": [
+    [
+     46.25,
+     48.89
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +68,19 @@
      "But I think they do."
     ]
    ],
-   "zh": "我自己認為，狗跟人類一樣也會感到傷心。"
+   "zh": "我自己認為，狗跟人類一樣也會感到傷心。",
+   "t": [
+    [
+     51.46,
+     57.02
+    ]
+   ],
+   "e": [
+    [
+     57.02,
+     58.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +88,17 @@
      "In fact, there is a study that shows dogs probably do feel sadness like people do when a friend dies or goes away."
     ]
    ],
-   "zh": "有研究發現，當狗的朋友去世或離開，牠們跟人一樣可能會感到難過。"
+   "zh": "有研究發現，當狗的朋友去世或離開，牠們跟人一樣可能會感到難過。",
+   "t": [
+    [
+     64.2
+    ]
+   ],
+   "e": [
+    [
+     73.71
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +109,23 @@
      "In the study, eighty-six percent of dog owners said they saw their dogs act differently when their doggy friends died."
     ]
    ],
-   "zh": "研究說，有百分之八十六的主人發現，他們的狗在牠們的狗朋友過世後，行為改變了。"
+   "zh": "研究說，有百分之八十六的主人發現，他們的狗在牠們的狗朋友過世後，行為改變了。",
+   "t": [
+    [
+     82.6
+    ],
+    [
+     86.66
+    ]
+   ],
+   "e": [
+    [
+     86.66
+    ],
+    [
+     97.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +137,25 @@
      "In general, they were less active, which means they just did not want to do anything very much."
     ]
    ],
-   "zh": "牠們會想要更多的關心，或者不太想吃飯，也不太愛玩遊戲。牠們變得什麼都不想做。"
+   "zh": "牠們會想要更多的關心，或者不太想吃飯，也不太愛玩遊戲。牠們變得什麼都不想做。",
+   "t": [
+    [
+     98.46,
+     110.62
+    ],
+    [
+     113.62
+    ]
+   ],
+   "e": [
+    [
+     110.47,
+     113.62
+    ],
+    [
+     121.47
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +164,19 @@
      "Owners should also try to spend more time with their sad dogs."
     ]
    ],
-   "zh": "醫生說，主人在這個時候最好多陪陪他們的狗。"
+   "zh": "醫生說，主人在這個時候最好多陪陪他們的狗。",
+   "t": [
+    [
+     129.94,
+     139.56
+    ]
+   ],
+   "e": [
+    [
+     139.56,
+     145.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -86,7 +186,21 @@
      "Come on, Cheeto, go fetch!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.86,
+     152.54,
+     156.56
+    ]
+   ],
+   "e": [
+    [
+     152.51,
+     156.49,
+     158.47
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -112,7 +226,8 @@
       "en": "It's like losing a family member.",
       "zh": "就好像失去了家人。"
      }
-    ]
+    ],
+    "t": 170.38
    },
    {
     "word": "sick",
@@ -126,7 +241,8 @@
       "en": "He was. He got very sick and just died.",
       "zh": "是的，病得很重，然後就走了。"
      }
-    ]
+    ],
+    "t": 183.52
    },
    {
     "word": "miss",
@@ -144,7 +260,8 @@
       "en": "He's quite a dog.",
       "zh": "牠是隻好狗。"
      }
-    ]
+    ],
+    "t": 194.24
    },
    {
     "word": "less",
@@ -178,7 +295,8 @@
       "en": "less",
       "zh": "較少的"
      }
-    ]
+    ],
+    "t": 208.28
    }
   ]
  },
@@ -186,18 +304,22 @@
   {
    "q": "What animal is mentioned in this story? A: Cats B: Dogs C: Gerbils",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 242.2
   },
   {
    "q": "What does the study in this story say? A: Dogs probably feel sad like people do B: Dogs have no emotions C: Dogs are smarter than cats",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.4
   },
   {
    "q": "What should people do to help dogs feel better? A: Spend more time with them B: Leave them alone C: People can't make them feel better",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 270.32
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.958
 }

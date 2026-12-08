@@ -19,7 +19,29 @@
      "Children should never play with fire, and candles can be dangerous."
     ]
    ],
-   "zh": "小朋友不要玩火，蠟燭有時候很危險的。"
+   "zh": "小朋友不要玩火，蠟燭有時候很危險的。",
+   "t": [
+    [
+     23.26,
+     30.3
+    ],
+    [
+     33.18,
+     37.68,
+     41.04
+    ]
+   ],
+   "e": [
+    [
+     27.03,
+     32.65
+    ],
+    [
+     37.37,
+     40.73,
+     47.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +60,39 @@
      "They hope people smell the candles… and buy more meatballs!"
     ]
    ],
-   "zh": "這家公司希望人點了這種蠟燭之後，會買更多的肉丸。"
+   "zh": "這家公司希望人點了這種蠟燭之後，會買更多的肉丸。",
+   "t": [
+    [
+     53.22,
+     56.6,
+     57.6
+    ],
+    [
+     67.64
+    ],
+    [
+     80.4,
+     84.29,
+     88.18,
+     90.52
+    ]
+   ],
+   "e": [
+    [
+     56.31,
+     57.6,
+     62.91
+    ],
+    [
+     77.85
+    ],
+    [
+     84.29,
+     88.18,
+     90.25,
+     95.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +101,19 @@
      "Maybe they could smell like candy... or ice cream... but not meatballs!"
     ]
    ],
-   "zh": "我希望聞到的蠟燭味是糖果味或是冰淇淋的氣味。"
+   "zh": "我希望聞到的蠟燭味是糖果味或是冰淇淋的氣味。",
+   "t": [
+    [
+     102.96,
+     108.2
+    ]
+   ],
+   "e": [
+    [
+     108.2,
+     116.45
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +122,19 @@
      "Meatballs smell good… but I don't think I want my house to smell like meatballs."
     ]
    ],
-   "zh": "肉丸很香，但你會想整個家有肉丸的味道嗎？"
+   "zh": "肉丸很香，但你會想整個家有肉丸的味道嗎？",
+   "t": [
+    [
+     116.62,
+     126.84
+    ]
+   ],
+   "e": [
+    [
+     126.41,
+     133.6
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +146,25 @@
      "So funny!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     140.13,
+     141.93,
+     143.58,
+     145.23,
+     148.33
+    ]
+   ],
+   "e": [
+    [
+     141.62,
+     143.58,
+     145.23,
+     148.08,
+     150.2
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -90,7 +186,8 @@
       "en": "",
       "zh": "確實是，蠟燭會發光，給人溫暖的感覺。"
      }
-    ]
+    ],
+    "t": 159.61
    },
    {
     "word": "Company",
@@ -108,7 +205,8 @@
       "en": "Yeah, like that.",
       "zh": "對，就像那樣。"
      }
-    ]
+    ],
+    "t": 175.71
    },
    {
     "word": "Nice",
@@ -130,7 +228,8 @@
       "en": "",
       "zh": "今天下午會下雨。"
      }
-    ]
+    ],
+    "t": 188.25
    },
    {
     "word": "Want",
@@ -164,7 +263,8 @@
       "en": "want",
       "zh": "想要"
      }
-    ]
+    ],
+    "t": 205.71
    }
   ]
  },
@@ -172,18 +272,22 @@
   {
    "q": "Why should you be careful with candles? A: Because fire is dangerous! B: Because candles smell like meatballs C: Because candles are funny",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 234.77
   },
   {
    "q": "What does \"smell like\" mean in Chinese? A: Hen Hao Wen 很好聞 B: Bu Hao Wen 不好聞 C: Wen Qi Lai Xiang 聞起來像",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 254.21
   },
   {
    "q": "What do some new candles smell like? A: The zoo B: Meatballs C: A wet dog",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 269.09
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.905
 }

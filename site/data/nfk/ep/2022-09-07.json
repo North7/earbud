@@ -21,7 +21,33 @@
      "That's the same as walking all the way around the world 8 times!"
     ]
    ],
-   "zh": "美國的健行步道連起來，可以繞地球八圈！"
+   "zh": "美國的健行步道連起來，可以繞地球八圈！",
+   "t": [
+    [
+     18.87,
+     20.01,
+     24.49,
+     28.47
+    ],
+    [
+     33.11,
+     37.07,
+     43.31
+    ]
+   ],
+   "e": [
+    [
+     20.01,
+     24.49,
+     28.02,
+     32.78
+    ],
+    [
+     36.86,
+     42.92,
+     48.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -30,7 +56,19 @@
      "If you leave a hiking path you could step on a wildflower, or an animal's house!"
     ]
    ],
-   "zh": "如果你偏離步道，可能會踩到花草或是動物的家！"
+   "zh": "如果你偏離步道，可能會踩到花草或是動物的家！",
+   "t": [
+    [
+     52.83,
+     59.57
+    ]
+   ],
+   "e": [
+    [
+     59.26,
+     65.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -42,7 +80,25 @@
      "Even big plants and animals can be hurt by bad hikers."
     ]
    ],
-   "zh": "就連大樹跟動物也可能遭殃！"
+   "zh": "就連大樹跟動物也可能遭殃！",
+   "t": [
+    [
+     71.61,
+     76.19
+    ],
+    [
+     77.69
+    ]
+   ],
+   "e": [
+    [
+     76.19,
+     77.68
+    ],
+    [
+     82.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +107,19 @@
      "It's called 'Hyperion', and scientists think it could be 800 years old!"
     ]
    ],
-   "zh": "全世界最高的樹在美國，叫做 Hyperion，已經八百歲了！"
+   "zh": "全世界最高的樹在美國，叫做 Hyperion，已經八百歲了！",
+   "t": [
+    [
+     85.99,
+     90.31
+    ]
+   ],
+   "e": [
+    [
+     89.88,
+     96.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +129,21 @@
      "Plus they stand on the tree for photos and selfies, which hurts it too!"
     ]
    ],
-   "zh": "但是遊客會在附近丟垃圾，還會站到樹上拍照。"
+   "zh": "但是遊客會在附近丟垃圾，還會站到樹上拍照。",
+   "t": [
+    [
+     103.85,
+     108.37,
+     113.41
+    ]
+   ],
+   "e": [
+    [
+     108.18,
+     113.08,
+     119.44
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +153,21 @@
      "They might even go to jail!"
     ]
    ],
-   "zh": "那邊現在已經禁止進入，如果闖進去會被罰錢，或是被關！"
+   "zh": "那邊現在已經禁止進入，如果闖進去會被罰錢，或是被關！",
+   "t": [
+    [
+     123.95,
+     130.45,
+     138.43
+    ]
+   ],
+   "e": [
+    [
+     130.45,
+     138.12,
+     140.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +176,19 @@
      "It is up to all of us to respect it, and treat it with kindness."
     ]
    ],
-   "zh": "大自然需要我們大家好好對待。"
+   "zh": "大自然需要我們大家好好對待。",
+   "t": [
+    [
+     148.17,
+     152.59
+    ]
+   ],
+   "e": [
+    [
+     152.22,
+     156.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -88,7 +196,17 @@
      "That way everyone can enjoy hiking, and all life on the planet will be safe and healthy."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     160.83
+    ]
+   ],
+   "e": [
+    [
+     166.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -110,7 +228,8 @@
       "en": "To Cao-ling Path.",
       "zh": "去草嶺古道。"
      }
-    ]
+    ],
+    "t": 176.49
    },
    {
     "word": "mountain path",
@@ -128,7 +247,8 @@
       "en": "I know. It's a beautiful path.",
       "zh": "我知道，它是很美的一條路。"
      }
-    ]
+    ],
+    "t": 187.09
    },
    {
     "word": "step on",
@@ -146,7 +266,8 @@
       "en": "No, the snake was fine.",
       "zh": "沒有，那條蛇沒事。"
      }
-    ]
+    ],
+    "t": 200.67
    },
    {
     "word": "fun",
@@ -184,7 +305,8 @@
       "en": "fun",
       "zh": "好玩的"
      }
-    ]
+    ],
+    "t": 219.43
    }
   ]
  },
@@ -192,18 +314,22 @@
   {
    "q": "How many miles of hiking paths are there in the USA? A: Exactly 200,000 miles B: Under 200,000 miles C: Over 200,000 miles",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 250.17
   },
   {
    "q": "What is the name of the world's tallest tree? A: Wildflower B: Hyperion C: Garbage",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 265.73
   },
   {
    "q": "How are people hurting the world's tallest tree? A: Standing on it for selfies B: Hitting it with a hammer C: Pushing it off a cliff",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 277.59
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.956
 }

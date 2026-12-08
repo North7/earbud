@@ -13,7 +13,19 @@
      "Taiwan also has too many stray dogs and cats."
     ]
    ],
-   "zh": "在很多城市都可以看到貓狗在街上流浪，台灣也有類似的問題。"
+   "zh": "在很多城市都可以看到貓狗在街上流浪，台灣也有類似的問題。",
+   "t": [
+    [
+     19.14,
+     26.28
+    ]
+   ],
+   "e": [
+    [
+     25.79,
+     30.53
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +35,21 @@
      "Maybe they cannot take care of them."
     ]
    ],
-   "zh": "有些人不想養寵物了，就把牠帶到遠處去遺棄。"
+   "zh": "有些人不想養寵物了，就把牠帶到遠處去遺棄。",
+   "t": [
+    [
+     38.68,
+     44.0,
+     47.14
+    ]
+   ],
+   "e": [
+    [
+     43.87,
+     47.01,
+     50.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +60,23 @@
      "They do not know that things like cars can hurt them."
     ]
    ],
-   "zh": "那些被丟棄的動物沒辦法照顧自己，不會找食物，也不知道哪些東西會有危險。"
+   "zh": "那些被丟棄的動物沒辦法照顧自己，不會找食物，也不知道哪些東西會有危險。",
+   "t": [
+    [
+     55.06,
+     59.9,
+     63.92,
+     66.54
+    ]
+   ],
+   "e": [
+    [
+     59.75,
+     63.33,
+     66.17,
+     71.29
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +90,29 @@
      "That’s great!"
     ]
    ],
-   "zh": "台南市建了一個新的動物收容園區，可以容納400隻狗和40隻貓，也可以讓人認養。"
+   "zh": "台南市建了一個新的動物收容園區，可以容納400隻狗和40隻貓，也可以讓人認養。",
+   "t": [
+    [
+     80.24,
+     84.96,
+     87.98,
+     90.84,
+     95.2,
+     98.2,
+     103.08
+    ]
+   ],
+   "e": [
+    [
+     84.77,
+     87.98,
+     90.84,
+     95.01,
+     97.99,
+     103.05,
+     104.39
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +122,21 @@
      "They can learn how to give their pets baths and cut their nails."
     ]
    ],
-   "zh": "這個園區會教人怎麼照顧和訓練寵物。"
+   "zh": "這個園區會教人怎麼照顧和訓練寵物。",
+   "t": [
+    [
+     116.66,
+     122.9,
+     126.16
+    ]
+   ],
+   "e": [
+    [
+     122.57,
+     125.89,
+     131.91
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,19 @@
      "The park will have pet markets and other pet events too."
     ]
    ],
-   "zh": "他們希望台南市國小、國中學生去參訪和學習，也會舉辦寵物市集和其他有趣的活動。假如大家都能愛護動物，或許流浪動物就能減少！"
+   "zh": "他們希望台南市國小、國中學生去參訪和學習，也會舉辦寵物市集和其他有趣的活動。假如大家都能愛護動物，或許流浪動物就能減少！",
+   "t": [
+    [
+     137.66,
+     145.9
+    ]
+   ],
+   "e": [
+    [
+     145.37,
+     150.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -76,7 +166,19 @@
      "Then there will be fewer stray animals!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     168.74,
+     173.38
+    ]
+   ],
+   "e": [
+    [
+     173.38,
+     176.95
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -98,7 +200,8 @@
       "en": "No, I won't!",
       "zh": "才不會!"
      }
-    ]
+    ],
+    "t": 184.36
    },
    {
     "word": "food",
@@ -112,7 +215,8 @@
       "en": "Ha! How about giving it baths and cutting its nails?",
       "zh": "你會給牠洗澡，替牠剪指甲嗎?"
      }
-    ]
+    ],
+    "t": 200.84
    },
    {
     "word": "how",
@@ -130,7 +234,8 @@
       "en": "Do you know how to take care of fish?",
       "zh": "你知道怎麼照顧魚嗎?"
      }
-    ]
+    ],
+    "t": 216.38
    },
    {
     "word": "train",
@@ -152,7 +257,8 @@
       "en": "",
       "zh": "來一起讀單字。tired of厭倦    food食物    how如何    train訓練"
      }
-    ]
+    ],
+    "t": 232.78
    }
   ]
  },
@@ -164,7 +270,8 @@
     "40",
     "400"
    ],
-   "a": 1
+   "a": 1,
+   "t": 266.24
   },
   {
    "q": "What can people learn at the shelter?",
@@ -173,7 +280,8 @@
     "How to find pet food",
     "How to take care of pets"
    ],
-   "a": 2
+   "a": 2,
+   "t": 277.47
   },
   {
    "q": "What can people get at the shelter?",
@@ -182,9 +290,11 @@
     "Trains",
     "Baths"
    ],
-   "a": 0
+   "a": 0,
+   "t": 292.67
   }
  ],
  "rssTitle": "Tainan Takes Care of Stray Animals at New Shelter",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261014NK.mp3"
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261014NK.mp3",
+ "aligned": 0.944
 }

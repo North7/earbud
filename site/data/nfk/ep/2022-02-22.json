@@ -13,7 +13,17 @@
      "Cooking shows are my favorite television shows to watch."
     ]
    ],
-   "zh": "我最喜歡看做料理的電視節目。"
+   "zh": "我最喜歡看做料理的電視節目。",
+   "t": [
+    [
+     23.08
+    ]
+   ],
+   "e": [
+    [
+     27.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +33,21 @@
      "I can't taste it!"
     ]
    ],
-   "zh": "電視上的大廚做的料理都看起來很美味，但是吃不到！"
+   "zh": "電視上的大廚做的料理都看起來很美味，但是吃不到！",
+   "t": [
+    [
+     27.2,
+     37.14,
+     38.86
+    ]
+   ],
+   "e": [
+    [
+     37.03,
+     38.75,
+     41.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +58,23 @@
      "Well, that might be possible soon, because some people have invented a television screen that people can lick."
     ]
    ],
-   "zh": "有人發明了可以舔的電視螢幕！"
+   "zh": "有人發明了可以舔的電視螢幕！",
+   "t": [
+    [
+     48.56
+    ],
+    [
+     53.34
+    ]
+   ],
+   "e": [
+    [
+     53.34
+    ],
+    [
+     64.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +83,19 @@
      "Some people in Japan have invented a TV screen that can copy different flavors, and viewers can lick the screen to taste them!"
     ]
    ],
-   "zh": "日本人發明了一種有味道的電視，舔一舔螢幕就可以嘗到味道。"
+   "zh": "日本人發明了一種有味道的電視，舔一舔螢幕就可以嘗到味道。",
+   "t": [
+    [
+     67.76,
+     72.2
+    ]
+   ],
+   "e": [
+    [
+     70.41,
+     85.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -51,7 +103,17 @@
      "This lickable TV screen has ten kinds of spray built into it."
     ]
    ],
-   "zh": "有十種不一樣的香味噴霧。"
+   "zh": "有十種不一樣的香味噴霧。",
+   "t": [
+    [
+     91.32
+    ]
+   ],
+   "e": [
+    [
+     98.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +124,23 @@
      "The inventors hope that this can help people learn to become better cooks, especially if you can't be in the same place as their teachers."
     ]
    ],
-   "zh": "發明家希望這個機器可以幫助大家學習烹飪。"
+   "zh": "發明家希望這個機器可以幫助大家學習烹飪。",
+   "t": [
+    [
+     101.02
+    ],
+    [
+     110.58
+    ]
+   ],
+   "e": [
+    [
+     110.58
+    ],
+    [
+     121.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -75,7 +153,27 @@
      "I'm not sure I want to lick my TV screen!"
     ]
    ],
-   "zh": "雖然我很想吃看看電視上看到的那些，可是我才不想舔我的電視！"
+   "zh": "雖然我很想吃看看電視上看到的那些，可是我才不想舔我的電視！",
+   "t": [
+    [
+     127.4,
+     128.58
+    ],
+    [
+     131.56,
+     135.8
+    ]
+   ],
+   "e": [
+    [
+     128.58,
+     131.41
+    ],
+    [
+     135.8,
+     140.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +181,17 @@
      "What about you, do you want a TV screen that you can taste things through?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.92
+    ]
+   ],
+   "e": [
+    [
+     157.19
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +213,8 @@
       "en": "I wish. I bought it from a store.",
       "zh": "我希望是。這是我從店裡買的。"
      }
-    ]
+    ],
+    "t": 163.02
    },
    {
     "word": "Cook",
@@ -123,7 +232,8 @@
       "en": "",
       "zh": "是的，她替這家店做菜很多年了。"
      }
-    ]
+    ],
+    "t": 180.22
    },
    {
     "word": "Flavor",
@@ -141,7 +251,8 @@
       "en": "Yeah, I agree. I like the flavor too.",
       "zh": "我同意，我也喜歡它的味道。"
      }
-    ]
+    ],
+    "t": 192.46
    },
    {
     "word": "Television",
@@ -175,7 +286,8 @@
       "en": "television",
       "zh": "電視"
      }
-    ]
+    ],
+    "t": 211.58
    }
   ]
  },
@@ -187,7 +299,8 @@
     "Radio",
     "Cell phone"
    ],
-   "a": 0
+   "a": 0,
+   "t": 245.36
   },
   {
    "q": "What do you do with this television?",
@@ -196,7 +309,8 @@
     "You lick it",
     "You drum on it"
    ],
-   "a": 1
+   "a": 1,
+   "t": 257.16
   },
   {
    "q": "How does this device get its flavor?",
@@ -205,8 +319,10 @@
     "From magic",
     "From putting food on it"
    ],
-   "a": 0
+   "a": 0,
+   "t": 269.74
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.979
 }

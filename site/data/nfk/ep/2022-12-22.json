@@ -16,7 +16,23 @@
      "Swiss watches are really good."
     ]
    ],
-   "zh": "你們知道瑞士這個國家嗎？瑞士的手錶品質很好，很有名。"
+   "zh": "你們知道瑞士這個國家嗎？瑞士的手錶品質很好，很有名。",
+   "t": [
+    [
+     19.52,
+     21.34,
+     24.36,
+     29.88
+    ]
+   ],
+   "e": [
+    [
+     20.83,
+     23.77,
+     29.29,
+     32.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +42,21 @@
      "That train is two kilometers long."
     ]
    ],
-   "zh": "瑞士人也很會製造火車！他們做了一列全世界最長的火車，有兩公里長。"
+   "zh": "瑞士人也很會製造火車！他們做了一列全世界最長的火車，有兩公里長。",
+   "t": [
+    [
+     39.26,
+     42.82,
+     46.98
+    ]
+   ],
+   "e": [
+    [
+     42.29,
+     46.79,
+     49.99
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +64,17 @@
      "Why did Switzerland make such a long train?"
     ]
    ],
-   "zh": "他們要這麼長的火車做甚麼呢？"
+   "zh": "他們要這麼長的火車做甚麼呢？",
+   "t": [
+    [
+     58.9
+    ]
+   ],
+   "e": [
+    [
+     62.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +90,33 @@
      "So, Switzerland built the world's longest train."
     ]
    ],
-   "zh": "他們想要慶祝瑞士第一條鐵路 175 周年紀念日！"
+   "zh": "他們想要慶祝瑞士第一條鐵路 175 周年紀念日！",
+   "t": [
+    [
+     64.2,
+     66.43,
+     68.66,
+     71.54
+    ],
+    [
+     72.52,
+     76.32,
+     82.16
+    ]
+   ],
+   "e": [
+    [
+     66.43,
+     68.66,
+     71.25,
+     72.33
+    ],
+    [
+     75.59,
+     82.13,
+     86.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -62,7 +128,25 @@
      "It also had to go through 22 tunnels and almost 50 bridges."
     ]
    ],
-   "zh": "瑞士有很多山，搭這麼長火車旅行，變得會有危險。因為火車要一直轉彎，中間還要經過22個隧道跟將近50座橋。"
+   "zh": "瑞士有很多山，搭這麼長火車旅行，變得會有危險。因為火車要一直轉彎，中間還要經過22個隧道跟將近50座橋。",
+   "t": [
+    [
+     86.54,
+     96.06,
+     98.78,
+     102.58,
+     105.58
+    ]
+   ],
+   "e": [
+    [
+     95.47,
+     98.31,
+     102.09,
+     105.58,
+     112.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +155,19 @@
      "That's right - the train was so long it needed seven drivers!"
     ]
    ],
-   "zh": "這列火車長到需要七位司機一起開！"
+   "zh": "這列火車長到需要七位司機一起開！",
+   "t": [
+    [
+     126.5,
+     131.28
+    ]
+   ],
+   "e": [
+    [
+     131.03,
+     136.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -84,7 +180,27 @@
      "That's a lot of passengers!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     141.38,
+     146.14,
+     148.86,
+     153.3,
+     153.96,
+     155.1
+    ]
+   ],
+   "e": [
+    [
+     146.01,
+     148.49,
+     152.95,
+     153.87,
+     155.1,
+     156.77
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -106,7 +222,8 @@
       "en": "My longest time playing Super Mario Party.",
       "zh": "我玩超級馬利歐派對最久的時間。"
      }
-    ]
+    ],
+    "t": 167.74
    },
    {
     "word": "mountain",
@@ -132,7 +249,8 @@
       "en": "",
       "zh": "我知道。而且我明天還得去花蓮爬山。"
      }
-    ]
+    ],
+    "t": 183.8
    },
    {
     "word": "tunnel",
@@ -154,7 +272,8 @@
       "en": "The train will go through lots of tunnels.",
       "zh": "火車會穿過很多個隧道。"
      }
-    ]
+    ],
+    "t": 200.96
    },
    {
     "word": "long",
@@ -188,7 +307,8 @@
       "en": "long",
       "zh": "長的"
      }
-    ]
+    ],
+    "t": 218.5
    }
   ]
  },
@@ -196,18 +316,22 @@
   {
    "q": "Why did Switzerland make a long train? A: To carry many animals B: To sell more train tickets C: To celebrate an anniversary",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 246.06
   },
   {
    "q": "Why was the trip in the train dangerous? A: They went through mountains B: There was a long snake C: There were a lot of elephants",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 261.23
   },
   {
    "q": "How many people were on the train? A: 1,000 B: 2,000 C: 3,000",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 276.34
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

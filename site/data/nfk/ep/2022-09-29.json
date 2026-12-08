@@ -17,7 +17,25 @@
      "But they have wings that let them fly in the air, too!"
     ]
    ],
-   "zh": "飛天汽車很酷吧！這台車在陸地跟一般的車子一樣，但它也有翅膀，可以讓它飛起來！"
+   "zh": "飛天汽車很酷吧！這台車在陸地跟一般的車子一樣，但它也有翅膀，可以讓它飛起來！",
+   "t": [
+    [
+     19.05,
+     21.01,
+     23.43,
+     24.99,
+     28.43
+    ]
+   ],
+   "e": [
+    [
+     20.46,
+     22.7,
+     24.46,
+     28.43,
+     34.1
+    ]
+   ]
   },
   {
    "paras": [
@@ -28,7 +46,23 @@
      "They fold back when it is on the road, so the wings are hidden."
     ]
    ],
-   "zh": "有一家叫做Samson的公司做了一台叫飛天車，名字叫做「彈簧刀」。它的翅膀可以折疊收起來。"
+   "zh": "有一家叫做Samson的公司做了一台叫飛天車，名字叫做「彈簧刀」。它的翅膀可以折疊收起來。",
+   "t": [
+    [
+     39.47,
+     47.91,
+     52.49,
+     58.29
+    ]
+   ],
+   "e": [
+    [
+     47.64,
+     52.49,
+     58.22,
+     63.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -40,7 +74,25 @@
      "305 kilometers an hour!"
     ]
    ],
-   "zh": "他只有三個輪子，但是可以跟跑車一樣快！在陸地上可以跑到時速200公里，飛起來可以達到時速305公里。"
+   "zh": "他只有三個輪子，但是可以跟跑車一樣快！在陸地上可以跑到時速200公里，飛起來可以達到時速305公里。",
+   "t": [
+    [
+     73.45,
+     78.13,
+     83.49,
+     88.97,
+     93.33
+    ]
+   ],
+   "e": [
+    [
+     78.13,
+     83.4,
+     88.24,
+     93.04,
+     96.08
+    ]
+   ]
   },
   {
    "paras": [
@@ -50,7 +102,21 @@
      "Then the car can just float down to the ground."
     ]
    ],
-   "zh": "這一台車還有降落傘，如果車子突然壞了也可以安全降落。"
+   "zh": "這一台車還有降落傘，如果車子突然壞了也可以安全降落。",
+   "t": [
+    [
+     110.81,
+     114.91,
+     120.45
+    ]
+   ],
+   "e": [
+    [
+     114.64,
+     119.68,
+     124.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +125,19 @@
      "I would no longer get stuck in traffic jams."
     ]
    ],
-   "zh": "有了飛天車，我就不會塞到車了！"
+   "zh": "有了飛天車，我就不會塞到車了！",
+   "t": [
+    [
+     131.63,
+     135.47
+    ]
+   ],
+   "e": [
+    [
+     135.34,
+     139.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +145,17 @@
      "But it would be expensive, more than $4 million NT!"
     ]
    ],
-   "zh": "但是它要四百萬台幣，好貴！"
+   "zh": "但是它要四百萬台幣，好貴！",
+   "t": [
+    [
+     141.77
+    ]
+   ],
+   "e": [
+    [
+     147.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -79,7 +167,25 @@
      "MRT."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.47,
+     155.25
+    ],
+    [
+     158.27
+    ]
+   ],
+   "e": [
+    [
+     155.2,
+     158.27
+    ],
+    [
+     159.22
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -101,7 +207,8 @@
       "en": "And it has two wings!",
       "zh": "它並且還有兩隻翅膀！"
      }
-    ]
+    ],
+    "t": 168.09
    },
    {
     "word": "fold",
@@ -119,7 +226,8 @@
       "en": "Wings that can come out and fold back.",
       "zh": "翅膀可以打開，收起來。"
      }
-    ]
+    ],
+    "t": 182.05
    },
    {
     "word": "ground",
@@ -137,7 +245,8 @@
       "en": "Hey, I can't run so fast!",
       "zh": "我沒辦法跑那麼快！"
      }
-    ]
+    ],
+    "t": 196.55
    },
    {
     "word": "wheel",
@@ -179,7 +288,8 @@
       "en": "wheel",
       "zh": "車輪"
      }
-    ]
+    ],
+    "t": 212.74
    }
   ]
  },
@@ -187,18 +297,22 @@
   {
    "q": "Where are the wings of the Switchblade hidden? A: On top of the car B: On the sides of the car C: Under the car",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 249.62
   },
   {
    "q": "How fast can the Switchblade travel on land? A: 305 kilometers an hour B: 400 kilometers an hour C: 200 kilometers an hour",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 262.18
   },
   {
    "q": "How many wheels will the Switchblade have? A: 2 B: 3 C: 4",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 277.82
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.967
 }

@@ -14,7 +14,19 @@
      "But no one is using it anymore."
     ]
    ],
-   "zh": "你知道墾丁附近有一座現在已經沒有人在使用的機場嗎？"
+   "zh": "你知道墾丁附近有一座現在已經沒有人在使用的機場嗎？",
+   "t": [
+    [
+     20.04,
+     23.72
+    ]
+   ],
+   "e": [
+    [
+     23.33,
+     27.31
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +36,21 @@
      "That will be faster than driving!\""
     ]
    ],
-   "zh": "當年是希望大家可以坐飛機來墾丁玩，所以蓋了恆春機場。"
+   "zh": "當年是希望大家可以坐飛機來墾丁玩，所以蓋了恆春機場。",
+   "t": [
+    [
+     34.1,
+     40.02,
+     46.36
+    ]
+   ],
+   "e": [
+    [
+     39.89,
+     46.36,
+     48.85
+    ]
+   ]
   },
   {
    "paras": [
@@ -37,7 +63,27 @@
      "It was too dangerous… so in the end, airplanes stopped using the Hengchun Airport."
     ]
    ],
-   "zh": "恆春的落山風太強，飛機起降很危險，所以停止使用這個機場。"
+   "zh": "恆春的落山風太強，飛機起降很危險，所以停止使用這個機場。",
+   "t": [
+    [
+     56.8,
+     61.45
+    ],
+    [
+     70.23,
+     76.47
+    ]
+   ],
+   "e": [
+    [
+     59.53,
+     67.36
+    ],
+    [
+     76.22,
+     84.0
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +92,19 @@
      "They want to turn the airport into a place to race cars… a racetrack!"
     ]
    ],
-   "zh": "有人想到可以把機場改成賽車跑道！"
+   "zh": "有人想到可以把機場改成賽車跑道！",
+   "t": [
+    [
+     94.13,
+     98.99
+    ]
+   ],
+   "e": [
+    [
+     98.92,
+     106.24
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +118,29 @@
      "You need a big open space… like… an old airport!"
     ]
    ],
-   "zh": "賽車比賽很刺激，但是要安全唷！空蕩蕩的機場就很適合。"
+   "zh": "賽車比賽很刺激，但是要安全唷！空蕩蕩的機場就很適合。",
+   "t": [
+    [
+     111.35
+    ],
+    [
+     120.57,
+     123.05,
+     126.03,
+     128.63
+    ]
+   ],
+   "e": [
+    [
+     120.02
+    ],
+    [
+     122.64,
+     125.82,
+     128.36,
+     134.18
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +152,25 @@
      "Should we turn the old airport into a racetrack?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     141.47
+    ],
+    [
+     148.87,
+     150.37
+    ]
+   ],
+   "e": [
+    [
+     148.22
+    ],
+    [
+     150.16,
+     153.96
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -94,7 +192,8 @@
       "en": "Relax. The airport is only 20 minutes away.",
       "zh": "放心，機場離這裡只有20分鐘。"
      }
-    ]
+    ],
+    "t": 165.19
    },
    {
     "word": "Car race",
@@ -112,7 +211,8 @@
       "en": "Car races take a lot of space.",
       "zh": "賽車需要很大的空間。"
      }
-    ]
+    ],
+    "t": 178.75
    },
    {
     "word": "Exciting",
@@ -126,7 +226,8 @@
       "en": "The cars were almost flying!",
       "zh": "那些車幾乎飛起來了！"
      }
-    ]
+    ],
+    "t": 196.89
    },
    {
     "word": "Dangerous",
@@ -164,7 +265,8 @@
       "en": "dangerous",
       "zh": "危險的"
      }
-    ]
+    ],
+    "t": 205.59
    }
   ]
  },
@@ -172,18 +274,22 @@
   {
    "q": "Where is the airport no one is using? A: In Shanghai, China B: In Hengchun - Pingtung County, Taiwan C: In New York City, USA",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 240.59
   },
   {
    "q": "Why can't they use the airport? A: The wind is too strong B: They don't like the color C: The airport is on the beach",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 253.9
   },
   {
    "q": "What's a new idea for using the old airport? A: Turn it into a museum B: Turn it into a zoo C: Turn it into a racetrack",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 267.7
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.916
 }

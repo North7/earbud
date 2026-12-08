@@ -13,7 +13,17 @@
      "I love the sound of the sea."
     ]
    ],
-   "zh": "我喜歡海的聲音。"
+   "zh": "我喜歡海的聲音。",
+   "t": [
+    [
+     21.47
+    ]
+   ],
+   "e": [
+    [
+     25.72
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +34,23 @@
      "They are very noisy birds!"
     ]
    ],
-   "zh": "可是海鷗真的很吵！"
+   "zh": "可是海鷗真的很吵！",
+   "t": [
+    [
+     28.91
+    ],
+    [
+     32.89
+    ]
+   ],
+   "e": [
+    [
+     32.89
+    ],
+    [
+     35.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -32,7 +58,17 @@
      "Sydney Harbour in Australia has a lot of seagulls."
     ]
    ],
-   "zh": "澳洲的雪梨港有很多海鷗。"
+   "zh": "澳洲的雪梨港有很多海鷗。",
+   "t": [
+    [
+     40.17
+    ]
+   ],
+   "e": [
+    [
+     44.52
+    ]
+   ]
   },
   {
    "paras": [
@@ -43,7 +79,23 @@
      "Many people visit to see the Opera House, take pictures, go to restaurants and have fun."
     ]
    ],
-   "zh": "很多人會去雪梨港看歌劇院跟觀光。"
+   "zh": "很多人會去雪梨港看歌劇院跟觀光。",
+   "t": [
+    [
+     49.55
+    ],
+    [
+     52.61
+    ]
+   ],
+   "e": [
+    [
+     52.16
+    ],
+    [
+     60.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -54,7 +106,23 @@
      "The problem is that seagulls steal food!"
     ]
    ],
-   "zh": "海鷗會搶人的食物！"
+   "zh": "海鷗會搶人的食物！",
+   "t": [
+    [
+     65.67
+    ],
+    [
+     71.19
+    ]
+   ],
+   "e": [
+    [
+     70.9
+    ],
+    [
+     74.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -72,7 +140,37 @@
      "But now some people have finally had an idea to stop the seagulls from stealing food."
     ]
    ],
-   "zh": "海鷗搶食物的問題，現在終於有人想出了解決的方法。"
+   "zh": "海鷗搶食物的問題，現在終於有人想出了解決的方法。",
+   "t": [
+    [
+     77.65
+    ],
+    [
+     78.83,
+     89.15
+    ],
+    [
+     94.49
+    ],
+    [
+     96.59
+    ]
+   ],
+   "e": [
+    [
+     78.62
+    ],
+    [
+     88.86,
+     93.58
+    ],
+    [
+     96.59
+    ],
+    [
+     104.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -81,7 +179,19 @@
      "Dogs!"
     ]
    ],
-   "zh": "就是狗！"
+   "zh": "就是狗！",
+   "t": [
+    [
+     112.39,
+     113.81
+    ]
+   ],
+   "e": [
+    [
+     113.34,
+     114.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -92,7 +202,23 @@
      "They chase the seagulls away!"
     ]
    ],
-   "zh": "受過訓練的狗看到海鷗太靠近，會把海鷗趕走。"
+   "zh": "受過訓練的狗看到海鷗太靠近，會把海鷗趕走。",
+   "t": [
+    [
+     115.93
+    ],
+    [
+     124.75
+    ]
+   ],
+   "e": [
+    [
+     123.68
+    ],
+    [
+     126.96
+    ]
+   ]
   },
   {
    "paras": [
@@ -106,7 +232,29 @@
      "Now they are another one of Sydney Harbour's big attractions!"
     ]
    ],
-   "zh": "現在這些狗狗變成了雪梨港的新景點！"
+   "zh": "現在這些狗狗變成了雪梨港的新景點！",
+   "t": [
+    [
+     135.82
+    ],
+    [
+     138.68
+    ],
+    [
+     146.42
+    ]
+   ],
+   "e": [
+    [
+     138.19
+    ],
+    [
+     145.85
+    ],
+    [
+     151.07
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -132,7 +280,8 @@
       "en": "",
       "zh": "我們得把食物收起來，不然牠們會再來偷。"
      }
-    ]
+    ],
+    "t": 164.28
    },
    {
     "word": "Problem",
@@ -150,7 +299,8 @@
       "en": "Here, we can share my sandwich.",
       "zh": "來，我們可以分享我的三明治。"
      }
-    ]
+    ],
+    "t": 182.0
    },
    {
     "word": "Train",
@@ -172,7 +322,8 @@
       "en": "Yeah, they are so good at it.",
       "zh": "對啊，牠們很厲害呢。"
      }
-    ]
+    ],
+    "t": 195.64
    },
    {
     "word": "Chase away",
@@ -206,7 +357,8 @@
       "en": "chase away",
       "zh": "趕走"
      }
-    ]
+    ],
+    "t": 212.74
    }
   ]
  },
@@ -214,18 +366,22 @@
   {
    "q": "What kind of birds are talked about in the story? A: Parrots B: Seagulls C: Pigeons",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 241.56
   },
   {
    "q": "Where are these birds causing problems? A: Sydney Harbour B: Taipei 101 C: The North Pole",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 254.5
   },
   {
    "q": "What are they using to scare the birds away? A: Loud music B: Big spiders C: Trained dogs",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 268.42
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.951
 }

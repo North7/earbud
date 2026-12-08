@@ -17,7 +17,25 @@
      "Guava is popular in Taiwan, but people in India also eat it."
     ]
    ],
-   "zh": "你喜歡吃芭樂嗎？芭樂不只在台灣很有名，印度人也吃芭樂。"
+   "zh": "你喜歡吃芭樂嗎？芭樂不只在台灣很有名，印度人也吃芭樂。",
+   "t": [
+    [
+     18.83,
+     21.57,
+     24.87,
+     29.99,
+     30.97
+    ]
+   ],
+   "e": [
+    [
+     21.36,
+     24.7,
+     26.86,
+     30.49,
+     36.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +44,19 @@
      "This fruit has made his farm successful."
     ]
    ],
-   "zh": "有一位叫 Kapil 的印度農夫很感謝台灣的芭樂，因為芭樂讓他的農場大獲成功。"
+   "zh": "有一位叫 Kapil 的印度農夫很感謝台灣的芭樂，因為芭樂讓他的農場大獲成功。",
+   "t": [
+    [
+     43.49,
+     49.71
+    ]
+   ],
+   "e": [
+    [
+     49.68,
+     53.34
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +66,21 @@
      "He had to go home to his family's village."
     ]
    ],
-   "zh": "Kapil 本來在銀行工作，但是在疫情時丟掉了工作，只好回到家鄉。"
+   "zh": "Kapil 本來在銀行工作，但是在疫情時丟掉了工作，只好回到家鄉。",
+   "t": [
+    [
+     63.19,
+     67.33,
+     72.45
+    ]
+   ],
+   "e": [
+    [
+     67.14,
+     72.34,
+     75.88
+    ]
+   ]
   },
   {
    "paras": [
@@ -46,7 +90,21 @@
      "But Kapil wanted to try anyway."
     ]
    ],
-   "zh": "他找不到工作，所以決定去種水果。有人說那裡的天氣太乾燥了，沒辦法種水果，但是他還是想試試看。"
+   "zh": "他找不到工作，所以決定去種水果。有人說那裡的天氣太乾燥了，沒辦法種水果，但是他還是想試試看。",
+   "t": [
+    [
+     84.63,
+     89.99,
+     95.21
+    ]
+   ],
+   "e": [
+    [
+     89.86,
+     95.14,
+     98.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -56,7 +114,21 @@
      "It was the perfect choice for Kapil."
     ]
    ],
-   "zh": "他找到一間賣台灣芭樂樹苗的公司。他發現這種水果不需要很多水，很適合乾燥的地方。"
+   "zh": "他找到一間賣台灣芭樂樹苗的公司。他發現這種水果不需要很多水，很適合乾燥的地方。",
+   "t": [
+    [
+     111.31,
+     116.93,
+     125.45
+    ]
+   ],
+   "e": [
+    [
+     116.76,
+     125.36,
+     128.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -67,7 +139,23 @@
      "He sold the fruit and made good money."
     ]
    ],
-   "zh": "他把樹苗種在土裡，看著它們長大。結果他收成的芭樂超級好吃！他賣掉芭樂，賺了很多錢。"
+   "zh": "他把樹苗種在土裡，看著它們長大。結果他收成的芭樂超級好吃！他賣掉芭樂，賺了很多錢。",
+   "t": [
+    [
+     136.31,
+     143.67,
+     146.65,
+     149.43
+    ]
+   ],
+   "e": [
+    [
+     143.48,
+     146.46,
+     149.28,
+     152.84
+    ]
+   ]
   },
   {
    "paras": [
@@ -77,7 +165,21 @@
      "He says Taiwan guavas changed his life."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     163.27,
+     167.87,
+     171.77
+    ]
+   ],
+   "e": [
+    [
+     167.72,
+     171.68,
+     175.74
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +197,8 @@
       "en": "Have you tried fruit trees?",
       "zh": "你有試過放果樹嗎？"
      }
-    ]
+    ],
+    "t": 182.35
    },
    {
     "word": "grow",
@@ -113,7 +216,8 @@
       "en": "They can grow well even in dry places.",
       "zh": "就算在乾燥的地方也長得很好。"
      }
-    ]
+    ],
+    "t": 193.17
    },
    {
     "word": "successful",
@@ -131,7 +235,8 @@
       "en": "Then you should be successful in growing them.",
       "zh": "那你種果樹應該會成功。"
      }
-    ]
+    ],
+    "t": 208.03
    },
    {
     "word": "try",
@@ -173,7 +278,8 @@
       "en": "try",
       "zh": "嘗試"
      }
-    ]
+    ],
+    "t": 223.45
    }
   ]
  },
@@ -181,18 +287,22 @@
   {
    "q": "Where does Kapil live? A: Vietnam B: Taiwan C: India",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 257.95
   },
   {
    "q": "What caused Kapil to lose his bank job? A: Dry weather B: COVID-19 C: His boss",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 267.88
   },
   {
    "q": "Why did Kapil choose to grow Taiwanese guava? A: They grow faster B: They are greener C: They need less water",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 280.18
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.985
 }

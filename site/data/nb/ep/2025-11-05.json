@@ -28,7 +28,47 @@
      "And in this episode's News Flash: to struggle."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     14.71
+    ],
+    [
+     18.18
+    ],
+    [
+     21.64
+    ],
+    [
+     23.38
+    ],
+    [
+     28.94
+    ],
+    [
+     31.62
+    ]
+   ],
+   "e": [
+    [
+     18.18
+    ],
+    [
+     21.64
+    ],
+    [
+     22.99
+    ],
+    [
+     28.33
+    ],
+    [
+     31.29
+    ],
+    [
+     34.95
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +87,29 @@
     "en": "Online Taiwanese Language Classes Get Major Interest in Europe",
     "zh": "歐洲人來上臺語、客家話和原住民語言課",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     47.12
+    ],
+    [
+     56.14
+    ],
+    [
+     63.72
+    ]
+   ],
+   "e": [
+    [
+     56.14
+    ],
+    [
+     63.72
+    ],
+    [
+     65.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -100,7 +162,107 @@
      "Liu emphasizes ?調 that the important thing is to give people an opportunity 機會 to learn about the languages of Taiwan, and he says the government should do more to support 支持 people who want to learn local languages."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     77.8
+    ],
+    [
+     88.68
+    ],
+    [
+     98.78
+    ],
+    [
+     105.42
+    ],
+    [
+     120.76
+    ],
+    [
+     132.1
+    ],
+    [
+     137.06
+    ],
+    [
+     141.16
+    ],
+    [
+     148.14
+    ],
+    [
+     170.24
+    ],
+    [
+     176.14
+    ],
+    [
+     181.96
+    ],
+    [
+     191.04
+    ],
+    [
+     201.22
+    ],
+    [
+     208.74
+    ],
+    [
+     216.9
+    ]
+   ],
+   "e": [
+    [
+     88.29
+    ],
+    [
+     97.53
+    ],
+    [
+     104.59
+    ],
+    [
+     120.11
+    ],
+    [
+     131.59
+    ],
+    [
+     135.45
+    ],
+    [
+     140.73
+    ],
+    [
+     147.21
+    ],
+    [
+     168.85
+    ],
+    [
+     175.33
+    ],
+    [
+     181.96
+    ],
+    [
+     190.19
+    ],
+    [
+     200.89
+    ],
+    [
+     208.74
+    ],
+    [
+     215.31
+    ],
+    [
+     234.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -131,7 +293,53 @@
     "en": "Spain Struggles with Overtourism",
     "zh": "西班牙面對過度觀光客的問題",
     "news": 1
-   }
+   },
+   "t": [
+    [
+     245.52
+    ],
+    [
+     249.44
+    ],
+    [
+     259.56
+    ],
+    [
+     262.94
+    ],
+    [
+     273.48
+    ],
+    [
+     278.02
+    ],
+    [
+     286.0
+    ]
+   ],
+   "e": [
+    [
+     249.03
+    ],
+    [
+     258.83
+    ],
+    [
+     262.94
+    ],
+    [
+     272.67
+    ],
+    [
+     277.67
+    ],
+    [
+     285.99
+    ],
+    [
+     289.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -139,7 +347,17 @@
      "They thought that one solution 答案 could be to give a guide to good manners to visitors."
     ]
    ],
-   "zh": "居民覺得分發一本好禮貌指南書可能會有幫助。"
+   "zh": "居民覺得分發一本好禮貌指南書可能會有幫助。",
+   "t": [
+    [
+     293.52
+    ]
+   ],
+   "e": [
+    [
+     299.73
+    ]
+   ]
   },
   {
    "paras": [
@@ -159,7 +377,41 @@
      "Santiago de Compostela is the last part of a pilgrimage 朝拜 for Catholics 天主教徒 called the Camino de Santiago, so many of the tourists are pilgrims"
     ]
    ],
-   "zh": "朝聖者."
+   "zh": "朝聖者.",
+   "t": [
+    [
+     304.24
+    ],
+    [
+     313.08
+    ],
+    [
+     320.8
+    ],
+    [
+     325.56
+    ],
+    [
+     331.94
+    ]
+   ],
+   "e": [
+    [
+     313.08
+    ],
+    [
+     320.01
+    ],
+    [
+     325.21
+    ],
+    [
+     331.73
+    ],
+    [
+     342.41
+    ]
+   ]
   },
   {
    "paras": [
@@ -173,7 +425,29 @@
      "Some residents can't afford it, so now one part of the city has lost about half of its residents since 2000."
     ]
    ],
-   "zh": "許多的居民付不起這?貴的房租，就需要搬走。"
+   "zh": "許多的居民付不起這?貴的房租，就需要搬走。",
+   "t": [
+    [
+     344.06
+    ],
+    [
+     351.66
+    ],
+    [
+     357.96
+    ]
+   ],
+   "e": [
+    [
+     351.05
+    ],
+    [
+     357.73
+    ],
+    [
+     365.23
+    ]
+   ]
   },
   {
    "paras": [
@@ -187,7 +461,29 @@
      "Several areas across Spain have similar problems, with many people protesting 抗議 against too many tourists."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     370.06
+    ],
+    [
+     380.78
+    ],
+    [
+     393.02
+    ]
+   ],
+   "e": [
+    [
+     379.67
+    ],
+    [
+     392.43
+    ],
+    [
+     401.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -211,7 +507,41 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   }
+   },
+   "t": [
+    [
+     406.16
+    ],
+    [
+     409.12
+    ],
+    [
+     413.58
+    ],
+    [
+     420.62
+    ],
+    [
+     426.92
+    ]
+   ],
+   "e": [
+    [
+     408.91
+    ],
+    [
+     413.25
+    ],
+    [
+     420.11
+    ],
+    [
+     426.63
+    ],
+    [
+     432.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -228,7 +558,35 @@
      "Some people think there are just too many tourists, which means that the rent is getting higher and making residents move out."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     433.9
+    ],
+    [
+     434.38
+    ],
+    [
+     438.4
+    ],
+    [
+     450.42
+    ]
+   ],
+   "e": [
+    [
+     434.4
+    ],
+    [
+     437.71
+    ],
+    [
+     449.95
+    ],
+    [
+     460.19
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -266,7 +624,8 @@
       "en": "And now you know!",
       "zh": ""
      }
-    ]
+    ],
+    "t": 464.09
    }
   ],
   "label": "NEWS FLASH 今日單字"
@@ -274,5 +633,6 @@
  "quiz": [],
  "zhSum": "歐洲人來上臺語、客家話和原住民語言課／西班牙面對過度觀光客的問題",
  "k": 2,
- "show": "nb"
+ "show": "nb",
+ "aligned": 0.963
 }

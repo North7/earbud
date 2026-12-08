@@ -19,7 +19,29 @@
      "Doctors say taking a short walk after eating helps your body control your blood sugar."
     ]
    ],
-   "zh": "醫生說，吃飽後走走路可以降低血糖。"
+   "zh": "醫生說，吃飽後走走路可以降低血糖。",
+   "t": [
+    [
+     19.5,
+     24.2,
+     26.4
+    ],
+    [
+     28.56,
+     31.72
+    ]
+   ],
+   "e": [
+    [
+     23.47,
+     26.15,
+     28.56
+    ],
+    [
+     31.45,
+     39.87
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,25 @@
      "There is sugar in milk, in tomatoes, in carrots, and even in onions!"
     ]
    ],
-   "zh": "不只是糖果蛋糕，牛奶、番茄、紅蘿蔔，還有洋蔥裡面也有糖！"
+   "zh": "不只是糖果蛋糕，牛奶、番茄、紅蘿蔔，還有洋蔥裡面也有糖！",
+   "t": [
+    [
+     46.78
+    ],
+    [
+     59.24,
+     63.74
+    ]
+   ],
+   "e": [
+    [
+     58.05
+    ],
+    [
+     63.43,
+     70.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +81,21 @@
      "But, too much sugar can be bad for our blood."
     ]
    ],
-   "zh": "我們需要糖分，但太多糖對身體不好。"
+   "zh": "我們需要糖分，但太多糖對身體不好。",
+   "t": [
+    [
+     80.64,
+     83.92,
+     85.32
+    ]
+   ],
+   "e": [
+    [
+     83.35,
+     85.15,
+     89.49
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +103,17 @@
      "Too much sugar in your blood can give you diabetes."
     ]
    ],
-   "zh": "\"Diabetes\" 就是糖尿病，太多糖很容易造成糖尿病。"
+   "zh": "\"Diabetes\" 就是糖尿病，太多糖很容易造成糖尿病。",
+   "t": [
+    [
+     95.32
+    ]
+   ],
+   "e": [
+    [
+     99.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -61,7 +125,25 @@
      "Just 2 minutes of walking around after you eat can help you stay healthy."
     ]
    ],
-   "zh": "醫生說，只要吃飽後走兩分鐘就可以控制血糖，保持健康！"
+   "zh": "醫生說，只要吃飽後走兩分鐘就可以控制血糖，保持健康！",
+   "t": [
+    [
+     106.38
+    ],
+    [
+     115.38,
+     122.06
+    ]
+   ],
+   "e": [
+    [
+     114.81
+    ],
+    [
+     121.65,
+     128.37
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +152,19 @@
      "I'm going to take a 2-minute walk after I finish my lunch today!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     137.52,
+     139.8
+    ]
+   ],
+   "e": [
+    [
+     139.53,
+     144.49
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +186,8 @@
       "en": "I can't control my life.",
       "zh": "我還沒辦法控制人生呢。"
      }
-    ]
+    ],
+    "t": 152.66
    },
    {
     "word": "minute",
@@ -106,7 +201,8 @@
       "en": "Right, I can at least stand up for 2 minutes.",
       "zh": "對，至少我可以站起來兩分鐘。"
      }
-    ]
+    ],
+    "t": 172.9
    },
    {
     "word": "blood",
@@ -124,7 +220,8 @@
       "en": "And run some tests.",
       "zh": "然後做一些檢驗。"
      }
-    ]
+    ],
+    "t": 182.8
    },
    {
     "word": "healthy",
@@ -162,7 +259,8 @@
       "en": "healthy",
       "zh": "健康的"
      }
-    ]
+    ],
+    "t": 197.74
    }
   ]
  },
@@ -170,18 +268,22 @@
   {
    "q": "What is a good idea after eating? A: Jumping on the bed B: Swimming in Sun Moon Lake C: Taking a short walk",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 236.72
   },
   {
    "q": "What does sugar do for our body? A: It gives us energy B: It makes us cry C: It makes us hungry.",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 251.89
   },
   {
    "q": "How long do you need to walk after eating? A: Maybe just 2-minutes! B: Maybe 4 or 5 hours C: About 90 minutes",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 266.21
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.963
 }

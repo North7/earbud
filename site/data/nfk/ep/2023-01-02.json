@@ -19,7 +19,29 @@
      "On that special day, you can add one year to your age."
     ]
    ],
-   "zh": "每過一次生日，我們又大一歲了！我的生日在八月，你的呢？"
+   "zh": "每過一次生日，我們又大一歲了！我的生日在八月，你的呢？",
+   "t": [
+    [
+     19.86,
+     21.9
+    ],
+    [
+     26.88,
+     29.24,
+     30.52
+    ]
+   ],
+   "e": [
+    [
+     21.59,
+     26.65
+    ],
+    [
+     28.77,
+     30.52,
+     35.51
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,25 @@
      "On January 1st, every person adds one year to their age."
     ]
    ],
-   "zh": "在南韓傳統中，每個人在新年那天都會長一歲！"
+   "zh": "在南韓傳統中，每個人在新年那天都會長一歲！",
+   "t": [
+    [
+     42.96,
+     48.98,
+     51.62,
+     53.08,
+     57.54
+    ]
+   ],
+   "e": [
+    [
+     48.83,
+     51.15,
+     52.77,
+     57.54,
+     63.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -39,7 +79,17 @@
      "That means no matter what day their birthday is, they get one year older on New Year's Day."
     ]
    ],
-   "zh": "所以不管他們生日在甚麼時候，每過一次新年就會大一歲。"
+   "zh": "所以不管他們生日在甚麼時候，每過一次新年就會大一歲。",
+   "t": [
+    [
+     70.3
+    ]
+   ],
+   "e": [
+    [
+     77.03
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +99,21 @@
      "South Koreans don't want to spend too much time explaining their age."
     ]
    ],
-   "zh": "很多南韓人不喜歡他們的計算方式，而且因為其他國家的人不太懂，很多南韓人不想花太多時間解釋。"
+   "zh": "很多南韓人不喜歡他們的計算方式，而且因為其他國家的人不太懂，很多南韓人不想花太多時間解釋。",
+   "t": [
+    [
+     84.16,
+     88.12,
+     92.72
+    ]
+   ],
+   "e": [
+    [
+     88.09,
+     92.17,
+     98.19
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +123,21 @@
      "After all, everybody loves to celebrate their special birthday!"
     ]
    ],
-   "zh": "而且這樣感覺比較老！他們想要到自己生日那天才長一歲，而不是新年的那一天。這樣才可以慶祝生日！"
+   "zh": "而且這樣感覺比較老！他們想要到自己生日那天才長一歲，而不是新年的那一天。這樣才可以慶祝生日！",
+   "t": [
+    [
+     111.14,
+     117.48,
+     121.96
+    ]
+   ],
+   "e": [
+    [
+     117.39,
+     121.93,
+     126.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +147,21 @@
      "Plus, this new way will make everybody feel a little younger."
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     138.44,
+     142.24,
+     148.72
+    ]
+   ],
+   "e": [
+    [
+     141.83,
+     148.72,
+     154.25
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -91,7 +183,8 @@
       "en": "Yes, I'll stay 25 years old for 10 years.",
       "zh": "對，未來十年我都是25歲。"
      }
-    ]
+    ],
+    "t": 165.28
    },
    {
     "word": "count",
@@ -109,7 +202,8 @@
       "en": "I just don't want to get older.",
       "zh": "我只是不想變老。"
      }
-    ]
+    ],
+    "t": 183.42
    },
    {
     "word": "younger",
@@ -127,7 +221,8 @@
       "en": "",
       "zh": "我知道，我也知道我不會變年輕。"
      }
-    ]
+    ],
+    "t": 198.3
    },
    {
     "word": "age",
@@ -161,7 +256,8 @@
       "en": "age",
       "zh": "年齡"
      }
-    ]
+    ],
+    "t": 213.14
    }
   ]
  },
@@ -169,18 +265,22 @@
   {
    "q": "What happens on your birthday? A: You get older B: You get younger C: You get hungry",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 245.38
   },
   {
    "q": "In the past, when did South Koreans get older? A: New Year's Day B: Christmas Day C: Saturday",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 257.24
   },
   {
    "q": "How did the old way make South Koreans feel? A: Too cold B: Too bold C: Too old",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 270.65
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.939
 }

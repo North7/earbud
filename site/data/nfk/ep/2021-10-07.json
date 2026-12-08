@@ -15,7 +15,21 @@
      "If I don't go to places where there are a lot of people, I may avoid getting sick."
     ]
    ],
-   "zh": "因為COVID的關係，我現在都避免外出。"
+   "zh": "因為COVID的關係，我現在都避免外出。",
+   "t": [
+    [
+     20.36,
+     23.54,
+     27.98
+    ]
+   ],
+   "e": [
+    [
+     22.97,
+     27.98,
+     36.83
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +39,21 @@
      "I miss going to department stores, I miss concerts, I miss museums."
     ]
    ],
-   "zh": "我想念可以外出的時候，可以去百貨公司、音樂會，還有博物館！"
+   "zh": "我想念可以外出的時候，可以去百貨公司、音樂會，還有博物館！",
+   "t": [
+    [
+     43.58,
+     46.4,
+     49.34
+    ]
+   ],
+   "e": [
+    [
+     46.07,
+     48.93,
+     55.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +64,23 @@
      "The New Taipei City Gold Museum has created a \"digital museum,\""
     ]
    ],
-   "zh": "新北市黃金博物館最近有了數位版本。"
+   "zh": "新北市黃金博物館最近有了數位版本。",
+   "t": [
+    [
+     63.42
+    ],
+    [
+     72.88
+    ]
+   ],
+   "e": [
+    [
+     72.25
+    ],
+    [
+     78.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +89,19 @@
      "This way people can see the things inside the museum through their computers, phones, and"
     ]
    ],
-   "zh": "tablets. 用電腦、手機, 跟平板電腦就可以看到博物館裡面的東西。"
+   "zh": "tablets. 用電腦、手機, 跟平板電腦就可以看到博物館裡面的東西。",
+   "t": [
+    [
+     108.56,
+     108.56
+    ]
+   ],
+   "e": [
+    [
+     109.06,
+     109.06
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +115,29 @@
      "More museums should do this. 更多博物館應該要這樣做。"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     108.56
+    ],
+    [
+     128.78
+    ],
+    [
+     145.48
+    ]
+   ],
+   "e": [
+    [
+     128.53
+    ],
+    [
+     145.48
+    ],
+    [
+     148.01
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -77,7 +155,8 @@
       "en": "It's very convenient, isn't it?",
       "zh": "真方便，不是嗎？"
      }
-    ]
+    ],
+    "t": 161.38
    },
    {
     "word": "Digital",
@@ -95,7 +174,8 @@
       "en": "For example, we can't eat digital food.",
       "zh": "比如說我們就不能吃數位食物。"
      }
-    ]
+    ],
+    "t": 176.66
    },
    {
     "word": "Look",
@@ -117,7 +197,8 @@
       "en": "That's true.",
       "zh": "這是真的。"
      }
-    ]
+    ],
+    "t": 188.56
    },
    {
     "word": "Gold",
@@ -159,7 +240,8 @@
       "en": "gold",
       "zh": "黃金"
      }
-    ]
+    ],
+    "t": 204.8
    }
   ]
  },
@@ -171,7 +253,8 @@
     "Taipei City",
     "Tainan City"
    ],
-   "a": 0
+   "a": 0,
+   "t": 238.62
   },
   {
    "q": "What is the museum called?",
@@ -180,7 +263,8 @@
     "The Rock Museum",
     "The Virtual Reality Museum"
    ],
-   "a": 0
+   "a": 0,
+   "t": 252.78
   },
   {
    "q": "What can you use to visit this museum online?",
@@ -189,8 +273,10 @@
     "Computers, phones, and glasses",
     "Computers, video games, and earphones"
    ],
-   "a": 0
+   "a": 0,
+   "t": 268.15
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.874
 }

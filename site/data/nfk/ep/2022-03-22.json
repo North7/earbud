@@ -15,7 +15,21 @@
      "Well, how would you like to stay at a brand new place in Switzerland for free!?"
     ]
    ],
-   "zh": "你想去瑞士免費住全新的房子嗎？"
+   "zh": "你想去瑞士免費住全新的房子嗎？",
+   "t": [
+    [
+     19.88,
+     24.18,
+     25.34
+    ]
+   ],
+   "e": [
+    [
+     23.91,
+     25.05,
+     31.25
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +40,23 @@
      "And you'll be an inmate."
     ]
    ],
-   "zh": "聽起來很不錯，不用旅費、住的地方是新的，但是那是一座監獄，而且你要當犯人！"
+   "zh": "聽起來很不錯，不用旅費、住的地方是新的，但是那是一座監獄，而且你要當犯人！",
+   "t": [
+    [
+     35.24,
+     38.22,
+     41.74,
+     47.74
+    ]
+   ],
+   "e": [
+    [
+     37.91,
+     41.21,
+     47.23,
+     50.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -35,7 +65,19 @@
      "The Swiss jail wants volunteers to help them test out the jail before it opens for real in April."
     ]
    ],
-   "zh": "這座在瑞士的監獄要在四月開始用，他們想先找人自願住看看。"
+   "zh": "這座在瑞士的監獄要在四月開始用，他們想先找人自願住看看。",
+   "t": [
+    [
+     64.39,
+     65.87
+    ]
+   ],
+   "e": [
+    [
+     65.54,
+     73.62
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +87,21 @@
      "Oh, and they can't bring in any cell phones or other electronic devices either."
     ]
    ],
-   "zh": "自願去住監獄的人，要吃監獄的食物，也會像犯人一樣有運動時間。他們也不能帶手機或其他的電子用品。"
+   "zh": "自願去住監獄的人，要吃監獄的食物，也會像犯人一樣有運動時間。他們也不能帶手機或其他的電子用品。",
+   "t": [
+    [
+     81.09,
+     86.97,
+     96.09
+    ]
+   ],
+   "e": [
+    [
+     86.82,
+     95.86,
+     102.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -53,7 +109,17 @@
      "The stay will only last a couple of days and volunteers have a safe word that they can use to leave the jail if they've had enough of being locked up."
     ]
    ],
-   "zh": "他們只需要住幾天，但是如果受不了，也可以說出密碼要求離開。"
+   "zh": "他們只需要住幾天，但是如果受不了，也可以說出密碼要求離開。",
+   "t": [
+    [
+     114.25
+    ]
+   ],
+   "e": [
+    [
+     126.5
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +129,21 @@
      "Over 800 people applied for this free stay in jail!"
     ]
    ],
-   "zh": "有誰會想要這麼做呢？其實還蠻多人的! 超過800個人已經提出申請，希望入住監獄！"
+   "zh": "有誰會想要這麼做呢？其實還蠻多人的! 超過800個人已經提出申請，希望入住監獄！",
+   "t": [
+    [
+     134.63,
+     137.07,
+     140.01
+    ]
+   ],
+   "e": [
+    [
+     137.07,
+     139.64,
+     144.94
+    ]
+   ]
   },
   {
    "paras": [
@@ -71,7 +151,17 @@
      "Huh, I guess those people must REALLY need a vacation!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     154.73
+    ]
+   ],
+   "e": [
+    [
+     160.18
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -93,7 +183,8 @@
       "en": "",
       "zh": "為什麼不？有吃的，有床，而且沒有人找得到你。"
      }
-    ]
+    ],
+    "t": 166.16
    },
    {
     "word": "free",
@@ -111,7 +202,8 @@
       "en": "I would see it as a vacation.",
       "zh": "我會把它當作去度假。"
      }
-    ]
+    ],
+    "t": 186.16
    },
    {
     "word": "Volunteer",
@@ -129,7 +221,8 @@
       "en": "Wow, you are serious about it!",
       "zh": "哇，你很認真呢！"
      }
-    ]
+    ],
+    "t": 201.58
    },
    {
     "word": "Swiss",
@@ -167,7 +260,8 @@
       "en": "Swiss",
       "zh": "瑞士的"
      }
-    ]
+    ],
+    "t": 216.56
    }
   ]
  },
@@ -175,18 +269,22 @@
   {
    "q": "What country is mentioned in the story? A: Sweden B: Switzerland C: Italy",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 248.24
   },
   {
    "q": "What kind of place will people be staying in? A: A school B: A hotel C: A jail",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 259.03
   },
   {
    "q": "How much does the stay cost? A: 900 NT B: It's free C: They pay you 5000 NT",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 272.2
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.964
 }

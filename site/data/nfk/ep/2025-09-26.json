@@ -15,7 +15,19 @@
      "Wouldn't it be nice if there was some kind of machine that could clean your body?"
     ]
    ],
-   "zh": "你會不會有時候懶得洗澡呢？如果這時候有機器可以幫你洗澡，該有多好！"
+   "zh": "你會不會有時候懶得洗澡呢？如果這時候有機器可以幫你洗澡，該有多好！",
+   "t": [
+    [
+     19.79,
+     24.37
+    ]
+   ],
+   "e": [
+    [
+     24.0,
+     29.02
+    ]
+   ]
   },
   {
    "paras": [
@@ -25,7 +37,21 @@
      "Oh, and the machine also dries your hair and your body."
     ]
    ],
-   "zh": "想像你有一個像大浴缸的機器，啟動它、坐下去，然後好好地放鬆。15分鐘後，就洗好了！機器還會幫你弄乾身體跟頭髮。"
+   "zh": "想像你有一個像大浴缸的機器，啟動它、坐下去，然後好好地放鬆。15分鐘後，就洗好了！機器還會幫你弄乾身體跟頭髮。",
+   "t": [
+    [
+     38.27,
+     45.59,
+     55.55
+    ]
+   ],
+   "e": [
+    [
+     44.76,
+     53.72,
+     60.38
+    ]
+   ]
   },
   {
    "paras": [
@@ -38,7 +64,27 @@
      "A company in Japan is making washing machines for humans!"
     ]
    ],
-   "zh": "這個機器真的存在！日本有一家公司已經推出洗澡機！"
+   "zh": "這個機器真的存在！日本有一家公司已經推出洗澡機！",
+   "t": [
+    [
+     75.81,
+     78.89,
+     81.11
+    ],
+    [
+     84.43
+    ]
+   ],
+   "e": [
+    [
+     78.72,
+     80.58,
+     84.43
+    ],
+    [
+     89.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -47,7 +93,19 @@
      "The human washing machine will have a super smart computer that knows how to heat water, so it's not too hot and not too cold…just perfect for you."
     ]
    ],
-   "zh": "這個洗澡機很高科技，它有一個超級聰明的電腦，會把水加熱到不太冷也不太熱的溫度--對你來講就會剛剛好的溫度！"
+   "zh": "這個洗澡機很高科技，它有一個超級聰明的電腦，會把水加熱到不太冷也不太熱的溫度--對你來講就會剛剛好的溫度！",
+   "t": [
+    [
+     95.43,
+     98.71
+    ]
+   ],
+   "e": [
+    [
+     98.32,
+     111.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +113,17 @@
      "The company wants you to feel calm and relaxed when you are in the human washing machine, so it plays music while it cleans you!"
     ]
    ],
-   "zh": "這家公司希望你洗澡的時候可以放鬆，所以這台機器還會邊洗邊放音樂。"
+   "zh": "這家公司希望你洗澡的時候可以放鬆，所以這台機器還會邊洗邊放音樂。",
+   "t": [
+    [
+     126.35
+    ]
+   ],
+   "e": [
+    [
+     137.48
+    ]
+   ]
   },
   {
    "paras": [
@@ -64,7 +132,19 @@
      "Would you like a bath in a human washing machine?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     147.81,
+     149.23
+    ]
+   ],
+   "e": [
+    [
+     149.08,
+     152.82
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -86,7 +166,8 @@
       "en": "There is such a machine, you know.",
       "zh": "是有這種機器。"
      }
-    ]
+    ],
+    "t": 163.37
    },
    {
     "word": "wash",
@@ -104,7 +185,8 @@
       "en": "Yeah, the machine can even wash your hair.",
       "zh": "沒錯，機器甚至可以幫你洗頭髮。"
      }
-    ]
+    ],
+    "t": 177.87
    },
    {
     "word": "dry",
@@ -122,7 +204,8 @@
       "en": "You're asking too much, Paz!",
       "zh": "你要求太多了!"
      }
-    ]
+    ],
+    "t": 193.27
    },
    {
     "word": "perfect",
@@ -156,7 +239,8 @@
       "en": "perfect",
       "zh": "完美的"
      }
-    ]
+    ],
+    "t": 211.75
    }
   ]
  },
@@ -164,18 +248,22 @@
   {
    "q": "Where is the human washing machine company based? A: Iran B: Kazakhstan C: Japan",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 242.25
   },
   {
    "q": "How long will the machine take to wash a human? A: 50 minutes B: 115 minutes C: 15 minutes",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 254.52
   },
   {
    "q": "What does the human washing machine look like? A: A big bicycle B: A big fishbowl C: A big bathtub",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 269.67
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.974
 }

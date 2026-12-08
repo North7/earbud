@@ -20,7 +20,31 @@
      "About two and a half million people live in Taipei City!"
     ]
    ],
-   "zh": "日本有一個小鎮叫做鶴田，居民很少，只有一萬人。台北市有兩百五十萬人喔！"
+   "zh": "日本有一個小鎮叫做鶴田，居民很少，只有一萬人。台北市有兩百五十萬人喔！",
+   "t": [
+    [
+     19.61
+    ],
+    [
+     25.67,
+     30.25,
+     32.37,
+     35.11,
+     37.25
+    ]
+   ],
+   "e": [
+    [
+     25.67
+    ],
+    [
+     29.46,
+     31.84,
+     34.96,
+     36.82,
+     40.56
+    ]
+   ]
   },
   {
    "paras": [
@@ -29,7 +53,19 @@
      "It was only for men who have no hair or not much hair: bald men!"
     ]
    ],
-   "zh": "在疫情之前，鶴田都會舉辦很特別的比賽，叫做全國吸盤拔河大賽。"
+   "zh": "在疫情之前，鶴田都會舉辦很特別的比賽，叫做全國吸盤拔河大賽。",
+   "t": [
+    [
+     50.39,
+     61.25
+    ]
+   ],
+   "e": [
+    [
+     60.88,
+     67.2
+    ]
+   ]
   },
   {
    "paras": [
@@ -45,7 +81,33 @@
      "To play, you need a string, two bald men… and two suction cups!"
     ]
    ],
-   "zh": "拔河需要一條繩子，兩支隊伍各拉一邊。吸盤拔河跟那種拔河有一點像，又有一點不像，它需要一條線，兩名光頭男子，跟兩個吸盤。"
+   "zh": "拔河需要一條繩子，兩支隊伍各拉一邊。吸盤拔河跟那種拔河有一點像，又有一點不像，它需要一條線，兩名光頭男子，跟兩個吸盤。",
+   "t": [
+    [
+     76.47,
+     80.13,
+     81.43,
+     83.09
+    ],
+    [
+     88.35,
+     90.73,
+     94.03
+    ]
+   ],
+   "e": [
+    [
+     79.86,
+     81.2,
+     82.72,
+     86.3
+    ],
+    [
+     90.52,
+     93.88,
+     100.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -59,7 +121,29 @@
      "They want to pull off the other man's suction cup first!"
     ]
    ],
-   "zh": "參賽選手要把吸盤黏在頭上，面對面往後拉，誰先把對方的吸盤拉下來，誰就贏了！"
+   "zh": "參賽選手要把吸盤黏在頭上，面對面往後拉，誰先把對方的吸盤拉下來，誰就贏了！",
+   "t": [
+    [
+     118.53,
+     121.95,
+     125.83
+    ],
+    [
+     127.09,
+     132.63
+    ]
+   ],
+   "e": [
+    [
+     121.66,
+     125.68,
+     127.09
+    ],
+    [
+     132.1,
+     136.28
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +153,21 @@
      "Would you go to a sports tournament for bald men?"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     150.19,
+     153.05,
+     155.83
+    ]
+   ],
+   "e": [
+    [
+     152.62,
+     155.83,
+     159.88
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -95,7 +193,8 @@
       "en": "It takes a lot of practice.",
       "zh": "需要很多練習呢。"
      }
-    ]
+    ],
+    "t": 165.67
    },
    {
     "word": "pull",
@@ -109,7 +208,8 @@
       "en": "Of course, everyone has to pull hard.",
       "zh": "每個人當然都要用力拉。"
      }
-    ]
+    ],
+    "t": 188.03
    },
    {
     "word": "sport",
@@ -123,7 +223,8 @@
       "en": "Skills are important.",
       "zh": "技巧很重要。"
      }
-    ]
+    ],
+    "t": 202.11
    },
    {
     "word": "man",
@@ -161,7 +262,8 @@
       "en": "man",
       "zh": "男人"
      }
-    ]
+    ],
+    "t": 213.13
    }
   ]
  },
@@ -169,18 +271,22 @@
   {
    "q": "What do bald men have? A: No hair B: Lots of hair C: Long hair",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 247.15
   },
   {
    "q": "Where is the bald men's tournament held? A: Tokyo B: Tsuruta C: Tsuruga",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 258.71
   },
   {
    "q": "What do bald men need to play this sport? A: Hair B: Two teams and a rope C: Two suction cups and string",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 270.5
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.941
 }

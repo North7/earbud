@@ -15,7 +15,21 @@
      "I mean a real mermaid!"
     ]
    ],
-   "zh": "你有看過真正的美人魚嗎？"
+   "zh": "你有看過真正的美人魚嗎？",
+   "t": [
+    [
+     19.5,
+     22.94,
+     25.4
+    ]
+   ],
+   "e": [
+    [
+     22.47,
+     25.01,
+     27.33
+    ]
+   ]
   },
   {
    "paras": [
@@ -23,7 +37,17 @@
      "Okay, let's be honest... mermaids aren't real."
     ]
    ],
-   "zh": "好啦，美人魚不是真的！"
+   "zh": "好啦，美人魚不是真的！",
+   "t": [
+    [
+     30.6
+    ]
+   ],
+   "e": [
+    [
+     35.43
+    ]
+   ]
   },
   {
    "paras": [
@@ -34,7 +58,23 @@
      "They call it \"mermaiding\"."
     ]
    ],
-   "zh": "但還是有很多人會穿上假的魚尾巴，扮成美人魚在海裡游泳！"
+   "zh": "但還是有很多人會穿上假的魚尾巴，扮成美人魚在海裡游泳！",
+   "t": [
+    [
+     38.88,
+     45.28,
+     53.62,
+     55.94
+    ]
+   ],
+   "e": [
+    [
+     44.91,
+     53.29,
+     55.94,
+     58.93
+    ]
+   ]
   },
   {
    "paras": [
@@ -48,7 +88,29 @@
      "His friends had tried to help him, but they weren't strong enough!"
     ]
    ],
-   "zh": "原來是一個叫做 Pablo 的人，在潛水的時候昏迷。他的朋友想幫忙，但是力氣不夠！"
+   "zh": "原來是一個叫做 Pablo 的人，在潛水的時候昏迷。他的朋友想幫忙，但是力氣不夠！",
+   "t": [
+    [
+     67.0,
+     73.98
+    ],
+    [
+     81.17,
+     87.09,
+     90.81
+    ]
+   ],
+   "e": [
+    [
+     73.61,
+     77.75
+    ],
+    [
+     86.72,
+     90.26,
+     95.14
+    ]
+   ]
   },
   {
    "paras": [
@@ -58,7 +120,21 @@
      "She knew exactly how to help: she gave Pablo the kiss of life."
     ]
    ],
-   "zh": "英文裡面有個笑話，人工呼吸也叫做kiss of life生命之吻！這群美人魚救了Pablo！其中一位美人魚 Elaina 是個訓練有素的消防員，她幫 Pablo 做了人工呼吸！"
+   "zh": "英文裡面有個笑話，人工呼吸也叫做kiss of life生命之吻！這群美人魚救了Pablo！其中一位美人魚 Elaina 是個訓練有素的消防員，她幫 Pablo 做了人工呼吸！",
+   "t": [
+    [
+     104.63,
+     109.55,
+     113.73
+    ]
+   ],
+   "e": [
+    [
+     109.12,
+     112.98,
+     129.69
+    ]
+   ]
   },
   {
    "paras": [
@@ -70,7 +146,25 @@
      "Pablo is still alive, and all the mermaids now have a cool, fun way of keeping fit and healthy with their friends, all thanks to mermaiding!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     144.02,
+     147.9
+    ],
+    [
+     150.96
+    ]
+   ],
+   "e": [
+    [
+     147.61,
+     150.63
+    ],
+    [
+     161.89
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -92,7 +186,8 @@
       "en": "No, it's a girl wearing a fishtail.",
       "zh": "錯了，是一個女生穿著魚的尾巴。"
      }
-    ]
+    ],
+    "t": 169.26
    },
    {
     "word": "together",
@@ -110,7 +205,8 @@
       "en": "",
       "zh": "沒錯，而且她在跟另外一條美人魚一起游。"
      }
-    ]
+    ],
+    "t": 186.42
    },
    {
     "word": "swim",
@@ -128,7 +224,8 @@
       "en": "No, I'm fine here.",
       "zh": "不要，我在這裡很好。"
      }
-    ]
+    ],
+    "t": 200.1
    },
    {
     "word": "pretend",
@@ -166,7 +263,8 @@
       "en": "pretend",
       "zh": "假裝"
      }
-    ]
+    ],
+    "t": 216.12
    }
   ]
  },
@@ -174,18 +272,22 @@
   {
    "q": "What is a mermaid? A: Half human, half cow B: Half cow, half fish C: Half fish, half human",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 247.66
   },
   {
    "q": "Where was Pablo diving with his friends? A: California B: Corsica C: Krakatoa",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 262.02
   },
   {
    "q": "Which mermaid was also a trained firefighter? A: Elaina B: Ariel C: Pablo",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 274.58
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.95
 }

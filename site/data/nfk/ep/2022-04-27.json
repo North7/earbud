@@ -13,7 +13,17 @@
      "There's a new 'super skyscraper' in New York City!"
     ]
    ],
-   "zh": "紐約有一座新的超級摩天大樓！"
+   "zh": "紐約有一座新的超級摩天大樓！",
+   "t": [
+    [
+     20.25
+    ]
+   ],
+   "e": [
+    [
+     24.4
+    ]
+   ]
   },
   {
    "paras": [
@@ -24,7 +34,23 @@
      "Taipei 101 is about 508 meters tall… so Taipei 101 is a 'super skyscraper.'"
     ]
    ],
-   "zh": "超級摩天大樓300到600公尺高，像台北101就有五百零八公尺。"
+   "zh": "超級摩天大樓300到600公尺高，像台北101就有五百零八公尺。",
+   "t": [
+    [
+     28.31
+    ],
+    [
+     35.19
+    ]
+   ],
+   "e": [
+    [
+     34.9
+    ],
+    [
+     44.8
+    ]
+   ]
   },
   {
    "paras": [
@@ -33,7 +59,19 @@
      "The only place to build is up!"
     ]
    ],
-   "zh": "很多城市因為空間不夠，都在蓋摩天大樓。"
+   "zh": "很多城市因為空間不夠，都在蓋摩天大樓。",
+   "t": [
+    [
+     52.89,
+     64.85
+    ]
+   ],
+   "e": [
+    [
+     61.04,
+     69.79
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +82,23 @@
      "Build super skyscrapers!"
     ]
    ],
-   "zh": "紐約市不大，但是有八百萬居民，怎麼辦呢? 答案是超級摩天大樓。"
+   "zh": "紐約市不大，但是有八百萬居民，怎麼辦呢? 答案是超級摩天大樓。",
+   "t": [
+    [
+     69.79,
+     77.25,
+     78.42,
+     79.59
+    ]
+   ],
+   "e": [
+    [
+     76.86,
+     78.42,
+     79.59,
+     82.16
+    ]
+   ]
   },
   {
    "paras": [
@@ -52,7 +106,17 @@
      "And, they just finished building a new super skyscraper in New York… it's about 435 meters tall… so it's not as tall as Taipei 101."
     ]
    ],
-   "zh": "這棟最新建築高度435公尺，比台北101矮一點點。"
+   "zh": "這棟最新建築高度435公尺，比台北101矮一點點。",
+   "t": [
+    [
+     91.53
+    ]
+   ],
+   "e": [
+    [
+     103.54
+    ]
+   ]
   },
   {
    "paras": [
@@ -63,7 +127,23 @@
      "When you look at it, you think, \"Wow… is that going to fall over?\""
     ]
    ],
-   "zh": "但它是全世界最瘦的摩天大樓！看起來真的是弱不禁風。"
+   "zh": "但它是全世界最瘦的摩天大樓！看起來真的是弱不禁風。",
+   "t": [
+    [
+     111.07,
+     118.87,
+     123.25,
+     127.57
+    ]
+   ],
+   "e": [
+    [
+     118.48,
+     123.12,
+     127.28,
+     132.68
+    ]
+   ]
   },
   {
    "paras": [
@@ -74,7 +154,23 @@
      "York City."
     ]
    ],
-   "zh": "它會這麼窄，是因為紐約市區土地不夠了。"
+   "zh": "它會這麼窄，是因為紐約市區土地不夠了。",
+   "t": [
+    [
+     136.92
+    ],
+    [
+     141.59
+    ]
+   ],
+   "e": [
+    [
+     141.59
+    ],
+    [
+     146.27
+    ]
+   ]
   },
   {
    "paras": [
@@ -83,7 +179,19 @@
      "This new super skyscraper is really super!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     146.27,
+     153.47
+    ]
+   ],
+   "e": [
+    [
+     147.88,
+     157.48
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -105,7 +213,8 @@
       "en": "To me it's the sky.",
       "zh": "在我看就是天空。"
      }
-    ]
+    ],
+    "t": 164.23
    },
    {
     "word": "building",
@@ -119,7 +228,8 @@
       "en": "Me either. They're blocking the sun.",
       "zh": "我也不喜歡。它們擋住陽光了。"
      }
-    ]
+    ],
+    "t": 182.81
    },
    {
     "word": "land",
@@ -145,7 +255,8 @@
       "en": "For all children.",
       "zh": "給所有小孩。"
      }
-    ]
+    ],
+    "t": 195.75
    },
    {
     "word": "skinny",
@@ -183,7 +294,8 @@
       "en": "skinny",
       "zh": "纖瘦的"
      }
-    ]
+    ],
+    "t": 213.33
    }
   ]
  },
@@ -191,18 +303,22 @@
   {
    "q": "How tall is the Taipei 101 building? A: About 1000 meters tall B: About 508 meters tall C: About 20 meters tall",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 243.89
   },
   {
    "q": "What does 'skinny' mean? A: Tired B: Hungry C: Thin",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 260.38
   },
   {
    "q": "Where is the world's skinniest new super skyscraper? A: Tokyo B: London C: New York",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 270.15
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.902
 }

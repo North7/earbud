@@ -13,7 +13,17 @@
      "Many places have forest fires… but in Australia, they have bush fires."
     ]
    ],
-   "zh": "很多地方有森林大火，但澳洲是叢林大火。"
+   "zh": "很多地方有森林大火，但澳洲是叢林大火。",
+   "t": [
+    [
+     19.74
+    ]
+   ],
+   "e": [
+    [
+     26.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -22,7 +32,19 @@
      "The bushland caught fire and it burned for many weeks!"
     ]
    ],
-   "zh": "2020年，澳洲發生叢林大火，連續燒了好幾個星期。"
+   "zh": "2020年，澳洲發生叢林大火，連續燒了好幾個星期。",
+   "t": [
+    [
+     34.38,
+     40.74
+    ]
+   ],
+   "e": [
+    [
+     40.11,
+     45.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -31,7 +53,19 @@
      "They even used airplanes and dropped water on the fires… but the fires were too big."
     ]
    ],
-   "zh": "消防員從飛機上灑水滅火，但是火實在太大了。"
+   "zh": "消防員從飛機上灑水滅火，但是火實在太大了。",
+   "t": [
+    [
+     53.06,
+     57.7
+    ]
+   ],
+   "e": [
+    [
+     57.31,
+     65.07
+    ]
+   ]
   },
   {
    "paras": [
@@ -41,7 +75,21 @@
      "100 koalas were saved… by a hero dog!"
     ]
    ],
-   "zh": "有一隻英雄狗狗，救出了一百隻無尾熊！"
+   "zh": "有一隻英雄狗狗，救出了一百隻無尾熊！",
+   "t": [
+    [
+     72.2,
+     75.38,
+     75.94
+    ]
+   ],
+   "e": [
+    [
+     75.29,
+     75.94,
+     80.05
+    ]
+   ]
   },
   {
    "paras": [
@@ -49,7 +97,17 @@
      "The dog's name is Bear."
     ]
    ],
-   "zh": "牠的名字叫小熊。"
+   "zh": "牠的名字叫小熊。",
+   "t": [
+    [
+     85.88
+    ]
+   ],
+   "e": [
+    [
+     88.01
+    ]
+   ]
   },
   {
    "paras": [
@@ -60,7 +118,23 @@
      "A koala rescue dog goes into the bushland after the fire stops and finds koalas that need help."
     ]
    ],
-   "zh": "搜救犬小熊會在火被撲滅以後進到叢林裡，尋找需要幫忙的無尾熊。"
+   "zh": "搜救犬小熊會在火被撲滅以後進到叢林裡，尋找需要幫忙的無尾熊。",
+   "t": [
+    [
+     90.78
+    ],
+    [
+     100.14
+    ]
+   ],
+   "e": [
+    [
+     99.71
+    ],
+    [
+     109.13
+    ]
+   ]
   },
   {
    "paras": [
@@ -68,7 +142,17 @@
      "The ground is still very hot after a fire, so Bear wears special dog shoes to protect his feet."
     ]
    ],
-   "zh": "地面還是很燙，所以小熊會穿特別的鞋子來保護腳。"
+   "zh": "地面還是很燙，所以小熊會穿特別的鞋子來保護腳。",
+   "t": [
+    [
+     118.14
+    ]
+   ],
+   "e": [
+    [
+     126.77
+    ]
+   ]
   },
   {
    "paras": [
@@ -80,7 +164,25 @@
      "Firefighters gave Bear a medal because they say Bear is a hero."
     ]
    ],
-   "zh": "消防隊頒發勳章給英勇的小熊。"
+   "zh": "消防隊頒發勳章給英勇的小熊。",
+   "t": [
+    [
+     133.62,
+     138.4
+    ],
+    [
+     140.22
+    ]
+   ],
+   "e": [
+    [
+     138.17,
+     139.51
+    ],
+    [
+     146.15
+    ]
+   ]
   },
   {
    "paras": [
@@ -89,7 +191,19 @@
      "What a good dog!"
     ]
    ],
-   "zh": ""
+   "zh": "",
+   "t": [
+    [
+     151.86,
+     154.88
+    ]
+   ],
+   "e": [
+    [
+     154.17,
+     156.15
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -115,7 +229,8 @@
       "en": "I saw koalas yesterday, at Taipei Zoo!",
       "zh": "我昨天才看到無尾熊，在台北動物園！"
      }
-    ]
+    ],
+    "t": 168.94
    },
    {
     "word": "Firefighter",
@@ -129,7 +244,8 @@
       "en": "Yeah, they need to put out this fire fast!",
       "zh": "他們得趕快把火撲滅！"
      }
-    ]
+    ],
+    "t": 190.22
    },
    {
     "word": "Rescue",
@@ -143,7 +259,8 @@
       "en": "I think they should rescue the animals first.",
       "zh": "我想他們應該先救動物。"
      }
-    ]
+    ],
+    "t": 203.1
    },
    {
     "word": "Forest",
@@ -177,7 +294,8 @@
       "en": "forest",
       "zh": "森林"
      }
-    ]
+    ],
+    "t": 215.32
    }
   ]
  },
@@ -185,18 +303,22 @@
   {
    "q": "Where did the big bush fires happen in 2020? A: Australia B: Taichung C: England",
    "opts": [],
-   "a": 0
+   "a": 0,
+   "t": 245.84
   },
   {
    "q": "What is the hero dog's name? A: Monkey B: Giraffe C: Bear",
    "opts": [],
-   "a": 2
+   "a": 2,
+   "t": 258.51
   },
   {
    "q": "How many koalas did the hero dog save? A: 1,000 B: 100 C: 10",
    "opts": [],
-   "a": 1
+   "a": 1,
+   "t": 269.33
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.912
 }

@@ -18,7 +18,27 @@
      "I think the Pop Cat game is funny because it's so silly."
     ]
    ],
-   "zh": "這個遊戲傻呼呼的，很搞笑。"
+   "zh": "這個遊戲傻呼呼的，很搞笑。",
+   "t": [
+    [
+     11.33,
+     22.66,
+     25.72
+    ],
+    [
+     28.18
+    ]
+   ],
+   "e": [
+    [
+     22.66,
+     25.21,
+     28.18
+    ],
+    [
+     34.17
+    ]
+   ]
   },
   {
    "paras": [
@@ -26,7 +46,17 @@
      "You press your finger on the phone and the cat opens its mouth and says"
     ]
    ],
-   "zh": "\"POP\"... that's it! 你按一下你的手機，這隻貓就張嘴叫一聲[帕]，就只這樣。"
+   "zh": "\"POP\"... that's it! 你按一下你的手機，這隻貓就張嘴叫一聲[帕]，就只這樣。",
+   "t": [
+    [
+     37.84
+    ]
+   ],
+   "e": [
+    [
+     43.75
+    ]
+   ]
   },
   {
    "paras": [
@@ -36,7 +66,21 @@
      "People in Thailand and Finland and all over the world are playing the Pop Cat game."
     ]
    ],
-   "zh": "泰國芬蘭甚至全世界都在玩這個遊戲。"
+   "zh": "泰國芬蘭甚至全世界都在玩這個遊戲。",
+   "t": [
+    [
+     52.86,
+     56.4,
+     60.6
+    ]
+   ],
+   "e": [
+    [
+     55.23,
+     60.59,
+     69.09
+    ]
+   ]
   },
   {
    "paras": [
@@ -44,7 +88,17 @@
      "Every country tries to be number one… by pressing the button and making a cat say \"pop\" more times than everybody else."
     ]
    ],
-   "zh": "世界各地的玩家拼命的按，大家都等著看哪一國讓貓咪叫最多次。"
+   "zh": "世界各地的玩家拼命的按，大家都等著看哪一國讓貓咪叫最多次。",
+   "t": [
+    [
+     76.24
+    ]
+   ],
+   "e": [
+    [
+     87.11
+    ]
+   ]
   },
   {
    "paras": [
@@ -55,7 +109,23 @@
      "Go read a book... or go outside and play… don't waste your time on an internet game that makes a cat say \"pop!\""
     ]
    ],
-   "zh": "有人覺得這種遊戲浪費時間，讓一隻貓叫[帕]，這有什麼意義？"
+   "zh": "有人覺得這種遊戲浪費時間，讓一隻貓叫[帕]，這有什麼意義？",
+   "t": [
+    [
+     95.56,
+     101.66,
+     103.18,
+     103.78
+    ]
+   ],
+   "e": [
+    [
+     100.95,
+     103.11,
+     103.78,
+     109.21
+    ]
+   ]
   },
   {
    "paras": [
@@ -69,7 +139,29 @@
      "Silly games can be fun… but we shouldn't waste too much time on computer games, right?"
     ]
    ],
-   "zh": "玩這種傻呼呼的遊戲也許很好玩，但是不要花太多時間喔！"
+   "zh": "玩這種傻呼呼的遊戲也許很好玩，但是不要花太多時間喔！",
+   "t": [
+    [
+     119.7,
+     121.98,
+     124.48,
+     127.04
+    ],
+    [
+     131.38
+    ]
+   ],
+   "e": [
+    [
+     121.31,
+     124.01,
+     126.55,
+     130.71
+    ],
+    [
+     138.51
+    ]
+   ]
   }
  ],
  "vocab": {
@@ -91,7 +183,8 @@
       "en": "I've wasted some money, but not time.",
       "zh": "我浪費了一些錢，沒有浪費時間。"
      }
-    ]
+    ],
+    "t": 154.18
    },
    {
     "word": "Time",
@@ -105,7 +198,8 @@
       "en": "Well, I have all the time in the world.",
       "zh": "我有大把的時間。"
      }
-    ]
+    ],
+    "t": 168.34
    },
    {
     "word": "Silly",
@@ -123,7 +217,8 @@
       "en": "They're fun and good for young children.",
       "zh": "它們很好玩，也很適合小小孩。"
      }
-    ]
+    ],
+    "t": 183.04
    },
    {
     "word": "Number one",
@@ -165,7 +260,8 @@
       "en": "number one",
       "zh": "第一"
      }
-    ]
+    ],
+    "t": 194.68
    }
   ]
  },
@@ -173,18 +269,22 @@
   {
    "q": "What is the Pop Cat game? A: A game to try to catch cats in the park B: An internet game C: A game you can play with your cat",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 233.15
   },
   {
    "q": "What countries does the story talk about? A: Thailand and Finland B: Korea and America C: Japan and South Africa",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 251.74
   },
   {
    "q": "Some people don't like the Pop Cat game. Why not? A: They don't like cats B: They don't like the internet C: They think the game is a waste of time",
    "opts": [],
-   "a": -1
+   "a": -1,
+   "t": 267.66
   }
  ],
- "show": "nfk"
+ "show": "nfk",
+ "aligned": 0.938
 }
