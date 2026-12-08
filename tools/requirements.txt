@@ -1,3 +1,5 @@
 faster-whisper==1.2.1
+# faster-whisper 1.2.1 呼叫 av.open(metadata_errors=...)，PyAV 19 拿掉了這個參數；本機 15.1 正常
+av==15.1.0
 sentence-transformers>=3.0
 numpy
