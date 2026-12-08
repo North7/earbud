@@ -1,0 +1,222 @@
+{
+ "date": "2026-10-27",
+ "title": "Money for Reading Books",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128086594/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-26%2F426b3b58-a7fa-dcdb-a288-917d2383e3ef.mp3",
+ "dur": 328,
+ "zh": "新加坡希望人民少滑手機、多看書，於是推出了一個有趣的計畫。",
+ "en": "Singapore wants its people to spend less time scrolling. It wants them to read more books. So now it has a fun new plan!",
+ "story": [
+  {
+   "paras": [
+    [
+     "People spend A LOT of time scrolling on their phones.",
+     "They scroll up... and"
+    ],
+    [
+     "down.",
+     "They look at pictures.",
+     "They scroll left... and right.",
+     "T"
+    ],
+    [
+     "hey watch short videos.",
+     "Scrolling can be fun."
+    ],
+    [
+     "But too much scrolling can also make people feel sad."
+    ]
+   ],
+   "zh": "人們花很多時間滑手機，看照片或是短影音，但是太投入也可能影響心情。"
+  },
+  {
+   "paras": [
+    [
+     "Singapore wants its people to spend less time scrolling.",
+     "It wants them to"
+    ],
+    [
+     "read more books.",
+     "So now it has a fun new plan!"
+    ]
+   ],
+   "zh": "新加坡希望人民少滑手機、多看書，於是推出了一個有趣的計畫。"
+  },
+  {
+   "paras": [
+    [
+     "People read a book for fifteen minutes.",
+     "Then they get points.",
+     "They can get"
+    ],
+    [
+     "points once a day."
+    ],
+    [
+     "When they have many points, they can get a little money!"
+    ]
+   ],
+   "zh": "只要閱讀 15 分鐘，就能獲得點數，每天可以領一次。累積很多點數後，就能換錢。"
+  },
+  {
+   "paras": [
+    [
+     "Reading for fifteen minutes is easy.",
+     "People can read on the bus.",
+     "They can"
+    ],
+    [
+     "read before bed!"
+    ],
+    [
+     "Poof!",
+     "Fifteen minutes goes by fast!"
+    ]
+   ],
+   "zh": "閱讀15 分鐘很容易，在公車上或是睡前都可以做，15 分鐘一下子就到了。"
+  },
+  {
+   "paras": [
+    [
+     "Reading a little every day can make it a habit.",
+     "A habit is something people"
+    ],
+    [
+     "do again and again."
+    ],
+    [
+     "They do it almost without thinking.",
+     "Reading books is a good habit!"
+    ]
+   ],
+   "zh": "每天少量閱讀會養成習慣，而看書是個好習慣！"
+  },
+  {
+   "paras": [
+    [
+     "Maybe more people in Singapore will read books now."
+    ],
+    [
+     "Maybe they will spend less time scrolling.",
+     "And maybe some people will feel"
+    ],
+    [
+     "happier!"
+    ]
+   ],
+   "zh": "或許會有更多新加坡人開始讀書，減少滑手機的時間。有些人也可能因此變得更快樂！"
+  },
+  {
+   "paras": [
+    [
+     "Do you want to try reading for fifteen minutes a day too?",
+     "Go for it!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "新加坡鼓勵大家多看書，可以換成錢呢!",
+  "items": [
+   {
+    "word": "plan",
+    "zh": "計畫",
+    "ex": [
+     {
+      "en": "I’ve got a new plan!",
+      "zh": "我有一個新計畫! I’m going to get points for walking! 我要用走路來拿點數。"
+     },
+     {
+      "en": "Okay. But what are the points for?",
+      "zh": "好，但是點數有什麼用?"
+     },
+     {
+      "en": "For prizes like smart watches!",
+      "zh": "可以拿獎品，比如說智慧手錶!"
+     }
+    ]
+   },
+   {
+    "word": "less",
+    "zh": "較少的",
+    "ex": [
+     {
+      "en": "That sounds nice!",
+      "zh": "聽起來真不錯!"
+     },
+     {
+      "en": "And, it’ll get me to spend less time watching TV!",
+      "zh": "而且會讓我少看一點電視。"
+     }
+    ]
+   },
+   {
+    "word": "point",
+    "zh": "點數",
+    "ex": [
+     {
+      "en": "Now that sounds great!",
+      "zh": "聽起來更棒! So how many points do you need? 那你需要幾點?"
+     },
+     {
+      "en": "At least one thousand.",
+      "zh": "至少一千點。"
+     }
+    ]
+   },
+   {
+    "word": "minute",
+    "zh": "分鐘",
+    "ex": [
+     {
+      "en": "How much walking is that?",
+      "zh": "那要走多少路?"
+     },
+     {
+      "en": "Just 30 minutes a day for one month.",
+      "zh": "只要一天三十分鐘，走一個月。"
+     },
+     {
+      "en": "Hmm…Can you get points for walking to the fridge?",
+      "zh": "走到冰箱可以得到點數嗎?"
+     },
+     {
+      "en": "",
+      "zh": "你有參加過這一類的計畫嗎? plan計畫 less較少的 point點數 minute分鐘"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do many people do a lot on their phones?",
+   "opts": [
+    "Talk",
+    "Scroll",
+    "Study"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What does Singapore want its people to do?",
+   "opts": [
+    "Read more books",
+    "Earn more money",
+    "Ride more buses"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How long do people read to get points?",
+   "opts": [
+    "Five minutes",
+    "Ten minutes",
+    "Fifteen minutes"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Money for Reading Books",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261026NK.mp3"
+}

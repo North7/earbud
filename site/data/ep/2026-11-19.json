@@ -1,0 +1,163 @@
+{
+ "date": "2026-11-19",
+ "title": "Beautiful New Clothes from An Old Ship",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129674236/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2Ff7a352bd-c91b-190e-1c34-bedfe89b2c95.mp3",
+ "dur": 335,
+ "zh": "芬蘭一座停車場下方，竟然藏著古老的船隻！船上陳舊的木頭除了丟掉之外，是不是還能再利用?",
+ "en": "In Finland, workers were fixing a parking lot. They got a big surprise. They found a ship under the parking lot! It was made of wood. It was more than three hundred years old! Finland saved the old ship. Some wood was too bad to use. But nobody wanted to throw it away.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In Finland, workers were fixing a parking lot.",
+     "They got a big surprise.",
+     "They found a ship under the parking lot!",
+     "It was made of wood.",
+     "It was more than three hundred years old!",
+     "Finland saved the old ship.",
+     "Some wood was too bad to use.",
+     "But nobody wanted to throw it away."
+    ]
+   ],
+   "zh": "芬蘭一座停車場下方，竟然藏著古老的船隻！船上陳舊的木頭除了丟掉之外，是不是還能再利用?"
+  },
+  {
+   "paras": [
+    [
+     "In Finland, people care a lot about using things again.",
+     "This is good for the Earth.",
+     "Some scientists wanted to use the wood.",
+     "They wanted to make something different.",
+     "The scientists knew how to get fibers from paper and old clothes.",
+     "Fibers are long and thin, like hair.",
+     "Maybe the scientists could get them from this wood."
+    ]
+   ],
+   "zh": "科學家可以從紙張和舊衣服中抽出又長又細的纖維，他們想到或許可以用這些老木材試試看。他們會成功嗎？"
+  },
+  {
+   "paras": [
+    [
+     "The scientists worked and worked.",
+     "And they got strong fibers from the wood!",
+     "Then they put the fibers together.",
+     "This made yarn.",
+     "The scientists put the long, long yarn in a big machine.",
+     "Two dresses came out of it!",
+     "They were made from the old ship.",
+     "But they were soft and beautiful!"
+    ]
+   ],
+   "zh": "經過一番努力後，科學家成功了！他們用這些纖維做成紗線，織成兩件柔軟又漂亮的洋裝。只要有心，老物品也能重獲新生，還能減少浪費、幫助地球！"
+  },
+  {
+   "paras": [
+    [
+     "Old things can become something new and different.",
+     "Let's make more new things from old things to help the Earth!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "古老的船被挖掘出來，又有了新用途。",
+  "items": [
+   {
+    "word": "dress",
+    "zh": "洋裝",
+    "ex": [
+     {
+      "en": "Wow, is that a new dress?",
+      "zh": "你穿新衣服? It’s beautiful! 很漂亮!"
+     },
+     {
+      "en": "Thanks! And guess what? It’s made from wood!",
+      "zh": "謝謝! 你知道嗎，這是木頭做的。"
+     }
+    ]
+   },
+   {
+    "word": "soft",
+    "zh": "柔軟的",
+    "ex": [
+     {
+      "en": "Wood? So you’re wearing a tree?",
+      "zh": "木頭？所以你把一棵樹穿在身上?"
+     },
+     {
+      "en": "Not exactly.",
+      "zh": "不完全是。They get soft fibers from wood, 他們從木頭裡取出纖維，and turn them"
+     },
+     {
+      "en": "into clothes.",
+      "zh": "做成衣服。"
+     }
+    ]
+   },
+   {
+    "word": "thing",
+    "zh": "東西",
+    "ex": [
+     {
+      "en": "I thought wood was only used to make chairs and tables.",
+      "zh": "我以為木頭只用來做桌子椅子。"
+     },
+     {
+      "en": "No. Now you can make all kinds of things from wood.",
+      "zh": "不，你現在可以用木頭做各種東西。"
+     }
+    ]
+   },
+   {
+    "word": "save",
+    "zh": "保留",
+    "ex": [
+     {
+      "en": "Like toothpaste and batteries!",
+      "zh": "比如說牙膏跟電池！"
+     },
+     {
+      "en": "Oh, I should have saved my old wooden desk.",
+      "zh": "我應該保留我的舊書桌的。"
+     },
+     {
+      "en": "",
+      "zh": "今天你學到哪些單字? dress洋裝    soft柔軟的    thing東西    save保留"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where did workers find the old ship?",
+   "opts": [
+    "On a beach",
+    "Under a parking lot",
+    "In the sea"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the scientists know how to do?",
+   "opts": [
+    "Get fibers from old ships",
+    "Get fibers from old clothes",
+    "Get fibers from people"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the scientists make?",
+   "opts": [
+    "Beautiful dresses",
+    "A big machine",
+    "New ships"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Beautiful New Clothes from an Old Ship",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261118NK.mp3"
+}

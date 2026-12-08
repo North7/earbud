@@ -1,0 +1,193 @@
+{
+ "date": "2026-11-24",
+ "title": "Night Light for the Earth",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129936936/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2Fb7391fa1-6c65-2ac3-4a89-18537ba51abc.mp3",
+ "dur": 326,
+ "zh": "星星和月亮在夜空中閃耀，有一家公司卻想在外太空裝設大鏡子來反射陽光，照亮夜空。",
+ "en": "At night, the sky is dark. You can see the moon. Maybe you can see some stars. When you go far from a city, you can see many stars! But a company wants to bring light to the night. They want to do this with very big mirrors. The mirrors will be in space! They can make sunlight go anywhere.",
+ "story": [
+  {
+   "paras": [
+    [
+     "At night, the sky is dark.",
+     "You can see the moon.",
+     "Maybe you can see some"
+    ],
+    [
+     "stars.",
+     "When you go far from a city, you can see many stars!"
+    ],
+    [
+     "But a company wants to bring light to the night.",
+     "They want to do this with"
+    ],
+    [
+     "very big mirrors.",
+     "The mirrors will be in space!",
+     "They can make sunlight go"
+    ],
+    [
+     "anywhere."
+    ]
+   ],
+   "zh": "星星和月亮在夜空中閃耀，有一家公司卻想在外太空裝設大鏡子來反射陽光，照亮夜空。"
+  },
+  {
+   "paras": [
+    [
+     "The company says their mirrors can do good things.",
+     "They can shine light on"
+    ],
+    [
+     "farms!",
+     "Farmers can grow more food.",
+     "The mirrors can shine light on"
+    ],
+    [
+     "emergencies.",
+     "Emergency workers may save more people!"
+    ],
+    [
+     "But the light will make studying stars harder.",
+     "It may make birds get lost.",
+     "It"
+    ],
+    [
+     "may shine on plane pilots' eyes.",
+     "Ouch!",
+     "And it can make sleeping hard for"
+    ],
+    [
+     "people and some animals!"
+    ]
+   ],
+   "zh": "這家公司認為這樣好處多多，農夫可以種更多農作物，緊急災難的地方可以整夜救援。但是也有人認為它會造成光害，讓鳥類迷路，或是讓人睡不著覺。"
+  },
+  {
+   "paras": [
+    [
+     "The company wants one big mirror in space now.",
+     "The light from one mirror is"
+    ],
+    [
+     "not strong.",
+     "But nine years from now, it wants 50,000 mirrors!",
+     "The light will"
+    ],
+    [
+     "be much stronger!"
+    ]
+   ],
+   "zh": "這家公司現在只架設一面鏡子，而他們計畫未來設立五萬面鏡子。專家都在思考讓夜晚變亮究竟好不好，你會喜歡夜晚像白晝一樣嗎?"
+  },
+  {
+   "paras": [
+    [
+     "Experts are talking and thinking carefully.",
+     "Is it okay to bring light to the"
+    ],
+    [
+     "night?",
+     "For now, nobody knows for sure!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "用太空鏡子反射太陽光，可以讓夜晚變成白天。",
+  "items": [
+   {
+    "word": "dark",
+    "zh": "黑暗的",
+    "ex": [
+     {
+      "en": "It’s so dark out here!",
+      "zh": "這裡好黑喔！ I can barely see my feet. 幾乎看不到我的腳。"
+     },
+     {
+      "en": "That’s the whole point of a Dark Sky park.",
+      "zh": "暗空公園的目的就是這樣。"
+     }
+    ]
+   },
+   {
+    "word": "moon",
+    "zh": "月亮",
+    "ex": [
+     {
+      "en": "Look at those stars!",
+      "zh": "你看那些星星！ Aren’t they brilliant？ 是不是好亮？"
+     },
+     {
+      "en": "They sure are. But where is the moon?",
+      "zh": "真的。可是月亮在哪裡？"
+     }
+    ]
+   },
+   {
+    "word": "night",
+    "zh": "夜晚",
+    "ex": [
+     {
+      "en": "It’s already set.",
+      "zh": "已經沉下去了。That’s why you can see so many stars. 這是為什麼你看得到這麼多星星。"
+     },
+     {
+      "en": "They are so beautiful! I could stare at them all night.",
+      "zh": "真美，我可以看一整夜。"
+     }
+    ]
+   },
+   {
+    "word": "sleep",
+    "zh": "睡覺",
+    "ex": [
+     {
+      "en": "You’re not going to sleep here, are you?",
+      "zh": "你不會睡在這裡吧？"
+     },
+     {
+      "en": "I am. I’m not going anywhere until the sun comes up.",
+      "zh": "我會。太陽出來之前我哪裡都不去。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字你每天都用得到。dark黑暗的 moon月亮 night夜晚 sleep睡覺"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where will these big mirrors be?",
+   "opts": [
+    "In cities",
+    "In space",
+    "On farms"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What is a good thing the mirrors can do?",
+   "opts": [
+    "Help some animals sleep",
+    "Help people see stars",
+    "Help farmers grow more food"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many mirrors does the company want now?",
+   "opts": [
+    "1",
+    "9",
+    "50,000"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Night Light for the Earth",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261123NK.mp3"
+}

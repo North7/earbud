@@ -1,0 +1,223 @@
+{
+ "date": "2026-11-02",
+ "title": "Pulling to Win",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128419013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F9f35536c-76ee-8e32-fe75-1eeeb100605b.mp3",
+ "dur": 347,
+ "zh": "拔河是有趣的比賽，兩支隊伍握著繩子兩端，用力向後拉，把對方拉過中線就獲勝。",
+ "en": "Have you played tug of war? Two teams hold a big rope. There is a line between the teams. Both teams pull and pull! The team that pulls the other team across the line wins!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Have you played tug of war?",
+     "Two teams hold a big rope.",
+     "There is a line"
+    ],
+    [
+     "between the teams.",
+     "Both teams pull and pull!",
+     "The team that pulls the other"
+    ],
+    [
+     "team across the line wins!"
+    ]
+   ],
+   "zh": "拔河是有趣的比賽，兩支隊伍握著繩子兩端，用力向後拉，把對方拉過中線就獲勝。"
+  },
+  {
+   "paras": [
+    [
+     "Every year, there is a big tug-of-war contest.",
+     "This year, it was in South"
+    ],
+    [
+     "Africa.",
+     "Teams came from many countries.",
+     "Many teams came from Taiwan."
+    ]
+   ],
+   "zh": "今年的大型拔河比賽在南非舉辦。參賽隊伍來自世界各地，包括台灣。"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan's senior women's team played against Germany's team.",
+     "It was the big"
+    ],
+    [
+     "final match.",
+     "The winner had to win two out of three pulls."
+    ]
+   ],
+   "zh": "女子組的決賽由台灣對上德國，三戰兩勝的隊伍就是贏家。"
+  },
+  {
+   "paras": [
+    [
+     "At first, the ground was hard.",
+     "Pulling was easy.",
+     "But then the ground got"
+    ],
+    [
+     "soft.",
+     "The teams tried not to fall!",
+     "Pulling got much harder."
+    ]
+   ],
+   "zh": "一開始，地面硬度夠很好施力，但之後土地變得鬆軟，增加了拔河的難度。"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan's team almost lost the first pull.",
+     "But the German team made three"
+    ],
+    [
+     "mistakes.",
+     "That let Taiwan win the pull.",
+     "The team was excited.",
+     "It pulled"
+    ],
+    [
+     "harder for the second pull.",
+     "It won the pull!",
+     "And it won the match!"
+    ]
+   ],
+   "zh": "台灣隊差點輸掉第一局，但因為德國隊出現三次犯規，台灣隊還是贏了。士氣大振之下，台灣隊第二局更加賣力，最終贏得這場決賽。"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan's senior women's team won a gold medal.",
+     "It was the team's fifth gold"
+    ],
+    [
+     "medal in five years!",
+     "Other teams from Taiwan won medals too.",
+     "Taiwan and South"
+    ],
+    [
+     "Africa had the most medals!"
+    ]
+   ],
+   "zh": "台灣女子隊奪得金牌，也是這支隊伍的第五面金牌！其他台灣隊伍也有得牌，台灣和南非成為贏得最多獎牌的國家！"
+  },
+  {
+   "paras": [
+    [
+     "Keep pulling hard, Taiwan!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "台灣的拔河代表隊，經常在國際大賽中勝出。",
+  "items": [
+   {
+    "word": "winner",
+    "zh": "贏家",
+    "ex": [
+     {
+      "en": "Did you watch yesterday’s badminton match?",
+      "zh": "你有沒有看昨天的羽球賽?"
+     },
+     {
+      "en": "Yes! What a match!",
+      "zh": "有，好精采!"
+     },
+     {
+      "en": "I thought the winner was going to lose!",
+      "zh": "我以為那個贏家會輸掉!"
+     }
+    ]
+   },
+   {
+    "word": "mistake",
+    "zh": "錯誤",
+    "ex": [
+     {
+      "en": "Me too!",
+      "zh": "我也是。"
+     },
+     {
+      "en": "But the American player made more mistakes.",
+      "zh": "不過那個美國球員犯的錯更多。"
+     },
+     {
+      "en": "Right, mistakes are often key.",
+      "zh": "對，犯錯經常是關鍵。"
+     }
+    ]
+   },
+   {
+    "word": "hard",
+    "zh": "用力地",
+    "ex": [
+     {
+      "en": "Sometimes it’s better to play it safe, not play it hard.",
+      "zh": "有時候打安全球比用力打要好。"
+     },
+     {
+      "en": "Hey, you’re becoming very smart!",
+      "zh": "你變得很聰明了!"
+     }
+    ]
+   },
+   {
+    "word": "many",
+    "zh": "很多的",
+    "ex": [
+     {
+      "en": "I’ve learned something after losing many games.",
+      "zh": "我輸了很多比賽之後終於學到了一點。"
+     },
+     {
+      "en": "Good for you!",
+      "zh": "很好!"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "winner",
+      "zh": "贏家 mistake錯誤 hard用力地 many很多的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does a team need to pull the other team across to win?",
+   "opts": [
+    "A line",
+    "A rope",
+    "A mistake"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What team did Taiwan's senior women's team play against in the final match?",
+   "opts": [
+    "South Africa",
+    "Germany",
+    "Another Taiwanese team"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What happened to the ground during the first pull?",
+   "opts": [
+    "It got wet.",
+    "It got hard.",
+    "It got soft."
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Pulling to Win",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261030NK.mp3"
+}

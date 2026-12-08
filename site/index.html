@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Earbud 小耳朵 · 聽 ICRT News for Kids</title>
+<meta name="description" content="用手機好好聽 ICRT News for Kids：今天那一集、逐句字稿、調速度、單字和小測驗。非官方播放器。">
+<meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#060607" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   Earbud 小耳朵：整頁規則
+   1. 顏色：主色薄荷綠只標「現在」：正在播的句子、播放鍵、選中的切換、聽完的勾。
+      答錯用珊瑚紅，只出現在測驗。其他一律底色、字色、灰。
+   2. 亮色當底時上面放深色字（--on-acc），小字不用亮色，改用 --acc-ink。
+   3. 字：英文標題 Archivo，內文 Inter Tight，中文 Noto Sans TC，日期與時間等寬字。
+   4. 版面：手機優先，左右留白 --pad（手機 22px，寬螢幕最多 56px），內容最寬 720px。
+   5. 動態：彈簧（播放鍵按下、面板上下、答題），尊重「減少動態」。
+   ========================================================================== */
+:root{
+  --bg:#F4F2EC;--fg:#16171A;--mt:#74726B;--line:#DEDAD0;--card:#FFFFFF;--sunk:#ECE9E1;
+  --acc:#14B88A;--acc-ink:#0A8563;--on-acc:#05231A;--hi:rgba(20,184,138,.17);
+  --bad:#E5533F;--bad-hi:rgba(229,83,63,.13);
+  --art-bg:#14B88A;--art-fg:#05231A;
+  --shadow:0 22px 50px -24px rgba(30,28,20,.35),0 2px 6px rgba(30,28,20,.06);
+  --pad:clamp(22px,5vw,56px);
+  --en:"Inter Tight","Noto Sans TC",system-ui,sans-serif;
+  --head:"Archivo","Inter Tight","Noto Sans TC",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --bg:#060607;--fg:#EDEDE8;--mt:#8A877F;--line:#232327;--card:#111113;--sunk:#18181B;
+  --acc:#3BE3B0;--acc-ink:#3BE3B0;--on-acc:#03140E;--hi:rgba(59,227,176,.15);
+  --bad:#FF6A55;--bad-hi:rgba(255,106,85,.14);
+  --art-bg:#3BE3B0;--art-fg:#03140E;
+  --shadow:0 22px 50px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.05);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font-family:var(--en);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;overflow-x:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+.wrap{max-width:calc(720px + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);letter-spacing:.06em}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* 按下去：彈簧壓扁，放手多彈一下 */
+.press{transition:transform .45s cubic-bezier(.34,1.8,.5,1)}
+.press:active{transform:scale(.9);transition:transform .08s ease-out}
+
+/* ---------- 頂欄 ---------- */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;padding-top:env(safe-area-inset-top)}
+.brand{display:flex;align-items:center;gap:9px;font:800 20px var(--head);letter-spacing:-.01em;text-decoration:none}
+.brand small{font:500 13px var(--en);color:var(--mt);margin-left:2px;letter-spacing:0}
+.logo{width:28px;height:28px;flex:none}
+.logo .w{transform-origin:14px 16px}
+body.playing .logo .w1{animation:wave 1.1s ease-in-out infinite}
+@keyframes wave{50%{opacity:.35;transform:translateY(-1.2px) scale(1.15)}}
+.icons{display:flex;gap:8px}
+.ib{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.ib svg{width:18px;height:18px}
+
+/* ---------- 節目資訊（像 Apple Podcasts 的節目頁） ---------- */
+.show{display:flex;gap:16px;align-items:center;padding:14px 0 4px}
+.show .cover{width:84px;height:84px;border-radius:16px;overflow:hidden;flex:none;box-shadow:var(--shadow)}
+.show h1{font:800 24px/1.1 var(--head);letter-spacing:-.015em}
+.show .by{font-size:14px;color:var(--acc-ink);font-weight:600;margin-top:3px}
+.show .by span{color:var(--mt);font-weight:500}
+.show p{font-size:13px;color:var(--mt);margin-top:4px;line-height:1.45}
+
+/* ---------- 今天這一集（大卡片） ---------- */
+.today{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+.today .art{height:190px;position:relative}
+.today .art svg{width:100%;height:100%;display:block}
+.today .tag{position:absolute;left:16px;top:16px;display:flex;gap:6px;align-items:center;background:var(--on-acc);color:var(--acc);font:600 11px var(--mono);letter-spacing:.1em;padding:6px 10px;border-radius:99px}
+.today .tag i{width:7px;height:7px;border-radius:50%;background:var(--acc);animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.today .body{padding:18px 20px 20px}
+.today .show-name{font-size:12.5px;font-weight:600;color:var(--acc-ink);letter-spacing:.01em}
+.today h2{font:800 27px/1.1 var(--head);letter-spacing:-.015em;margin-top:6px}
+.today .zh{font-size:15px;line-height:1.65;margin-top:10px;color:var(--fg);opacity:.78}
+.stats{display:flex;gap:0;margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{flex:1;padding:12px 0 11px;text-align:center}
+.stats div+div{border-left:1px solid var(--line)}
+.stats b{display:block;font:800 30px/1 var(--head);letter-spacing:-.02em}
+.stats span{font-size:12px;color:var(--mt)}
+.cta{display:flex;gap:10px;margin-top:16px}
+.btn-main{flex:1;height:56px;border-radius:99px;background:var(--acc);color:var(--on-acc);display:flex;align-items:center;justify-content:center;gap:10px;font:700 17px var(--en)}
+.btn-main svg{width:20px;height:20px}
+.btn-sub{height:56px;padding:0 20px;border-radius:99px;border:1px solid var(--line);font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px}
+.btn-sub svg{width:18px;height:18px}
+.today .bar{height:3px;background:var(--line);border-radius:3px;margin-top:14px;overflow:hidden;display:none}
+.today .bar i{display:block;height:100%;background:var(--acc)}
+
+/* ---------- 列表 ---------- */
+.list-head{display:flex;align-items:baseline;justify-content:space-between;margin:38px 0 12px}
+.list-head h3{font:800 22px var(--head);letter-spacing:-.01em}
+.list-head span{font-size:13px;color:var(--mt)}
+.search{display:flex;align-items:center;gap:10px;height:46px;border-radius:14px;background:var(--sunk);padding:0 14px}
+.search svg{width:17px;height:17px;color:var(--mt);flex:none}
+.search input{flex:1;border:0;background:none;font:500 16px var(--en);color:var(--fg);outline:none;min-width:0}
+.search input::placeholder{color:var(--mt)}
+.search .x{display:none;color:var(--mt);font-size:13px;font-weight:600}
+.search.has .x{display:block}
+.chips{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 14px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--mt);white-space:nowrap}
+.chip.on{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.months{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.months::-webkit-scrollbar{display:none}
+.months button{flex:none;font:600 12.5px var(--mono);letter-spacing:.04em;color:var(--mt);padding:7px 10px;border-radius:10px}
+.months button.on{color:var(--acc-ink);background:var(--hi)}
+.months .yr{flex:none;font:600 11px var(--mono);color:var(--mt);opacity:.6;align-self:center;padding:0 2px 0 8px}
+
+.month-h{position:sticky;top:60px;z-index:5;background:var(--bg);font:600 12px var(--mono);letter-spacing:.12em;color:var(--mt);padding:18px 0 8px;border-bottom:1px solid var(--line)}
+.row{display:block;width:100%;text-align:left;padding:16px 0 15px;border-bottom:1px solid var(--line)}
+.row .m{font:500 12px var(--mono);letter-spacing:.05em;color:var(--mt);display:flex;gap:8px;align-items:center}
+.row .m .new{color:var(--acc-ink);font-weight:600}
+.row .t{font:700 17px/1.28 var(--en);margin-top:5px;letter-spacing:-.005em}
+.row .z{font-size:14px;color:var(--mt);margin-top:5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row .a{display:flex;align-items:center;gap:12px;margin-top:11px}
+.pill{height:34px;padding:0 14px 0 11px;border-radius:99px;background:var(--sunk);display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:13.5px;color:var(--acc-ink)}
+.pill svg{width:13px;height:13px}
+.pill.now{background:var(--acc);color:var(--on-acc)}
+.row .pb{width:54px;height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.row .pb i{display:block;height:100%;background:var(--acc)}
+.row .done{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--acc-ink)}
+.row .done svg{width:15px;height:15px}
+.row .only{font-size:12px;color:var(--mt)}
+.row.playing .t{color:var(--acc-ink)}
+.empty{padding:40px 0;text-align:center;color:var(--mt)}
+.more-sentinel{height:40px}
+
+footer{margin:46px 0 0;padding:22px 0 150px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mt);line-height:1.7}
+footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
+
+/* ---------- 迷你播放條 ---------- */
+.mini{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,140%);width:min(calc(100% - 24px),720px);z-index:30;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;padding:9px 10px 9px 9px;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
+.mini.show{transform:translate(-50%,0)}
+.mini .th{width:46px;height:46px;border-radius:11px;overflow:hidden;flex:none}
+.mini .tx{flex:1;min-width:0;text-align:left}
+.mini .tx b{display:block;font-size:14.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .tx span{font-size:12px;color:var(--mt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.mini .pp{width:46px;height:46px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;flex:none}
+.mini .line{position:absolute;left:18px;right:18px;bottom:0;height:2.5px;border-radius:2px;overflow:hidden}
+.mini .line i{display:block;height:100%;background:var(--acc);width:0}
+.pp svg{width:20px;height:20px}
+.pp .i-pause{display:none}
+body.playing .pp .i-play{display:none}
+body.playing .pp .i-pause{display:block}
+
+/* ---------- 播放畫面（全螢幕面板） ---------- */
+.sheet{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column;transform:translateY(100%);visibility:hidden;will-change:transform}
+.sheet.open{visibility:visible}
+.sh-top{flex:none;padding:calc(6px + env(safe-area-inset-top)) var(--pad) 0;max-width:calc(720px + var(--pad)*2);width:100%;margin:0 auto;touch-action:none}
+.grab{width:42px;height:5px;border-radius:5px;background:var(--line);margin:4px auto 8px}
+.sh-head{display:flex;gap:14px;align-items:center}
+.sh-head .th{width:62px;height:62px;border-radius:14px;overflow:hidden;flex:none}
+.sh-head .tx{flex:1;min-width:0}
+.sh-head .tx span{font-size:12.5px;color:var(--acc-ink);font-weight:600}
+.sh-head .tx span em{font-style:normal;color:var(--mt);font-weight:500}
+.sh-head h2{font:800 20px/1.15 var(--head);letter-spacing:-.01em;margin-top:2px}
+.close{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;align-self:flex-start}
+.close svg{width:18px;height:18px}
+.seg{display:flex;gap:6px;margin-top:14px;align-items:center}
+.seg button{height:34px;padding:0 13px;border-radius:99px;font-size:14px;font-weight:600;color:var(--mt);white-space:nowrap}
+.seg button b{font-family:var(--head);font-weight:800}
+.seg button.on{background:var(--fg);color:var(--bg)}
+.seg .sp{flex:1}
+.seg .zh-t{border:1px solid var(--line);color:var(--fg);display:flex;align-items:center;gap:6px}
+.seg .zh-t.on{background:var(--hi);border-color:var(--acc);color:var(--acc-ink)}
+.sh-body{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;position:relative;border-top:1px solid var(--line);margin-top:12px}
+.sh-in{max-width:calc(720px + var(--pad)*2);margin:0 auto;padding:6px var(--pad) 40px}
+.sec-h{font:600 12px var(--mono);letter-spacing:.14em;color:var(--mt);margin:28px 0 12px;display:flex;justify-content:space-between;align-items:center}
+.sec-h:first-child{margin-top:18px}
+
+/* 字稿：像 Apple 的逐字稿，正在播的亮、播過的淡 */
+.para{font:600 22px/1.5 var(--en);letter-spacing:-.005em;margin:0 0 16px}
+.s{border-radius:8px;padding:2px 4px;margin:0 -2px;transition:background .25s,color .25s,opacity .25s;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.s.past{opacity:.42}
+.s.now{background:var(--hi);color:var(--fg);box-shadow:inset 0 -2.5px 0 var(--acc);opacity:1}
+.noclick .s{cursor:default}
+.zh-b{margin:-4px 0 22px;font-size:15.5px;line-height:1.75;color:var(--mt);border-left:2.5px solid var(--line);padding:2px 0 2px 14px;transition:border-color .25s,color .25s}
+.zh-b.now{border-left-color:var(--acc);color:var(--fg)}
+.zh-b .peek{display:none;font-size:13.5px;font-weight:600;color:var(--acc-ink);align-items:center;gap:6px}
+.zh-off .zh-b:not(.peeked) .txt{display:none}
+.zh-off .zh-b:not(.peeked) .peek{display:inline-flex}
+.intro{font-size:13.5px;color:var(--mt);margin:4px 0 16px;display:flex;align-items:center;gap:8px}
+.intro.now{color:var(--acc-ink)}
+
+.vocab{display:grid;gap:12px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 16px 14px;transition:border-color .25s,background .25s}
+.vc.now{border-color:var(--acc);background:color-mix(in srgb,var(--card) 88%,var(--acc))}
+.vc .w{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.vc .w b{font:800 26px var(--head);letter-spacing:-.01em}
+.vc .w span{font-size:16px;font-weight:600}
+.vc .w button{margin-left:auto;height:32px;padding:0 12px;border-radius:99px;background:var(--sunk);font-size:13px;font-weight:700;color:var(--acc-ink);display:flex;align-items:center;gap:6px}
+.vc .w button svg{width:12px;height:12px}
+.vc ul{list-style:none;margin-top:10px;display:grid;gap:6px}
+.vc li{font-size:15px;line-height:1.45}
+.vc li em{display:block;font-style:normal;color:var(--mt);font-size:13.5px}
+.zh-off .vc li em,.zh-off .vc .w span{filter:blur(5px);transition:filter .2s}
+.zh-off .vc.peeked li em,.zh-off .vc.peeked .w span{filter:none}
+
+.quiz{display:grid;gap:14px}
+.qz{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;transition:border-color .25s}
+.qz.now{border-color:var(--acc)}
+.qz .q{font:700 17px/1.4 var(--en);display:flex;gap:10px}
+.qz .q i{font-style:normal;font:800 17px var(--head);color:var(--acc-ink)}
+.qz .opts{display:grid;gap:8px;margin-top:12px}
+.opt{display:flex;align-items:center;gap:12px;min-height:50px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);text-align:left;font-size:16px;font-weight:500;transition:background .25s,border-color .25s,transform .45s cubic-bezier(.34,1.8,.5,1)}
+.opt .k{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font:700 13px var(--mono);flex:none;text-transform:uppercase}
+.opt.right{background:var(--hi);border-color:var(--acc)}
+.opt.right .k{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.opt.wrong{background:var(--bad-hi);border-color:var(--bad)}
+.opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.shake{animation:shake .4s}
+@keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+.opt.pop{animation:pop .5s cubic-bezier(.34,1.8,.5,1)}
+@keyframes pop{0%{transform:scale(.94)}100%{transform:scale(1)}}
+.score{margin-top:16px;display:flex;align-items:center;gap:14px;padding:16px;border-radius:20px;background:var(--hi)}
+.score b{font:900 40px/1 var(--head);letter-spacing:-.02em;color:var(--acc-ink)}
+.score b small{font-size:20px;color:var(--mt)}
+.score span{font-size:14.5px;font-weight:600}
+.qlisten{font-size:12.5px;font-weight:700;color:var(--acc-ink);display:inline-flex;gap:5px;align-items:center;margin-top:10px}
+.qlisten svg{width:11px;height:11px}
+.nots{padding:20px 0;color:var(--mt);font-size:15px;line-height:1.7}
+.nots .zh-sum{color:var(--fg);font-size:17px;line-height:1.75;margin-bottom:14px}
+.src{margin-top:26px;font-size:13px;color:var(--mt);line-height:1.7}
+.src a{color:var(--acc-ink);font-weight:600;text-decoration:none}
+.follow{position:absolute;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;height:38px;padding:0 16px;border-radius:99px;background:var(--fg);color:var(--bg);font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:7px;box-shadow:var(--shadow);transition:transform .5s cubic-bezier(.3,1.5,.5,1),opacity .2s;z-index:3}
+.follow.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.follow svg{width:14px;height:14px}
+
+/* 播放控制 */
+.ctl{flex:none;border-top:1px solid var(--line);padding:10px var(--pad) calc(12px + env(safe-area-inset-bottom));max-width:calc(720px + var(--pad)*2);width:100%;margin:0 auto}
+.scrub{position:relative;height:26px;display:flex;align-items:center;cursor:pointer;touch-action:none}
+.scrub .tr{position:absolute;left:0;right:0;height:5px;border-radius:5px;background:var(--line);overflow:hidden}
+.scrub .tr i{display:block;height:100%;background:var(--acc);width:0}
+.scrub .tr u{position:absolute;top:0;bottom:0;width:2px;background:var(--bg);opacity:.9}
+.scrub .kn{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--acc);margin-left:-8px;left:0;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .2s}
+.scrub.drag .kn{transform:scale(1.35)}
+.times{display:flex;justify-content:space-between;font:500 11.5px var(--mono);color:var(--mt);margin-top:1px}
+.btns{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:6px}
+.btns .sk{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;position:relative}
+.btns .sk svg{width:26px;height:26px}
+.btns .sk small{position:absolute;bottom:-3px;left:0;right:0;text-align:center;font-size:10.5px;color:var(--mt);font-weight:600;white-space:nowrap}
+.btns .pp{width:74px;height:74px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center}
+.btns .pp svg{width:30px;height:30px}
+.opts-row{display:flex;gap:8px;margin-top:14px;justify-content:center;flex-wrap:wrap}
+.tg{height:36px;padding:0 13px;border-radius:99px;border:1px solid var(--line);font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:6px;white-space:nowrap;color:var(--fg)}
+.tg svg{width:15px;height:15px}
+.tg.on{background:var(--hi);border-color:var(--acc);color:var(--acc-ink)}
+.tg .rate{font-family:var(--head);font-weight:800}
+.next-up{font-size:12px;color:var(--mt);text-align:center;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.next-up b{color:var(--fg);font-weight:600}
+
+/* 載入：三條聲波一高一低地跳 */
+.eq{display:inline-flex;gap:3px;align-items:flex-end;height:18px}
+.eq i{width:4px;border-radius:2px;background:var(--acc);animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(1){height:40%}
+.eq i:nth-child(2){height:100%;animation-delay:.15s}
+.eq i:nth-child(3){height:65%;animation-delay:.3s}
+@keyframes eq{50%{transform:scaleY(.35)}}
+.eq i{transform-origin:bottom}
+.loading{display:flex;justify-content:center;align-items:center;gap:12px;padding:60px 0;color:var(--mt);font-size:14px}
+
+.toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translate(-50%,-20px);opacity:0;z-index:60;background:var(--fg);color:var(--bg);font-size:14px;font-weight:600;padding:10px 16px;border-radius:99px;transition:all .45s cubic-bezier(.3,1.5,.5,1);pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (min-width:760px){
+  .para{font-size:24px}
+  .today .art{height:230px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 4.8v14.4a1 1 0 0 0 1.5.86l11.2-7.2a1 1 0 0 0 0-1.72L9 3.94a1 1 0 0 0-1.5.86z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5.5" y="4" width="4.6" height="16" rx="1.4" fill="currentColor"/><rect x="13.9" y="4" width="4.6" height="16" rx="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="m7 12.3 3.3 3.2L17 8.8" fill="none" stroke="var(--bg)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M6 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M19 5.5v13a.8.8 0 0 1-1.25.66L9 12.66a.8.8 0 0 1 0-1.32l8.75-6.5A.8.8 0 0 1 19 5.5z" fill="currentColor"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M5 5.5v13a.8.8 0 0 0 1.25.66L15 12.66a.8.8 0 0 0 0-1.32L6.25 4.84A.8.8 0 0 0 5 5.5z" fill="currentColor"/></symbol>
+    <symbol id="i-loop1" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2.5 20 5.5l-3 3"/><path d="M4 11.5v-1a5 5 0 0 1 5-5h11"/><path d="M7 21.5l-3-3 3-3"/><path d="M20 12.5v1a5 5 0 0 1-5 5H4"/></g><text x="12" y="14.6" text-anchor="middle" font-size="7.5" font-weight="800" fill="currentColor" font-family="Archivo,sans-serif">1</text></symbol>
+    <symbol id="i-cont" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11M3 11h11M3 16h7"/></g><path d="M15 13.5v7a.6.6 0 0 0 .9.5l5.3-3.5a.6.6 0 0 0 0-1L15.9 13a.6.6 0 0 0-.9.5z" fill="currentColor"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5h14M5 10h14M5 15h9M5 20h6"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Earbud 小耳朵 首頁">
+      <svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 1A13 13 0 0 1 27 14A13 13 0 0 1 14 27H5A4 4 0 0 1 1 23V14A13 13 0 0 1 14 1Z" fill="var(--acc)"/><path class="w w1" d="M9.2 16.2a4.8 4.8 0 0 1 9.6 0" fill="none" stroke="var(--bg)" stroke-width="2.8" stroke-linecap="round"/></svg>
+      Earbud<small>小耳朵</small>
+    </a>
+    <div class="icons">
+      <button class="ib press" id="b-search" aria-label="搜尋集數"><svg><use href="#i-search"/></svg></button>
+      <button class="ib press" id="b-theme" aria-label="切換深淺色"><svg><use href="#i-moon"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="home">
+  <section class="show">
+    <div class="cover" id="show-cover"></div>
+    <div>
+      <h1>News for Kids</h1>
+      <div class="by">ICRT <span>· 國小英文新聞</span></div>
+      <p>週一到週五早上更新，一集約 5 分鐘：一則新聞、4 個單字、3 題小測驗。</p>
+    </div>
+  </section>
+
+  <section class="today" id="today"><div class="loading"><span class="eq"><i></i><i></i><i></i></span>正在拿今天這一集</div></section>
+
+  <section id="list">
+    <div class="list-head"><h3>全部集數</h3><span id="count"></span></div>
+    <label class="search" id="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="找新聞，例如 bear、熊、bus" autocomplete="off" enterkeyhint="search"><button class="x" id="q-x" type="button">清除</button></label>
+    <div class="chips" id="filters">
+      <button class="chip on" data-f="all">全部</button>
+      <button class="chip" data-f="todo">還沒聽完</button>
+      <button class="chip" data-f="done">聽完的</button>
+      <button class="chip" data-f="text">有字稿</button>
+    </div>
+    <div class="months" id="months"></div>
+    <div id="rows"></div>
+  </section>
+
+  <footer>
+    Earbud 小耳朵是 Aron 做給自家小朋友的非官方播放器，和 ICRT 沒有關係。<br>
+    新聞、音檔、文字稿、單字和測驗的版權都屬於 <a href="https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96" target="_blank" rel="noopener">ICRT News for Kids</a>（台北國際社區廣播電台）。音檔直接播放 ICRT 官方 Podcast。<br>
+    <span id="updated"></span>
+  </footer>
+</main>
+
+<button class="mini" id="mini" aria-label="打開播放畫面">
+  <div class="th" id="mini-art"></div>
+  <div class="tx"><b id="mini-t"></b><span id="mini-s"></span></div>
+  <span class="pp press" id="mini-pp" role="button" aria-label="播放或暫停"><svg class="i-play"><use href="#i-play"/></svg><svg class="i-pause"><use href="#i-pause"/></svg></span>
+  <div class="line"><i id="mini-line"></i></div>
+</button>
+
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="播放畫面">
+  <div class="sh-top" id="sh-top">
+    <div class="grab"></div>
+    <div class="sh-head">
+      <div class="th" id="sh-art"></div>
+      <div class="tx"><span>ICRT News for Kids <em id="sh-date"></em></span><h2 id="sh-title"></h2></div>
+      <button class="close press" id="sh-close" aria-label="收起"><svg><use href="#i-down"/></svg></button>
+    </div>
+    <div class="seg" id="seg">
+      <button class="on" data-sec="story">故事 <b id="n-s"></b></button>
+      <button data-sec="vocab">單字 <b id="n-v"></b></button>
+      <button data-sec="quiz">測驗 <b id="n-q"></b></button>
+      <span class="sp"></span>
+      <button class="zh-t" id="zh-t" aria-pressed="false"><svg width="15" height="15"><use href="#i-eye"/></svg>中文</button>
+    </div>
+  </div>
+  <div class="sh-body" id="sh-body">
+    <div class="sh-in" id="sh-in"></div>
+  </div>
+  <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg>回到正在播的句子</button>
+  <div class="ctl">
+    <div class="scrub" id="scrub"><div class="tr"><i id="sc-fill"></i></div><div class="kn" id="sc-kn"></div></div>
+    <div class="times"><span id="t-cur">0:00</span><span id="t-left">-0:00</span></div>
+    <div class="btns">
+      <button class="sk press" id="b-prev" aria-label="上一句"><svg><use href="#i-prev"/></svg><small>上一句</small></button>
+      <button class="pp press" id="b-pp" aria-label="播放或暫停"><svg class="i-play"><use href="#i-play"/></svg><svg class="i-pause"><use href="#i-pause"/></svg></button>
+      <button class="sk press" id="b-next" aria-label="下一句"><svg><use href="#i-next"/></svg><small>下一句</small></button>
+    </div>
+    <div class="opts-row">
+      <button class="tg press" id="b-rate" aria-label="播放速度"><span class="rate" id="rate">1×</span>速度</button>
+      <button class="tg press" id="b-rep" aria-pressed="false"><svg><use href="#i-loop1"/></svg>單句重複</button>
+      <button class="tg press" id="b-cont" aria-pressed="true"><svg><use href="#i-cont"/></svg>連續播放</button>
+    </div>
+    <div class="next-up" id="next-up"></div>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+<audio id="au" preload="metadata"></audio>
+
+<script>
+(() => {
+"use strict";
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const au = $("#au");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const WD = ["週日","週一","週二","週三","週四","週五","週六"];
+const RATES = [1, 0.9, 0.75, 0.6, 1.2];
+const ICRT = d => `https://www.icrt.com.tw/news_lunchbox.php?s_date=${d}&e_date=${d}&mlevel1=7&mlevel2=96&mlevel3=`;
+
+/* ---------- 存在這台裝置上的紀錄 ---------- */
+const KEY = "earbud.v1";
+const st = Object.assign({p:{}, rate:1, zh:false, cont:true, rep:false, theme:null, last:null}, JSON.parse(localStorage.getItem(KEY) || "{}"));
+let saveT = 0;
+const save = (now) => { if (now || Date.now() - saveT > 3000) { saveT = Date.now(); localStorage.setItem(KEY, JSON.stringify(st)); } };
+const prog = d => st.p[d] || (st.p[d] = {});
+
+/* ---------- 深淺色：跟系統，按了就記住 ---------- */
+const sysDark = matchMedia("(prefers-color-scheme: dark)");
+function applyTheme() {
+  const dark = st.theme ? st.theme === "dark" : sysDark.matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  $("#b-theme use").setAttribute("href", dark ? "#i-sun" : "#i-moon");
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#060607" : "#F4F2EC";
+}
+sysDark.addEventListener("change", applyTheme);
+$("#b-theme").onclick = () => {
+  const dark = document.documentElement.dataset.theme === "dark";
+  st.theme = dark ? "light" : "dark"; save(true);
+  if (document.startViewTransition && !reduce) document.startViewTransition(applyTheme); else applyTheme();
+};
+applyTheme();
+
+/* ---------- 小工具 ---------- */
+const fmt = s => { s = Math.max(0, Math.round(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+const mins = s => `${Math.max(1, Math.round((s || 0) / 60))} 分鐘`;
+const md = d => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
+const wd = d => WD[new Date(d + "T12:00:00+08:00").getDay()];
+const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let toastT;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2200); }
+
+/* 每一集的封面：薄荷綠底、從角落散開的聲波、大大的日期。用日期當種子，每集不一樣但固定。 */
+function art(d, opt = {}) {
+  let h = 0; for (const c of d) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const rnd = () => (h = (h * 1103515245 + 12345) >>> 0) / 4294967296;
+  const W = opt.w || 400, H = opt.h || 400;
+  const cx = rnd() < .5 ? W * (.05 + rnd() * .25) : W * (.7 + rnd() * .25);
+  const cy = H * (.55 + rnd() * .5);
+  const n = 5 + Math.floor(rnd() * 4), gap = Math.max(W, H) * (.09 + rnd() * .05);
+  let arcs = "";
+  for (let i = 1; i <= n; i++) arcs += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(gap * i).toFixed(1)}" fill="none" stroke="var(--art-fg)" stroke-width="${(W / 130).toFixed(2)}" opacity="${(0.08 + (n - i) * 0.035).toFixed(2)}"/>`;
+  const dot = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(W / 26).toFixed(1)}" fill="var(--art-fg)"/>`;
+  const big = opt.label === false ? "" : `<text x="${W * .07}" y="${H * .93}" font-family="Archivo,sans-serif" font-weight="900" font-size="${(opt.h ? H * .5 : W * .3).toFixed(0)}" letter-spacing="-.03em" fill="var(--art-fg)">${md(d)}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMax slice" aria-hidden="true"><rect width="${W}" height="${H}" fill="var(--art-bg)"/>${arcs}${dot}${big}</svg>`;
+}
+function showCover() {
+  return `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="var(--art-bg)"/>
+  ${[1,2,3,4,5].map(i => `<circle cx="160" cy="44" r="${i * 26}" fill="none" stroke="var(--art-fg)" stroke-width="2.2" opacity="${0.26 - i * 0.04}"/>`).join("")}
+  <circle cx="160" cy="44" r="9" fill="var(--art-fg)"/>
+  <text x="16" y="120" font-family="Archivo,sans-serif" font-weight="900" font-size="40" fill="var(--art-fg)" letter-spacing="-1">News</text>
+  <text x="16" y="160" font-family="Archivo,sans-serif" font-weight="900" font-size="40" fill="var(--art-fg)" letter-spacing="-1">for Kids</text>
+  <text x="17" y="184" font-family="JetBrains Mono,monospace" font-weight="600" font-size="13" fill="var(--art-fg)" letter-spacing="2" opacity=".7">ICRT</text></svg>`;
+}
+$("#show-cover").innerHTML = showCover();
+
+/* ---------- 資料 ---------- */
+let EPS = [], BY = {}, epCache = {};
+async function loadEp(d) {
+  if (epCache[d]) return epCache[d];
+  const r = await fetch(`data/ep/${d}.json`);
+  if (!r.ok) throw new Error("no ep");
+  return (epCache[d] = await r.json());
+}
+
+/* ---------- 今天這一集 ---------- */
+async function renderToday() {
+  const e = EPS[0]; if (!e) return;
+  const p = st.p[e.d] || {};
+  const label = p.done ? "再聽一次" : p.t > 5 ? `繼續 ${fmt(p.t)}` : "開始聽";
+  const isNew = (Date.now() - new Date(e.d + "T06:00:00+08:00")) < 36 * 3600e3;
+  $("#today").innerHTML = `
+    <div class="art">${art(e.d, {w: 720, h: 230})}<span class="tag"><i></i>${isNew ? "TODAY" : "LATEST"} · ${md(e.d)} ${wd(e.d)}</span></div>
+    <div class="body">
+      <div class="show-name">ICRT News for Kids</div>
+      <h2>${esc(e.t)}</h2>
+      ${e.zh ? `<p class="zh">${esc(e.zh)}</p>` : ""}
+      ${e.n ? `<div class="stats"><div><b>${e.n}</b><span>句</span></div><div><b>${e.v}</b><span>個單字</span></div><div><b>${e.q}</b><span>題測驗</span></div><div><b>${Math.round(e.s / 60)}</b><span>分鐘</span></div></div>` : ""}
+      <div class="bar" style="${p.t && !p.done ? "display:block" : ""}"><i style="width:${e.s ? Math.min(100, (p.t || 0) / e.s * 100) : 0}%"></i></div>
+      <div class="cta">
+        <button class="btn-main press" id="today-play"><svg><use href="#i-play"/></svg>${label}</button>
+        <button class="btn-sub press" id="today-read"><svg><use href="#i-doc"/></svg>字稿</button>
+      </div>
+    </div>`;
+  $("#today-play").onclick = () => play(e.d, {open: true});
+  $("#today-read").onclick = () => openSheet(e.d);
+}
+
+/* ---------- 列表：搜尋、篩選、月份快速跳 ---------- */
+let filter = "all", query = "", shown = [], rendered = 0;
+const PAGE = 40;
+function matches(e) {
+  const p = st.p[e.d] || {};
+  if (filter === "todo" && p.done) return false;
+  if (filter === "done" && !p.done) return false;
+  if (filter === "text" && !e.n) return false;
+  if (!query) return true;
+  const q = query.toLowerCase();
+  return e.t.toLowerCase().includes(q) || (e.zh || "").includes(query) || e.d.includes(query);
+}
+function rowHTML(e) {
+  const p = st.p[e.d] || {};
+  const cur = cur_d === e.d;
+  const pct = e.s && p.t ? Math.min(100, p.t / e.s * 100) : 0;
+  let right = "";
+  if (p.done) right = `<span class="done"><svg><use href="#i-check"/></svg>聽完了</span>`;
+  else if (pct > 2) right = `<span class="pb"><i style="width:${pct}%"></i></span><span class="only">剩 ${mins(e.s - p.t)}</span>`;
+  if (!e.n) right += `<span class="only">只有音檔</span>`;
+  const isNew = e === EPS[0];
+  return `<div class="row${cur ? " playing" : ""}" data-d="${e.d}" role="button" tabindex="0">
+    <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)} ${wd(e.d)}</span>${e.n ? `<span>· ${e.n} 句</span>` : ""}</div>
+    <div class="t">${esc(e.t)}</div>
+    ${e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}
+    <div class="a"><span class="pill press${cur && !au.paused ? " now" : ""}" data-play="${e.d}"><svg><use href="#${cur && !au.paused ? "i-pause" : "i-play"}"/></svg>${cur && !au.paused ? "播放中" : p.t > 5 && !p.done ? "繼續" : mins(e.s)}</span>${right}</div>
+  </div>`;
+}
+function renderList(resetScroll) {
+  shown = EPS.filter(matches);
+  rendered = 0;
+  $("#rows").innerHTML = "";
+  $("#count").textContent = shown.length === EPS.length ? `${EPS.length} 集` : `找到 ${shown.length} 集`;
+  if (!shown.length) { $("#rows").innerHTML = `<div class="empty">找不到這樣的新聞，換個字試試看。</div>`; return; }
+  moreRows();
+  renderMonths();
+}
+function moreRows(untilIdx = 0) {
+  const box = $("#rows");
+  $("#more")?.remove();
+  const end = Math.min(shown.length, Math.max(rendered + PAGE, untilIdx + 10));
+  let html = "", lastM = rendered ? shown[rendered - 1].d.slice(0, 7) : "";
+  for (let i = rendered; i < end; i++) {
+    const e = shown[i], m = e.d.slice(0, 7);
+    if (m !== lastM) { html += `<div class="month-h" id="m-${m}">${m.slice(0, 4)} 年 ${+m.slice(5)} 月</div>`; lastM = m; }
+    html += rowHTML(e);
+  }
+  box.insertAdjacentHTML("beforeend", html);
+  rendered = end;
+  if (rendered < shown.length) { box.insertAdjacentHTML("beforeend", `<div class="more-sentinel" id="more"></div>`); io.observe($("#more")); }
+}
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { io.unobserve(x.target); moreRows(); } }), {rootMargin: "600px"});
+function renderMonths() {
+  const ms = [...new Set(shown.map(e => e.d.slice(0, 7)))];
+  let html = "", y = "";
+  for (const m of ms) {
+    if (m.slice(0, 4) !== y) { y = m.slice(0, 4); html += `<span class="yr">${y}</span>`; }
+    html += `<button data-m="${m}">${+m.slice(5)}月</button>`;
+  }
+  $("#months").innerHTML = html;
+}
+$("#months").onclick = ev => {
+  const b = ev.target.closest("button[data-m]"); if (!b) return;
+  const m = b.dataset.m;
+  const idx = shown.findIndex(e => e.d.startsWith(m));
+  if (idx >= rendered) moreRows(idx);
+  $$("#months button").forEach(x => x.classList.toggle("on", x === b));
+  const h = document.getElementById("m-" + m);
+  if (h) window.scrollTo({top: h.getBoundingClientRect().top + scrollY - 60, behavior: reduce ? "auto" : "smooth"});
+};
+$("#filters").onclick = ev => {
+  const b = ev.target.closest(".chip"); if (!b) return;
+  filter = b.dataset.f;
+  $$("#filters .chip").forEach(x => x.classList.toggle("on", x === b));
+  renderList();
+};
+let qT;
+$("#q").addEventListener("input", () => {
+  clearTimeout(qT);
+  qT = setTimeout(() => { query = $("#q").value.trim(); $("#search").classList.toggle("has", !!query); renderList(); }, 120);
+});
+$("#q-x").onclick = () => { $("#q").value = ""; query = ""; $("#search").classList.remove("has"); renderList(); $("#q").focus(); };
+$("#b-search").onclick = () => {
+  const y = $("#list").getBoundingClientRect().top + scrollY - 64;
+  window.scrollTo({top: y, behavior: reduce ? "auto" : "smooth"});
+  setTimeout(() => $("#q").focus({preventScroll: true}), reduce ? 0 : 350);
+};
+$("#rows").addEventListener("click", ev => {
+  const pl = ev.target.closest("[data-play]");
+  if (pl) { ev.stopPropagation(); const d = pl.dataset.play; if (cur_d === d) toggle(); else play(d); return; }
+  const r = ev.target.closest(".row"); if (r) openSheet(r.dataset.d);
+});
+$("#rows").addEventListener("keydown", ev => { if (ev.key === "Enter") { const r = ev.target.closest(".row"); if (r) openSheet(r.dataset.d); } });
+function refreshRow(d) {
+  const el = document.querySelector(`.row[data-d="${d}"]`);
+  const e = BY[d];
+  if (el && e) el.outerHTML = rowHTML(e);
+}
+
+/* ---------- 播放 ---------- */
+let cur_d = null, curEp = null, marks = [], sentIdx = [], activeMark = -1, lockSent = -1, view_d = null;
+function epTitle(d) { return BY[d]?.t || ""; }
+
+async function play(d, opt = {}) {
+  const e = BY[d]; if (!e) return;
+  if (cur_d !== d) {
+    const prev = cur_d;
+    cur_d = d; st.last = d;
+    au.src = e.a;
+    au.playbackRate = st.rate;
+    const p = st.p[d] || {};
+    const at = opt.at ?? (p.t > 5 && !p.done ? p.t - 1.5 : 0);
+    if (at) au.addEventListener("loadedmetadata", () => { au.currentTime = at; }, {once: true});
+    lockSent = -1;
+    if (prev) refreshRow(prev);
+    updateMini();
+    setMediaSession(e);
+    loadEp(d).then(ep => { if (cur_d === d) { curEp = ep; if (view_d === d) bindMarks(); } }).catch(() => { curEp = null; });
+  } else if (opt.at != null) au.currentTime = opt.at;
+  try { await au.play(); } catch (err) { /* iOS 需要使用者手勢；按播放鍵就會開始 */ }
+  if (opt.open) openSheet(d);
+}
+function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play() : au.pause(); }
+au.playbackRate = st.rate;
+
+function updateMini() {
+  if (!cur_d) return;
+  const e = BY[cur_d];
+  $("#mini").classList.add("show");
+  $("#mini-art").innerHTML = art(e.d, {label: false});
+  $("#mini-t").textContent = e.t;
+  $("#mini-s").textContent = `ICRT News for Kids · ${md(e.d)} ${wd(e.d)}`;
+}
+$("#mini").onclick = ev => { if (ev.target.closest("#mini-pp")) { ev.stopPropagation(); toggle(); return; } openSheet(cur_d); };
+
+au.addEventListener("play", () => { document.body.classList.add("playing"); refreshRow(cur_d); tick(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
+au.addEventListener("pause", () => { document.body.classList.remove("playing"); refreshRow(cur_d); persist(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
+au.addEventListener("ended", () => {
+  const d = cur_d; const p = prog(d); p.done = 1; p.t = 0; save(true);
+  refreshRow(d); if (d === EPS[0].d) renderToday();
+  const n = nextEp(d);
+  if (st.cont && n) { toast(`接著播：${md(n)} ${epTitle(n).slice(0, 26)}`); play(n, {at: 0}).then(() => { if (sheetOpen) openSheet(n, true); }); }
+});
+au.addEventListener("error", () => { if (au.src) toast("音檔載入失敗，等一下再試試看"); });
+
+function persist(now) {
+  if (!cur_d || !au.duration) return;
+  const p = prog(cur_d);
+  p.t = Math.round(au.currentTime);
+  if (au.currentTime / au.duration > .93) p.done = 1;
+  save(now);
+}
+// 連續播放：照列表往下（新到舊）；有搜尋或篩選時照篩選後的列表
+function nextEp(d) {
+  const list = shown.length && shown.some(e => e.d === d) ? shown : EPS;
+  const i = list.findIndex(e => e.d === d);
+  return i >= 0 && i + 1 < list.length ? list[i + 1].d : null;
+}
+
+/* 每一格更新：進度條、正在播的句子、單句重複 */
+let raf = 0;
+function tick() {
+  cancelAnimationFrame(raf);
+  const loop = () => {
+    update();
+    if (!au.paused) raf = requestAnimationFrame(loop);
+  };
+  loop();
+}
+function update() {
+  const t = au.currentTime, D = au.duration || BY[cur_d]?.s || 0;
+  const pct = D ? t / D * 100 : 0;
+  $("#mini-line").style.width = pct + "%";
+  if (view_d === cur_d) {
+    if (!dragging) { $("#sc-fill").style.width = pct + "%"; $("#sc-kn").style.left = pct + "%"; }
+    $("#t-cur").textContent = fmt(t); $("#t-left").textContent = "-" + fmt(D - t);
+    // 單句重複
+    if (st.rep && marks.length) {
+      if (lockSent < 0) lockSent = sentAt(t);
+      const m = marks[lockSent];
+      if (m && (t >= m.e || t < m.t - 1.2)) { au.currentTime = m.t; }
+    }
+    highlight(t);
+  }
+  persist(false);
+}
+au.addEventListener("timeupdate", () => { if (au.paused) update(); });
+au.addEventListener("seeked", () => update());
+
+function setMediaSession(e) {
+  if (!("mediaSession" in navigator)) return;
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: e.t, artist: `ICRT News for Kids · ${md(e.d)}`, album: "Earbud 小耳朵",
+    artwork: [{src: "icon-512.png", sizes: "512x512", type: "image/png"}]
+  });
+  const ms = navigator.mediaSession;
+  ms.setActionHandler("play", () => au.play());
+  ms.setActionHandler("pause", () => au.pause());
+  ms.setActionHandler("seekbackward", () => au.currentTime = Math.max(0, au.currentTime - 5));
+  ms.setActionHandler("seekforward", () => au.currentTime += 10);
+  ms.setActionHandler("nexttrack", () => { const n = nextEp(cur_d); if (n) play(n, {at: 0}); });
+  ms.setActionHandler("previoustrack", () => { const i = EPS.findIndex(x => x.d === cur_d); if (i > 0) play(EPS[i - 1].d, {at: 0}); });
+}
+
+/* ---------- 播放畫面 ---------- */
+let sheetOpen = false;
+async function openSheet(d, replace) {
+  const e = BY[d]; if (!e) return;
+  view_d = d;
+  $("#sh-art").innerHTML = art(d, {label: false});
+  $("#sh-date").textContent = `· ${md(d)} ${wd(d)}`;
+  $("#sh-title").textContent = e.t;
+  $("#n-s").textContent = e.n || ""; $("#n-v").textContent = e.v || ""; $("#n-q").textContent = e.q || "";
+  $("#seg").style.display = "";
+  $("#sh-in").innerHTML = `<div class="loading"><span class="eq"><i></i><i></i><i></i></span>拿字稿中</div>`;
+  $("#sh-body").scrollTop = 0;
+  if (!sheetOpen) {
+    sheetOpen = true;
+    if (!replace) history.pushState({sheet: d}, "", "#" + d); else history.replaceState({sheet: d}, "", "#" + d);
+    slideSheet(1);
+  } else history.replaceState({sheet: d}, "", "#" + d);
+  document.title = `${e.t} · Earbud`;
+  updateCtl();
+  try {
+    if (!e.n) throw new Error("no text");
+    const ep = await loadEp(d);
+    if (view_d !== d) return;
+    renderEp(e, ep);
+  } catch (err) {
+    if (view_d !== d) return;
+    renderNoText(e);
+  }
+}
+function closeSheet(fromPop) {
+  if (!sheetOpen) return;
+  sheetOpen = false; view_d = null;
+  slideSheet(0);
+  document.title = "Earbud 小耳朵 · 聽 ICRT News for Kids";
+  if (!fromPop && history.state?.sheet) history.back();
+  if (cur_d) refreshRow(cur_d);
+  if (cur_d === EPS[0]?.d) renderToday();
+}
+window.addEventListener("popstate", () => { if (sheetOpen && !location.hash) closeSheet(true); else if (location.hash.length > 5 && BY[location.hash.slice(1)]) openSheet(location.hash.slice(1), true); });
+$("#sh-close").onclick = () => closeSheet();
+
+/* 面板用彈簧上下，手指可以從上面那條往下拉 */
+let sY = 1, sV = 0, sTarget = 1, sRaf = 0;
+function slideSheet(open) {
+  const el = $("#sheet");
+  sTarget = open ? 0 : 1;
+  if (open) el.classList.add("open");
+  document.body.style.overflow = open ? "hidden" : "";
+  if (reduce) { sY = sTarget; el.style.transform = `translateY(${sY * 100}%)`; if (!open) el.classList.remove("open"); return; }
+  cancelAnimationFrame(sRaf);
+  let last = performance.now();
+  const step = now => {
+    const dt = Math.min(.032, (now - last) / 1000); last = now;
+    const k = 210, c = 25;
+    sV += (-k * (sY - sTarget) - c * sV) * dt; sY += sV * dt;
+    el.style.transform = `translateY(${(sY * 100).toFixed(3)}%)`;
+    if (Math.abs(sY - sTarget) < .0005 && Math.abs(sV) < .002) {
+      sY = sTarget; el.style.transform = `translateY(${sY * 100}%)`;
+      if (!open) el.classList.remove("open");
+      return;
+    }
+    sRaf = requestAnimationFrame(step);
+  };
+  sRaf = requestAnimationFrame(step);
+}
+(() => {
+  const top = $("#sh-top"); let y0 = null, t0 = 0;
+  top.addEventListener("pointerdown", ev => { if (ev.target.closest("button")) return; y0 = ev.clientY; t0 = performance.now(); cancelAnimationFrame(sRaf); top.setPointerCapture(ev.pointerId); });
+  top.addEventListener("pointermove", ev => { if (y0 == null) return; sY = Math.max(0, (ev.clientY - y0) / innerHeight); $("#sheet").style.transform = `translateY(${sY * 100}%)`; });
+  top.addEventListener("pointerup", ev => {
+    if (y0 == null) return;
+    const dy = ev.clientY - y0, v = dy / Math.max(1, performance.now() - t0);
+    y0 = null; sV = v * 1000 / innerHeight;
+    if (dy > 120 || v > .6) closeSheet(); else slideSheet(1);
+  });
+})();
+
+function renderNoText(e) {
+  $("#seg").style.display = "none";
+  $("#sh-in").innerHTML = `<div class="nots">
+    ${e.zh ? `<p class="zh-sum">${esc(e.zh)}</p>` : ""}
+    這一集還沒有逐句字稿。舊的集數每天會慢慢補上，現在可以先聽，或到 ICRT 網站看文字稿。
+    <div class="src"><a href="${ICRT(e.d)}" target="_blank" rel="noopener">在 ICRT 網站看這一集的文字稿 →</a></div></div>`;
+  marks = []; sentIdx = [];
+}
+
+function renderEp(e, ep) {
+  const aligned = !!ep.aligned;
+  let h = `<div class="sec-h" id="sec-story"><span>STORY 故事</span></div>`;
+  h += `<div class="intro" data-k="intro"><span class="eq" style="height:12px"><i></i><i></i><i></i></span>片頭音樂，接著就是新聞</div>`;
+  ep.story.forEach((c, ci) => {
+    c.paras.forEach((p, pi) => {
+      h += `<p class="para">` + p.map((s, si) => {
+        const t = c.t?.[pi]?.[si], en = c.e?.[pi]?.[si];
+        return `<span class="s" ${aligned ? `data-t="${t}" data-e="${en}"` : ""}>${esc(s)}</span>`;
+      }).join(" ") + `</p>`;
+    });
+    if (c.zh) h += `<div class="zh-b" data-ci="${ci}"><button class="peek">看中文</button><span class="txt">${esc(c.zh)}</span></div>`;
+  });
+  if (ep.vocab?.items?.length) {
+    h += `<div class="sec-h" id="sec-vocab"><span>VOCABULARY 單字</span></div>`;
+    if (ep.vocab.intro) h += `<p class="intro" style="margin-top:-2px">${esc(ep.vocab.intro)}</p>`;
+    h += `<div class="vocab">` + ep.vocab.items.map((v, i) => `
+      <div class="vc" ${aligned && v.t != null ? `data-t="${v.t}"` : ""}>
+        <div class="w"><b>${esc(v.word)}</b><span>${esc(v.zh)}</span>${aligned && v.t != null ? `<button class="press" data-seek="${v.t}"><svg><use href="#i-play"/></svg>聽</button>` : ""}</div>
+        <ul>${v.ex.map(x => `<li>${esc(x.en)}${x.zh ? `<em>${esc(x.zh)}</em>` : ""}</li>`).join("")}</ul>
+      </div>`).join("") + `</div>`;
+  }
+  if (ep.quiz?.length) {
+    const qs = prog(e.d).quiz || {};
+    h += `<div class="sec-h" id="sec-quiz"><span>QUIZ 小測驗</span><span id="qscore"></span></div><div class="quiz">` + ep.quiz.map((q, i) => `
+      <div class="qz" data-qi="${i}" ${aligned && q.t != null ? `data-t="${q.t}"` : ""}>
+        <div class="q"><i>${i + 1}</i><span>${esc(q.q)}</span></div>
+        <div class="opts">${q.opts.map((o, j) => `<button class="opt" data-j="${j}"><span class="k">${"abcd"[j]}</span><span>${esc(o)}</span></button>`).join("")}</div>
+        ${aligned && q.t != null ? `<button class="qlisten" data-seek="${q.t}"><svg><use href="#i-play"/></svg>聽這一題</button>` : ""}
+      </div>`).join("") + `</div><div id="score-box"></div>`;
+  }
+  h += `<p class="src">文字稿、單字和測驗來自 <a href="${ICRT(e.d)}" target="_blank" rel="noopener">ICRT News Lunchbox</a>，版權屬 ICRT。${aligned ? "" : "<br>這一集的句子時間還在處理，暫時不能點句子跳著播。"}</p>`;
+  const box = $("#sh-in");
+  box.innerHTML = h;
+  box.classList.toggle("zh-off", !st.zh);
+  box.classList.toggle("noclick", !aligned);
+  // 回填測驗
+  ep.quiz?.forEach((q, i) => { if (qs_get(e.d, i) != null) markQuiz(i, qs_get(e.d, i), q.a, true); });
+  scoreLine(e.d, ep);
+  bindMarks();
+}
+const qs_get = (d, i) => (st.p[d]?.quiz || {})[i];
+
+function bindMarks() {
+  marks = []; sentIdx = []; activeMark = -1;
+  if (view_d !== cur_d || !curEp?.aligned) { $$("#sh-in .now").forEach(x => x.classList.remove("now")); return; }
+  // 所有「有開始時間」的東西排成一條：句子、中文段、單字卡、題目
+  const intro = $("#sh-in .intro[data-k=intro]");
+  if (intro) marks.push({t: 0, e: 0, el: intro, k: "i"});
+  const ss = $$("#sh-in .s[data-t]");
+  ss.forEach(el => marks.push({t: +el.dataset.t, e: +el.dataset.e, el, k: "s"}));
+  // 中文段：上一句英文結束到下一段英文開始
+  $$("#sh-in .zh-b").forEach(el => {
+    const prev = el.previousElementSibling?.querySelector(".s:last-child");
+    if (prev?.dataset.e) marks.push({t: +prev.dataset.e + .01, e: 0, el, k: "z"});
+  });
+  $$("#sh-in .vc[data-t], #sh-in .qz[data-t]").forEach(el => marks.push({t: +el.dataset.t, e: 0, el, k: el.classList.contains("vc") ? "v" : "q"}));
+  marks.sort((a, b) => a.t - b.t);
+  marks.forEach((m, i) => { if (m.k === "s") sentIdx.push(i); m.i = i; });
+  // 沒有結束時間的，用下一個的開始時間
+  marks.forEach((m, i) => { if (!m.e) m.e = marks[i + 1]?.t ?? 1e9; });
+  ss.length && update();
+}
+function markAt(t) {
+  let lo = 0, hi = marks.length - 1, r = -1;
+  while (lo <= hi) { const mid = (lo + hi) >> 1; if (marks[mid].t <= t + .05) { r = mid; lo = mid + 1; } else hi = mid - 1; }
+  return r;
+}
+function sentAt(t) {
+  let i = markAt(t);
+  while (i >= 0 && marks[i].k !== "s") i--;
+  if (i < 0) i = sentIdx[0] ?? -1;
+  return i;
+}
+let followUntil = 0;
+function highlight(t) {
+  if (!marks.length) return;
+  const i = markAt(t);
+  if (i === activeMark) return;
+  const prevEl = marks[activeMark]?.el;
+  activeMark = i;
+  prevEl?.classList.remove("now");
+  // 播過的句子變淡
+  marks.forEach((m, j) => { if (m.k === "s") m.el.classList.toggle("past", j < i); });
+  const m = marks[i];
+  if (!m) return;
+  m.el.classList.add("now");
+  // 跟著捲：使用者剛滑過就先不搶
+  if (Date.now() > followUntil) scrollToEl(m.el);
+  else $("#follow").classList.add("show");
+}
+function scrollToEl(el) {
+  const body = $("#sh-body");
+  const r = el.getBoundingClientRect(), br = body.getBoundingClientRect();
+  const target = body.scrollTop + (r.top - br.top) - br.height * .3;
+  if (Math.abs(r.top - br.top - br.height * .3) < br.height * .22) return;
+  autoScrolling = true;
+  body.scrollTo({top: target, behavior: reduce ? "auto" : "smooth"});
+  clearTimeout(asT); asT = setTimeout(() => autoScrolling = false, 700);
+}
+let autoScrolling = false, asT;
+["wheel", "touchmove", "pointerdown"].forEach(ev => $("#sh-body").addEventListener(ev, e2 => {
+  if (ev === "pointerdown" && e2.target.closest(".s,button")) return;
+  followUntil = Date.now() + 5000;
+}, {passive: true}));
+$("#sh-body").addEventListener("scroll", () => {
+  // 對著「目前位置」那個膠囊：放在控制列上面
+  const f = $("#follow"); f.style.top = ($("#sh-body").getBoundingClientRect().bottom - 54) + "px";
+  if (!autoScrolling && Date.now() < followUntil && !au.paused && view_d === cur_d) f.classList.add("show");
+  // 分段切換跟著捲動位置亮
+  const secs = ["story", "vocab", "quiz"].map(k => document.getElementById("sec-" + k)).filter(Boolean);
+  const top = $("#sh-body").getBoundingClientRect().top + 80;
+  let on = "story"; secs.forEach(s => { if (s.getBoundingClientRect().top < top) on = s.id.slice(4); });
+  $$("#seg [data-sec]").forEach(b => b.classList.toggle("on", b.dataset.sec === on));
+}, {passive: true});
+$("#follow").onclick = () => { followUntil = 0; $("#follow").classList.remove("show"); const m = marks[activeMark]; if (m) scrollToEl(m.el); };
+
+$("#seg").onclick = ev => {
+  const b = ev.target.closest("[data-sec]");
+  if (b) {
+    const sec = document.getElementById("sec-" + b.dataset.sec); if (!sec) return;
+    followUntil = Date.now() + 8000;
+    const body = $("#sh-body");
+    body.scrollTo({top: body.scrollTop + sec.getBoundingClientRect().top - body.getBoundingClientRect().top - 6, behavior: reduce ? "auto" : "smooth"});
+  }
+};
+$("#zh-t").onclick = () => {
+  st.zh = !st.zh; save(true);
+  $("#sh-in").classList.toggle("zh-off", !st.zh);
+  $$("#sh-in .peeked").forEach(x => x.classList.remove("peeked"));
+  updateCtl();
+};
+
+// 點句子：從那句開始播；點單字的「聽」、題目的「聽這一題」也一樣
+$("#sh-in").addEventListener("click", ev => {
+  const pk = ev.target.closest(".peek"); if (pk) { pk.closest(".zh-b").classList.add("peeked"); return; }
+  const sk = ev.target.closest("[data-seek]");
+  if (sk) { seekPlay(+sk.dataset.seek); return; }
+  const vc = ev.target.closest(".vc"); if (vc && !st.zh && !ev.target.closest("button")) { vc.classList.toggle("peeked"); return; }
+  const op = ev.target.closest(".opt");
+  if (op) { answer(op); return; }
+  const s = ev.target.closest(".s[data-t]");
+  if (s) {
+    seekPlay(+s.dataset.t);
+    if (st.rep) { lockSent = marks.findIndex(m => m.el === s); }
+    followUntil = 0;
+  }
+});
+function seekPlay(t) {
+  if (cur_d !== view_d) { play(view_d, {at: t}); return; }
+  au.currentTime = t; lockSent = st.rep ? sentAt(t + .1) : -1;
+  if (au.paused) au.play();
+}
+
+function answer(op) {
+  const qz = op.closest(".qz"), i = +qz.dataset.qi, j = +op.dataset.j;
+  const p = prog(view_d); p.quiz = p.quiz || {};
+  if (p.quiz[i] != null) return;
+  const ep = epCache[view_d]; const a = ep.quiz[i].a;
+  p.quiz[i] = j; save(true);
+  markQuiz(i, j, a);
+  scoreLine(view_d, ep);
+}
+function markQuiz(i, j, a, quiet) {
+  const qz = document.querySelector(`.qz[data-qi="${i}"]`); if (!qz) return;
+  const ops = qz.querySelectorAll(".opt");
+  ops.forEach(o => o.disabled = true);
+  if (a < 0) { ops[j].classList.add("right"); return; }
+  ops[a]?.classList.add("right");
+  if (!quiet) ops[a]?.classList.add("pop");
+  if (j !== a) { ops[j].classList.add("wrong"); if (!quiet) ops[j].classList.add("shake"); }
+}
+function scoreLine(d, ep) {
+  const qz = prog(d).quiz || {}, n = ep.quiz?.length || 0;
+  const done = Object.keys(qz).length;
+  const ok = ep.quiz?.filter((q, i) => qz[i] === q.a).length || 0;
+  if ($("#qscore")) $("#qscore").textContent = done ? `答對 ${ok} / ${n}` : "";
+  if (done === n && n && $("#score-box")) {
+    const msg = ok === n ? "全部答對，太厲害了！" : ok >= n - 1 ? "差一點點就全對！" : "再聽一次，答案都在新聞裡。";
+    $("#score-box").innerHTML = `<div class="score"><b>${ok}<small> /${n}</small></b><span>${msg}</span></div>`;
+  }
+}
+
+/* ---------- 控制列 ---------- */
+function updateCtl() {
+  const same = view_d && view_d === cur_d;
+  $("#rate").textContent = (st.rate === 1 ? "1" : st.rate) + "×";
+  $("#b-rate").classList.toggle("on", st.rate !== 1);
+  $("#b-rep").classList.toggle("on", st.rep); $("#b-rep").setAttribute("aria-pressed", st.rep);
+  $("#b-cont").classList.toggle("on", st.cont); $("#b-cont").setAttribute("aria-pressed", st.cont);
+  $("#zh-t").classList.toggle("on", st.zh); $("#zh-t").setAttribute("aria-pressed", st.zh);
+  const d = view_d || cur_d;
+  const n = d && nextEp(d);
+  $("#next-up").innerHTML = st.cont && n ? `播完接著播 <b>${md(n)} ${esc(epTitle(n))}</b>` : st.cont ? "" : "播完就停";
+  if (!same) {
+    const e = BY[view_d]; const p = st.p[view_d] || {};
+    const D = e?.s || 0, t = p.t || 0;
+    $("#sc-fill").style.width = (D ? t / D * 100 : 0) + "%"; $("#sc-kn").style.left = (D ? t / D * 100 : 0) + "%";
+    $("#t-cur").textContent = fmt(t); $("#t-left").textContent = "-" + fmt(D - t);
+    document.body.classList.remove("playing-view");
+  }
+  // 面板裡的播放鍵：看的是別集時顯示「播放這一集」
+  $("#b-pp").classList.toggle("other", !same);
+  syncPP();
+}
+function syncPP() {
+  const same = view_d && view_d === cur_d;
+  $("#b-pp").querySelector(".i-play").style.display = same && !au.paused ? "none" : "block";
+  $("#b-pp").querySelector(".i-pause").style.display = same && !au.paused ? "block" : "none";
+}
+au.addEventListener("play", syncPP); au.addEventListener("pause", syncPP);
+$("#b-pp").onclick = () => { if (view_d && view_d !== cur_d) play(view_d); else toggle(); };
+$("#b-rate").onclick = () => {
+  const i = RATES.indexOf(st.rate);
+  st.rate = RATES[(i + 1) % RATES.length]; au.playbackRate = st.rate; save(true); updateCtl();
+  toast(st.rate < 1 ? `放慢到 ${st.rate} 倍` : st.rate > 1 ? `加快到 ${st.rate} 倍` : "回到正常速度");
+};
+$("#b-rep").onclick = () => {
+  st.rep = !st.rep; save(true); lockSent = st.rep && cur_d === view_d ? sentAt(au.currentTime) : -1; updateCtl();
+  toast(st.rep ? "單句重複：點一句就一直重複那一句" : "單句重複關了");
+};
+$("#b-cont").onclick = () => { st.cont = !st.cont; save(true); updateCtl(); toast(st.cont ? "連續播放：播完自動接下一集" : "連續播放關了"); };
+function jump(dir) {
+  if (view_d !== cur_d) { play(view_d); return; }
+  if (!marks.length) { au.currentTime = Math.max(0, au.currentTime + dir * 5); return; }
+  const t = au.currentTime;
+  const pts = marks.filter(m => m.k !== "z" && m.k !== "i");
+  let i = pts.findIndex(m => m.t > t + .05) - 1;
+  if (i < -1) i = pts.length - 1;
+  let target;
+  if (dir < 0) target = (i >= 0 && t - pts[i].t > 1.5) ? pts[i] : pts[Math.max(0, i - 1)];
+  else target = pts[i + 1];
+  if (!target) return;
+  au.currentTime = target.t;
+  if (st.rep) lockSent = target.k === "s" ? target.i : -1;
+  followUntil = 0;
+  if (au.paused) au.play();
+}
+$("#b-prev").onclick = () => jump(-1);
+$("#b-next").onclick = () => jump(1);
+
+/* 拖曳進度條 */
+let dragging = false;
+(() => {
+  const sc = $("#scrub");
+  const at = ev => { const r = sc.getBoundingClientRect(); return Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)); };
+  const show = f => { $("#sc-fill").style.width = f * 100 + "%"; $("#sc-kn").style.left = f * 100 + "%"; const D = au.duration || BY[view_d]?.s || 0; $("#t-cur").textContent = fmt(f * D); };
+  sc.addEventListener("pointerdown", ev => { dragging = true; sc.classList.add("drag"); sc.setPointerCapture(ev.pointerId); show(at(ev)); });
+  sc.addEventListener("pointermove", ev => { if (dragging) show(at(ev)); });
+  sc.addEventListener("pointerup", ev => {
+    if (!dragging) return; dragging = false; sc.classList.remove("drag");
+    const f = at(ev);
+    if (view_d !== cur_d) { play(view_d, {at: f * (BY[view_d].s || 0)}); return; }
+    au.currentTime = f * (au.duration || 0); lockSent = -1; followUntil = 0;
+  });
+})();
+
+/* 鍵盤：空白鍵播放、左右鍵上一句下一句 */
+document.addEventListener("keydown", ev => {
+  if (ev.target.matches("input,textarea")) return;
+  if (ev.key === " ") { ev.preventDefault(); if (sheetOpen) $("#b-pp").click(); else toggle(); }
+  else if (sheetOpen && ev.key === "ArrowLeft") jump(-1);
+  else if (sheetOpen && ev.key === "ArrowRight") jump(1);
+  else if (sheetOpen && ev.key === "Escape") closeSheet();
+});
+
+/* ---------- 開始 ---------- */
+(async () => {
+  try {
+    const r = await fetch("data/index.json", {cache: "no-cache"});
+    const j = await r.json();
+    EPS = j.episodes; EPS.forEach(e => BY[e.d] = e);
+    $("#updated").textContent = `資料更新：${j.updated}（台北時間）`;
+  } catch (err) {
+    $("#today").innerHTML = `<div class="loading">資料載入失敗，請重新整理。</div>`;
+    return;
+  }
+  renderToday();
+  renderList();
+  if (st.last && BY[st.last]) {
+    // 上次聽到一半：迷你播放條先擺好，不自動播
+    cur_d = st.last; au.src = BY[cur_d].a; au.playbackRate = st.rate;
+    const p = st.p[cur_d] || {};
+    if (p.t > 5 && !p.done) au.addEventListener("loadedmetadata", () => au.currentTime = p.t - 1.5, {once: true});
+    updateMini(); setMediaSession(BY[cur_d]);
+    loadEp(cur_d).then(ep => curEp = ep).catch(() => {});
+  }
+  const h = location.hash.slice(1);
+  if (BY[h]) { history.replaceState(null, "", location.pathname); openSheet(h); }
+})();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+{
+ "date": "2026-11-25",
+ "title": "Fighting the Air",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130005383/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Fb25335ae-7dc7-ee12-3005-944c53cda84e.mp3",
+ "dur": 323,
+ "zh": "跆拳道會運用到雙腳。現在有一種新的跆拳道比賽，參賽者穿著跆拳道服，頭上戴著裝置，雙手拿著控制器，就像在玩電腦遊戲！",
+ "en": "Taekwondo is a way of fighting. Two players use their feet to kick and their hands to strike each other. Now there is a new way to do taekwondo. You wear a taekwondo uniform. You wear a headset over your eyes. You hold a controller in each hand.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Taekwondo is a way of fighting.",
+     "Two players use their feet to kick and their hands to strike each other.",
+     "Now there is a new way to do taekwondo.",
+     "You wear a taekwondo uniform.",
+     "You wear a headset over your eyes.",
+     "You hold a controller in each hand."
+    ]
+   ],
+   "zh": "跆拳道會運用到雙腳。現在有一種新的跆拳道比賽，參賽者穿著跆拳道服，頭上戴著裝置，雙手拿著控制器，就像在玩電腦遊戲！",
+   "t": [
+    [
+     22.37,
+     24.91,
+     30.53,
+     35.45,
+     38.63,
+     42.53
+    ]
+   ],
+   "e": [
+    [
+     24.66,
+     30.53,
+     35.14,
+     38.32,
+     42.18,
+     46.22
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "You stand on a square.",
+     "The other player stands on another square!",
+     "The other player may be older or younger than you.",
+     "The player may be heavier or lighter than you.",
+     "The player may be a boy or a girl.",
+     "You do not kick or strike each other.",
+     "You kick or strike the air!",
+     "No one gets hurt!"
+    ]
+   ],
+   "zh": "你要開始比賽了，對手的體型、年齡和性別都可能跟你不一樣！特別的是，他們是對著空氣進攻，沒有人會受傷！",
+   "t": [
+    [
+     61.99,
+     65.03,
+     69.31,
+     73.99,
+     78.27,
+     81.47,
+     85.27,
+     88.17
+    ]
+   ],
+   "e": [
+    [
+     64.94,
+     69.02,
+     73.94,
+     78.18,
+     81.24,
+     85.1,
+     87.96,
+     89.74
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "A big screen shows two players.",
+     "They are kicking and striking each other.",
+     "One of them is you!",
+     "When you move, you move on the screen too.",
+     "You have one minute to win... or lose!",
+     "This is virtual taekwondo.",
+     "You are fighting online.",
+     "But your body has to be fast and strong in real life."
+    ]
+   ],
+   "zh": "大銀幕上顯示出來虛擬角色跟你對打，你的身體是否移動快速、有力非常重要。很多人喜歡這項運動，現在連亞運都有虛擬跆拳道比賽。",
+   "t": [
+    [
+     102.49,
+     106.89,
+     110.01,
+     111.83,
+     115.45,
+     119.75,
+     122.75,
+     125.19
+    ]
+   ],
+   "e": [
+    [
+     106.6,
+     109.84,
+     111.64,
+     115.45,
+     119.34,
+     122.44,
+     124.86,
+     130.7
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Many young people like virtual taekwondo.",
+     "Now it is a sport at the Asian Games!",
+     "Do you want to try it?"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     147.21,
+     151.41,
+     155.39
+    ]
+   ],
+   "e": [
+    [
+     151.14,
+     155.1,
+     157.36
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "跆拳道是武術，但是這種遊戲讓人不怕受傷。",
+  "items": [
+   {
+    "word": "real",
+    "zh": "真正的",
+    "ex": [
+     {
+      "en": "I've got a new game called Eleven Table Tennis!",
+      "zh": "我買了新遊戲，叫做桌球11。And the best"
+     },
+     {
+      "en": "part is, I don’t need a real table or pingpong balls.",
+      "zh": "最好的是我不需要真的桌子或是球。"
+     }
+    ],
+    "t": 165.13
+   },
+   {
+    "word": "virtual",
+    "zh": "虛擬的",
+    "ex": [
+     {
+      "en": "So it’s a virtual reality game?",
+      "zh": "所以是虛擬遊戲？"
+     },
+     {
+      "en": "Yeah! And I can play against people from around the world!",
+      "zh": "對，我可以跟世界各地的人對打。"
+     }
+    ],
+    "t": 182.43
+   },
+   {
+    "word": "online",
+    "zh": "上網",
+    "ex": [
+     {
+      "en": "Whenever I feel like getting a workout,",
+      "zh": "任何時候我想做運動，I just go online and ask if"
+     },
+     {
+      "en": "anyone wants to play pingpong.",
+      "zh": "就上網問有沒有人想打乒乓。"
+     }
+    ],
+    "t": 196.95
+   },
+   {
+    "word": "headset",
+    "zh": "頭戴裝置",
+    "ex": [
+     {
+      "en": "And someone actually joins you?",
+      "zh": "真的就有人參加？"
+     },
+     {
+      "en": "Yeah! All I need to do is put on my headset,",
+      "zh": "有。我只需要戴上裝置，grab the controller,"
+     },
+     {
+      "en": "and off we go!",
+      "zh": "抓起控制器，就開打了！"
+     },
+     {
+      "en": "",
+      "zh": "你玩不玩電腦遊戲？來讀單字。 real真正的    virtual虛擬的    online上網    headset頭戴裝置"
+     }
+    ],
+    "t": 212.23
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do virtual taekwondo players wear?",
+   "opts": [
+    "Controllers",
+    "Headsets",
+    "Squares"
+   ],
+   "a": 1,
+   "t": 252.07
+  },
+  {
+   "q": "What do virtual taekwondo players kick?",
+   "opts": [
+    "The other player",
+    "A big screen",
+    "The air"
+   ],
+   "a": 2,
+   "t": 263.13
+  },
+  {
+   "q": "What does the screen show?",
+   "opts": [
+    "One player",
+    "Two players",
+    "Three players"
+   ],
+   "a": 1,
+   "t": 275.45
+  }
+ ],
+ "rssTitle": "Fighting the Air",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261124NK.mp3",
+ "aligned": 0.959
+}

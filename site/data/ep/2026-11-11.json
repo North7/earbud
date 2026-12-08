@@ -1,0 +1,200 @@
+{
+ "date": "2026-11-11",
+ "title": "Monkeys Go to University",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129172737/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2F4c474653-6ea2-ad8e-e870-1641b09206c3.mp3",
+ "dur": 325,
+ "zh": "",
+ "en": "Hello and welcome to another episode of News Bites! In today's news: An artist celebrates Taiwan's baseball heroes, and a colorful shirt puts AI to the test.",
+ "story": [
+  {
+   "paras": [
+    [
+     "After high school, students may go to university.",
+     "Many students move into"
+    ],
+    [
+     "dorms at their university.",
+     "Dorms are buildings with many bedrooms."
+    ],
+    [
+     "One university in Kaohsiung had twenty to thirty visitors.",
+     "They tried to move"
+    ],
+    [
+     "into a dorm.",
+     "But they did not tell the university.",
+     "And they were not"
+    ],
+    [
+     "students!"
+    ]
+   ],
+   "zh": "高雄有一所大學的學生宿舍來了二三十位訪客。牠們是誰呢？"
+  },
+  {
+   "paras": [
+    [
+     "They were monkeys!",
+     "They lived nearby on a mountain.",
+     "One found an open window"
+    ],
+    [
+     "in the dorm.",
+     "It went back to the mountain.",
+     "Then it came back to the dorm.",
+     "It"
+    ],
+    [
+     "came with many friends!"
+    ],
+    [
+     "The monkeys ran into the dorm.",
+     "They found snacks.",
+     "They ate them!",
+     "They found"
+    ],
+    [
+     "drinks.",
+     "They drank them!",
+     "And they made big messes everywhere!"
+    ]
+   ],
+   "zh": "原來是猴子！呼朋引伴的猴子們跑進宿舍房間裡搜括所有的食物飲料，把宿舍弄得一團亂！"
+  },
+  {
+   "paras": [
+    [
+     "Then... whoops!",
+     "One monkey inside dropped food outside.",
+     "It fell onto the"
+    ],
+    [
+     "ground.",
+     "All the monkeys raced to it!",
+     "They started sliding and climbing down"
+    ],
+    [
+     "the front of the dorm!"
+    ],
+    [
+     "One student said these monkeys were scary.",
+     "One said they were cool.",
+     "Some put"
+    ],
+    [
+     "videos of them online."
+    ]
+   ],
+   "zh": "這些小賊還把食物丟到窗外，猴群跟著往下衝。學生對這些猴子的反應不一，有人覺得很恐怖，有人覺得很酷。如果是你碰到這群猴子，會不會害怕？"
+  },
+  {
+   "paras": [
+    [
+     "What do you think?",
+     "Are many monkeys climbing down a building scary?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "大群猴子跑進了宿舍，讓學生有點不知所措。",
+  "items": [
+   {
+    "word": "run",
+    "zh": "跑",
+    "ex": [
+     {
+      "en": "I can’t imagine walking into my room and finding a monkey there!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我不能想像走進房間，裡面有隻猴子!"
+     },
+     {
+      "en": "Me neither. I’d run away as fast as I could.",
+      "zh": "我也不能，我會儘快逃走。"
+     }
+    ]
+   },
+   {
+    "word": "window",
+    "zh": "窗戶",
+    "ex": [
+     {
+      "en": "Not me.",
+      "zh": "我不會。I’d chase it out the window. 我一定要把牠從窗戶趕出去。"
+     },
+     {
+      "en": "How?",
+      "zh": "怎麼趕?"
+     },
+     {
+      "en": "I’ve got a broom.",
+      "zh": "我有掃把。"
+     }
+    ]
+   },
+   {
+    "word": "outside",
+    "zh": "外面",
+    "ex": [
+     {
+      "en": "You want to hit the animal?!",
+      "zh": "你要打那隻動物?!"
+     },
+     {
+      "en": "Well, I just want it to go outside.",
+      "zh": "我只要牠到外面去。"
+     }
+    ]
+   },
+   {
+    "word": "ground",
+    "zh": "地上",
+    "ex": [
+     {
+      "en": "What if it falls to the ground?",
+      "zh": "要是牠掉到地上怎麼辦?"
+     },
+     {
+      "en": "Oh, you’re right. I think I’d call for help.",
+      "zh": "說得也是。我想還是求救吧。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where is the university?",
+   "opts": [
+    "Taitung",
+    "Nantou",
+    "Kaohsiung"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many monkeys were there?",
+   "opts": [
+    "One",
+    "Twenty to thirty",
+    "More than fifty"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why did all the monkeys race down the building?",
+   "opts": [
+    "They wanted to get the food on the ground.",
+    "They wanted to look cool.",
+    "They wanted to scare students."
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Monkeys Go to University",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261110NK.mp3"
+}

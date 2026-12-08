@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-07",
+ "title": "Free Washes for Taichung’s Ambulances",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130656862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F79f19857-956e-c827-d041-0c883ee3470d.mp3",
+ "dur": 337,
+ "zh": "救護車忙著接送病人和傷患，車身總是很快就髒了。台中一家洗車業者想要提供救護車免費洗車服務，來回饋辛苦的救護人員。看看他們怎麼做。",
+ "en": "Ambulances are very busy. They take sick or hurt people to the hospital. They drive all day and night. They get dirty fast! In Taichung, the people at a car wash wanted to wash the city's ambulances. They wanted to do this any time the ambulances were dirty. And... they wanted to do this for free!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Ambulances are very busy.",
+     "They take sick or hurt people to the hospital.",
+     "They"
+    ],
+    [
+     "drive all day and night.",
+     "They get dirty fast!"
+    ],
+    [
+     "In Taichung, the people at a car wash wanted to wash the city's ambulances."
+    ],
+    [
+     "They wanted to do this any time the ambulances were dirty.",
+     "And... they wanted"
+    ],
+    [
+     "to do this for free!"
+    ]
+   ],
+   "zh": "救護車忙著接送病人和傷患，車身總是很快就髒了。台中一家洗車業者想要提供救護車免費洗車服務，來回饋辛苦的救護人員。看看他們怎麼做。",
+   "t": [
+    [
+     20.96,
+     23.92,
+     28.38
+    ],
+    [
+     28.66,
+     32.5
+    ],
+    [
+     34.96
+    ],
+    [
+     42.46,
+     48.32
+    ],
+    [
+     50.0
+    ]
+   ],
+   "e": [
+    [
+     23.61,
+     28.13,
+     28.88
+    ],
+    [
+     32.27,
+     34.61
+    ],
+    [
+     42.05
+    ],
+    [
+     48.03,
+     50.0
+    ],
+    [
+     51.21
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "But ambulances are very tall.",
+     "The car wash's machines could not wash their"
+    ],
+    [
+     "roofs."
+    ],
+    [
+     "So the car wash got a taller machine!",
+     "It can wash ambulance roofs!"
+    ],
+    [
+     "Now ambulances come to the car wash.",
+     "The new machine does all the cleaning!"
+    ],
+    [
+     "They get clean fast!"
+    ]
+   ],
+   "zh": "救護車比一般的車子高，所以業者特別引進加高的洗車機。現在，救護車只要開進來，新的機器就會快速把車洗好。",
+   "t": [
+    [
+     51.21,
+     52.42
+    ],
+    [
+     80.66
+    ],
+    [
+     81.06,
+     86.28
+    ],
+    [
+     89.94,
+     93.52
+    ],
+    [
+     97.36
+    ]
+   ],
+   "e": [
+    [
+     52.42,
+     80.66
+    ],
+    [
+     81.16
+    ],
+    [
+     86.11,
+     89.27
+    ],
+    [
+     93.31,
+     96.95
+    ],
+    [
+     99.79
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The car wash also got a camera.",
+     "The camera uses AI.",
+     "It lets the city's"
+    ],
+    [
+     "ambulances leave the car wash without paying."
+    ]
+   ],
+   "zh": "這台機器也有攝影機和智慧系統，可以辨識車牌，這樣台中市的 108 輛救護車就能免費洗車，救護人員也可以把時間花在救助傷患。業者用新科技做公益已經成了趨勢。",
+   "t": [
+    [
+     115.02,
+     119.26,
+     121.92
+    ],
+    [
+     123.42
+    ]
+   ],
+   "e": [
+    [
+     119.19,
+     121.61,
+     123.42
+    ],
+    [
+     127.97
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "This car wash is a big help!",
+     "Taichung has one hundred and eight ambulances."
+    ],
+    [
+     "Now ambulance workers do not wash them.",
+     "And the workers have more time to"
+    ],
+    [
+     "help sick or hurt people!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     149.02,
+     154.6
+    ],
+    [
+     158.64,
+     162.74
+    ],
+    [
+     165.56
+    ]
+   ],
+   "e": [
+    [
+     153.33,
+     157.95
+    ],
+    [
+     162.71,
+     165.56
+    ],
+    [
+     168.13
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "台中一家洗車行免費提供服務，讓救護車保持乾淨。",
+  "items": [
+   {
+    "word": "dirty",
+    "zh": "髒的",
+    "ex": [
+     {
+      "en": "Your car is dirty!",
+      "zh": "你的車子好髒喔！ When was the last time you washed it?"
+     },
+     {
+      "en": "",
+      "zh": "上ㄧ次你洗車是什麼時候？"
+     },
+     {
+      "en": "Actually, not long ago!",
+      "zh": "其實不久前才洗！"
+     }
+    ],
+    "t": 175.46
+   },
+   {
+    "word": "wash",
+    "zh": "洗",
+    "ex": [
+     {
+      "en": "Do you usually wash the car yourself?",
+      "zh": "你都自己洗車？"
+     },
+     {
+      "en": "Of course not! I get it washed when I stop for gas.",
+      "zh": "當然不！我都是停車加油時順便洗。"
+     }
+    ],
+    "t": 191.86
+   },
+   {
+    "word": "machine",
+    "zh": "機器",
+    "ex": [
+     {
+      "en": "I love car wash machines!",
+      "zh": "我很喜歡洗車的機器。I just sit in my car and let the machine"
+     },
+     {
+      "en": "do all the work.",
+      "zh": "我只坐在車子裡，讓機器做所有工作。"
+     }
+    ],
+    "t": 207.24
+   },
+   {
+    "word": "for free",
+    "zh": "免費的",
+    "ex": [
+     {
+      "en": "I prefer to have a person do the job.",
+      "zh": "我比較喜歡有人來洗。"
+     },
+     {
+      "en": "Because that person is your husband and does it for free?",
+      "zh": "因為那人是你先生，並且免費做？"
+     },
+     {
+      "en": "You got it!",
+      "zh": "你說對了！"
+     },
+     {
+      "en": "",
+      "zh": "你有洗過車嗎？ dirty髒的 wash洗 machine機器 for free免費的"
+     }
+    ],
+    "t": 222.8
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why do ambulances get dirty?",
+   "opts": [
+    "They are loud.",
+    "They have roofs.",
+    "They drive all day and night."
+   ],
+   "a": 2,
+   "t": 260.16
+  },
+  {
+   "q": "What can the car wash's new machine wash?",
+   "opts": [
+    "Ambulance wheels",
+    "Ambulance roofs",
+    "Ambulance engines"
+   ],
+   "a": 1,
+   "t": 273.61
+  },
+  {
+   "q": "What does AI let the city's ambulances do?",
+   "opts": [
+    "Leave without paying",
+    "Help ambulance workers",
+    "Take people to the hospital"
+   ],
+   "a": 0,
+   "t": 286.74
+  }
+ ],
+ "rssTitle": "Free Washes for Taichung’s Ambulances",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261204NK.mp3",
+ "aligned": 0.941
+}

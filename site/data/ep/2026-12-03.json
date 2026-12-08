@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-03",
+ "title": "Girl Finds Sister at Softball Game",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130501901/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2Fc2618d2f-9b0c-4b61-17a3-6e2f59a392c6.mp3",
+ "dur": 330,
+ "zh": "美國一名女孩很小的時候被新家庭收養，她知道自己有一個親生妹妹，但是從來沒有見過。今年一場壘球比賽中，隊友發現她跟另外一個隊伍的女孩長得很像。",
+ "en": "A girl in the U.S. was adopted when she was a baby. That means she got a new family. She knew she had a sister. But she did not know her. Her sister was adopted too. She got a different family. So, the girl did not know where her sister was. This year, the girl was playing in a softball game. Her teammate saw another girl on the other team. The teammate said the other girl looked like her!",
+ "story": [
+  {
+   "paras": [
+    [
+     "A girl in the U.S. was adopted when she was a baby.",
+     "That means she got a new family.",
+     "She knew she had a sister.",
+     "But she did not know her.",
+     "Her sister was adopted too.",
+     "She got a different family.",
+     "So the girl did not know where her sister was.",
+     "This year, the girl was playing in a softball game.",
+     "Her teammate saw another girl on the other team.",
+     "The teammate said the other girl looked like her!"
+    ]
+   ],
+   "zh": "美國一名女孩很小的時候被新家庭收養，她知道自己有一個親生妹妹，但是從來沒有見過。今年一場壘球比賽中，隊友發現她跟另外一個隊伍的女孩長得很像。",
+   "t": [
+    [
+     19.97,
+     25.59,
+     29.39,
+     31.49,
+     34.77,
+     37.41,
+     40.09,
+     45.09,
+     49.87,
+     54.07
+    ]
+   ],
+   "e": [
+    [
+     25.42,
+     29.0,
+     31.49,
+     34.52,
+     37.04,
+     39.9,
+     44.36,
+     49.4,
+     53.7,
+     58.42
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Was the other girl her sister?",
+     "The girl did not talk with the other girl then.",
+     "She did not want to make a mistake.",
+     "After the game, the girl talked to her mom.",
+     "They found the other girl’s name.",
+     "Her mom knew it was the name of the girl’s sister.",
+     "She said the other girl was the girl's sister.",
+     "But they did not want to make a mistake."
+    ]
+   ],
+   "zh": "她們會是親姊妹嗎？女孩不想搞錯，把這件事告訴了媽媽。媽媽找到另外那位的名字，真的是女孩的姊妹，也是從小就被另一個家庭收養。",
+   "t": [
+    [
+     66.74,
+     79.41,
+     85.51,
+     89.03,
+     93.15,
+     96.21,
+     100.45,
+     105.27
+    ]
+   ],
+   "e": [
+    [
+     79.41,
+     85.51,
+     88.68,
+     92.64,
+     95.88,
+     100.2,
+     105.2,
+     108.7
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "So the girl's mom talked with the other girl’s mom.",
+     "Yes, the girls were sisters!",
+     "The girls talked.",
+     "They learned they both played volleyball too.",
+     "They both had number six on their team shirts!"
+    ]
+   ],
+   "zh": "兩位母親聯絡之後，確認兩個女兒確實是親姊妹！她們並且都打排球，運動服上的號碼也相同！這一切真是太巧了！",
+   "t": [
+    [
+     125.25,
+     130.33,
+     133.25,
+     136.07,
+     140.41
+    ]
+   ],
+   "e": [
+    [
+     130.33,
+     133.25,
+     135.92,
+     139.98,
+     144.56
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "What a great catch at the softball game!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     158.59
+    ]
+   ],
+   "e": [
+    [
+     164.04
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "兩個被不同家庭收養的姊妹，多年之後終於巧遇！",
+  "items": [
+   {
+    "word": "look like",
+    "zh": "看起來像",
+    "ex": [
+     {
+      "en": "Do you have any sisters, Jane?",
+      "zh": "你有姊妹嗎？"
+     },
+     {
+      "en": "I do. I have a twin sister.",
+      "zh": "有，我有雙胞胎妹妹。"
+     },
+     {
+      "en": "Wow! Does she look like you?",
+      "zh": "長得像你嗎？"
+     },
+     {
+      "en": "Very much so!",
+      "zh": "很像。"
+     }
+    ],
+    "t": 170.99
+   },
+   {
+    "word": "mistake",
+    "zh": "錯誤",
+    "ex": [
+     {
+      "en": "Our elementary school teachers often made mistakes.",
+      "zh": "我們的小學老師經常搞錯。They would"
+     },
+     {
+      "en": "call me by my sister’s name.",
+      "zh": "他們會用我妹妹的名字叫我。"
+     }
+    ],
+    "t": 190.35
+   },
+   {
+    "word": "name",
+    "zh": "姓名",
+    "ex": [
+     {
+      "en": "Did you answer when they called you by her name?",
+      "zh": "用她的名字叫你，你會不會回答？"
+     },
+     {
+      "en": "Sure. Unless they wanted to blame me for something she did.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "當然，除非他們要把她做的事怪在我頭上。"
+     }
+    ],
+    "t": 204.21
+   },
+   {
+    "word": "both",
+    "zh": "兩者都是",
+    "ex": [
+     {
+      "en": "Did your mom dress you both in the same clothes?",
+      "zh": "妳媽媽會給你們穿一樣的衣服嗎？"
+     },
+     {
+      "en": "Yeah, when we were little girls.",
+      "zh": "小時候會。"
+     },
+     {
+      "en": "",
+      "zh": "你今天學到了哪幾個單字？ look like看起來像    mistake錯誤    name姓名    both兩者都是"
+     }
+    ],
+    "t": 221.19
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What happened when the girl was a baby?",
+   "opts": [
+    "She played sports.",
+    "She got a new family.",
+    "She found her sister."
+   ],
+   "a": 1,
+   "t": 254.05
+  },
+  {
+   "q": "What sport was the girl playing when she saw the other girl?",
+   "opts": [
+    "Softball",
+    "Volleyball",
+    "Baseball"
+   ],
+   "a": 0,
+   "t": 267.3
+  },
+  {
+   "q": "What did the girl and her mom find?",
+   "opts": [
+    "The other girl's mom",
+    "The other girl's team shirt",
+    "The other girl's name"
+   ],
+   "a": 2,
+   "t": 267.3
+  }
+ ],
+ "rssTitle": "Girl Finds Sister at Softball Game",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261202NK.mp3",
+ "aligned": 0.847
+}

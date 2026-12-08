@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-01",
+ "title": "Cooking Outside for a World Record",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130361625/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Ffc79f0cb-6fd9-bb28-ca21-cb4365bff84e.mp3",
+ "dur": 330,
+ "zh": "南非這個國家喜歡節日的時候在戶外烤肉，親友可以共享食物。在南非，烤肉甚至有專門的節日，叫做火烤傳統節。",
+ "en": "In South Africa, people love to cook outside. They cook meat and other food over a fire. South Africa has a big holiday. People enjoy eating with their family and friends then. It is Braai Day!",
+ "story": [
+  {
+   "paras": [
+    [
+     "In South Africa, people love to cook outside.",
+     "They cook meat and other food"
+    ],
+    [
+     "over a fire."
+    ],
+    [
+     "South Africa has a big holiday.",
+     "People enjoy eating with their family and"
+    ],
+    [
+     "friends then.",
+     "It is Braai Day!"
+    ]
+   ],
+   "zh": "南非這個國家喜歡節日的時候在戶外烤肉，親友可以共享食物。在南非，烤肉甚至有專門的節日，叫做火烤傳統節。",
+   "t": [
+    [
+     21.05,
+     25.39
+    ],
+    [
+     27.71
+    ],
+    [
+     29.67,
+     31.91
+    ],
+    [
+     35.31,
+     36.63
+    ]
+   ],
+   "e": [
+    [
+     25.06,
+     27.71
+    ],
+    [
+     29.06
+    ],
+    [
+     31.91,
+     35.31
+    ],
+    [
+     36.5,
+     38.26
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "This year, thousands of people went to a sports stadium on Braai Day.",
+     "They"
+    ],
+    [
+     "wanted to get a world record!",
+     "It is for the most people cooking over fire at"
+    ],
+    [
+     "the same time.",
+     "They tried last year too."
+    ],
+    [
+     "Japan got this world record three years ago.",
+     "More than 2,200 people cooked!"
+    ],
+    [
+     "So South Africa had more than 2,400 people ready to cook.",
+     "They cooked"
+    ],
+    [
+     "sausages, burgers, and steaks."
+    ]
+   ],
+   "zh": "今年節日當天，大家聚集在體育場，準備挑戰最多人同時烤肉的世界紀錄！為了超越日本三年前的紀錄，這次有2400多人參加。",
+   "t": [
+    [
+     52.49,
+     58.71
+    ],
+    [
+     59.55,
+     62.93
+    ],
+    [
+     67.53,
+     69.59
+    ],
+    [
+     72.45,
+     76.43
+    ],
+    [
+     80.49,
+     87.53
+    ],
+    [
+     88.85
+    ]
+   ],
+   "e": [
+    [
+     58.71,
+     59.55
+    ],
+    [
+     62.64,
+     67.53
+    ],
+    [
+     69.24,
+     71.7
+    ],
+    [
+     75.98,
+     80.06
+    ],
+    [
+     87.53,
+     88.85
+    ],
+    [
+     92.5
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "There were rules.",
+     "Everyone had to cook at the same time.",
+     "They had to cook for"
+    ],
+    [
+     "five minutes.",
+     "They could not stop.",
+     "And they had to eat ALL the meat they"
+    ],
+    [
+     "cooked!"
+    ],
+    [
+     "A judge and her helpers watched carefully.",
+     "Did South Africa break the record?"
+    ],
+    [
+     "No, but they had a great time trying!"
+    ]
+   ],
+   "zh": "所有人要同時烤肉，至少要烤五分鐘不中斷，還要把烤好的肉吃完！雖然南非最後沒有挑戰成功，但大家仍然玩得很開心！沒想到烤肉也能創造世界紀錄！",
+   "t": [
+    [
+     107.51,
+     110.75,
+     114.01
+    ],
+    [
+     115.93,
+     117.59,
+     120.03
+    ],
+    [
+     123.71
+    ],
+    [
+     124.75,
+     128.69
+    ],
+    [
+     131.63
+    ]
+   ],
+   "e": [
+    [
+     110.44,
+     114.01,
+     115.93
+    ],
+    [
+     117.44,
+     119.64,
+     123.71
+    ],
+    [
+     124.48
+    ],
+    [
+     128.4,
+     131.5
+    ],
+    [
+     135.94
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "They will try again next year!",
+     "Good luck!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     156.73,
+     158.77
+    ]
+   ],
+   "e": [
+    [
+     158.77,
+     160.32
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "南非人在自己家烤肉之外，也想挑戰最多人同時烤肉的世界紀錄。",
+  "items": [
+   {
+    "word": "steak",
+    "zh": "牛排",
+    "ex": [
+     {
+      "en": "I’m having a barbecue this weekend.",
+      "zh": "我這周末要烤肉。"
+     },
+     {
+      "en": "I love barbecues! Am I invited?",
+      "zh": "我喜歡烤肉！我有被邀請嗎？"
+     },
+     {
+      "en": "Of course! We’ll have chicken wings and steaks.",
+      "zh": "當然！我們要吃雞翅膀和牛排。"
+     }
+    ],
+    "t": 170.25
+   },
+   {
+    "word": "helper",
+    "zh": "助手",
+    "ex": [
+     {
+      "en": "Do you need a helper?",
+      "zh": "你需要助手嗎？"
+     },
+     {
+      "en": "Or should I bring something else?",
+      "zh": "或者我帶一點別的東西？"
+     },
+     {
+      "en": "A salad would be great!",
+      "zh": "帶個沙拉就很棒！"
+     }
+    ],
+    "t": 190.99
+   },
+   {
+    "word": "food",
+    "zh": "食物",
+    "ex": [
+     {
+      "en": "And burgers. I make amazing burgers!",
+      "zh": "還有漢堡，我會做美味的漢堡！"
+     },
+     {
+      "en": "No, no! We already have plenty of food.",
+      "zh": "不了，食物很豐盛了。"
+     }
+    ],
+    "t": 204.85
+   },
+   {
+    "word": "enjoy",
+    "zh": "享受",
+    "ex": [
+     {
+      "en": "But everyone loves my burgers!",
+      "zh": "但是大家都喜歡我的漢堡！"
+     },
+     {
+      "en": "Well, I want everyone to enjoy the party,",
+      "zh": "我想要大家好好享受派對，"
+     },
+     {
+      "en": "not spend all night cooking.",
+      "zh": "而不是整晚做吃的。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡烤肉嗎？"
+     },
+     {
+      "en": "steak",
+      "zh": "牛排 helper助手 food食物 enjoy享受"
+     }
+    ],
+    "t": 218.83
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do people in South Africa do on Braai Day?",
+   "opts": [
+    "Cook food over fire outside",
+    "Cook for five minutes",
+    "Get world records"
+   ],
+   "a": 0,
+   "t": 255.05
+  },
+  {
+   "q": "Which country got the world record three years ago?",
+   "opts": [
+    "South Africa",
+    "Brazil",
+    "Japan"
+   ],
+   "a": 2,
+   "t": 269.88
+  },
+  {
+   "q": "What was one of the rules?",
+   "opts": [
+    "Eat all the meat",
+    "Cook the meat carefully",
+    "Stop cooking any time"
+   ],
+   "a": 0,
+   "t": 281.41
+  }
+ ],
+ "rssTitle": "Cooking Outside for a World Record",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261130NK.mp3",
+ "aligned": 0.946
+}

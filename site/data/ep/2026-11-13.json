@@ -1,0 +1,217 @@
+{
+ "date": "2026-11-13",
+ "title": "Noisy Goats Do Not Let People Sleep",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129306029/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-12%2Fb4cdf4e5-3c3f-20c1-b8da-c36fcf727cdb.mp3",
+ "dur": 336,
+ "zh": "",
+ "en": "A farmer in Changhua has 95 goats. They make many kinds of noises. Some noises are high. Some are low. Some are short. Some are long.",
+ "story": [
+  {
+   "paras": [
+    [
+     "A farmer in Changhua has 95 goats.",
+     "They make many kinds of noises.",
+     "Some"
+    ],
+    [
+     "noises are high.",
+     "Some are low.",
+     "Some are short.",
+     "Some are long."
+    ],
+    [
+     "The goats make noise during the day.",
+     "They make A LOT of noise at night."
+    ],
+    [
+     "And... they live outside a home.",
+     "And... the home is near other homes!",
+     "Oh no!"
+    ],
+    [
+     "The people living near the goats were NOT happy.",
+     "They wanted to sleep at"
+    ],
+    [
+     "night.",
+     "They wanted to sleep ALL night.",
+     "But the goats made too much noise!"
+    ],
+    [
+     "The people called the police last winter.",
+     "The police told the farmer the"
+    ],
+    [
+     "goats had to be quieter.",
+     "The farmer tried.",
+     "But nothing worked!"
+    ],
+    [
+     "In the spring, the goats were VERY loud.",
+     "And they were loud together!",
+     "The"
+    ],
+    [
+     "people called the police again.",
+     "The police said the farmer had to pay $1,000"
+    ],
+    [
+     "Taiwan dollars."
+    ],
+    [
+     "The farmer did not want to pay.",
+     "So in the fall, he had to go to a judge."
+    ],
+    [
+     "Judges can say someone has to pay.",
+     "Or they can say someone does not have to"
+    ],
+    [
+     "pay.",
+     "But first, they listen."
+    ],
+    [
+     "The farmer said he tried to make the goats quieter.",
+     "He said they were not too"
+    ],
+    [
+     "loud.",
+     "He said they were quieter than birds!"
+    ],
+    [
+     "The judge said maybe the goats were not very loud.",
+     "But their noises woke up"
+    ],
+    [
+     "people at night.",
+     "These people did not sleep well."
+    ],
+    [
+     "The judge said the farmer had to pay.",
+     "Loud or quiet, noise is noise.",
+     "And the"
+    ],
+    [
+     "goats made noise!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "白天晚上都吵鬧的山羊讓鄰居非常頭痛。",
+  "items": [
+   {
+    "word": "well",
+    "zh": "好的",
+    "ex": [
+     {
+      "en": "I've got dark circles under my eyes today.",
+      "zh": "我今天有黑眼圈。"
+     },
+     {
+      "en": "Didn't you sleep well?",
+      "zh": "你沒睡好?"
+     },
+     {
+      "en": "No, I slept terribly!",
+      "zh": "我睡得糟透了!"
+     }
+    ]
+   },
+   {
+    "word": "quiet",
+    "zh": "安靜的",
+    "ex": [
+     {
+      "en": "My neighbors were making noise until midnight.",
+      "zh": "鄰居一直吵到半夜。"
+     },
+     {
+      "en": "Just knock on their door and tell them to be quiet.",
+      "zh": "去敲他們的門要他們安靜。"
+     }
+    ]
+   },
+   {
+    "word": "police",
+    "zh": "警察",
+    "ex": [
+     {
+      "en": "I didn’t want to go out.",
+      "zh": "我不想出去。"
+     },
+     {
+      "en": "Then call the police.",
+      "zh": "那叫警察。"
+     },
+     {
+      "en": "I did, but it was useless.",
+      "zh": "我有叫，但是沒用。"
+     }
+    ]
+   },
+   {
+    "word": "have to",
+    "zh": "必須",
+    "ex": [
+     {
+      "en": "They ignored the police.",
+      "zh": "他們不理會警察。"
+     },
+     {
+      "en": "You have to try something else.",
+      "zh": "你得試試別的。"
+     },
+     {
+      "en": "Like playing loud music early in the morning!",
+      "zh": "比如說一早就大聲放音樂!"
+     },
+     {
+      "en": "What if they call the police?",
+      "zh": "要是他們叫警察呢?"
+     },
+     {
+      "en": "",
+      "zh": "今天你學到哪些單字?"
+     },
+     {
+      "en": "well",
+      "zh": "好的 quiet安靜的 police警察 have to必須"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where does the farmer live?",
+   "opts": [
+    "Changhua",
+    "Yunlin",
+    "Pingtung"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many goats does the farmer have?",
+   "opts": [
+    "95",
+    "99",
+    "900"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the farmer say about his goats?",
+   "opts": [
+    "They were too loud.",
+    "They woke up people.",
+    "They were quieter than birds."
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Noisy Goats Do Not Let People Sleep",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261112NK.mp3"
+}

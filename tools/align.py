@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""幫每一集的字稿對上音檔時間：點一句就從那句開始播、單句重複都靠它。
+
+做法：faster-whisper 聽音檔拿到每個英文字的秒數，再和字稿的字逐一對齊
+（difflib），每一句取第一個對上的字當開始時間。中文旁白辨識不出來沒關係，
+它只會落在英文句子之間的空檔。
+
+寫回 site/data/ep/*.json：
+  story 每句 → chunks[i].t = [[開始秒, ...每段每句], ...]（和 paras 同形）
+  vocab.items[i].t、quiz[i].t、quizT（測驗段開始）、answersT
+用法：python3 tools/align.py [--model small.en] [--force] [日期 ...]
+"""
+import argparse, difflib, json, re, sys, tempfile, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+EP_DIR = ROOT / "site" / "data" / "ep"
+CACHE = Path(tempfile.gettempdir()) / "kidsnews-audio"
+NUM = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five",
+       "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"}
+
+
+def norm_words(text):
+    out = []
+    for w in re.findall(r"[A-Za-z0-9']+", text):
+        w = w.lower().strip("'")
+        w = NUM.get(w, w)
+        if w:
+            out.append(w)
+    return out
+
+
+def download(url, date):
+    CACHE.mkdir(exist_ok=True)
+    p = CACHE / f"{date}.mp3"
+    if not p.exists() or p.stat().st_size < 10000:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            p.write_bytes(r.read())
+    return p
+
+
+def transcribe(model, path):
+    segs, _ = model.transcribe(str(path), language="en", word_timestamps=True,
+                               beam_size=1, condition_on_previous_text=False,
+                               vad_filter=True)
+    words = []
+    for s in segs:
+        for w in s.words or []:
+            for n in norm_words(w.word):
+                words.append((n, w.start, w.end))
+    return words
+
+
+def align(ep, words):
+    # 目標序列：(字, 屬於哪一個單位)；單位 = 一句故事 / 一個單字段 / 一題
+    units, toks = [], []
+
+    def add(key, text):
+        units.append(key)
+        for w in norm_words(text):
+            toks.append((w, len(units) - 1))
+
+    for ci, c in enumerate(ep["story"]):
+        for pi, p in enumerate(c["paras"]):
+            for si, s in enumerate(p):
+                add(("s", ci, pi, si), s)
+    for vi, v in enumerate(ep["vocab"]["items"]):
+        add(("v", vi), v["word"] + " " + " ".join(e["en"] for e in v["ex"]))
+    for qi, q in enumerate(ep["quiz"]):
+        add(("q", qi), q["q"] + " " + " ".join(q["opts"]))
+
+    a = [t[0] for t in toks]
+    b = [w[0] for w in words]
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    hit = {}  # 目標字 index → (開始秒, 結束秒)
+    for blk in sm.get_matching_blocks():
+        if blk.size < 2:  # 單獨一個字（the、she）容易對錯位置，不採用
+            continue
+        for k in range(blk.size):
+            hit[blk.a + k] = words[blk.b + k][1:]
+
+    # 每個單位：第一個對上的字往回推掉前面沒對上的字（每字約 0.3 秒）當開始；
+    # 最後一個對上的字往後推當結束
+    span = {}
+    for u in range(len(units)):
+        idx = [i for i, (_, uu) in enumerate(toks) if uu == u]
+        got = [i for i in idx if i in hit]
+        if not got:
+            span[u] = (None, None)
+            continue
+        st = max(0.0, hit[got[0]][0] - 0.3 * (got[0] - idx[0]) - 0.12)
+        en = hit[got[-1]][1] + 0.3 * (idx[-1] - got[-1]) + 0.25
+        span[u] = (st, en)
+    starts = [span[u][0] for u in range(len(units))]
+    for u in range(len(starts)):  # 沒對上的用前後內插
+        if starts[u] is None:
+            prev = next((starts[k] for k in range(u - 1, -1, -1) if starts[k] is not None), 0.0)
+            nxt = next((starts[k] for k in range(u + 1, len(starts)) if starts[k] is not None), None)
+            starts[u] = prev if nxt is None else (prev + nxt) / 2
+    for u in range(1, len(starts)):
+        if starts[u] < starts[u - 1]:
+            starts[u] = starts[u - 1]
+    ends = []
+    for u in range(len(units)):
+        e = span[u][1]
+        nxt = starts[u + 1] if u + 1 < len(units) else None
+        if e is None:
+            e = nxt if nxt is not None else starts[u] + 4
+        if nxt is not None and e > nxt:
+            e = nxt
+        ends.append(max(e, starts[u] + 0.5))
+    matched = len(hit) / max(1, len(a))
+
+    for u, key in enumerate(units):
+        t, e = round(starts[u], 2), round(ends[u], 2)
+        if key[0] == "s":
+            _, ci, pi, si = key
+            c = ep["story"][ci]
+            c["t"] = c.get("t") if c.get("t") and len(c["t"]) == len(c["paras"]) else [[0] * len(p) for p in c["paras"]]
+            c["e"] = c.get("e") if c.get("e") and len(c["e"]) == len(c["paras"]) else [[0] * len(p) for p in c["paras"]]
+            c["t"][pi][si], c["e"][pi][si] = t, e
+        elif key[0] == "v":
+            ep["vocab"]["items"][key[1]]["t"] = t
+        else:
+            ep["quiz"][key[1]]["t"] = t
+    ep["aligned"] = round(matched, 3)
+    return matched
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default="small.en")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--limit", type=int, default=0, help="這次最多對幾集（0＝不限）")
+    ap.add_argument("dates", nargs="*")
+    args = ap.parse_args()
+    from faster_whisper import WhisperModel
+    model = WhisperModel(args.model, device="cpu", compute_type="int8")
+    files = sorted(EP_DIR.glob("*.json"), reverse=True)
+    if args.dates:
+        files = [f for f in files if f.stem in args.dates]
+    done = 0
+    for f in files:
+        ep = json.loads(f.read_text("utf-8"))
+        if ep.get("aligned") and not args.force:
+            continue
+        if args.limit and done >= args.limit:
+            break
+        done += 1
+        try:
+            path = download(ep["audio"], ep["date"])
+            words = transcribe(model, path)
+            m = align(ep, words)
+        except Exception as e:
+            print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
+            continue
+        f.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
+        flag = "" if m > 0.6 else "  ⚠ 對上的字偏少"
+        print(f"  ✓ {ep['date']} 對上 {m:.0%} 的字（音檔 {len(words)} 字）{flag}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,178 @@
+{
+ "date": "2026-11-18",
+ "title": "Screaming at the Beach",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129603809/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2Fa82f3022-6f5b-8aad-16c7-d422ba8e88dd.mp3",
+ "dur": 336,
+ "zh": "在海邊會聽到海浪或是海鷗的聲音，但某天在美國的海邊竟然出現尖叫聲，還有好多人聚在一起！這是怎麼回事？",
+ "en": "What do you hear at the beach? There are waves to hear. There are seagulls. Sometimes there is the wind. One day at a beach in California, there was something else to hear. There were SCREAMS! But there was nothing bad at the beach. That day, more than 100 people met at the beach. They wanted to scream.",
+ "story": [
+  {
+   "paras": [
+    [
+     "What do you hear at the beach?",
+     "There are waves to hear.",
+     "There are seagulls.",
+     "Sometimes there is the wind.",
+     "One day at a beach in California, there was something else to hear.",
+     "There were SCREAMS!",
+     "But there was nothing bad at the beach.",
+     "That day, more than 100 people met at the beach.",
+     "They wanted to scream."
+    ]
+   ],
+   "zh": "在海邊會聽到海浪或是海鷗的聲音，但某天在美國的海邊竟然出現尖叫聲，還有好多人聚在一起！這是怎麼回事？"
+  },
+  {
+   "paras": [
+    [
+     "They had a screaming contest.",
+     "People took turns showing off their screams.",
+     "Judges listened for three things.",
+     "How loud was the scream?",
+     "How long was it?",
+     "How cool was it?",
+     "Some screams were deep.",
+     "Some were high.",
+     "Some sounded like animals.",
+     "The screams let out all kinds of feelings.",
+     "Some were happy feelings.",
+     "Some were angry.",
+     "Some were stressed."
+    ]
+   ],
+   "zh": "原來是尖叫比賽。叫得最長、最大聲或是最特別的才能獲勝。有的聽起來很低沉，有的像動物，也有的聽起來很開心。"
+  },
+  {
+   "paras": [
+    [
+     "The winner's scream was as loud as a jet plane taking off!",
+     "That is very loud!",
+     "Her prize was a megaphone.",
+     "Oh no!",
+     "That will make her screams sound MUCH louder!",
+     "After the contest, everyone screamed together.",
+     "They screamed for one minute!",
+     "They sounded happier and happier.",
+     "People started to clap!"
+    ]
+   ],
+   "zh": "獲得冠軍的人，叫得跟飛機起飛一樣大聲！活動結束後，大家聚在一起尖叫歡呼，拍手慶祝。真是特別的比賽!"
+  },
+  {
+   "paras": [
+    [
+     "Maybe we all need a nice place to meet and scream!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "尖叫比賽的評分標準，可不是只有夠大聲。",
+  "items": [
+   {
+    "word": "wave",
+    "zh": "海浪",
+    "ex": [
+     {
+      "en": "It’s so nice to be at the beach!",
+      "zh": "來海灘真好! I just love the sound of the waves!"
+     },
+     {
+      "en": "",
+      "zh": "我喜歡海浪的聲音。"
+     }
+    ]
+   },
+   {
+    "word": "jet plane",
+    "zh": "噴射機",
+    "ex": [
+     {
+      "en": "Except when a jet plane flies by!",
+      "zh": "除了有飛機飛過去之外!"
+     },
+     {
+      "en": "Is there an airport nearby?",
+      "zh": "這附近有機場嗎?"
+     },
+     {
+      "en": "Yeah, there is.",
+      "zh": "有啊。"
+     }
+    ]
+   },
+   {
+    "word": "take off",
+    "zh": "起飛",
+    "ex": [
+     {
+      "en": "Sometimes a plane would take off late at night.",
+      "zh": "有時候飛機會在深夜起飛。That’s when it’s"
+     },
+     {
+      "en": "really loud!",
+      "zh": "那個聲音才大呢!"
+     }
+    ]
+   },
+   {
+    "word": "angry",
+    "zh": "生氣的",
+    "ex": [
+     {
+      "en": "You can still hear it even at home?",
+      "zh": "你在家裡還聽得到?"
+     },
+     {
+      "en": "Yes. I used to get angry about the noise.",
+      "zh": "對，我以前對那些噪音很生氣。Not anymore. 現在不氣了。"
+     },
+     {
+      "en": "Why not?",
+      "zh": "為什麼不了?"
+     },
+     {
+      "en": "I bought earplugs.",
+      "zh": "我買了耳塞。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。wave海浪    jet plane噴射機    take off起飛    angry生氣的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where did one hundred people meet?",
+   "opts": [
+    "On a mountain",
+    "At a beach",
+    "In a forest"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What prize did the winner of the contest get?",
+   "opts": [
+    "A seagull",
+    "A jet plane",
+    "A megaphone"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long did everyone scream together?",
+   "opts": [
+    "One minute",
+    "One hour",
+    "One day"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Screaming at the Beach",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261117NK.mp3"
+}

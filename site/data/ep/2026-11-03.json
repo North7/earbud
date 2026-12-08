@@ -1,0 +1,177 @@
+{
+ "date": "2026-11-03",
+ "title": "Drones Help Mountains",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128597547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F97a90d93-1536-6309-9cc3-989b00c1ef96.mp3",
+ "dur": 329,
+ "zh": "去年，一場很大颱風在花蓮造成土石流，帶走很多樹木和植物。山坡上的樹木和植物對水土保持很重要，要怎麼辦呢?",
+ "en": "Last year, big typhoons came to Hualien. The heavy rain caused landslides. Rocks and dirt fell down the mountains. The landslides took away many trees and other plants. This is bad for the mountains. Trees and plants help hold dirt. They keep the mountains strong.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Last year, big typhoons came to Hualien.",
+     "The heavy rain caused landslides.",
+     "Rocks and dirt fell down the mountains.",
+     "The landslides took away many trees and other plants.",
+     "This is bad for the mountains.",
+     "Trees and plants help hold dirt.",
+     "They keep the mountains strong."
+    ]
+   ],
+   "zh": "去年，一場很大颱風在花蓮造成土石流，帶走很多樹木和植物。山坡上的樹木和植物對水土保持很重要，要怎麼辦呢?"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan wanted to help the mountains.",
+     "It wanted to plant new trees and plants.",
+     "But the mountains are very high.",
+     "Going there is very dangerous.",
+     "So… nobody went.",
+     "What?",
+     "Drones, not people, went!",
+     "Drones are small flying robots."
+    ]
+   ],
+   "zh": "想重新修復山坡，但工人在高山上工作太危險了， 台灣於是出動了現代高科技產物 - 無人機幫忙。你覺得會成功嗎？"
+  },
+  {
+   "paras": [
+    [
+     "They can fly up the mountains.",
+     "The drones carried tree and plant seeds.",
+     "The seeds were wrapped with things to help them grow.",
+     "They were also wrapped to keep them safe.",
+     "Then away they went!",
+     "The drones flew high up the mountains.",
+     "Then they dropped the seeds!",
+     "The drones did this many times.",
+     "They planted a lot of seeds."
+    ]
+   ],
+   "zh": "無人機帶著包好的樹木和植物的種子來回很多趟，飛往山坡上方，投下種子。"
+  },
+  {
+   "paras": [
+    [
+     "After a while, the drones went back to the mountains.",
+     "Some small plants were growing!"
+    ]
+   ],
+   "zh": "期待有一天，大樹和植物長大，花蓮的山恢復強壯。"
+  },
+  {
+   "paras": [
+    [
+     "One day, they will grow into big trees and other plants.",
+     "And the mountains in Hualien will be strong again!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "無人機在花蓮受山崩破壞的山坡上播種，幫助植物重新生長。",
+  "items": [
+   {
+    "word": "small",
+    "zh": "小的",
+    "ex": [
+     {
+      "en": "I only need a small bag.",
+      "zh": "我只需要一個小袋子。"
+     },
+     {
+      "en": "Really? You have milk, eggs, apples…",
+      "zh": "你買了牛奶、蛋、蘋果…Oh, and a watermelon! 還有一顆西瓜！"
+     }
+    ]
+   },
+   {
+    "word": "carry",
+    "zh": "提",
+    "ex": [
+     {
+      "en": "Can you carry this for me?",
+      "zh": "你可以幫我提這個嗎？"
+     },
+     {
+      "en": "The watermelon? Okay.",
+      "zh": "西瓜嗎？好。"
+     },
+     {
+      "en": "Thanks! I'll take the eggs.",
+      "zh": "謝啦！我來拿蛋。"
+     }
+    ]
+   },
+   {
+    "word": "strong",
+    "zh": "強壯的",
+    "ex": [
+     {
+      "en": "Wait. Why do I get the watermelon?",
+      "zh": "等等，為什麼是我拿西瓜？"
+     },
+     {
+      "en": "You're strong!",
+      "zh": "你力氣大啊！"
+     },
+     {
+      "en": "It's still heavy!",
+      "zh": "可是這顆還是很重耶！"
+     }
+    ]
+   },
+   {
+    "word": "again",
+    "zh": "再一次",
+    "ex": [
+     {
+      "en": "Next time, let's bring your shopping cart.",
+      "zh": "下次我們帶你的買菜車吧。"
+     },
+     {
+      "en": "Good idea. I'm not carrying this again!",
+      "zh": "好主意，我不要再提西瓜了！"
+     },
+     {
+      "en": "",
+      "zh": "來複習今天的單字。 small 小的、carry 提、搬、strong 強壯的、again 再一次。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How do trees and plants help mountains?",
+   "opts": [
+    "They help hold dirt.",
+    "They grow tall.",
+    "They are pretty."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What carried the seeds up to the mountains?",
+   "opts": [
+    "Cars",
+    "The wind",
+    "Drones"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why were the seeds wrapped?",
+   "opts": [
+    "To help them grow",
+    "To help the drones",
+    "To help them drop"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Drones Help Mountains",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261102NK.mp3"
+}

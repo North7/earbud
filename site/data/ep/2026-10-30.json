@@ -1,0 +1,171 @@
+{
+ "date": "2026-10-30",
+ "title": "Formosan Flying Foxes Find New Home",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128337694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F5405f4d4-e99c-f9d1-6ffd-23ae3c8d3d70.mp3",
+ "dur": 324,
+ "zh": "",
+ "en": "Bats fly at night. Many hang upside down. There are many kinds of bats. Taiwan has more than thirty kinds! Its biggest one is about 20 centimeters long. This bat's open wings are up to one meter wide!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Bats fly at night.",
+     "Many hang upside down.",
+     "There are many kinds of bats.",
+     "Taiwan has more than thirty kinds!",
+     "Its biggest one is about 20 centimeters long.",
+     "This bat's open wings are up to one meter wide!"
+    ],
+    [
+     "This is the Formosan flying fox.",
+     "They are NOT foxes.",
+     "They are bats!",
+     "Their noses look like fox noses!",
+     "They can smell fruit and flowers from far away.",
+     "They have big eyes.",
+     "They can see trees and some fruits and flowers… in the dark!"
+    ],
+    [
+     "Formosan flying foxes lived on Green Island.",
+     "They lived away from people.",
+     "But people hunted too many.",
+     "Then nobody saw any of these bats.",
+     "Some people worried that there were no more!"
+    ],
+    [
+     "Then some Formosan flying foxes found a new home in Hualien!",
+     "There are about one hundred fifty there.",
+     "Why are they living in a city?",
+     "Well, they are fruit bats.",
+     "They live in trees and eat fruit.",
+     "Hualien has many old fruit trees."
+    ],
+    [
+     "But Formosan flying foxes are in danger.",
+     "Every year there are fewer fruit trees in Hualien.",
+     "The weather is getting warmer too.",
+     "So these trees have less fruit for the bats."
+    ],
+    [
+     "Before, farmers thought Formosan flying foxes hurt their fruit.",
+     "Now scientists know the bats spread pollen from flowers.",
+     "This helps fruit grow!",
+     "The bats also take seeds to different places."
+    ],
+    [
+     "Formosan flying foxes are important for fruit…and us.",
+     "Let's hope they can live safely in Hualien!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "台灣狐蝠的數量越來越少，因為牠們的棲息地遭到破壞。",
+  "items": [
+   {
+    "word": "at night",
+    "zh": "在晚上",
+    "ex": [
+     {
+      "en": "I’m going to Green Island this weekend.",
+      "zh": "我這周末要去綠島。"
+     },
+     {
+      "en": "To see the butterflies?",
+      "zh": "去看蝴蝶嗎?"
+     },
+     {
+      "en": "Yep, and we’ll be looking for bats at night, too.",
+      "zh": "我們也要晚上去找蝙蝠。"
+     }
+    ]
+   },
+   {
+    "word": "fox",
+    "zh": "狐狸",
+    "ex": [
+     {
+      "en": "Bats are scary!",
+      "zh": "蝙蝠很可怕!"
+     },
+     {
+      "en": "Not these.",
+      "zh": "這些不會。They are called flying foxes, and they’re cute. 牠們叫做狐蝠，很可愛的。"
+     },
+     {
+      "en": "What a funny name!",
+      "zh": "好奇怪的名字!"
+     },
+     {
+      "en": "That’s because their faces look like foxes.",
+      "zh": "因為牠們的臉長得像狐狸。"
+     }
+    ]
+   },
+   {
+    "word": "danger",
+    "zh": "危險",
+    "ex": [
+     {
+      "en": "We’ll be very lucky to spot even one.",
+      "zh": "我們能看到一隻就很幸運了。They’re very much in"
+     },
+     {
+      "en": "danger.",
+      "zh": "牠們有絕種的危險。"
+     }
+    ]
+   },
+   {
+    "word": "island",
+    "zh": "島嶼",
+    "ex": [
+     {
+      "en": "So Green Island is the only place to see them?",
+      "zh": "綠島是唯一能看到牠們的地方嗎?"
+     },
+     {
+      "en": "Yeah, pretty much.",
+      "zh": "大致是那樣。"
+     },
+     {
+      "en": "",
+      "zh": "來複習單字。at night在晚上    fox狐狸    danger危險    island島嶼"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What are Formosan flying foxes?",
+   "opts": [
+    "Birds",
+    "Foxes",
+    "Bats"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where is the new home of Formosan flying foxes?",
+   "opts": [
+    "A small island",
+    "A city",
+    "The dark"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do Formosan flying foxes eat?",
+   "opts": [
+    "Fruit",
+    "People",
+    "Bat wings"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Formosan Flying Foxes Find New Home",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261029NK.mp3"
+}

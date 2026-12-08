@@ -1,0 +1,177 @@
+{
+ "date": "2026-10-19",
+ "title": "Good Things from Bad Tomatoes",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127563783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-16%2F87e018f7-aad8-1237-6247-6d8251f62026.mp3",
+ "dur": 320,
+ "zh": "烏干達一個年輕女孩在自家的店裡幫忙，她每天都要丟掉好多爛番茄。",
+ "en": "In Uganda, a young girl helped in her family’s shop. She picked out tomatoes that were no good anymore. No one could eat them. She had to throw them away. Every morning, the girl did this. Lots of tomatoes went bad. It made her sad.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In Uganda, a young girl helped in her family’s shop.",
+     "She picked out tomatoes that were no good anymore.",
+     "No one could eat them.",
+     "She had to throw them away.",
+     "Every morning, the girl did this.",
+     "Lots of tomatoes went bad.",
+     "It made her sad."
+    ]
+   ],
+   "zh": "烏干達一個年輕女孩在自家的店裡幫忙，她每天都要丟掉好多爛番茄。"
+  },
+  {
+   "paras": [
+    [
+     "The girl became a woman.",
+     "She went to university.",
+     "She studied how to fix big problems.",
+     "She kept thinking about the tomatoes.",
+     "The woman had an idea.",
+     "Cold air helps keep food fresh!",
+     "She made a cold room.",
+     "To stay cold, it uses solar power.",
+     "That is energy from the sun!"
+    ]
+   ],
+   "zh": "女孩上大學後想到辦法，她決定蓋冷藏室來保存番茄。冷藏室的電力用太陽能。"
+  },
+  {
+   "paras": [
+    [
+     "She tried the cold room at her family's home.",
+     "Before, tomatoes were good for a few days.",
+     "Now, they are good for up to 21 days!",
+     "The woman makes cold rooms for small farms now.",
+     "They throw away less food.",
+     "They have more food to sell!"
+    ]
+   ],
+   "zh": "她先在自己家裡測試冷藏室，後來也替別的小農場建造這個設備，不光是保存番茄，也有別的食物，大為減少浪費。"
+  },
+  {
+   "paras": [
+    [
+     "The woman is fixing more problems on small farms too.",
+     "She uses solar power and AI.",
+     "Solar power helps farms share water.",
+     "AI tells them when to use it and how much to use.",
+     "Farmers can grow more food!"
+    ]
+   ],
+   "zh": "另外，她也用人工智慧來幫助農場解決灌溉的問題，讓農夫收穫更多食物！"
+  },
+  {
+   "paras": [
+    [
+     "This woman made good things from bad tomatoes!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這名女孩動腦筋解決番茄容易壞的問題。",
+  "items": [
+   {
+    "word": "problem",
+    "zh": "問題",
+    "ex": [
+     {
+      "en": "I'm trying to grow tomatoes,",
+      "zh": "我正在試著種番茄，but I've got some problems. 但是遇到一些問題。"
+     },
+     {
+      "en": "Oh no, what’s wrong?",
+      "zh": "糟糕，怎麼啦?"
+     },
+     {
+      "en": "There are very few tomatoes on the plants.",
+      "zh": "番茄樹上果子非常少。"
+     }
+    ]
+   },
+   {
+    "word": "fix",
+    "zh": "處理",
+    "ex": [
+     {
+      "en": "It must be the weather. It’s just too hot.",
+      "zh": "一定是天氣的關係，太熱了。"
+     },
+     {
+      "en": "So how can I fix it?",
+      "zh": "所以我該怎麼處理?"
+     },
+     {
+      "en": "Try giving them some shade during the day.",
+      "zh": "你可以試試看白天時給它遮蔭。"
+     }
+    ]
+   },
+   {
+    "word": "not anymore",
+    "zh": "不再",
+    "ex": [
+     {
+      "en": "Good idea!",
+      "zh": "好主意! I thought I knew a lot about tomatoes. 我以為我很懂番茄。Not"
+     },
+     {
+      "en": "anymore.",
+      "zh": "我不那麼想了。"
+     }
+    ]
+   },
+   {
+    "word": "grow",
+    "zh": "種植",
+    "ex": [
+     {
+      "en": "Well, I’m happy to help.",
+      "zh": "我很樂意幫忙。"
+     },
+     {
+      "en": "Next I’m planning to grow green beans.",
+      "zh": "我還想種四季豆。"
+     },
+     {
+      "en": "",
+      "zh": "請跟我讀單字。problem問題    fix處理    not anymore不再    grow種植"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why did the girl throw away tomatoes?",
+   "opts": [
+    "They were no good anymore.",
+    "They were expensive.",
+    "They were not cold anymore."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the woman study?",
+   "opts": [
+    "Farming tomatoes",
+    "Cooking with solar power",
+    "Fixing problems"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How does the cold room stay cold?",
+   "opts": [
+    "Wind power",
+    "Solar power",
+    "Gas"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Good Things from Bad Tomatoes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261016NK.mp3"
+}

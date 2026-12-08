@@ -1,0 +1,169 @@
+{
+ "date": "2026-11-04",
+ "title": "Kind Kids in the Rain",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128670150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-3%2F57fa7851-3b45-a021-81c6-2aa90845887b.mp3",
+ "dur": 319,
+ "zh": "下雨天的時候，大家都不想淋雨，但在台北，卻有四名國中生在淋雨。發生了甚麼事呢？",
+ "en": "What happens when it rains? Cars turn on their windshield wipers. Motorcycle riders put on raincoats. People open their umbrellas. Everyone tries to stay dry. But In Taipei, four junior high school kids got wet.",
+ "story": [
+  {
+   "paras": [
+    [
+     "What happens when it rains?",
+     "Cars turn on their windshield wipers.",
+     "Motorcycle riders put on raincoats.",
+     "People open their umbrellas.",
+     "Everyone tries to stay dry.",
+     "But In Taipei, four junior high school kids got wet."
+    ]
+   ],
+   "zh": "下雨天的時候，大家都不想淋雨，但在台北，卻有四名國中生在淋雨。發生了甚麼事呢？"
+  },
+  {
+   "paras": [
+    [
+     "Why?",
+     "These kids saw an older man.",
+     "He was pushing a big cart.",
+     "Many cardboard boxes were on the cart.",
+     "The rain made them very wet.",
+     "Pushing the cart was getting hard for the man.",
+     "The cardboard boxes were a lot heavier from the rain.",
+     "Some of them fell off the cart."
+    ]
+   ],
+   "zh": "這些學生們看到路上有一位老人，很辛苦地推著一輛上面堆滿濕漉漉的紙箱的推車。"
+  },
+  {
+   "paras": [
+    [
+     "The four kids ran to the man.",
+     "They wanted to help!",
+     "They thought the man could finish early with help.",
+     "Then he could rest!",
+     "Two kids held umbrellas.",
+     "Two kids pushed the cart.",
+     "That is good teamwork!",
+     "The rain kept falling.",
+     "One kid had to go.",
+     "But the other three kept helping!",
+     "They helped the man go to an elementary school."
+    ]
+   ],
+   "zh": "老人家在雨中推著堆滿紙箱的推車，應該很辛苦吧。四位學生趕快跑過去幫忙，他們又是撐傘又是推車 ，終於推到國小。如果是你看到了需要幫忙的人，你也會這麼做嗎？"
+  },
+  {
+   "paras": [
+    [
+     "Helping is kind.",
+     "Being kind can be easy.",
+     "You can ask \"Can I help?\"",
+     "Look around.",
+     "Can you help someone in some way?",
+     "You can be kind, too!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "台北四名國中生冒雨幫老人家推車，想讓他早點回家休息。",
+  "items": [
+   {
+    "word": "rain",
+    "zh": "雨",
+    "ex": [
+     {
+      "en": "Listen to that rain!",
+      "zh": "聽聽那個雨聲！And we have to go out for lunch. 我們還得出去吃午餐。"
+     },
+     {
+      "en": "Do we? I have some cookies.",
+      "zh": "要嗎，我有餅乾耶。"
+     }
+    ]
+   },
+   {
+    "word": "umbrella",
+    "zh": "雨傘",
+    "ex": [
+     {
+      "en": "Cookies aren't lunch!",
+      "zh": "餅乾不能當午餐啦！"
+     },
+     {
+      "en": "I have an umbrella. We can share.",
+      "zh": "我有傘，可以一起撐。"
+     }
+    ]
+   },
+   {
+    "word": "wet",
+    "zh": "濕的",
+    "ex": [
+     {
+      "en": "That little umbrella? We'll get wet!",
+      "zh": "那把小傘？我們會淋到雨啦！"
+     },
+     {
+      "en": "Only a little.",
+      "zh": "只會濕一點點。"
+     },
+     {
+      "en": "You said that last time!",
+      "zh": "你上次也這樣說！"
+     }
+    ]
+   },
+   {
+    "word": "dry",
+    "zh": "乾的",
+    "ex": [
+     {
+      "en": "Fine. Let's stay dry and eat here.",
+      "zh": "好啦，我們在這裡吃飯，就不會淋濕了。So... cookies? 所以，要吃餅乾嗎？"
+     },
+     {
+      "en": "No. Let's order lunch!",
+      "zh": "不要，我們叫外送！"
+     },
+     {
+      "en": "",
+      "zh": "下雨天也可以學新單字! rain 雨、umbrella 雨傘、wet 濕的、dry 乾的。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How was the weather?",
+   "opts": [
+    "Rainy",
+    "Windy",
+    "Sunny"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many kids helped the man?",
+   "opts": [
+    "One",
+    "Two",
+    "Four"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the man and the kids push?",
+   "opts": [
+    "A cardboard box",
+    "A heavy truck",
+    "A big cart"
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Kind Kids in the Rain",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261103NK.mp3"
+}

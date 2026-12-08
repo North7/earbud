@@ -1,0 +1,177 @@
+{
+ "date": "2026-10-22",
+ "title": "Robots Look for Broken Sidewalks",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127821158/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-21%2F446673f5-3cf5-a3b2-a8ad-ec32c396f75b.mp3",
+ "dur": 335,
+ "zh": "台灣有些餐廳會僱用機器人，而在美國五座城市，新式的機器人卻出現在人行道上。",
+ "en": "Taiwan has robots in some restaurants. But it does not have them on sidewalks. In five cities in the U.S., new robots are moving on sidewalks.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Taiwan has robots in some restaurants.",
+     "But it does not have them on sidewalks.",
+     "In five cities in the U.S., new robots are moving on sidewalks."
+    ]
+   ],
+   "zh": "台灣有些餐廳會僱用機器人，而在美國五座城市，新式的機器人卻出現在人行道上。"
+  },
+  {
+   "paras": [
+    [
+     "These robots are about 90 centimeters tall.",
+     "They move about as fast as a person walks.",
+     "They are white.",
+     "They wear a yellow safety vest so cars can see them.",
+     "And they are cute!",
+     "Kids love taking pictures with them."
+    ]
+   ],
+   "zh": "這些機器人大約 90 公分高，走路的速度跟行人差不多。他們的身體白色，穿著黃色的安全背心，看起來非常可愛，小孩子超愛跟它們合照。"
+  },
+  {
+   "paras": [
+    [
+     "But these robots have a big job.",
+     "They look at sidewalks very carefully.",
+     "They look for cracks and bumps.",
+     "They look at how flat and wide the sidewalks are."
+    ]
+   ],
+   "zh": "這些機器人任務重大，不但要仔細檢查人行道上有沒有裂縫或是凸起，也要看看它的寬度和平坦的程度。"
+  },
+  {
+   "paras": [
+    [
+     "In one day, one robot can look at almost 10 kilometers of sidewalks!",
+     "The robots send all they find to city workers.",
+     "Then the workers fix the broken sidewalks."
+    ]
+   ],
+   "zh": "每個機器人一天可以檢查將近10公里的人行道！如果發現損壞，機器人會傳送通知給維修人員。"
+  },
+  {
+   "paras": [
+    [
+     "Fixing these sidewalks is important.",
+     "Sidewalks help keep people safe from cars.",
+     "Broken sidewalks can hurt people.",
+     "They can make people fall.",
+     "They can also make people walk on streets.",
+     "That is not safe at all!"
+    ]
+   ],
+   "zh": "人行道維護非常重要，因為受損的人行道可能會絆倒行人，或者讓行人被迫走到馬路上，非常危險。"
+  },
+  {
+   "paras": [
+    [
+     "There are many sidewalks that need to be fixed here.",
+     "Ouch!",
+     "We need these robots!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "美國大城市人行道上的機器人，主要功能是檢查路面是否平整好走。",
+  "items": [
+   {
+    "word": "cute",
+    "zh": "可愛的",
+    "ex": [
+     {
+      "en": "Look! A robot is delivering our food!",
+      "zh": "你看，機器人在送我們的餐點。Uh...I'm not sure I like"
+     },
+     {
+      "en": "that.",
+      "zh": "我不確定是不是喜歡。"
+     },
+     {
+      "en": "And it's wearing a cute apron!",
+      "zh": "它還穿著可愛的圍裙!"
+     }
+    ]
+   },
+   {
+    "word": "take a picture",
+    "zh": "照相",
+    "ex": [
+     {
+      "en": "Here it comes!",
+      "zh": "來了! Want to take a picture with it? 想跟它合照一張嗎? Absolutely not!"
+     },
+     {
+      "en": "",
+      "zh": "絕對不要!"
+     }
+    ]
+   },
+   {
+    "word": "hurt",
+    "zh": "傷害",
+    "ex": [
+     {
+      "en": "You don’t like robots, do you?",
+      "zh": "你不喜歡機器人對吧?"
+     },
+     {
+      "en": "No, I don’t.",
+      "zh": "是不喜歡。I often think they may hurt people.我常常覺得它們可能會傷害人類。"
+     }
+    ]
+   },
+   {
+    "word": "street",
+    "zh": "街道",
+    "ex": [
+     {
+      "en": "What if you see one on the street?",
+      "zh": "要是你在街上看到機器人呢?"
+     },
+     {
+      "en": "I will run away as fast as I can.",
+      "zh": "我會儘快跑開。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字還記得嗎？ cute可愛的    take a picture拍照    hurt傷害    street街道"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many cities are these robots in?",
+   "opts": [
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why do the robots wear yellow safety vests?",
+   "opts": [
+    "So kids will take pictures of them",
+    "So cars can see them",
+    "So they can stay warm in winter"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who fixes the broken sidewalks?",
+   "opts": [
+    "Restaurant workers",
+    "City workers",
+    "The robots"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "Robots Look for Broken Sidewalks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261021NK.mp3"
+}

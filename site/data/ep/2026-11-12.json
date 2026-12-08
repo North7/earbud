@@ -1,0 +1,164 @@
+{
+ "date": "2026-11-12",
+ "title": "Girl Fixes Stuffed Animals to Help Kids",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129242323/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Ff14c3fe4-b182-dca1-2641-575210e9a4de.mp3",
+ "dur": 327,
+ "zh": "",
+ "en": "In the U.S., a 12-year-old girl and her mom save old stuffed animals. They save them from being thrown away. These stuffed animals do not look good. But they looked good before.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In the U.S., a 12-year-old girl and her mom save old stuffed animals.",
+     "They save them from being thrown away.",
+     "These stuffed animals do not look good.",
+     "But they looked good before.",
+     "The girl and her mom wash the stuffed animals.",
+     "Then they fix them.",
+     "They make them look good again!"
+    ]
+   ],
+   "zh": "你會洗你舊的填充玩偶嗎？美國有一對母女不但收留舊的填充玩偶，還會把他們清洗乾淨。"
+  },
+  {
+   "paras": [
+    [
+     "This year, the girl learned something sad.",
+     "Families can lose everything in fires and other disasters.",
+     "They can lose their homes.",
+     "They can lose money and other important things.",
+     "And kids can lose all their toys!",
+     "So now the girl helps kids.",
+     "Some of the kids lost toys in fires.",
+     "Some lost toys in earthquakes, floods, or typhoons.",
+     "These kids get the stuffed animals she fixed.",
+     "They help the kids feel better."
+    ]
+   ],
+   "zh": "這名12歲的女孩想要安慰在災害中失去一切的孩子，於是把整理好的玩偶送給他們，讓玩偶陪伴他們。"
+  },
+  {
+   "paras": [
+    [
+     "The girl gave 114 stuffed animals to kids this year.",
+     "Wow!",
+     "And she and her mom are fixing more to give to kids."
+    ],
+    [
+     "This girl was shy about sharing her story.",
+     "But now she is sharing it.",
+     "She hopes kids will hear her story and try to help people too!"
+    ]
+   ],
+   "zh": "這個小女孩今年送出了114隻填充玩偶，她希望把消息傳出去，讓更多人也來幫忙！你會怎麼幫助其他人呢？"
+  },
+  {
+   "paras": [
+    [
+     "Will you help?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "舊的動物玩偶經常沒用了，整理好之後卻可以分享給小朋友。",
+  "items": [
+   {
+    "word": "family",
+    "zh": "家人，家庭",
+    "ex": [
+     {
+      "en": "Are all these toys yours?",
+      "zh": "這些玩具全部是你的?"
+     },
+     {
+      "en": "Sure, they are gifts from family and friends.",
+      "zh": "當然，是家人跟朋友給我的禮物。"
+     }
+    ]
+   },
+   {
+    "word": "throw away",
+    "zh": "扔掉",
+    "ex": [
+     {
+      "en": "And you’ve kept them for years.",
+      "zh": "你多年來就一直保留著。"
+     },
+     {
+      "en": "Yeah, I don’t want to throw any of them away.",
+      "zh": "對，我一個都不想扔掉。"
+     }
+    ]
+   },
+   {
+    "word": "feel",
+    "zh": "感覺",
+    "ex": [
+     {
+      "en": "You have enough stuffed animals to open a store!",
+      "zh": "你的玩偶多到可以開玩具店了。"
+     },
+     {
+      "en": "Isn’t it great? I feel safe with them around.",
+      "zh": "可不是很棒? 有他們在我覺得很安全。"
+     }
+    ]
+   },
+   {
+    "word": "fix",
+    "zh": "修理",
+    "ex": [
+     {
+      "en": "But your teddy bear is missing an ear.",
+      "zh": "但是你的泰迪熊一隻耳朵沒了。"
+     },
+     {
+      "en": "Oh, I want to fix it, but I don’t know how to sew.",
+      "zh": "我要修它的，但是我不會縫紉。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡怎樣的玩具? 來讀單字。"
+     },
+     {
+      "en": "family",
+      "zh": "家人    throw away扔掉    feel感覺    fix修理"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How old is the girl?",
+   "opts": [
+    "7 years old",
+    "12 years old",
+    "14 years old"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the girl learn this year?",
+   "opts": [
+    "Old stuffed animals are thrown away.",
+    "Her mom can fix stuffed animals.",
+    "Kids can lose all their toys in disasters."
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why does the girl fix stuffed animals now?",
+   "opts": [
+    "To help kids feel better",
+    "To get more toys",
+    "To sell to kids"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Girl Fixes Stuffed Animals to Help Kids",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261111NK.mp3"
+}

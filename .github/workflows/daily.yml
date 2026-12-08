@@ -1,0 +1,68 @@
+name: daily-update
+
+# 每天抓新的一集：官方 Podcast RSS（集數、音檔）＋ ICRT News Lunchbox（文字稿、單字、測驗），
+# 再用 faster-whisper 幫每一句對上音檔時間。剩下的額度慢慢回補舊集數。
+# 新集數台灣時間週一到週五 06:00 上架；文字稿有時晚一點才貼，所以一天跑好幾次（沒有新東西就不提交）。
+on:
+  schedule:
+    - cron: "20 22 * * 0-4"   # 台灣週一到週五 06:20
+    - cron: "40 0 * * 1-5"    # 台灣 08:40（文字稿晚貼、或上一次排程延遲時補上）
+    - cron: "30 3 * * *"      # 台灣 11:30，每天：回補舊集數
+    - cron: "30 9 * * *"      # 台灣 17:30，每天：回補舊集數
+  workflow_dispatch:
+    inputs:
+      max_new:
+        description: "這次最多抓幾集文字稿"
+        default: "60"
+      align_limit:
+        description: "這次最多對幾集時間軸"
+        default: "15"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: 語音辨識模型快取
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small.en-v1
+
+      - run: pip install -r tools/requirements.txt
+
+      - name: 抓集數和文字稿
+        run: python tools/fetch.py --max-new "${{ inputs.max_new || '60' }}"
+
+      - name: 對時間軸（新的一集一定先做）
+        run: python tools/align.py --limit "${{ inputs.align_limit || '15' }}"
+
+      - name: 重寫清單
+        run: python tools/fetch.py --index-only
+
+      - name: 有變動才提交
+        run: |
+          git config user.name "earbud-bot"
+          git config user.email "earbud-bot@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet -- site/data/ep site/data/missing.json; then
+            echo "沒有新集數或新文字稿，不提交。"
+            exit 0
+          fi
+          git commit -m "data: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M') 更新集數"
+          git push

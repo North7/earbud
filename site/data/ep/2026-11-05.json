@@ -1,0 +1,156 @@
+{
+ "date": "2026-11-05",
+ "title": "Dogs Can Understand Feelings on Our Faces",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128753499/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fd7056d49-0d59-668e-9fff-af0f4dc59da8.mp3",
+ "dur": 322,
+ "zh": "你有養狗狗嗎？你的狗狗會陪你玩嗎？科學家居然發現，狗狗通人性，能讀懂我們的心情好壞！",
+ "en": "Dogs can do many things. They can play with us. They can make us happy. They can find things with their noses. And they can hear very well. Scientists found something else dogs can do. Dogs can understand the feelings we show on our faces!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Dogs can do many things.",
+     "They can play with us.",
+     "They can make us happy.",
+     "They can find things with their noses.",
+     "And they can hear very well.",
+     "Scientists found something else dogs can do.",
+     "Dogs can understand the feelings we show on our faces!"
+    ]
+   ],
+   "zh": "你有養狗狗嗎？你的狗狗會陪你玩嗎？科學家居然發現，狗狗通人性，能讀懂我們的心情好壞！"
+  },
+  {
+   "paras": [
+    [
+     "The scientists put the dogs in a big machine.",
+     "The machine can look at the dogs' brains.",
+     "The scientists showed pictures to the dogs.",
+     "People in some pictures looked happy.",
+     "People in other pictures looked angry, sad, or scared.",
+     "The machine looked at the dogs’ brains when they saw each face.",
+     "When the dogs saw a happy face, one part of their brain started to work more.",
+     "This part makes dogs feel good."
+    ]
+   ],
+   "zh": "科學家給狗狗看各種表情的照片，你覺得狗狗有辦法分辨出人類的情緒嗎？"
+  },
+  {
+   "paras": [
+    [
+     "When the dogs saw an angry, sad, or scared face, their brains worked in a different way.",
+     "That means the dogs can see different feelings on people's faces.",
+     "Dogs can understand our feelings in other ways too.",
+     "They can look at our body language.",
+     "They can listen to our voices.",
+     "They can smell us!"
+    ]
+   ],
+   "zh": "結果發現，看到不同表情，狗狗的腦袋會有不同的反應。其實，科學家已經證實狗狗有很多方法知道主人的心情，也許在未來我們會發現更多！"
+  },
+  {
+   "paras": [
+    [
+     "We have a lot more to learn about what dogs can do!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家發現，狗狗能分辨我們臉上的不同情緒！",
+  "items": [
+   {
+    "word": "happy",
+    "zh": "開心、高興",
+    "ex": [
+     {
+      "en": "Your dog looks happy to see me!",
+      "zh": "你的狗看到我好開心！"
+     },
+     {
+      "en": "You brought his favorite toy.",
+      "zh": "你帶了牠最喜歡的玩具。"
+     }
+    ]
+   },
+   {
+    "word": "sad",
+    "zh": "難過",
+    "ex": [
+     {
+      "en": "He was sad when you left yesterday.",
+      "zh": "你昨天離開時，牠很難過。"
+     },
+     {
+      "en": "I can stay longer today.",
+      "zh": "我今天可以待久一點。"
+     }
+    ]
+   },
+   {
+    "word": "scared",
+    "zh": "害怕的",
+    "ex": [
+     {
+      "en": "Oh! Is he scared of that noise?",
+      "zh": "喔！牠怕那個聲音嗎？"
+     },
+     {
+      "en": "Yes. Let’s close the window.",
+      "zh": "對，我們把窗戶關起來吧。"
+     }
+    ]
+   },
+   {
+    "word": "face",
+    "zh": "臉",
+    "ex": [
+     {
+      "en": "Look at his face. He wants to play!",
+      "zh": "看牠的臉，牠想玩了！"
+     },
+     {
+      "en": "Okay! Go get your toy!",
+      "zh": "好！去拿你的玩具吧！"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字是：happy 開心、高興   sad 難過   scared 害怕的   face 臉"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What did the scientists study?",
+   "opts": [
+    "People's faces",
+    "Dogs’ eyes",
+    "Dogs’ brains"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where did the scientists put the dogs?",
+   "opts": [
+    "In a big machine",
+    "In a big box",
+    "In some pictures"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What happened when the dogs saw a happy face?",
+   "opts": [
+    "A part of their brains stopped working.",
+    "All parts of their brains worked more.",
+    "A part of their brains worked more."
+   ],
+   "a": 2
+  }
+ ],
+ "rssTitle": "Dogs Can Understand Feelings on Our Faces",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261104NK.mp3"
+}

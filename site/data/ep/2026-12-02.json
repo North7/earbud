@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-02",
+ "title": "Kid Stops School Bus to Save Kids",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130436716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F619c71d3-740a-2920-f14d-1f617de6b896.mp3",
+ "dur": 334,
+ "zh": "放學時間，嘉義一輛校車載著高中生要回家，但是一出校園就撞上汽車。司機雖然向那位司機道歉，卻沒有停下，反而一路逆向行駛、撞上路燈，後視鏡也掉了！救命！怎麼還不停車？",
+ "en": "The school day was done in Chiayi. Twenty high school students were ready to go home! They got on a school bus. The bus left the school. Then... it hit a car! The bus driver said he was sorry to the other driver. But he did not stop. Now the bus was on the wrong side of the road! It hit a streetlight! The light fell under the wheels! The side-view mirrors fell off! But the driver did not stop!",
+ "story": [
+  {
+   "paras": [
+    [
+     "The school day was done in Chiayi.",
+     "Twenty high school students were ready to"
+    ],
+    [
+     "go home!",
+     "They got on a school bus."
+    ],
+    [
+     "The bus left the school.",
+     "Then... it hit a car!",
+     "The bus driver said he was"
+    ],
+    [
+     "sorry to the other driver.",
+     "But he did not stop."
+    ],
+    [
+     "Now the bus was on the wrong side of the road!",
+     "It hit a streetlight!",
+     "The"
+    ],
+    [
+     "light fell under the wheels!",
+     "The side-view mirrors fell off!",
+     "But the driver"
+    ],
+    [
+     "did not stop!"
+    ]
+   ],
+   "zh": "放學時間，嘉義一輛校車載著高中生要回家，但是一出校園就撞上汽車。司機雖然向那位司機道歉，卻沒有停下，反而一路逆向行駛、撞上路燈，後視鏡也掉了！救命！怎麼還不停車？",
+   "t": [
+    [
+     20.74,
+     24.08
+    ],
+    [
+     26.84,
+     28.04
+    ],
+    [
+     29.86,
+     33.3,
+     36.8
+    ],
+    [
+     38.88,
+     41.16
+    ],
+    [
+     44.12,
+     48.94,
+     51.58
+    ],
+    [
+     51.88,
+     54.06,
+     57.68
+    ],
+    [
+     58.86
+    ]
+   ],
+   "e": [
+    [
+     23.59,
+     26.84
+    ],
+    [
+     27.83,
+     29.86
+    ],
+    [
+     33.01,
+     35.83,
+     38.88
+    ],
+    [
+     41.11,
+     43.77
+    ],
+    [
+     48.83,
+     50.59,
+     52.08
+    ],
+    [
+     54.06,
+     57.68,
+     58.86
+    ],
+    [
+     60.71
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The kids were worried.",
+     "They put on their seat belts.",
+     "A kid on the bus looked"
+    ],
+    [
+     "at the driver.",
+     "He looked sick."
+    ],
+    [
+     "The bus stopped at a red light.",
+     "The kid ran to the driver and turned off the"
+    ],
+    [
+     "engine.",
+     "Then he led the others off the bus.",
+     "He raised his hand.",
+     "Cars stopped"
+    ],
+    [
+     "on the busy road.",
+     "The kids ran to a safe place."
+    ]
+   ],
+   "zh": "學生嚇壞了！他們繫上安全帶，也有人發現司機看起來生病了。於是在紅燈時，一名學生衝上前把校車熄火，並且帶大家下車穿過馬路走到安全的地方。",
+   "t": [
+    [
+     86.28,
+     89.32,
+     92.14
+    ],
+    [
+     93.88,
+     95.36
+    ],
+    [
+     97.06,
+     99.94
+    ],
+    [
+     103.78,
+     105.2,
+     109.74,
+     112.18
+    ],
+    [
+     112.76,
+     114.0
+    ]
+   ],
+   "e": [
+    [
+     88.91,
+     91.33,
+     93.88
+    ],
+    [
+     95.21,
+     96.75
+    ],
+    [
+     99.57,
+     103.78
+    ],
+    [
+     104.69,
+     109.11,
+     111.49,
+     112.76
+    ],
+    [
+     114.0,
+     118.43
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The kid asked another kid to call 119.",
+     "Emergency workers came fast!",
+     "They took"
+    ],
+    [
+     "care of the driver.",
+     "Another school bus took the kids home."
+    ]
+   ],
+   "zh": "另一位學生打119 求助，救護人員很快就到了現場，學生們也搭上另一輛校車回家。沒有人受傷，那位勇敢的學生救了大家！",
+   "t": [
+    [
+     139.12,
+     144.48,
+     149.14
+    ],
+    [
+     149.5,
+     151.86
+    ]
+   ],
+   "e": [
+    [
+     144.48,
+     148.31,
+     149.64
+    ],
+    [
+     151.23,
+     155.65
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "No one was hurt!",
+     "The kid kept everyone safe!",
+     "Good job, kid!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     161.74,
+     171.62,
+     177.76
+    ]
+   ],
+   "e": [
+    [
+     171.62,
+     177.63,
+     179.09
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "校車司機出了大問題，還好車上的學生採取行動救了自己。",
+  "items": [
+   {
+    "word": "get on",
+    "zh": "上車",
+    "ex": [
+     {
+      "en": "What happened? Why are you so late?",
+      "zh": "怎麼了，為什麼來這麼晚？"
+     },
+     {
+      "en": "You won't believe it!",
+      "zh": "你不會相信！ I got on the wrong bus! 我上錯了巴士！"
+     }
+    ],
+    "t": 185.92
+   },
+   {
+    "word": "driver",
+    "zh": "司機",
+    "ex": [
+     {
+      "en": "I told the driver that I had to get off,",
+      "zh": "我告訴司機我得下車，but he just kept going!"
+     },
+     {
+      "en": "",
+      "zh": "但是他一直開！"
+     }
+    ],
+    "t": 202.34
+   },
+   {
+    "word": "road",
+    "zh": "道路",
+    "ex": [
+     {
+      "en": "Why didn’t he stop?",
+      "zh": "他為什麼不停？"
+     },
+     {
+      "en": "He said we were on a busy road and it’d be dangerous.",
+      "zh": "他說我們在車子很多的路上，不安全。"
+     },
+     {
+      "en": "That makes sense.",
+      "zh": "也有道理。"
+     }
+    ],
+    "t": 215.82
+   },
+   {
+    "word": "fast",
+    "zh": "快速的",
+    "ex": [
+     {
+      "en": "Anyway, after I got off, I came here as fast as I could.",
+      "zh": "總之我下車之後就儘快趕來了。"
+     },
+     {
+      "en": "At least you got a tour of the city!",
+      "zh": "至少你遊覽了一下這個城市。"
+     },
+     {
+      "en": "",
+      "zh": "我們來一起讀單字。get on上車 driver司機 road道路 fast快速的"
+     }
+    ],
+    "t": 230.78
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What did the bus hit first?",
+   "opts": [
+    "The school",
+    "A car",
+    "A streetlight"
+   ],
+   "a": 1,
+   "t": 266.34
+  },
+  {
+   "q": "What did the kid do?",
+   "opts": [
+    "He drove the bus.",
+    "He got sick.",
+    "He turned off the engine."
+   ],
+   "a": 2,
+   "t": 276.64
+  },
+  {
+   "q": "What did a kid call?",
+   "opts": [
+    "Another bus",
+    "The school",
+    "119"
+   ],
+   "a": 2,
+   "t": 288.26
+  }
+ ],
+ "rssTitle": "Kid Stops School Bus to Save Kids",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261201NK.mp3",
+ "aligned": 0.938
+}

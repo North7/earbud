@@ -1,0 +1,190 @@
+{
+ "date": "2026-10-15",
+ "title": "Tainan Takes Care of Stray Animals at New Shelter",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127452655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-14%2Fc618cb44-754e-7387-0689-0836e84059cc.mp3",
+ "dur": 339,
+ "zh": "在很多城市都可以看到貓狗在街上流浪，台灣也有類似的問題。",
+ "en": "In many countries, many, many dogs and cats do not have a home. Taiwan also has too many stray dogs and cats.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In many countries, many, many dogs and cats do not have a home.",
+     "Taiwan also has too many stray dogs and cats."
+    ]
+   ],
+   "zh": "在很多城市都可以看到貓狗在街上流浪，台灣也有類似的問題。"
+  },
+  {
+   "paras": [
+    [
+     "Some people take their pets far away and leave them.",
+     "Maybe they are tired of taking care of them.",
+     "Maybe they cannot take care of them."
+    ]
+   ],
+   "zh": "有些人不想養寵物了，就把牠帶到遠處去遺棄。"
+  },
+  {
+   "paras": [
+    [
+     "But leaving pets like this is dangerous for them.",
+     "Pets do not know how to take care of themselves.",
+     "They do not know how to find food.",
+     "They do not know that things like cars can hurt them."
+    ]
+   ],
+   "zh": "那些被丟棄的動物沒辦法照顧自己，不會找食物，也不知道哪些東西會有危險。"
+  },
+  {
+   "paras": [
+    [
+     "Now Tainan has a new place for stray animals.",
+     "It is an animal shelter... with a pet park!",
+     "The shelter has four buildings.",
+     "Four hundred dogs and forty cats can stay there!",
+     "People can get pets from this shelter.",
+     "They can take their new pets home and give them lots of love.",
+     "That’s great!"
+    ]
+   ],
+   "zh": "台南市建了一個新的動物收容園區，可以容納400隻狗和40隻貓，也可以讓人認養。"
+  },
+  {
+   "paras": [
+    [
+     "The shelter wants people to learn how to take good care of their pets.",
+     "People can learn how to train their pets.",
+     "They can learn how to give their pets baths and cut their nails."
+    ]
+   ],
+   "zh": "這個園區會教人怎麼照顧和訓練寵物。"
+  },
+  {
+   "paras": [
+    [
+     "Tainan hopes kids in elementary school and junior high school will visit and learn about pets.",
+     "The park will have pet markets and other pet events too."
+    ]
+   ],
+   "zh": "他們希望台南市國小、國中學生去參訪和學習，也會舉辦寵物市集和其他有趣的活動。假如大家都能愛護動物，或許流浪動物就能減少！"
+  },
+  {
+   "paras": [
+    [
+     "Tainan wants everyone to know how to be good to their pets.",
+     "Then there will be fewer stray animals!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "有很多流浪貓狗，是被主人拋棄的寵物。",
+  "items": [
+   {
+    "word": "tired of",
+    "zh": "厭倦",
+    "ex": [
+     {
+      "en": "I feel lonely. Maybe I need a pet.",
+      "zh": "我覺得寂寞。也許我需要養寵物。"
+     },
+     {
+      "en": "You’ll be tired of it in one week!",
+      "zh": "你一個星期之內就會厭倦。"
+     },
+     {
+      "en": "No, I won't!",
+      "zh": "才不會!"
+     }
+    ]
+   },
+   {
+    "word": "food",
+    "zh": "食物",
+    "ex": [
+     {
+      "en": "I'll give it food and watch it grow.",
+      "zh": "我會餵牠，看著牠長大。"
+     },
+     {
+      "en": "Ha! How about giving it baths and cutting its nails?",
+      "zh": "你會給牠洗澡，替牠剪指甲嗎?"
+     }
+    ]
+   },
+   {
+    "word": "how",
+    "zh": "如何",
+    "ex": [
+     {
+      "en": "You make it sound like I’m getting a dog.",
+      "zh": "你講得好像我要養狗狗。I’m thinking about fish."
+     },
+     {
+      "en": "",
+      "zh": "我想的是養魚。"
+     },
+     {
+      "en": "Do you know how to take care of fish?",
+      "zh": "你知道怎麼照顧魚嗎?"
+     }
+    ]
+   },
+   {
+    "word": "train",
+    "zh": "訓練",
+    "ex": [
+     {
+      "en": "I can learn.",
+      "zh": "我可以學啊。I’ll even train my fish to welcome me when I come"
+     },
+     {
+      "en": "home.",
+      "zh": "我甚至會訓練牠在我回家時歡迎我。"
+     },
+     {
+      "en": "Good luck with that!",
+      "zh": "那要祝你好運囉!"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。tired of厭倦    food食物    how如何    train訓練"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many cats can live in the shelter?",
+   "opts": [
+    "4",
+    "40",
+    "400"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What can people learn at the shelter?",
+   "opts": [
+    "How cars are dangerous for pets",
+    "How to find pet food",
+    "How to take care of pets"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What can people get at the shelter?",
+   "opts": [
+    "Pets",
+    "Trains",
+    "Baths"
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "Tainan Takes Care of Stray Animals at New Shelter",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261014NK.mp3"
+}

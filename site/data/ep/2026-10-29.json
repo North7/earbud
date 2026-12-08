@@ -1,0 +1,174 @@
+{
+ "date": "2026-10-29",
+ "title": "A Robot for the Ocean",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128253860/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-28%2F1feb1d33-58e0-b97c-d0b9-a27a52ca5a10.mp3",
+ "dur": 335,
+ "zh": "為了多多了解海洋和海洋生物，美國的科學家造了一個能飛行，潛水和游泳的機器人。",
+ "en": "We do not know a lot about the ocean and its plants and animals. To learn more, scientists in the U.S. made a robot that can fly! It can also dive into water and swim. All of these are very hard for robots to do.",
+ "story": [
+  {
+   "paras": [
+    [
+     "We do not know a lot about the ocean and its plants and animals.",
+     "To learn more, scientists in the U.S. made a robot that can fly!",
+     "It can also dive into water and swim.",
+     "All of these are very hard for robots to do."
+    ]
+   ],
+   "zh": "為了多多了解海洋和海洋生物，美國的科學家造了一個能飛行，潛水和游泳的機器人。"
+  },
+  {
+   "paras": [
+    [
+     "The scientists studied some birds first.",
+     "These birds fly.",
+     "But they can also dive deep into water and swim.",
+     "The scientists studied how the birds move their wings in the air and in water."
+    ]
+   ],
+   "zh": "為了造這個機器人，科學家先研究會飛也會潛水的鳥，看牠們的翅膀如何在空氣和水中運作。"
+  },
+  {
+   "paras": [
+    [
+     "Then the scientists made the robot.",
+     "It weighs 250 grams.",
+     "They tried many wing sizes.",
+     "In the end, they made each wing 44 centimeters wide.",
+     "The wings are made of strong, light cloth."
+    ]
+   ],
+   "zh": "做出來的機器人只有250公克重，每個翅膀寬44公分，使用強韌但輕薄的布料。"
+  },
+  {
+   "paras": [
+    [
+     "The wings move fast in the air.",
+     "In the water, they help the robot swim like a fish.",
+     "Then they push the robot off the water and into the air!"
+    ]
+   ],
+   "zh": "翅膀在空中會快速拍動，在水裡則幫助機器人游泳，並推動機器人衝破水面，飛到空中。"
+  },
+  {
+   "paras": [
+    [
+     "The scientists tested the robot in a big tank of water and in a lake.",
+     "It can fly!",
+     "It can dive!",
+     "It can swim!ˊ"
+    ]
+   ],
+   "zh": "科學家在水缸和湖中進行測試，成功讓機器人在空中飛、水裡游。這個機器人在了解海洋生物方面，也許真的可以幫上忙！"
+  },
+  {
+   "paras": [
+    [
+     "Maybe this robot can study ocean plants and animals one day.",
+     "Then we can understand the ocean more!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "科學家寄望有多種本領的機器人，能帶我們多認識海洋動植物。",
+  "items": [
+   {
+    "word": "dive",
+    "zh": "潛水",
+    "ex": [
+     {
+      "en": "I'm thinking of taking diving lessons.",
+      "zh": "我在想去上潛水課。"
+     },
+     {
+      "en": "Diving? You can hardly swim!",
+      "zh": "潛水? 你連游泳都不大會耶!"
+     },
+     {
+      "en": "Of course I can!",
+      "zh": "我當然會!"
+     }
+    ]
+   },
+   {
+    "word": "swim",
+    "zh": "游泳",
+    "ex": [
+     {
+      "en": "Didn’t you see me in the pool yesterday?",
+      "zh": "你昨天不是看到我在游泳池裡?"
+     },
+     {
+      "en": "You were floating, not swimming.",
+      "zh": "你是在漂浮，不是游泳。"
+     }
+    ]
+   },
+   {
+    "word": "fly",
+    "zh": "飛行",
+    "ex": [
+     {
+      "en": "Diving in the ocean would be much more exciting!",
+      "zh": "在海裡潛水會刺激得多!"
+     },
+     {
+      "en": "I have a better idea!",
+      "zh": "我有個更好的主意。How about learning to fly first? 你先學飛行如何?"
+     }
+    ]
+   },
+   {
+    "word": "in the air",
+    "zh": "在空中",
+    "ex": [
+     {
+      "en": "You mean like flying an airplane?",
+      "zh": "你是說開飛機嗎? Great idea! 真棒的主意!"
+     },
+     {
+      "en": "Right? You’ll be in the air instead of underwater!",
+      "zh": "是不是? 你會在空中而不是在水底!"
+     },
+     {
+      "en": "",
+      "zh": "今天學會三個動詞。dive潛水    swim游泳    fly飛行    in the air在空中"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What kind of animal did the scientists study?",
+   "opts": [
+    "Frogs",
+    "Fish",
+    "Birds"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What can the robot do?",
+   "opts": [
+    "Fly",
+    "Drive",
+    "Speak"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What pushes the robot off the water and into the air?",
+   "opts": [
+    "Its legs",
+    "Its wings",
+    "Its arms"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "A Robot for the Ocean",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261028NK.mp3"
+}

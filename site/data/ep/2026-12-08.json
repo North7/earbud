@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-08",
+ "title": "Electric Wheelchair Races Down Mountain Road",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130849242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F49cf19c1-364a-9c33-a78e-12170a825792.mp3",
+ "dur": 328,
+ "zh": "輪椅可以幫助需要的人行動，但有人竟然把電動輪椅當成賽車來開！",
+ "en": "Some people use wheelchairs. These are chairs with a big wheel on each side. They help people move around. Some people use electric wheelchairs. These help people move around faster. But a few people go too fast in them!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Some people use wheelchairs.",
+     "These are chairs with a big wheel on each side.",
+     "They help people move around.",
+     "Some people use electric wheelchairs.",
+     "These help people move around faster.",
+     "But a few people go too fast in them!"
+    ]
+   ],
+   "zh": "輪椅可以幫助需要的人行動，但有人竟然把電動輪椅當成賽車來開！",
+   "t": [
+    [
+     20.5,
+     23.8,
+     28.54,
+     30.26,
+     34.86,
+     38.44
+    ]
+   ],
+   "e": [
+    [
+     23.17,
+     28.39,
+     30.26,
+     34.41,
+     38.11,
+     43.03
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "In Keelung, an older woman was using an electric wheelchair.",
+     "She used it to go down a mountain road!",
+     "It went very fast down the middle of the road.",
+     "It was like a race car!",
+     "The woman went to the left.",
+     "She went to the right.",
+     "Then she went to the left again!",
+     "She crossed two yellow lines on the road!",
+     "Drivers cannot do this!"
+    ]
+   ],
+   "zh": "在基隆，一位老婦人坐著電動輪椅飛快地滑下山坡路。她行駛在馬路中央，還左右車道換來換去，甚至跨越雙黃線！路上的汽車駕駛有什麼反應？",
+   "t": [
+    [
+     50.9,
+     56.08,
+     61.1,
+     65.28,
+     67.46,
+     70.12,
+     72.36,
+     76.16,
+     80.76
+    ]
+   ],
+   "e": [
+    [
+     56.08,
+     60.75,
+     65.11,
+     67.41,
+     69.51,
+     71.69,
+     75.45,
+     79.99,
+     82.53
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "People in cars saw the woman.",
+     "They were scared.",
+     "So they slowed down.",
+     "They stayed away from her.",
+     "Other people saw the woman.",
+     "They were worried.",
+     "They said she was dangerous on the road."
+    ],
+    [
+     "Road rules are the same for people using wheelchairs and people walking.",
+     "Both cannot be in the middle of the road!"
+    ]
+   ],
+   "zh": "他們好害怕，只敢慢慢開在後面，一旁的行人也很擔心。輪椅和行人一樣，都不應該在馬路中央。畢竟安全第一！",
+   "t": [
+    [
+     101.94,
+     105.08,
+     106.62,
+     109.36,
+     111.22,
+     114.28,
+     116.28
+    ],
+    [
+     121.0,
+     127.76
+    ]
+   ],
+   "e": [
+    [
+     104.83,
+     106.55,
+     109.19,
+     111.22,
+     113.95,
+     115.95,
+     120.03
+    ],
+    [
+     126.97,
+     131.57
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Electric wheelchairs are not cars.",
+     "They are not safe on the road.",
+     "And safety comes first!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     145.66,
+     149.92,
+     152.46
+    ]
+   ],
+   "e": [
+    [
+     149.51,
+     152.35,
+     154.97
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "電動輪椅可以跑很快，但是也必須遵守交通規則。",
+  "items": [
+   {
+    "word": "move",
+    "zh": "活動",
+    "ex": [
+     {
+      "en": "I visited my uncle yesterday.",
+      "zh": "我昨天去看我叔叔。"
+     },
+     {
+      "en": "He uses a wheelchair now.",
+      "zh": "他現在都用輪椅了。"
+     },
+     {
+      "en": "Is he sad?",
+      "zh": "他會不會很難過？"
+     },
+     {
+      "en": "No!",
+      "zh": "不會！"
+     },
+     {
+      "en": "He showed me how fast he could move around in it.",
+      "zh": "他做給我看坐輪椅可以移動得多快。"
+     }
+    ],
+    "t": 163.04
+   },
+   {
+    "word": "can",
+    "zh": "可以，能夠",
+    "ex": [
+     {
+      "en": "He must be a good driver.",
+      "zh": "他一定是很好的駕駛。"
+     },
+     {
+      "en": "Yeah, how did you guess?",
+      "zh": "對，你怎麼猜到的？"
+     },
+     {
+      "en": "They say a good driver can also steer a wheelchair well.",
+      "zh": "有人說好駕駛也很會操作輪椅。"
+     }
+    ],
+    "t": 185.64
+   },
+   {
+    "word": "race car",
+    "zh": "比賽的車",
+    "ex": [
+     {
+      "en": "He likes cars.",
+      "zh": "他很喜歡汽車。"
+     },
+     {
+      "en": "He calls the wheelchair his new race car.",
+      "zh": "他把輪椅叫做新式賽車。"
+     }
+    ],
+    "t": 205.9
+   },
+   {
+    "word": "mountain road",
+    "zh": "山路",
+    "ex": [
+     {
+      "en": "Has he tried it on a mountain road?",
+      "zh": "他有沒有在山路上開過？"
+     },
+     {
+      "en": "I don’t think so.",
+      "zh": "我想沒有。"
+     },
+     {
+      "en": "One day he will.",
+      "zh": "總有一天他會。"
+     }
+    ],
+    "t": 218.7
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Where did the woman use her wheelchair on the road?",
+   "opts": [
+    "Keelung",
+    "Kaohsiung",
+    "Kenting"
+   ],
+   "a": 0,
+   "t": 252.0
+  },
+  {
+   "q": "What did the woman cross?",
+   "opts": [
+    "Two crosswalks",
+    "Two bridges",
+    "Two yellow lines"
+   ],
+   "a": 2,
+   "t": 264.49
+  },
+  {
+   "q": "Who has the same road rules as people using wheelchairs?",
+   "opts": [
+    "People driving cars",
+    "People walking",
+    "People riding motorcycles"
+   ],
+   "a": 1,
+   "t": 275.97
+  }
+ ],
+ "rssTitle": "Electric Wheelchair Races Down Mountain Road",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261207NK.mp3",
+ "aligned": 0.957
+}

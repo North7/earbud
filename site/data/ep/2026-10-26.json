@@ -1,0 +1,214 @@
+{
+ "date": "2026-10-26",
+ "title": "The Mold Shop",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127936915/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2Fe24a70e8-a360-47c2-66ea-d0b37ee64b90.mp3",
+ "dur": 340,
+ "zh": "九月的高雄下雨下個不停，整個城市都變得非常潮濕！ 一旦房屋裡的空氣和物品充滿濕氣，就可能造成發霉。",
+ "en": "In September, it rained... and rained... and rained. It was very wet in Kaohsiung! When it rains so much, the air in homes can get wet. That makes things in homes wet. When things stay wet, mold can grow.",
+ "story": [
+  {
+   "paras": [
+    [
+     "In September, it rained... and rained... and rained.",
+     "It was very wet in"
+    ],
+    [
+     "Kaohsiung!"
+    ]
+   ],
+   "zh": "九月的高雄下雨下個不停，整個城市都變得非常潮濕！"
+  },
+  {
+   "paras": [
+    [
+     "When it rains so much, the air in homes can get wet.",
+     "That makes things in"
+    ],
+    [
+     "homes wet.",
+     "When things stay wet, mold can grow."
+    ]
+   ],
+   "zh": "一旦房屋裡的空氣和物品充滿濕氣，就可能造成發霉。"
+  },
+  {
+   "paras": [
+    [
+     "Mold looks fuzzy.",
+     "It can be white or green or black.",
+     "It does not smell good!"
+    ]
+   ],
+   "zh": "黴菌毛絨絨的，顏色有綠有白或黑色，而且有霉味！"
+  },
+  {
+   "paras": [
+    [
+     "In Kaohsiung, people had moldy shoes.",
+     "They had moldy bags and jackets!"
+    ],
+    [
+     "Many people went to a shop.",
+     "This shop knows how to clean mold.",
+     "The people"
+    ],
+    [
+     "brought lots of moldy shoes, bags, and jackets."
+    ]
+   ],
+   "zh": "在高雄，很多人帶著發霉的鞋子、包包和夾克到一家商店，希望店家能幫忙清除黴菌。"
+  },
+  {
+   "paras": [
+    [
+     "Workers at the shop were very, very busy.",
+     "They needed to clean everything"
+    ],
+    [
+     "fast.",
+     "Mold grows and grows!",
+     "It gets worse fast."
+    ]
+   ],
+   "zh": "店裡的員工超級忙碌，因為黴菌不停地長，他們需要盡快把黴菌清掉。"
+  },
+  {
+   "paras": [
+    [
+     "Mold is not good for health.",
+     "The workers wore masks and gloves to clean"
+    ],
+    [
+     "things safely.",
+     "They washed the moldy things by hand.",
+     "They made sure all the"
+    ],
+    [
+     "mold was gone!"
+    ]
+   ],
+   "zh": "黴菌對身體有害，所以員工都會戴著口罩和手套工作，並且確保黴菌完全清掉。"
+  },
+  {
+   "paras": [
+    [
+     "So how can you keep mold away?",
+     "Do not leave wet shoes or bags in a closed"
+    ],
+    [
+     "box.",
+     "Fresh air helps keep mold away."
+    ]
+   ],
+   "zh": "讓濕掉的鞋子和包包接觸新鮮空氣，就能減少發霉。"
+  },
+  {
+   "paras": [
+    [
+     "The next time it rains a lot, try to keep your things dry!",
+     "Or you might find"
+    ],
+    [
+     "mold on your things too..."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "發霉的衣物，可以交給專業的店家清除。",
+  "items": [
+   {
+    "word": "jacket",
+    "zh": "夾克",
+    "ex": [
+     {
+      "en": "Yuck! There’s mold on my jacket!",
+      "zh": "我的夾克上面長黴了!"
+     },
+     {
+      "en": "Eww, that’s gross!",
+      "zh": "有夠噁心! You need to take it out and air it. 你得把它拿到外面讓它透氣。"
+     }
+    ]
+   },
+   {
+    "word": "wet",
+    "zh": "潮濕的",
+    "ex": [
+     {
+      "en": "Why is there mold?",
+      "zh": "為什麼會發霉?"
+     },
+     {
+      "en": "It’s this wet weather.",
+      "zh": "都是這個濕答答的天氣。You’d better check your shoes.你最好檢查一下鞋子。"
+     }
+    ]
+   },
+   {
+    "word": "rain",
+    "zh": "下雨",
+    "ex": [
+     {
+      "en": "Oh no! Mold is on my favorite shoes, too!",
+      "zh": "糟了，我最喜歡的鞋子也有黴!"
+     },
+     {
+      "en": "Did you wear them in the rain?",
+      "zh": "你下雨時穿著它嗎?"
+     },
+     {
+      "en": "Yeah, but that was weeks ago!",
+      "zh": "對，可是那好幾個星期之前了!"
+     }
+    ]
+   },
+   {
+    "word": "dry",
+    "zh": "乾的",
+    "ex": [
+     {
+      "en": "Well, if you didn’t keep them dry,",
+      "zh": "要是沒有保持乾燥，mold could start to grow. 就可能開始發霉。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字你記住了嗎? jacket夾克 wet潮濕的 rain下雨 dry乾的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why did workers need to clean things fast?",
+   "opts": [
+    "There were too many customers.",
+    "They wanted to go home early.",
+    "Mold grows and grows."
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the shop workers wear to clean?",
+   "opts": [
+    "Jackets",
+    "Mold",
+    "Gloves"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What should you do to keep mold away?",
+   "opts": [
+    "Keep things dry.",
+    "Keep things in a closed box.",
+    "Buy clean things."
+   ],
+   "a": 0
+  }
+ ],
+ "rssTitle": "The Mold Shop",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261023NK.mp3"
+}

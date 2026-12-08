@@ -1,0 +1,203 @@
+{
+ "date": "2026-11-10",
+ "title": "These Kind Heroes Put Out Fires Too",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129094183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F80984758-35d8-67ab-971e-2ffbe17ba4a5.mp3",
+ "dur": 329,
+ "zh": "",
+ "en": "We call firefighters to put out fires and help with other emergencies. In Taiwan, we call 119! ...",
+ "story": [
+  {
+   "paras": [
+    [
+     "We call firefighters to put out fires and help with other emergencies.",
+     "In"
+    ],
+    [
+     "Taiwan, we call 119!"
+    ],
+    [
+     "In the U.S., a man was cutting the grass in front of his house.",
+     "But he got"
+    ],
+    [
+     "very sick.",
+     "Firefighters came and helped him.",
+     "The man went to the hospital."
+    ]
+   ],
+   "zh": "緊急狀況的時候，消防隊可以幫上大忙。一名美國男子正在院子裡除草，忽然覺得很不舒服，消防隊把他送進了醫院。"
+  },
+  {
+   "paras": [
+    [
+     "The firefighters were ready to leave the man's house.",
+     "But then they looked at"
+    ],
+    [
+     "the grass.",
+     "Half was not cut!",
+     "It did not look nice.",
+     "So the firefighters"
+    ],
+    [
+     "helped!",
+     "They cut the rest of the grass!"
+    ],
+    [
+     "The firefighters put a video online.",
+     "It showed them cutting the grass.",
+     "Many"
+    ],
+    [
+     "people saw it.",
+     "Some shared stories about other kind firefighters!"
+    ]
+   ],
+   "zh": "但是沒有除完的雜草很難看，消防隊員於是完成了這個工作。影片傳上網之後，很多人也分享消防隊員如何提供協助。"
+  },
+  {
+   "paras": [
+    [
+     "One time, a man was clearing snow.",
+     "But he got sick.",
+     "Firefighters came and"
+    ],
+    [
+     "helped him.",
+     "Then they cleared the rest of the snow!"
+    ],
+    [
+     "Another time, a woman was cooking.",
+     "But she got burned.",
+     "Firefighters came and"
+    ],
+    [
+     "helped her.",
+     "Then they did the rest of the cooking!"
+    ]
+   ],
+   "zh": "清掃雪堆的男子突然病倒，女子飯煮了一半被燙傷，都是消防隊員幫忙做完事情。他們是熱心助人的英雄!"
+  },
+  {
+   "paras": [
+    [
+     "Firefighters help in emergencies.",
+     "And sometimes they help in other ways.",
+     "They"
+    ],
+    [
+     "are kind heroes!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "這些消防人員不但能救火，還會做很多其他的事。",
+  "items": [
+   {
+    "word": "call",
+    "zh": "打電話",
+    "ex": [
+     {
+      "en": "If you see smoke coming from your kitchen,",
+      "zh": "假如你看到廚房冒煙，"
+     },
+     {
+      "en": "what would you do?",
+      "zh": "你會怎麼辦?"
+     },
+     {
+      "en": "I’d call the fire department right away.",
+      "zh": "馬上打電話給消防隊。"
+     }
+    ]
+   },
+   {
+    "word": "fire",
+    "zh": "火",
+    "ex": [
+     {
+      "en": "And what would you tell them?",
+      "zh": "你會怎麼說?"
+     },
+     {
+      "en": "“Help! My dinner is on fire!”",
+      "zh": "救命啊，我的晚飯燒起來了!"
+     }
+    ]
+   },
+   {
+    "word": "firefighter",
+    "zh": "救火員",
+    "ex": [
+     {
+      "en": "What? You should say your kitchen is on fire!",
+      "zh": "什麼? 你應該說廚房起火了!"
+     },
+     {
+      "en": "You don’t expect the firefighters to bring you dinner, do you?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你不會期待救火員幫你帶晚餐來吧?"
+     }
+    ]
+   },
+   {
+    "word": "story",
+    "zh": "故事",
+    "ex": [
+     {
+      "en": "Why not? They’re coming anyway.",
+      "zh": "為什麼不行? 他們反正就要來了。"
+     },
+     {
+      "en": "You’d make a good news story, you know.",
+      "zh": "你會成為很好的新聞。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字很有用喔。"
+     },
+     {
+      "en": "call",
+      "zh": "打電話 fire火 firefighter救火員 story故事"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What happened when the man cut his grass?",
+   "opts": [
+    "A fire started.",
+    "The man got very sick.",
+    "It snowed."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why didn’t the grass look nice?",
+   "opts": [
+    "Half was not cut.",
+    "It was not green.",
+    "All of it was cut."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the video show the firefighters doing?",
+   "opts": [
+    "Putting out a fire",
+    "Cutting grass",
+    "Helping a woman"
+   ],
+   "a": 1
+  }
+ ],
+ "rssTitle": "These Kind Heroes Put Out Fires Too",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261109NK.mp3"
+}

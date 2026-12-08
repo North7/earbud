@@ -1,0 +1,242 @@
+{
+ "date": "2026-11-26",
+ "title": "App Helps People Help Trees in Germany",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130074161/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F306c6290-5921-75c0-b966-3ea8c2d380d0.mp3",
+ "dur": 320,
+ "zh": "樹木對城市來說有多種功能，德國一座城市種了九十多萬棵的樹，為了便於管理，有個團隊做了一個電子地圖的應用程式。",
+ "en": "Trees are good for the environment. They help make cities cooler. They help clean the air. But they need water to stay healthy. A city in Germany has more than nine hundred thousand trees! The city cannot quickly give water to all of them. So it made an app. It shows a map of the city. All of the trees are on the map!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Trees are good for the environment.",
+     "They help make cities cooler.",
+     "They help clean the air.",
+     "But they need water to stay healthy.",
+     "A city in Germany has more than nine hundred thousand trees!",
+     "The city cannot quickly give water to all of them.",
+     "So it made an app.",
+     "It shows a map of the city.",
+     "All of the trees are on the map!"
+    ]
+   ],
+   "zh": "樹木對城市來說有多種功能，德國一座城市種了九十多萬棵的樹，為了便於管理，有個團隊做了一個電子地圖的應用程式。",
+   "t": [
+    [
+     20.27,
+     23.69,
+     26.45,
+     28.31,
+     33.65,
+     40.33,
+     44.43,
+     46.99,
+     49.67
+    ]
+   ],
+   "e": [
+    [
+     23.08,
+     25.98,
+     28.31,
+     32.46,
+     39.66,
+     44.43,
+     46.9,
+     49.44,
+     52.52
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Each tree is a small circle.",
+     "A red or orange circle means it needs water.",
+     "The app shows how much water it needs.",
+     "People in the city can see what kind of tree it is and how old it is.",
+     "They can also see where they can get water.",
+     "They give the tree water and tell the app.",
+     "Now some have a favorite tree!"
+    ]
+   ],
+   "zh": "這個地圖用不同顏色的小圈圈表示每一棵樹，告訴人哪些需要澆水，哪裡可以取水。有些人甚至有自己最愛的樹！",
+   "t": [
+    [
+     68.11,
+     72.57,
+     77.61,
+     82.85,
+     89.71,
+     93.97,
+     98.13
+    ]
+   ],
+   "e": [
+    [
+     71.94,
+     77.61,
+     82.36,
+     89.56,
+     93.6,
+     97.46,
+     100.94
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Some people say taking care of trees is like taking care of pets.",
+     "You have to give pets water and food to help them stay healthy.",
+     "Some say taking care of trees with the app is like playing a video game."
+    ]
+   ],
+   "zh": "有些人覺得照顧樹木就像在照顧寵物，也有人覺得這好像玩遊戲，既有趣又能輕鬆幫助保護環境！",
+   "t": [
+    [
+     115.75,
+     122.39,
+     126.87
+    ]
+   ],
+   "e": [
+    [
+     122.06,
+     126.87,
+     134.28
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "This app makes helping the environment fun and easy!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     147.25
+    ]
+   ],
+   "e": [
+    [
+     153.58
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "有人發明顯示樹木狀況的地圖，好聰明的主意！",
+  "items": [
+   {
+    "word": "city",
+    "zh": "城市",
+    "ex": [
+     {
+      "en": "I love trees that change color with the seasons.",
+      "zh": "我喜歡隨季節變顏色的樹。They make city"
+     },
+     {
+      "en": "life so much more interesting!",
+      "zh": "讓都市生活有趣得多！"
+     },
+     {
+      "en": "I totally agree!",
+      "zh": "我完全同意！"
+     }
+    ],
+    "t": 162.41
+   },
+   {
+    "word": "kind",
+    "zh": "種類",
+    "ex": [
+     {
+      "en": "Have you ever seen the golden shower trees in Kaohsiung?",
+      "zh": "你有看過高雄的阿勃勒嗎？"
+     },
+     {
+      "en": "No. What kind of trees are they?",
+      "zh": "沒有，那是哪一種樹？"
+     }
+    ],
+    "t": 179.15
+   },
+   {
+    "word": "where",
+    "zh": "哪裡",
+    "ex": [
+     {
+      "en": "They have bright yellow flowers that hang down like a waterfall.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "它們有鮮豔的黃花，像瀑布一樣下垂。"
+     },
+     {
+      "en": "Wow! Where can I see them?",
+      "zh": "哪裡看得到？"
+     }
+    ],
+    "t": 192.07
+   },
+   {
+    "word": "map",
+    "zh": "地圖",
+    "ex": [
+     {
+      "en": "Look up Jiuru Road on Google Maps.",
+      "zh": "你去谷歌地圖上找九如路。If you go in summertime, you"
+     },
+     {
+      "en": "can’t miss the flowers.",
+      "zh": "如果你是夏天去，不會錯過那些花的。"
+     },
+     {
+      "en": "",
+      "zh": "請來一起讀單字。city城市    kind種類    where哪裡    map地圖"
+     }
+    ],
+    "t": 209.01
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How many trees does the city in Germany have?",
+   "opts": [
+    "9,000",
+    "90,000",
+    "900,000"
+   ],
+   "a": 2,
+   "t": 241.53
+  },
+  {
+   "q": "What circle colors show a tree needs water?",
+   "opts": [
+    "Green and blue",
+    "Red and orange",
+    "Pink and brown"
+   ],
+   "a": 1,
+   "t": 255.43
+  },
+  {
+   "q": "What does the app show for each tree?",
+   "opts": [
+    "How old it is",
+    "How tall it is",
+    "How healthy it is"
+   ],
+   "a": 0,
+   "t": 269.8
+  }
+ ],
+ "rssTitle": "App Helps People Help Trees in Germany",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261125NK.mp3",
+ "aligned": 0.949
+}
