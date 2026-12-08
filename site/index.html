@@ -48,19 +48,6 @@
   --shadow:0 22px 50px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.05);
   color-scheme:dark;
 }
-/* 配色預覽（網址 ?pal=academy 等，只供挑色，不會存起來） */
-:root[data-pal="academy"]{--acc:#0E5A3F;--acc-ink:#0E5A3F;--on-acc:#F3EEDC;--hi:rgba(14,90,63,.12);--art-bg:#0E5A3F;--art-fg:#F3EEDC}
-:root[data-theme="dark"][data-pal="academy"]{--acc:#5DBB8C;--acc-ink:#5DBB8C;--on-acc:#03160D;--hi:rgba(93,187,140,.15);--art-bg:#0E5A3F;--art-fg:#F3EEDC}
-:root[data-pal="bottle"]{--acc:#234A3A;--acc-ink:#234A3A;--on-acc:#F3EEDC;--hi:rgba(35,74,58,.12);--art-bg:#234A3A;--art-fg:#F3EEDC}
-:root[data-theme="dark"][data-pal="bottle"]{--acc:#8CC2A6;--acc-ink:#8CC2A6;--on-acc:#0A1812;--hi:rgba(140,194,166,.15);--art-bg:#234A3A;--art-fg:#F3EEDC}
-:root[data-pal="peacock"]{--acc:#0A6B5C;--acc-ink:#0A6B5C;--on-acc:#F3EEDC;--hi:rgba(10,107,92,.12);--art-bg:#0A6B5C;--art-fg:#F3EEDC}
-:root[data-theme="dark"][data-pal="peacock"]{--acc:#3CC7B0;--acc-ink:#3CC7B0;--on-acc:#021613;--hi:rgba(60,199,176,.15);--art-bg:#0A6B5C;--art-fg:#F3EEDC}
-:root[data-pal="olive"]{--acc:#4F5E24;--acc-ink:#4F5E24;--on-acc:#F3EEDC;--hi:rgba(79,94,36,.13);--art-bg:#4F5E24;--art-fg:#F3EEDC}
-:root[data-theme="dark"][data-pal="olive"]{--acc:#B3C46A;--acc-ink:#B3C46A;--on-acc:#161B05;--hi:rgba(179,196,106,.15);--art-bg:#4F5E24;--art-fg:#F3EEDC}
-:root[data-pal="emerald"]{--acc:#12A867;--acc-ink:#0B7A4A;--on-acc:#02200F;--hi:rgba(18,168,103,.15);--art-bg:#12A867;--art-fg:#02200F}
-:root[data-theme="dark"][data-pal="emerald"]{--acc:#2EE08F;--acc-ink:#2EE08F;--on-acc:#02180C;--hi:rgba(46,224,143,.15);--art-bg:#2EE08F;--art-fg:#02180C}
-:root[data-pal="neon"]{--acc:#00C46A;--acc-ink:#00804A;--on-acc:#00200F;--hi:rgba(0,196,106,.15);--art-bg:#00C46A;--art-fg:#00200F}
-:root[data-theme="dark"][data-pal="neon"]{--acc:#2BFF8E;--acc-ink:#2BFF8E;--on-acc:#001A0B;--hi:rgba(43,255,142,.14);--art-bg:#2BFF8E;--art-fg:#001A0B}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
 body{background:var(--bg);color:var(--fg);font-family:var(--en);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;overflow-x:hidden}
@@ -531,10 +518,8 @@ const prog = d => st.p[d] || (st.p[d] = {});
 
 /* ---------- 深淺色：跟系統，按了就記住 ---------- */
 const sysDark = matchMedia("(prefers-color-scheme: dark)");
-const PREVIEW = new URLSearchParams(location.search);
-if (PREVIEW.get("pal")) document.documentElement.dataset.pal = PREVIEW.get("pal");
 function applyTheme() {
-  const dark = PREVIEW.get("theme") ? PREVIEW.get("theme") === "dark" : st.theme ? st.theme === "dark" : sysDark.matches;
+  const dark = st.theme ? st.theme === "dark" : sysDark.matches;
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   $("#b-theme use").setAttribute("href", dark ? "#i-sun" : "#i-moon");
   document.querySelector('meta[name="theme-color"]').content = dark ? "#060607" : "#F4F2EC";
