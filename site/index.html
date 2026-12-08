@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Earbud 小耳朵 · 給小朋友每天聽的英文</title>
-<meta name="description" content="用手機好好聽給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites：每天自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
-<meta property="og:title" content="Earbud 小耳朵 · 給小朋友每天聽的英文">
-<meta property="og:description" content="用手機好好聽給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites：每天自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
+<title>Earbud 小耳朵 · 每天聽一點英文</title>
+<meta name="description" content="給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites，用手機每天聽一點：自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
+<meta property="og:title" content="Earbud 小耳朵 · 每天聽一點英文">
+<meta property="og:description" content="給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites，用手機每天聽一點：自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
 <meta property="og:image" content="https://earbud.aronlab.dev/icon-512.png">
 <meta property="og:url" content="https://earbud.aronlab.dev/">
 <meta property="og:type" content="website">
@@ -1253,7 +1253,7 @@ function closeSheet(fromPop) {
   if (!sheetOpen) return;
   sheetOpen = false; view_d = null; showFollow(false);
   slideSheet(0);
-  document.title = "Earbud 小耳朵 · 給小朋友每天聽的英文";
+  document.title = "Earbud 小耳朵 · 每天聽一點英文";
   if (!fromPop && history.state?.sheet) history.back();
   if (cur_d) refreshRow(cur_d);
   if (cur_d === EPS[0]?.d) renderToday();
