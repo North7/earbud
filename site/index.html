@@ -48,6 +48,17 @@
   --shadow:0 22px 50px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.05);
   color-scheme:dark;
 }
+/* 配色預覽（網址 ?pal=sky 等，只供挑色，不會存起來） */
+:root[data-pal="sky"]{--acc:#2F7CF6;--acc-ink:#1C5FC9;--on-acc:#04122B;--hi:rgba(47,124,246,.15);--art-bg:#2F7CF6;--art-fg:#04122B}
+:root[data-theme="dark"][data-pal="sky"]{--acc:#62A6FF;--acc-ink:#62A6FF;--on-acc:#03102A;--hi:rgba(98,166,255,.16);--art-bg:#62A6FF;--art-fg:#03102A}
+:root[data-pal="sun"]{--acc:#F2B705;--acc-ink:#8A6200;--on-acc:#2A1D00;--hi:rgba(242,183,5,.20);--art-bg:#F2B705;--art-fg:#2A1D00}
+:root[data-theme="dark"][data-pal="sun"]{--acc:#FFCE3A;--acc-ink:#FFCE3A;--on-acc:#221700;--hi:rgba(255,206,58,.15);--art-bg:#FFCE3A;--art-fg:#221700}
+:root[data-pal="apricot"]{--acc:#F2762E;--acc-ink:#B4500F;--on-acc:#2B1000;--hi:rgba(242,118,46,.16);--art-bg:#F2762E;--art-fg:#2B1000}
+:root[data-theme="dark"][data-pal="apricot"]{--acc:#FF9150;--acc-ink:#FF9150;--on-acc:#261000;--hi:rgba(255,145,80,.16);--art-bg:#FF9150;--art-fg:#261000}
+:root[data-pal="berry"]{--acc:#E5457B;--acc-ink:#B32255;--on-acc:#2E0516;--hi:rgba(229,69,123,.14);--art-bg:#E5457B;--art-fg:#2E0516}
+:root[data-theme="dark"][data-pal="berry"]{--acc:#FF6F9E;--acc-ink:#FF6F9E;--on-acc:#2A0513;--hi:rgba(255,111,158,.16);--art-bg:#FF6F9E;--art-fg:#2A0513}
+:root[data-pal="ocean"]{--acc:#1196B0;--acc-ink:#0B6F84;--on-acc:#02191F;--hi:rgba(17,150,176,.15);--art-bg:#1196B0;--art-fg:#02191F}
+:root[data-theme="dark"][data-pal="ocean"]{--acc:#36CBE6;--acc-ink:#36CBE6;--on-acc:#021A20;--hi:rgba(54,203,230,.15);--art-bg:#36CBE6;--art-fg:#021A20}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
 body{background:var(--bg);color:var(--fg);font-family:var(--en);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;overflow-x:hidden}
@@ -518,8 +529,10 @@ const prog = d => st.p[d] || (st.p[d] = {});
 
 /* ---------- 深淺色：跟系統，按了就記住 ---------- */
 const sysDark = matchMedia("(prefers-color-scheme: dark)");
+const PREVIEW = new URLSearchParams(location.search);
+if (PREVIEW.get("pal")) document.documentElement.dataset.pal = PREVIEW.get("pal");
 function applyTheme() {
-  const dark = st.theme ? st.theme === "dark" : sysDark.matches;
+  const dark = PREVIEW.get("theme") ? PREVIEW.get("theme") === "dark" : st.theme ? st.theme === "dark" : sysDark.matches;
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   $("#b-theme use").setAttribute("href", dark ? "#i-sun" : "#i-moon");
   document.querySelector('meta[name="theme-color"]').content = dark ? "#060607" : "#F4F2EC";

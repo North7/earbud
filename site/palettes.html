@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Earbud 配色比較</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter+Tight:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 挑色用的比較頁：每一欄是真的 Earbud 首頁（iframe，網址帶 ?pal=），不是示意圖。挑好之後這頁會拿掉。 */
+:root{--bg:#F4F2EC;--fg:#16171A;--mt:#74726B;--line:#DEDAD0;--card:#fff}
+:root.dark{--bg:#060607;--fg:#EDEDE8;--mt:#8A877F;--line:#232327;--card:#111113}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:"Inter Tight","Noto Sans TC",system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+header{padding:28px clamp(22px,5vw,56px) 8px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between}
+h1{font:900 30px/1.1 Archivo,"Noto Sans TC",sans-serif;letter-spacing:-.02em}
+header p{color:var(--mt);font-size:14.5px;margin-top:6px;max-width:560px;line-height:1.55}
+.seg{display:flex;gap:4px;padding:4px;border-radius:99px;background:var(--line)}
+.seg button{border:0;background:none;font:600 14px inherit;font-family:inherit;color:var(--mt);height:34px;padding:0 18px;border-radius:99px;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--fg);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.row{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px clamp(22px,5vw,56px) 40px;scrollbar-width:thin}
+.col{flex:none;scroll-snap-align:center;width:300px}
+.col h2{font:800 19px/1.2 Archivo,"Noto Sans TC",sans-serif;display:flex;align-items:center;gap:10px}
+.col h2 i{width:18px;height:18px;border-radius:50%;flex:none}
+.col h2 small{font:600 11px ui-monospace,monospace;color:var(--mt);letter-spacing:.06em}
+.col p{font-size:13.5px;color:var(--mt);line-height:1.5;margin:6px 0 12px;min-height:40px}
+.phone{width:300px;height:620px;border-radius:34px;overflow:hidden;border:7px solid #1b1b1e;background:#1b1b1e;box-shadow:0 26px 50px -26px rgba(0,0,0,.5)}
+.phone iframe{width:390px;height:806px;border:0;transform:scale(.733);transform-origin:0 0;display:block}
+.now{display:inline-block;font:700 11px "Inter Tight";color:var(--bg);background:var(--fg);border-radius:6px;padding:1px 6px;margin-left:2px}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Earbud 換個顏色？</h1>
+    <p>每一欄都是真的首頁，只換主色，其他（紙色底、近黑深色、字）都不動。左右滑看全部，右邊切深淺色。</p>
+  </div>
+  <div class="seg" id="mode"><button data-m="light" class="on">淺色</button><button data-m="dark">深色</button></div>
+</header>
+<div class="row" id="row"></div>
+<script>
+const P = [
+  {k: "", name: "薄荷綠", c: "#14B88A", d: "#3BE3B0", now: true, t: "現在這套。清爽，但和 Peelback 的綠很像。"},
+  {k: "sky", name: "天空藍", c: "#2F7CF6", d: "#62A6FF", t: "像廣播、耳機的藍。最穩，男生女生都適合。"},
+  {k: "sun", name: "向日葵黃", c: "#F2B705", d: "#FFCE3A", t: "最活潑、最有小朋友感。黃底一律配深色字。"},
+  {k: "apricot", name: "杏桃橘", c: "#F2762E", d: "#FF9150", t: "溫暖、有精神。比 Aron Lab 的橘軟一點。"},
+  {k: "berry", name: "莓果粉", c: "#E5457B", d: "#FF6F9E", t: "甜但不幼稚，和其他產品最不會撞色。"},
+  {k: "ocean", name: "海洋青", c: "#1196B0", d: "#36CBE6", t: "比薄荷綠沉穩、偏藍，像水和天空中間。"},
+];
+let mode = "light";
+function render() {
+  document.documentElement.classList.toggle("dark", mode === "dark");
+  document.getElementById("row").innerHTML = P.map(p => `
+    <div class="col">
+      <h2><i style="background:${mode === "dark" ? p.d : p.c}"></i>${p.name}${p.now ? '<span class="now">現在</span>' : ""}<small>${mode === "dark" ? p.d : p.c}</small></h2>
+      <p>${p.t}</p>
+      <div class="phone"><iframe loading="lazy" title="${p.name}" src="./?${p.k ? "pal=" + p.k + "&" : ""}theme=${mode}"></iframe></div>
+    </div>`).join("");
+}
+document.getElementById("mode").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  mode = b.dataset.m;
+  document.querySelectorAll("#mode button").forEach(x => x.classList.toggle("on", x === b));
+  render();
+};
+render();
+</script>
+</body>
+</html>
