@@ -317,20 +317,32 @@
  },
  "quiz": [
   {
-   "q": "Why was Shrekapo a special sheep? A: It was such a fat sheep B: It had so much fleece C: It had fur, not fleece",
-   "opts": [],
+   "q": "Why was Shrekapo a special sheep?",
+   "opts": [
+    "It was such a fat sheep",
+    "It had so much fleece",
+    "It had fur, not fleece"
+   ],
    "a": 1,
    "t": 241.71
   },
   {
-   "q": "What problem did Shrekapo have? A: It couldn't walk B: It couldn't hear C: It couldn't see",
-   "opts": [],
+   "q": "What problem did Shrekapo have?",
+   "opts": [
+    "It couldn't walk",
+    "It couldn't hear",
+    "It couldn't see"
+   ],
    "a": 2,
    "t": 257.84
   },
   {
-   "q": "How much fleece do most sheep have? A: About 2 kilograms B: About 5 kilograms C: About 20 kilograms",
-   "opts": [],
+   "q": "How much fleece do most sheep have?",
+   "opts": [
+    "About 2 kilograms",
+    "About 5 kilograms",
+    "About 20 kilograms"
+   ],
    "a": 1,
    "t": 270.78
   }

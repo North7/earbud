@@ -296,20 +296,32 @@
  },
  "quiz": [
   {
-   "q": "What does it mean if someone is \"less alert\"? A: They don't like devices B: They are very good at focusing C: They don't notice things around them",
-   "opts": [],
+   "q": "What does it mean if someone is \"less alert\"?",
+   "opts": [
+    "They don't like devices",
+    "They are very good at focusing",
+    "They don't notice things around them"
+   ],
    "a": 2,
    "t": 244.62
   },
   {
-   "q": "What is too much screen time bad for? A: Your devices B: Your brain C: Your hair",
-   "opts": [],
+   "q": "What is too much screen time bad for?",
+   "opts": [
+    "Your devices",
+    "Your brain",
+    "Your hair"
+   ],
    "a": 1,
    "t": 261.54
   },
   {
-   "q": "Which activity does not use a device? A: Watching TV B: Playing a video game C: Swimming in a pool",
-   "opts": [],
+   "q": "Which activity does not use a device?",
+   "opts": [
+    "Watching TV",
+    "Playing a video game",
+    "Swimming in a pool"
+   ],
    "a": 2,
    "t": 273.78
   }

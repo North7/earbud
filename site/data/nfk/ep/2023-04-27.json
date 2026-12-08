@@ -313,20 +313,32 @@
  },
  "quiz": [
   {
-   "q": "What did Nick study? A: English B: Math C: Chinese",
-   "opts": [],
+   "q": "What did Nick study?",
+   "opts": [
+    "English",
+    "Math",
+    "Chinese"
+   ],
    "a": 1,
    "t": 255.07
   },
   {
-   "q": "How long did it take Nick to get a degree? A: 5 years B: 50 years C: 52 years",
-   "opts": [],
+   "q": "How long did it take Nick to get a degree?",
+   "opts": [
+    "5 years",
+    "50 years",
+    "52 years"
+   ],
    "a": 2,
    "t": 264.83
   },
   {
-   "q": "How old was Nick when he got his degree? A: 23 years old B: 69 years old C: 75 years old",
-   "opts": [],
+   "q": "How old was Nick when he got his degree?",
+   "opts": [
+    "23 years old",
+    "69 years old",
+    "75 years old"
+   ],
    "a": 2,
    "t": 279.5
   }

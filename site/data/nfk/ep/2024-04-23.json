@@ -5,6 +5,8 @@
  "zh": "塑膠製品像是塑膠瓶、塑膠袋讓我們的生活更便利。通常使用之後就把它扔掉。 很多塑膠垃圾流入海裡。幾年後，就會被分解成塑膠微粒，微粒有多小呢? 小於5毫米。 塑膠微粒無所不在。魚類跟其他的海洋生物會把塑膠微粒吃下肚。還會出現在我們的食物跟水中。 我們用了太多塑膠製品，科學家擔心塑膠微粒會讓人生病! 塑膠微粒是個大問題，但是我們可以一起來解決。我們可以減少使用塑膠，改用環保杯跟環保袋，也可以做塑膠回收。 清理海灘上的垃圾，也會阻止塑膠流進大海，它們就不會變成塑膠微粒。 海洋中的塑膠會分解成微小粒子，跑進食物鏈裡面。 • done 完成 Are you done drinking? 你喝完了嗎? Yeah. You want some water, too? 對啊，你也要喝點水嗎? No, I just want your bottle. 不，我只要你的瓶子。 • recycle 回收 Hey, you threw it away! 你把它扔掉了! No, I’m just having it recycled. 沒有，我只是回收它。 By tossing it in the trash? 扔進垃圾裡回收? • trash 垃圾 That’s not a trash bin. 那不是垃圾桶。 It’s a bag for empty bottles. 是放空瓶子的袋子。 But I may get thirsty later on.可是我等一下也許會口渴。 • change 改變 You should bring your own water bottle.你應該自己帶水。 So you want to fix the Earth’s problems now? 所以你現在要解決地球的問題啦? Just to make a small change. 只是做一點小小改變。 這些單字很常用。 done完成 recycle回收 trash垃圾 change改變",
  "en": "Microplastics Are Everywhere Plastic makes our lives easy. We use plastic bottles for drinks and plastic bags for food. When we’re done with them, we throw them away! Lots of plastic trash goes into the ocean. After some years, it breaks down into microplastics. Microplastics are very small. How small? They're smaller than 5 millimeters. Fish and other animals eat and drink microplastics. Sometimes microplastics are in our food and water. Microplastics can be everywhere! Microplastics can be everywhere because we use too much plastic. This isn’t good. Some scientists think microplastics can make us sick! Microplastics are a big problem. But we can fix it together! How? We can use less plastic. We can use reusable water bottles and bags. We can recycle. We can put plastic trash into the bins for plastic! We can also stop plastic from going into the ocean. We can pick up trash on a beach. Then the plastic in the trash won’t become microplastics! We can do these small things to make a big change. Let’s stop more microplastics from being in the ocean! ---------------------------------------------------------------------------------------------------------------- Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz • Where does lots of plastic trash go into? • The ocean • Space • Forests • How small are microplastics? • 5 milligrams • 5 milliliters • 5 millimeters • How can we help fix the microplastics problem? • Recycle plastic • Use plastic bags • Throw away plastic Answers: • a • c • a -- Hosting provided by SoundOn",
  "rssTitle": "Microplastics Are Everywhere",
+ "show": "nfk",
+ "aligned": 0.898,
  "title": "Microplastics Are Everywhere",
  "story": [
   {
@@ -18,16 +20,16 @@
    "zh": "塑膠製品像是塑膠瓶、塑膠袋讓我們的生活更便利。通常使用之後就把它扔掉。",
    "t": [
     [
-     19.82,
-     23.1,
-     28.04
+     20.5,
+     23.16,
+     28.06
     ]
    ],
    "e": [
     [
-     22.89,
-     28.04,
-     31.97
+     22.91,
+     28.06,
+     32.21
     ]
    ]
   },
@@ -44,20 +46,20 @@
    "zh": "很多塑膠垃圾流入海裡。幾年後，就會被分解成塑膠微粒，微粒有多小呢? 小於5毫米。",
    "t": [
     [
-     40.94,
-     45.9,
-     50.66,
+     41.16,
+     45.94,
+     50.9,
      53.86,
-     54.76
+     54.9
     ]
    ],
    "e": [
     [
-     45.65,
-     50.25,
-     53.45,
-     54.73,
-     57.31
+     45.79,
+     50.41,
+     53.63,
+     54.89,
+     57.81
     ]
    ]
   },
@@ -72,16 +74,16 @@
    "zh": "塑膠微粒無所不在。魚類跟其他的海洋生物會把塑膠微粒吃下肚。還會出現在我們的食物跟水中。",
    "t": [
     [
-     69.16,
-     73.88,
-     78.96
+     76.08,
+     86.67,
+     91.96
     ]
    ],
    "e": [
     [
-     73.61,
-     78.41,
-     81.79
+     86.67,
+     91.96,
+     97.26
     ]
    ]
   },
@@ -96,16 +98,16 @@
    "zh": "我們用了太多塑膠製品，科學家擔心塑膠微粒會讓人生病!",
    "t": [
     [
-     95.42,
-     101.46,
-     103.5
+     97.26,
+     101.4,
+     103.42
     ]
    ],
    "e": [
     [
-     101.01,
-     103.15,
-     108.03
+     101.35,
+     103.25,
+     108.17
     ]
    ]
   },
@@ -124,24 +126,24 @@
    "zh": "塑膠微粒是個大問題，但是我們可以一起來解決。我們可以減少使用塑膠，改用環保杯跟環保袋，也可以做塑膠回收。",
    "t": [
     [
-     112.82,
-     117.48,
-     119.81,
-     122.14,
-     123.68,
-     130.64,
-     132.42
+     116.24,
+     119.62,
+     122.48,
+     123.52,
+     126.26,
+     130.58,
+     132.38
     ]
    ],
    "e": [
     [
-     117.48,
-     119.81,
-     122.14,
-     123.68,
-     130.05,
-     131.89,
-     136.45
+     119.49,
+     122.35,
+     123.33,
+     126.15,
+     130.25,
+     132.01,
+     136.79
     ]
    ]
   },
@@ -156,16 +158,16 @@
    "zh": "清理海灘上的垃圾，也會阻止塑膠流進大海，它們就不會變成塑膠微粒。",
    "t": [
     [
-     150.74,
-     154.98,
-     158.12
+     149.56,
+     154.96,
+     158.22
     ]
    ],
    "e": [
     [
-     154.67,
-     157.55,
-     163.03
+     154.85,
+     157.75,
+     162.37
     ]
    ]
   },
@@ -179,21 +181,102 @@
    "zh": "",
    "t": [
     [
-     170.84,
-     177.36
+     170.96,
+     177.38
     ]
    ],
    "e": [
     [
-     177.01,
-     181.73
+     177.27,
+     181.95
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "海洋中的塑膠會分解成微小粒子，跑進食物鏈裡面。done 完成Are you done drinking? 你喝完了嗎?Yeah. You want some water, too? 對啊，你也要喝點水嗎?No, I just want your bottle. 不，我只要你的瓶子。recycle 回收Hey, you threw it away! 你把它扔掉了!No, I'm just having it recycled. 沒有，我只是回收它。By tossing it in the trash? 扔進垃圾裡回收?trash 垃圾That's not a trash bin. 那不是垃圾桶。It's a bag for empty bottles. 是放空瓶子的袋子。But I may get thirsty later on.可是我等一下也許會口渴。change 改變You should bring your own water bottle.你應該自己帶水。So you want to fix the Earth's problems now? 所以你現在要解決地球的問題啦?Just to make a small change. 只是做一點小小改變。這些單字很常用。done完成recycle回收trash垃圾change改變",
-  "items": []
+  "intro": "海洋中的塑膠會分解成微小粒子，跑進食物鏈裡面。",
+  "items": [
+   {
+    "word": "done",
+    "zh": "完成",
+    "ex": [
+     {
+      "en": "Are you done drinking?",
+      "zh": "你喝完了嗎?"
+     },
+     {
+      "en": "Yeah. You want some water, too?",
+      "zh": "對啊，你也要喝點水嗎?"
+     },
+     {
+      "en": "No, I just want your bottle.",
+      "zh": "不，我只要你的瓶子。"
+     }
+    ],
+    "t": 189.72
+   },
+   {
+    "word": "recycle",
+    "zh": "回收",
+    "ex": [
+     {
+      "en": "Hey, you threw it away!",
+      "zh": "你把它扔掉了!"
+     },
+     {
+      "en": "No, I'm just having it recycled.",
+      "zh": "沒有，我只是回收它。"
+     },
+     {
+      "en": "By tossing it in the trash?",
+      "zh": "扔進垃圾裡回收?"
+     }
+    ],
+    "t": 202.22
+   },
+   {
+    "word": "trash",
+    "zh": "垃圾",
+    "ex": [
+     {
+      "en": "That's not a trash bin.",
+      "zh": "那不是垃圾桶。"
+     },
+     {
+      "en": "It's a bag for empty bottles.",
+      "zh": "是放空瓶子的袋子。"
+     },
+     {
+      "en": "But I may get thirsty later on.",
+      "zh": "可是我等一下也許會口渴。"
+     }
+    ],
+    "t": 214.3
+   },
+   {
+    "word": "change",
+    "zh": "改變",
+    "ex": [
+     {
+      "en": "You should bring your own water bottle.",
+      "zh": "你應該自己帶水。"
+     },
+     {
+      "en": "So you want to fix the Earth's problems now?",
+      "zh": "所以你現在要解決地球的問題啦?"
+     },
+     {
+      "en": "Just to make a small change.",
+      "zh": "只是做一點小小改變。"
+     },
+     {
+      "en": "",
+      "zh": "這些單字很常用。"
+     }
+    ],
+    "t": 231.54
+   }
+  ]
  },
  "quiz": [
   {
@@ -204,7 +287,7 @@
     "Forests"
    ],
    "a": 0,
-   "t": 266.72
+   "t": 267.16
   },
   {
    "q": "How small are microplastics?",
@@ -214,7 +297,7 @@
     "5 millimeters"
    ],
    "a": 2,
-   "t": 279.08
+   "t": 279.16
   },
   {
    "q": "How can we help fix the microplastics problem?",
@@ -224,9 +307,7 @@
     "Throw away plastic"
    ],
    "a": 0,
-   "t": 294.75
+   "t": 295.05
   }
- ],
- "show": "nfk",
- "aligned": 0.903
+ ]
 }

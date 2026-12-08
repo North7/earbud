@@ -276,20 +276,32 @@
  },
  "quiz": [
   {
-   "q": "What happened to the two men in the story? A: They went hiking too close to a river. B: They fell into a waterfall. C: They fell from their boat into a river.",
-   "opts": [],
+   "q": "What happened to the two men in the story?",
+   "opts": [
+    "They went hiking too close to a river.",
+    "They fell into a waterfall.",
+    "They fell from their boat into a river."
+   ],
    "a": 0,
    "t": 237.22
   },
   {
-   "q": "What did the five men want to look at? A: A strong river B: A nice waterfall C: A big mountain",
-   "opts": [],
+   "q": "What did the five men want to look at?",
+   "opts": [
+    "A strong river",
+    "A nice waterfall",
+    "A big mountain"
+   ],
    "a": 1,
    "t": 254.14
   },
   {
-   "q": "How did the five men save the two men? A: They used a large rope. B: They used a special machine. C: They used jackets and turbans.",
-   "opts": [],
+   "q": "How did the five men save the two men?",
+   "opts": [
+    "They used a large rope.",
+    "They used a special machine.",
+    "They used jackets and turbans."
+   ],
    "a": 2,
    "t": 267.63
   }

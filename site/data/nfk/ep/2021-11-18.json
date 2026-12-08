@@ -301,20 +301,32 @@
  },
  "quiz": [
   {
-   "q": "What food item is this story talking about? A: Hotdogs B: Hamburgers C: Ice cream",
-   "opts": [],
+   "q": "What food item is this story talking about?",
+   "opts": [
+    "Hotdogs",
+    "Hamburgers",
+    "Ice cream"
+   ],
    "a": 0,
    "t": 240.59
   },
   {
-   "q": "How are hotdogs bad for you? A: They shorten your healthy lifespan B: They cost too much C: They are food for real dogs",
-   "opts": [],
+   "q": "How are hotdogs bad for you?",
+   "opts": [
+    "They shorten your healthy lifespan",
+    "They cost too much",
+    "They are food for real dogs"
+   ],
    "a": 0,
    "t": 253.12
   },
   {
-   "q": "What is a healthier alternative to hot dogs? A: Pizza B: Peanut butter and jelly sandwiches C: Beef noodle soup",
-   "opts": [],
+   "q": "What is a healthier alternative to hot dogs?",
+   "opts": [
+    "Pizza",
+    "Peanut butter and jelly sandwiches",
+    "Beef noodle soup"
+   ],
    "a": 1,
    "t": 267.82
   }

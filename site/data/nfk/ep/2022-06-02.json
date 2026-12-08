@@ -257,20 +257,32 @@
  },
  "quiz": [
   {
-   "q": "How will this new rocket get into space? A: By spinning really fast on earth and then shooting up into the sky B: By using a new, super big engine C: By going underwater and then shooting up in the sky",
-   "opts": [],
+   "q": "How will this new rocket get into space?",
+   "opts": [
+    "By spinning really fast on earth and then shooting up into the sky",
+    "By using a new, super big engine",
+    "By going underwater and then shooting up in the sky"
+   ],
    "a": 0,
    "t": 233.18
   },
   {
-   "q": "How fast will the machine \"arm\" spin before letting the rocket go? A: 5,000 kilometers per hour B: 50 kilometers per hour C: 450,000 kilometers per hour",
-   "opts": [],
+   "q": "How fast will the machine \"arm\" spin before letting the rocket go?",
+   "opts": [
+    "5,000 kilometers per hour",
+    "50 kilometers per hour",
+    "450,000 kilometers per hour"
+   ],
    "a": 0,
    "t": 252.36
   },
   {
-   "q": "What does spinning really fast do? A: It gives things more energy B: It makes you happy C: It makes things go slower",
-   "opts": [],
+   "q": "What does spinning really fast do?",
+   "opts": [
+    "It gives things more energy",
+    "It makes you happy",
+    "It makes things go slower"
+   ],
    "a": 0,
    "t": 269.9
   }

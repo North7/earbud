@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "Why are iguanas \"invaders\"? A: Because Taiwan is not their home B: Because iguanas like fighting C: Because of the weather in Pingtung",
-   "opts": [],
+   "q": "Why are iguanas \"invaders\"?",
+   "opts": [
+    "Because Taiwan is not their home",
+    "Because iguanas like fighting",
+    "Because of the weather in Pingtung"
+   ],
    "a": 0,
    "t": 236.74
   },
   {
-   "q": "Why is it bad to bring animals to a place they don't belong? A: Because the animals will miss their mommy B: Because these animals can hurt the environment C: Because they look like little dinosaurs",
-   "opts": [],
+   "q": "Why is it bad to bring animals to a place they don't belong?",
+   "opts": [
+    "Because the animals will miss their mommy",
+    "Because these animals can hurt the environment",
+    "Because they look like little dinosaurs"
+   ],
    "a": 1,
    "t": 252.72
   },
   {
-   "q": "Where do iguanas come from? A: China B: India C: South America",
-   "opts": [],
+   "q": "Where do iguanas come from?",
+   "opts": [
+    "China",
+    "India",
+    "South America"
+   ],
    "a": 2,
    "t": 272.72
   }

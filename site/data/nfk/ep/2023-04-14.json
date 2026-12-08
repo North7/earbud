@@ -332,20 +332,32 @@
  },
  "quiz": [
   {
-   "q": "What is the world's biggest fishing lake? A: The Tonle Pod B: The Tonle Sap C: The Toilet Sap",
-   "opts": [],
+   "q": "What is the world's biggest fishing lake?",
+   "opts": [
+    "The Tonle Pod",
+    "The Tonle Sap",
+    "The Toilet Sap"
+   ],
    "a": 1,
    "t": 251.66
   },
   {
-   "q": "Where are these floating villages? A: On the water B: In the sky C: In trees",
-   "opts": [],
+   "q": "Where are these floating villages?",
+   "opts": [
+    "On the water",
+    "In the sky",
+    "In trees"
+   ],
    "a": 0,
    "t": 264.91
   },
   {
-   "q": "How many HandyPods are on the lake now? A: 100 B: 200 C: 300",
-   "opts": [],
+   "q": "How many HandyPods are on the lake now?",
+   "opts": [
+    "100",
+    "200",
+    "300"
+   ],
    "a": 0,
    "t": 277.62
   }

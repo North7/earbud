@@ -5,367 +5,364 @@
  "zh": "K*News for Kids 文字檔 (國小) Do you remember? 大家還記得藝術家 Haaning嗎? Haaning是一位藝術家。博物館請他用畫來表達人對工作的想法。 人們工作是為了賺錢，所以Haaning想要把真的錢呈現在作品裡。 Haaning為了作品， 向博物館借了將近250萬台幣! Haaning寄了作品給博物館，但是……是空白的! 錢都到哪裡去了? Haaning把作品取名為「拿了錢就跑」，他還真的這麼做! 博物館仍然展出Haaning的作品，但他們想要把錢拿回來。法官說Haaning必須還錢，可是他覺得把錢拿走，就是那個作品的藝術! 拿錢就跑的藝術家，算不算是騙人? 1.    art 藝術。 I went to this art show last night… 我昨晚去看了藝術展。 Did you buy any artwork? 有沒有買藝術作品? No, but I did talk with some artists. 不過我有跟一些藝術家聊天。 2.    make money 賺錢。 That's nice. 真不錯。 Yeah, and some of them told me they were making good money. 對，而且有些跟我說他們賺得不少。 3.    dollar 元。 I thought most artists were poor. 我以為大部分藝術家都很窮。 I know, right? 我知道。But some could sell a painting at 500-thousand NT dollars. 但是他們有人一幅畫可以賣到五十萬台幣。 4.    tell 告訴。 One artist told me she got one million NT. 一位藝術家告訴我她賺了一百萬。 Oh, why did I stop my drawing lessons? 我怎麼會停止我的畫畫課? 一起來讀單字。art藝術 make money賺錢 dollar元 tell告訴",
  "en": "________________________________ Hey, news fans! Two years ago we told you about an artist named Haaning. You don't!? That's okay. Two years is a long time! Here, I'll help … A museum asked Haaning to make art. It wanted the art to show people's feelings about work. People work to make money. So Haaning wanted money in his art. He didn't want to use paint or pencils. He wanted to use real money! The museum lent Haaning money for his art. He got almost two and a half million Taiwan dollars! Then Haaning gave the museum his art. It showed… nothing! Where was the money?! Haaning called his art \"Take the Money and Run\". That's what he did! He took the money and ran! The museum put Haaning's art in a show. But it wanted its money back too. This year, a judge said Haaning has to give the money back. Haaning doesn't want to. He says taking the money was the art! Is the judge right? What do you think? Whose money is it? Haaning's or the museum's? ________________________________________ Vocabulary Wow! ________________________________________ Quiz 1.    What did Haaning want to make his art with? A: Paint B: Pencils C: Money 2.    What did Haaning call his art? A: \"Lots of Money\" B: \"Real Money\" C: \"Take the Money and Run\" 3.    Who said Haaning had to give the money back? A: News fans B: A judge C: An artist Answers 1.    C 2.    C 3.    B -- Hosting provided by SoundOn",
  "rssTitle": "Judge Says Artist Can't Take the Money and Run",
- "title": "Millions of Bees Fall Off Truck",
+ "show": "nfk",
+ "aligned": 0.913,
+ "title": "Judge Says Artist Can't Take the Money and Run",
  "story": [
   {
    "paras": [
     [
-     "Do you like bees?",
-     "I think you said \"no!\"",
-     "What about five million bees?"
+     "Hey, news fans!",
+     "Two years ago we told you about an artist named Haaning."
+    ],
+    [
+     "Do you remember? 大家還記得藝術家 Haaning嗎?"
+    ],
+    [
+     "You don't!?",
+     "That's okay.",
+     "Two years is a long time!",
+     "Here, I'll help …"
+    ],
+    [
+     "A museum asked Haaning to make art."
+    ],
+    [
+     "It wanted the art to show people's feelings about work."
     ]
    ],
-   "zh": "That's a lot of bees! 你喜歡蜜蜂嗎? 那五百萬隻蜜蜂呢?",
+   "zh": "Haaning是一位藝術家。博物館請他用畫來表達人對工作的想法。",
    "t": [
     [
-     26.08,
-     35.86,
-     40.75
+     19.58,
+     21.28
+    ],
+    [
+     26.08
+    ],
+    [
+     28.64,
+     31.88,
+     33.3,
+     35.52
+    ],
+    [
+     38.06
+    ],
+    [
+     41.52
     ]
    ],
    "e": [
     [
-     27.47,
-     40.75,
-     43.2
+     20.97,
+     25.83
+    ],
+    [
+     27.51
+    ],
+    [
+     31.85,
+     33.13,
+     35.52,
+     37.11
+    ],
+    [
+     41.21
+    ],
+    [
+     46.21
     ]
    ]
   },
   {
    "paras": [
     [
-     "These bees were in wooden boxes.",
-     "The boxes were on a big truck."
+     "People work to make money.",
+     "So Haaning wanted money in his art."
     ],
     [
-     "But the boxes fell off the truck and onto the road!"
-    ],
-    [
-     "The bees flew out of the boxes!",
-     "One man said the bees made the sky black."
+     "He didn't want to use paint or pencils.",
+     "He wanted to use real money!"
     ]
    ],
-   "zh": "那些蜜蜂都裝在木箱裡，放在一輛大卡車上。但是卡車開到半路，木箱掉出車外，裡面的蜜蜂通通都飛了出來，甚至遮蔽了天空。",
+   "zh": "人們工作是為了賺錢，所以Haaning想要把真的錢呈現在作品裡。",
    "t": [
     [
-     43.2,
-     44.42
+     54.56,
+     56.34
     ],
     [
-     45.03
-    ],
-    [
-     45.33,
-     45.49
+     59.72,
+     62.66
     ]
    ],
    "e": [
     [
-     44.42,
-     45.03
+     56.34,
+     59.63
     ],
     [
-     45.53
-    ],
-    [
-     45.83,
-     45.99
+     62.66,
+     64.95
     ]
    ]
   },
   {
    "paras": [
     [
-     "The police didn't know how to help!",
-     "They sat in their cars to stay safe."
-    ],
-    [
-     "They called beekeepers for help."
+     "The museum lent Haaning money for his art.",
+     "He got almost two and a half million Taiwan dollars!"
     ]
    ],
-   "zh": "警察不知道該怎麼辦，他們躲在車子裡，打電話請養蜂人幫忙。",
+   "zh": "Haaning為了作品， 向博物館借了將近250萬台幣!",
    "t": [
     [
-     45.56,
-     45.6
-    ],
-    [
-     45.62
+     73.02,
+     76.86
     ]
    ],
    "e": [
     [
-     46.06,
-     46.1
-    ],
-    [
-     46.12
+     76.63,
+     80.87
     ]
    ]
   },
   {
    "paras": [
     [
-     "Many beekeepers came.",
-     "They put on beekeeper clothing.",
-     "It helps to stop bee stings."
-    ],
-    [
-     "Then they fixed the wooden boxes.",
-     "The boxes were the bees' homes.",
-     "The bees saw their homes again.",
-     "The beekeepers helped five million bees fly into the boxes."
+     "Then Haaning gave the museum his art.",
+     "It showed... nothing!",
+     "Where was the money?!"
     ]
    ],
-   "zh": "養蜂人穿上防護衣，把木箱修好，那是蜜蜂的家。在養蜂人幫忙之下，蜜蜂通通飛回了木箱裡。",
+   "zh": "Haaning寄了作品給博物館，但是……是空白的! 錢都到哪裡去了?",
    "t": [
     [
-     45.63,
-     45.64,
-     45.64
-    ],
-    [
-     45.64,
-     45.64,
-     45.64,
-     45.64
+     88.84,
+     91.9,
+     94.74
     ]
    ],
    "e": [
     [
-     46.13,
-     46.14,
-     46.14
-    ],
-    [
-     46.14,
-     46.14,
-     46.14,
-     46.14
+     91.81,
+     94.23,
+     96.17
     ]
    ]
   },
   {
    "paras": [
     [
-     "No one was badly hurt.",
-     "But one beekeeper got sixty bee stings!",
-     "Ouch!"
-    ],
-    [
-     "Some people don't like bees.",
-     "They think bees are scary.",
-     "But bees are important."
-    ],
-    [
-     "Honey bees are very important.",
-     "These bees were honeybees."
-    ],
-    [
-     "Honey bees help flowers and other plants grow.",
-     "And they make honey for us!"
+     "Haaning called his art \"Take the Money and Run\".",
+     "That's what he did!",
+     "He took the money and ran!"
     ]
    ],
-   "zh": "有一些人不喜歡蜜蜂，但蜜蜂很重要，牠們幫忙傳播花粉，也會做蜂蜜。",
+   "zh": "Haaning把作品取名為「拿了錢就跑」，他還真的這麼做!",
    "t": [
     [
-     45.64,
-     45.64,
-     45.64
-    ],
-    [
-     45.64,
-     45.64,
-     45.64
-    ],
-    [
-     45.64,
-     45.64
-    ],
-    [
-     45.64,
-     45.64
+     96.26,
+     107.7,
+     109.48
     ]
    ],
    "e": [
     [
-     46.14,
-     46.14,
-     46.14
-    ],
-    [
-     46.14,
-     46.14,
-     46.14
-    ],
-    [
-     46.14,
-     46.14
-    ],
-    [
-     46.14,
-     46.14
+     107.35,
+     109.23,
+     111.99
     ]
    ]
   },
   {
    "paras": [
     [
-     "Five million bees fell off a truck.",
-     "Beekeepers saved them!",
-     "Sweet!"
+     "The museum put Haaning's art in a show.",
+     "But it wanted its money back too."
+    ],
+    [
+     "This year, a judge said Haaning has to give the money back."
+    ],
+    [
+     "Haaning doesn't want to.",
+     "He says taking the money was the art!"
+    ]
+   ],
+   "zh": "博物館仍然展出Haaning的作品，但他們想要把錢拿回來。法官說Haaning必須還錢，可是他覺得把錢拿走，就是那個作品的藝術!",
+   "t": [
+    [
+     118.82,
+     121.8
+    ],
+    [
+     124.6
+    ],
+    [
+     130.68,
+     132.28
+    ]
+   ],
+   "e": [
+    [
+     121.79,
+     124.6
+    ],
+    [
+     130.39
+    ],
+    [
+     132.27,
+     136.39
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Is the judge right?",
+     "What do you think?",
+     "Whose money is it?",
+     "Haaning's or the museum's?"
     ]
    ],
    "zh": "",
    "t": [
     [
-     45.64,
-     45.64,
-     45.64
+     150.54,
+     152.82,
+     154.72,
+     156.42
     ]
    ],
    "e": [
     [
-     46.14,
-     46.14,
-     46.14
+     152.82,
+     154.67,
+     156.27,
+     158.03
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "五百萬隻蜜蜂在空中飛舞，這個景象一定很壯觀!",
+  "intro": "拿錢就跑的藝術家，算不算是騙人?",
   "items": [
    {
-    "word": "honey",
-    "zh": "蜂蜜",
+    "word": "art",
+    "zh": "藝術",
     "ex": [
      {
-      "en": "Look at those bees… They're collecting nectar!",
-      "zh": "你看那些蜜蜂，牠們正在吸花蜜!"
+      "en": "I went to this art show last night…",
+      "zh": "我昨晚去看了藝術展。"
      },
      {
-      "en": "And they'll turn nectar into honey.",
-      "zh": "牠們會把花蜜變成蜂蜜。"
+      "en": "Did you buy any artwork?",
+      "zh": "有沒有買藝術作品?"
      },
      {
-      "en": "How very clever!",
-      "zh": "真是聰明!"
+      "en": "No, but I did talk with some artists.",
+      "zh": "不過我有跟一些藝術家聊天。"
      }
     ],
-    "t": 45.64
+    "t": 165.02
    },
    {
-    "word": "scary",
-    "zh": "讓人害怕的",
+    "word": "make money",
+    "zh": "賺錢",
     "ex": [
      {
-      "en": "Oh, they're coming my way.",
-      "zh": "牠們往我這裡來了。"
+      "en": "That's nice.",
+      "zh": "真不錯。"
      },
      {
-      "en": "I'd better stay away.",
-      "zh": "我最好躲開。"
-     },
-     {
-      "en": "Bees are a little scary to me.",
-      "zh": "蜜蜂有點兒讓我害怕。"
-     }
-    ],
-    "t": 45.64
-   },
-   {
-    "word": "sting",
-    "zh": "叮咬",
-    "ex": [
-     {
-      "en": "You've gotten bee stings before?",
-      "zh": "你有被蜂螫過嗎?"
-     },
-     {
-      "en": "Yeah, I got stung when I was little.",
-      "zh": "有，我小時候被蜜蜂叮過。"
-     },
-     {
-      "en": "I cried and cried.",
-      "zh": "我哭了又哭。"
-     }
-    ],
-    "t": 45.64
-   },
-   {
-    "word": "sweet",
-    "zh": "甜的",
-    "ex": [
-     {
-      "en": "Then you should eat more honey now.",
-      "zh": "那你現在應該多吃蜂蜜。"
-     },
-     {
-      "en": "Oh, yes, my favorite sweet stuff is honey cake.",
+      "en": "Yeah, and some of them told me they were making good money.",
       "zh": ""
      },
      {
       "en": "",
-      "zh": "沒錯，我最愛的甜食就是蜂蜜蛋糕。"
-     },
-     {
-      "en": "Do you like honey?",
-      "zh": ""
-     },
-     {
-      "en": "honey",
-      "zh": "蜂蜜"
-     },
-     {
-      "en": "scary",
-      "zh": "讓人害怕的"
-     },
-     {
-      "en": "sting",
-      "zh": "叮咬"
-     },
-     {
-      "en": "sweet",
-      "zh": "甜的"
+      "zh": "對，而且有些跟我說他們賺得不少。"
      }
     ],
-    "t": 148.5
+    "t": 182.22
+   },
+   {
+    "word": "dollar",
+    "zh": "元",
+    "ex": [
+     {
+      "en": "I thought most artists were poor.",
+      "zh": "我以為大部分藝術家都很窮。"
+     },
+     {
+      "en": "I know, right?",
+      "zh": "我知道。But some could sell a painting at 500-thousand NT"
+     },
+     {
+      "en": "dollars.",
+      "zh": "但是他們有人一幅畫可以賣到五十萬台幣。"
+     },
+     {
+      "en": "Wow!",
+      "zh": ""
+     }
+    ],
+    "t": 195.64
+   },
+   {
+    "word": "tell",
+    "zh": "告訴",
+    "ex": [
+     {
+      "en": "One artist told me she got one million NT.",
+      "zh": "一位藝術家告訴我她賺了一百萬。"
+     },
+     {
+      "en": "Oh, why did I stop my drawing lessons?",
+      "zh": "我怎麼會停止我的畫畫課?"
+     },
+     {
+      "en": "",
+      "zh": "一起來讀單字。art藝術 make money賺錢 dollar元 tell告訴"
+     }
+    ],
+    "t": 214.88
    }
   ]
  },
  "quiz": [
   {
-   "q": "How many millions of bees were on the truck?",
+   "q": "What did Haaning want to make his art with?",
    "opts": [
-    "1",
-    "5",
-    "10"
+    "Paint",
+    "Pencils",
+    "Money"
    ],
-   "a": 1,
-   "t": 285.47
+   "a": 2,
+   "t": 249.64
   },
   {
-   "q": "What did the bees do?",
+   "q": "What did Haaning call his art?",
    "opts": [
-    "Sat in cars",
-    "Made the sky dark",
-    "Called beekeepers"
+    "\"Lots of Money\"",
+    "\"Real Money\"",
+    "\"Take the Money and Run\""
    ],
-   "a": 1,
-   "t": 285.47
+   "a": 2,
+   "t": 261.22
   },
   {
-   "q": "What did the beekeepers do first?",
+   "q": "Who said Haaning had to give the money back?",
    "opts": [
-    "Fixed the boxes",
-    "Put on beekeeper clothing",
-    "Helped the bees fly home"
+    "News fans",
+    "A judge",
+    "An artist"
    ],
    "a": 1,
-   "t": 285.47
+   "t": 275.27
   }
  ],
- "show": "nfk",
- "aligned": 0.03
+ "srcDate": "2023-10-12"
 }

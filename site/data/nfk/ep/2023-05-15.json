@@ -298,20 +298,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of dog has long, gold hair? A: Golden Bell B: Golden Horse C: Golden Retriever",
-   "opts": [],
+   "q": "What kind of dog has long, gold hair?",
+   "opts": [
+    "Golden Bell",
+    "Golden Horse",
+    "Golden Retriever"
+   ],
    "a": 2,
    "t": 250.08
   },
   {
-   "q": "Who do guide dogs keep safe? A: Working people B: Blind people C: Beautiful people",
-   "opts": [],
+   "q": "Who do guide dogs keep safe?",
+   "opts": [
+    "Working people",
+    "Blind people",
+    "Beautiful people"
+   ],
    "a": 1,
    "t": 263.02
   },
   {
-   "q": "How many people in Taiwan are blind or can't see very well? A: 33 B: 32,000 C: 60,000",
-   "opts": [],
+   "q": "How many people in Taiwan are blind or can't see very well?",
+   "opts": [
+    "33",
+    "32,000",
+    "60,000"
+   ],
    "a": 2,
    "t": 274.66
   }

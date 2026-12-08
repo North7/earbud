@@ -277,20 +277,32 @@
  },
  "quiz": [
   {
-   "q": "Why did the Legos fall into the ocean? A: A kid threw them in B: A wave pushed containers off a ship C: An airplane full of Legos crashed into it",
-   "opts": [],
+   "q": "Why did the Legos fall into the ocean?",
+   "opts": [
+    "A kid threw them in",
+    "A wave pushed containers off a ship",
+    "An airplane full of Legos crashed into it"
+   ],
    "a": 1,
    "t": 238.5
   },
   {
-   "q": "What do some people in the UK like to do? A: They like to hunt for Legos on the beach B: They like to play with Legos under the ocean C: They like to find huge waves of Legos",
-   "opts": [],
+   "q": "What do some people in the UK like to do?",
+   "opts": [
+    "They like to hunt for Legos on the beach",
+    "They like to play with Legos under the ocean",
+    "They like to find huge waves of Legos"
+   ],
    "a": 0,
    "t": 254.16
   },
   {
-   "q": "How long can plastic stay in the ocean? A: Not long. Maybe for one year B: Super long. Maybe for 1000 years! C: A little long. Maybe 25 years",
-   "opts": [],
+   "q": "How long can plastic stay in the ocean?",
+   "opts": [
+    "Not long. Maybe for one year",
+    "Super long. Maybe for 1000 years!",
+    "A little long. Maybe 25 years"
+   ],
    "a": 1,
    "t": 271.58
   }

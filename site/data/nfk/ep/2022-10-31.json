@@ -300,20 +300,32 @@
  },
  "quiz": [
   {
-   "q": "Where did the man get the pumpkin from? A: He bought it at a store B: He found it near a river C: He grew it in his garden",
-   "opts": [],
+   "q": "Where did the man get the pumpkin from?",
+   "opts": [
+    "He bought it at a store",
+    "He found it near a river",
+    "He grew it in his garden"
+   ],
    "a": 2,
    "t": 243.94
   },
   {
-   "q": "What record did he break? A: Growing the biggest pumpkin in America B: Traveling the farthest in a pumpkin boat C: Eating the most pumpkin pie",
-   "opts": [],
+   "q": "What record did he break?",
+   "opts": [
+    "Growing the biggest pumpkin in America",
+    "Traveling the farthest in a pumpkin boat",
+    "Eating the most pumpkin pie"
+   ],
    "a": 1,
    "t": 258.29
   },
   {
-   "q": "How far did he paddle in the pumpkin? A: About 40 kilometers B: About 60 kilometers C: Nearly 400 kilometers",
-   "opts": [],
+   "q": "How far did he paddle in the pumpkin?",
+   "opts": [
+    "About 40 kilometers",
+    "About 60 kilometers",
+    "Nearly 400 kilometers"
+   ],
    "a": 1,
    "t": 274.06
   }

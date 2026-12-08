@@ -235,6 +235,17 @@ def main():
                 if m2 is not None:
                     print(f"  ↺ {ep['date']} 這天頁面上的字稿不是這集（只對上 {m:.0%}），改用 {ep['srcDate']} 頁面上的那份", flush=True)
                     m = m2
+            if m < 0.3 and len(words) > 200:  # 音檔確實聽得到很多字，才算字稿錯
+                # 前後一週都找不到對得上的字稿：這天頁面上的是別集的字稿，與其放錯的，不如只放音檔。
+                # 記進 missing.json，fetch.py 三天內還會再查（ICRT 之後補上就會抓到），之後不再查。
+                show_dir = f.parent.parent
+                miss_file = show_dir / "missing.json"
+                missing = json.loads(miss_file.read_text("utf-8")) if miss_file.exists() else {}
+                missing[ep["date"]] = 1
+                miss_file.write_text(json.dumps(missing, sort_keys=True), "utf-8")
+                f.unlink()
+                print(f"  ✗ {show_dir.name} {ep['date']} 字稿不是這集、也找不到對的（只對上 {m:.0%}），先拿掉字稿、只放音檔", flush=True)
+                continue
         except Exception as e:
             print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
             ep["align_fail"] = ep.get("align_fail", 0) + 1

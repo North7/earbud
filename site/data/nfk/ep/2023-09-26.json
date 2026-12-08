@@ -5,345 +5,341 @@
  "zh": "Can you teach birds where to fly? One man in Europe does that. But why does he do that? 你能教鳥類往哪裡飛嗎? 歐洲有個人就這麼做，為什麼呢? Mr. Fritz worries about one kind of bird. There are not many of them. They live in Europe in the spring and summer. But the winter is cold there. So the birds fly to warm countries in the fall. Fritz先生很擔心一種數量不多的鳥類。這種鳥在春天跟夏天住在歐洲，秋天會飛往溫暖的國家避冬。 But Europe is getting hotter. The birds stay one month longer. Then they fly to warm countries. They fly over tall mountains. 但歐洲現在越來越熱。那些鳥會多待一個月才會越過高山，飛往溫暖的國家。 But winter is coming. There’s snow on the mountains. The birds can’t find much food in the snow. 但冬天就快到了。高山上都是雪，牠們沒辦法找到足夠的食物。 The birds need to fly to warm countries. But they need to eat too! So Mr. Fritz teaches them where to fly. How does he do that? He flies a very small plane. The birds fly after him. But why do they do that? 牠們需要到溫暖的國家，但也需要食物! 所以Fritz先生開著一台小飛機，讓這些鳥跟著他。 Well, these birds know Mr. Fritz. They think he’s their dad! The new way is long. But it doesn’t go over mountains. The birds can find food! 這些鳥把Fritz先生當作鳥爸爸。雖然新的飛行路線很長，但不需要飛過高山。牠們就可以找到食物了! Fritz先生當鳥爸爸，帶領稀有鳥類飛越不同的路線。 1. winter 冬天 Winter is the best season for traveling! 冬天是旅行最好的季節。 That’s true if you’re going to warm countries. 真的，假如你是去溫暖國家的話。 Like Thailand. 比如說泰國。 2. snow 雪 Why? I like to see snow up on the mountains. 為什麼? 我喜歡在山上賞雪。 It’s fun to dress in warm clothes in cold weather. 在冷天氣穿厚衣服很好玩。 3. Europe 歐洲 So you’re thinking about Europe? 所以你在考慮歐洲? Maybe. I’ve always wanted to see Iceland. 也許吧，我一直想去看看冰島。 4. cold 寒冷的 Iceland is too cold! 冰島太冷了! It would be a good place to be in summertime. 它夏天時會是個好地方。 winter冬天 snow雪 Europe歐洲 cold寒冷的",
  "en": "Mr. Fritz flies to teach birds where to fly! Good job! ---------------------------------------------------------------------------------------------------------------- Vocabulary Do you like winter? Let’s read the words. ---------------------------------------------------------------------------------------------------------------- Quiz 1. What does Mr. Fritz teach the birds? a. How to fly b. Where to fly c. When to fly 2. Which is true about Mr. Fritz? a. He doesn’t like birds. b. He lives in the U.S.A. c. He flies a small plane. 3. What is true about the new way? a. It is long. b. It goes over mountains. c. It has no food for birds to find. Answers: 1. b 2. c 3. a -- Hosting provided by SoundOn",
  "rssTitle": "Mr. Fritz Flies to Teach Birds",
- "title": "Octopuses Use Hot Water For Eggs",
+ "show": "nfk",
+ "aligned": 0.975,
+ "title": "Mr. Fritz Flies to Teach Birds",
  "story": [
   {
    "paras": [
     [
-     "Hi everyone.",
-     "Do you know what an octopus is?",
-     "It's an animal.",
-     "It has a big head and eight long arms.",
-     "It lives in the ocean.",
-     "Scientists say octopuses are smart."
+     "Can you teach birds where to fly?",
+     "One man in Europe does that.",
+     "But why does"
     ]
    ],
-   "zh": "你知道章魚嗎? 這是一種住在海裡的動物，科學家說牠們很聰明。",
+   "zh": "he do that? 你能教鳥類往哪裡飛嗎? 歐洲有個人就這麼做，為什麼呢?",
    "t": [
     [
-     113.63,
-     227.26,
-     246.4,
-     255.97,
-     265.54,
-     265.54
+     21.84,
+     25.06,
+     27.22
     ]
    ],
    "e": [
     [
-     227.26,
-     229.83,
-     255.97,
-     265.54,
-     266.04,
-     266.04
+     24.77,
+     27.22,
+     28.67
     ]
    ]
   },
   {
    "paras": [
     [
-     "A scientist wanted to study other animals.",
-     "She went to the ocean near"
-    ],
-    [
-     "California.",
-     "But she got a big surprise.",
-     "There were thousands of octopuses there.",
-     "It was the biggest octopus group in the world!",
-     "Many were keeping their eggs safe."
+     "Mr.",
+     "Fritz worries about one kind of bird.",
+     "There are not many of them.",
+     "They live in Europe in the spring and summer.",
+     "But the winter is cold there.",
+     "So the birds fly to warm countries in the fall."
     ]
    ],
-   "zh": "有一位科學家在加州附近的海域，發現世界最大群的章魚! 這些章魚正在保護牠們的卵。",
+   "zh": "Fritz先生很擔心一種數量不多的鳥類。這種鳥在春天跟夏天住在歐洲，秋天會飛往溫暖的國家避冬。",
    "t": [
     [
-     265.54,
-     265.54
-    ],
-    [
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54
+     30.68,
+     36.78,
+     39.66,
+     41.62,
+     44.78,
+     46.96
     ]
    ],
    "e": [
     [
-     266.04,
-     266.04
-    ],
-    [
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04
+     34.11,
+     39.51,
+     41.62,
+     44.73,
+     46.96,
+     51.65
     ]
    ]
   },
   {
    "paras": [
     [
-     "Another scientist saw the octopuses later.",
-     "He had a question.",
-     "Why were so many octopuses there?",
-     "Scientists studied the octopuses.",
-     "They studied the eggs.",
-     "They studied the water.",
-     "They found the answer!"
+     "But Europe is getting hotter.",
+     "The birds stay one month longer.",
+     "Then they fly to warm countries.",
+     "They fly over tall mountains."
     ]
    ],
-   "zh": "科學家疑惑那裡為什麼有那麼多章魚? 他們研究章魚、章魚卵和海水，他們找到了答案!",
+   "zh": "但歐洲現在越來越熱。那些鳥會多待一個月才會越過高山，飛往溫暖的國家。",
    "t": [
     [
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54
+     65.08,
+     67.1,
+     69.78,
+     72.5
     ]
    ],
    "e": [
     [
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04
+     67.01,
+     69.69,
+     72.23,
+     75.17
     ]
    ]
   },
   {
    "paras": [
     [
-     "Hot springs are there!",
-     "They're small openings in the earth.",
-     "Warm water comes out.",
-     "So... are the octopuses looking for food?",
-     "Are they relaxing?",
-     "Nope!"
-    ],
-    [
-     "They're using the warm water to help their eggs!"
+     "But winter is coming.",
+     "There's snow on the mountains.",
+     "The birds can't find much food in the snow."
     ]
    ],
-   "zh": "那裡有溫泉從海底冒出來，章魚利用這些溫泉的水幫助牠們孵化卵。",
+   "zh": "但冬天就快到了。高山上都是雪，牠們沒辦法找到足夠的食物。",
    "t": [
     [
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54
-    ],
-    [
-     265.54
+     85.78,
+     88.6,
+     90.92
     ]
    ],
    "e": [
     [
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04
-    ],
-    [
-     266.04
+     88.37,
+     90.55,
+     94.05
     ]
    ]
   },
   {
    "paras": [
     [
-     "Oceans are cold … *brrrrr*!",
-     "Octopus eggs take five to ten years to open in cold water.",
-     "But they take about two years to open in warm water!",
-     "Wow!",
-     "That's fast!"
+     "The birds need to fly to warm countries.",
+     "But they need to eat too!",
+     "So Mr."
+    ],
+    [
+     "Fritz teaches them where to fly.",
+     "How does he do that?",
+     "He flies a very small plane.",
+     "The birds fly after him.",
+     "But why do they do that?"
     ]
    ],
-   "zh": "章魚卵在寒冷的海水中需要五到十年才會孵化。但是在溫暖的海水裡，只需要兩年!",
+   "zh": "牠們需要到溫暖的國家，但也需要食物!所以Fritz先生開著一台小飛機，讓這些鳥跟著他。",
    "t": [
     [
-     265.54,
-     265.54,
-     265.54,
-     265.54,
-     265.54
+     101.1,
+     104.62,
+     106.46
+    ],
+    [
+     108.0,
+     110.54,
+     112.54,
+     115.58,
+     117.74
     ]
    ],
    "e": [
     [
-     266.04,
-     266.04,
-     266.04,
-     266.04,
-     266.04
+     104.62,
+     106.46,
+     107.97
+    ],
+    [
+     110.39,
+     112.19,
+     115.17,
+     117.65,
+     119.91
     ]
    ]
   },
   {
    "paras": [
     [
-     "These octopuses use hot springs for their eggs.",
-     "See?",
-     "Octopuses are very smart!"
+     "Well, these birds know Mr.",
+     "Fritz.",
+     "They think he's their dad!",
+     "The new way is long.",
+     "But it doesn't go over mountains.",
+     "The birds can find food!"
+    ]
+   ],
+   "zh": "這些鳥把Fritz先生當作鳥爸爸。雖然新的飛行路線很長，但不需要飛過高山。牠們就可以找到食物了!",
+   "t": [
+    [
+     129.84,
+     135.26,
+     135.3,
+     138.18,
+     139.58,
+     142.42
+    ]
+   ],
+   "e": [
+    [
+     135.26,
+     135.76,
+     138.09,
+     139.58,
+     142.01,
+     144.77
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Mr.",
+     "Fritz flies to teach birds where to fly!",
+     "Good job!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     265.54,
-     265.54,
-     265.54
+     156.9,
+     157.8,
+     160.82
     ]
    ],
    "e": [
     [
-     266.04,
-     266.04,
-     266.04
+     157.63,
+     160.82,
+     163.31
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "聰明的章魚，懂得利用海底溫泉來孵蛋。",
+  "intro": "Fritz先生當鳥爸爸，帶領稀有鳥類飛越不同的路線。",
   "items": [
    {
-    "word": "octopus",
-    "zh": "章魚",
+    "word": "winter",
+    "zh": "冬天",
     "ex": [
      {
-      "en": "Who will win the next World Cup?",
-      "zh": "下次世界盃足球賽誰會贏?"
+      "en": "Winter is the best season for traveling!",
+      "zh": "冬天是旅行最好的季節。"
      },
      {
-      "en": "I have no idea.",
-      "zh": "這我不知道。"
+      "en": "That's true if you're going to warm countries.",
+      "zh": "真的，假如你是去溫暖國家的話。"
      },
      {
-      "en": "You can ask an octopus.",
-      "zh": "你可以問問章魚。"
-     },
-     {
-      "en": "They usually have the right answer.",
-      "zh": "牠們通常有正確答案。"
+      "en": "Like Thailand.",
+      "zh": "比如說泰國。"
      }
     ],
-    "t": 265.54
+    "t": 167.3
    },
    {
-    "word": "surprise",
-    "zh": "驚奇",
+    "word": "snow",
+    "zh": "雪",
     "ex": [
      {
-      "en": "An octopus is for eating, not for answering questions.",
+      "en": "Why? I like to see snow up on the mountains.",
+      "zh": "為什麼? 我喜歡在山上賞雪。"
+     },
+     {
+      "en": "It's fun to dress in warm clothes in cold weather.",
+      "zh": "在冷天氣穿厚衣服很好玩。"
+     }
+    ],
+    "t": 187.34
+   },
+   {
+    "word": "Europe",
+    "zh": "歐洲",
+    "ex": [
+     {
+      "en": "So you're thinking about Europe?",
+      "zh": "所以你在考慮歐洲?"
+     },
+     {
+      "en": "Maybe. I've always wanted to see Iceland.",
+      "zh": "也許吧，我一直想去看看冰島。"
+     }
+    ],
+    "t": 202.36
+   },
+   {
+    "word": "cold",
+    "zh": "寒冷的",
+    "ex": [
+     {
+      "en": "Iceland is too cold!",
+      "zh": "冰島太冷了!"
+     },
+     {
+      "en": "It would be a good place to be in summertime.",
+      "zh": "它夏天時會是個好地方。"
+     },
+     {
+      "en": "Do you like winter? Let's read the words.",
       "zh": ""
      },
      {
-      "en": "",
-      "zh": "章魚是拿來吃的，不會回答問題。"
+      "en": "winter",
+      "zh": "冬天"
      },
      {
-      "en": "You're right. But they are full of surprises.",
-      "zh": "你說的對，但是牠們會讓人很驚訝。"
+      "en": "snow",
+      "zh": "雪"
+     },
+     {
+      "en": "Europe",
+      "zh": "歐洲"
+     },
+     {
+      "en": "cold",
+      "zh": "寒冷的"
      }
     ],
-    "t": 265.54
-   },
-   {
-    "word": "arm",
-    "zh": "手臂",
-    "ex": [
-     {
-      "en": "They can use tools, you know.",
-      "zh": "牠們會用工具呢。"
-     },
-     {
-      "en": "I know they can use their arms to open a jar.",
-      "zh": "我知道牠們會用觸手打開罐子。"
-     }
-    ],
-    "t": 265.54
-   },
-   {
-    "word": "use",
-    "zh": "使用",
-    "ex": [
-     {
-      "en": "They also use coconut shells as their home.",
-      "zh": "牠們還會用椰子殼當作自己家。"
-     },
-     {
-      "en": "I prefer cooking them with soy sauce.",
-      "zh": "我比較喜歡用醬油來煮章魚。"
-     },
-     {
-      "en": "",
-      "zh": "你喜歡吃章魚嗎?"
-     },
-     {
-      "en": "octopus",
-      "zh": "章魚"
-     },
-     {
-      "en": "surprise",
-      "zh": "驚奇"
-     },
-     {
-      "en": "arm",
-      "zh": "手臂"
-     },
-     {
-      "en": "use",
-      "zh": "使用"
-     }
-    ],
-    "t": 265.54
+    "t": 214.86
    }
   ]
  },
  "quiz": [
   {
-   "q": "What did the first scientist see in the ocean?",
+   "q": "What does Mr. Fritz teach the birds?",
    "opts": [
-    "Big animals",
-    "A big octopus group",
-    "Big octopus eggs"
+    "How to fly",
+    "Where to fly",
+    "When to fly"
    ],
    "a": 1,
-   "t": 265.54
+   "t": 247.08
   },
   {
-   "q": "What are the octopuses doing at the hot springs?",
+   "q": "Which is true about Mr. Fritz?",
    "opts": [
-    "Looking for food",
-    "Relaxing in hot water",
-    "Helping their eggs"
+    "He doesn't like birds.",
+    "He lives in the U.S.A.",
+    "He flies a small plane."
    ],
    "a": 2,
-   "t": 265.54
+   "t": 258.78
   },
   {
-   "q": "What takes about two years to open?",
+   "q": "What is true about the new way?",
    "opts": [
-    "Openings in the earth",
-    "Octopuses at hot springs",
-    "Octopus eggs in warm water"
+    "It is long.",
+    "It goes over mountains.",
+    "It has no food for birds to find."
    ],
-   "a": 2,
-   "t": 265.54
+   "a": 0,
+   "t": 273.63
   }
  ],
- "show": "nfk",
- "aligned": 0.016
+ "srcDate": "2023-09-27"
 }

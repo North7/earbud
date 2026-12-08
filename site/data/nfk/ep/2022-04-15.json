@@ -300,20 +300,32 @@
  },
  "quiz": [
   {
-   "q": "When does Easter happen? A: March B: April C: March or April",
-   "opts": [],
+   "q": "When does Easter happen?",
+   "opts": [
+    "March",
+    "April",
+    "March or April"
+   ],
    "a": 2,
    "t": 237.06
   },
   {
-   "q": "What do some parents buy for their kids for Easter? A: Chocolate bunnies B: Real rabbits C: Colorful baskets",
-   "opts": [],
+   "q": "What do some parents buy for their kids for Easter?",
+   "opts": [
+    "Chocolate bunnies",
+    "Real rabbits",
+    "Colorful baskets"
+   ],
    "a": 0,
    "t": 249.24
   },
   {
-   "q": "What special thing do people do with Easter eggs? A: Throw the eggs at each other B: Paint the eggs C: Step on the eggs",
-   "opts": [],
+   "q": "What special thing do people do with Easter eggs?",
+   "opts": [
+    "Throw the eggs at each other",
+    "Paint the eggs",
+    "Step on the eggs"
+   ],
    "a": 1,
    "t": 263.57
   }

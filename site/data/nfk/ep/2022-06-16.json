@@ -316,20 +316,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal is mentioned in this story? A: Ants B: Flies C: Bees",
-   "opts": [],
+   "q": "What kind of animal is mentioned in this story?",
+   "opts": [
+    "Ants",
+    "Flies",
+    "Bees"
+   ],
    "a": 2,
    "t": 246.06
   },
   {
-   "q": "What is special about this animal in Peru? A: They don't sting B: They don't sing C: They don't fly",
-   "opts": [],
+   "q": "What is special about this animal in Peru?",
+   "opts": [
+    "They don't sting",
+    "They don't sing",
+    "They don't fly"
+   ],
    "a": 0,
    "t": 258.84
   },
   {
-   "q": "What do people in Peru use honey for? A: Food and medicine B: To power their cars C: To wash their hair",
-   "opts": [],
+   "q": "What do people in Peru use honey for?",
+   "opts": [
+    "Food and medicine",
+    "To power their cars",
+    "To wash their hair"
+   ],
    "a": 0,
    "t": 272.66
   }

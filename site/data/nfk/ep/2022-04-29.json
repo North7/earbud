@@ -314,20 +314,32 @@
  },
  "quiz": [
   {
-   "q": "What does 'VR' mean? A: Virtual Reality B: Violin Robot C: Very Rabbit",
-   "opts": [],
+   "q": "What does 'VR' mean?",
+   "opts": [
+    "Virtual Reality",
+    "Violin Robot",
+    "Very Rabbit"
+   ],
    "a": 0,
    "t": 239.9
   },
   {
-   "q": "What is one VR company making now? A: An armband that lets you go underwater B: An armband that lets you feel pain C: A headband that lets you feel happy",
-   "opts": [],
+   "q": "What is one VR company making now?",
+   "opts": [
+    "An armband that lets you go underwater",
+    "An armband that lets you feel pain",
+    "A headband that lets you feel happy"
+   ],
    "a": 1,
    "t": 252.34
   },
   {
-   "q": "Why do people like VR games? A: Because you feel like you are inside the game B: Because they like to feel pain C: Because they want to wear a mask on their eyes",
-   "opts": [],
+   "q": "Why do people like VR games?",
+   "opts": [
+    "Because you feel like you are inside the game",
+    "Because they like to feel pain",
+    "Because they want to wear a mask on their eyes"
+   ],
    "a": 0,
    "t": 269.06
   }

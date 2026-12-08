@@ -326,20 +326,32 @@
  },
  "quiz": [
   {
-   "q": "What is Mo's job? A: dog talker B: dog washer C: dog walker",
-   "opts": [],
+   "q": "What is Mo's job?",
+   "opts": [
+    "dog talker",
+    "dog washer",
+    "dog walker"
+   ],
    "a": 2,
    "t": 240.23
   },
   {
-   "q": "What do the dogs do on the bus? A: Sit with a kid B: Sit on their own seats C: Sit under the seats",
-   "opts": [],
+   "q": "What do the dogs do on the bus?",
+   "opts": [
+    "Sit with a kid",
+    "Sit on their own seats",
+    "Sit under the seats"
+   ],
    "a": 1,
    "t": 252.39
   },
   {
-   "q": "Why do the dogs go to the trail? A: To be bored B: To wear a seat belt C: To go on a walk",
-   "opts": [],
+   "q": "Why do the dogs go to the trail?",
+   "opts": [
+    "To be bored",
+    "To wear a seat belt",
+    "To go on a walk"
+   ],
    "a": 2,
    "t": 267.31
   }

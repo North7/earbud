@@ -270,21 +270,33 @@
  },
  "quiz": [
   {
-   "q": "Where is the company that wants to make robot unicorns? A: India B: Japan C: China",
-   "opts": [],
-   "a": -1,
+   "q": "Where is the company that wants to make robot unicorns?",
+   "opts": [
+    "India",
+    "Japan",
+    "China"
+   ],
+   "a": 2,
    "t": 239.72
   },
   {
-   "q": "Why will the robot unicorn be \"smart\"? A: Because it went to school for a long time B: Because all unicorns are super smart! C: Because it has special computers and cameras inside",
-   "opts": [],
-   "a": -1,
+   "q": "Why will the robot unicorn be \"smart\"?",
+   "opts": [
+    "Because it went to school for a long time",
+    "Because all unicorns are super smart!",
+    "Because it has special computers and cameras inside"
+   ],
+   "a": 2,
    "t": 253.91
   },
   {
-   "q": "What else might the robot unicorn be able to do? A: Fly B: Swim C: Talk",
-   "opts": [],
-   "a": -1,
+   "q": "What else might the robot unicorn be able to do?",
+   "opts": [
+    "Fly",
+    "Swim",
+    "Talk"
+   ],
+   "a": 2,
    "t": 274.02
   }
  ],

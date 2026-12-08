@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "How does animal leather hurt the earth? A: Making it uses bad chemicals B: Making it takes 100 years C: Making it means bigger typhoons",
-   "opts": [],
+   "q": "How does animal leather hurt the earth?",
+   "opts": [
+    "Making it uses bad chemicals",
+    "Making it takes 100 years",
+    "Making it means bigger typhoons"
+   ],
    "a": 0,
    "t": 244.76
   },
   {
-   "q": "What are scientists using to make new leather? A: Mushrooms B: Fried rice C: Frogs",
-   "opts": [],
+   "q": "What are scientists using to make new leather?",
+   "opts": [
+    "Mushrooms",
+    "Fried rice",
+    "Frogs"
+   ],
    "a": 0,
    "t": 261.86
   },
   {
-   "q": "Where does leather come from? A: Mostly cows B: Mostly clouds C: Mostly clowns",
-   "opts": [],
+   "q": "Where does leather come from?",
+   "opts": [
+    "Mostly cows",
+    "Mostly clouds",
+    "Mostly clowns"
+   ],
    "a": 0,
    "t": 273.98
   }

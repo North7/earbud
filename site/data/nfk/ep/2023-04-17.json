@@ -342,20 +342,32 @@
  },
  "quiz": [
   {
-   "q": "What is another name for \"the UN\"? A: The Unity Nations B: The Union Nations C: The United Nations",
-   "opts": [],
+   "q": "What is another name for \"the UN\"?",
+   "opts": [
+    "The Unity Nations",
+    "The Union Nations",
+    "The United Nations"
+   ],
    "a": 2,
    "t": 247.84
   },
   {
-   "q": "How many countries are in this year's report? A: 137 B: 37 C: 107",
-   "opts": [],
+   "q": "How many countries are in this year's report?",
+   "opts": [
+    "137",
+    "37",
+    "107"
+   ],
    "a": 0,
    "t": 263.7
   },
   {
-   "q": "What is the happiest country in the world? A: Iceland B: Finland C: Taiwan",
-   "opts": [],
+   "q": "What is the happiest country in the world?",
+   "opts": [
+    "Iceland",
+    "Finland",
+    "Taiwan"
+   ],
    "a": 1,
    "t": 277.58
   }

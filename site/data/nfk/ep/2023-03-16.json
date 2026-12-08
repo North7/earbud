@@ -258,20 +258,32 @@
  },
  "quiz": [
   {
-   "q": "When did Kareem Abdul-Jabbar stop playing basketball? A: 54 years ago B: 44 years ago C: 34 years ago",
-   "opts": [],
+   "q": "When did Kareem Abdul-Jabbar stop playing basketball?",
+   "opts": [
+    "54 years ago",
+    "44 years ago",
+    "34 years ago"
+   ],
    "a": 2,
    "t": 235.16
   },
   {
-   "q": "Which NBA record did LeBron James beat this year? A: The all-time snoring record B: The all-time scoring record C: The all-time storing record",
-   "opts": [],
+   "q": "Which NBA record did LeBron James beat this year?",
+   "opts": [
+    "The all-time snoring record",
+    "The all-time scoring record",
+    "The all-time storing record"
+   ],
    "a": 1,
    "t": 251.15
   },
   {
-   "q": "Which NBA team does LeBron James play for now? A: The Cleveland Cavaliers B: The Miami Heat C: The LA Lakers",
-   "opts": [],
+   "q": "Which NBA team does LeBron James play for now?",
+   "opts": [
+    "The Cleveland Cavaliers",
+    "The Miami Heat",
+    "The LA Lakers"
+   ],
    "a": 2,
    "t": 268.94
   }

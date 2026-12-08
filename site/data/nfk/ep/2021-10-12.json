@@ -5,6 +5,8 @@
  "zh": "A lot of mummies have been found in Egypt. The mummies are buried in the ground. So, people have to dig a lot to find them. 很多木乃伊是在埃及發現的。他們都埋在地下，所以要挖到很深的地方才找得到。 In 2021, 16 very special mummies were found. These 16 mummies had tongues made of gold! 這16具木乃伊個個都有黃金打造的舌頭！ People in ancient Egypt believed gold tongues could help people talk after they died. How can people talk after they die? Well, Egyptians believed in an afterlife. 古時候的埃及人相信人死了之後會有來生，黃金舌頭可以讓人再來生也可以講話。 The ancient Egyptians didn't burn ghost money. They tried to help dead people by giving them gold tongues. 也許這就像燒紙錢，很多人都會燒紙錢給過世的家人，讓他們在陰間也有錢可以花。有的古埃及人不燒紙錢，而是給死去的親人黃金舌頭。 埃及的木乃伊非常有名，黃金舌頭可就是新聞了。 1. Egypt 埃及。 Egypt has a long history, just like China. 埃及跟中國一樣，有悠久的歷史。 I'd sure like to visit Egypt someday. 我真希望有一天去埃及玩。 2. Tongue 舌頭。 I find the gold tongue a very strange idea. 我覺得黃金舌頭真是個奇怪的想法。 Yeah, why not give the mummies gold eyes? 對啊，為什麼不是給木乃伊黃金的眼睛？ 3. Dead 死亡的。 Well, I think it's all the same to the dead. 對死人來說應該都一樣吧。 And maybe dead people just want to rest. 也許死去的人只想休息。 4. People 人們。 Many people burn paper money for their dead family members. 很多人會給去世的家人燒紙錢。 Right, people believe money is useful everywhere. 是的，人們相信到處都用得到錢。 Egypt 埃及 tongue 舌頭 dead 死亡的 people 人們",
  "en": "Do you like stories and movies about mummies? No, I don't mean moms, like your mom or my mom. I mean mummies… Mummies are dead people. They are wrapped in pieces of cloth. Why did they have gold tongues? The reason is very interesting. It's like burning ghost money, I think. People in Taiwan and China burn ghost money for dead people. The dead people can spend the money. Egypt is so cool! I wonder what they will find next? ________________________________ Vocabulary Let's read today's words together. ________________________________ Quiz Q1: What was special about the mummies? A: They were wrapped in gold cloth. B: They had gold tongues. C: They were buried with gold coins. Q2: How many mummies were found? A: 6 B: 16 C: 60 Q3: What did people in Egypt believe about dead people? A: They needed money. B: They could talk. C: They weren't dead. Answers 1. B 2. B 3. B -- Hosting provided by SoundOn",
  "rssTitle": "Mummies Found with Gold Tongues",
+ "show": "nfk",
+ "aligned": 0.932,
  "title": "Mummies Found with Gold Tongues",
  "story": [
   {
@@ -29,37 +31,37 @@
    "zh": "很多木乃伊是在埃及發現的。他們都埋在地下，所以要挖到很深的地方才找得到。",
    "t": [
     [
-     19.65
+     13.69
     ],
     [
-     24.25
+     24.09
     ],
     [
-     28.79,
-     32.55,
-     35.01
+     29.53,
+     32.29,
+     35.03
     ],
     [
      38.23,
      41.39,
-     44.53
+     44.37
     ]
    ],
    "e": [
     [
-     23.64
+     23.66
     ],
     [
-     28.79
+     29.16
     ],
     [
-     31.72,
-     34.64,
+     31.66,
+     34.6,
      37.72
     ],
     [
      41.16,
-     43.94,
+     43.92,
      47.8
     ]
    ]
@@ -74,7 +76,7 @@
    "zh": "made of gold! 這16具木乃伊個個都有黃金打造的舌頭！",
    "t": [
     [
-     58.25,
+     58.27,
      65.23
     ]
    ],
@@ -105,18 +107,18 @@
     ],
     [
      80.91,
-     89.89,
-     93.33
+     89.15,
+     93.73
     ]
    ],
    "e": [
     [
      77.28,
-     80.34
+     80.36
     ],
     [
      88.74,
-     92.74,
+     92.76,
      97.0
     ]
    ]
@@ -138,22 +140,22 @@
     [
      108.41,
      112.03,
-     117.15
+     117.55
     ],
     [
-     120.85,
-     124.07
+     120.83,
+     142.91
     ]
    ],
    "e": [
     [
-     111.28,
+     111.26,
      116.5,
      120.6
     ],
     [
-     124.07,
-     129.06
+     124.42,
+     145.64
     ]
    ]
   },
@@ -167,14 +169,14 @@
    "zh": "",
    "t": [
     [
-     135.39,
-     146.71
+     145.64,
+     148.37
     ]
    ],
    "e": [
     [
-     146.71,
-     151.46
+     148.37,
+     151.5
     ]
    ]
   }
@@ -195,7 +197,7 @@
       "zh": "我真希望有一天去埃及玩。"
      }
     ],
-    "t": 161.39
+    "t": 161.41
    },
    {
     "word": "Tongue",
@@ -210,7 +212,7 @@
       "zh": "對啊，為什麼不是給木乃伊黃金的眼睛？"
      }
     ],
-    "t": 171.79
+    "t": 176.23
    },
    {
     "word": "Dead",
@@ -225,7 +227,7 @@
       "zh": "也許死去的人只想休息。"
      }
     ],
-    "t": 191.71
+    "t": 191.55
    },
    {
     "word": "People",
@@ -268,11 +270,40 @@
       "zh": "人們"
      }
     ],
-    "t": 208.75
+    "t": 208.67
    }
   ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.943
+ "quiz": [
+  {
+   "q": "What was special about the mummies?",
+   "opts": [
+    "They were wrapped in gold cloth.",
+    "They had gold tongues.",
+    "They were buried with gold coins."
+   ],
+   "a": 1,
+   "t": 244.27
+  },
+  {
+   "q": "How many mummies were found?",
+   "opts": [
+    "6",
+    "16",
+    "60"
+   ],
+   "a": 1,
+   "t": 260.05
+  },
+  {
+   "q": "What did people in Egypt believe about dead people?",
+   "opts": [
+    "They needed money.",
+    "They could talk.",
+    "They weren't dead."
+   ],
+   "a": 1,
+   "t": 272.27
+  }
+ ]
 }

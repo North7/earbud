@@ -315,20 +315,32 @@
  },
  "quiz": [
   {
-   "q": "What killed the dinosaurs on Earth? A: Aliens B: An asteroid C: Cockroaches",
-   "opts": [],
+   "q": "What killed the dinosaurs on Earth?",
+   "opts": [
+    "Aliens",
+    "An asteroid",
+    "Cockroaches"
+   ],
    "a": 1,
    "t": 241.64
   },
   {
-   "q": "Why can cockroaches hide in small spaces? A: They are very flat B: They are very fat C: They are very shy",
-   "opts": [],
+   "q": "Why can cockroaches hide in small spaces?",
+   "opts": [
+    "They are very flat",
+    "They are very fat",
+    "They are very shy"
+   ],
    "a": 0,
    "t": 254.16
   },
   {
-   "q": "Why are cockroaches good survivors? A: They will eat anything B: They can see the future and avoid problems C: They are stronger than dinosaurs",
-   "opts": [],
+   "q": "Why are cockroaches good survivors?",
+   "opts": [
+    "They will eat anything",
+    "They can see the future and avoid problems",
+    "They are stronger than dinosaurs"
+   ],
    "a": 0,
    "t": 268.94
   }

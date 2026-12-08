@@ -321,20 +321,32 @@
  },
  "quiz": [
   {
-   "q": "What do the smart bandage's tiny computers look for? A: Heat and germs B: Scientists C: Some medicine",
-   "opts": [],
+   "q": "What do the smart bandage's tiny computers look for?",
+   "opts": [
+    "Heat and germs",
+    "Scientists",
+    "Some medicine"
+   ],
    "a": 0,
    "t": 248.37
   },
   {
-   "q": "What can the smart bandage give a wound? A: Fire B: Tiny bits of electricity C: Tiny computers",
-   "opts": [],
+   "q": "What can the smart bandage give a wound?",
+   "opts": [
+    "Fire",
+    "Tiny bits of electricity",
+    "Tiny computers"
+   ],
    "a": 1,
    "t": 262.74
   },
   {
-   "q": "What kind of wounds are the smart bandages for? A: Tiny wounds B: Big wounds C: Smart wounds",
-   "opts": [],
+   "q": "What kind of wounds are the smart bandages for?",
+   "opts": [
+    "Tiny wounds",
+    "Big wounds",
+    "Smart wounds"
+   ],
    "a": 1,
    "t": 276.46
   }

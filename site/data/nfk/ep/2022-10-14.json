@@ -293,20 +293,32 @@
  },
  "quiz": [
   {
-   "q": "What will the robot in Kaohsiung look like? A: A cart B: A person C: A coffee cup",
-   "opts": [],
+   "q": "What will the robot in Kaohsiung look like?",
+   "opts": [
+    "A cart",
+    "A person",
+    "A coffee cup"
+   ],
    "a": 0,
    "t": 248.87
   },
   {
-   "q": "What is a flying robot called? A: A store B: An elevator C: A drone",
-   "opts": [],
+   "q": "What is a flying robot called?",
+   "opts": [
+    "A store",
+    "An elevator",
+    "A drone"
+   ],
    "a": 2,
    "t": 260.28
   },
   {
-   "q": "Where will the flying robots in Hsinchu deliver things to? A: To other convenience stores B: To people in the countryside C: To people in big cities",
-   "opts": [],
+   "q": "Where will the flying robots in Hsinchu deliver things to?",
+   "opts": [
+    "To other convenience stores",
+    "To people in the countryside",
+    "To people in big cities"
+   ],
    "a": 1,
    "t": 271.72
   }

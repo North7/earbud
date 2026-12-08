@@ -209,20 +209,32 @@
  },
  "quiz": [
   {
-   "q": "What is this story about? A: A woman who lives on a boat B: A woman whose house was moved by boat C: A woman who lost her home",
-   "opts": [],
+   "q": "What is this story about?",
+   "opts": [
+    "A woman who lives on a boat",
+    "A woman whose house was moved by boat",
+    "A woman who lost her home"
+   ],
    "a": 1,
    "t": 238.27
   },
   {
-   "q": "What did the boats in the story do? A: Move the house B: Lift the house with big machines C: Save Daniele from drowning",
-   "opts": [],
+   "q": "What did the boats in the story do?",
+   "opts": [
+    "Move the house",
+    "Lift the house with big machines",
+    "Save Daniele from drowning"
+   ],
    "a": 0,
    "t": 254.31
   },
   {
-   "q": "Why was Daniele worried? A: She thought her new home might sink. B: She thought the boats would crash. C: She thought she couldn't buy the house.",
-   "opts": [],
+   "q": "Why was Daniele worried?",
+   "opts": [
+    "She thought her new home might sink.",
+    "She thought the boats would crash.",
+    "She thought she couldn't buy the house."
+   ],
    "a": 0,
    "t": 269.29
   }

@@ -311,20 +311,32 @@
  },
  "quiz": [
   {
-   "q": "What country does not let girls go to school? A: Australia B: Argentina C: Afghanistan",
-   "opts": [],
+   "q": "What country does not let girls go to school?",
+   "opts": [
+    "Australia",
+    "Argentina",
+    "Afghanistan"
+   ],
    "a": 2,
    "t": 248.66
   },
   {
-   "q": "What do these radio stations want to give girls? A: A house B: An education C: A rest",
-   "opts": [],
+   "q": "What do these radio stations want to give girls?",
+   "opts": [
+    "A house",
+    "An education",
+    "A rest"
+   ],
    "a": 1,
    "t": 261.72
   },
   {
-   "q": "What day is today? A: Public Radio Broadcasting Day B: World Computer Day C: Valentine's Day",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "Public Radio Broadcasting Day",
+    "World Computer Day",
+    "Valentine's Day"
+   ],
    "a": 0,
    "t": 274.77
   }

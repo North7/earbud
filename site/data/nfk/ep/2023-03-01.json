@@ -248,20 +248,32 @@
  },
  "quiz": [
   {
-   "q": "What is the story about? A: The world's smallest scientist B: The world's biggest rabbit C: The world's smallest rabbit",
-   "opts": [],
+   "q": "What is the story about?",
+   "opts": [
+    "The world's smallest scientist",
+    "The world's biggest rabbit",
+    "The world's smallest rabbit"
+   ],
    "a": 2,
    "t": 231.99
   },
   {
-   "q": "What almost happened to the tiny rabbits? A: They almost went extinct B: They almost went to the moon C: They almost got much bigger",
-   "opts": [],
+   "q": "What almost happened to the tiny rabbits?",
+   "opts": [
+    "They almost went extinct",
+    "They almost went to the moon",
+    "They almost got much bigger"
+   ],
    "a": 0,
    "t": 247.71
   },
   {
-   "q": "Why are tiny rabbits NOT good pets? A: They eat too much B: They will bite you C: They get scared very easily",
-   "opts": [],
+   "q": "Why are tiny rabbits NOT good pets?",
+   "opts": [
+    "They eat too much",
+    "They will bite you",
+    "They get scared very easily"
+   ],
    "a": 2,
    "t": 264.3
   }

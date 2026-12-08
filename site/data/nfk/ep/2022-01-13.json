@@ -380,20 +380,32 @@
  },
  "quiz": [
   {
-   "q": "How much is the most expensive meal on the bus? A: NT$1,000 B: NT$1,200 C: NT$1,800",
-   "opts": [],
+   "q": "How much is the most expensive meal on the bus?",
+   "opts": [
+    "NT$1,000",
+    "NT$1,200",
+    "NT$1,800"
+   ],
    "a": 2,
    "t": 240.55
   },
   {
-   "q": "What color are the special buses? A: Black B: Red C: White",
-   "opts": [],
+   "q": "What color are the special buses?",
+   "opts": [
+    "Black",
+    "Red",
+    "White"
+   ],
    "a": 0,
    "t": 258.79
   },
   {
-   "q": "What meals can people have on the special bus? A: Breakfast and dinner B: Afternoon tea and dinner C: Breakfast, lunch, and dinner",
-   "opts": [],
+   "q": "What meals can people have on the special bus?",
+   "opts": [
+    "Breakfast and dinner",
+    "Afternoon tea and dinner",
+    "Breakfast, lunch, and dinner"
+   ],
    "a": 1,
    "t": 270.02
   }

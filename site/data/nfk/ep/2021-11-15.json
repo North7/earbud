@@ -268,20 +268,32 @@
  },
  "quiz": [
   {
-   "q": "What is the invention called? A: A Sea Drinker B: An Ocean Swimmer C: A WaterPod",
-   "opts": [],
+   "q": "What is the invention called?",
+   "opts": [
+    "A Sea Drinker",
+    "An Ocean Swimmer",
+    "A WaterPod"
+   ],
    "a": 2,
    "t": 243.21
   },
   {
-   "q": "Who invented it? A: Students from Malaysia B: Kids from South Korea C: Fishermen from Australia",
-   "opts": [],
+   "q": "Who invented it?",
+   "opts": [
+    "Students from Malaysia",
+    "Kids from South Korea",
+    "Fishermen from Australia"
+   ],
    "a": 0,
    "t": 256.89
   },
   {
-   "q": "What does the invention do? A: It turns seawater into drinking water B: It makes seawater saltier C: It turns seawater pink",
-   "opts": [],
+   "q": "What does the invention do?",
+   "opts": [
+    "It turns seawater into drinking water",
+    "It makes seawater saltier",
+    "It turns seawater pink"
+   ],
    "a": 0,
    "t": 272.15
   }

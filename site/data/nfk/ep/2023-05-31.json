@@ -313,20 +313,32 @@
  },
  "quiz": [
   {
-   "q": "What team is Mr. Shiozawa on? A: White Bears B: Red Star C: Blue Hawaii",
-   "opts": [],
+   "q": "What team is Mr. Shiozawa on?",
+   "opts": [
+    "White Bears",
+    "Red Star",
+    "Blue Hawaii"
+   ],
    "a": 0,
    "t": 247.98
   },
   {
-   "q": "How old are the soccer players on these teams? A: 20 to 25 B: 80 and older C: 90 to 140",
-   "opts": [],
+   "q": "How old are the soccer players on these teams?",
+   "opts": [
+    "20 to 25",
+    "80 and older",
+    "90 to 140"
+   ],
    "a": 1,
    "t": 261.18
   },
   {
-   "q": "How did Mr. Shiozawa get more energy? A: He stopped smoking B: He used his hands C: He watched TV",
-   "opts": [],
+   "q": "How did Mr. Shiozawa get more energy?",
+   "opts": [
+    "He stopped smoking",
+    "He used his hands",
+    "He watched TV"
+   ],
    "a": 0,
    "t": 276.72
   }

@@ -253,20 +253,32 @@
  },
  "quiz": [
   {
-   "q": "How long is Hanukkah? A: 88 days B: 8 days C: 18 days",
-   "opts": [],
+   "q": "How long is Hanukkah?",
+   "opts": [
+    "88 days",
+    "8 days",
+    "18 days"
+   ],
    "a": 1,
    "t": 254.05
   },
   {
-   "q": "What is a menorah? A: An oil lamp B: A Happy New Year card C: A special candlestick",
-   "opts": [],
+   "q": "What is a menorah?",
+   "opts": [
+    "An oil lamp",
+    "A Happy New Year card",
+    "A special candlestick"
+   ],
    "a": 2,
    "t": 266.36
   },
   {
-   "q": "How many Hanukkah stamps will be printed? A: Over 10 million B: Over 10 billion C: Over 10 trillion",
-   "opts": [],
+   "q": "How many Hanukkah stamps will be printed?",
+   "opts": [
+    "Over 10 million",
+    "Over 10 billion",
+    "Over 10 trillion"
+   ],
    "a": 0,
    "t": 278.96
   }

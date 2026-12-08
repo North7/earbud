@@ -339,20 +339,32 @@
  },
  "quiz": [
   {
-   "q": "What is the fastest action the human body can do? A: Jump B: Blink C: A finger snap",
-   "opts": [],
+   "q": "What is the fastest action the human body can do?",
+   "opts": [
+    "Jump",
+    "Blink",
+    "A finger snap"
+   ],
    "a": 2,
    "t": 244.22
   },
   {
-   "q": "What effect did the scientists' experiments have on the action? A: They made it slower B: They made it faster C: They had no effect",
-   "opts": [],
+   "q": "What effect did the scientists' experiments have on the action?",
+   "opts": [
+    "They made it slower",
+    "They made it faster",
+    "They had no effect"
+   ],
    "a": 0,
    "t": 257.73
   },
   {
-   "q": "The action has just the right amount of what? A: Snap power B: Energy and friction C: Salt and pepper",
-   "opts": [],
+   "q": "The action has just the right amount of what?",
+   "opts": [
+    "Snap power",
+    "Energy and friction",
+    "Salt and pepper"
+   ],
    "a": 1,
    "t": 273.4
   }

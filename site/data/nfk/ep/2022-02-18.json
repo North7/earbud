@@ -272,21 +272,33 @@
  },
  "quiz": [
   {
-   "q": "Where is the airport no one is using? A: In Shanghai, China B: In Hengchun - Pingtung County, Taiwan C: In New York City, USA",
-   "opts": [],
-   "a": -1,
+   "q": "Where is the airport no one is using?",
+   "opts": [
+    "In Shanghai, China",
+    "In Hengchun - Pingtung County, Taiwan",
+    "In New York City, USA"
+   ],
+   "a": 1,
    "t": 240.59
   },
   {
-   "q": "Why can't they use the airport? A: The wind is too strong B: They don't like the color C: The airport is on the beach",
-   "opts": [],
-   "a": -1,
+   "q": "Why can't they use the airport?",
+   "opts": [
+    "The wind is too strong",
+    "They don't like the color",
+    "The airport is on the beach"
+   ],
+   "a": 0,
    "t": 253.9
   },
   {
-   "q": "What's a new idea for using the old airport? A: Turn it into a museum B: Turn it into a zoo C: Turn it into a racetrack",
-   "opts": [],
-   "a": -1,
+   "q": "What's a new idea for using the old airport?",
+   "opts": [
+    "Turn it into a museum",
+    "Turn it into a zoo",
+    "Turn it into a racetrack"
+   ],
+   "a": 2,
    "t": 267.7
   }
  ],

@@ -310,20 +310,32 @@
  },
  "quiz": [
   {
-   "q": "Why did the woman swallow her toothbrush? A: She said it was an accident B: Because toothbrushes are yummy C: She said she forgot why she did it",
-   "opts": [],
+   "q": "Why did the woman swallow her toothbrush?",
+   "opts": [
+    "She said it was an accident",
+    "Because toothbrushes are yummy",
+    "She said she forgot why she did it"
+   ],
    "a": 0,
    "t": 236.12
   },
   {
-   "q": "Where did this story happen? A: Taitung B: Taichung C: Pingtung",
-   "opts": [],
+   "q": "Where did this story happen?",
+   "opts": [
+    "Taitung",
+    "Taichung",
+    "Pingtung"
+   ],
    "a": 2,
    "t": 252.27
   },
   {
-   "q": "What did the doctors do? A: They told her to go away B: They took an X-ray and helped the woman C: They swallowed their toothbrushes",
-   "opts": [],
+   "q": "What did the doctors do?",
+   "opts": [
+    "They told her to go away",
+    "They took an X-ray and helped the woman",
+    "They swallowed their toothbrushes"
+   ],
    "a": 1,
    "t": 264.72
   }

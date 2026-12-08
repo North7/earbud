@@ -355,20 +355,32 @@
  },
  "quiz": [
   {
-   "q": "What do we call a young goat? A: A puppy B: A kitten C: A kid",
-   "opts": [],
+   "q": "What do we call a young goat?",
+   "opts": [
+    "A puppy",
+    "A kitten",
+    "A kid"
+   ],
    "a": 2,
    "t": 251.12
   },
   {
-   "q": "How long did the goats spend in jail? A: A weekend B: A night C: A month",
-   "opts": [],
+   "q": "How long did the goats spend in jail?",
+   "opts": [
+    "A weekend",
+    "A night",
+    "A month"
+   ],
    "a": 1,
    "t": 262.74
   },
   {
-   "q": "What were the goats fighting with? A: Their heads B: Their hands C: Their teachers",
-   "opts": [],
+   "q": "What were the goats fighting with?",
+   "opts": [
+    "Their heads",
+    "Their hands",
+    "Their teachers"
+   ],
    "a": 0,
    "t": 275.05
   }

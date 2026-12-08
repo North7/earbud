@@ -387,20 +387,32 @@
  },
  "quiz": [
   {
-   "q": "Why should people drink less soda to be healthy? A: Soda hurts the environment. B: Soda is expensive. C: Soda has lots of sugar.",
-   "opts": [],
+   "q": "Why should people drink less soda to be healthy?",
+   "opts": [
+    "Soda hurts the environment.",
+    "Soda is expensive.",
+    "Soda has lots of sugar."
+   ],
    "a": 2,
    "t": 240.05
   },
   {
-   "q": "What is true about orange juice? A: It has a lot of sugar. B: It has very little sugar. C: It has no sugar.",
-   "opts": [],
+   "q": "What is true about orange juice?",
+   "opts": [
+    "It has a lot of sugar.",
+    "It has very little sugar.",
+    "It has no sugar."
+   ],
    "a": 0,
    "t": 255.85
   },
   {
-   "q": "What did a province in Canada do? A: Make a new kind of sugary drink B: Stop selling sugary drinks C: Charge people more for sugary drinks",
-   "opts": [],
+   "q": "What did a province in Canada do?",
+   "opts": [
+    "Make a new kind of sugary drink",
+    "Stop selling sugary drinks",
+    "Charge people more for sugary drinks"
+   ],
    "a": 2,
    "t": 270.25
   }

@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "What was eating the little penguins? A: Farmers B: Local people C: Foxes",
-   "opts": [],
+   "q": "What was eating the little penguins?",
+   "opts": [
+    "Farmers",
+    "Local people",
+    "Foxes"
+   ],
    "a": 2,
    "t": 251.26
   },
   {
-   "q": "What do the dogs do to keep the penguins safe? A: Bite B: Bark C: Eat",
-   "opts": [],
+   "q": "What do the dogs do to keep the penguins safe?",
+   "opts": [
+    "Bite",
+    "Bark",
+    "Eat"
+   ],
    "a": 1,
    "t": 263.15
   },
   {
-   "q": "What does the farm have? A: An idea B: Chickens C: Little penguins",
-   "opts": [],
+   "q": "What does the farm have?",
+   "opts": [
+    "An idea",
+    "Chickens",
+    "Little penguins"
+   ],
    "a": 1,
    "t": 275.37
   }

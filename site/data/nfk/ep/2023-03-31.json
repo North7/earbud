@@ -305,20 +305,32 @@
  },
  "quiz": [
   {
-   "q": "Which movie won seven Oscars this year? A: Avatar: The Way of Water B: Everything Everywhere All at Once C: Top Gun: Maverick",
-   "opts": [],
+   "q": "Which movie won seven Oscars this year?",
+   "opts": [
+    "Avatar: The Way of Water",
+    "Everything Everywhere All at Once",
+    "Top Gun: Maverick"
+   ],
    "a": 1,
    "t": 248.82
   },
   {
-   "q": "Which Oscar did Michelle Yeoh win? A: Best Actor B: Best Actress C: Best Supporting Actress",
-   "opts": [],
+   "q": "Which Oscar did Michelle Yeoh win?",
+   "opts": [
+    "Best Actor",
+    "Best Actress",
+    "Best Supporting Actress"
+   ],
    "a": 1,
    "t": 264.75
   },
   {
-   "q": "Where is Michelle Yeoh from? A: Malaysia B: Mongolia C: Myanmar",
-   "opts": [],
+   "q": "Where is Michelle Yeoh from?",
+   "opts": [
+    "Malaysia",
+    "Mongolia",
+    "Myanmar"
+   ],
    "a": 0,
    "t": 278.32
   }

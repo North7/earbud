@@ -287,20 +287,32 @@
  },
  "quiz": [
   {
-   "q": "Why are Taiwan's cycle routes famous? A: They're shiny B: They're beautiful C: They're new",
-   "opts": [],
+   "q": "Why are Taiwan's cycle routes famous?",
+   "opts": [
+    "They're shiny",
+    "They're beautiful",
+    "They're new"
+   ],
    "a": 1,
    "t": 254.92
   },
   {
-   "q": "Where is the special team of cyclists? A: Taipei B: New Taipei City C: Taoyuan",
-   "opts": [],
+   "q": "Where is the special team of cyclists?",
+   "opts": [
+    "Taipei",
+    "New Taipei City",
+    "Taoyuan"
+   ],
    "a": 1,
    "t": 267.2
   },
   {
-   "q": "Where are many of New Taipei City's cycle routes? A: In the mountains B: On the ocean C: By a river",
-   "opts": [],
+   "q": "Where are many of New Taipei City's cycle routes?",
+   "opts": [
+    "In the mountains",
+    "On the ocean",
+    "By a river"
+   ],
    "a": 2,
    "t": 278.94
   }

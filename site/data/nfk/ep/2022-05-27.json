@@ -269,20 +269,32 @@
  },
  "quiz": [
   {
-   "q": "How much did the fish weigh? A: 220 kilograms B: 210 kilograms C: 230 kilograms",
-   "opts": [],
+   "q": "How much did the fish weigh?",
+   "opts": [
+    "220 kilograms",
+    "210 kilograms",
+    "230 kilograms"
+   ],
    "a": 1,
    "t": 236.87
   },
   {
-   "q": "Who bought the big fish? A: A fisherman B: A salesman C: A restaurant owner",
-   "opts": [],
+   "q": "Who bought the big fish?",
+   "opts": [
+    "A fisherman",
+    "A salesman",
+    "A restaurant owner"
+   ],
    "a": 2,
    "t": 251.49
   },
   {
-   "q": "What did the man probably do with the big fish? A: Eat it all himself B: Serve it to customers C: Keep it as a pet",
-   "opts": [],
+   "q": "What did the man probably do with the big fish?",
+   "opts": [
+    "Eat it all himself",
+    "Serve it to customers",
+    "Keep it as a pet"
+   ],
    "a": 1,
    "t": 263.49
   }

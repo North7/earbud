@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "Where did people throw teddy bears? A: At a soccer game B: At a baseball game C: At home",
-   "opts": [],
+   "q": "Where did people throw teddy bears?",
+   "opts": [
+    "At a soccer game",
+    "At a baseball game",
+    "At home"
+   ],
    "a": 0,
    "t": 244.12
   },
   {
-   "q": "Why did people throw the teddy bears? A: To exercise B: To help kids C: To make a new game",
-   "opts": [],
+   "q": "Why did people throw the teddy bears?",
+   "opts": [
+    "To exercise",
+    "To help kids",
+    "To make a new game"
+   ],
    "a": 1,
    "t": 257.91
   },
   {
-   "q": "What else did people throw? A: Food B: Money C: Toys",
-   "opts": [],
+   "q": "What else did people throw?",
+   "opts": [
+    "Food",
+    "Money",
+    "Toys"
+   ],
    "a": 2,
    "t": 272.4
   }

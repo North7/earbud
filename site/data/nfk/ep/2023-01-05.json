@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "Why didn't David's parents buy a fake arm? A: It was too expensive B: They couldn't find one C: David didn't want one",
-   "opts": [],
+   "q": "Why didn't David's parents buy a fake arm?",
+   "opts": [
+    "It was too expensive",
+    "They couldn't find one",
+    "David didn't want one"
+   ],
    "a": 0,
    "t": 260.05
   },
   {
-   "q": "What did David use to make an arm? A: Paper toys B: Plastic toys C: Wooden toys",
-   "opts": [],
+   "q": "What did David use to make an arm?",
+   "opts": [
+    "Paper toys",
+    "Plastic toys",
+    "Wooden toys"
+   ],
    "a": 1,
    "t": 274.6
   },
   {
-   "q": "How did people feel about David's new arm? A: Sad B: Bored C: Surprised",
-   "opts": [],
+   "q": "How did people feel about David's new arm?",
+   "opts": [
+    "Sad",
+    "Bored",
+    "Surprised"
+   ],
    "a": 2,
    "t": 287.12
   }

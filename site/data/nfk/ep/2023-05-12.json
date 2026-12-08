@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "What are wind farms for? A: Studying seabirds B: Watching videos C: Making electricity",
-   "opts": [],
+   "q": "What are wind farms for?",
+   "opts": [
+    "Studying seabirds",
+    "Watching videos",
+    "Making electricity"
+   ],
    "a": 2,
    "t": 259.84
   },
   {
-   "q": "What machines have three spinning blades? A: Videos B: Scientists C: Turbines",
-   "opts": [],
+   "q": "What machines have three spinning blades?",
+   "opts": [
+    "Videos",
+    "Scientists",
+    "Turbines"
+   ],
    "a": 2,
    "t": 271.82
   },
   {
-   "q": "How many seabirds flew into the machines? A: Zero B: Two C: Four",
-   "opts": [],
+   "q": "How many seabirds flew into the machines?",
+   "opts": [
+    "Zero",
+    "Two",
+    "Four"
+   ],
    "a": 0,
    "t": 283.69
   }

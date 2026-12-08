@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "What is \"biodegradable\"? A: Something that becomes part of nature B: Something that lives for 400 years C: Something for dogs",
-   "opts": [],
+   "q": "What is \"biodegradable\"?",
+   "opts": [
+    "Something that becomes part of nature",
+    "Something that lives for 400 years",
+    "Something for dogs"
+   ],
    "a": 0,
    "t": 235.57
   },
   {
-   "q": "What can you buy now? A: 100% biodegradable shoes! B: Shoes for fish! C: 100% plastic shoes!",
-   "opts": [],
+   "q": "What can you buy now?",
+   "opts": [
+    "100% biodegradable shoes!",
+    "Shoes for fish!",
+    "100% plastic shoes!"
+   ],
    "a": 0,
    "t": 251.37
   },
   {
-   "q": "When do biodegradable shoes go back to nature? A: In one year B: In 500 years C: In ten years",
-   "opts": [],
+   "q": "When do biodegradable shoes go back to nature?",
+   "opts": [
+    "In one year",
+    "In 500 years",
+    "In ten years"
+   ],
    "a": 0,
    "t": 267.24
   }

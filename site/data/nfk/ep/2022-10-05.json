@@ -287,20 +287,32 @@
  },
  "quiz": [
   {
-   "q": "How old is Robert? A: 170 years-old B: 17 years-old C: 70 years-old",
-   "opts": [],
+   "q": "How old is Robert?",
+   "opts": [
+    "170 years-old",
+    "17 years-old",
+    "70 years-old"
+   ],
    "a": 1,
    "t": 239.7
   },
   {
-   "q": "What did Robert make? A: A new kind of electric motor B: A new spaceship C: A new flying motorcycle",
-   "opts": [],
+   "q": "What did Robert make?",
+   "opts": [
+    "A new kind of electric motor",
+    "A new spaceship",
+    "A new flying motorcycle"
+   ],
    "a": 0,
    "t": 254.3
   },
   {
-   "q": "Why are electric motors better? A: They don't make bad smoke B: They are super heavy C: They are delicious",
-   "opts": [],
+   "q": "Why are electric motors better?",
+   "opts": [
+    "They don't make bad smoke",
+    "They are super heavy",
+    "They are delicious"
+   ],
    "a": 0,
    "t": 269.62
   }

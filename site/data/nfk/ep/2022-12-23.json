@@ -295,20 +295,32 @@
  },
  "quiz": [
   {
-   "q": "How many days are left till Christmas? A: 1 B: 2 C: 3",
-   "opts": [],
+   "q": "How many days are left till Christmas?",
+   "opts": [
+    "1",
+    "2",
+    "3"
+   ],
    "a": 1,
    "t": 247.46
   },
   {
-   "q": "What are Christmas crackers? A: Cheesy biscuits B: Colourful gift boxes C: Roasted chestnuts",
-   "opts": [],
+   "q": "What are Christmas crackers?",
+   "opts": [
+    "Cheesy biscuits",
+    "Colourful gift boxes",
+    "Roasted chestnuts"
+   ],
    "a": 1,
    "t": 259.69
   },
   {
-   "q": "Where in the world is this cracker-crazy school? A: Greenland B: Iceland C: Ireland",
-   "opts": [],
+   "q": "Where in the world is this cracker-crazy school?",
+   "opts": [
+    "Greenland",
+    "Iceland",
+    "Ireland"
+   ],
    "a": 2,
    "t": 273.77
   }

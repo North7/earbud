@@ -6,6 +6,8 @@
  "en": "Argentina is a country. It is in South America. It rains a lot in some places in Argentina. But this year, there was more rain. There was too much rain! Now 700,000 cows there need to find new homes.",
  "rssTitle": "Cows Need New Homes",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260903NK.mp3",
+ "show": "nfk",
+ "aligned": 0.913,
  "title": "Cows Need New Homes",
  "story": [
   {
@@ -41,192 +43,197 @@
      "Nobody knows where those cows will go.",
      "But all 700,000 cows have to go somewhere!",
      "Good luck, cowhands!",
-     "Good luck, cows! ---------------------------------------------------------------------------------------------------------------- Vocabulary: Argentina's vast pastures raise many cows.",
-     "This year, some areas have experienced too much rain, forcing the herds to relocate.",
-     "1. flat: level, flat.",
-     "Where did you go for your vacation?",
-     "Mongolia.",
-     "Cool!",
-     "Yeah, it's beautiful there, with big and flat grasslands.",
-     "2. a lot of: a lot of.",
-     "Did you see cows and horses?",
-     "A lot of them, and sheep, too.",
-     "3. horse.",
-     "I'm even thinking of living there for several months.",
-     "To raise cows and horses?",
-     "Yeah, why not?",
-     "4. take care of.",
-     "You can't even take care of a houseplant!",
-     "Cows should be easier.",
-     "What words did you learn today? flat, a lot of, horse, take care of. ---------------------------------------------------------------------------------------------------------------- Quiz 1.",
-     "Where are the cows? a.",
-     "Argentina b.",
-     "Brazil c.",
-     "Chile 2.",
-     "Why do the cows need new homes?"
-    ],
-    [
-     "a.",
-     "Too many fires b.",
-     "Too much rain c.",
-     "Too many earthquakes"
-    ],
-    [
-     "3.",
-     "How many cows need new homes? a.",
-     "700 b.",
-     "70,000 c.",
-     "700,000"
+     "Good luck, cows!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     20.7,
-     22.7,
-     24.68,
-     30.12,
-     33.5,
-     35.88
+     4.12,
+     23.2,
+     25.36,
+     29.84,
+     33.26,
+     35.64
     ],
     [
-     42.7,
-     68.1,
-     73.7,
-     76.46,
-     78.38,
-     82.9
+     42.62,
+     67.84,
+     73.54,
+     76.22,
+     78.22,
+     82.66
     ],
     [
-     88.66,
-     91.72,
-     95.26,
-     121.06,
-     123.86,
-     129.2,
+     88.46,
+     91.08,
+     95.0,
+     121.02,
+     123.7,
+     129.34,
      135.46,
-     139.1,
-     143.16,
-     149.2,
-     152.06,
-     156.58,
-     159.74,
-     165.56,
-     167.52,
-     174.57,
-     178.1,
-     181.62,
-     185.22,
-     188.82,
-     189.8,
-     198.18,
-     201.56,
-     206.5,
-     210.54,
-     214.58,
-     221.06,
-     224.34,
-     227.72,
-     229.6,
-     236.74,
-     244.84,
-     261.3,
-     263.94,
-     265.46,
-     267.28,
-     270.76
-    ],
-    [
-     273.74,
-     274.0,
-     276.02,
-     278.18
-    ],
-    [
-     282.39,
-     283.11,
-     287.07,
-     288.71,
-     288.71
+     138.76,
+     143.06,
+     149.16,
+     151.48,
+     156.86,
+     160.04,
+     165.5,
+     167.26
     ]
    ],
    "e": [
     [
-     22.7,
-     24.68,
-     29.81,
-     33.19,
-     35.51,
-     42.31
+     22.89,
+     24.85,
+     29.49,
+     33.07,
+     35.41,
+     42.07
     ],
     [
-     67.47,
-     73.53,
-     76.09,
-     78.38,
-     82.25,
-     87.85
+     67.31,
+     73.35,
+     75.89,
+     78.22,
+     82.15,
+     87.65
     ],
     [
-     91.05,
-     94.51,
-     120.89,
-     123.73,
-     128.97,
-     135.23,
-     138.71,
-     142.87,
-     149.05,
-     151.97,
-     156.13,
-     159.74,
-     165.09,
-     166.71,
-     170.91,
-     178.1,
-     181.62,
-     183.65,
-     188.82,
-     189.55,
-     194.93,
-     200.89,
-     204.45,
-     209.61,
-     214.58,
-     218.21,
-     223.13,
-     226.69,
-     229.6,
-     233.45,
-     238.99,
-     261.09,
-     263.71,
-     265.43,
-     267.03,
-     270.63,
-     273.43
-    ],
-    [
-     274.24,
-     276.02,
-     278.18,
-     279.79
-    ],
-    [
-     283.11,
-     286.62,
-     288.26,
-     289.21,
-     292.71
+     90.81,
+     94.37,
+     120.73,
+     123.59,
+     128.81,
+     135.13,
+     138.45,
+     142.67,
+     148.93,
+     151.48,
+     156.01,
+     160.01,
+     164.89,
+     166.61,
+     168.57
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "Vocabulary: Argentina's vast pastures raise many cows. This year, some areas have experienced too much rain, forcing the herds to relocate.",
+  "items": [
+   {
+    "word": "flat",
+    "zh": "",
+    "ex": [
+     {
+      "en": "level, flat.",
+      "zh": ""
+     },
+     {
+      "en": "Where did you go for your vacation?",
+      "zh": ""
+     },
+     {
+      "en": "Mongolia.",
+      "zh": ""
+     },
+     {
+      "en": "Cool!",
+      "zh": ""
+     },
+     {
+      "en": "Yeah, it's beautiful there, with big and flat grasslands.",
+      "zh": ""
+     }
+    ],
+    "t": 180.06
+   },
+   {
+    "word": "a lot of",
+    "zh": "",
+    "ex": [
+     {
+      "en": "a lot of.",
+      "zh": ""
+     },
+     {
+      "en": "Did you see cows and horses?",
+      "zh": ""
+     },
+     {
+      "en": "A lot of them, and sheep, too.",
+      "zh": ""
+     }
+    ],
+    "t": 199.16
+   },
+   {
+    "word": "horse",
+    "zh": "",
+    "ex": [
+     {
+      "en": "I'm even thinking of living there for several months.",
+      "zh": ""
+     },
+     {
+      "en": "To raise cows and horses?",
+      "zh": ""
+     },
+     {
+      "en": "Yeah, why not?",
+      "zh": ""
+     }
+    ],
+    "t": 213.98
+   },
+   {
+    "word": "take care of",
+    "zh": "",
+    "ex": [
+     {
+      "en": "You can't even take care of a houseplant!",
+      "zh": ""
+     },
+     {
+      "en": "Cows should be easier.",
+      "zh": ""
+     }
+    ],
+    "t": 228.54
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.834
+ "quiz": [
+  {
+   "q": "Where are the cows?",
+   "opts": [
+    "Argentina",
+    "Brazil",
+    "Chile"
+   ],
+   "a": 0,
+   "t": 261.02
+  },
+  {
+   "q": "Why do the cows need new homes?",
+   "opts": [
+    "Too many fires",
+    "Too much rain",
+    "Too many earthquakes"
+   ],
+   "a": 1,
+   "t": 270.42
+  },
+  {
+   "q": "How many cows need new homes?",
+   "opts": [
+    "700",
+    "70,000",
+    "700,000"
+   ],
+   "a": 2,
+   "t": 283.09
+  }
+ ]
 }

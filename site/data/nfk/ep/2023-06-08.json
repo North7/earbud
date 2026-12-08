@@ -271,20 +271,32 @@
  },
  "quiz": [
   {
-   "q": "What special day is today? A: World Problem Day B: World Open Day C: World Oceans Day",
-   "opts": [],
+   "q": "What special day is today?",
+   "opts": [
+    "World Problem Day",
+    "World Open Day",
+    "World Oceans Day"
+   ],
    "a": 2,
    "t": 241.48
   },
   {
-   "q": "How many beaches in Greece will have these ramps? A: 287 B: 200 C: 87",
-   "opts": [],
+   "q": "How many beaches in Greece will have these ramps?",
+   "opts": [
+    "287",
+    "200",
+    "87"
+   ],
    "a": 0,
    "t": 255.32
   },
   {
-   "q": "What does it cost to use the special ramp? A: They're free B: €1 euro C: $1 dollar",
-   "opts": [],
+   "q": "What does it cost to use the special ramp?",
+   "opts": [
+    "They're free",
+    "€1 euro",
+    "$1 dollar"
+   ],
    "a": 0,
    "t": 269.45
   }

@@ -350,20 +350,32 @@
  },
  "quiz": [
   {
-   "q": "What do you need to brush your teeth? A: Knees B: Scientists C: Toothpaste",
-   "opts": [],
+   "q": "What do you need to brush your teeth?",
+   "opts": [
+    "Knees",
+    "Scientists",
+    "Toothpaste"
+   ],
    "a": 2,
    "t": 252.13
   },
   {
-   "q": "What causes gum disease? A: Chewing gum B: Not brushing your teeth C: Flossing too much",
-   "opts": [],
+   "q": "What causes gum disease?",
+   "opts": [
+    "Chewing gum",
+    "Not brushing your teeth",
+    "Flossing too much"
+   ],
    "a": 1,
    "t": 264.35
   },
   {
-   "q": "What do scientists think gum disease can do? A: Make other parts of the body hurt B: Make chewing easy C: Make teeth healthy",
-   "opts": [],
+   "q": "What do scientists think gum disease can do?",
+   "opts": [
+    "Make other parts of the body hurt",
+    "Make chewing easy",
+    "Make teeth healthy"
+   ],
    "a": 0,
    "t": 277.73
   }

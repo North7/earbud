@@ -260,7 +260,7 @@
     "The Sun",
     "Earth"
    ],
-   "a": -1,
+   "a": 2,
    "t": 238.08
   },
   {
@@ -270,7 +270,7 @@
     "Because the conditions are just right",
     "Because it's hot"
    ],
-   "a": -1,
+   "a": 1,
    "t": 252.3
   },
   {
@@ -280,7 +280,7 @@
     "Bicycles",
     "Cheese"
    ],
-   "a": -1,
+   "a": 0,
    "t": 269.33
   }
  ],

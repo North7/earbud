@@ -311,20 +311,32 @@
  },
  "quiz": [
   {
-   "q": "Where can people see this pickle art? A: France B: New Zealand C: The USA",
-   "opts": [],
+   "q": "Where can people see this pickle art?",
+   "opts": [
+    "France",
+    "New Zealand",
+    "The USA"
+   ],
    "a": 1,
    "t": 240.46
   },
   {
-   "q": "How did the pickle stick to the ceiling? A: With tape B: With a hammer and nail C: With sauce",
-   "opts": [],
+   "q": "How did the pickle stick to the ceiling?",
+   "opts": [
+    "With tape",
+    "With a hammer and nail",
+    "With sauce"
+   ],
    "a": 2,
    "t": 251.92
   },
   {
-   "q": "How much did someone pay for the banana art? A: More than 30 million NT B: More than 13 million NT C: More than 3 million NT",
-   "opts": [],
+   "q": "How much did someone pay for the banana art?",
+   "opts": [
+    "More than 30 million NT",
+    "More than 13 million NT",
+    "More than 3 million NT"
+   ],
    "a": 2,
    "t": 264.42
   }

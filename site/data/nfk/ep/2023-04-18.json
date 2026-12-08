@@ -362,20 +362,32 @@
  },
  "quiz": [
   {
-   "q": "Where does our heritage come from? A: Our family B: Our friends C: Our phone",
-   "opts": [],
+   "q": "Where does our heritage come from?",
+   "opts": [
+    "Our family",
+    "Our friends",
+    "Our phone"
+   ],
    "a": 0,
    "t": 254.21
   },
   {
-   "q": "Where did the ancient Romans live? A: India B: China C: Italy",
-   "opts": [],
+   "q": "Where did the ancient Romans live?",
+   "opts": [
+    "India",
+    "China",
+    "Italy"
+   ],
    "a": 2,
    "t": 265.19
   },
   {
-   "q": "What does Italy want to put on the list? A: A Roman statue B: Italian history C: Italian food",
-   "opts": [],
+   "q": "What does Italy want to put on the list?",
+   "opts": [
+    "A Roman statue",
+    "Italian history",
+    "Italian food"
+   ],
    "a": 2,
    "t": 276.31
   }

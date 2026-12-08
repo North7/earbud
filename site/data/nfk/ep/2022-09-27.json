@@ -279,20 +279,32 @@
  },
  "quiz": [
   {
-   "q": "Which is true about the device? A: It was made by a company in Japan B: It is made of gold C: It tastes like strawberries",
-   "opts": [],
+   "q": "Which is true about the device?",
+   "opts": [
+    "It was made by a company in Japan",
+    "It is made of gold",
+    "It tastes like strawberries"
+   ],
    "a": 0,
    "t": 237.78
   },
   {
-   "q": "How long should people use the special device? A: 3 minutes a day B: 13 minutes a week C: 30 minutes a month",
-   "opts": [],
+   "q": "How long should people use the special device?",
+   "opts": [
+    "3 minutes a day",
+    "13 minutes a week",
+    "30 minutes a month"
+   ],
    "a": 0,
    "t": 253.2
   },
   {
-   "q": "What does the device do? A: It makes the mouth wider B: It lifts the top of the mouth C: It pushes people's tongues up",
-   "opts": [],
+   "q": "What does the device do?",
+   "opts": [
+    "It makes the mouth wider",
+    "It lifts the top of the mouth",
+    "It pushes people's tongues up"
+   ],
    "a": 1,
    "t": 268.47
   }

@@ -270,20 +270,32 @@
  },
  "quiz": [
   {
-   "q": "What is a milestone? A: An important day B: A heavy rock C: A kind of shoe",
-   "opts": [],
+   "q": "What is a milestone?",
+   "opts": [
+    "An important day",
+    "A heavy rock",
+    "A kind of shoe"
+   ],
    "a": 0,
    "t": 241.97
   },
   {
-   "q": "What is 'The Great Pacific Garbage Patch'? A: A small pile of floating trash B: A breed of dog C: A big pile of floating trash",
-   "opts": [],
+   "q": "What is 'The Great Pacific Garbage Patch'?",
+   "opts": [
+    "A small pile of floating trash",
+    "A breed of dog",
+    "A big pile of floating trash"
+   ],
    "a": 2,
    "t": 254.13
   },
   {
-   "q": "What did Boyan Slat do? A: Made a machine to clean the ocean B: Named 'The Great Pacific Garbage Patch' C: Weighed a Blue Whale",
-   "opts": [],
+   "q": "What did Boyan Slat do?",
+   "opts": [
+    "Made a machine to clean the ocean",
+    "Named 'The Great Pacific Garbage Patch'",
+    "Weighed a Blue Whale"
+   ],
    "a": 0,
    "t": 270.29
   }

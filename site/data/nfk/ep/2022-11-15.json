@@ -271,20 +271,32 @@
  },
  "quiz": [
   {
-   "q": "What did the dogs smell in the test? A: People's blood B: People's sweat C: People's feet",
-   "opts": [],
+   "q": "What did the dogs smell in the test?",
+   "opts": [
+    "People's blood",
+    "People's sweat",
+    "People's feet"
+   ],
    "a": 1,
    "t": 242.23
   },
   {
-   "q": "How did the people become stressed? A: They counted backwards B: They ran very fast C: They got bitten by a dog",
-   "opts": [],
+   "q": "How did the people become stressed?",
+   "opts": [
+    "They counted backwards",
+    "They ran very fast",
+    "They got bitten by a dog"
+   ],
    "a": 0,
    "t": 254.96
   },
   {
-   "q": "What did the experiment show? A: Dogs feel stress like people do B: Dogs like people who don't feel stress C: Dogs can smell stress",
-   "opts": [],
+   "q": "What did the experiment show?",
+   "opts": [
+    "Dogs feel stress like people do",
+    "Dogs like people who don't feel stress",
+    "Dogs can smell stress"
+   ],
    "a": 2,
    "t": 269.32
   }

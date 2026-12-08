@@ -277,20 +277,32 @@
  },
  "quiz": [
   {
-   "q": "Which country teaches comic art in art schools? A: Japan B: The USA C: Belgium",
-   "opts": [],
+   "q": "Which country teaches comic art in art schools?",
+   "opts": [
+    "Japan",
+    "The USA",
+    "Belgium"
+   ],
    "a": 2,
    "t": 243.8
   },
   {
-   "q": "How long have Taiwanese artists been making comics? A: 100 years B: 100 months C: 100 days",
-   "opts": [],
+   "q": "How long have Taiwanese artists been making comics?",
+   "opts": [
+    "100 years",
+    "100 months",
+    "100 days"
+   ],
    "a": 0,
    "t": 256.53
   },
   {
-   "q": "What are people sent to prison for? A: Learning to draw B: Breaking the law C: Making tea",
-   "opts": [],
+   "q": "What are people sent to prison for?",
+   "opts": [
+    "Learning to draw",
+    "Breaking the law",
+    "Making tea"
+   ],
    "a": 1,
    "t": 271.94
   }

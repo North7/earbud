@@ -273,20 +273,32 @@
  },
  "quiz": [
   {
-   "q": "What holiday is today? A: Halloween B: New Year's Day C: The International Day of Charity",
-   "opts": [],
+   "q": "What holiday is today?",
+   "opts": [
+    "Halloween",
+    "New Year's Day",
+    "The International Day of Charity"
+   ],
    "a": 2,
    "t": 245.25
   },
   {
-   "q": "How many ducks were racing in the Chicago Ducky Derby? A: 5 B: 75,000 C: 75,005",
-   "opts": [],
+   "q": "How many ducks were racing in the Chicago Ducky Derby?",
+   "opts": [
+    "5",
+    "75,000",
+    "75,005"
+   ],
    "a": 2,
    "t": 256.71
   },
   {
-   "q": "What were all the ducks racing on? A: A road B: A river C: A giant's foot",
-   "opts": [],
+   "q": "What were all the ducks racing on?",
+   "opts": [
+    "A road",
+    "A river",
+    "A giant's foot"
+   ],
    "a": 1,
    "t": 270.83
   }

@@ -305,20 +305,32 @@
  },
  "quiz": [
   {
-   "q": "What is a dam? A: A wall B: A boat C: A fish",
-   "opts": [],
+   "q": "What is a dam?",
+   "opts": [
+    "A wall",
+    "A boat",
+    "A fish"
+   ],
    "a": 0,
    "t": 253.38
   },
   {
-   "q": "Why are people removing dams? A: To build even bigger dams B: To make more power C: To help the fish",
-   "opts": [],
+   "q": "Why are people removing dams?",
+   "opts": [
+    "To build even bigger dams",
+    "To make more power",
+    "To help the fish"
+   ],
    "a": 2,
    "t": 264.33
   },
   {
-   "q": "Where are people removing dams? A: Canada B: California C: Korea",
-   "opts": [],
+   "q": "Where are people removing dams?",
+   "opts": [
+    "Canada",
+    "California",
+    "Korea"
+   ],
    "a": 1,
    "t": 278.4
   }

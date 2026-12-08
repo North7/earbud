@@ -325,20 +325,32 @@
  },
  "quiz": [
   {
-   "q": "What is Jonathan's pet crocodile's name? A: Galaxy B: Gamora C: Guardian",
-   "opts": [],
+   "q": "What is Jonathan's pet crocodile's name?",
+   "opts": [
+    "Galaxy",
+    "Gamora",
+    "Guardian"
+   ],
    "a": 1,
    "t": 252.06
   },
   {
-   "q": "Where does Jonathan live? A: Mexico B: Monaco C: Morocco",
-   "opts": [],
+   "q": "Where does Jonathan live?",
+   "opts": [
+    "Mexico",
+    "Monaco",
+    "Morocco"
+   ],
    "a": 0,
    "t": 264.01
   },
   {
-   "q": "What other pets does Jonathan have? A: Cheetahs B: Chihuahuas C: Chimpanzees",
-   "opts": [],
+   "q": "What other pets does Jonathan have?",
+   "opts": [
+    "Cheetahs",
+    "Chihuahuas",
+    "Chimpanzees"
+   ],
    "a": 1,
    "t": 274.46
   }

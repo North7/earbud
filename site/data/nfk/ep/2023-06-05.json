@@ -321,20 +321,32 @@
  },
  "quiz": [
   {
-   "q": "What does the Earth's environment do? A: Makes us special B: Keeps us alive C: Learns about Mars",
-   "opts": [],
+   "q": "What does the Earth's environment do?",
+   "opts": [
+    "Makes us special",
+    "Keeps us alive",
+    "Learns about Mars"
+   ],
    "a": 1,
    "t": 239.41
   },
   {
-   "q": "What did scientists send to Mars? A: Air B: Robots C: Clouds",
-   "opts": [],
+   "q": "What did scientists send to Mars?",
+   "opts": [
+    "Air",
+    "Robots",
+    "Clouds"
+   ],
    "a": 1,
    "t": 254.85
   },
   {
-   "q": "What did Mars have a long time ago? A: Animals B: Salt water C: Plants",
-   "opts": [],
+   "q": "What did Mars have a long time ago?",
+   "opts": [
+    "Animals",
+    "Salt water",
+    "Plants"
+   ],
    "a": 1,
    "t": 268.27
   }

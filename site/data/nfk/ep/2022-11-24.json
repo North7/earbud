@@ -303,20 +303,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal is a turkey A: Fish B: Bird C: Mammal",
-   "opts": [],
+   "q": "What kind of animal is a turkey",
+   "opts": [
+    "Fish",
+    "Bird",
+    "Mammal"
+   ],
    "a": 1,
    "t": 243.61
   },
   {
-   "q": "Where is the farm that lets people hug turkeys? A: New York B: Los Angeles C: St. Louis",
-   "opts": [],
+   "q": "Where is the farm that lets people hug turkeys?",
+   "opts": [
+    "New York",
+    "Los Angeles",
+    "St. Louis"
+   ],
    "a": 2,
    "t": 254.89
   },
   {
-   "q": "On this farm, what can people do with turkeys? A: Hug them B: Dance with them C: Eat them",
-   "opts": [],
+   "q": "On this farm, what can people do with turkeys?",
+   "opts": [
+    "Hug them",
+    "Dance with them",
+    "Eat them"
+   ],
    "a": 0,
    "t": 268.27
   }

@@ -350,20 +350,32 @@
  },
  "quiz": [
   {
-   "q": "What do we call super small robots? A: Whale robots B: Master robots C: Micro robots",
-   "opts": [],
+   "q": "What do we call super small robots?",
+   "opts": [
+    "Whale robots",
+    "Master robots",
+    "Micro robots"
+   ],
    "a": 2,
    "t": 258.28
   },
   {
-   "q": "What does this robot look like? A: A giraffe B: A crab C: A fish",
-   "opts": [],
+   "q": "What does this robot look like?",
+   "opts": [
+    "A giraffe",
+    "A crab",
+    "A fish"
+   ],
    "a": 1,
    "t": 270.32
   },
   {
-   "q": "What could micro robots soon be saving? A: Lives B: Money C: Time",
-   "opts": [],
+   "q": "What could micro robots soon be saving?",
+   "opts": [
+    "Lives",
+    "Money",
+    "Time"
+   ],
    "a": 0,
    "t": 281.12
   }

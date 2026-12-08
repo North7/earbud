@@ -262,20 +262,32 @@
  },
  "quiz": [
   {
-   "q": "What does REM mean? A: Real energetic memory B: Random entertaining mind C: Rapid eye movement",
-   "opts": [],
+   "q": "What does REM mean?",
+   "opts": [
+    "Real energetic memory",
+    "Random entertaining mind",
+    "Rapid eye movement"
+   ],
    "a": 2,
    "t": 246.82
   },
   {
-   "q": "What happens during REM sleep? A: Deep sleep B: Shallow sleep C: The person is awake",
-   "opts": [],
+   "q": "What happens during REM sleep?",
+   "opts": [
+    "Deep sleep",
+    "Shallow sleep",
+    "The person is awake"
+   ],
    "a": 0,
    "t": 262.27
   },
   {
-   "q": "What animal did scientists find out get REM sleep? A: Ants B: Flies C: Spiders",
-   "opts": [],
+   "q": "What animal did scientists find out get REM sleep?",
+   "opts": [
+    "Ants",
+    "Flies",
+    "Spiders"
+   ],
    "a": 2,
    "t": 275.65
   }

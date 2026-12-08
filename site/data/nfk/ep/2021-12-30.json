@@ -330,20 +330,32 @@
  },
  "quiz": [
   {
-   "q": "What famous building is the story about? A: The White House B: Tokyo Tower C: The Taj Mahal",
-   "opts": [],
+   "q": "What famous building is the story about?",
+   "opts": [
+    "The White House",
+    "Tokyo Tower",
+    "The Taj Mahal"
+   ],
    "a": 2,
    "t": 245.05
   },
   {
-   "q": "Who did the emperor build it for? A: His mother B: His best friend C: His wife",
-   "opts": [],
+   "q": "Who did the emperor build it for?",
+   "opts": [
+    "His mother",
+    "His best friend",
+    "His wife"
+   ],
    "a": 2,
    "t": 258.69
   },
   {
-   "q": "The famous building gave a man the idea to do what? A: Build a new one for him and his wife B: Knock down a building C: Paint his house",
-   "opts": [],
+   "q": "The famous building gave a man the idea to do what?",
+   "opts": [
+    "Build a new one for him and his wife",
+    "Knock down a building",
+    "Paint his house"
+   ],
    "a": 0,
    "t": 270.31
   }

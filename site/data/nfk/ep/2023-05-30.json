@@ -321,20 +321,32 @@
  },
  "quiz": [
   {
-   "q": "What did Murphy think was his egg? A: A nest B: A toy C: A rock",
-   "opts": [],
+   "q": "What did Murphy think was his egg?",
+   "opts": [
+    "A nest",
+    "A toy",
+    "A rock"
+   ],
    "a": 2,
    "t": 251.56
   },
   {
-   "q": "What did Murphy want to be? A: Injured B: Big and strong C: A dad",
-   "opts": [],
+   "q": "What did Murphy want to be?",
+   "opts": [
+    "Injured",
+    "Big and strong",
+    "A dad"
+   ],
    "a": 2,
    "t": 263.29
   },
   {
-   "q": "What made the baby eagle fall out of its nest? A: An idea B: A storm C: An egg",
-   "opts": [],
+   "q": "What made the baby eagle fall out of its nest?",
+   "opts": [
+    "An idea",
+    "A storm",
+    "An egg"
+   ],
    "a": 1,
    "t": 275.25
   }

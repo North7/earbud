@@ -1,10 +1,13 @@
 {
  "date": "2026-06-25",
- "title": "Linsanity Returns & Japanese Fans",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/121920433/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-24%2F27ba1cb7-f23f-5765-794b-ee1933d37c73.mp3",
  "dur": 507,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today’s episode… Jeremy Lin returns to the basketball court… and what can officials at the soccer World Cup count on Japanese fans to do? Plus… what do you say when you promise to fix a problem - big or small?",
+ "show": "nb",
+ "rssTitle": "Linsanity Returns & Japanese Fans",
+ "aligned": 0.939,
+ "title": "Linsanity Returns & Japanese Fans",
  "story": [
   {
    "paras": [
@@ -40,14 +43,14 @@
      20.04
     ],
     [
-     22.0,
+     21.98,
      23.58
     ],
     [
      32.12
     ],
     [
-     37.54
+     37.56
     ]
    ],
    "e": [
@@ -61,14 +64,14 @@
      21.91
     ],
     [
-     23.49,
-     32.09
+     23.39,
+     32.07
     ],
     [
      37.21
     ],
     [
-     39.59
+     39.61
     ]
    ]
   },
@@ -107,7 +110,7 @@
      55.16
     ],
     [
-     60.66
+     60.64
     ],
     [
      70.12
@@ -116,18 +119,18 @@
      75.28
     ],
     [
-     77.94
+     79.88
     ],
     [
      85.66
     ],
     [
-     88.36
+     88.34
     ]
    ],
    "e": [
     [
-     60.31
+     60.29
     ],
     [
      69.95
@@ -136,16 +139,16 @@
      74.87
     ],
     [
-     77.61
+     77.59
     ],
     [
      83.53
     ],
     [
-     87.69
+     87.71
     ],
     [
-     95.45
+     95.47
     ]
    ]
   },
@@ -167,13 +170,13 @@
    "zh": "他形容那場激動人心的逆轉勝比賽是「NBA史上最瘋狂的總決賽」。",
    "t": [
     [
-     104.5
+     104.46
     ],
     [
-     126.66
+     126.78
     ],
     [
-     132.7
+     132.8
     ],
     [
      136.94
@@ -184,7 +187,7 @@
      122.93
     ],
     [
-     130.95
+     130.93
     ],
     [
      136.94
@@ -215,36 +218,36 @@
    "zh": "林書豪的回歸證明了紐約尼克隊球迷所說的「一日尼克，終身尼克」並非虛言。",
    "t": [
     [
-     154.3
+     154.36
     ],
     [
      165.74
     ],
     [
-     177.28
+     177.24
     ],
     [
-     189.28
+     189.3
     ],
     [
-     196.82
+     196.8
     ]
    ],
    "e": [
     [
-     163.79
+     163.81
     ],
     [
-     174.35
+     174.33
     ],
     [
-     189.28
+     189.3
     ],
     [
-     196.82
+     196.8
     ],
     [
-     206.19
+     206.17
     ]
    ]
   },
@@ -280,48 +283,48 @@
    },
    "t": [
     [
-     231.0
+     231.12
     ],
     [
-     240.88
+     240.68
     ],
     [
-     252.2
+     251.9
     ],
     [
-     257.26
+     257.38
     ],
     [
-     263.64
+     263.08
     ],
     [
-     269.3
+     269.36
     ],
     [
-     277.42
+     277.5
     ]
    ],
    "e": [
     [
-     240.29
+     240.23
     ],
     [
-     251.83
+     248.97
     ],
     [
-     256.95
+     256.97
     ],
     [
-     260.37
+     260.29
     ],
     [
-     268.75
+     268.77
     ],
     [
      277.39
     ],
     [
-     288.39
+     288.41
     ]
    ]
   },
@@ -357,57 +360,57 @@
    "zh": "",
    "t": [
     [
-     300.24
+     299.32
     ],
     [
-     305.2,
-     310.0
+     305.74,
+     310.02
     ],
     [
-     312.3
+     313.3
     ],
     [
-     329.74
+     329.76
     ],
     [
-     337.82
+     338.08
     ],
     [
-     346.12
+     346.08
     ],
     [
-     359.12
+     359.38
     ],
     [
-     365.26,
-     376.3
+     365.24,
+     376.4
     ]
    ],
    "e": [
     [
-     304.45
+     304.47
     ],
     [
-     309.01,
-     312.3
+     309.03,
+     312.67
     ],
     [
-     326.43
+     326.29
     ],
     [
      337.29
     ],
     [
-     345.63
+     345.67
     ],
     [
-     358.59
+     358.37
     ],
     [
-     364.63
+     364.91
     ],
     [
-     373.27,
+     373.21,
      380.33
     ]
    ]
@@ -433,25 +436,7 @@
      "They are remembered for doing something many people don't do."
     ],
     [
-     "They always clean up after themselves. _____ NEWS FLASH"
-    ],
-    [
-     "In today's news flash..."
-    ],
-    [
-     "the phrase of the day is sort out."
-    ],
-    [
-     "Sort out can be used when you’re trying to fix a problem… when you’re trying to make arrangements… or when you’re trying to clean up something messy."
-    ],
-    [
-     "For example, Japanese fans will always sort out the stadium after one of their team’s world cup games."
-    ],
-    [
-     "So now you know _____ If you have a fun fact or a joke you’d like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!"
-    ],
-    [
-     "We’ll see you next time for an exciting new episode of News Bites."
+     "They always clean up after themselves."
     ]
    ],
    "zh": "",
@@ -461,43 +446,25 @@
    },
    "t": [
     [
-     384.8
+     383.28
     ],
     [
-     387.4
+     387.34
     ],
     [
-     391.72
+     392.46
     ],
     [
-     404.64
+     405.08
     ],
     [
-     414.66
+     414.64
     ],
     [
-     424.42
+     424.46
     ],
     [
-     428.54
-    ],
-    [
-     435.44
-    ],
-    [
-     437.86
-    ],
-    [
-     441.48
-    ],
-    [
-     451.92
-    ],
-    [
-     461.12
-    ],
-    [
-     477.68
+     428.58
     ]
    ],
    "e": [
@@ -505,53 +472,56 @@
      386.97
     ],
     [
-     391.72
+     392.09
     ],
     [
      403.77
     ],
     [
-     414.66
+     414.64
     ],
     [
-     424.05
+     424.03
     ],
     [
-     428.39
+     428.37
     ],
     [
-     431.59
-    ],
-    [
-     437.31
-    ],
-    [
-     440.95
-    ],
-    [
-     451.37
-    ],
-    [
-     460.61
-    ],
-    [
-     477.47
-    ],
-    [
-     482.13
+     429.96
     ]
    ]
   }
  ],
  "vocab": {
   "intro": "",
-  "items": [],
+  "items": [
+   {
+    "word": "sort out",
+    "zh": "",
+    "ex": [
+     {
+      "en": "In today's news flash... the phrase of the day is sort out.",
+      "zh": ""
+     },
+     {
+      "en": "Sort out can be used when you’re trying to fix a problem… when you’re trying to make arrangements… or when you’re trying to clean up something messy.",
+      "zh": ""
+     },
+     {
+      "en": "For example, Japanese fans will always sort out the stadium after one of their team’s world cup games.",
+      "zh": ""
+     },
+     {
+      "en": "So now you know",
+      "zh": ""
+     }
+    ],
+    "t": 429.96
+   }
+  ],
   "label": "NEWS FLASH 今日單字"
  },
  "quiz": [],
  "zhSum": "前尼克球員林書豪重返麥迪遜花園／日本球迷在國際賽事的取勝之道",
- "k": 2,
- "show": "nb",
- "rssTitle": "Linsanity Returns & Japanese Fans",
- "aligned": 0.944
+ "k": 2
 }

@@ -296,20 +296,32 @@
  },
  "quiz": [
   {
-   "q": "What did the toy company ask parents? A: What they want for Christmas B: If their children like Christmas C: How many gifts their kids want",
-   "opts": [],
+   "q": "What did the toy company ask parents?",
+   "opts": [
+    "What they want for Christmas",
+    "If their children like Christmas",
+    "How many gifts their kids want"
+   ],
    "a": 2,
    "t": 221.12
   },
   {
-   "q": "What does greedy mean? A: Feeling a little unhappy B: Wanting too much C: Being sad",
-   "opts": [],
+   "q": "What does greedy mean?",
+   "opts": [
+    "Feeling a little unhappy",
+    "Wanting too much",
+    "Being sad"
+   ],
    "a": 1,
    "t": 252.42
   },
   {
-   "q": "What else did the toy company find out? A: Many kids didn't like some presents they got. B: Kids in England get the most gifts C: Trains and video games are the most popular Christmas gifts.",
-   "opts": [],
+   "q": "What else did the toy company find out?",
+   "opts": [
+    "Many kids didn't like some presents they got.",
+    "Kids in England get the most gifts",
+    "Trains and video games are the most popular Christmas gifts."
+   ],
    "a": 0,
    "t": 265.68
   }

@@ -303,7 +303,7 @@
     "In-line skates",
     "A bicycle"
    ],
-   "a": -1,
+   "a": 1,
    "t": 233.58
   },
   {
@@ -313,7 +313,7 @@
     "He went from Taipei to Kaohsiung",
     "He went all the way around Hong Kong"
    ],
-   "a": -1,
+   "a": 0,
    "t": 249.74
   },
   {
@@ -323,7 +323,7 @@
     "To help bees and the environment, and to have fun",
     "Because he didn't have a car"
    ],
-   "a": -1,
+   "a": 1,
    "t": 268.35
   }
  ],

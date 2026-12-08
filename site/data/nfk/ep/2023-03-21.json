@@ -344,20 +344,32 @@
  },
  "quiz": [
   {
-   "q": "What day is today? A: World Pirate Day B: World Poetry Day C: World Pancake Day",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "World Pirate Day",
+    "World Poetry Day",
+    "World Pancake Day"
+   ],
    "a": 1,
    "t": 254.39
   },
   {
-   "q": "What award did J. Ivy win? A: A Grammy B: A Tony C: An Emmy",
-   "opts": [],
+   "q": "What award did J. Ivy win?",
+   "opts": [
+    "A Grammy",
+    "A Tony",
+    "An Emmy"
+   ],
    "a": 0,
    "t": 267.67
   },
   {
-   "q": "Who did J. Ivy thank? A: His brother B: His son C: His teacher",
-   "opts": [],
+   "q": "Who did J. Ivy thank?",
+   "opts": [
+    "His brother",
+    "His son",
+    "His teacher"
+   ],
    "a": 2,
    "t": 279.76
   }

@@ -266,21 +266,33 @@
  },
  "quiz": [
   {
-   "q": "Where can you find a bus-train? A: In America B: In Japan C: In India",
-   "opts": [],
-   "a": -1,
+   "q": "Where can you find a bus-train?",
+   "opts": [
+    "In America",
+    "In Japan",
+    "In India"
+   ],
+   "a": 1,
    "t": 241.62
   },
   {
-   "q": "Why did they make the bus-train? A: To help people in the countryside B: To help people living in Tokyo C: To help animals get into town faster",
-   "opts": [],
-   "a": -1,
+   "q": "Why did they make the bus-train?",
+   "opts": [
+    "To help people in the countryside",
+    "To help people living in Tokyo",
+    "To help animals get into town faster"
+   ],
+   "a": 0,
    "t": 253.81
   },
   {
-   "q": "How many wheels does a bus-train have? A: 11 wheels and 5 wings B: 4 bus wheels, and 4 train wheels C: None! The bus-train doesn't need wheels!",
-   "opts": [],
-   "a": -1,
+   "q": "How many wheels does a bus-train have?",
+   "opts": [
+    "11 wheels and 5 wings",
+    "4 bus wheels, and 4 train wheels",
+    "None! The bus-train doesn't need wheels!"
+   ],
+   "a": 1,
    "t": 268.94
   }
  ],

@@ -307,20 +307,32 @@
  },
  "quiz": [
   {
-   "q": "What can dogs do? A: Cry \"happy tears,\" like people B: Sing sad songs C: Play the piano",
-   "opts": [],
+   "q": "What can dogs do?",
+   "opts": [
+    "Cry \"happy tears,\" like people",
+    "Sing sad songs",
+    "Play the piano"
+   ],
    "a": 0,
    "t": 241.48
   },
   {
-   "q": "What do dogs need? A: Food, water, exercise and love! B: A new iPhone C: Shoes and socks",
-   "opts": [],
+   "q": "What do dogs need?",
+   "opts": [
+    "Food, water, exercise and love!",
+    "A new iPhone",
+    "Shoes and socks"
+   ],
    "a": 0,
    "t": 254.96
   },
   {
-   "q": "How long have dogs lived with people? A: About 10 years B: About 10,000 years C: About 3 million years",
-   "opts": [],
+   "q": "How long have dogs lived with people?",
+   "opts": [
+    "About 10 years",
+    "About 10,000 years",
+    "About 3 million years"
+   ],
    "a": 1,
    "t": 268.72
   }

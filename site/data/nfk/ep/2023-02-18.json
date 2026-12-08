@@ -293,20 +293,32 @@
  },
  "quiz": [
   {
-   "q": "Where did Mr. Paswan make the stairs? A: Italy B: India C: Indonesia",
-   "opts": [],
+   "q": "Where did Mr. Paswan make the stairs?",
+   "opts": [
+    "Italy",
+    "India",
+    "Indonesia"
+   ],
    "a": 1,
    "t": 250.85
   },
   {
-   "q": "What place did Mr. Paswan want to help people reach? A: A temple B: A school C: A shop",
-   "opts": [],
+   "q": "What place did Mr. Paswan want to help people reach?",
+   "opts": [
+    "A temple",
+    "A school",
+    "A shop"
+   ],
    "a": 0,
    "t": 262.19
   },
   {
-   "q": "How long did it take to make the stairs? A: Two years B: Four years C: Eight years",
-   "opts": [],
+   "q": "How long did it take to make the stairs?",
+   "opts": [
+    "Two years",
+    "Four years",
+    "Eight years"
+   ],
    "a": 2,
    "t": 275.24
   }

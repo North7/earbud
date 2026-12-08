@@ -5,574 +5,558 @@
  "zh": "",
  "en": "Hi there, it’s time for an all-new episode of News Bites. In this episode, we’ll be talking about a man from Tanzaniawho has just graduated from the National Taiwan University … … and a new bus line in Switzerland goes anywhere, butnowhere in particular. And in this episode’s News Flash, break free.",
  "rssTitle": "Tanzania Goodall & Switzerland Bus",
+ "show": "nb",
+ "aligned": 0.89,
  "title": "Tanzania Goodall & Switzerland Bus",
  "story": [
   {
    "paras": [
     [
-     "Hi there!",
-     "You’re listening to News Bites!"
+     "Hi there, it’s time for an all-new episode of News Bites."
     ],
     [
-     "I’m Nancy Sun."
+     "I’m Jeffrey Mo."
     ],
     [
-     "And I’m Kelly Kimura."
+     "And I’m Nancy Sun."
     ],
     [
-     "Coming up today:"
+     "In this episode, we’ll be talking about a man from Tanzania who has just graduated from the National Taiwan University …"
     ],
     [
-     "A new survey shows how much students in Taiwan actually exercise, and scientists in Brazil make a surprising discovery about a giant tropical fruit and your teeth."
+     "… and a new bus line in Switzerland goes anywhere, but nowhere in particular."
     ],
     [
-     "And in today’s News Flash: benefit."
-    ],
-    [
-     "Keep on listening to learn more!"
+     "And in this episode’s News Flash, break free.."
     ]
    ],
    "zh": "",
    "t": [
     [
-     14.75,
-     17.61
+     14.75
     ],
     [
-     20.48
+     19.14
     ],
     [
-     25.17
+     20.56
     ],
     [
-     27.52
+     22.46
     ],
     [
-     29.86
+     28.66
     ],
     [
-     36.24
-    ],
-    [
-     59.93
+     36.22
     ]
    ],
    "e": [
     [
-     17.55,
-     20.48
+     19.14
+    ],
+    [
+     20.56
     ],
     [
      22.05
     ],
     [
-     27.52
+     28.66
     ],
     [
-     29.86
+     35.15
     ],
     [
-     36.24
-    ],
-    [
-     38.21
-    ],
-    [
-     71.78
+     39.19
     ]
    ]
   },
   {
    "paras": [
     [
-     "Do you exercise every day?"
+     "country"
     ],
     [
-     "Or do you only move your body during PE class (體育課)?"
+     "Nathan Thadeo Yoashi comes from Tanzania, a country in East Africa."
     ],
     [
-     "A new survey in Taiwan found most students only exercise at school."
+     "But now he lives in Taipei, and he’s just graduated with his PhD (博士) in environmental engineering (環境工程) at NTU, the National Taiwan University!"
     ],
     [
-     "The survey was done by the King Car Cultural and Educational Foundation (金車文教基金會)."
+     "He grew up in a poor family."
     ],
     [
-     "They asked more than 10,000 elementary and junior high students about their exercise habits (運動習慣)."
+     "Some days, he only had a small piece of sweet potato (紅薯) to eat."
     ],
     [
-     "The results were surprising."
+     "He could only attend school three days a week, but he was always one of the top students in his class."
     ],
     [
-     "More than 90 percent of students said they exercise at least once a week."
-    ],
-    [
-     "But about 70 percent said they only exercise during PE class."
+     "One day, a British woman named Jane Goodall went to his school."
     ]
    ],
-   "zh": "七成學生表示，他們只在體育課時才運動。",
+   "zh": "有一天，一個名叫Jane Goodall的英國女士去他的學校。",
    "h": {
-    "en": "Most Students Only Exercise in PE Class",
-    "zh": "七成學生只在體育課運動",
+    "en": "Tanzanian graduate from the National Taiwan University gives back to his home",
+    "zh": "來自坦尚尼亞的國立臺灣大學畢業生為家鄉服務",
     "news": 1
    },
    "t": [
     [
-     71.78
+     54.38
     ],
     [
-     77.7
+     56.32
     ],
     [
-     80.66
+     62.56
     ],
     [
-     82.14
+     75.9
     ],
     [
-     82.88
+     78.36
     ],
     [
-     83.25
+     84.76
     ],
     [
-     83.62
-    ],
-    [
-     87.96
+     92.74
     ]
    ],
    "e": [
     [
-     77.7
+     55.21
     ],
     [
-     80.66
+     61.41
     ],
     [
-     82.14
+     75.19
     ],
     [
-     82.88
+     78.36
     ],
     [
-     83.38
+     84.57
     ],
     [
-     83.75
+     91.81
     ],
     [
-     87.96
-    ],
-    [
-     91.59
+     96.49
     ]
    ]
   },
   {
    "paras": [
     [
-     "And 40 percent exercise just twice a week, or even less."
+     "Goodall was famous for her work on the behaviour of chimpanzees (黑猩猩的行為)."
     ],
     [
-     "The foundation wants students to build exercise habits outside of school, too."
+     "Chimpanzees are primates (靈長類動物), as are monkeys, orangutans, and gorillas (猴子、紅毛猩猩和大猩猩)."
     ],
     [
-     "The survey also asked about favorite sports."
+     "Primates are the animals that are the most closely related to humans (跟人類最同一組別的)."
     ],
     [
-     "About 60 percent of boys said they like basketball (籃球)."
+     "Goodall was the first to discover that chimpanzees hugged and kissed each other (互相擁抱和親吻), like humans."
     ],
     [
-     "And about 70 percent of girls said they prefer badminton (羽毛球)."
+     "She later became famous for her work in protecting the environment (環保)."
     ],
     [
-     "Students said they enjoy sports with simple rules that are easy to learn."
+     "Nathan acted as Jane Goodall’s interpreter (口譯員) when she went to visit his school."
     ],
     [
-     "They also like sports with teamwork and a little competition."
+     "She was so impressed by him that she said she would financially support his education."
+    ]
+   ],
+   "zh": "Nathan 讓Jane Goodall留下了深刻的印象，她保證會資助 Nathan 的教育。",
+   "t": [
+    [
+     103.82
     ],
     [
-     "The survey also asked about a sport called pickleball (匹克球)."
+     106.92
     ],
     [
-     "Pickleball combines elements of tennis, badminton, and table tennis."
+     121.42
     ],
     [
-     "Players use a paddle to hit a small hollow plastic ball over a low net."
+     129.7
     ],
     [
-     "The court is small, and the rules are simple."
+     139.36
     ],
     [
-     "About 50 million people in the United States play pickleball!"
+     145.5
     ],
     [
-     "In Taiwan, the sport first became popular with older adults."
+     153.0
+    ]
+   ],
+   "e": [
+    [
+     106.92
     ],
     [
-     "Now, people of all ages are trying it."
+     117.93
     ],
     [
-     "But 70 percent of students said they had never played pickleball before."
+     126.59
     ],
     [
-     "And 40 percent said they think it should be added to PE class."
+     138.09
     ],
     [
-     "Experts say pickleball is great because anyone can play at any age and any fitness level."
+     142.91
     ],
     [
-     "How about you?",
-     "Do you have a sport you love?"
+     152.69
+    ],
+    [
+     159.67
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "That let Nathan study at a boarding school (寄宿學校) far away from his parents’ home."
+    ],
+    [
+     "And then Goodall suggested that he go to Chang Jung Christian University (長榮大學) in Tainan for his university degree."
+    ],
+    [
+     "He couldn’t speak any Mandarin at all when he arrived."
+    ],
+    [
+     "Nathan learned Mandarin by working side by side with farmers."
+    ],
+    [
+     "He planted peanuts (花生) in Yunlin, baby corn (玉米筍) in Tainan, and rice in Chiayi."
+    ],
+    [
+     "He sold vegetables in markets, and grandmothers would often buy from him because they thought he was cute."
+    ]
+   ],
+   "zh": "他在市場賣蔬菜。阿嬤們覺得他這個人很可愛所以常常跟他買菜。",
+   "t": [
+    [
+     166.52
+    ],
+    [
+     174.22
+    ],
+    [
+     184.32
+    ],
+    [
+     188.86
+    ],
+    [
+     192.82
+    ],
+    [
+     202.68
+    ]
+   ],
+   "e": [
+    [
+     174.22
+    ],
+    [
+     184.32
+    ],
+    [
+     188.07
+    ],
+    [
+     192.39
+    ],
+    [
+     202.21
+    ],
+    [
+     210.27
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Nathan has settled in so well in Taiwan (很適應台灣的生活) that he gave his graduation speech (畢業演講) in Mandarin and Taiwanese Hokkien (台語)!"
+    ],
+    [
+     "Nathan has married a Taiwanese woman and has a son with her."
+    ],
+    [
+     "But he saves half of his monthly salary (月薪) and donates it back to his hometown (家鄉)."
+    ],
+    [
+     "It can support the living expenses (生活費) of five kids!"
+    ],
+    [
+     "He’s returning the kindness (愛心) that Jane Goodall showed him."
+    ],
+    [
+     "Congratulations, Nathan!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     104.36
+     218.28
     ],
     [
-     112.56
+     233.26
     ],
     [
-     116.66
+     236.42
     ],
     [
-     118.71
+     245.0
     ],
     [
-     119.73
+     250.6
     ],
     [
-     120.76
-    ],
-    [
-     142.2
-    ],
-    [
-     152.92
-    ],
-    [
-     158.28
-    ],
-    [
-     160.96
-    ],
-    [
-     162.3
-    ],
-    [
-     162.97
-    ],
-    [
-     163.3
-    ],
-    [
-     163.47
-    ],
-    [
-     163.56
-    ],
-    [
-     163.6
-    ],
-    [
-     163.62
-    ],
-    [
-     163.64,
-     188.64
+     256.2
     ]
    ],
    "e": [
     [
-     112.56
+     231.47
     ],
     [
-     116.66
+     236.42
     ],
     [
-     118.71
+     243.81
     ],
     [
-     119.73
+     250.15
     ],
     [
-     120.76
+     255.85
     ],
     [
-     124.87
-    ],
-    [
-     152.92
-    ],
-    [
-     158.28
-    ],
-    [
-     160.96
-    ],
-    [
-     162.3
-    ],
-    [
-     162.97
-    ],
-    [
-     163.47
-    ],
-    [
-     163.8
-    ],
-    [
-     163.97
-    ],
-    [
-     164.06
-    ],
-    [
-     164.1
-    ],
-    [
-     164.12
-    ],
-    [
-     164.85,
-     201.14
+     257.73
     ]
    ]
   },
   {
    "paras": [
     [
-     "Scientists in Brazil think a giant tropical fruit could help fix people's teeth!"
+     "You might take a bus to get from your home to your school."
     ],
     [
-     "Researchers there developed a new material that could help treat a serious gum disease."
+     "But bus number 0 in the town of Baden in northern Switzerland (瑞士) is totally different."
     ],
     [
-     "The disease is called periodontitis (牙周病), a serious infection of the gums (牙齦)."
+     "It was designed by a pair of brothers, Frank and Patrik Riklin, as a work of art (藝術品)."
     ],
     [
-     "When bacteria build up around your teeth, they damage the gums and the bone underneath."
-    ],
-    [
-     "Over time, this can make teeth loose and cause them to fall out."
-    ],
-    [
-     "Hundreds of millions of people around the world have this disease."
-    ],
-    [
-     "So scientists are searching for better treatments."
-    ],
-    [
-     "Their new material uses three ingredients."
-    ],
-    [
-     "The first is a sticky liquid from jackfruit (菠蘿蜜)."
-    ],
-    [
-     "Jackfruit is a large tropical fruit from South and Southeast Asia."
-    ],
-    [
-     "It is the world's largest fruit that grows on a tree!"
-    ],
-    [
-     "The sticky liquid can hold onto gum tissue for a long time."
-    ],
-    [
-     "That means the medicine can stay right where it is needed."
-    ],
-    [
-     "The second ingredient comes from pomegranate peel (石榴皮)."
-    ],
-    [
-     "This natural substance helps kill the bacteria that cause gum disease."
-    ],
-    [
-     "The third ingredient is a special medicine that reduces swelling and supports new bone growth."
-    ],
-    [
-     "Together, the three ingredients form a sticky material."
-    ],
-    [
-     "It is placed directly onto damaged gum tissue."
-    ],
-    [
-     "In lab tests, the material helped cells grow into new bone!"
+     "The bus’s tagline is: “A bus with neither a destination nor a schedule, but full of possibilities.”"
     ]
    ],
-   "zh": "實驗室測試顯示，這種材料有助於細胞發育成新的骨骼。",
+   "zh": "公車的口號是：【沒有目的，也沒有時刻表，但充滿了可能性】。",
    "h": {
-    "en": "Could a Giant Fruit Help Save Your Teeth?",
-    "zh": "巨大的水果，能拯救你的牙齒嗎？",
+    "en": "A Bus to Nowhere in Switzerland",
+    "zh": "去無處的瑞士公車",
     "news": 1
    },
    "t": [
     [
-     201.14
+     267.73
     ],
     [
-     207.39
+     272.05
     ],
     [
-     213.64
+     280.95
     ],
     [
-     251.61
-    ],
-    [
-     270.6
-    ],
-    [
-     280.1
-    ],
-    [
-     284.84
-    ],
-    [
-     287.22
-    ],
-    [
-     289.59
-    ],
-    [
-     299.12
-    ],
-    [
-     308.65
-    ],
-    [
-     309.39
-    ],
-    [
-     309.76
-    ],
-    [
-     309.94
-    ],
-    [
-     310.04
-    ],
-    [
-     310.08
-    ],
-    [
-     310.11
-    ],
-    [
-     310.12
-    ],
-    [
-     310.12
+     287.83
     ]
    ],
    "e": [
     [
-     207.39
+     271.86
     ],
     [
-     213.64
+     280.14
     ],
     [
-     218.07
+     286.82
     ],
     [
-     270.6
-    ],
-    [
-     280.1
-    ],
-    [
-     284.84
-    ],
-    [
-     287.22
-    ],
-    [
-     289.59
-    ],
-    [
-     292.86
-    ],
-    [
-     308.65
-    ],
-    [
-     309.39
-    ],
-    [
-     309.89
-    ],
-    [
-     310.26
-    ],
-    [
-     310.44
-    ],
-    [
-     310.54
-    ],
-    [
-     310.58
-    ],
-    [
-     310.61
-    ],
-    [
-     310.62
-    ],
-    [
-     310.62
+     296.1
     ]
    ]
   },
   {
    "paras": [
     [
-     "Scientists say these early results are very exciting."
+     "The only thing that has a schedule (時刻表) is the departure (出發): twice a day, at 11:30 AM and 3:30 PM, from the Baden train station."
     ],
     [
-     "But more tests are needed before this becomes a real treatment."
+     "One morning, more than a hundred passengers were lined up (排隊了), ready to board the bus (上公車)."
     ],
     [
-     "For now, brushing twice a day is still your best move!"
+     "That was too many for one bus to take, so they quickly had to call up (徵召) another bus."
+    ],
+    [
+     "But even with the slight delay (短暫的延誤), everyone was happy and cheerful (樂呵呵的), ready to head out to an unknown (未知的) destination."
+    ],
+    [
+     "The passengers – who didn’t know each other – talked to each other, striking up conversations with total strangers."
+    ]
+   ],
+   "zh": "還沒認識的乘客開始和完全陌生的人聊天。",
+   "t": [
+    [
+     304.91
+    ],
+    [
+     319.37
+    ],
+    [
+     328.07
+    ],
+    [
+     335.77
+    ],
+    [
+     350.03
+    ]
+   ],
+   "e": [
+    [
+     318.42
+    ],
+    [
+     326.34
+    ],
+    [
+     335.38
+    ],
+    [
+     348.78
+    ],
+    [
+     356.78
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Pascal, the bus driver, played a punk-rock song (龐克搖滾樂歌) by a huge German band on the loudspeaker (擴音器), and everyone sang along (跟著一起唱了起來)."
+    ],
+    [
+     "And then the two line 0 buses met at a roundabout (圓環路口)."
+    ],
+    [
+     "They drove round and round that roundabout, singing “Once around the roundabout, sha-la-la-la-la, and again around the roundabout, sha-la-la-la-la!”"
+    ],
+    [
+     "Everyone enjoyed themselves."
+    ]
+   ],
+   "zh": "大家都享受這個經驗。",
+   "t": [
+    [
+     368.21
+    ],
+    [
+     377.3
+    ],
+    [
+     386.39
+    ],
+    [
+     397.71
+    ]
+   ],
+   "e": [
+    [
+     377.3
+    ],
+    [
+     386.39
+    ],
+    [
+     396.76
+    ],
+    [
+     400.28
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "They had a chance to break free from everyday life (擺脫日常生活) and to laugh with strangers."
+    ],
+    [
+     "About an hour and a half after the buses departed from the train station, they were back."
+    ],
+    [
+     "The trip was free, and everyone was happier than they were when they started."
+    ],
+    [
+     "Have you ever taken a bus or a train without any destination in mind?"
+    ],
+    [
+     "If it’s safe, maybe you should try it and see where life takes you and what you can discover!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     310.13
+     402.75
     ],
     [
-     310.13
+     411.47
     ],
     [
-     310.13
+     416.99
+    ],
+    [
+     422.57
+    ],
+    [
+     428.39
     ]
    ],
    "e": [
     [
-     310.63
+     410.38
     ],
     [
-     310.63
+     416.34
     ],
     [
-     314.46
+     421.72
+    ],
+    [
+     428.06
+    ],
+    [
+     435.22
     ]
    ]
   },
   {
    "paras": [
     [
-     "So, in today's News Bites,"
+     "So in today’s News Bites,"
     ],
     [
-     "A survey found that about 70 percent of students in Taiwan only exercise during PE class, and 40 percent exercise twice a week or less."
-    ],
-    [
-     "Experts say students need to build regular exercise habits outside of school."
+     "- a Tanzanian graduate from the National Taiwan University helps poor kids back home; and - a bus in Switzerland takes its passengers on a drive without any plans."
     ]
    ],
    "zh": "",
@@ -582,69 +566,18 @@
    },
    "t": [
     [
-     439.58
+     438.94
     ],
     [
-     442.06
-    ],
-    [
-     443.3
+     442.96
     ]
    ],
    "e": [
     [
-     442.06
+     442.49
     ],
     [
-     443.3
-    ],
-    [
-     443.92
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "And,"
-    ],
-    [
-     "Scientists in Brazil developed a new material made from jackfruit, pomegranate peel, and a special medicine."
-    ],
-    [
-     "The material is designed to treat a serious gum disease called periodontitis."
-    ],
-    [
-     "Researchers say more studies are needed, but the early results are very promising."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     443.92
-    ],
-    [
-     444.54
-    ],
-    [
-     452.72
-    ],
-    [
-     456.82
-    ]
-   ],
-   "e": [
-    [
-     444.54
-    ],
-    [
-     450.67
-    ],
-    [
-     456.82
-    ],
-    [
-     460.91
+     454.95
     ]
    ]
   }
@@ -653,66 +586,41 @@
   "intro": "",
   "items": [
    {
-    "word": "benefit",
-    "zh": "好處",
+    "word": "",
+    "zh": "",
     "ex": [
      {
-      "en": "In today's News Flash, our word of the day is \"benefit\" (好處)!",
+      "en": "In today’s News Flash, our verb is to break free.",
       "zh": ""
      },
      {
-      "en": "Benefit can be a noun or a verb.",
+      "en": "It means to get rid of something that prevents someone from doing something.",
       "zh": ""
      },
      {
-      "en": "As a noun, a benefit is something good that helps you.",
+      "en": "A lion at the zoo might break free from its chains and attack somebody.",
       "zh": ""
      },
      {
-      "en": "For example: \"Exercise has many benefits for your health.\"",
+      "en": "But it doesn’t have to be something that you can touch, like chains.",
       "zh": ""
      },
      {
-      "en": "As a verb, \"to benefit\" means to get something positive from something.",
+      "en": "Maybe a teacher can help a student break free from a difficult situation at home.",
       "zh": ""
      },
      {
-      "en": "For example: \"Students who exercise regularly benefit from better energy and focus.\"",
-      "zh": ""
-     },
-     {
-      "en": "We can also use the adjective form: \"beneficial\" (有益的).",
-      "zh": ""
-     },
-     {
-      "en": "For example: \"Eating more fruit is beneficial for your body.\"",
-      "zh": ""
-     },
-     {
-      "en": "In today's stories, we talked about the benefits of building regular exercise habits.",
-      "zh": ""
-     },
-     {
-      "en": "And we learned that a material made from jackfruit could one day benefit people with serious gum disease.",
-      "zh": ""
-     },
-     {
-      "en": "Remember: benefit, beneficial, to benefit.",
-      "zh": ""
-     },
-     {
-      "en": "Try using this word today!",
+      "en": "Or a singer can break free from the style of music that he’s used to with the songs on his brand new album!",
       "zh": ""
      }
     ],
-    "t": 460.91
+    "t": 460.73
    }
   ],
   "label": "NEWS FLASH 今日單字"
  },
  "quiz": [],
- "zhSum": "七成學生只在體育課運動／巨大的水果，能拯救你的牙齒嗎？",
+ "zhSum": "來自坦尚尼亞的國立臺灣大學畢業生為家鄉服務／去無處的瑞士公車",
  "k": 2,
- "show": "nb",
- "aligned": 0.053
+ "srcDate": "2026-06-18"
 }

@@ -340,20 +340,32 @@
  },
  "quiz": [
   {
-   "q": "Who is Cycling Without Age for? A: People who are old and weak. B: People who have problems with their body. C: Both A & B.",
-   "opts": [],
+   "q": "Who is Cycling Without Age for?",
+   "opts": [
+    "People who are old and weak.",
+    "People who have problems with their body.",
+    "Both A & B."
+   ],
    "a": 2,
    "t": 243.76
   },
   {
-   "q": "Who does all the work with a Cycling Without Age bike? A: People who sit in the front seats. B: Family members of old people. C: The person sitting in the back.",
-   "opts": [],
+   "q": "Who does all the work with a Cycling Without Age bike?",
+   "opts": [
+    "People who sit in the front seats.",
+    "Family members of old people.",
+    "The person sitting in the back."
+   ],
    "a": 2,
    "t": 259.16
   },
   {
-   "q": "How many countries have Cycling Without Age? A: 15 B: 50 C: 150",
-   "opts": [],
+   "q": "How many countries have Cycling Without Age?",
+   "opts": [
+    "15",
+    "50",
+    "150"
+   ],
    "a": 1,
    "t": 275.54
   }

@@ -270,21 +270,33 @@
  },
  "quiz": [
   {
-   "q": "Why should you be careful with candles? A: Because fire is dangerous! B: Because candles smell like meatballs C: Because candles are funny",
-   "opts": [],
-   "a": -1,
+   "q": "Why should you be careful with candles?",
+   "opts": [
+    "Because fire is dangerous!",
+    "Because candles smell like meatballs",
+    "Because candles are funny"
+   ],
+   "a": 0,
    "t": 234.77
   },
   {
-   "q": "What does \"smell like\" mean in Chinese? A: Hen Hao Wen 很好聞 B: Bu Hao Wen 不好聞 C: Wen Qi Lai Xiang 聞起來像",
-   "opts": [],
-   "a": -1,
+   "q": "What does \"smell like\" mean in Chinese?",
+   "opts": [
+    "Hen Hao Wen 很好聞",
+    "Bu Hao Wen 不好聞",
+    "Wen Qi Lai Xiang 聞起來像"
+   ],
+   "a": 2,
    "t": 254.21
   },
   {
-   "q": "What do some new candles smell like? A: The zoo B: Meatballs C: A wet dog",
-   "opts": [],
-   "a": -1,
+   "q": "What do some new candles smell like?",
+   "opts": [
+    "The zoo",
+    "Meatballs",
+    "A wet dog"
+   ],
+   "a": 1,
    "t": 269.09
   }
  ],

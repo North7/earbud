@@ -300,20 +300,32 @@
  },
  "quiz": [
   {
-   "q": "What does 'rescue' mean? A: To help and save B: To eat C: To fly high in the sky",
-   "opts": [],
+   "q": "What does 'rescue' mean?",
+   "opts": [
+    "To help and save",
+    "To eat",
+    "To fly high in the sky"
+   ],
    "a": 0,
    "t": 242.05
   },
   {
-   "q": "How do some dogs help find lost people? A: They use drones B: They use their noses to smell C: They can see underwater",
-   "opts": [],
+   "q": "How do some dogs help find lost people?",
+   "opts": [
+    "They use drones",
+    "They use their noses to smell",
+    "They can see underwater"
+   ],
    "a": 1,
    "t": 255.28
   },
   {
-   "q": "How did the drone help find Juno? A: People saw Juno with the drone's camera B: The drone got a boat to rescue Juno C: The drone knows how to talk to dogs",
-   "opts": [],
+   "q": "How did the drone help find Juno?",
+   "opts": [
+    "People saw Juno with the drone's camera",
+    "The drone got a boat to rescue Juno",
+    "The drone knows how to talk to dogs"
+   ],
    "a": 0,
    "t": 270.14
   }

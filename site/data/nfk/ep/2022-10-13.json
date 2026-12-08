@@ -275,20 +275,32 @@
  },
  "quiz": [
   {
-   "q": "How do dogs learn to surf? A: Other dogs teach them B: They go to surfing school C: People surf together with them",
-   "opts": [],
+   "q": "How do dogs learn to surf?",
+   "opts": [
+    "Other dogs teach them",
+    "They go to surfing school",
+    "People surf together with them"
+   ],
    "a": 2,
    "t": 236.32
   },
   {
-   "q": "Where is the World Dog Surfing Championship? A: California B: Australia C: Hawaii",
-   "opts": [],
+   "q": "Where is the World Dog Surfing Championship?",
+   "opts": [
+    "California",
+    "Australia",
+    "Hawaii"
+   ],
    "a": 0,
    "t": 251.1
   },
   {
-   "q": "This year, which dog was the best surfer? A: A 5-year-old dog named Kiss B: A 7-year-old dog named Momo C: A 10-year-old dog named Faith",
-   "opts": [],
+   "q": "This year, which dog was the best surfer?",
+   "opts": [
+    "A 5-year-old dog named Kiss",
+    "A 7-year-old dog named Momo",
+    "A 10-year-old dog named Faith"
+   ],
    "a": 2,
    "t": 264.3
   }

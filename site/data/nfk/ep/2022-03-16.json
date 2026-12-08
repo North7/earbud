@@ -328,20 +328,31 @@
  },
  "quiz": [
   {
-   "q": "What is this story mainly about? A: Why people don't get enough sleep B: Why sleep is important C: Why people eat so much food",
-   "opts": [],
+   "q": "What is this story mainly about?",
+   "opts": [
+    "Why people don't get enough sleep",
+    "Why sleep is important",
+    "Why people eat so much food"
+   ],
    "a": 1,
    "t": 239.99
   },
   {
-   "q": "If you are between 6 and 12 years, how much sleep do you need? A: 6 to 8 hours B: 8 to 10 hours C: 9 to 12 hours",
-   "opts": [],
+   "q": "If you are between 6 and 12 years, how much sleep do you need?",
+   "opts": [
+    "6 to 8 hours",
+    "8 to 10 hours",
+    "9 to 12 hours"
+   ],
    "a": 2,
    "t": 255.18
   },
   {
-   "q": "What happens if you don't get enough sleep? A: You don't eat as much food. B You don't eat healthy food. C: You are hungrier.",
-   "opts": [],
+   "q": "What happens if you don't get enough sleep?",
+   "opts": [
+    "You don't eat as much food.",
+    "You are hungrier."
+   ],
    "a": 2,
    "t": 272.43
   }

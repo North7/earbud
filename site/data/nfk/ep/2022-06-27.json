@@ -269,20 +269,32 @@
  },
  "quiz": [
   {
-   "q": "How do bees help the environment? A: They help flowers and give us honey B: They recycle old plastic bottles C: They help save polar bears",
-   "opts": [],
+   "q": "How do bees help the environment?",
+   "opts": [
+    "They help flowers and give us honey",
+    "They recycle old plastic bottles",
+    "They help save polar bears"
+   ],
    "a": 0,
    "t": 236.91
   },
   {
-   "q": "What is the man's job? A: He builds houses B: He takes care of bees C: He is a hotel manager",
-   "opts": [],
+   "q": "What is the man's job?",
+   "opts": [
+    "He builds houses",
+    "He takes care of bees",
+    "He is a hotel manager"
+   ],
    "a": 1,
    "t": 253.38
   },
   {
-   "q": "Why did the man build the special house? A: To teach people about bees B: To make people scared of bees C: To help people to sleep better",
-   "opts": [],
+   "q": "Why did the man build the special house?",
+   "opts": [
+    "To teach people about bees",
+    "To make people scared of bees",
+    "To help people to sleep better"
+   ],
    "a": 0,
    "t": 267.5
   }

@@ -297,20 +297,32 @@
  },
  "quiz": [
   {
-   "q": "What are they testing in America? A: An electric garbage truck B: An electric airplane C: An electric monkey",
-   "opts": [],
+   "q": "What are they testing in America?",
+   "opts": [
+    "An electric garbage truck",
+    "An electric airplane",
+    "An electric monkey"
+   ],
    "a": 1,
    "t": 235.56
   },
   {
-   "q": "How big is the airplane in the story? A: Small. It can carry 11 people B: Small. It can only carry 2 people C: Super big! It can carry 500 people",
-   "opts": [],
+   "q": "How big is the airplane in the story?",
+   "opts": [
+    "Small. It can carry 11 people",
+    "Small. It can only carry 2 people",
+    "Super big! It can carry 500 people"
+   ],
    "a": 0,
    "t": 249.78
   },
   {
-   "q": "Electric cars, buses, and airplanes are… A: …quiet, and good for the environment B: …noisy and ugly C: …funny and stinky",
-   "opts": [],
+   "q": "Electric cars, buses, and airplanes are…",
+   "opts": [
+    "…quiet, and good for the environment",
+    "…noisy and ugly",
+    "…funny and stinky"
+   ],
    "a": 0,
    "t": 268.06
   }

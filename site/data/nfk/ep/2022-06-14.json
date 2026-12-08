@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "How old is the world's oldest gorilla? A: 25 years old B: 600 years old C: 65 years old",
-   "opts": [],
+   "q": "How old is the world's oldest gorilla?",
+   "opts": [
+    "25 years old",
+    "600 years old",
+    "65 years old"
+   ],
    "a": 2,
    "t": 235.66
   },
   {
-   "q": "Where does the oldest gorilla live? A: At a zoo in Germany B: At a zoo in Malaysia C: At a zoo in South Africa",
-   "opts": [],
+   "q": "Where does the oldest gorilla live?",
+   "opts": [
+    "At a zoo in Germany",
+    "At a zoo in Malaysia",
+    "At a zoo in South Africa"
+   ],
    "a": 0,
    "t": 250.54
   },
   {
-   "q": "How can people help save wild gorillas? A: Stop cutting down trees in the rainforest B: Stop eating candy C: Stop doing your homework",
-   "opts": [],
+   "q": "How can people help save wild gorillas?",
+   "opts": [
+    "Stop cutting down trees in the rainforest",
+    "Stop eating candy",
+    "Stop doing your homework"
+   ],
    "a": 0,
    "t": 265.67
   }

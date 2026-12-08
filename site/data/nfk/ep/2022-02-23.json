@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "What did one fast food store in China do? A: They took away all the seats B: They made everyone stand on one leg C: They used exercise bicycles for seats",
-   "opts": [],
+   "q": "What did one fast food store in China do?",
+   "opts": [
+    "They took away all the seats",
+    "They made everyone stand on one leg",
+    "They used exercise bicycles for seats"
+   ],
    "a": 2,
    "t": 238.23
   },
   {
-   "q": "What can you do at the restaurant while you eat? A: Pedal the bike and charge your phone B: Play video games and see an elephant C: Sing a song and talk to scientists",
-   "opts": [],
+   "q": "What can you do at the restaurant while you eat?",
+   "opts": [
+    "Pedal the bike and charge your phone",
+    "Play video games and see an elephant",
+    "Sing a song and talk to scientists"
+   ],
    "a": 0,
    "t": 255.89
   },
   {
-   "q": "What's an important thing we can do to stay healthy? A: Do more homework! B: Charge your phone! C: Exercise every day!",
-   "opts": [],
+   "q": "What's an important thing we can do to stay healthy?",
+   "opts": [
+    "Do more homework!",
+    "Charge your phone!",
+    "Exercise every day!"
+   ],
    "a": 2,
    "t": 273.56
   }

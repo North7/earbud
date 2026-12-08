@@ -241,20 +241,32 @@
  },
  "quiz": [
   {
-   "q": "What is a euro? A: A type of money B: A city in Europe C: An old building",
-   "opts": [],
+   "q": "What is a euro?",
+   "opts": [
+    "A type of money",
+    "A city in Europe",
+    "An old building"
+   ],
    "a": 0,
    "t": 238.92
   },
   {
-   "q": "What country are the cheap houses in? A: Germany B: Turkey C: Italy",
-   "opts": [],
+   "q": "What country are the cheap houses in?",
+   "opts": [
+    "Germany",
+    "Turkey",
+    "Italy"
+   ],
    "a": 2,
    "t": 252.48
   },
   {
-   "q": "What must people do with the cheap houses? A: Repair them B: Live in them C: Use them for a business",
-   "opts": [],
+   "q": "What must people do with the cheap houses?",
+   "opts": [
+    "Repair them",
+    "Live in them",
+    "Use them for a business"
+   ],
    "a": 0,
    "t": 265.07
   }

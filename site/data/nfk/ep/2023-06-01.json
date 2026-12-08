@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "What is the world's most famous coral reef? A: The Belize Barrier Reef B: The Great Florida Reef C: The Great Barrier Reef",
-   "opts": [],
+   "q": "What is the world's most famous coral reef?",
+   "opts": [
+    "The Belize Barrier Reef",
+    "The Great Florida Reef",
+    "The Great Barrier Reef"
+   ],
    "a": 2,
    "t": 247.21
   },
   {
-   "q": "Where is Taiwan's biggest coral reef? A: Orchid Island B: Green Island C: Lamay Island",
-   "opts": [],
+   "q": "Where is Taiwan's biggest coral reef?",
+   "opts": [
+    "Orchid Island",
+    "Green Island",
+    "Lamay Island"
+   ],
    "a": 2,
    "t": 262.72
   },
   {
-   "q": "What is making coral reefs die? A: Warmer oceans B: Too many fish C: New coral",
-   "opts": [],
+   "q": "What is making coral reefs die?",
+   "opts": [
+    "Warmer oceans",
+    "Too many fish",
+    "New coral"
+   ],
    "a": 0,
    "t": 275.63
   }

@@ -313,20 +313,32 @@
  },
  "quiz": [
   {
-   "q": "What did the couple find in their wall? A: Fast food B: Buried treasure C: A frog",
-   "opts": [],
+   "q": "What did the couple find in their wall?",
+   "opts": [
+    "Fast food",
+    "Buried treasure",
+    "A frog"
+   ],
    "a": 0,
    "t": 238.2
   },
   {
-   "q": "How long was the food there? A: About 6 years B: About 60 years C: About 66 years",
-   "opts": [],
+   "q": "How long was the food there?",
+   "opts": [
+    "About 6 years",
+    "About 60 years",
+    "About 66 years"
+   ],
    "a": 1,
    "t": 250.52
   },
   {
-   "q": "What did Rob say about the food? A: The burger was still juicy B: The Coke was still fresh C: The fries were still crispy",
-   "opts": [],
+   "q": "What did Rob say about the food?",
+   "opts": [
+    "The burger was still juicy",
+    "The Coke was still fresh",
+    "The fries were still crispy"
+   ],
    "a": 2,
    "t": 264.46
   }

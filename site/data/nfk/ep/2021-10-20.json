@@ -269,21 +269,33 @@
  },
  "quiz": [
   {
-   "q": "Where is the cherry tree in this story? A: In Yangminshan, Taipei B: In Wutai, Pingtung County C: In Chiayi City",
-   "opts": [],
-   "a": -1,
+   "q": "Where is the cherry tree in this story?",
+   "opts": [
+    "In Yangminshan, Taipei",
+    "In Wutai, Pingtung County",
+    "In Chiayi City"
+   ],
+   "a": 1,
    "t": 235.43
   },
   {
-   "q": "Why is the cherry tree special? A: The tree helped the people think of a good idea B: The tree can talk and sing C: The tree doesn't have any flowers",
-   "opts": [],
-   "a": -1,
+   "q": "Why is the cherry tree special?",
+   "opts": [
+    "The tree helped the people think of a good idea",
+    "The tree can talk and sing",
+    "The tree doesn't have any flowers"
+   ],
+   "a": 0,
    "t": 250.6
   },
   {
-   "q": "Why do people visit Wutai in the springtime? A: To see the cherry trees and flowers B: Because Wutai has yummy chou dou fu C: To see the monkeys and elephants there",
-   "opts": [],
-   "a": -1,
+   "q": "Why do people visit Wutai in the springtime?",
+   "opts": [
+    "To see the cherry trees and flowers",
+    "Because Wutai has yummy chou dou fu",
+    "To see the monkeys and elephants there"
+   ],
+   "a": 0,
    "t": 268.45
   }
  ],

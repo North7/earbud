@@ -304,20 +304,32 @@
  },
  "quiz": [
   {
-   "q": "Which is true? A: All countries have national days B: Some countries have more than one national day C: No countries have national days",
-   "opts": [],
+   "q": "Which is true?",
+   "opts": [
+    "All countries have national days",
+    "Some countries have more than one national day",
+    "No countries have national days"
+   ],
    "a": 1,
    "t": 243.27
   },
   {
-   "q": "Why is Denmark mentioned? A: It has two national days B: It does not have a national day C: It has the same national day as America",
-   "opts": [],
+   "q": "Why is Denmark mentioned?",
+   "opts": [
+    "It has two national days",
+    "It does not have a national day",
+    "It has the same national day as America"
+   ],
    "a": 1,
    "t": 259.19
   },
   {
-   "q": "Which country's national day is July 1st? A: Canada B: The United States C: Denmark",
-   "opts": [],
+   "q": "Which country's national day is July 1st?",
+   "opts": [
+    "Canada",
+    "The United States",
+    "Denmark"
+   ],
    "a": 0,
    "t": 274.95
   }

@@ -284,20 +284,32 @@
  },
  "quiz": [
   {
-   "q": "What is a 'plot'? A: A very big fire B: A very bad plan C: A long time ago",
-   "opts": [],
+   "q": "What is a 'plot'?",
+   "opts": [
+    "A very big fire",
+    "A very bad plan",
+    "A long time ago"
+   ],
    "a": 1,
    "t": 253.52
   },
   {
-   "q": "What do people do on Guy Fawkes night? A: Light fires and fireworks B: Wear scary clothes C: Plant a big tree",
-   "opts": [],
+   "q": "What do people do on Guy Fawkes night?",
+   "opts": [
+    "Light fires and fireworks",
+    "Wear scary clothes",
+    "Plant a big tree"
+   ],
    "a": 0,
    "t": 263.6
   },
   {
-   "q": "What should people use to make fire? A: Books B: Trash C: Wood",
-   "opts": [],
+   "q": "What should people use to make fire?",
+   "opts": [
+    "Books",
+    "Trash",
+    "Wood"
+   ],
    "a": 2,
    "t": 278.48
   }

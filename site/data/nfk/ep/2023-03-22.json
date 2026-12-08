@@ -311,20 +311,32 @@
  },
  "quiz": [
   {
-   "q": "What day is today? A: World Whale Day B: World Wind Day C: World Water Day",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "World Whale Day",
+    "World Wind Day",
+    "World Water Day"
+   ],
    "a": 2,
    "t": 255.44
   },
   {
-   "q": "What happened in California this winter? A: Rainstorms B: Hurricanes C: Tsunamis",
-   "opts": [],
+   "q": "What happened in California this winter?",
+   "opts": [
+    "Rainstorms",
+    "Hurricanes",
+    "Tsunamis"
+   ],
    "a": 0,
    "t": 269.08
   },
   {
-   "q": "What did Californians do with all the water that fell? A: Take a bath B: Save it for later C: Splash it everywhere",
-   "opts": [],
+   "q": "What did Californians do with all the water that fell?",
+   "opts": [
+    "Take a bath",
+    "Save it for later",
+    "Splash it everywhere"
+   ],
    "a": 1,
    "t": 281.62
   }

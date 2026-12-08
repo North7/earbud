@@ -304,20 +304,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal attacked people in this story? A: Monkeys B: Dogs C: Elephants",
-   "opts": [],
+   "q": "What kind of animal attacked people in this story?",
+   "opts": [
+    "Monkeys",
+    "Dogs",
+    "Elephants"
+   ],
    "a": 0,
    "t": 248.04
   },
   {
-   "q": "Where did this attack take place? A: Pingtung B: Yunlin C: Kinmen",
-   "opts": [],
+   "q": "Where did this attack take place?",
+   "opts": [
+    "Pingtung",
+    "Yunlin",
+    "Kinmen"
+   ],
    "a": 1,
    "t": 260.28
   },
   {
-   "q": "How many were there? A: Two B: Three C: Thirty",
-   "opts": [],
+   "q": "How many were there?",
+   "opts": [
+    "Two",
+    "Three",
+    "Thirty"
+   ],
    "a": 2,
    "t": 271.03
   }

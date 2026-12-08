@@ -314,20 +314,32 @@
  },
  "quiz": [
   {
-   "q": "Why did Switzerland make a long train? A: To carry many animals B: To sell more train tickets C: To celebrate an anniversary",
-   "opts": [],
+   "q": "Why did Switzerland make a long train?",
+   "opts": [
+    "To carry many animals",
+    "To sell more train tickets",
+    "To celebrate an anniversary"
+   ],
    "a": 2,
    "t": 246.06
   },
   {
-   "q": "Why was the trip in the train dangerous? A: They went through mountains B: There was a long snake C: There were a lot of elephants",
-   "opts": [],
+   "q": "Why was the trip in the train dangerous?",
+   "opts": [
+    "They went through mountains",
+    "There was a long snake",
+    "There were a lot of elephants"
+   ],
    "a": 0,
    "t": 261.23
   },
   {
-   "q": "How many people were on the train? A: 1,000 B: 2,000 C: 3,000",
-   "opts": [],
+   "q": "How many people were on the train?",
+   "opts": [
+    "1,000",
+    "2,000",
+    "3,000"
+   ],
    "a": 2,
    "t": 276.34
   }

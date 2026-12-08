@@ -287,20 +287,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the human washing machine company based? A: Iran B: Kazakhstan C: Japan",
-   "opts": [],
+   "q": "Where is the human washing machine company based?",
+   "opts": [
+    "Iran",
+    "Kazakhstan",
+    "Japan"
+   ],
    "a": 2,
    "t": 242.33
   },
   {
-   "q": "How long will the machine take to wash a human? A: 50 minutes B: 115 minutes C: 15 minutes",
-   "opts": [],
+   "q": "How long will the machine take to wash a human?",
+   "opts": [
+    "50 minutes",
+    "115 minutes",
+    "15 minutes"
+   ],
    "a": 2,
    "t": 254.62
   },
   {
-   "q": "What does the human washing machine look like? A: A big bicycle B: A big fishbowl C: A big bathtub",
-   "opts": [],
+   "q": "What does the human washing machine look like?",
+   "opts": [
+    "A big bicycle",
+    "A big fishbowl",
+    "A big bathtub"
+   ],
    "a": 2,
    "t": 269.41
   }

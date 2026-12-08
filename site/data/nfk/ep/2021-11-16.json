@@ -250,20 +250,32 @@
  },
  "quiz": [
   {
-   "q": "What color were the old trains in Taiwan? A: Pink B: Purple C: Blue",
-   "opts": [],
+   "q": "What color were the old trains in Taiwan?",
+   "opts": [
+    "Pink",
+    "Purple",
+    "Blue"
+   ],
    "a": -1,
    "t": 232.77
   },
   {
-   "q": "What DIDN'T the old trains have? A: They didn't have wheels B: They didn't have air conditioning C: They didn't have windows",
-   "opts": [],
+   "q": "What DIDN'T the old trains have?",
+   "opts": [
+    "They didn't have wheels",
+    "They didn't have air conditioning",
+    "They didn't have windows"
+   ],
    "a": -1,
    "t": 246.77
   },
   {
-   "q": "What are the new trains in Taiwan like? A: They are fast and have air conditioning. B: They are pink and yellow. C: Taiwan doesn't have trains anymore!",
-   "opts": [],
+   "q": "What are the new trains in Taiwan like?",
+   "opts": [
+    "They are fast and have air conditioning.",
+    "They are pink and yellow.",
+    "Taiwan doesn't have trains anymore!"
+   ],
    "a": -1,
    "t": 263.22
   }

@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the museum in the story? A: Switzerland B: South Korea C: Sweden",
-   "opts": [],
+   "q": "Where is the museum in the story?",
+   "opts": [
+    "Switzerland",
+    "South Korea",
+    "Sweden"
+   ],
    "a": 2,
    "t": 240.03
   },
   {
-   "q": "What is hanging on the walls of this museum? A: Old art from China and Japan B: Pictures of monkeys and pizza C: Nothing!",
-   "opts": [],
+   "q": "What is hanging on the walls of this museum?",
+   "opts": [
+    "Old art from China and Japan",
+    "Pictures of monkeys and pizza",
+    "Nothing!"
+   ],
    "a": 2,
    "t": 250.89
   },
   {
-   "q": "What does this museum want you to do? A: Take pictures, selfies, or videos in the museum B: Be quiet! C: Look at art for 10 hours",
-   "opts": [],
+   "q": "What does this museum want you to do?",
+   "opts": [
+    "Take pictures, selfies, or videos in the museum",
+    "Be quiet!",
+    "Look at art for 10 hours"
+   ],
    "a": 0,
    "t": 265.36
   }

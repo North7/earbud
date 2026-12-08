@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "What is the space hotel going to look like? A: A swimming pool B: A Ferris wheel C: A rocket",
-   "opts": [],
+   "q": "What is the space hotel going to look like?",
+   "opts": [
+    "A swimming pool",
+    "A Ferris wheel",
+    "A rocket"
+   ],
    "a": 1,
    "t": 239.45
   },
   {
-   "q": "How much is a 3-day stay going to cost? A: About NT$140 million! B: About NT$400! C: About NT$400,000!",
-   "opts": [],
+   "q": "How much is a 3-day stay going to cost?",
+   "opts": [
+    "About NT$140 million!",
+    "About NT$400!",
+    "About NT$400,000!"
+   ],
    "a": 0,
    "t": 251.99
   },
   {
-   "q": "What is one fun thing you can do at the space hotel? A: Play basketball in low gravity B: Ride a horse C: Shoot a bow and arrow",
-   "opts": [],
+   "q": "What is one fun thing you can do at the space hotel?",
+   "opts": [
+    "Play basketball in low gravity",
+    "Ride a horse",
+    "Shoot a bow and arrow"
+   ],
    "a": 0,
    "t": 269.03
   }

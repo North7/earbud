@@ -297,20 +297,32 @@
  },
  "quiz": [
   {
-   "q": "Why were the customers trapped? A: They couldn't find the key B: Because of snow C: Because it was too hot",
-   "opts": [],
+   "q": "Why were the customers trapped?",
+   "opts": [
+    "They couldn't find the key",
+    "Because of snow",
+    "Because it was too hot"
+   ],
    "a": 1,
    "t": 240.85
   },
   {
-   "q": "Customers in Denmark were trapped in what places? A: A shoe store and a candy store B: A supermarket and a school C: A furniture store and a toy store",
-   "opts": [],
+   "q": "Customers in Denmark were trapped in what places?",
+   "opts": [
+    "A shoe store and a candy store",
+    "A supermarket and a school",
+    "A furniture store and a toy store"
+   ],
    "a": 2,
    "t": 254.03
   },
   {
-   "q": "Where were customers stuck in a pub? A: In England B: In South Africa C: In Germany",
-   "opts": [],
+   "q": "Where were customers stuck in a pub?",
+   "opts": [
+    "In England",
+    "In South Africa",
+    "In Germany"
+   ],
    "a": 0,
    "t": 272.42
   }

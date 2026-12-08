@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "How high will the balloon fly? A: 22 kilometers B: 100 kilometers C: 400 kilometers",
-   "opts": [],
+   "q": "How high will the balloon fly?",
+   "opts": [
+    "22 kilometers",
+    "100 kilometers",
+    "400 kilometers"
+   ],
    "a": 0,
    "t": 235.27
   },
   {
-   "q": "How long will the balloon take to fly up? A: 1 hour B: 2 hours C: 4 hours",
-   "opts": [],
+   "q": "How long will the balloon take to fly up?",
+   "opts": [
+    "1 hour",
+    "2 hours",
+    "4 hours"
+   ],
    "a": 1,
    "t": 250.27
   },
   {
-   "q": "Who can ride in the balloon? A: One pilot and two passengers B: Three passengers C: One pilot and one passenger",
-   "opts": [],
+   "q": "Who can ride in the balloon?",
+   "opts": [
+    "One pilot and two passengers",
+    "Three passengers",
+    "One pilot and one passenger"
+   ],
    "a": 2,
    "t": 264.52
   }

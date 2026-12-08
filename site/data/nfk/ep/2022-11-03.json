@@ -326,20 +326,32 @@
  },
  "quiz": [
   {
-   "q": "How many continents are there today? A: 17 B: 77 C: 7",
-   "opts": [],
+   "q": "How many continents are there today?",
+   "opts": [
+    "17",
+    "77",
+    "7"
+   ],
    "a": 2,
    "t": 244.37
   },
   {
-   "q": "What are the continents doing now? A: Moving closer together B: Moving away from each other C: Moving to Mars",
-   "opts": [],
+   "q": "What are the continents doing now?",
+   "opts": [
+    "Moving closer together",
+    "Moving away from each other",
+    "Moving to Mars"
+   ],
    "a": 0,
    "t": 254.24
   },
   {
-   "q": "When will the world be one supercontinent again? A: Next year B: In maybe 100 million years C: In about 25 years",
-   "opts": [],
+   "q": "When will the world be one supercontinent again?",
+   "opts": [
+    "Next year",
+    "In maybe 100 million years",
+    "In about 25 years"
+   ],
    "a": 1,
    "t": 268.49
   }

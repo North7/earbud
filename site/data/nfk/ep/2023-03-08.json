@@ -303,20 +303,32 @@
  },
  "quiz": [
   {
-   "q": "Who is International Women's Day for? A: Female astronauts B: Women and girls everywhere C: The President of Taiwan",
-   "opts": [],
+   "q": "Who is International Women's Day for?",
+   "opts": [
+    "Female astronauts",
+    "Women and girls everywhere",
+    "The President of Taiwan"
+   ],
    "a": 1,
    "t": 249.72
   },
   {
-   "q": "What did the International Space Station finally get in 2007? A: Its first hospital B: Its first tooth C: Its first female commander",
-   "opts": [],
+   "q": "What did the International Space Station finally get in 2007?",
+   "opts": [
+    "Its first hospital",
+    "Its first tooth",
+    "Its first female commander"
+   ],
    "a": 2,
    "t": 263.22
   },
   {
-   "q": "So far, how long has Dr. Whitson spent in space? A: 600 days B: 666 days C: 606 days",
-   "opts": [],
+   "q": "So far, how long has Dr. Whitson spent in space?",
+   "opts": [
+    "600 days",
+    "666 days",
+    "606 days"
+   ],
    "a": 1,
    "t": 279.08
   }

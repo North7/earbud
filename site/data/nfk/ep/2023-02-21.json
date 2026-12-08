@@ -302,20 +302,32 @@
  },
  "quiz": [
   {
-   "q": "How did Liam get the idea for his invention? A: His friend Fraser told him about it B: He read about it in a science book C: He fell into the ocean",
-   "opts": [],
+   "q": "How did Liam get the idea for his invention?",
+   "opts": [
+    "His friend Fraser told him about it",
+    "He read about it in a science book",
+    "He fell into the ocean"
+   ],
    "a": 2,
    "t": 253.33
   },
   {
-   "q": "What happened when Liam and Fraser first tried their invention? A: It got too hot B: It didn't work at all C: It worked perfectly",
-   "opts": [],
+   "q": "What happened when Liam and Fraser first tried their invention?",
+   "opts": [
+    "It got too hot",
+    "It didn't work at all",
+    "It worked perfectly"
+   ],
    "a": 0,
    "t": 268.39
   },
   {
-   "q": "What did Liam and Fraser win? A: Some money B: An award C: Some new life jackets",
-   "opts": [],
+   "q": "What did Liam and Fraser win?",
+   "opts": [
+    "Some money",
+    "An award",
+    "Some new life jackets"
+   ],
    "a": 1,
    "t": 283.74
   }

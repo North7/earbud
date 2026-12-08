@@ -314,20 +314,32 @@
  },
  "quiz": [
   {
-   "q": "What is the name for professional online gaming? A: E-sports B: Game sports C: Net sports",
-   "opts": [],
+   "q": "What is the name for professional online gaming?",
+   "opts": [
+    "E-sports",
+    "Game sports",
+    "Net sports"
+   ],
    "a": 0,
    "t": 250.15
   },
   {
-   "q": "How much time does Mrs. Chiang practice each week? A: 1 hour B: 5 hours C: 10 hours",
-   "opts": [],
+   "q": "How much time does Mrs. Chiang practice each week?",
+   "opts": [
+    "1 hour",
+    "5 hours",
+    "10 hours"
+   ],
    "a": 1,
    "t": 264.3
   },
   {
-   "q": "What does Mrs. Chiang think gaming is good for? A: Her heart B: Her brain C: Her mood",
-   "opts": [],
+   "q": "What does Mrs. Chiang think gaming is good for?",
+   "opts": [
+    "Her heart",
+    "Her brain",
+    "Her mood"
+   ],
    "a": 1,
    "t": 277.68
   }

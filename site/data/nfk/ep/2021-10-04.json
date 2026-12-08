@@ -250,20 +250,32 @@
  },
  "quiz": [
   {
-   "q": "How long did Harvey and his family go hiking for? A: About seven days B: About seven years C: About seven months",
-   "opts": [],
+   "q": "How long did Harvey and his family go hiking for?",
+   "opts": [
+    "About seven days",
+    "About seven years",
+    "About seven months"
+   ],
    "a": 2,
    "t": 235.52
   },
   {
-   "q": "How long was their hike? A: More than 3,500 kilometers B: More than 500 meters C: More than 10,000 kilometers",
-   "opts": [],
+   "q": "How long was their hike?",
+   "opts": [
+    "More than 3,500 kilometers",
+    "More than 500 meters",
+    "More than 10,000 kilometers"
+   ],
    "a": 0,
    "t": 252.94
   },
   {
-   "q": "How old was Harvey when they started hiking? A: 40 years old B: Four years old C: Six years old",
-   "opts": [],
+   "q": "How old was Harvey when they started hiking?",
+   "opts": [
+    "40 years old",
+    "Four years old",
+    "Six years old"
+   ],
    "a": 1,
    "t": 270.22
   }

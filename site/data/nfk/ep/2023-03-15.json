@@ -332,20 +332,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the biggest city in the world? A: Russia B: America C: Japan",
-   "opts": [],
+   "q": "Where is the biggest city in the world?",
+   "opts": [
+    "Russia",
+    "America",
+    "Japan"
+   ],
    "a": 2,
    "t": 257.3
   },
   {
-   "q": "How many people live in Tokyo? A: 40 thousand B: 40 million C: 40 billion",
-   "opts": [],
+   "q": "How many people live in Tokyo?",
+   "opts": [
+    "40 thousand",
+    "40 million",
+    "40 billion"
+   ],
    "a": 1,
    "t": 268.96
   },
   {
-   "q": "Where is there more space to live? A: The city B: The countryside C: The schools",
-   "opts": [],
+   "q": "Where is there more space to live?",
+   "opts": [
+    "The city",
+    "The countryside",
+    "The schools"
+   ],
    "a": 1,
    "t": 281.36
   }

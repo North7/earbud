@@ -351,20 +351,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of snake was on the train? A: A green snake B: A cobra C: A boa constrictor",
-   "opts": [],
+   "q": "What kind of snake was on the train?",
+   "opts": [
+    "A green snake",
+    "A cobra",
+    "A boa constrictor"
+   ],
    "a": 2,
    "t": 244.11
   },
   {
-   "q": "What did the conductor do? A: Called the firefighters and stopped the train B: Called for some pizza and ice cream C: Called the zoo and asked them what to do",
-   "opts": [],
+   "q": "What did the conductor do?",
+   "opts": [
+    "Called the firefighters and stopped the train",
+    "Called for some pizza and ice cream",
+    "Called the zoo and asked them what to do"
+   ],
    "a": 0,
    "t": 255.71
   },
   {
-   "q": "What did the firefighters say? A: They said they think the snake was someone's pet B: They said, \"That's not a snake! That's a cat!\" C: They said, \"Call someone else! We're afraid of snakes.\"",
-   "opts": [],
+   "q": "What did the firefighters say?",
+   "opts": [
+    "They said they think the snake was someone's pet",
+    "They said, \"That's not a snake! That's a cat!\"",
+    "They said, \"Call someone else! We're afraid of snakes.\""
+   ],
    "a": 0,
    "t": 271.83
   }

@@ -323,20 +323,32 @@
  },
  "quiz": [
   {
-   "q": "How many teeth does the fish in the story have? A: 5,555 B: 2 C: 555",
-   "opts": [],
+   "q": "How many teeth does the fish in the story have?",
+   "opts": [
+    "5,555",
+    "2",
+    "555"
+   ],
    "a": 2,
    "t": 239.6
   },
   {
-   "q": "What is special about these fish teeth? A: About 20 fall out every day B: The teeth are blue and yellow C: The tooth fairy really likes these teeth",
-   "opts": [],
+   "q": "What is special about these fish teeth?",
+   "opts": [
+    "About 20 fall out every day",
+    "The teeth are blue and yellow",
+    "The tooth fairy really likes these teeth"
+   ],
    "a": 0,
    "t": 253.55
   },
   {
-   "q": "About how many teeth do kids and adults have? A: Kids have 9 and adults have 50 B: Kids have 20 and adults have 32 C: Kids have 234 and adults have 555",
-   "opts": [],
+   "q": "About how many teeth do kids and adults have?",
+   "opts": [
+    "Kids have 9 and adults have 50",
+    "Kids have 20 and adults have 32",
+    "Kids have 234 and adults have 555"
+   ],
    "a": 1,
    "t": 270.28
   }

@@ -338,20 +338,32 @@
  },
  "quiz": [
   {
-   "q": "What is the story about? A: The world's first fan for dogs B: The world's first wearable air conditioner C: The world's first computer you can eat",
-   "opts": [],
+   "q": "What is the story about?",
+   "opts": [
+    "The world's first fan for dogs",
+    "The world's first wearable air conditioner",
+    "The world's first computer you can eat"
+   ],
    "a": 1,
    "t": 247.42
   },
   {
-   "q": "What does this new air-con look like? A: A dog collar B: A monkey tail C: A pencil case",
-   "opts": [],
+   "q": "What does this new air-con look like?",
+   "opts": [
+    "A dog collar",
+    "A monkey tail",
+    "A pencil case"
+   ],
    "a": 0,
    "t": 262.98
   },
   {
-   "q": "What does 'wearable' mean? A: You can wash it B: You can see it C: You can wear it",
-   "opts": [],
+   "q": "What does 'wearable' mean?",
+   "opts": [
+    "You can wash it",
+    "You can see it",
+    "You can wear it"
+   ],
    "a": 2,
    "t": 275.2
   }

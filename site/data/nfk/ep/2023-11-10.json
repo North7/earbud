@@ -5,6 +5,8 @@
  "zh": "膠水很實用。我們做東西用得到，或是打破東西要黏起來，都用得到。 但是膠水有個缺點，一旦把東西黏在一起就很難再分開。 日本科學家發明了一種新的膠水。它很黏，但是要拆開也可以，就能反複使用。 這個膠水利用兩種光，一種可以讓膠水變黏，另一種可以讓它失去黏性。 這樣我們就能重複利用東西，也可以回收，減少浪費。 這種黏膠讓人容易變來變去。你之前可能在牆上貼了某一位歌星的照片，但現在喜歡別的歌手。那就用光照射。再見，舊照片。然後用另外一種光照射，新照片，你好。 神奇的黏膠，該黏的時候黏，也可以讓它不黏。 1. take apart (金屬聲)拆開 Are you taking that old toy apart? 你在拆那個舊玩具? Yeah, I’d like to see if I can make something new. 我想看能不能做成新東西。 2. together 一起 But I like that plane very much! 但是我很喜歡那架飛機! I’m sorry. I didn’t know that. 真抱歉，我不知道。 I can put it back together again. 我可以再把它黏回去。 3. glue 膠水、黏 No, you can’t! It won’t be the same. 你做不到，它就是不一樣了。 Yes it will. 是一樣的。 All I need to do is glue the wings back.我只需要把翅膀黏回去。 4. strong 堅固的 You see, this glue is strong. 你看，這個膠水很牢。 I don’t think it can hold the wings for long. 我覺得它沒有辦法黏住翅膀多久。 take apart拆開 together一起 glue膠水 strong堅固的",
  "en": "Scientists Make a Strong and Weak Glue What’s glue? It’s sticky stuff. It holds things together. Glue is useful. When we make something, sometimes we glue things together. When we break something, sometimes we can glue the parts together again. But there’s one bad thing about glue. It’s hard to take things apart again. Scientists in Japan made a new glue. It’s strong.* *AND it lets us take things apart! We can use it again and again too. This glue uses two lights*. *One light makes it strong. Then it holds things together very well.The other light makes it weak. Then we can take things apart. Sometimes we can use these things again. Sometimes our city can recycle them! This glue helps us waste less. This glue makes changes easy too. Maybe you glued your favorite singer’s picture onto a wall. But now you have a new favorite! Use one light. Goodbye, old favorite! Use the other light. Hello, new favorite! We can change this glue from strong to weak and weak to strong. This helps us to waste less. That’s great for the earth! ------------------------------------------------------------------------------------------------------------ Vocabulary Do you like to take things apart? -----------------------------------------------------------------------------------Quiz 1. What does glue do? a. Holds things together b. Takes things apart c. Recycles things 2. Who made the new glue in Japan? a. Teachers b. Glue companies c. Scientists 3. What makes the new glue strong? a. A light b. Water c. A picture Answers: 1. a 2. c 3. a -- Hosting provided by SoundOn",
  "rssTitle": "Scientists Make a Strong and Weak Glue",
+ "show": "nfk",
+ "aligned": 0.934,
  "title": "Scientists Make a Strong and Weak Glue",
  "story": [
   {
@@ -23,25 +25,25 @@
    "zh": "膠水很實用。我們做東西用得到，或是打破東西要黏起來，都用得到。",
    "t": [
     [
-     19.18,
-     20.28,
-     22.6,
-     24.49
+     19.38,
+     21.18,
+     22.78,
+     24.82
     ],
     [
-     25.94,
-     29.86
+     26.64,
+     29.82
     ]
    ],
    "e": [
     [
-     20.28,
-     22.59,
+     20.59,
+     22.57,
      24.45,
-     25.94
+     26.11
     ],
     [
-     29.86,
+     29.82,
      36.31
     ]
    ]
@@ -56,14 +58,14 @@
    "zh": "但是膠水有個缺點，一旦把東西黏在一起就很難再分開。",
    "t": [
     [
-     44.14,
-     48.0
+     43.75,
+     57.68
     ]
    ],
    "e": [
     [
-     47.07,
-     50.63
+     57.68,
+     58.34
     ]
    ]
   },
@@ -79,17 +81,17 @@
    "zh": "日本科學家發明了一種新的膠水。它很黏，但是要拆開也可以，就能反複使用。",
    "t": [
     [
-     58.32,
+     58.34,
      61.56,
-     61.82,
-     65.98
+     63.0,
+     65.26
     ]
    ],
    "e": [
     [
-     61.25,
-     62.06,
-     65.57,
+     61.23,
+     62.63,
+     65.26,
      68.59
     ]
    ]
@@ -107,20 +109,20 @@
    "zh": "這個膠水利用兩種光，一種可以讓膠水變黏，另一種可以讓它失去黏性。",
    "t": [
     [
-     77.74,
-     81.08,
-     84.26,
-     87.34,
+     78.12,
+     81.9,
+     84.36,
+     87.42,
      89.9
     ]
    ],
    "e": [
     [
-     81.08,
+     81.47,
      83.99,
-     87.21,
-     89.51,
-     92.03
+     87.23,
+     89.53,
+     92.01
     ]
    ]
   },
@@ -137,17 +139,17 @@
    "zh": "這樣我們就能重複利用東西，也可以回收，減少浪費。",
    "t": [
     [
-     101.42,
+     96.7,
      104.98
     ],
     [
-     107.86
+     107.98
     ]
    ],
    "e": [
     [
-     104.73,
-     107.83
+     104.77,
+     107.77
     ],
     [
      110.87
@@ -169,23 +171,23 @@
    "zh": "這種黏膠讓人容易變來變去。你之前可能在牆上貼了某一位歌星的照片，但現在喜歡別的歌手。那就用光照射。再見，舊照片。然後用另外一種光照射，新照片，你好。",
    "t": [
     [
-     117.08,
-     121.22,
-     125.46,
-     128.58,
-     130.04,
-     131.54,
-     133.16
+     116.2,
+     120.6,
+     125.48,
+     128.56,
+     129.96,
+     131.48,
+     133.04
     ]
    ],
    "e": [
     [
-     120.95,
-     125.37,
-     128.11,
-     129.73,
-     131.35,
-     132.99,
+     120.6,
+     125.39,
+     128.17,
+     129.75,
+     131.33,
+     133.01,
      134.77
     ]
    ]
@@ -201,16 +203,16 @@
    "zh": "",
    "t": [
     [
-     153.18,
-     159.98,
-     162.5
+     153.2,
+     159.9,
+     162.4
     ]
    ],
    "e": [
     [
-     159.73,
+     159.71,
      162.27,
-     164.47
+     164.45
     ]
    ]
   }
@@ -231,7 +233,7 @@
       "zh": "我想看能不能做成新東西。"
      }
     ],
-    "t": 170.94
+    "t": 171.88
    },
    {
     "word": "together",
@@ -250,7 +252,7 @@
       "zh": "我可以再把它黏回去。"
      }
     ],
-    "t": 189.48
+    "t": 186.54
    },
    {
     "word": "glue",
@@ -269,7 +271,7 @@
       "zh": "我只需要把翅膀黏回去。"
      }
     ],
-    "t": 204.1
+    "t": 204.08
    },
    {
     "word": "strong",
@@ -302,74 +304,42 @@
      {
       "en": "strong",
       "zh": "堅固的"
-     },
-     {
-      "en": "-----------------------------------------------------------------------------------Quiz",
-      "zh": ""
      }
     ],
-    "t": 220.82
-   },
-   {
-    "word": "What does glue do?",
-    "zh": "",
-    "ex": [
-     {
-      "en": "a. Holds things together",
-      "zh": ""
-     },
-     {
-      "en": "b. Takes things apart",
-      "zh": ""
-     },
-     {
-      "en": "c. Recycles things",
-      "zh": ""
-     }
-    ],
-    "t": 252.64
-   },
-   {
-    "word": "Who made the new glue in Japan?",
-    "zh": "",
-    "ex": [
-     {
-      "en": "a. Teachers",
-      "zh": ""
-     },
-     {
-      "en": "b. Glue companies",
-      "zh": ""
-     },
-     {
-      "en": "c. Scientists",
-      "zh": ""
-     }
-    ],
-    "t": 266.59
-   },
-   {
-    "word": "What makes the new glue strong?",
-    "zh": "",
-    "ex": [
-     {
-      "en": "a. A light",
-      "zh": ""
-     },
-     {
-      "en": "b. Water",
-      "zh": ""
-     },
-     {
-      "en": "c. A picture",
-      "zh": ""
-     }
-    ],
-    "t": 279.3
+    "t": 219.3
    }
   ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.943
+ "quiz": [
+  {
+   "q": "What does glue do?",
+   "opts": [
+    "Holds things together",
+    "Takes things apart",
+    "Recycles things"
+   ],
+   "a": 0,
+   "t": 252.52
+  },
+  {
+   "q": "Who made the new glue in Japan?",
+   "opts": [
+    "Teachers",
+    "Glue companies",
+    "Scientists"
+   ],
+   "a": 2,
+   "t": 266.63
+  },
+  {
+   "q": "What makes the new glue strong?",
+   "opts": [
+    "A light",
+    "Water",
+    "A picture"
+   ],
+   "a": 0,
+   "t": 279.4
+  }
+ ]
 }

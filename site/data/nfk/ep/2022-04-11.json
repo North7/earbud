@@ -296,20 +296,32 @@
  },
  "quiz": [
   {
-   "q": "Where does the 104-year-old woman live? A: India B: Canada C: America",
-   "opts": [],
+   "q": "Where does the 104-year-old woman live?",
+   "opts": [
+    "India",
+    "Canada",
+    "America"
+   ],
    "a": 0,
    "t": 248.03
   },
   {
-   "q": "What does, \"Better late than never\" mean? A: It is good to take a long time to do something. B: It is better to be safe than to take a chance. C: It is better to do something late than to not do it.",
-   "opts": [],
+   "q": "What does, \"Better late than never\" mean?",
+   "opts": [
+    "It is good to take a long time to do something.",
+    "It is better to be safe than to take a chance.",
+    "It is better to do something late than to not do it."
+   ],
    "a": 2,
    "t": 259.06
   },
   {
-   "q": "Why was the woman sad before? A: She couldn't read a newspaper. B: She was very poor. C: She was old.",
-   "opts": [],
+   "q": "Why was the woman sad before?",
+   "opts": [
+    "She couldn't read a newspaper.",
+    "She was very poor.",
+    "She was old."
+   ],
    "a": 0,
    "t": 277.49
   }

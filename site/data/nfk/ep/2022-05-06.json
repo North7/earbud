@@ -327,20 +327,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal is Parks? A: A dog B: A bird C: A monkey",
-   "opts": [],
+   "q": "What kind of animal is Parks?",
+   "opts": [
+    "A dog",
+    "A bird",
+    "A monkey"
+   ],
    "a": 0,
    "t": 245.47
   },
   {
-   "q": "Where does Parks work? A: At a veterinarian's office B: At an animal shelter C: At a hospital",
-   "opts": [],
+   "q": "Where does Parks work?",
+   "opts": [
+    "At a veterinarian's office",
+    "At an animal shelter",
+    "At a hospital"
+   ],
    "a": 2,
    "t": 256.22
   },
   {
-   "q": "What can Parks do with cards? A: Choose cards to give to players B: Make a mess C: Count cards",
-   "opts": [],
+   "q": "What can Parks do with cards?",
+   "opts": [
+    "Choose cards to give to players",
+    "Make a mess",
+    "Count cards"
+   ],
    "a": 0,
    "t": 268.9
   }

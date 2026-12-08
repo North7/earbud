@@ -270,20 +270,32 @@
  },
  "quiz": [
   {
-   "q": "Why is this new frog called a 'glass frog'? A: Because it will break if you drop it B: Because it wears glasses C: Because you can see through parts of its body",
-   "opts": [],
+   "q": "Why is this new frog called a 'glass frog'?",
+   "opts": [
+    "Because it will break if you drop it",
+    "Because it wears glasses",
+    "Because you can see through parts of its body"
+   ],
    "a": 2,
    "t": 241.88
   },
   {
-   "q": "Can this glass frog jump far? A: Yes! It can jump over 3 meters! B: Yes! It can jump from North to South America C: No. It can only walk slowly",
-   "opts": [],
+   "q": "Can this glass frog jump far?",
+   "opts": [
+    "Yes! It can jump over 3 meters!",
+    "Yes! It can jump from North to South America",
+    "No. It can only walk slowly"
+   ],
    "a": 0,
    "t": 256.94
   },
   {
-   "q": "What's something special about this glass frog? A: It's black and hides under the mud B: The daddy frog watches the eggs - not the mommy C: The daddy frog reads stories to the eggs every night",
-   "opts": [],
+   "q": "What's something special about this glass frog?",
+   "opts": [
+    "It's black and hides under the mud",
+    "The daddy frog watches the eggs - not the mommy",
+    "The daddy frog reads stories to the eggs every night"
+   ],
    "a": 1,
    "t": 272.48
   }

@@ -271,7 +271,7 @@
     "Halloween",
     "New Year's Eve"
    ],
-   "a": -1,
+   "a": 1,
    "t": 241.3
   },
   {
@@ -281,7 +281,7 @@
     "A vampire",
     "A scientist who made a monster"
    ],
-   "a": -1,
+   "a": 2,
    "t": 254.54
   },
   {
@@ -291,7 +291,7 @@
     "55 years ago",
     "Over 200 years ago"
    ],
-   "a": -1,
+   "a": 2,
    "t": 269.12
   }
  ],

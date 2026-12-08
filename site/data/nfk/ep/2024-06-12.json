@@ -5,6 +5,8 @@
  "zh": "你會抬頭看晚上的天空嗎? 加州有一天晚上，民眾看到一道很亮的光，劃過天空。那可能是飛機或是流星。但是它卻掉到了地球上! 後來科學家說那是火箭的碎片。舊的火箭、衛星的碎片都是太空垃圾。 數以百萬計的太空垃圾碎片繞著地球轉，它們移動的速度可以高達每一小時2萬8千公里，可能會打到衛星或太空船。 科學家說掉在加州的太空垃圾重達1500公斤，但是沒有人找到。可能它掉落的時候，金屬過熱，整個燒掉了。 科學家也在想辦法清理太空垃圾，保護大家安全。 劃過夜空的亮光，可能是太空垃圾進入地球大氣層燃燒的火花。 1.    junk 垃圾 Did you see that? 你看到了嗎? I sure did! It's amazing, isn't it? 看到了，很精彩吧? My guess is that it's space junk.我猜是太空垃圾。 2.    piece 碎片 Why? 為什麼呢? Because it seems to have many pieces. 因為似乎有很多片。 Maybe they are parts of a big rocket. 也許是一枚大火箭的零件。 That would be so cool! 那很酷呢! 3.    fall 掉落 The pieces may fall on us. 可能會掉在我們頭上呢. That would be big news! 那會是大新聞! 4.    hit 打擊 You're not worried? 你不擔心? Not at all. 一點也不。 I'm sure they won't hit me.肯定不會打到我。 Look, another one is coming! 你看，又來了一個! Help! 救命啊! junk垃圾 piece碎片 fall掉落 hit打擊",
  "en": "Space Junk Zooms Over California Do you look at the sky at night? Well, one night in California, people saw a big, bright light. It zoomed across the sky. Maybe it was a plane or a shooting star. But… it was falling to the Earth! Later, scientists said it was a piece of a rocket. Pieces of broken or old rockets and satellites are space junk. Millions of pieces of space junk zoom around the Earth. The pieces can zoom 28,000 kilometers an hour! They're a big problem! Space junk can hit satellites or spaceships. Sometimes space junk falls to the Earth. Scientists said the space junk falling over California was about 1,500 kilograms! But no one found it. Metal becomes very, very hot when it falls to the Earth. Maybe the space junk burned up! Scientists are finding ways to clean up space junk. They want to keep everyone safe from it. Maybe you'll see a bright light zooming across the night sky too. Maybe it will be a plane or a shooting star. Or maybe it'll be space junk! ---------------------------------------------------------------------------------------------------------------- Vocabulary Have you ever seen space junk? ---------------------------------------------------------------------------------------------------------------- Quiz 1.    What was in the sky over California? a.    A piece of a rocket b.    A shooting star c.    A plane 2.    What is space junk? a.    New spaceships b.    Pieces of satellites c.    Space travel snacks 3.    Why is space junk a problem? a.    It's not healthy. b.    It's old. c.    It can hit satellites. Answers: 1.    a 2.    b 3.    c -- Hosting provided by SoundOn",
  "rssTitle": "Space Junk Zooms Over California",
+ "show": "nfk",
+ "aligned": 0.681,
  "title": "Space Junk Zooms Over California",
  "story": [
   {
@@ -47,120 +49,50 @@
      "They want to keep everyone safe from it.",
      "Maybe you'll see a bright light zooming across the night sky too.",
      "Maybe it will be a plane or a shooting star.",
-     "Or maybe it'll be space junk! --------------- -------------------------------------------------- ----------------------------------------------- Vocabulary crossed The bright lights in the night sky may be sparks caused by space debris entering the Earth's atmosphere and burning up.",
-     "1.",
-     "Jun Did you see that?",
-     "I sure did!",
-     "It's amazing, isn't it?",
-     "My guess is that it's space junk.",
-     "2. piece piece Why?",
-     "Because it seems to have many pieces.",
-     "Because it seems to have many pieces.",
-     "Maybe they are parts of a big rocket.",
-     "Maybe they are parts of a big rocket.",
-     "That would be so cool!",
-     "3. fall The pieces may fall on us.",
-     "That would be big news!",
-     "4. hit You' re not worried?",
-     "Not at all.",
-     "Not at all.",
-     "I'm sure they won't hit me.",
-     "Look, another one is coming!",
-     "Help!",
-     "Have you ever seen space junk? junk piece piece fall hit hit -------------- -------------------------------------------------- --------------------------------------------- Quiz 1 .",
-     "What was in the sky over California? a.",
-     "A piece of a rocket b.",
-     "A shooting star c.",
-     "A plane 2.",
-     "What is space junk? a.",
-     "New spaceships b.",
-     "Pieces of satellites c.",
-     "Space travel snacks"
-    ],
-    [
-     "3.",
-     "Why is space junk a problem? a.",
-     "It's not healthy. b.",
-     "It's old. c.",
-     "It can hit satellites."
+     "Or maybe it'll be space junk!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     19.8,
-     22.92,
+     19.4,
+     22.96,
      28.9,
      32.86,
      36.38,
      38.15,
      39.92,
-     47.54,
-     51.35
+     47.69,
+     51.58
     ],
     [
-     55.16,
-     59.9,
-     66.46,
-     69.74,
-     73.02,
-     79.12,
-     84.7,
-     86.82,
-     96.48
+     55.46,
+     60.12,
+     62.64,
+     65.16,
+     74.68,
+     79.14,
+     84.74,
+     86.98,
+     96.55
     ],
     [
-     106.14,
-     109.96,
+     106.12,
+     109.52,
      117.04,
      118.86,
      124.72,
-     126.94,
-     133.67
+     126.98,
+     133.6
     ],
     [
-     140.4,
-     144.82,
-     146.16,
-     146.83,
-     147.5,
+     140.22,
+     144.78,
+     148.98,
+     151.08,
+     153.18,
      158.88,
-     163.52,
-     170.17,
-     176.82,
-     179.6,
-     181.1,
-     184.8,
-     189.1,
-     191.25,
-     193.4,
-     198.72,
-     201.75,
-     204.78,
-     208.48,
-     214.62,
-     219.02,
-     220.65,
-     222.28,
-     224.42,
-     228.48,
-     231.08,
-     233.68,
-     254.46,
-     258.48,
-     261.4,
-     264.04,
-     268.62,
-     271.48,
-     273.96,
-     277.18
-    ],
-    [
-     281.84,
-     282.84,
-     286.48,
-     288.6,
-     290.68
+     163.44
     ]
    ],
    "e": [
@@ -172,81 +104,180 @@
      38.15,
      39.92,
      44.17,
-     51.35,
-     55.16
+     51.58,
+     55.46
     ],
     [
-     59.69,
-     65.47,
-     69.74,
-     73.02,
+     59.67,
+     62.64,
+     65.16,
+     69.47,
      78.97,
      84.59,
      86.53,
-     90.35,
-     106.14
+     90.89,
+     106.12
     ],
     [
-     109.05,
-     116.19,
+     109.03,
+     116.69,
      118.86,
      124.15,
-     126.94,
-     131.99,
-     140.4
+     126.98,
+     132.01,
+     140.22
     ],
     [
-     144.82,
-     146.16,
-     146.83,
-     147.5,
-     158.61,
-     163.25,
-     170.17,
-     176.82,
-     178.69,
-     181.1,
-     183.21,
-     187.95,
-     191.25,
-     193.4,
-     196.83,
-     201.75,
-     204.78,
-     207.37,
-     212.69,
-     216.39,
-     220.65,
-     222.28,
-     223.63,
-     228.45,
-     231.08,
-     233.68,
-     254.33,
-     258.48,
-     261.4,
-     264.01,
-     268.49,
-     271.48,
-     273.96,
-     277.05,
-     279.19
-    ],
-    [
-     282.73,
-     286.48,
-     288.6,
-     290.68,
-     292.47
+     144.78,
+     147.69,
+     151.08,
+     153.18,
+     158.59,
+     163.23,
+     166.93
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "Vocabulary crossed The bright lights in the night sky may be sparks caused by space debris entering the Earth's atmosphere and burning up.",
+  "items": [
+   {
+    "word": "Jun",
+    "zh": "",
+    "ex": [
+     {
+      "en": "Did you see that?",
+      "zh": ""
+     },
+     {
+      "en": "I sure did!",
+      "zh": ""
+     },
+     {
+      "en": "It's amazing, isn't it?",
+      "zh": ""
+     },
+     {
+      "en": "My guess is that it's space junk.",
+      "zh": ""
+     }
+    ],
+    "t": 176.46
+   },
+   {
+    "word": "piece",
+    "zh": "",
+    "ex": [
+     {
+      "en": "piece Why?",
+      "zh": ""
+     },
+     {
+      "en": "Because it seems to have many pieces.",
+      "zh": ""
+     },
+     {
+      "en": "Because it seems to have many pieces.",
+      "zh": ""
+     },
+     {
+      "en": "Maybe they are parts of a big rocket.",
+      "zh": ""
+     },
+     {
+      "en": "Maybe they are parts of a big rocket.",
+      "zh": ""
+     },
+     {
+      "en": "That would be so cool!",
+      "zh": ""
+     }
+    ],
+    "t": 190.54
+   },
+   {
+    "word": "fall",
+    "zh": "",
+    "ex": [
+     {
+      "en": "The pieces may fall on us.",
+      "zh": ""
+     },
+     {
+      "en": "That would be big news!",
+      "zh": ""
+     }
+    ],
+    "t": 208.86
+   },
+   {
+    "word": "hit",
+    "zh": "",
+    "ex": [
+     {
+      "en": "You' re not worried?",
+      "zh": ""
+     },
+     {
+      "en": "Not at all.",
+      "zh": ""
+     },
+     {
+      "en": "Not at all.",
+      "zh": ""
+     },
+     {
+      "en": "I'm sure they won't hit me.",
+      "zh": ""
+     },
+     {
+      "en": "Look, another one is coming!",
+      "zh": ""
+     },
+     {
+      "en": "Help!",
+      "zh": ""
+     },
+     {
+      "en": "Have you ever seen space junk? junk piece piece fall hit hit",
+      "zh": ""
+     }
+    ],
+    "t": 217.76
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.623
+ "quiz": [
+  {
+   "q": "What was in the sky over California?",
+   "opts": [
+    "A piece of a rocket",
+    "A shooting star",
+    "A plane"
+   ],
+   "a": 0,
+   "t": 254.02
+  },
+  {
+   "q": "What is space junk?",
+   "opts": [
+    "New spaceships",
+    "Pieces of satellites",
+    "Space travel snacks"
+   ],
+   "a": 1,
+   "t": 268.64
+  },
+  {
+   "q": "Why is space junk a problem?",
+   "opts": [
+    "It's not healthy.",
+    "It's old.",
+    "It can hit satellites."
+   ],
+   "a": 2,
+   "t": 282.82
+  }
+ ]
 }

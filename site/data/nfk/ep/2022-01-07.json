@@ -301,20 +301,32 @@
  },
  "quiz": [
   {
-   "q": "Where did the big bush fires happen in 2020? A: Australia B: Taichung C: England",
-   "opts": [],
+   "q": "Where did the big bush fires happen in 2020?",
+   "opts": [
+    "Australia",
+    "Taichung",
+    "England"
+   ],
    "a": 0,
    "t": 245.84
   },
   {
-   "q": "What is the hero dog's name? A: Monkey B: Giraffe C: Bear",
-   "opts": [],
+   "q": "What is the hero dog's name?",
+   "opts": [
+    "Monkey",
+    "Giraffe",
+    "Bear"
+   ],
    "a": 2,
    "t": 258.51
   },
   {
-   "q": "How many koalas did the hero dog save? A: 1,000 B: 100 C: 10",
-   "opts": [],
+   "q": "How many koalas did the hero dog save?",
+   "opts": [
+    "1,000",
+    "100",
+    "10"
+   ],
    "a": 1,
    "t": 269.33
   }

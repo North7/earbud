@@ -273,20 +273,32 @@
  },
  "quiz": [
   {
-   "q": "What is Greenpeace? A: A very large environmental organization B: A very large park C: A very green piece of space",
-   "opts": [],
+   "q": "What is Greenpeace?",
+   "opts": [
+    "A very large environmental organization",
+    "A very large park",
+    "A very green piece of space"
+   ],
    "a": 0,
    "t": 236.1
   },
   {
-   "q": "What are microplastics? A: Very large pieces of plastic B: Very tiny pieces of plastic C: Brand new pieces of plastic",
-   "opts": [],
+   "q": "What are microplastics?",
+   "opts": [
+    "Very large pieces of plastic",
+    "Very tiny pieces of plastic",
+    "Brand new pieces of plastic"
+   ],
    "a": 1,
    "t": 252.38
   },
   {
-   "q": "Where did Greenpeace find microplastics? A: Inside trees B: Inside birds' nests C: In animal poop",
-   "opts": [],
+   "q": "Where did Greenpeace find microplastics?",
+   "opts": [
+    "Inside trees",
+    "Inside birds' nests",
+    "In animal poop"
+   ],
    "a": 2,
    "t": 269.3
   }

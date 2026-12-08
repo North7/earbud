@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "Where does most of our energy come from? A: Sun and wind energy B: Geothermal energy C: Coal and oil",
-   "opts": [],
+   "q": "Where does most of our energy come from?",
+   "opts": [
+    "Sun and wind energy",
+    "Geothermal energy",
+    "Coal and oil"
+   ],
    "a": 2,
    "t": 243.84
   },
   {
-   "q": "Which is an example of geothermal energy? A: Heat from the earth B: Heat from the sun C: Energy from the wind",
-   "opts": [],
+   "q": "Which is an example of geothermal energy?",
+   "opts": [
+    "Heat from the earth",
+    "Heat from the sun",
+    "Energy from the wind"
+   ],
    "a": 0,
    "t": 257.16
   },
   {
-   "q": "What is true about the dry oil wells? A: They are not deep in the earth B: They don't have oil in them C: They are still making oil",
-   "opts": [],
+   "q": "What is true about the dry oil wells?",
+   "opts": [
+    "They are not deep in the earth",
+    "They don't have oil in them",
+    "They are still making oil"
+   ],
    "a": 1,
    "t": 269.84
   }

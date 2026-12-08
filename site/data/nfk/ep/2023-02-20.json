@@ -306,20 +306,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the River Mersey? A: America B: England C: Germany",
-   "opts": [],
+   "q": "Where is the River Mersey?",
+   "opts": [
+    "America",
+    "England",
+    "Germany"
+   ],
    "a": 1,
    "t": 258.48
   },
   {
-   "q": "Why did scientists call the River Mersey \"dead\"? A: It had too much pollution B: It was too dry C: It had no fish",
-   "opts": [],
+   "q": "Why did scientists call the River Mersey \"dead\"?",
+   "opts": [
+    "It had too much pollution",
+    "It was too dry",
+    "It had no fish"
+   ],
    "a": 0,
    "t": 268.67
   },
   {
-   "q": "How many kinds of fish were in the River Mersey last year? A: 15 B: 37 C: 55",
-   "opts": [],
+   "q": "How many kinds of fish were in the River Mersey last year?",
+   "opts": [
+    "15",
+    "37",
+    "55"
+   ],
    "a": 1,
    "t": 283.13
   }

@@ -329,20 +329,32 @@
  },
  "quiz": [
   {
-   "q": "Where can you get the Internet in Taiwan? A: Strings B: Social networks C: Schools",
-   "opts": [],
+   "q": "Where can you get the Internet in Taiwan?",
+   "opts": [
+    "Strings",
+    "Social networks",
+    "Schools"
+   ],
    "a": 2,
    "t": 252.61
   },
   {
-   "q": "What did a 'rangeomorph' look like? A: A mouth B: A tree C: A leaf",
-   "opts": [],
+   "q": "What did a 'rangeomorph' look like?",
+   "opts": [
+    "A mouth",
+    "A tree",
+    "A leaf"
+   ],
    "a": 2,
    "t": 265.73
   },
   {
-   "q": "What joined all the rangeomorphs together? A: The Internet in Taiwan B: A kind of string C: Arms and legs",
-   "opts": [],
+   "q": "What joined all the rangeomorphs together?",
+   "opts": [
+    "The Internet in Taiwan",
+    "A kind of string",
+    "Arms and legs"
+   ],
    "a": 1,
    "t": 277.27
   }

@@ -301,20 +301,32 @@
  },
  "quiz": [
   {
-   "q": "Where were the scientists? A: Japan B: Taiwan C: Germany",
-   "opts": [],
+   "q": "Where were the scientists?",
+   "opts": [
+    "Japan",
+    "Taiwan",
+    "Germany"
+   ],
    "a": 2,
    "t": 253.87
   },
   {
-   "q": "What did the scientists do first? A: They asked a question B: They studied dogs C: They made a computer model",
-   "opts": [],
+   "q": "What did the scientists do first?",
+   "opts": [
+    "They asked a question",
+    "They studied dogs",
+    "They made a computer model"
+   ],
    "a": 0,
    "t": 264.4
   },
   {
-   "q": "Was the scientists' idea right? A: Yes B: No C: Maybe",
-   "opts": [],
+   "q": "Was the scientists' idea right?",
+   "opts": [
+    "Yes",
+    "No",
+    "Maybe"
+   ],
    "a": 1,
    "t": 278.79
   }

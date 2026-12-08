@@ -242,21 +242,33 @@
  },
  "quiz": [
   {
-   "q": "Where do some police officers use rollerblades? A: India B: China C: Pakistan",
-   "opts": [],
-   "a": -1,
+   "q": "Where do some police officers use rollerblades?",
+   "opts": [
+    "India",
+    "China",
+    "Pakistan"
+   ],
+   "a": 2,
    "t": 240.88
   },
   {
-   "q": "Why do these police officers use rollerblades? A: Because they need more exercise B: Because they don't have police cars C: Because the roads are too crowded",
-   "opts": [],
-   "a": -1,
+   "q": "Why do these police officers use rollerblades?",
+   "opts": [
+    "Because they need more exercise",
+    "Because they don't have police cars",
+    "Because the roads are too crowded"
+   ],
+   "a": 2,
    "t": 253.54
   },
   {
-   "q": "What do police in Taiwan use? A: Cars, scooters… and sometimes, horses! B: Birds, bicycles, and trucks C: They hop on one foot",
-   "opts": [],
-   "a": -1,
+   "q": "What do police in Taiwan use?",
+   "opts": [
+    "Cars, scooters… and sometimes, horses!",
+    "Birds, bicycles, and trucks",
+    "They hop on one foot"
+   ],
+   "a": 0,
    "t": 271.18
   }
  ],

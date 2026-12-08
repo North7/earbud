@@ -289,20 +289,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of cups are very bad for the earth? A: Paper cups B: Glass cups C: Plastic cups",
-   "opts": [],
+   "q": "What kind of cups are very bad for the earth?",
+   "opts": [
+    "Paper cups",
+    "Glass cups",
+    "Plastic cups"
+   ],
    "a": 2,
    "t": 249.64
   },
   {
-   "q": "How many drink shops are in New Taipei City? A: 368 B: 2,700 C: 368 million",
-   "opts": [],
+   "q": "How many drink shops are in New Taipei City?",
+   "opts": [
+    "368",
+    "2,700",
+    "368 million"
+   ],
    "a": 1,
    "t": 262.81
   },
   {
-   "q": "What will drink shops in New Taipei use now? A: Plastic cups B: Glass cups C: Paper cups",
-   "opts": [],
+   "q": "What will drink shops in New Taipei use now?",
+   "opts": [
+    "Plastic cups",
+    "Glass cups",
+    "Paper cups"
+   ],
    "a": 2,
    "t": 278.72
   }

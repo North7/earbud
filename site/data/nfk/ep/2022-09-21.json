@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "Where did people find the forest? A: They dug a hole deep in the ground B: They went hiking in the mountains C: They climbed down into a hole",
-   "opts": [],
+   "q": "Where did people find the forest?",
+   "opts": [
+    "They dug a hole deep in the ground",
+    "They went hiking in the mountains",
+    "They climbed down into a hole"
+   ],
    "a": 2,
    "t": 241.9
   },
   {
-   "q": "What does ancient mean? A: Really interesting B: Very old C: Quite difficult to find",
-   "opts": [],
+   "q": "What does ancient mean?",
+   "opts": [
+    "Really interesting",
+    "Very old",
+    "Quite difficult to find"
+   ],
    "a": 1,
    "t": 257.7
   },
   {
-   "q": "How tall are the trees in the sinkhole? A: 4 meters B: 14 meters C: 40 meters",
-   "opts": [],
+   "q": "How tall are the trees in the sinkhole?",
+   "opts": [
+    "4 meters",
+    "14 meters",
+    "40 meters"
+   ],
    "a": 2,
    "t": 270.64
   }

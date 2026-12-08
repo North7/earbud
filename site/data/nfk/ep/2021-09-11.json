@@ -271,7 +271,7 @@
     "Chameleons",
     "Geckos"
    ],
-   "a": -1,
+   "a": 1,
    "t": 228.3
   },
   {
@@ -281,7 +281,7 @@
     "Change colors",
     "Roar like a lion"
    ],
-   "a": -1,
+   "a": 1,
    "t": 245.31
   },
   {
@@ -291,7 +291,7 @@
     "A square ball",
     "A car with no wheels"
    ],
-   "a": -1,
+   "a": 0,
    "t": 262.75
   }
  ],

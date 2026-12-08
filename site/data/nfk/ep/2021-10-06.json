@@ -248,20 +248,32 @@
  },
  "quiz": [
   {
-   "q": "What is strange about one river in America? A: The water turns on for 15 minutes, then turns off B: The water is purple and sweet C: The water makes a funny sound",
-   "opts": [],
+   "q": "What is strange about one river in America?",
+   "opts": [
+    "The water turns on for 15 minutes, then turns off",
+    "The water is purple and sweet",
+    "The water makes a funny sound"
+   ],
    "a": 0,
    "t": 230.85
   },
   {
-   "q": "Why does the river turn on and turn off? A: A big bubble of air stops the water B: A person turns it on and off C: Elephants drink all the water",
-   "opts": [],
+   "q": "Why does the river turn on and turn off?",
+   "opts": [
+    "A big bubble of air stops the water",
+    "A person turns it on and off",
+    "Elephants drink all the water"
+   ],
    "a": 0,
    "t": 251.67
   },
   {
-   "q": "How long does the river 'turn off' each time? A: 15 minutes B: 30 minutes C: One hour",
-   "opts": [],
+   "q": "How long does the river 'turn off' each time?",
+   "opts": [
+    "15 minutes",
+    "30 minutes",
+    "One hour"
+   ],
    "a": 0,
    "t": 270.22
   }

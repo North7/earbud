@@ -275,20 +275,32 @@
  },
  "quiz": [
   {
-   "q": "How is a blind person disabled? A: They can't move B: They can't see C: They can't hear",
-   "opts": [],
+   "q": "How is a blind person disabled?",
+   "opts": [
+    "They can't move",
+    "They can't see",
+    "They can't hear"
+   ],
    "a": 1,
    "t": 246.07
   },
   {
-   "q": "What is inside the new, comfortable sleeve? A: A glass of water B: A new kind of book C: Lots of small balloons",
-   "opts": [],
+   "q": "What is inside the new, comfortable sleeve?",
+   "opts": [
+    "A glass of water",
+    "A new kind of book",
+    "Lots of small balloons"
+   ],
    "a": 2,
    "t": 259.88
   },
   {
-   "q": "What day is tomorrow? A: International Talk Like A Pirate Day B: International Day of Persons with Disabilities C: International Hot and Spicy Food Day",
-   "opts": [],
+   "q": "What day is tomorrow?",
+   "opts": [
+    "International Talk Like A Pirate Day",
+    "International Day of Persons with Disabilities",
+    "International Hot and Spicy Food Day"
+   ],
    "a": 1,
    "t": 275.1
   }

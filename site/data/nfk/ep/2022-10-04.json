@@ -322,20 +322,32 @@
  },
  "quiz": [
   {
-   "q": "Who first saw the tortoise named Clyde? A: A woman on a train B: A man working for the railway C: A woman in an animal hospital",
-   "opts": [],
+   "q": "Who first saw the tortoise named Clyde?",
+   "opts": [
+    "A woman on a train",
+    "A man working for the railway",
+    "A woman in an animal hospital"
+   ],
    "a": 0,
    "t": 246.35
   },
   {
-   "q": "Where was the tortoise? A: On train tracks B: On a train C: In a forest",
-   "opts": [],
+   "q": "Where was the tortoise?",
+   "opts": [
+    "On train tracks",
+    "On a train",
+    "In a forest"
+   ],
    "a": 0,
    "t": 262.96
   },
   {
-   "q": "Where does Clyde usually live? A: In the mountains B: In a railway station C: In a store that sells pets",
-   "opts": [],
+   "q": "Where does Clyde usually live?",
+   "opts": [
+    "In the mountains",
+    "In a railway station",
+    "In a store that sells pets"
+   ],
    "a": 2,
    "t": 275.08
   }

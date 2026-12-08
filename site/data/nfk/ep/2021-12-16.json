@@ -343,20 +343,32 @@
  },
  "quiz": [
   {
-   "q": "What is a 'playground'? A: A videogame B: A place to park your car C: A place to play on swings, slides, and monkey bars!",
-   "opts": [],
+   "q": "What is a 'playground'?",
+   "opts": [
+    "A videogame",
+    "A place to park your car",
+    "A place to play on swings, slides, and monkey bars!"
+   ],
    "a": 2,
    "t": 237.58
   },
   {
-   "q": "Why are they opening new playgrounds in Kaohsiung? A: Things in the old parks are broken B: It's wet and cold in Kaohsiung C: The city wants children to stay home",
-   "opts": [],
+   "q": "Why are they opening new playgrounds in Kaohsiung?",
+   "opts": [
+    "Things in the old parks are broken",
+    "It's wet and cold in Kaohsiung",
+    "The city wants children to stay home"
+   ],
    "a": 0,
    "t": 253.68
   },
   {
-   "q": "What was one park in the story? A: Auozidi Park B: Monkey Park C: Lala Park",
-   "opts": [],
+   "q": "What was one park in the story?",
+   "opts": [
+    "Auozidi Park",
+    "Monkey Park",
+    "Lala Park"
+   ],
    "a": 0,
    "t": 272.28
   }

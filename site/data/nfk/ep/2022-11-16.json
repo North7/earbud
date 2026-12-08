@@ -298,20 +298,32 @@
  },
  "quiz": [
   {
-   "q": "Who are Native Americans? A: The first people to live in space B: The first people to live in Taiwan C: The first people to live in North America",
-   "opts": [],
+   "q": "Who are Native Americans?",
+   "opts": [
+    "The first people to live in space",
+    "The first people to live in Taiwan",
+    "The first people to live in North America"
+   ],
    "a": 2,
    "t": 238.78
   },
   {
-   "q": "What do we call Native Taiwanese people? A: Indigestion B: Indigenous C: Indecision",
-   "opts": [],
+   "q": "What do we call Native Taiwanese people?",
+   "opts": [
+    "Indigestion",
+    "Indigenous",
+    "Indecision"
+   ],
    "a": 1,
    "t": 255.04
   },
   {
-   "q": "What is Nicole's job on the spaceship? A: The boss B: The doctor C: The cook",
-   "opts": [],
+   "q": "What is Nicole's job on the spaceship?",
+   "opts": [
+    "The boss",
+    "The doctor",
+    "The cook"
+   ],
    "a": 0,
    "t": 268.07
   }

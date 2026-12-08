@@ -5,6 +5,8 @@
  "zh": "我喜歡豆漿，幾乎每天早上都會喝。 現在有燕麥奶、杏仁奶，甚至還有馬鈴薯奶！ 雖然馬鈴薯奶沒有很多蛋白質，但是種馬鈴薯很容易，不需要太多水和農地。 這種農產品叫做「永續產品」，表示它消耗的能源、水跟土地都比較少。 地球現在有八十億人，要種這麼多食物給全世界的人吃很困難，所以糧食永續的概念越來越重要。 馬鈴薯奶聽起來不好喝，但是它對環境比較友善。 1. Potato 馬鈴薯。 I'm growing potatoes. 我在種馬鈴薯。 So that you can make French fries? 好來做薯條嗎？ No, I'm trying to make potato milk. 不，我要試做馬鈴薯奶。 2. A lot of 很多。 That doesn't sound delicious. 聽起來不好喝。 I know. But I heard that a lot of people like potato milk. 我知道，但我聽說很多人喜歡馬鈴薯奶。 3. People 人們。 Those people may be allergic to cow's milk. 那些人可能對牛奶過敏。 Or some people just want to try something new. 也有人只想試試新東西。 4. Look for 尋找。 I'm often looking for new places for my dinner. 我經常找新的地方吃晚飯。 What have you found? 你找到了什麼呢？ A noodle shop nearby. 附近一家麵館。 potato 馬鈴薯 a lot of 很多 people 人們 look for 尋找",
  "en": "Do you like soy milk? I do! I drink soy milk almost every morning! But, there are now lots of other kinds of milk, too! There is oat milk… and almond milk… but here's a new one: potato milk! Really?? Potato milk? Sounds weird, right? But people who have tried it say it is delicious! Potato milk doesn't have as much protein as soy milk or almond mil … but potatoes are very easy to grow and don't need much water or land. It's what we call a \"sustainable\" product… it means you don't need to use so much energy or water or land to get it. Oat milk or soy milk is not as sustainable as potato milk… and these days, people are looking for sustainable food ideas. There are now almost 8 billion people living on this earth! 8 billion! That's a lot of people! It's already hard to grow enough food to feed all the world's people… so sustainable ideas for growing food are becoming very important. Hmm… potato milk… what do you think? Does it sound yummy? Yeah. I think I'd like to try some! ________________________________________________________ Vocabulary We use these words all the time. ________________________________________________________ Quiz 1. What is this story about? A: Things cows like to eat B: A new kind of milk C: Ice cream made from flowers 2. What does 'sustainable' food mean? A: It doesn't need too much water or land to grow B: It comes from a cow or a horse C: It's a kind of food for tigers 3. How many people are there on earth today? A: Almost 8 billion! B: Almost 80 million! C: 5 Answers 1. B 2. A 3. A -- Hosting provided by SoundOn",
  "rssTitle": "Potato Milk",
+ "show": "nfk",
+ "aligned": 0.948,
  "title": "Potato Milk",
  "story": [
   {
@@ -22,18 +24,18 @@
    "zh": "我喜歡豆漿，幾乎每天早上都會喝。",
    "t": [
     [
-     19.5
+     19.83
     ],
     [
-     22.16
+     22.22
     ],
     [
-     23.24
+     23.22
     ]
    ],
    "e": [
     [
-     21.75
+     21.77
     ],
     [
      22.95
@@ -55,15 +57,15 @@
    "zh": "現在有燕麥奶、杏仁奶，甚至還有馬鈴薯奶！",
    "t": [
     [
-     30.48
+     31.08
     ],
     [
-     35.8
+     35.78
     ]
    ],
    "e": [
     [
-     35.63
+     35.61
     ],
     [
      43.17
@@ -89,32 +91,32 @@
    "zh": "雖然馬鈴薯奶沒有很多蛋白質，但是種馬鈴薯很容易，不需要太多水和農地。",
    "t": [
     [
-     43.4,
-     51.0
+     50.3,
+     51.02
     ],
     [
-     53.1
+     53.06
     ],
     [
-     54.84
+     54.88
     ],
     [
-     58.88
+     58.8
     ]
    ],
    "e": [
     [
-     51.0,
-     52.21
+     50.91,
+     52.23
     ],
     [
-     54.67
+     54.69
     ],
     [
-     58.33
+     58.57
     ],
     [
-     70.69
+     70.73
     ]
    ]
   },
@@ -127,12 +129,12 @@
    "zh": "這種農產品叫做「永續產品」，表示它消耗的能源、水跟土地都比較少。",
    "t": [
     [
-     80.2
+     80.6
     ]
    ],
    "e": [
     [
-     90.79
+     90.81
     ]
    ]
   },
@@ -157,36 +159,36 @@
    "zh": "地球現在有八十億人，要種這麼多食物給全世界的人吃很困難，所以糧食永續的概念越來越重要。",
    "t": [
     [
-     100.9
+     100.49
     ],
     [
-     110.9
+     110.02
     ],
     [
-     116.02
+     116.08
     ],
     [
-     118.04
+     117.88
     ],
     [
-     119.12
+     119.84
     ]
    ],
    "e": [
     [
-     110.39
+     110.02
     ],
     [
-     115.71
+     115.73
     ],
     [
      117.53
     ],
     [
-     119.12
+     119.51
     ],
     [
-     130.29
+     130.23
     ]
    ]
   },
@@ -206,7 +208,7 @@
    "zh": "",
    "t": [
     [
-     144.78
+     146.74
     ],
     [
      149.64
@@ -225,35 +227,126 @@
     ],
     [
      151.26,
-     201.95
+     153.41
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "馬鈴薯奶聽起來不好喝，但是它對環境比較友善。o Potato 馬鈴薯。I'm growing potatoes. 我在種馬鈴薯。So that you can makeFrench fries? 好來做薯條嗎? No, I'm trying to make potato milk.不，我要試做馬鈴薯奶。o A lot of 很多。That doesn't sound delicious. 聽起來不好喝。 I know. But Iheard that a lot of people like potatomilk.我知道，但我聽說很多人喜歡馬鈴薯奶。o People 人們。Those people may be allergic to cow's milk.那些人可能對牛奶過敏。Or some people just want to try something new.也有人只想試試新東西。o Look for 尋找。I'm often looking for new places for mydinner.我經常找新的地方吃晚飯。 What have you found? 你找到了什麼呢? A noodleshop nearby. 附近一家麵館。We use these words all the time. Potato馬鈴薯 a lot of很多 people人們look for尋找",
-  "items": []
+  "intro": "馬鈴薯奶聽起來不好喝，但是它對環境比較友善。",
+  "items": [
+   {
+    "word": "Potato",
+    "zh": "馬鈴薯",
+    "ex": [
+     {
+      "en": "I'm growing potatoes.",
+      "zh": "我在種馬鈴薯。So that you can make"
+     },
+     {
+      "en": "French fries?",
+      "zh": "好來做薯條嗎? No, I'm trying to make potato milk."
+     },
+     {
+      "en": "",
+      "zh": "不，我要試做馬鈴薯奶。"
+     }
+    ],
+    "t": 161.6
+   },
+   {
+    "word": "A lot of",
+    "zh": "很多",
+    "ex": [
+     {
+      "en": "That doesn't sound delicious.",
+      "zh": "聽起來不好喝。 I know. But I"
+     },
+     {
+      "en": "heard that a lot of people like potato",
+      "zh": ""
+     },
+     {
+      "en": "milk.",
+      "zh": "我知道，但我聽說很多人喜歡馬鈴薯奶。"
+     }
+    ],
+    "t": 175.62
+   },
+   {
+    "word": "People",
+    "zh": "人們",
+    "ex": [
+     {
+      "en": "Those people may be allergic to cow's milk.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "那些人可能對牛奶過敏。Or some people just want to try something new."
+     },
+     {
+      "en": "",
+      "zh": "也有人只想試試新東西。"
+     }
+    ],
+    "t": 192.9
+   },
+   {
+    "word": "Look for",
+    "zh": "尋找",
+    "ex": [
+     {
+      "en": "I'm often looking for new places for my",
+      "zh": ""
+     },
+     {
+      "en": "dinner.",
+      "zh": "我經常找新的地方吃晚飯。 What have you found? 你找到了什麼呢? A noodle"
+     },
+     {
+      "en": "shop nearby.",
+      "zh": "附近一家麵館。"
+     },
+     {
+      "en": "We use these words all the time. Potato",
+      "zh": "馬鈴薯 a lot of很多 people人們"
+     }
+    ],
+    "t": 206.28
+   }
+  ]
  },
  "quiz": [
   {
-   "q": "What is this story about? A: Things cows like to eat B: A new kind of milk C: Ice cream made from flowers",
-   "opts": [],
+   "q": "What is this story about?",
+   "opts": [
+    "Things cows like to eat",
+    "A new kind of milk",
+    "Ice cream made from flowers"
+   ],
    "a": 1,
-   "t": 238.8
+   "t": 238.6
   },
   {
-   "q": "What does 'sustainable' food mean? A: It doesn't need too much water or land to grow B: It comes from a cow or a horse C: It's a kind of food for tigers",
-   "opts": [],
+   "q": "What does 'sustainable' food mean?",
+   "opts": [
+    "It doesn't need too much water or land to grow",
+    "It comes from a cow or a horse",
+    "It's a kind of food for tigers"
+   ],
    "a": 0,
-   "t": 252.39
+   "t": 252.33
   },
   {
-   "q": "How many people are there on earth today? A: Almost 8 billion! B: Almost 80 million! C: 5",
-   "opts": [],
+   "q": "How many people are there on earth today?",
+   "opts": [
+    "Almost 8 billion!",
+    "Almost 80 million!",
+    "5"
+   ],
    "a": 0,
-   "t": 269.42
+   "t": 269.58
   }
- ],
- "show": "nfk",
- "aligned": 0.95
+ ]
 }

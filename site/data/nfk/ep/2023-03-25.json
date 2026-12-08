@@ -293,20 +293,32 @@
  },
  "quiz": [
   {
-   "q": "When is Earth Hour today? A: 8:30 - 9:30 a.m. B: 8:30 - 9:30 p.m. C: It doesn't happen today",
-   "opts": [],
+   "q": "When is Earth Hour today?",
+   "opts": [
+    "8:30 - 9:30 a.m.",
+    "8:30 - 9:30 p.m.",
+    "It doesn't happen today"
+   ],
    "a": 1,
    "t": 237.14
   },
   {
-   "q": "How long does Earth Hour last? A: 1 hour B: 1 day C: 1 minute",
-   "opts": [],
+   "q": "How long does Earth Hour last?",
+   "opts": [
+    "1 hour",
+    "1 day",
+    "1 minute"
+   ],
    "a": 0,
    "t": 254.34
   },
   {
-   "q": "What does the Nanliao Community reuse as decorations? A: Fishing poles B: Fishing floats C: Fishing bait",
-   "opts": [],
+   "q": "What does the Nanliao Community reuse as decorations?",
+   "opts": [
+    "Fishing poles",
+    "Fishing floats",
+    "Fishing bait"
+   ],
    "a": 1,
    "t": 266.71
   }

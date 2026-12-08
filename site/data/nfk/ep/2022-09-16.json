@@ -257,20 +257,32 @@
  },
  "quiz": [
   {
-   "q": "How much garbage ends up on Taiwan's coastline every year? A: 150,000 bags worth B: 1,500 bags worth C: 150 bags worth",
-   "opts": [],
+   "q": "How much garbage ends up on Taiwan's coastline every year?",
+   "opts": [
+    "150,000 bags worth",
+    "1,500 bags worth",
+    "150 bags worth"
+   ],
    "a": 0,
    "t": 231.2
   },
   {
-   "q": "About how much does all that garbage weigh? A: 650 kilograms B: 650 grams C: 650 tons",
-   "opts": [],
+   "q": "About how much does all that garbage weigh?",
+   "opts": [
+    "650 kilograms",
+    "650 grams",
+    "650 tons"
+   ],
    "a": 2,
    "t": 250.22
   },
   {
-   "q": "When is Coastal Cleanup Day? A: Tomorrow B: Today C: It passed this year already",
-   "opts": [],
+   "q": "When is Coastal Cleanup Day?",
+   "opts": [
+    "Tomorrow",
+    "Today",
+    "It passed this year already"
+   ],
    "a": 0,
    "t": 267.6
   }

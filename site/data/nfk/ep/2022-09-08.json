@@ -302,20 +302,32 @@
  },
  "quiz": [
   {
-   "q": "What was different about the Tasmanian tiger? A: It carried babies in a pouch, like a kangaroo B: It only ate vegetables C: It looked like a giraffe",
-   "opts": [],
+   "q": "What was different about the Tasmanian tiger?",
+   "opts": [
+    "It carried babies in a pouch, like a kangaroo",
+    "It only ate vegetables",
+    "It looked like a giraffe"
+   ],
    "a": 0,
    "t": 242.46
   },
   {
-   "q": "What does \"extinct\" mean? A: All gone or dead B: We have too many of them C: hungry and tired",
-   "opts": [],
+   "q": "What does \"extinct\" mean?",
+   "opts": [
+    "All gone or dead",
+    "We have too many of them",
+    "hungry and tired"
+   ],
    "a": 0,
    "t": 258.1
   },
   {
-   "q": "When did the Tasmanian tiger become extinct? A: About 100 years ago B: Yesterday C: 40,000 years ago",
-   "opts": [],
+   "q": "When did the Tasmanian tiger become extinct?",
+   "opts": [
+    "About 100 years ago",
+    "Yesterday",
+    "40,000 years ago"
+   ],
    "a": 0,
    "t": 272.12
   }

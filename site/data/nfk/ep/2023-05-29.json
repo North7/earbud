@@ -300,20 +300,32 @@
  },
  "quiz": [
   {
-   "q": "When is Myanmar's water festival? A: January B: April C: August",
-   "opts": [],
+   "q": "When is Myanmar's water festival?",
+   "opts": [
+    "January",
+    "April",
+    "August"
+   ],
    "a": 1,
    "t": 242.02
   },
   {
-   "q": "What do people do at water festivals? A: Make other people wet B: Swim C: Drink a lot of water",
-   "opts": [],
+   "q": "What do people do at water festivals?",
+   "opts": [
+    "Make other people wet",
+    "Swim",
+    "Drink a lot of water"
+   ],
    "a": 0,
    "t": 254.15
   },
   {
-   "q": "How much water did this year's water festival use? A: A lot B: Very little C: No water",
-   "opts": [],
+   "q": "How much water did this year's water festival use?",
+   "opts": [
+    "A lot",
+    "Very little",
+    "No water"
+   ],
    "a": 1,
    "t": 268.26
   }

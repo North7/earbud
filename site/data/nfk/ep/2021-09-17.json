@@ -267,21 +267,33 @@
  },
  "quiz": [
   {
-   "q": "What is the Pop Cat game? A: A game to try to catch cats in the park B: An internet game C: A game you can play with your cat",
-   "opts": [],
-   "a": -1,
+   "q": "What is the Pop Cat game?",
+   "opts": [
+    "A game to try to catch cats in the park",
+    "An internet game",
+    "A game you can play with your cat"
+   ],
+   "a": 1,
    "t": 233.15
   },
   {
-   "q": "What countries does the story talk about? A: Thailand and Finland B: Korea and America C: Japan and South Africa",
-   "opts": [],
-   "a": -1,
+   "q": "What countries does the story talk about?",
+   "opts": [
+    "Thailand and Finland",
+    "Korea and America",
+    "Japan and South Africa"
+   ],
+   "a": 0,
    "t": 251.74
   },
   {
-   "q": "Some people don't like the Pop Cat game. Why not? A: They don't like cats B: They don't like the internet C: They think the game is a waste of time",
-   "opts": [],
-   "a": -1,
+   "q": "Some people don't like the Pop Cat game. Why not?",
+   "opts": [
+    "They don't like cats",
+    "They don't like the internet",
+    "They think the game is a waste of time"
+   ],
+   "a": 2,
    "t": 267.66
   }
  ],

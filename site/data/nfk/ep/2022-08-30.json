@@ -323,20 +323,32 @@
  },
  "quiz": [
   {
-   "q": "What should you do to stay healthy in the heat? A: Run up a big mountain B: Drink lots of water C: Fall asleep in the sunshine",
-   "opts": [],
+   "q": "What should you do to stay healthy in the heat?",
+   "opts": [
+    "Run up a big mountain",
+    "Drink lots of water",
+    "Fall asleep in the sunshine"
+   ],
    "a": 1,
    "t": 247.47
   },
   {
-   "q": "What is it called when pollution changes the weather? A: Tea service B: Climate change C: Dave",
-   "opts": [],
+   "q": "What is it called when pollution changes the weather?",
+   "opts": [
+    "Tea service",
+    "Climate change",
+    "Dave"
+   ],
    "a": 1,
    "t": 260.87
   },
   {
-   "q": "How many plastic bottles has this app saved so far? A: More than 450,000 B: Less than 450,000 C: Exactly 450,000",
-   "opts": [],
+   "q": "How many plastic bottles has this app saved so far?",
+   "opts": [
+    "More than 450,000",
+    "Less than 450,000",
+    "Exactly 450,000"
+   ],
    "a": 0,
    "t": 272.93
   }

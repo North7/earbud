@@ -306,21 +306,33 @@
  },
  "quiz": [
   {
-   "q": "What country now has a new high-speed rail? A: Kaohsiung B: Laos C: China",
-   "opts": [],
-   "a": -1,
+   "q": "What country now has a new high-speed rail?",
+   "opts": [
+    "Kaohsiung",
+    "Laos",
+    "China"
+   ],
+   "a": 1,
    "t": 240.07
   },
   {
-   "q": "What problem does Laos have? A: There is no easy way to get to the ocean. B: It is in the air. They float on clouds. C: It is underwater… there is no easy way to get to land.",
-   "opts": [],
-   "a": -1,
+   "q": "What problem does Laos have?",
+   "opts": [
+    "There is no easy way to get to the ocean.",
+    "It is in the air. They float on clouds.",
+    "It is underwater… there is no easy way to get to land."
+   ],
+   "a": 0,
    "t": 251.61
   },
   {
-   "q": "From where does the new HSR go to? A: It goes from Laos to China B: It goes from Laos to Taipei C: It goes from Laos to the ocean",
-   "opts": [],
-   "a": -1,
+   "q": "From where does the new HSR go to?",
+   "opts": [
+    "It goes from Laos to China",
+    "It goes from Laos to Taipei",
+    "It goes from Laos to the ocean"
+   ],
+   "a": 0,
    "t": 269.57
   }
  ],

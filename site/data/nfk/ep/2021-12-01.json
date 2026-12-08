@@ -278,20 +278,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the tour from the story happening? A: Hong Kong B: Australia C: Vietnam",
-   "opts": [],
+   "q": "Where is the tour from the story happening?",
+   "opts": [
+    "Hong Kong",
+    "Australia",
+    "Vietnam"
+   ],
    "a": 0,
    "t": 245.5
   },
   {
-   "q": "What will the passengers ride on the tour? A: A train B: A bus C: A boat",
-   "opts": [],
+   "q": "What will the passengers ride on the tour?",
+   "opts": [
+    "A train",
+    "A bus",
+    "A boat"
+   ],
    "a": 1,
    "t": 259.25
   },
   {
-   "q": "What kind of tour is it? A: A party tour B: A history tour C: A sleepy tour",
-   "opts": [],
+   "q": "What kind of tour is it?",
+   "opts": [
+    "A party tour",
+    "A history tour",
+    "A sleepy tour"
+   ],
    "a": 2,
    "t": 271.27
   }

@@ -269,20 +269,32 @@
  },
  "quiz": [
   {
-   "q": "What is a good idea after eating? A: Jumping on the bed B: Swimming in Sun Moon Lake C: Talking a short walk",
-   "opts": [],
+   "q": "What is a good idea after eating?",
+   "opts": [
+    "Jumping on the bed",
+    "Swimming in Sun Moon Lake",
+    "Talking a short walk"
+   ],
    "a": 2,
    "t": 236.45
   },
   {
-   "q": "What does sugar do for our body? A: It gives us energy B: It makes us cry C: It makes us hungry",
-   "opts": [],
+   "q": "What does sugar do for our body?",
+   "opts": [
+    "It gives us energy",
+    "It makes us cry",
+    "It makes us hungry"
+   ],
    "a": 0,
    "t": 251.55
   },
   {
-   "q": "How long do you need to walk after eating? A: Maybe just 2 minutes B: Maybe 4 or 5 hours C: About 90 minutes",
-   "opts": [],
+   "q": "How long do you need to walk after eating?",
+   "opts": [
+    "Maybe just 2 minutes",
+    "Maybe 4 or 5 hours",
+    "About 90 minutes"
+   ],
    "a": 0,
    "t": 265.55
   }

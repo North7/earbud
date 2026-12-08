@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "Where does the gardener live? A: America B: Canada C: Mexico",
-   "opts": [],
+   "q": "Where does the gardener live?",
+   "opts": [
+    "America",
+    "Canada",
+    "Mexico"
+   ],
    "a": 2,
    "t": 247.86
   },
   {
-   "q": "What's bad about seaweed on the beach? A: It's clean B: It's smelly C: It looks good",
-   "opts": [],
+   "q": "What's bad about seaweed on the beach?",
+   "opts": [
+    "It's clean",
+    "It's smelly",
+    "It looks good"
+   ],
    "a": 1,
    "t": 260.96
   },
   {
-   "q": "How many years are the seaweed blocks good? A: 20 B: 120 C: 220",
-   "opts": [],
+   "q": "How many years are the seaweed blocks good?",
+   "opts": [
+    "20",
+    "120",
+    "220"
+   ],
    "a": 1,
    "t": 275.38
   }

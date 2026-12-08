@@ -295,20 +295,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of sea creature is in the story? A: Scallops B: Fish C: Sharks",
-   "opts": [],
+   "q": "What kind of sea creature is in the story?",
+   "opts": [
+    "Scallops",
+    "Fish",
+    "Sharks"
+   ],
    "a": 0,
    "t": 245.08
   },
   {
-   "q": "What are these sea creatures attracted to? A: Bright lights B: Loud noises C: People",
-   "opts": [],
+   "q": "What are these sea creatures attracted to?",
+   "opts": [
+    "Bright lights",
+    "Loud noises",
+    "People"
+   ],
    "a": 0,
    "t": 257.24
   },
   {
-   "q": "Why is fishing like this better? A: It's better for crabs B: It's better for the environment C: It's better for scallops",
-   "opts": [],
+   "q": "Why is fishing like this better?",
+   "opts": [
+    "It's better for crabs",
+    "It's better for the environment",
+    "It's better for scallops"
+   ],
    "a": 1,
    "t": 269.06
   }

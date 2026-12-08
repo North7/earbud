@@ -265,20 +265,32 @@
  },
  "quiz": [
   {
-   "q": "What problem is Louisiana facing? A: Eroding coastlines B: Disappearing trees C: Disappearing oceans",
-   "opts": [],
+   "q": "What problem is Louisiana facing?",
+   "opts": [
+    "Eroding coastlines",
+    "Disappearing trees",
+    "Disappearing oceans"
+   ],
    "a": 0,
    "t": 241.2
   },
   {
-   "q": "What does the company Glass Half Full do? A: Recycle glass bottles B: Recycle plastic bottles C: Recycle sand",
-   "opts": [],
+   "q": "What does the company Glass Half Full do?",
+   "opts": [
+    "Recycle glass bottles",
+    "Recycle plastic bottles",
+    "Recycle sand"
+   ],
    "a": 0,
    "t": 255.48
   },
   {
-   "q": "How does the company recycle? A: By grinding glass bottles into sand B: By turning sand into plastic C: By turning sand into glass",
-   "opts": [],
+   "q": "How does the company recycle?",
+   "opts": [
+    "By grinding glass bottles into sand",
+    "By turning sand into plastic",
+    "By turning sand into glass"
+   ],
    "a": 0,
    "t": 270.6
   }

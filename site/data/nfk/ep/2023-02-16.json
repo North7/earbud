@@ -289,20 +289,32 @@
  },
  "quiz": [
   {
-   "q": "Where does Madeline live? A: Australia B: Canada C: The United States",
-   "opts": [],
+   "q": "Where does Madeline live?",
+   "opts": [
+    "Australia",
+    "Canada",
+    "The United States"
+   ],
    "a": 2,
    "t": 252.13
   },
   {
-   "q": "What shape is the license Madeline got? A: A heart B: A unicorn C: A watermelon",
-   "opts": [],
+   "q": "What shape is the license Madeline got?",
+   "opts": [
+    "A heart",
+    "A unicorn",
+    "A watermelon"
+   ],
    "a": 0,
    "t": 262.99
   },
   {
-   "q": "What must Madeline do if she finds a unicorn? A: Give it fruit sometimes B: Keep it locked in her house C: Take it for a walk on Sundays",
-   "opts": [],
+   "q": "What must Madeline do if she finds a unicorn?",
+   "opts": [
+    "Give it fruit sometimes",
+    "Keep it locked in her house",
+    "Take it for a walk on Sundays"
+   ],
    "a": 0,
    "t": 274.72
   }

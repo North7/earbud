@@ -258,20 +258,32 @@
  },
  "quiz": [
   {
-   "q": "What happened to the old woman? A: She fell down outside. B: She lost her cat. C: She got sick in her home.",
-   "opts": [],
+   "q": "What happened to the old woman?",
+   "opts": [
+    "She fell down outside.",
+    "She lost her cat.",
+    "She got sick in her home."
+   ],
    "a": 0,
    "t": 241.81
   },
   {
-   "q": "Who found the old woman? A: The cat's owner B: A policeman C: Her neighbor",
-   "opts": [],
+   "q": "Who found the old woman?",
+   "opts": [
+    "The cat's owner",
+    "A policeman",
+    "Her neighbor"
+   ],
    "a": 2,
    "t": 257.57
   },
   {
-   "q": "What do some people think about black cats? A: They make people fall. B: They are not lucky. C: They make good pets.",
-   "opts": [],
+   "q": "What do some people think about black cats?",
+   "opts": [
+    "They make people fall.",
+    "They are not lucky.",
+    "They make good pets."
+   ],
    "a": 1,
    "t": 269.89
   }

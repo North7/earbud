@@ -307,20 +307,32 @@
  },
  "quiz": [
   {
-   "q": "What is true about the Eiffel Tower? A: It's short. B: It has many visitors. C: It's in China.",
-   "opts": [],
+   "q": "What is true about the Eiffel Tower?",
+   "opts": [
+    "It's short.",
+    "It has many visitors.",
+    "It's in China."
+   ],
    "a": 1,
    "t": 255.63
   },
   {
-   "q": "What did Amir do at the tower? A: Asked Kat to marry him B: Climbed the tower C: Said yes to Kat",
-   "opts": [],
+   "q": "What did Amir do at the tower?",
+   "opts": [
+    "Asked Kat to marry him",
+    "Climbed the tower",
+    "Said yes to Kat"
+   ],
    "a": 0,
    "t": 267.82
   },
   {
-   "q": "What made the tower close? A: Elevators B: Too many people C: A climber",
-   "opts": [],
+   "q": "What made the tower close?",
+   "opts": [
+    "Elevators",
+    "Too many people",
+    "A climber"
+   ],
    "a": 2,
    "t": 282.05
   }

@@ -291,20 +291,32 @@
  },
  "quiz": [
   {
-   "q": "What do many bears do in the winter? A: Drink hot soup B: Wear warm clothes C: Sleep",
-   "opts": [],
+   "q": "What do many bears do in the winter?",
+   "opts": [
+    "Drink hot soup",
+    "Wear warm clothes",
+    "Sleep"
+   ],
    "a": 2,
    "t": 240.79
   },
   {
-   "q": "What did the family think the noise was? A: Screaming B: Snoring C: Singing",
-   "opts": [],
+   "q": "What did the family think the noise was?",
+   "opts": [
+    "Screaming",
+    "Snoring",
+    "Singing"
+   ],
    "a": 1,
    "t": 253.78
   },
   {
-   "q": "What did the neighbors say the noise was? A: \"It's nothing. Maybe it's just the wind.\" B: \"That sounds like a train.\" C: \"Maybe it's a baby or a cat.\"",
-   "opts": [],
+   "q": "What did the neighbors say the noise was?",
+   "opts": [
+    "\"It's nothing. Maybe it's just the wind.\"",
+    "\"That sounds like a train.\"",
+    "\"Maybe it's a baby or a cat.\""
+   ],
    "a": 0,
    "t": 265.26
   }

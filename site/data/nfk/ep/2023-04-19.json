@@ -314,20 +314,32 @@
  },
  "quiz": [
   {
-   "q": "Which strange ice cream was 130 NT dollars for a scoop? A: Liver sausage B: Gold C: Cheese",
-   "opts": [],
+   "q": "Which strange ice cream was 130 NT dollars for a scoop?",
+   "opts": [
+    "Liver sausage",
+    "Gold",
+    "Cheese"
+   ],
    "a": 1,
    "t": 250.79
   },
   {
-   "q": "What does Thomas use for his new ice cream? A: Noodles B: Crickets C: Cookies",
-   "opts": [],
+   "q": "What does Thomas use for his new ice cream?",
+   "opts": [
+    "Noodles",
+    "Crickets",
+    "Cookies"
+   ],
    "a": 1,
    "t": 264.94
   },
   {
-   "q": "Why don't some people want to try Thomas' new ice cream? A: It looks nasty B: It looks tasty C: It looks cold",
-   "opts": [],
+   "q": "Why don't some people want to try Thomas' new ice cream?",
+   "opts": [
+    "It looks nasty",
+    "It looks tasty",
+    "It looks cold"
+   ],
    "a": 0,
    "t": 276.92
   }

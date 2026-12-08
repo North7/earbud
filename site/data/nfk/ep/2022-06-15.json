@@ -302,20 +302,32 @@
  },
  "quiz": [
   {
-   "q": "Who was Charles Darwin? A: A famous scientist B: A friend of the storyteller's C: A thief",
-   "opts": [],
+   "q": "Who was Charles Darwin?",
+   "opts": [
+    "A famous scientist",
+    "A friend of the storyteller's",
+    "A thief"
+   ],
    "a": 0,
    "t": 243.42
   },
   {
-   "q": "What was stolen from the library? A: History books B: Library cards C: Darwin's notebooks",
-   "opts": [],
+   "q": "What was stolen from the library?",
+   "opts": [
+    "History books",
+    "Library cards",
+    "Darwin's notebooks"
+   ],
    "a": 2,
    "t": 256.51
   },
   {
-   "q": "When was the stolen thing returned? A: 22 years later B: It was never returned C: 2 years later",
-   "opts": [],
+   "q": "When was the stolen thing returned?",
+   "opts": [
+    "22 years later",
+    "It was never returned",
+    "2 years later"
+   ],
    "a": 0,
    "t": 269.0
   }

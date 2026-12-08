@@ -285,20 +285,32 @@
  },
  "quiz": [
   {
-   "q": "Which machines copy people? A: Cars B: TVs C: Robots",
-   "opts": [],
+   "q": "Which machines copy people?",
+   "opts": [
+    "Cars",
+    "TVs",
+    "Robots"
+   ],
    "a": 2,
    "t": 263.81
   },
   {
-   "q": "What do wearable robots help us do? A: To think B: To move C: To send texts",
-   "opts": [],
+   "q": "What do wearable robots help us do?",
+   "opts": [
+    "To think",
+    "To move",
+    "To send texts"
+   ],
    "a": 1,
    "t": 275.28
   },
   {
-   "q": "Where was the new wearable robot invented? A: Japan B: North Korea C: South Korea",
-   "opts": [],
+   "q": "Where was the new wearable robot invented?",
+   "opts": [
+    "Japan",
+    "North Korea",
+    "South Korea"
+   ],
    "a": 2,
    "t": 288.43
   }

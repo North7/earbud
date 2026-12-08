@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "What was the name of the big fish? A: Goldie B: Carrot C: Orange",
-   "opts": [],
+   "q": "What was the name of the big fish?",
+   "opts": [
+    "Goldie",
+    "Carrot",
+    "Orange"
+   ],
    "a": 1,
    "t": 242.05
   },
   {
-   "q": "How old was the fish? A: 10 years old B: 20 years old C: 30 years old",
-   "opts": [],
+   "q": "How old was the fish?",
+   "opts": [
+    "10 years old",
+    "20 years old",
+    "30 years old"
+   ],
    "a": 1,
    "t": 253.75
   },
   {
-   "q": "What did the man do after he caught the fish? A: He had a barbeque. B: He put it back in the lake. C: He gave it to a zoo.",
-   "opts": [],
+   "q": "What did the man do after he caught the fish?",
+   "opts": [
+    "He had a barbeque.",
+    "He put it back in the lake.",
+    "He gave it to a zoo."
+   ],
    "a": 1,
    "t": 267.12
   }

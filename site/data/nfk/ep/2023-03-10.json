@@ -283,20 +283,32 @@
  },
  "quiz": [
   {
-   "q": "Where in the south of England does Dinkie Flowers live? A: A sleepy town B: A spooky town C: A silly town",
-   "opts": [],
+   "q": "Where in the south of England does Dinkie Flowers live?",
+   "opts": [
+    "A sleepy town",
+    "A spooky town",
+    "A silly town"
+   ],
    "a": 0,
    "t": 248.34
   },
   {
-   "q": "What is Dinkie Flowers' school called? A: The Dinkie Flowers Music School B: The Dinkie Flowers Dance School C: The Dinkie Flowers Stage School",
-   "opts": [],
+   "q": "What is Dinkie Flowers' school called?",
+   "opts": [
+    "The Dinkie Flowers Music School",
+    "The Dinkie Flowers Dance School",
+    "The Dinkie Flowers Stage School"
+   ],
    "a": 2,
    "t": 262.24
   },
   {
-   "q": "How old was Dinkie Flowers when she was on TV? A: 96 B: 97 C: 98",
-   "opts": [],
+   "q": "How old was Dinkie Flowers when she was on TV?",
+   "opts": [
+    "96",
+    "97",
+    "98"
+   ],
    "a": 2,
    "t": 278.41
   }

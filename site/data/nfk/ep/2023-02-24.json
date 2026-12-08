@@ -330,20 +330,32 @@
  },
  "quiz": [
   {
-   "q": "Who flies a plane? A: A pilot B: A doctor C: A driver",
-   "opts": [],
+   "q": "Who flies a plane?",
+   "opts": [
+    "A pilot",
+    "A doctor",
+    "A driver"
+   ],
    "a": 0,
    "t": 264.42
   },
   {
-   "q": "Where did Brock come from? A: Canada B: California C: China",
-   "opts": [],
+   "q": "Where did Brock come from?",
+   "opts": [
+    "Canada",
+    "California",
+    "China"
+   ],
    "a": 1,
    "t": 274.1
   },
   {
-   "q": "Where did Brock land the plane? A: At an airport B: On a lake C: On a road",
-   "opts": [],
+   "q": "Where did Brock land the plane?",
+   "opts": [
+    "At an airport",
+    "On a lake",
+    "On a road"
+   ],
    "a": 2,
    "t": 283.9
   }

@@ -1,66 +1,66 @@
 {
  "date": "2023-10-02",
- "title": "Robots Fight Mosquitoes, and a Spotless Giraffe",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/91903542/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-19%2F386621412-44100-1-bf76010f86d29012.mp3",
  "dur": 527,
  "zh": "B*News Bites 文字檔 (國中) 用「無人車」消滅病媒蚊 Sometimes mosquitoes may carry things like viruses (病毒) in their body. Now, scientists have a new idea to control the outbreak (暴發). The National Health Research Institutes made a robot that can go into ditches and sewers (溝渠和下水道). 科學家用「無人車」進入下水道，找出蚊子繁殖的地方，再用高溫水槍或殺蟲劑噴灑清洗。 The robots can spot standing water (積水). 無人車可以進入許多人無法到達且危險的地方，降低病媒蚊孳生，也可以節省人力和時間。 美國動物園誕生「無網紋」長頸鹿 The female reticulated giraffe (網紋長頸鹿) was born earlier this summer. 動物園說，牠可能是全球目前唯一一隻純色的網紋長頸鹿。 大家投票選出的名字是「Kipekee」，這個字在非洲史瓦希利語中的意思是「獨特」。 They are listed as \"endangered\" (瀕危物種). 趣味小點",
  "en": "________________________________ It's time for today's new episode of News Bites. I'm Nancy Sun… And I'm Brody Halverson. In today's news: Fighting mosquitoes with robots, and a one-of-a-kind baby giraffe. And in today's Tasty Tidbit… We know much of Earth is covered with water, but how much can we actually use? More on that at the end of the episode! ________________________________ Robot Helps Fight Dengue Mosquitoes Mosquitoes…can be…so annoying! Their buzzing wakes you up at night, and their bites are super itchy. But mosquitoes can also be dangerous. When a mosquito bites a human, those things can get into our bodies. And then those things make us sick. This is how many diseases are spread… Diseases like malaria, Zika virus, and dengue fever. Taiwan has seen more than 10,000 cases of dengue fever so far this year. And the fight to stop dengue fever is still ongoing. Taiwan researchers are using robots to go after mosquitoes. The scientists put a camera on the robot, so they can see where it is clearly. They use the robot to find mosquitoes and mosquito larvae. Then they use the robot to spray hot water and insecticide, killing the mosquitoes and larvae. The robots can get into places that people can't get into. And using robots helps people save time, and stay safe. Some of the robots also fly. So scientists have also been using them to check the roofs of buildings. And the robot can spray insecticide. This also helps people save time and energy. The scientists say they are working to make the robots even more useful. They want to equip the robots with AI, so they can identify different mosquito species. It sounds like we are getting better at fighting mosquitoes. Wouldn't it be wonderful to say goodbye to mosquito bites? ________________________________ Spotless Giraffe Born in US Zoo Some things just always go together, you know… Like Christmas and snow… Burgers and fries… Movies and popcorn… And giraffes and spots…right? When we think of a giraffe, we think of a tall animal with a long neck. It has light brown fur with dark brown spots. But a new baby giraffe has been born at a US zoo…and it has NO spots! And it has the same brown color all over its body! The zoo says it has asked experts around the world. So far, they say there is only record of one other spotless giraffe born in Japan in the 1970s. So, the zoo believes the baby female giraffe is the \"only solid-colored reticulated giraffe living anywhere on the planet\". The zoo invited people to vote online to give the baby giraffe a name. More than 40,000 people around the world voted. And they chose \"Kipekee\". It's a Swahili word that means \"unique\". Keepers say Kipekee is very \"laid-back\" and relaxed. They say she is curious about everything. Reticulated giraffes are already rare in the wild. Some experts say there are only around 8,500 left. The zoo hopes Kipekee can help everyone learn more about giraffes, and encourage people to protect them. ________________________________ So, in today's News Bites: The National Health Research Institutes made a robot that can go into ditches and sewers to find mosquitoes and mosquito larvae. Then they use the robot to spray hot water and insecticide, killing the mosquitoes and larvae. And using robots helps people save time and stay safe when fighting diseases. ________________________________ And, A new baby giraffe has been born at a US zoo…and it has NO spots! The female reticulated giraffe was born earlier this summer, and it has the same brown color all over its body! The zoo believes the baby female giraffe is the \"only solid-colored reticulated giraffe living anywhere on the planet\". ________________________________ Tasty Tidbit In today's Tasty Tidbit… Water covers 71 percent of the planet. That sounds like a lot, right? But did you know, only a small part of that can be used by humans? Some scientists say that humans can use only 0.007 percent of that water. That's because only about 2.5 percent of the water on Earth is freshwater. And we can only get to 1 percent of that freshwater. The rest makes up glaciers and snowfields. If you have a fun fact or a joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode! Come back tomorrow for an exciting new episode of News Bites!",
+ "show": "nb",
+ "rssTitle": "Robots Fight Mosquitoes, and a Spotless Giraffe",
+ "aligned": 0.968,
+ "title": "Robots Fight Mosquitoes, and a Spotless Giraffe",
  "story": [
   {
    "paras": [
     [
-     "Hi there!",
-     "It's time for another episode of News Bites!"
+     "It's time for today's new episode of News Bites."
     ],
     [
-     "I'm Nancy Sun."
+     "I'm Nancy Sun…"
     ],
     [
-     "And I'm Paz Bueno."
+     "And I'm Brody Halverson."
     ],
     [
      "In today's news:"
     ],
     [
-     "Staying healthy in all ways, and giving back a piece of history."
+     "Fighting mosquitoes with robots, and a one-of-a-kind baby giraffe."
     ],
     [
-     "And in today's Tasty Tidbit..."
+     "And in today's Tasty Tidbit…"
     ],
     [
-     "We've got something berry funny to share with you.",
-     "Make sure to stay tuned!"
+     "We know much of Earth is covered with water, but how much can we actually use?",
+     "More on that at the end of the episode!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     1.62,
-     3.25
+     16.57
     ],
     [
      20.17
     ],
     [
-     21.63
+     21.61
     ],
     [
      23.57
     ],
     [
-     26.89
+     25.13
     ],
     [
      30.21
     ],
     [
-     31.69,
-     32.43
+     33.47,
+     39.87
     ]
    ],
    "e": [
     [
-     3.25,
      20.17
     ],
     [
@@ -76,399 +76,525 @@
      30.21
     ],
     [
-     31.69
+     33.36
     ],
     [
-     32.43,
-     32.93
+     39.72,
+     42.52
     ]
    ]
   },
   {
    "paras": [
     [
-     "We all know being healthy is important."
+     "Mosquitoes...can be...so annoying!"
     ],
     [
-     "So we know we should try to eat healthy foods, get some exercise, and take care of our bodies."
+     "Their buzzing wakes you up at night, and their bites are super itchy."
     ],
     [
-     "But we are starting to learn that mental health (心理健康) is important too."
+     "But mosquitoes can also be dangerous."
     ],
     [
-     "Many things in life can cause mental health problems."
+     "Sometimes mosquitoes may carry things like viruses (病毒) in their body."
     ],
     [
-     "So slowing down and getting rest is very important."
+     "When a mosquito bites a human, those things can get into our bodies."
     ],
     [
-     "The National Taiwan University's Student Counseling Committee (輔導委員會) is trying something new."
+     "And then those things make us sick."
     ],
     [
-     "They want to start letting students take \"mental health leave\"."
+     "This is how many diseases are spread..."
     ],
     [
-     "This mean students can take up to 3 days off school each semester for mental health."
+     "Diseases like malaria, Zika virus, and dengue fever."
+    ],
+    [
+     "Taiwan has seen more than 10,000 cases of dengue fever so far this year."
+    ],
+    [
+     "And the fight to stop dengue fever is still ongoing."
+    ],
+    [
+     "Now, scientists have a new idea to control the outbreak (暴發)."
+    ],
+    [
+     "Taiwan researchers are using robots to go after mosquitoes."
+    ],
+    [
+     "The National Health Research Institutes made a robot that can go into ditches and sewers (溝渠和下水道)."
+    ],
+    [
+     "The scientists put a camera on the robot, so they can see where it is clearly."
+    ],
+    [
+     "They use the robot to find mosquitoes and mosquito larvae."
+    ],
+    [
+     "Then they use the robot to spray hot water and insecticide, killing the mosquitoes and larvae."
     ]
    ],
-   "zh": "學生每一學期可以請三天的心理健康假。",
+   "zh": "科學家用「無人車」進入下水道，找出蚊子繁殖的地方，再用高溫水槍或殺蟲劑噴灑清洗。",
    "h": {
-    "en": "NTU to Have Mental Health Leave",
-    "zh": "台大通過「心理健康假」",
+    "en": "Robot Helps Fight Dengue Mosquitoes",
+    "zh": "用「無人車」消滅病媒蚊",
     "news": 1
    },
    "t": [
     [
-     32.8
+     54.81
     ],
     [
-     33.17
+     61.1
     ],
     [
-     73.82
+     66.28
     ],
     [
-     94.14
+     69.98
     ],
     [
-     104.3
+     76.46
+    ],
+    [
+     81.4
+    ],
+    [
+     84.26
+    ],
+    [
+     86.74
+    ],
+    [
+     93.62
+    ],
+    [
+     99.78
+    ],
+    [
+     104.88
+    ],
+    [
+     110.5
     ],
     [
      114.46
     ],
     [
-     200.4
+     124.56
     ],
     [
-     202.0
+     130.68
+    ],
+    [
+     135.7
     ]
    ],
    "e": [
     [
-     33.3
+     60.23
     ],
     [
-     73.82
+     65.83
     ],
     [
-     94.14
+     69.51
     ],
     [
-     104.3
+     75.83
+    ],
+    [
+     81.05
+    ],
+    [
+     84.01
+    ],
+    [
+     86.74
+    ],
+    [
+     92.31
+    ],
+    [
+     99.77
+    ],
+    [
+     104.21
+    ],
+    [
+     109.25
     ],
     [
      114.46
     ],
     [
-     118.97
+     122.13
     ],
     [
-     202.0
+     129.93
     ],
     [
-     203.6
+     135.31
+    ],
+    [
+     142.92
     ]
    ]
   },
   {
    "paras": [
     [
-     "They can use an online system to apply for this leave."
+     "The robots can get into places that people can't get into."
     ],
     [
-     "And the students do not need to show proof that they are sick."
+     "And using robots helps people save time, and stay safe."
     ],
     [
-     "But the second time that students take leave, the system would send a notification (通知) to the university's counseling center (心理諮商中心)."
+     "Some of the robots also fly."
     ],
     [
-     "And the center would start taking steps to help the student."
+     "So scientists have also been using them to check the roofs of buildings."
     ],
     [
-     "Some other universities in Taiwan also let students take mental health leave."
+     "The robots can spot standing water (積水)."
     ],
     [
-     "Experts are reminding (提醒) the schools to keep student information private."
+     "And the robot can spray insecticide."
     ],
     [
-     "They say students should be able to take the leave online, without telling a teacher."
+     "This also helps people save time and energy."
+    ]
+   ],
+   "zh": "無人車可以進入許多人無法到達且危險的地方，降低病媒蚊孳生，也可以節省人力和時間。",
+   "t": [
+    [
+     142.92
     ],
     [
-     "And the experts point out that it's still hard for high school students to take mental health leave."
+     158.86
     ],
     [
-     "High school students have to fill out a form (申請表)."
+     164.22
     ],
     [
-     "Then they have to give it to the teacher for approval (許可, 批准)"
+     166.48
     ],
     [
-     "The students also have many classes, which makes it hard for them to have time to visit the counseling office."
+     173.0
     ],
     [
-     "And they may be worried about how other people would react (反應) if they found out."
+     176.76
     ],
     [
-     "But all the experts agree that student mental health is important, and it should not be neglected (忽略)."
+     180.36
+    ]
+   ],
+   "e": [
+    [
+     158.63
+    ],
+    [
+     163.63
+    ],
+    [
+     166.48
+    ],
+    [
+     172.41
+    ],
+    [
+     175.83
+    ],
+    [
+     180.07
+    ],
+    [
+     184.17
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The scientists say they are working to make the robots even more useful."
+    ],
+    [
+     "They want to equip the robots with AI, so they can identify different mosquito species."
+    ],
+    [
+     "It sounds like we are getting better at fighting mosquitoes."
+    ],
+    [
+     "Wouldn't it be wonderful to say goodbye to mosquito bites?"
     ]
    ],
    "zh": "",
    "t": [
     [
-     203.6
+     193.7
     ],
     [
-     354.4
+     200.38
     ],
     [
-     359.74
+     207.1
     ],
     [
-     362.41
-    ],
-    [
-     363.74
-    ],
-    [
-     364.41
-    ],
-    [
-     364.75
-    ],
-    [
-     364.91
-    ],
-    [
-     365.0
-    ],
-    [
-     365.04
-    ],
-    [
-     365.06
-    ],
-    [
-     365.07
-    ],
-    [
-     365.07
+     210.98
     ]
    ],
    "e": [
     [
-     207.15
+     200.05
     ],
     [
-     358.37
+     206.77
     ],
     [
-     362.41
+     210.47
     ],
     [
-     363.74
-    ],
-    [
-     364.41
-    ],
-    [
-     364.91
-    ],
-    [
-     365.25
-    ],
-    [
-     365.41
-    ],
-    [
-     365.5
-    ],
-    [
-     365.54
-    ],
-    [
-     365.56
-    ],
-    [
-     365.57
-    ],
-    [
-     365.57
+     214.83
     ]
    ]
   },
   {
    "paras": [
     [
-     "The British Museum is one of the most famous museums in the world."
+     "Some things just always go together, you know..."
     ],
     [
-     "It houses countless (數不清楚) treasures."
+     "Like Christmas and snow..."
     ],
     [
-     "But earlier in August, around 2,000 treasures were stolen from the museum."
+     "Burgers and fries..."
     ],
     [
-     "Police found that it was an inside job (內賊作案)."
+     "Movies and popcorn..."
     ],
     [
-     "And the stealing had been happening for over two decades."
+     "And giraffes and spots...right?"
     ],
     [
-     "These priceless artifacts were stolen because they were not properly cataloged (編入目錄) by the museum."
+     "When we think of a giraffe, we think of a tall animal with a long neck."
     ],
     [
-     "After this, many people questioned if the museum could handle taking care of all those artifacts."
+     "It has light brown fur with dark brown spots."
     ],
     [
-     "Now, Greece is calling for the museum to return the Parthenon Sculptures."
+     "But a new baby giraffe has been born at a US zoo...and it has NO spots!"
     ],
     [
-     "The sculptures were taken from a famous temple in Athens, Greece hundreds of years ago."
+     "The female reticulated giraffe (網紋長頸鹿) was born earlier this summer."
+    ],
+    [
+     "And it has the same brown color all over its body!"
+    ],
+    [
+     "The zoo says it has asked experts around the world."
+    ],
+    [
+     "So far, they say there is only record of one other spotless giraffe born in Japan in the 1970s."
+    ],
+    [
+     "So, the zoo believes the baby female giraffe is the \"only solid-colored reticulated giraffe living anywhere on the planet\"."
     ]
    ],
-   "zh": "被要求歸還的「帕德嫩石雕」，是在19世紀一位英國外交官從希臘「帶出」的文物。",
+   "zh": "動物園說，牠可能是全球目前唯一一隻純色的網紋長頸鹿。",
    "h": {
-    "en": "Greece Calls for British Museum to Return Parthenon Sculptures",
-    "zh": "希臘要求歸還大理石雕",
+    "en": "Spotless Giraffe Born in US Zoo",
+    "zh": "美國動物園誕生「無網紋」長頸鹿",
     "news": 1
    },
    "t": [
     [
-     365.08
+     232.1
     ],
     [
-     365.08
+     237.32
     ],
     [
-     365.08
+     241.21
     ],
     [
-     365.08
+     243.31
     ],
     [
-     365.08
+     247.68
     ],
     [
-     365.08
+     251.66
     ],
     [
-     365.08
+     258.0
     ],
     [
-     365.08
+     261.7
     ],
     [
-     365.08
+     270.24
+    ],
+    [
+     277.32
+    ],
+    [
+     282.12
+    ],
+    [
+     285.58
+    ],
+    [
+     295.52
     ]
    ],
    "e": [
     [
-     365.58
+     236.75
     ],
     [
-     365.58
+     239.31
     ],
     [
-     365.58
+     243.06
     ],
     [
-     365.58
+     245.42
     ],
     [
-     365.58
+     251.25
     ],
     [
-     365.58
+     257.77
     ],
     [
-     365.58
+     261.7
     ],
     [
-     365.58
+     269.27
     ],
     [
-     365.58
+     277.11
+    ],
+    [
+     281.51
+    ],
+    [
+     285.58
+    ],
+    [
+     295.31
+    ],
+    [
+     305.51
     ]
    ]
   },
   {
    "paras": [
     [
-     "Greece has asked the museum to return the sculptures many times."
+     "The zoo invited people to vote online to give the baby giraffe a name."
     ],
     [
-     "But the museum says the sculptures were taken to protect them."
+     "More than 40,000 people around the world voted."
     ],
     [
-     "Other countries, like Nigeria and China, are also calling for the museum to return things."
+     "And they chose \"Kipekee\"."
     ],
     [
-     "Hundreds of years ago, the British Empire (大英帝國) controlled many parts of the world."
+     "It's a Swahili word that means \"unique\"."
+    ]
+   ],
+   "zh": "大家投票選出的名字是「Kipekee」，這個字在非洲史瓦希利語中的意思是「獨特」。",
+   "t": [
+    [
+     312.08
     ],
     [
-     "And some experts say many cultural treasures were taken from those places during this time."
+     318.46
     ],
     [
-     "They say many things in the British Museum were looted (被掠奪)."
+     323.26
     ],
     [
-     "Over the years, some museums in Europe and the US have started returning artifacts taken from other countries."
+     325.7
+    ]
+   ],
+   "e": [
+    [
+     318.21
     ],
     [
-     "But it remains to be seen (尚不確定) if the British Museum will do the same."
+     322.39
+    ],
+    [
+     324.85
+    ],
+    [
+     329.01
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Keepers say Kipekee is very \"laid-back\" and relaxed."
+    ],
+    [
+     "They say she is curious about everything."
+    ],
+    [
+     "Reticulated giraffes are already rare in the wild."
+    ],
+    [
+     "Some experts say there are only around 8,500 left."
+    ],
+    [
+     "They are listed as \"endangered\" (瀕危物種)."
+    ],
+    [
+     "The zoo hopes Kipekee can help everyone learn more about giraffes, and encourage people to protect them."
     ]
    ],
    "zh": "",
    "t": [
     [
-     365.08
+     338.4
     ],
     [
-     365.08
+     342.76
     ],
     [
-     371.12
+     347.66
     ],
     [
-     374.15
+     351.88
     ],
     [
-     375.66
+     357.38
     ],
     [
-     376.41
-    ],
-    [
-     376.79
-    ],
-    [
-     376.98
+     361.2
     ]
    ],
    "e": [
     [
-     365.58
+     342.76
     ],
     [
-     369.15
+     346.67
     ],
     [
-     374.15
+     351.59
     ],
     [
-     375.66
+     357.01
     ],
     [
-     376.41
+     359.49
     ],
     [
-     376.91
-    ],
-    [
-     377.29
-    ],
-    [
-     377.48
+     369.13
     ]
    ]
   },
@@ -478,13 +604,13 @@
      "So, in today's News Bites:"
     ],
     [
-     "The National Taiwan University's Student Counseling Committee wants to start letting students take \"mental health leave\"."
+     "The National Health Research Institutes made a robot that can go into ditches and sewers to find mosquitoes and mosquito larvae."
     ],
     [
-     "This mean students can take up to 3 days off school each semester for mental health."
+     "Then they use the robot to spray hot water and insecticide, killing the mosquitoes and larvae."
     ],
     [
-     "Experts agree that student mental health is important, and it should not be neglected."
+     "And using robots helps people save time and stay safe when fighting diseases."
     ]
    ],
    "zh": "",
@@ -500,10 +626,10 @@
      380.51
     ],
     [
-     393.79
+     390.59
     ],
     [
-     407.07
+     398.43
     ]
    ],
    "e": [
@@ -511,102 +637,82 @@
      380.06
     ],
     [
-     385.58
+     389.84
     ],
     [
-     407.07
+     397.96
     ],
     [
-     410.33
+     404.32
     ]
    ]
   },
   {
    "paras": [
     [
-     "And..."
+     "And,"
     ],
     [
-     "Greece is calling for the British Museum to return the Parthenon Sculptures."
+     "A new baby giraffe has been born at a US zoo...and it has NO spots!"
     ],
     [
-     "This is after thousands of treasures were stolen from the museum."
+     "The female reticulated giraffe was born earlier this summer, and it has the same brown color all over its body!"
     ],
     [
-     "Many people questioned if the museum could handle taking care of all those artifacts."
-    ],
-    [
-     "Over the years, some museums in Europe and the US have started returning artifacts taken from other countries."
-    ],
-    [
-     "But it remains to be seen if the British Museum will do the same."
+     "The zoo believes the baby female giraffe is the \"only solid-colored reticulated giraffe living anywhere on the planet\"."
     ]
    ],
    "zh": "",
    "t": [
     [
-     410.33
+     404.73
     ],
     [
-     411.96
+     405.45
     ],
     [
-     412.78
+     412.29
     ],
     [
-     413.18
-    ],
-    [
-     413.39
-    ],
-    [
-     413.59
+     420.79
     ]
    ],
    "e": [
     [
-     411.96
+     405.45
     ],
     [
-     412.78
+     411.72
     ],
     [
-     413.28
+     420.34
     ],
     [
-     413.68
-    ],
-    [
-     413.89
-    ],
-    [
-     418.18
+     429.66
     ]
    ]
   },
   {
    "paras": [
     [
-     "And before you go, here's a Tasty Tidbit to go with today's News Bites.",
-     "Get ready..."
+     "In today's Tasty Tidbit..."
     ],
     [
-     "What do you call a sad strawberry?"
+     "Water covers 71 percent of the planet.",
+     "That sounds like a lot, right?",
+     "But did you know, only a small part of that can be used by humans?"
     ],
     [
-     "A blueberry!"
+     "Some scientists say that humans can use only 0.007 percent of that water.",
+     "That's because only about 2.5 percent of the water on Earth is freshwater.",
+     "And we can only get to 1 percent of that freshwater.",
+     "The rest makes up glaciers and snowfields."
     ],
     [
-     "And speaking of berries..."
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
-     "11-year-old Harley from Heping Elementary School has an interesting fact about one!"
-    ],
-    [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
-    ],
-    [
-     "Tune in again next time for an all new episode of News Bites!"
+     "Come back tomorrow for an exciting new episode of News Bites!"
     ]
    ],
    "zh": "",
@@ -616,44 +722,40 @@
    },
    "t": [
     [
-     437.18,
-     457.01
+     437.6
     ],
     [
-     466.92
+     440.76,
+     445.06,
+     447.38
     ],
     [
-     471.88
+     453.1,
+     461.72,
+     468.62,
+     472.98
     ],
     [
-     474.36
+     476.82
     ],
     [
-     475.6
-    ],
-    [
-     476.84
-    ],
-    [
-     495.62
+     495.76
     ]
    ],
    "e": [
     [
-     442.43,
-     466.92
+     440.65
     ],
     [
-     471.88
+     444.83,
+     447.09,
+     452.49
     ],
     [
-     474.36
-    ],
-    [
-     475.6
-    ],
-    [
-     476.84
+     460.81,
+     468.15,
+     472.67,
+     475.77
     ],
     [
      495.05
@@ -670,9 +772,7 @@
   "label": "NEWS FLASH 今日單字"
  },
  "quiz": [],
- "zhSum": "台大通過「心理健康假」／希臘要求歸還大理石雕",
+ "zhSum": "用「無人車」消滅病媒蚊／美國動物園誕生「無網紋」長頸鹿",
  "k": 2,
- "show": "nb",
- "rssTitle": "Robots Fight Mosquitoes, and a Spotless Giraffe",
- "aligned": 0.13
+ "srcDate": "2023-10-03"
 }

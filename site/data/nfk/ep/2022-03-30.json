@@ -300,20 +300,32 @@
  },
  "quiz": [
   {
-   "q": "What is happening to the monkeys in Kaohsiung? A: They have a bad disease. B: They are losing their hair. C: They are being hurt by visitors.",
-   "opts": [],
+   "q": "What is happening to the monkeys in Kaohsiung?",
+   "opts": [
+    "They have a bad disease.",
+    "They are losing their hair.",
+    "They are being hurt by visitors."
+   ],
    "a": 1,
    "t": 238.34
   },
   {
-   "q": "What has caused this problem? A: People are now feeding them too much. B: It is too noisy where they live. C: They feel too much stress.",
-   "opts": [],
+   "q": "What has caused this problem?",
+   "opts": [
+    "People are now feeding them too much.",
+    "It is too noisy where they live.",
+    "They feel too much stress."
+   ],
    "a": 2,
    "t": 253.07
   },
   {
-   "q": "What does \"crowded\" mean? A: Many people, animals, or things together B: Not enough food to eat C: Loud noise that causes stress",
-   "opts": [],
+   "q": "What does \"crowded\" mean?",
+   "opts": [
+    "Many people, animals, or things together",
+    "Not enough food to eat",
+    "Loud noise that causes stress"
+   ],
    "a": 0,
    "t": 268.76
   }

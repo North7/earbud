@@ -275,20 +275,32 @@
  },
  "quiz": [
   {
-   "q": "What day is today? A: Christmas Day B: Valentine's Day C: International Sign Language Day",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "Christmas Day",
+    "Valentine's Day",
+    "International Sign Language Day"
+   ],
    "a": 2,
    "t": 239.96
   },
   {
-   "q": "How do people use sign language? A: They use their feet B: They use their hands C: They use their voice",
-   "opts": [],
+   "q": "How do people use sign language?",
+   "opts": [
+    "They use their feet",
+    "They use their hands",
+    "They use their voice"
+   ],
    "a": 1,
    "t": 253.96
   },
   {
-   "q": "What is special about the new doll? A: It is a robot B: It can speak English C: It has a hearing aid",
-   "opts": [],
+   "q": "What is special about the new doll?",
+   "opts": [
+    "It is a robot",
+    "It can speak English",
+    "It has a hearing aid"
+   ],
    "a": 2,
    "t": 267.93
   }

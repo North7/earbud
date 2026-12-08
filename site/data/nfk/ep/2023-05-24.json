@@ -329,20 +329,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal did Gabriel listen to? A: Dogs B: Turtles C: Frogs",
-   "opts": [],
+   "q": "What kind of animal did Gabriel listen to?",
+   "opts": [
+    "Dogs",
+    "Turtles",
+    "Frogs"
+   ],
    "a": 1,
    "t": 245.36
   },
   {
-   "q": "Where did Gabriel first hear these animals? A: In a rainforest B: At home C: At a pet store",
-   "opts": [],
+   "q": "Where did Gabriel first hear these animals?",
+   "opts": [
+    "In a rainforest",
+    "At home",
+    "At a pet store"
+   ],
    "a": 0,
    "t": 257.85
   },
   {
-   "q": "Who has lived in the Amazon for a long time? A: Gabriel B: Gabriel's pet C: Indigenous people",
-   "opts": [],
+   "q": "Who has lived in the Amazon for a long time?",
+   "opts": [
+    "Gabriel",
+    "Gabriel's pet",
+    "Indigenous people"
+   ],
    "a": 2,
    "t": 271.94
   }

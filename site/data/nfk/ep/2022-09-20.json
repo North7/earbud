@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "Where was the poisonous bird caught? A: In a nest B: In a tree C: In the mountains",
-   "opts": [],
+   "q": "Where was the poisonous bird caught?",
+   "opts": [
+    "In a nest",
+    "In a tree",
+    "In the mountains"
+   ],
    "a": 1,
    "t": 241.92
   },
   {
-   "q": "In which country was the poisonous bird found? A: Taiwan B: Papua New Guinea C: Canada",
-   "opts": [],
+   "q": "In which country was the poisonous bird found?",
+   "opts": [
+    "Taiwan",
+    "Papua New Guinea",
+    "Canada"
+   ],
    "a": 1,
    "t": 254.24
   },
   {
-   "q": "How did the scientist know the bird was poisonous? A: It bit his fingers B: It bit his mouth C: It licked his hand",
-   "opts": [],
+   "q": "How did the scientist know the bird was poisonous?",
+   "opts": [
+    "It bit his fingers",
+    "It bit his mouth",
+    "It licked his hand"
+   ],
    "a": 0,
    "t": 267.38
   }

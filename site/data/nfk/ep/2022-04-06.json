@@ -276,20 +276,32 @@
  },
  "quiz": [
   {
-   "q": "How old was Zara when she flew solo around the world? A: 5-years-old B: 14-years-old C: 19-years-old",
-   "opts": [],
+   "q": "How old was Zara when she flew solo around the world?",
+   "opts": [
+    "5-years-old",
+    "14-years-old",
+    "19-years-old"
+   ],
    "a": 2,
    "t": 240.6
   },
   {
-   "q": "How long did it take Zara to fly around the world? A: 4 hours B: 1000 days C: 155 days",
-   "opts": [],
+   "q": "How long did it take Zara to fly around the world?",
+   "opts": [
+    "4 hours",
+    "1000 days",
+    "155 days"
+   ],
    "a": 2,
    "t": 255.41
   },
   {
-   "q": "Why did Zara fly around the world? A: She wants more girls to study math, science, and flying B: She doesn't like to walk C: She wants more boys to become pilots",
-   "opts": [],
+   "q": "Why did Zara fly around the world?",
+   "opts": [
+    "She wants more girls to study math, science, and flying",
+    "She doesn't like to walk",
+    "She wants more boys to become pilots"
+   ],
    "a": 0,
    "t": 270.98
   }

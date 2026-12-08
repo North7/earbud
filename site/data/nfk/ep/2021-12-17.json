@@ -333,21 +333,33 @@
  },
  "quiz": [
   {
-   "q": "What is a tongue twister? A: A sentence or sounds that are hard to say B: A kind of tornado C: A kind of horse race",
-   "opts": [],
-   "a": -1,
+   "q": "What is a tongue twister?",
+   "opts": [
+    "A sentence or sounds that are hard to say",
+    "A kind of tornado",
+    "A kind of horse race"
+   ],
+   "a": 0,
    "t": 237.94
   },
   {
-   "q": "What country is mentioned in the story? A: Thailand B: Indonesia C: Japan",
-   "opts": [],
-   "a": -1,
+   "q": "What country is mentioned in the story?",
+   "opts": [
+    "Thailand",
+    "Indonesia",
+    "Japan"
+   ],
+   "a": 2,
    "t": 253.06
   },
   {
-   "q": "What's the name of the horse in the story? A: Sumomomomomomomomo B: Sumeeeetooobooomoomooo C: Superhorse",
-   "opts": [],
-   "a": -1,
+   "q": "What's the name of the horse in the story?",
+   "opts": [
+    "Sumomomomomomomomo",
+    "Sumeeeetooobooomoomooo",
+    "Superhorse"
+   ],
+   "a": 0,
    "t": 265.4
   }
  ],

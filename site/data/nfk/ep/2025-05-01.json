@@ -6,300 +6,305 @@
  "en": "Big Colorful Balloons Coming to Taiwan Something is in the sky! Is that a bird? Is it a plane? Wait, is that a hot air balloon?",
  "rssTitle": "Big Colorful Balloons Coming to Taiwan",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250430NK.mp3",
- "title": "Tiger Beetles Have a Superpower",
+ "show": "nfk",
+ "aligned": 0.836,
+ "title": "Something is in the sky! Is that a bird? Is it a plane? Wait, is that a hot",
  "story": [
   {
    "paras": [
     [
-     "On a dark night, a small insect is on a mission.",
-     "Its mission is to stay safe and not be eaten!",
-     "But the tiger beetle does this in a different way from most insects.",
-     "It has a superpower!",
-     "It can trick its hungry hunters!",
-     "Bats love to eat insects."
+     "air balloon?"
     ]
    ],
-   "zh": "黑暗中，昆蟲都要保護自己，而虎甲蟲有個超能力，會欺騙想吃掉自己的獵食者!",
+   "zh": "咦?是我近視了嗎?天空中是不是有一顆熱氣球?",
    "t": [
     [
-     9.86,
-     14.8,
-     17.26,
-     18.5,
-     19.11,
-     19.42
+     32.21
     ]
    ],
    "e": [
     [
-     14.8,
-     17.26,
-     18.5,
-     19.11,
-     19.61,
-     19.92
+     33.42
     ]
    ]
   },
   {
    "paras": [
     [
-     "Bats use sound to find food in the dark.",
-     "They make sounds that bounce off things.",
-     "This helps them \"see\" what is around them."
-    ]
-   ],
-   "zh": "蝙蝠很愛吃昆蟲，牠們會在黑暗中發出聲音找食物，等聲音反彈回去，牠就知道附近有多少昆蟲，還有牠們的距離。",
-   "t": [
-    [
-     19.73,
-     120.71,
-     171.2
-    ]
-   ],
-   "e": [
-    [
-     22.54,
-     171.2,
-     221.69
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "But tiger beetles have a way to stay safe.",
-     "It comes from tiger moths!",
-     "Tiger moths make a sound.",
-     "They tell bats, \"Don't eat me!",
-     "I taste bad!",
-     "I'll make you sick!\"",
-     "Tiger moths taste bad to bats!"
-    ]
-   ],
-   "zh": "但是虎甲蟲的保命絕招，是從燈蛾學來的。燈蛾會發出聲音告訴蝙蝠:「我超難吃！會讓你肚子痛!」蝙蝠不喜歡燈蛾的味道。",
-   "t": [
-    [
-     221.69,
-     221.69,
-     221.69,
-     221.69,
-     221.69,
-     221.69,
-     221.69
-    ]
-   ],
-   "e": [
-    [
-     222.19,
-     222.19,
-     222.19,
-     222.19,
-     222.19,
-     222.19,
-     222.19
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Tiger beetles don't taste bad.",
-     "They won't make bats sick.",
-     "But they know to make the same sound!",
-     "This tricks the bat!",
-     "This hungry hunter hears the sound."
+     "That's right!",
+     "The Taiwan International Balloon Festival starts on July fifth."
     ],
     [
-     "It thinks, \"Yuck!",
-     "I'm going to find something else to eat!\""
+     "Hot air balloons from all over the world will come to Taitung."
     ]
    ],
-   "zh": "虎甲蟲不是真的很難吃，但牠會發出同樣的聲音欺騙蝙蝠，讓牠去找別的獵物。",
+   "zh": "沒錯! 7 月 5 號就是台灣的熱氣球節! 台東可以看見世界各地的熱氣球。",
    "t": [
     [
-     221.69,
-     221.69,
-     221.69,
-     221.69,
-     221.69
+     35.55,
+     37.27
     ],
     [
-     221.69,
-     221.69
+     42.71
     ]
    ],
    "e": [
     [
-     222.19,
-     222.19,
-     222.19,
-     222.19,
-     222.19
+     37.08,
+     42.26
     ],
     [
-     222.19,
-     222.19
+     56.56
     ]
    ]
   },
   {
    "paras": [
     [
-     "This smart tiger beetle amazes scientists.",
-     "And scientists think other insects use sounds to stay safe too!"
+     "You have to get up very early for the festival opening.",
+     "It starts at five thirty in the morning!",
+     "Lots of big, colorful hot air balloons will take off to the sky."
     ]
    ],
-   "zh": "科學家很佩服虎甲蟲的超能力，他們認為其他昆蟲也會用聲音保護自己!",
+   "zh": "想看熱氣球要早起，凌晨 5 點半就開始，五彩繽紛的大熱氣球們，會一個一個起飛!",
    "t": [
     [
-     221.69,
-     221.69
+     57.07,
+     62.15,
+     68.29
     ]
    ],
    "e": [
     [
-     222.19,
-     222.19
+     61.86,
+     66.14,
+     73.42
     ]
    ]
   },
   {
    "paras": [
     [
-     "So when you see an insect, remember: it might have a superpower!"
+     "In the early mornings and early evenings, you can see hot air balloon shows."
+    ],
+    [
+     "You can ride some of the balloons then too!"
+    ]
+   ],
+   "zh": "清晨和傍晚都可以看到熱氣球起飛，觀眾也可以搭乘熱氣球!",
+   "t": [
+    [
+     76.47
+    ],
+    [
+     91.39
+    ]
+   ],
+   "e": [
+    [
+     91.16
+    ],
+    [
+     94.64
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "If you love getting up early, there's one morning concert.",
+     "It's at four o'clock!",
+     "You can watch the sun come up and listen to music.",
+     "Ahhhhh ..."
+    ]
+   ],
+   "zh": "如果你喜歡早起，可以在凌晨 4 點參加演唱會，一邊聽著音樂一邊看日出。",
+   "t": [
+    [
+     108.91,
+     117.67,
+     122.05,
+     124.24
+    ]
+   ],
+   "e": [
+    [
+     117.67,
+     122.05,
+     124.24,
+     126.43
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "On Thursday nights, you can watch a light show.",
+     "It will have fireworks and dancing drones."
+    ]
+   ],
+   "zh": "每個禮拜四的晚上，還有燈光秀，可以看煙火還有飛行無人機，非常豐富!",
+   "t": [
+    [
+     126.43,
+     130.99
+    ]
+   ],
+   "e": [
+    [
+     130.02,
+     134.9
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The Taiwan International Balloon Festival is until August twenty first.",
+     "Go and see the big beautiful balloons!",
+     "Ride one!",
+     "That can be on your summer vacation to-do list!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     221.69
+     144.39,
+     150.79,
+     154.43,
+     155.81
     ]
    ],
    "e": [
     [
-     222.19
+     149.94,
+     154.12,
+     155.52,
+     159.76
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "虎甲蟲靠著模仿燈蛾，欺騙牠的天敵。",
+  "intro": "熱氣球節在台灣很受歡迎，吸引大批遊客。",
   "items": [
    {
-    "word": "moth",
-    "zh": "蛾",
+    "word": "get up",
+    "zh": "起床",
     "ex": [
      {
-      "en": "Look, a moth is caught in the web.",
-      "zh": "你看，一隻蛾被蜘蛛網黏住了。"
+      "en": "I've wanted to see the balloon festival for ages!",
+      "zh": "我想來看熱氣球節好久了! Now"
      },
      {
-      "en": "Oh no! It'll be eaten by the spider!",
-      "zh": "不好了，牠會被蜘蛛吃掉!"
+      "en": "you're finally here.",
+      "zh": "現在你終於來了。"
+     },
+     {
+      "en": "Yeah, when should we get up tomorrow?",
+      "zh": "對，我們明天幾點起床?"
      }
     ],
-    "t": 221.69
+    "t": 168.49
    },
    {
-    "word": "insect",
-    "zh": "昆蟲",
+    "word": "morning",
+    "zh": "早晨",
     "ex": [
      {
-      "en": "Spiders eat insects.",
-      "zh": "蜘蛛吃昆蟲。That's nature.大自然就那樣。"
+      "en": "4:30 in the morning.",
+      "zh": "早上四點半。"
      },
      {
-      "en": "I know. But I can't watch.",
-      "zh": "我知道，但是我看不下去。"
+      "en": "That early?!",
+      "zh": "那麼早?!"
+     },
+     {
+      "en": "Uh huh. That's when the winds are calm.",
+      "zh": "是的，那時候沒什麼風。"
      }
     ],
-    "t": 221.69
+    "t": 185.73
    },
    {
-    "word": "sick",
-    "zh": "生病或者作嘔",
+    "word": "ride",
+    "zh": "搭乘",
     "ex": [
      {
-      "en": "It makes me sick!",
-      "zh": "會讓我想吐。"
+      "en": "I'm not sure if I can make it.",
+      "zh": "我不確定起不起得來。"
      },
      {
-      "en": "I wonder how insects taste.",
-      "zh": "不知道昆蟲是什麼滋味。"
-     },
-     {
-      "en": "I don't even want to think about it!",
-      "zh": "我連想都不願意想!"
-     }
-    ],
-    "t": 221.69
-   },
-   {
-    "word": "taste",
-    "zh": "滋味",
-    "ex": [
-     {
-      "en": "They must taste pretty good.",
-      "zh": "牠們一定滿好吃的。"
-     },
-     {
-      "en": "Juicy, at least.",
-      "zh": "至少很多汁。"
-     },
-     {
-      "en": "Stop it, Jane!",
-      "zh": "別再講了。"
-     },
-     {
-      "en": "Think about something else.",
-      "zh": "想想別的東西吧。"
+      "en": "Of course you can!",
+      "zh": "當然可以! You want to ride in the balloon, don't you?"
      },
      {
       "en": "",
-      "zh": "你認識幾種昆蟲? 來跟我一起讀單字!"
-     },
-     {
-      "en": "moth",
-      "zh": "蛾 insect昆蟲 sick生病，作嘔 taste滋味"
+      "zh": "你不是想坐熱氣球?"
      }
     ],
-    "t": 221.69
+    "t": 203.85
+   },
+   {
+    "word": "show",
+    "zh": "表演",
+    "ex": [
+     {
+      "en": "Okay, then let's go to bed early.",
+      "zh": "好吧，那我們早早上床。"
+     },
+     {
+      "en": "No, we have a fireworks show to go to tonight.",
+      "zh": "不，我們今晚要看煙火秀。Gee,"
+     },
+     {
+      "en": "aren't we too busy?",
+      "zh": "我們會不會太忙了?"
+     },
+     {
+      "en": "",
+      "zh": "來讀一遍單字。"
+     },
+     {
+      "en": "get up",
+      "zh": "起床 morning早晨 ride搭乘 show表演"
+     }
+    ],
+    "t": 214.29
    }
   ]
  },
  "quiz": [
   {
-   "q": "How do bats find food in the dark?",
+   "q": "Where is the festival?",
    "opts": [
-    "They use sound",
-    "They use smell",
-    "They use their eyes"
-   ],
-   "a": 0,
-   "t": 221.69
-  },
-  {
-   "q": "What does the tiger beetle do to trick bats?",
-   "opts": [
-    "It flies very fast",
-    "It changes color",
-    "It makes a sound"
-   ],
-   "a": 2,
-   "t": 221.69
-  },
-  {
-   "q": "What tastes bad to the hungry hunter?",
-   "opts": [
-    "Tiger beetles",
-    "Tiger moths",
-    "Bats"
+    "Taichung",
+    "Taitung",
+    "Tainan"
    ],
    "a": 1,
-   "t": 221.69
+   "t": 251.95
+  },
+  {
+   "q": "What month is the opening day?",
+   "opts": [
+    "June",
+    "July",
+    "August"
+   ],
+   "a": 1,
+   "t": 262.96
+  },
+  {
+   "q": "What day of the week is the light show?",
+   "opts": [
+    "Every Tuesday",
+    "Every Wednesday",
+    "Every Thursday"
+   ],
+   "a": 2,
+   "t": 273.92
   }
  ],
- "show": "nfk",
- "aligned": 0.014
+ "srcDate": "2025-05-02"
 }

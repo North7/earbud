@@ -332,20 +332,32 @@
  },
  "quiz": [
   {
-   "q": "What did Haaning want to make his art with? A: Paint B: Pencils C: Money",
-   "opts": [],
+   "q": "What did Haaning want to make his art with?",
+   "opts": [
+    "Paint",
+    "Pencils",
+    "Money"
+   ],
    "a": 2,
    "t": 249.52
   },
   {
-   "q": "What did Haaning call his art? A: \"Lots of Money\" B: \"Real Money\" C: \"Take the Money and Run\"",
-   "opts": [],
+   "q": "What did Haaning call his art?",
+   "opts": [
+    "\"Lots of Money\"",
+    "\"Real Money\"",
+    "\"Take the Money and Run\""
+   ],
    "a": 2,
    "t": 261.62
   },
   {
-   "q": "Who said Haaning had to give the money back? A: News fans B: A judge C: An artist",
-   "opts": [],
+   "q": "Who said Haaning had to give the money back?",
+   "opts": [
+    "News fans",
+    "A judge",
+    "An artist"
+   ],
    "a": 1,
    "t": 275.23
   }

@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "How many wheels does a tuk-tuk have? A: Two wheels B: Three wheels C: Four wheels",
-   "opts": [],
+   "q": "How many wheels does a tuk-tuk have?",
+   "opts": [
+    "Two wheels",
+    "Three wheels",
+    "Four wheels"
+   ],
    "a": 1,
    "t": 249.59
   },
   {
-   "q": "What are the new green tuk-tuks like? A: Clean and quiet B: Dirty and loud C: Big and slow",
-   "opts": [],
+   "q": "What are the new green tuk-tuks like?",
+   "opts": [
+    "Clean and quiet",
+    "Dirty and loud",
+    "Big and slow"
+   ],
    "a": 0,
    "t": 262.6
   },
   {
-   "q": "What do the new green tuk-tuks use instead of gas? A: Pollution B: Spicy food C: Electricity",
-   "opts": [],
+   "q": "What do the new green tuk-tuks use instead of gas?",
+   "opts": [
+    "Pollution",
+    "Spicy food",
+    "Electricity"
+   ],
    "a": 2,
    "t": 276.14
   }

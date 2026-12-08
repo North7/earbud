@@ -266,20 +266,32 @@
  },
  "quiz": [
   {
-   "q": "How many animals can laugh? A: 16 B: 60 C: 65",
-   "opts": [],
+   "q": "How many animals can laugh?",
+   "opts": [
+    "16",
+    "60",
+    "65"
+   ],
    "a": 2,
    "t": 238.41
   },
   {
-   "q": "When do animals usually laugh? A: When they are eating B: When they are playing C: When they are running",
-   "opts": [],
+   "q": "When do animals usually laugh?",
+   "opts": [
+    "When they are eating",
+    "When they are playing",
+    "When they are running"
+   ],
    "a": 1,
    "t": 250.84
   },
   {
-   "q": "Why do animals laugh? A: To make themselves feel better B: To scare other animals away from them C: To tell other animals they won't hurt them",
-   "opts": [],
+   "q": "Why do animals laugh?",
+   "opts": [
+    "To make themselves feel better",
+    "To scare other animals away from them",
+    "To tell other animals they won't hurt them"
+   ],
    "a": 2,
    "t": 263.65
   }

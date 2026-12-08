@@ -257,21 +257,33 @@
  },
  "quiz": [
   {
-   "q": "What animals are part of the cat family? A: Dogs, rabbits, and ducks B: Hippos, eagles, and turtles C: Lions, tigers, and cheetahs",
-   "opts": [],
-   "a": -1,
+   "q": "What animals are part of the cat family?",
+   "opts": [
+    "Dogs, rabbits, and ducks",
+    "Hippos, eagles, and turtles",
+    "Lions, tigers, and cheetahs"
+   ],
+   "a": 2,
    "t": 230.96
   },
   {
-   "q": "What's the name of the best hunter in the cat family? A: The black-footed cat B: The green-finger cat C: The yellow mountain bear",
-   "opts": [],
-   "a": -1,
+   "q": "What's the name of the best hunter in the cat family?",
+   "opts": [
+    "The black-footed cat",
+    "The green-finger cat",
+    "The yellow mountain bear"
+   ],
+   "a": 0,
    "t": 249.2
   },
   {
-   "q": "How big is the best hunter in the cat family? A: About the same size as an elephant B: About the same size as a tiger C: About the same size as a big pet cat",
-   "opts": [],
-   "a": -1,
+   "q": "How big is the best hunter in the cat family?",
+   "opts": [
+    "About the same size as an elephant",
+    "About the same size as a tiger",
+    "About the same size as a big pet cat"
+   ],
+   "a": 2,
    "t": 266.99
   }
  ],

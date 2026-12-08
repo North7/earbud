@@ -336,20 +336,32 @@
  },
  "quiz": [
   {
-   "q": "Who gave Dave his ring? A: His wife B: His dad C: His mom",
-   "opts": [],
+   "q": "Who gave Dave his ring?",
+   "opts": [
+    "His wife",
+    "His dad",
+    "His mom"
+   ],
    "a": 2,
    "t": 243.67
   },
   {
-   "q": "Where did Dave lose his ring? A: In the sea B: On a farm C: At a shop",
-   "opts": [],
+   "q": "Where did Dave lose his ring?",
+   "opts": [
+    "In the sea",
+    "On a farm",
+    "At a shop"
+   ],
    "a": 1,
    "t": 255.68
   },
   {
-   "q": "What was Dave's ring made of? A: Gold B: Silver C: Strawberries",
-   "opts": [],
+   "q": "What was Dave's ring made of?",
+   "opts": [
+    "Gold",
+    "Silver",
+    "Strawberries"
+   ],
    "a": 0,
    "t": 268.09
   }

@@ -267,20 +267,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of robots are talked about in the story? A: Robot drivers B: Robot chefs C: Robot dancers",
-   "opts": [],
+   "q": "What kind of robots are talked about in the story?",
+   "opts": [
+    "Robot drivers",
+    "Robot chefs",
+    "Robot dancers"
+   ],
    "a": 1,
    "t": 240.91
   },
   {
-   "q": "What are the robots making? A: Pizza B: Ice cream C: Snowmen",
-   "opts": [],
+   "q": "What are the robots making?",
+   "opts": [
+    "Pizza",
+    "Ice cream",
+    "Snowmen"
+   ],
    "a": 0,
    "t": 256.3
   },
   {
-   "q": "Where is this happening? A: Paris B: Taipei C: Kaohisung",
-   "opts": [],
+   "q": "Where is this happening?",
+   "opts": [
+    "Paris",
+    "Taipei",
+    "Kaohisung"
+   ],
    "a": 0,
    "t": 267.45
   }

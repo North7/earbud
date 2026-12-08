@@ -314,20 +314,32 @@
  },
  "quiz": [
   {
-   "q": "Where did Pink Floyd live 17 years ago? A: In a zoo B: In a park C: In someone's home",
-   "opts": [],
+   "q": "Where did Pink Floyd live 17 years ago?",
+   "opts": [
+    "In a zoo",
+    "In a park",
+    "In someone's home"
+   ],
    "a": 0,
    "t": 238.16
   },
   {
-   "q": "What is true about a flamingo? A: It is a big duck B: It can only live a few years C: It has long legs",
-   "opts": [],
+   "q": "What is true about a flamingo?",
+   "opts": [
+    "It is a big duck",
+    "It can only live a few years",
+    "It has long legs"
+   ],
    "a": 2,
    "t": 251.56
   },
   {
-   "q": "What will happen to Pink Floyd? A: It will go back to a zoo B: It will be free C: It will escape from a zoo",
-   "opts": [],
+   "q": "What will happen to Pink Floyd?",
+   "opts": [
+    "It will go back to a zoo",
+    "It will be free",
+    "It will escape from a zoo"
+   ],
    "a": 1,
    "t": 266.69
   }

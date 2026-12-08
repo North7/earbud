@@ -277,20 +277,32 @@
  },
  "quiz": [
   {
-   "q": "What do people eat at the Dragon Boat Festival? A: Popcorn B: Fried rice C: Sticky rice dumplings",
-   "opts": [],
+   "q": "What do people eat at the Dragon Boat Festival?",
+   "opts": [
+    "Popcorn",
+    "Fried rice",
+    "Sticky rice dumplings"
+   ],
    "a": 2,
    "t": 236.66
   },
   {
-   "q": "How many countries have dragon boat races now? A: 62 B: 680 C: 68",
-   "opts": [],
+   "q": "How many countries have dragon boat races now?",
+   "opts": [
+    "62",
+    "680",
+    "68"
+   ],
    "a": 2,
    "t": 250.46
   },
   {
-   "q": "Why did Taiwan cancel dragon boat races in 2021? A: People didn't want to race B: It was raining C: Because of COVID-19",
-   "opts": [],
+   "q": "Why did Taiwan cancel dragon boat races in 2021?",
+   "opts": [
+    "People didn't want to race",
+    "It was raining",
+    "Because of COVID-19"
+   ],
    "a": 2,
    "t": 264.49
   }

@@ -313,20 +313,32 @@
  },
  "quiz": [
   {
-   "q": "How can the sun push a spaceship's sun sails? A: Waves of light and heat push the sun sails B: Waves of ice and water push the sun sails C: Waves of wind push the sun sails",
-   "opts": [],
+   "q": "How can the sun push a spaceship's sun sails?",
+   "opts": [
+    "Waves of light and heat push the sun sails",
+    "Waves of ice and water push the sun sails",
+    "Waves of wind push the sun sails"
+   ],
    "a": 0,
    "t": 247.54
   },
   {
-   "q": "What is the sun? A: A planet B: A star C: A moon",
-   "opts": [],
+   "q": "What is the sun?",
+   "opts": [
+    "A planet",
+    "A star",
+    "A moon"
+   ],
    "a": 1,
    "t": 266.08
   },
   {
-   "q": "In 2010, where did a spaceship go using sun sails? A: Japan B: Venus C: Jupiter",
-   "opts": [],
+   "q": "In 2010, where did a spaceship go using sun sails?",
+   "opts": [
+    "Japan",
+    "Venus",
+    "Jupiter"
+   ],
    "a": 1,
    "t": 275.54
   }

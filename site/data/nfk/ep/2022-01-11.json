@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "Where did this story happen? A: China B: England C: Australia",
-   "opts": [],
+   "q": "Where did this story happen?",
+   "opts": [
+    "China",
+    "England",
+    "Australia"
+   ],
    "a": 1,
    "t": 237.7
   },
   {
-   "q": "What animal played with the old people? A: Giraffes B: Monkeys C: Penguins",
-   "opts": [],
+   "q": "What animal played with the old people?",
+   "opts": [
+    "Giraffes",
+    "Monkeys",
+    "Penguins"
+   ],
    "a": 2,
    "t": 249.62
   },
   {
-   "q": "Why is it hard for people to be very old? A: They feel tired and bored B: Some old people live with penguins C: Because they can't eat ice cream or pizza every day",
-   "opts": [],
+   "q": "Why is it hard for people to be very old?",
+   "opts": [
+    "They feel tired and bored",
+    "Some old people live with penguins",
+    "Because they can't eat ice cream or pizza every day"
+   ],
    "a": 0,
    "t": 263.14
   }

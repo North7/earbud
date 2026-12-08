@@ -270,20 +270,32 @@
  },
  "quiz": [
   {
-   "q": "Why is it unsafe to cycle to school in some places? A: Because it's too far B: Because there is too much traffic C: Because there are too many banana skins",
-   "opts": [],
+   "q": "Why is it unsafe to cycle to school in some places?",
+   "opts": [
+    "Because it's too far",
+    "Because there is too much traffic",
+    "Because there are too many banana skins"
+   ],
    "a": 1,
    "t": 238.49
   },
   {
-   "q": "What idea did people have to keep kids safe? A: The Bike Bus B: The Cycle Taxi C: The Bicycle Train",
-   "opts": [],
+   "q": "What idea did people have to keep kids safe?",
+   "opts": [
+    "The Bike Bus",
+    "The Cycle Taxi",
+    "The Bicycle Train"
+   ],
    "a": 0,
    "t": 257.14
   },
   {
-   "q": "Where is this happening? A: Seoul B: Hualien C: Barcelona",
-   "opts": [],
+   "q": "Where is this happening?",
+   "opts": [
+    "Seoul",
+    "Hualien",
+    "Barcelona"
+   ],
    "a": 2,
    "t": 273.8
   }

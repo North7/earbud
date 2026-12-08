@@ -5,6 +5,8 @@
  "zh": "Oh, hi kids! I'm just eating some vegetables. Vegetables are plants. Fruits are plants, too. We eat lots of plants. Do you know what other things we can do with plants? Make things! We can make houses with trees, for example. First, you cut the trees down. Then you can make a house. 蔬菜水果都是植物。植物可以吃也可以用來製造東西，很多房子就是木頭做的。 There is an American company that uses plants to make face masks. 一家美國的公司開始用植物來做口罩。 That is great! Do you know why? Well, because of COVID-19, there are a lot of face masks these days. When people throw them away, it makes a lot of garbage. 使用過的口罩被丟掉造成很大量的垃圾。 Have you ever seen face masks on a sidewalk? Yes, I really hate that, too! Face masks are usually made from a type of plastic. Plastic takes a very long time to disappear from the environment. So all those face masks are a big problem. They take up space in landfills. \"Take up\" means \"uses.\" 這些垃圾占用了很大的空間。 But one company named G95 makes masks from plants. These masks fully disappear from the environment in 90 days after they are thrown away! When people have used the masks, they can mail them back to the company. G95 then recycles the old masks! That is so great! 這家公司用植物做成的口罩，丟掉90天之後就分解不見了。要是你把用過的口罩寄回去，這家公司還會把它回收利用。 用植物做成的口罩，可以自行分解。 1. Disappear 消失。 My pretty face masks have disappeared! 我的漂亮口罩不見了！ Face masks don't just disappear. 口罩不會就這樣消失。 Here, they are in the garbage can. 在這裡，在垃圾桶裡。 2. Throw away 扔掉。 But I didn't throw them away. 可是我沒有把它們扔掉啊。 I think they fell off from the desk. 我想是從桌上掉下去的。 3. Environment 環境。 This is a really nice environment. 這是個很好的環境。 There are so many trees around. 周圍有好多樹。 Yeah, I hope we can live here. 是啊，真希望我們可以住在這裡。 4. Company 公司。 The biggest company in the world is an American company. 世界最大的公司是一家美國公司。 Is it McDonald's? 是麥當勞嗎？ No. 不是。 今天學了哪些字，還記得嗎？ disappear 消失不見 throw away 扔掉 environment 環境 company 公司",
  "en": "________________________________ Vocabulary ________________________________ Quiz Q1: What is this story about? A: Making masks from plants B: Using wood to make houses C: Growing different kinds of plants Q2: What are most face masks made from? A: From plants B: From wood C: From plastic Q3: What is G95? A: A mask B: A company C: A plant Answers 1. A 2. C 3. B -- Hosting provided by SoundOn",
  "rssTitle": "Company Makes Masks from Plants",
+ "show": "nfk",
+ "aligned": 0.937,
  "title": "Company Makes Masks from Plants",
  "story": [
   {
@@ -27,34 +29,34 @@
    "zh": "蔬菜水果都是植物。植物可以吃也可以用來製造東西，很多房子就是木頭做的。",
    "t": [
     [
-     20.92,
-     24.3,
-     27.16,
-     29.52,
-     31.2,
-     34.36,
-     38.42,
-     40.12
+     14.71,
+     22.06,
+     25.74,
+     29.42,
+     31.96,
+     34.38,
+     38.54,
+     40.06
     ],
     [
-     43.82,
-     46.42
+     43.88,
+     46.38
     ]
    ],
    "e": [
     [
-     23.85,
-     26.39,
-     28.85,
-     31.2,
-     33.75,
-     37.69,
-     39.35,
-     43.27
+     22.06,
+     25.74,
+     29.42,
+     31.71,
+     34.05,
+     37.89,
+     39.63,
+     43.41
     ],
     [
-     46.05,
-     48.45
+     46.23,
+     48.61
     ]
    ]
   },
@@ -67,12 +69,12 @@
    "zh": "一家美國的公司開始用植物來做口罩。",
    "t": [
     [
-     55.38
+     57.34
     ]
    ],
    "e": [
     [
-     64.01
+     64.37
     ]
    ]
   },
@@ -88,18 +90,18 @@
    "zh": "garbage. 使用過的口罩被丟掉造成很大量的垃圾。",
    "t": [
     [
-     69.74,
-     71.16,
-     72.64,
-     79.64
+     68.12,
+     71.2,
+     72.1,
+     79.8
     ]
    ],
    "e": [
     [
-     70.79,
-     72.33,
-     79.31,
-     83.31
+     70.91,
+     72.1,
+     79.41,
+     83.35
     ]
    ]
   },
@@ -120,28 +122,28 @@
    "zh": "這些垃圾占用了很大的空間。",
    "t": [
     [
-     88.36,
+     88.48,
      93.74
     ],
     [
-     96.22,
-     100.5,
-     106.04,
+     96.4,
+     100.06,
+     106.18,
      110.54,
-     112.92
+     113.74
     ]
    ],
    "e": [
     [
-     92.07,
-     96.11
+     92.23,
+     96.23
     ],
     [
-     100.25,
-     105.29,
-     110.19,
-     112.92,
-     116.13
+     100.06,
+     105.67,
+     110.39,
+     113.37,
+     116.31
     ]
    ]
   },
@@ -158,20 +160,20 @@
    "zh": "這家公司用植物做成的口罩，丟掉90天之後就分解不見了。要是你把用過的口罩寄回去，這家公司還會把它回收利用。",
    "t": [
     [
-     120.52,
-     127.48,
-     135.5,
-     140.48,
-     146.42
+     120.54,
+     126.7,
+     135.94,
+     141.64,
+     146.36
     ]
    ],
    "e": [
     [
-     126.87,
-     135.13,
-     140.48,
-     145.77,
-     147.81
+     126.7,
+     135.29,
+     141.05,
+     146.09,
+     147.91
     ]
    ]
   }
@@ -196,7 +198,7 @@
       "zh": "在這裡，在垃圾桶裡。"
      }
     ],
-    "t": 176.18
+    "t": 175.86
    },
    {
     "word": "Throw away",
@@ -211,7 +213,7 @@
       "zh": "我想是從桌上掉下去的。"
      }
     ],
-    "t": 188.42
+    "t": 188.38
    },
    {
     "word": "Environment",
@@ -230,7 +232,7 @@
       "zh": "是啊，真希望我們可以住在這裡。"
      }
     ],
-    "t": 202.76
+    "t": 201.16
    },
    {
     "word": "Company",
@@ -273,11 +275,40 @@
       "zh": "公司"
      }
     ],
-    "t": 218.88
+    "t": 218.52
    }
   ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.934
+ "quiz": [
+  {
+   "q": "What is this story about?",
+   "opts": [
+    "Making masks from plants",
+    "Using wood to make houses",
+    "Growing different kinds of plants"
+   ],
+   "a": 0,
+   "t": 252.46
+  },
+  {
+   "q": "What are most face masks made from?",
+   "opts": [
+    "From plants",
+    "From wood",
+    "From plastic"
+   ],
+   "a": 2,
+   "t": 269.36
+  },
+  {
+   "q": "What is G95?",
+   "opts": [
+    "A mask",
+    "A company",
+    "A plant"
+   ],
+   "a": 1,
+   "t": 282.09
+  }
+ ]
 }

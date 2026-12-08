@@ -315,20 +315,32 @@
  },
  "quiz": [
   {
-   "q": "What do the Bodi men eat to get big bellies? A: Hamburgers B: Honey C: Pizza",
-   "opts": [],
+   "q": "What do the Bodi men eat to get big bellies?",
+   "opts": [
+    "Hamburgers",
+    "Honey",
+    "Pizza"
+   ],
    "a": 1,
    "t": 250.62
   },
   {
-   "q": "Why do the men walk around on the contest day? A: To get bigger bellies B: To get smaller bellies C: To show their bellies",
-   "opts": [],
+   "q": "Why do the men walk around on the contest day?",
+   "opts": [
+    "To get bigger bellies",
+    "To get smaller bellies",
+    "To show their bellies"
+   ],
    "a": 2,
    "t": 262.86
   },
   {
-   "q": "What do the Bodi people think of the winner? A: He's great. B: He's tall. C: He's hungry.",
-   "opts": [],
+   "q": "What do the Bodi people think of the winner?",
+   "opts": [
+    "He's great.",
+    "He's tall.",
+    "He's hungry."
+   ],
    "a": 0,
    "t": 277.6
   }

@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "What is the weather in tropical countries? A: Sunny and cold B: Sunny and wet C: Cold and wet",
-   "opts": [],
+   "q": "What is the weather in tropical countries?",
+   "opts": [
+    "Sunny and cold",
+    "Sunny and wet",
+    "Cold and wet"
+   ],
    "a": 1,
    "t": 250.65
   },
   {
-   "q": "What do mosquitoes drink? A: Water B: Blood C: Sweat",
-   "opts": [],
+   "q": "What do mosquitoes drink?",
+   "opts": [
+    "Water",
+    "Blood",
+    "Sweat"
+   ],
    "a": 1,
    "t": 263.66
   },
   {
-   "q": "What are clothes made of? A: Plants B: Animals C: Fabric",
-   "opts": [],
+   "q": "What are clothes made of?",
+   "opts": [
+    "Plants",
+    "Animals",
+    "Fabric"
+   ],
    "a": 2,
    "t": 274.16
   }

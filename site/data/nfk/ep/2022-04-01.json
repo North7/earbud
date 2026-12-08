@@ -303,20 +303,32 @@
  },
  "quiz": [
   {
-   "q": "What day is April Fools' Day on? A: April 32nd B: April 13th C: April 2nd (Haha! April Fools! The answer is April 1st!)",
-   "opts": [],
+   "q": "What day is April Fools' Day on?",
+   "opts": [
+    "April 32nd",
+    "April 13th",
+    "April 2nd"
+   ],
    "a": -1,
    "t": 239.52
   },
   {
-   "q": "What's another English word for a kind of joke? A: A frank B: A crank C: A prank",
-   "opts": [],
+   "q": "What's another English word for a kind of joke?",
+   "opts": [
+    "A frank",
+    "A crank",
+    "A prank"
+   ],
    "a": 2,
    "t": 256.38
   },
   {
-   "q": "What pranks does the story talk about? A: A company telling people they would make broccoli candy B: A monkey throwing bananas at a pig C: A new kind of dog that can fly",
-   "opts": [],
+   "q": "What pranks does the story talk about?",
+   "opts": [
+    "A company telling people they would make broccoli candy",
+    "A monkey throwing bananas at a pig",
+    "A new kind of dog that can fly"
+   ],
    "a": 0,
    "t": 268.93
   }

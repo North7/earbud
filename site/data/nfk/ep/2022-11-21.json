@@ -311,20 +311,32 @@
  },
  "quiz": [
   {
-   "q": "What is \"fast food\"? A: Hamburgers and french fries B: Bread and water C: Fruits and vegetables",
-   "opts": [],
+   "q": "What is \"fast food\"?",
+   "opts": [
+    "Hamburgers and french fries",
+    "Bread and water",
+    "Fruits and vegetables"
+   ],
    "a": 0,
    "t": 244.3
   },
   {
-   "q": "How does the \"Chefs in Schools\" program help students? A: It helps them make fast food B: It helps them grow vegetables C: It helps them get books",
-   "opts": [],
+   "q": "How does the \"Chefs in Schools\" program help students?",
+   "opts": [
+    "It helps them make fast food",
+    "It helps them grow vegetables",
+    "It helps them get books"
+   ],
    "a": 1,
    "t": 257.68
   },
   {
-   "q": "What do students do with the vegetables? A: Sell them for money B: Feed them to animals C: Feed themselves and their community",
-   "opts": [],
+   "q": "What do students do with the vegetables?",
+   "opts": [
+    "Sell them for money",
+    "Feed them to animals",
+    "Feed themselves and their community"
+   ],
    "a": 2,
    "t": 273.72
   }

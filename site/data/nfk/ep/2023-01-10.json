@@ -285,20 +285,32 @@
  },
  "quiz": [
   {
-   "q": "Where does Kapil live? A: Vietnam B: Taiwan C: India",
-   "opts": [],
+   "q": "Where does Kapil live?",
+   "opts": [
+    "Vietnam",
+    "Taiwan",
+    "India"
+   ],
    "a": 2,
    "t": 257.95
   },
   {
-   "q": "What caused Kapil to lose his bank job? A: Dry weather B: COVID-19 C: His boss",
-   "opts": [],
+   "q": "What caused Kapil to lose his bank job?",
+   "opts": [
+    "Dry weather",
+    "COVID-19",
+    "His boss"
+   ],
    "a": 1,
    "t": 267.88
   },
   {
-   "q": "Why did Kapil choose to grow Taiwanese guava? A: They grow faster B: They are greener C: They need less water",
-   "opts": [],
+   "q": "Why did Kapil choose to grow Taiwanese guava?",
+   "opts": [
+    "They grow faster",
+    "They are greener",
+    "They need less water"
+   ],
    "a": 2,
    "t": 280.18
   }

@@ -263,20 +263,32 @@
  },
  "quiz": [
   {
-   "q": "What can fire not do? A: Light our homes B: Keep us tall C: Cook our food",
-   "opts": [],
+   "q": "What can fire not do?",
+   "opts": [
+    "Light our homes",
+    "Keep us tall",
+    "Cook our food"
+   ],
    "a": 1,
    "t": 249.34
   },
   {
-   "q": "Where did they use village ovens thousands of years ago? A: England B: Finland C: Legoland",
-   "opts": [],
+   "q": "Where did they use village ovens thousands of years ago?",
+   "opts": [
+    "England",
+    "Finland",
+    "Legoland"
+   ],
    "a": 0,
    "t": 262.31
   },
   {
-   "q": "What do they call the kind baker in this story? A: Baker Jed B: Baker Ed C: Baker Ted",
-   "opts": [],
+   "q": "What do they call the kind baker in this story?",
+   "opts": [
+    "Baker Jed",
+    "Baker Ed",
+    "Baker Ted"
+   ],
    "a": 1,
    "t": 275.48
   }

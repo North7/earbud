@@ -290,21 +290,33 @@
  },
  "quiz": [
   {
-   "q": "What did the mountain climber find? A: A box of tissue B: A box of pizza C: A box of gems",
-   "opts": [],
-   "a": -1,
+   "q": "What did the mountain climber find?",
+   "opts": [
+    "A box of tissue",
+    "A box of pizza",
+    "A box of gems"
+   ],
+   "a": 2,
    "t": 242.43
   },
   {
-   "q": "What did the climber do after he found the box? A: He kept it all for himself B: He ate it C: He told the police",
-   "opts": [],
-   "a": -1,
+   "q": "What did the climber do after he found the box?",
+   "opts": [
+    "He kept it all for himself",
+    "He ate it",
+    "He told the police"
+   ],
+   "a": 2,
    "t": 256.23
   },
   {
-   "q": "What do we call people who tell the truth? A: Naughty B: Hungry C: Honest",
-   "opts": [],
-   "a": -1,
+   "q": "What do we call people who tell the truth?",
+   "opts": [
+    "Naughty",
+    "Hungry",
+    "Honest"
+   ],
+   "a": 2,
    "t": 270.73
   }
  ],

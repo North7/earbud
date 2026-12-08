@@ -286,20 +286,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of goal is best? A: A big goal B: A clear goal C: A fast goal",
-   "opts": [],
+   "q": "What kind of goal is best?",
+   "opts": [
+    "A big goal",
+    "A clear goal",
+    "A fast goal"
+   ],
    "a": 1,
    "t": 247.46
   },
   {
-   "q": "What did the countries in COP15 want to protect? A: Cops B: Money C: Nature",
-   "opts": [],
+   "q": "What did the countries in COP15 want to protect?",
+   "opts": [
+    "Cops",
+    "Money",
+    "Nature"
+   ],
    "a": 2,
    "t": 261.85
   },
   {
-   "q": "How much of Earth did they set a goal to protect? A: 15% B: 30% C: 60%",
-   "opts": [],
+   "q": "How much of Earth did they set a goal to protect?",
+   "opts": [
+    "15%",
+    "30%",
+    "60%"
+   ],
    "a": 1,
    "t": 274.06
   }

@@ -290,20 +290,32 @@
  },
  "quiz": [
   {
-   "q": "How old is the Women's Six Nations? A: 20 years B: 2 years C: 200 years",
-   "opts": [],
+   "q": "How old is the Women's Six Nations?",
+   "opts": [
+    "20 years",
+    "2 years",
+    "200 years"
+   ],
    "a": 0,
    "t": 246.84
   },
   {
-   "q": "How many times has England won the Women's Six Nations? A: Sometimes B: One time C: 12 times",
-   "opts": [],
+   "q": "How many times has England won the Women's Six Nations?",
+   "opts": [
+    "Sometimes",
+    "One time",
+    "12 times"
+   ],
    "a": 2,
    "t": 260.23
   },
   {
-   "q": "When is the Women's Rugby World Cup this year? A: August B: June C: November",
-   "opts": [],
+   "q": "When is the Women's Rugby World Cup this year?",
+   "opts": [
+    "August",
+    "June",
+    "November"
+   ],
    "a": 2,
    "t": 273.54
   }

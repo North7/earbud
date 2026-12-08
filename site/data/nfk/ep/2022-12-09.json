@@ -261,20 +261,32 @@
  },
  "quiz": [
   {
-   "q": "What is this new rocket called? A: Luna 1 B: Apollo 1 C: Artemis 1",
-   "opts": [],
+   "q": "What is this new rocket called?",
+   "opts": [
+    "Luna 1",
+    "Apollo 1",
+    "Artemis 1"
+   ],
    "a": 2,
    "t": 241.1
   },
   {
-   "q": "How many people are on this rocket? A: Zero B: One C: Three",
-   "opts": [],
+   "q": "How many people are on this rocket?",
+   "opts": [
+    "Zero",
+    "One",
+    "Three"
+   ],
    "a": 0,
    "t": 254.22
   },
   {
-   "q": "What do scientists want to do with the next rocket? A: Push the moon away B: Bring people to the moon C: Blow up the moon",
-   "opts": [],
+   "q": "What do scientists want to do with the next rocket?",
+   "opts": [
+    "Push the moon away",
+    "Bring people to the moon",
+    "Blow up the moon"
+   ],
    "a": 1,
    "t": 266.11
   }

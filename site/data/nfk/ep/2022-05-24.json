@@ -315,20 +315,32 @@
  },
  "quiz": [
   {
-   "q": "How does a mud volcano happen? A: An earthquake opens up the ground B: People dig too deep into the ground C: Gas and water meet under the ground",
-   "opts": [],
+   "q": "How does a mud volcano happen?",
+   "opts": [
+    "An earthquake opens up the ground",
+    "People dig too deep into the ground",
+    "Gas and water meet under the ground"
+   ],
    "a": 2,
    "t": 244.85
   },
   {
-   "q": "Where did the volcano erupt? A: On a mountain B: In the sea C: At a temple",
-   "opts": [],
+   "q": "Where did the volcano erupt?",
+   "opts": [
+    "On a mountain",
+    "In the sea",
+    "At a temple"
+   ],
    "a": 2,
    "t": 260.33
   },
   {
-   "q": "What is NOT inside the mud of a mud volcano? A: Lava B: Gas C: Water",
-   "opts": [],
+   "q": "What is NOT inside the mud of a mud volcano?",
+   "opts": [
+    "Lava",
+    "Gas",
+    "Water"
+   ],
    "a": 0,
    "t": 272.11
   }

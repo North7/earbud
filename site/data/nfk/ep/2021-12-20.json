@@ -321,20 +321,32 @@
  },
  "quiz": [
   {
-   "q": "What place in the story is famous for hot springs? A: Pingtung B: Italy C: Yilan",
-   "opts": [],
+   "q": "What place in the story is famous for hot springs?",
+   "opts": [
+    "Pingtung",
+    "Italy",
+    "Yilan"
+   ],
    "a": 2,
    "t": 236.28
   },
   {
-   "q": "What's the name of the park's hot spring area? A: Qing Shui Springs (清水地熱公園) B: The Taipei Zoo Hot Spring Park (臺北動物園地熱公園) C: The Hakka Hot Spring Park (客家文化地熱公園)",
-   "opts": [],
+   "q": "What's the name of the park's hot spring area?",
+   "opts": [
+    "Qing Shui Springs (清水地熱公園)",
+    "The Taipei Zoo Hot Spring Park (臺北動物園地熱公園)",
+    "The Hakka Hot Spring Park (客家文化地熱公園)"
+   ],
    "a": 0,
    "t": 248.76
   },
   {
-   "q": "What can you do at the hot spring park? A: See fish and play on jet skis! B: Take a bath and cook food in hot spring water! C: Go roller-skating and rock climbing!",
-   "opts": [],
+   "q": "What can you do at the hot spring park?",
+   "opts": [
+    "See fish and play on jet skis!",
+    "Take a bath and cook food in hot spring water!",
+    "Go roller-skating and rock climbing!"
+   ],
    "a": 1,
    "t": 264.62
   }

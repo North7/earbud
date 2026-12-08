@@ -311,20 +311,32 @@
  },
  "quiz": [
   {
-   "q": "What does a drill make? A: Fire B: Rock C: Holes",
-   "opts": [],
+   "q": "What does a drill make?",
+   "opts": [
+    "Fire",
+    "Rock",
+    "Holes"
+   ],
    "a": 2,
    "t": 257.82
   },
   {
-   "q": "What is mantle rock closest to? A: Mountains B: The moon C: The ocean floor",
-   "opts": [],
+   "q": "What is mantle rock closest to?",
+   "opts": [
+    "Mountains",
+    "The moon",
+    "The ocean floor"
+   ],
    "a": -1,
    "t": 268.51
   },
   {
-   "q": "What can we learn more about from mantle rocks? A: Ships B: Big drills C: The earth",
-   "opts": [],
+   "q": "What can we learn more about from mantle rocks?",
+   "opts": [
+    "Ships",
+    "Big drills",
+    "The earth"
+   ],
    "a": -1,
    "t": 281.05
   }

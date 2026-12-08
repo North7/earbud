@@ -6,293 +6,309 @@
  "en": "Did you know there are worlds underground? They are in caves. Caves are spaces in the Earth. Some are very big. Some are small. And some people love to go into them.",
  "rssTitle": "New Worlds in the Earth",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250115NK.mp3",
- "title": "Stand on Both Sides of Escalator Steps",
+ "show": "nfk",
+ "aligned": 0.848,
+ "title": "New Worlds in the Earth",
  "story": [
   {
    "paras": [
     [
-     "Escalators are moving steps.",
-     "They help people go up or down easily.",
-     "They are in busy places.",
-     "On most escalators, two people can stand or walk on one step."
+     "Did you know there are worlds underground?",
+     "They are in caves.",
+     "Caves are spaces in the Earth.",
+     "Some are very big.",
+     "Some are small.",
+     "And some people love to go into them."
     ]
    ],
-   "zh": "手扶梯是一種移動式的樓梯，讓人們很容易地上下樓，手扶梯會在繁忙的地方，一般來說，可以讓兩個人同時站在左右兩側。",
+   "zh": "你知道地底下有另外一種世界嗎？地底下有很多大大小小的洞穴，很多人喜歡去探險。",
    "t": [
     [
-     12.28,
-     18.42,
-     24.56,
-     48.95
+     21.26,
+     24.5,
+     26.72,
+     29.52,
+     31.64,
+     32.68
     ]
    ],
    "e": [
     [
-     18.42,
-     24.56,
-     26.23,
-     61.14
+     24.23,
+     26.05,
+     28.99,
+     31.39,
+     32.68,
+     37.35
     ]
    ]
   },
   {
    "paras": [
     [
-     "But in Taiwan, most people stand on the right side.",
-     "People who are in a hurry walk up the left side."
+     "Caves have surprises.",
+     "Some have rivers!",
+     "Others have strange animals.",
+     "They don't live anywhere else.",
+     "Some very big caves have their own weather!"
     ]
    ],
-   "zh": "但是台灣人習慣站在右側，左側會留給趕時間的人走。",
+   "zh": "洞穴裡有很多驚喜哦！有河流，有只住在地底的奇怪動物，還有洞穴特有的天氣現象。",
    "t": [
     [
-     61.14,
-     67.24
+     46.28,
+     49.34,
+     51.64,
+     54.44,
+     57.02
     ]
    ],
    "e": [
     [
-     67.24,
-     73.34
+     48.97,
+     51.29,
+     54.17,
+     56.91,
+     60.73
     ]
    ]
   },
   {
    "paras": [
     [
-     "The MRT in Taipei wants two people to stand on each step.",
-     "More people can use the escalator this way.",
-     "Everyone will move faster!",
-     "When everyone stands on the right, everyone moves more slowly."
+     "Going into caves is like going to the moon.",
+     "Each step goes to a new place.",
+     "No one has seen these places before!"
     ]
    ],
-   "zh": "台北捷運希望大家能站在左右兩邊，這樣更多人能同時用手扶梯，也會更快抵達！",
+   "zh": "走進洞穴裡，每一步就像在月球探險一樣，會發現從來沒有看過的新世界！",
    "t": [
     [
-     73.34,
-     87.77,
-     94.98,
-     98.59
+     72.1,
+     76.56,
+     79.96
     ]
    ],
    "e": [
     [
-     77.71,
-     94.98,
-     98.59,
-     100.4
+     75.99,
+     79.45,
+     83.07
     ]
    ]
   },
   {
    "paras": [
     [
-     "But most people in Taipei keep standing on the right side.",
-     "People say it's hard to change.",
-     "Some people want to walk up the escalators."
+     "Caves tell us about the Earth's past.",
+     "They can also tell us about climate change.",
+     "And caves can show how things keep living when it's hard to live."
     ]
    ],
-   "zh": "不過改變很困難，大部分台灣人還是站在右邊，讓左邊的人快速通過。",
+   "zh": "我們也能從洞穴知道地球的歷史，還有氣候的變化，還能觀察動植物怎麼在困難的環境下生活。",
    "t": [
     [
-     100.4,
-     102.2,
-     124.78
+     91.46,
+     95.32,
+     98.58
     ]
    ],
    "e": [
     [
-     102.2,
-     104.29,
-     136.07
+     95.05,
+     98.41,
+     104.39
     ]
    ]
   },
   {
    "paras": [
     [
-     "Many people use big MRT stations.",
-     "The escalators have signs about standing safely.",
-     "But there are no signs about standing on both sides.",
-     "When there's a big event, MRT workers hold up signs about this.",
-     "There may be signs by escalators soon."
+     "Caves can also help us understand life on other planets.",
+     "Some caves have plants that can grow with almost no light!"
     ]
    ],
-   "zh": "在比較多人使用的捷運站，以後會有告示牌，建議大家站在左右兩側。",
+   "zh": "洞穴有很多珍貴的知識，有一些植物甚至能在黑暗中生長！",
    "t": [
     [
-     136.07,
-     141.71,
-     147.36,
-     156.43,
-     160.96
+     115.88,
+     122.78
     ]
    ],
    "e": [
     [
-     141.71,
-     147.36,
-     150.41,
-     160.96,
-     163.23
+     122.19,
+     127.61
     ]
    ]
   },
   {
    "paras": [
     [
-     "Standing on both sides helps people move faster.",
-     "There are no long lines at busy times."
+     "Going deep into caves isn't easy.",
+     "People walk on their hands and knees in some places.",
+     "They go in very small spaces.",
+     "They dive.",
+     "There are dangers like earthquakes.",
+     "But finding something new is very exciting!"
     ]
    ],
-   "zh": "大家站在兩側，就不需要大排長龍等手扶梯，你下次會想試試站在左側嗎？",
+   "zh": "洞穴探險很不容易，要跪在地上爬行、鑽進狹小的地方或是潛水，還可能遇到地震，不過發現新事物還是很讓人興奮！",
    "t": [
     [
-     163.23,
-     165.5
+     145.48,
+     156.83,
+     162.5,
+     165.34,
+     166.76,
+     167.47
     ]
    ],
    "e": [
     [
-     165.5,
-     168.95
+     156.83,
+     162.5,
+     165.34,
+     166.76,
+     167.47,
+     168.18
     ]
    ]
   },
   {
    "paras": [
     [
-     "What do you think?",
-     "Will you stand on the left side next time?"
+     "There are caves in Taiwan.",
+     "Maybe one day you'll see how exciting they are!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     191.32,
-     303.14
+     168.18,
+     170.24
     ]
    ],
    "e": [
     [
-     192.63,
-     303.64
+     170.24,
+     174.73
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "捷運站的電動扶梯，兩邊都可以站立。",
+  "intro": "洞穴是非常特殊的地形，讓很多人想去探險。",
   "items": [
    {
-    "word": "stand",
-    "zh": "站立",
+    "word": "deep",
+    "zh": "很深的",
     "ex": [
      {
-      "en": "Nancy, why are you just standing there?",
-      "zh": "南西，你怎麼站在那裏?"
+      "en": "This is the most amazing cave I've ever seen!",
+      "zh": "這是我見過最驚人的洞穴! How"
      },
      {
-      "en": "We need to go up the escalator.",
-      "zh": "我們得上手扶梯。"
+      "en": "deep underground do you think we are?",
+      "zh": "你覺得我們在地下多深?"
      },
      {
-      "en": "I don't trust escalators.",
-      "zh": "我不信任手扶梯。"
+      "en": "I have no idea.",
+      "zh": "我不知道。"
      }
     ],
-    "t": 303.14
+    "t": 183.32
    },
    {
-    "word": "walk",
-    "zh": "走路",
+    "word": "world",
+    "zh": "世界",
     "ex": [
      {
-      "en": "Can't we just walk up the stairs?",
-      "zh": "我們不能走樓梯嗎?"
+      "en": "At least 100 meters, I guess.",
+      "zh": "我猜至少一百公尺。"
      },
      {
-      "en": "They don't move and it feels safer.",
-      "zh": "樓梯不會動，感覺比較安全。"
-     },
-     {
-      "en": "The escalator is safe!",
-      "zh": "手扶梯很安全啊!"
-     }
-    ],
-    "t": 303.14
-   },
-   {
-    "word": "move",
-    "zh": "移動",
-    "ex": [
-     {
-      "en": "What if it moves too fast?",
-      "zh": "要是它動得太快呢?"
-     },
-     {
-      "en": "It moves up or down, not \"too fast\".",
-      "zh": "它會往上或是往下，就是不會太快。"
-     }
-    ],
-    "t": 303.14
-   },
-   {
-    "word": "next time",
-    "zh": "下一次",
-    "ex": [
-     {
-      "en": "Now come on, we have a train to catch.",
-      "zh": "來吧，我們要趕火車呢。"
-     },
-     {
-      "en": "Okay, but next time let's take the stairs.",
-      "zh": "好啦，不過下次要走樓梯。"
+      "en": "This is one of the deepest caves in the world, you know.",
+      "zh": ""
      },
      {
       "en": "",
-      "zh": "今天的單字每天都用得到。"
-     },
-     {
-      "en": "stand",
-      "zh": "站立 walk走路 move移動 next time下一次"
+      "zh": "這裡是世界上最深的洞穴之一。"
      }
     ],
-    "t": 303.14
+    "t": 199.06
+   },
+   {
+    "word": "place",
+    "zh": "地方",
+    "ex": [
+     {
+      "en": "Look at that! That's a little plant!",
+      "zh": "你看那兒! 那是一棵小植物!"
+     },
+     {
+      "en": "Can you imagine living in a place like this?",
+      "zh": "你能想像在這種地方生活嗎?"
+     }
+    ],
+    "t": 213.4
+   },
+   {
+    "word": "light",
+    "zh": "光線",
+    "ex": [
+     {
+      "en": "No sun, no moon and no light.",
+      "zh": "沒有太陽，月亮和光線。"
+     },
+     {
+      "en": "Well, at least there's air and water.",
+      "zh": "至少有空氣和水。"
+     },
+     {
+      "en": "",
+      "zh": "今天你學到哪些單字?"
+     },
+     {
+      "en": "deep",
+      "zh": "很深的 world世界 place地方 light光線"
+     }
+    ],
+    "t": 227.18
    }
   ]
  },
  "quiz": [
   {
-   "q": "Where does the MRT want people to stand on escalators?",
+   "q": "Why is going into a cave like going to the moon?",
    "opts": [
-    "The right side",
-    "Both sides",
-    "The middle"
+    "It's dark.",
+    "It has new places.",
+    "It has strange animals."
    ],
    "a": 1,
-   "t": 303.14
+   "t": 257.86
   },
   {
-   "q": "What happens when people stand the way the MRT wants?",
+   "q": "What do some caves show about plants?",
    "opts": [
-    "They're safer.",
-    "They're faster.",
-    "They're slower."
+    "They can grow with almost no light.",
+    "They need a lot of sunlight.",
+    "They can't grow underground."
+   ],
+   "a": 0,
+   "t": 273.81
+  },
+  {
+   "q": "What do some very big caves have?",
+   "opts": [
+    "Climate change",
+    "Their own weather",
+    "Big trees"
    ],
    "a": 1,
-   "t": 303.14
-  },
-  {
-   "q": "What may the MRT do to help people change?",
-   "opts": [
-    "Make escalators faster",
-    "Have more escalators",
-    "Put signs by escalators"
-   ],
-   "a": 2,
-   "t": 303.14
+   "t": 292.04
   }
  ],
- "show": "nfk",
- "aligned": 0.056
+ "srcDate": "2025-01-17"
 }

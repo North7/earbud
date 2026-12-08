@@ -234,20 +234,32 @@
  },
  "quiz": [
   {
-   "q": "Where is Martin Luther King Jr.'s new statue? A: Boston, Massachusetts B: Boston, Ontario C: Boston, Lincolnshire",
-   "opts": [],
+   "q": "Where is Martin Luther King Jr.'s new statue?",
+   "opts": [
+    "Boston, Massachusetts",
+    "Boston, Ontario",
+    "Boston, Lincolnshire"
+   ],
    "a": 0,
    "t": 238.9
   },
   {
-   "q": "How big is the new statue? A: 30 feet tall, 20 feet wide B: 20 feet tall, 40 feet wide C: 40 feet tall, 30 feet wide",
-   "opts": [],
+   "q": "How big is the new statue?",
+   "opts": [
+    "30 feet tall, 20 feet wide",
+    "20 feet tall, 40 feet wide",
+    "40 feet tall, 30 feet wide"
+   ],
    "a": 1,
    "t": 255.17
   },
   {
-   "q": "How many people marched with King to Washington DC? A: 250,000 B: 10,050 C: 50,200",
-   "opts": [],
+   "q": "How many people marched with King to Washington DC?",
+   "opts": [
+    "250,000",
+    "10,050",
+    "50,200"
+   ],
    "a": 0,
    "t": 272.7
   }

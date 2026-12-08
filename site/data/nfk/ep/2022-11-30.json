@@ -271,20 +271,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the city of Nairobi? A: Asia B: Africa C: Australia",
-   "opts": [],
+   "q": "Where is the city of Nairobi?",
+   "opts": [
+    "Asia",
+    "Africa",
+    "Australia"
+   ],
    "a": 1,
    "t": 248.06
   },
   {
-   "q": "Where are people planting small gardens? A: By the street B: At the market C: In their homes",
-   "opts": [],
+   "q": "Where are people planting small gardens?",
+   "opts": [
+    "By the street",
+    "At the market",
+    "In their homes"
+   ],
    "a": 2,
    "t": 259.04
   },
   {
-   "q": "Why are small gardens convenient? A: They can make your house bigger B: They can help you in school C: They save time and money",
-   "opts": [],
+   "q": "Why are small gardens convenient?",
+   "opts": [
+    "They can make your house bigger",
+    "They can help you in school",
+    "They save time and money"
+   ],
    "a": 2,
    "t": 272.77
   }

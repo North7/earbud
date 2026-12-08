@@ -251,20 +251,32 @@
  },
  "quiz": [
   {
-   "q": "How far away from Earth is the planet WASP-121b? A: 800 light-years away! B: 500 kilometers away! C: Just over by that 7-11",
-   "opts": [],
+   "q": "How far away from Earth is the planet WASP-121b?",
+   "opts": [
+    "800 light-years away!",
+    "500 kilometers away!",
+    "Just over by that 7-11"
+   ],
    "a": 0,
    "t": 243.3
   },
   {
-   "q": "What are some interesting things about planet WASP-121b? A: It's made out of candy. B: It has metal clouds. C: It has alien dogs.",
-   "opts": [],
+   "q": "What are some interesting things about planet WASP-121b?",
+   "opts": [
+    "It's made out of candy.",
+    "It has metal clouds.",
+    "It has alien dogs."
+   ],
    "a": 1,
    "t": 258.89
   },
   {
-   "q": "How is WASP-121b like our moon? A: One side always faces one direction B: They are both very cold places C: They are about the same size",
-   "opts": [],
+   "q": "How is WASP-121b like our moon?",
+   "opts": [
+    "One side always faces one direction",
+    "They are both very cold places",
+    "They are about the same size"
+   ],
    "a": 0,
    "t": 273.53
   }

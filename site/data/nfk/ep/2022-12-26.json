@@ -307,20 +307,32 @@
  },
  "quiz": [
   {
-   "q": "What was the oldest meal ever? A: a salad B: a sandwich C: a pancake",
-   "opts": [],
+   "q": "What was the oldest meal ever?",
+   "opts": [
+    "a salad",
+    "a sandwich",
+    "a pancake"
+   ],
    "a": 2,
    "t": 246.95
   },
   {
-   "q": "How old was that meal? A: 700 years B: 70,000 years C: 7,000,000 years",
-   "opts": [],
+   "q": "How old was that meal?",
+   "opts": [
+    "700 years",
+    "70,000 years",
+    "7,000,000 years"
+   ],
    "a": 1,
    "t": 260.96
   },
   {
-   "q": "Where did scientists find that meal? A: Iraq B: China C: India",
-   "opts": [],
+   "q": "Where did scientists find that meal?",
+   "opts": [
+    "Iraq",
+    "China",
+    "India"
+   ],
    "a": 0,
    "t": 274.96
   }

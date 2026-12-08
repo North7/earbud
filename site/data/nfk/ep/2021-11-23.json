@@ -243,8 +243,12 @@
  },
  "quiz": [
   {
-   "q": "What kind of sounds do whales make? A: Clicking noises B: They bark like dogs C: They say 'cock-a-doodle-doo'",
-   "opts": [],
+   "q": "What kind of sounds do whales make?",
+   "opts": [
+    "Clicking noises",
+    "They bark like dogs",
+    "They say 'cock-a-doodle-doo'"
+   ],
    "a": 0,
    "t": 234.29
   },
@@ -259,8 +263,12 @@
    "t": 249.19
   },
   {
-   "q": "New computers have a special tool called AI. What does AI mean? A: Artificial intelligence B: Apple igloo C: Airplane ice-cream",
-   "opts": [],
+   "q": "New computers have a special tool called AI. What does AI mean?",
+   "opts": [
+    "Artificial intelligence",
+    "Apple igloo",
+    "Airplane ice-cream"
+   ],
    "a": 0,
    "t": 269.9
   }

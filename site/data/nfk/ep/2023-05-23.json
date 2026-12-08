@@ -316,20 +316,32 @@
  },
  "quiz": [
   {
-   "q": "What is Beatriz's job? A: Mountain climber B: Picture drawer C: Book reader",
-   "opts": [],
+   "q": "What is Beatriz's job?",
+   "opts": [
+    "Mountain climber",
+    "Picture drawer",
+    "Book reader"
+   ],
    "a": 0,
    "t": 251.55
   },
   {
-   "q": "In what month did Beatriz go underground? A: October B: November C: December",
-   "opts": [],
+   "q": "In what month did Beatriz go underground?",
+   "opts": [
+    "October",
+    "November",
+    "December"
+   ],
    "a": 1,
    "t": 264.08
   },
   {
-   "q": "What did Beatriz need when she left the cave? A: A scientist B: A woolly hat C: A shower",
-   "opts": [],
+   "q": "What did Beatriz need when she left the cave?",
+   "opts": [
+    "A scientist",
+    "A woolly hat",
+    "A shower"
+   ],
    "a": 2,
    "t": 276.36
   }

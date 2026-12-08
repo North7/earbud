@@ -287,20 +287,32 @@
  },
  "quiz": [
   {
-   "q": "What are scientists teaching robots? A: How to laugh at the right things B: How to eat elephants C: How to do your homework",
-   "opts": [],
+   "q": "What are scientists teaching robots?",
+   "opts": [
+    "How to laugh at the right things",
+    "How to eat elephants",
+    "How to do your homework"
+   ],
    "a": 0,
    "t": 235.5
   },
   {
-   "q": "Why is it hard to understand jokes? A: Because words have many different meanings B: Because sandwiches are yummy C: Because the chicken crossed the road",
-   "opts": [],
+   "q": "Why is it hard to understand jokes?",
+   "opts": [
+    "Because words have many different meanings",
+    "Because sandwiches are yummy",
+    "Because the chicken crossed the road"
+   ],
    "a": 0,
    "t": 251.07
   },
   {
-   "q": "What will robots be in the future? A: Our food B: Our friends and helpers C: They will be witches",
-   "opts": [],
+   "q": "What will robots be in the future?",
+   "opts": [
+    "Our food",
+    "Our friends and helpers",
+    "They will be witches"
+   ],
    "a": 1,
    "t": 267.87
   }

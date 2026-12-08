@@ -276,20 +276,32 @@
  },
  "quiz": [
   {
-   "q": "What New Year starts in a few days? A: The Year of the Tiger B: The Year of the Rabbit C: The Year of the Pigeon",
-   "opts": [],
+   "q": "What New Year starts in a few days?",
+   "opts": [
+    "The Year of the Tiger",
+    "The Year of the Rabbit",
+    "The Year of the Pigeon"
+   ],
    "a": 1,
    "t": 252.28
   },
   {
-   "q": "In old Chinese stories, what was the tiger? A: King of the jungle B: King of the animals C: King of the world",
-   "opts": [],
+   "q": "In old Chinese stories, what was the tiger?",
+   "opts": [
+    "King of the jungle",
+    "King of the animals",
+    "King of the world"
+   ],
    "a": 1,
    "t": 266.58
   },
   {
-   "q": "What do people like to do in the Year of the Rabbit? A: Help each other B: Make big choices C: Eat carrots",
-   "opts": [],
+   "q": "What do people like to do in the Year of the Rabbit?",
+   "opts": [
+    "Help each other",
+    "Make big choices",
+    "Eat carrots"
+   ],
    "a": 0,
    "t": 280.98
   }

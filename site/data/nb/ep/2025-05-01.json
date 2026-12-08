@@ -5,433 +5,696 @@
  "zh": "",
  "en": "In today's News Bites: The first WNBA player of Taiwan descent, and the downside of becoming an AI doll. If you have a fun fact, a joke, or interesting news you'd liketo share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you mighthear it at the end of an episode! We'll see you next time for an exciting new episode of NewsBites.",
  "rssTitle": "WNBA Player of Taiwan Descent, You as an AI Doll",
+ "show": "nb",
+ "aligned": 0.959,
  "title": "WNBA Player of Taiwan Descent, You as an AI Doll",
  "story": [
   {
    "paras": [
     [
-     "Hi everyone, welcome back to another new episode of News Bites.",
-     "I'm Allie Highsmith."
+     "Hi there, it's time for an all new episode of News Bites!"
     ],
     [
-     "And I'm Paz Bueno."
+     "I'm Nancy Sun."
     ],
     [
-     "Coming up in today's news: Study finds that 70% of kids are too reliant on social media."
+     "And I'm Kelly Kimura."
     ],
     [
-     "And: Businesses in the US are finding alternative ways to build homes."
+     "In today's news: the first WNBA player of Taiwan descent, and the downside of becoming an AI doll."
     ],
     [
-     "And in this episode's tasty tidbit: how to say \"thank you\" in different languages."
+     "Stay tuned for those stories."
     ]
    ],
    "zh": "",
    "t": [
     [
-     16.98,
-     20.78
+     16.64
     ],
     [
-     22.22
+     20.8
     ],
     [
-     23.56
+     22.24
+    ],
+    [
+     24.2
+    ],
+    [
+     33.28
+    ]
+   ],
+   "e": [
+    [
+     20.79
+    ],
+    [
+     22.13
+    ],
+    [
+     23.81
+    ],
+    [
+     32.91
+    ],
+    [
+     35.25
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "It's time to bounce into another basketball story..."
+    ],
+    [
+     "This time, straight out of Taiwan!"
+    ],
+    [
+     "Say hello to Kaitlyn Chen (陳凱玲)."
+    ],
+    [
+     "She's a super talented basketball player."
+    ],
+    [
+     "And now she's going pro."
+    ],
+    [
+     "That means she's been picked to join the Women's National Basketball Association, or WNBA."
+    ],
+    [
+     "It's the top women's basketball league in the U.S."
+    ],
+    [
+     "And here's the history-making part..."
+    ],
+    [
+     "Kaitlyn is the first female player with Taiwan roots to be drafted."
+    ],
+    [
+     "Kaitlyn is 23 years old."
+    ],
+    [
+     "She was born in California."
+    ],
+    [
+     "Kaitlyn's parents are from Taiwan."
+    ],
+    [
+     "She says growing up, her parents taught her a lot about hard work."
+    ],
+    [
+     "And that helped her a lot in basketball."
+    ],
+    [
+     "Kaitlyn went to Princeton University in the U.S."
+    ],
+    [
+     "And she played on the university basketball team, the Princeton Tigers."
+    ],
+    [
+     "When Kaitlyn first joined the team, she was the only Asian American player."
+    ],
+    [
+     "Two years later, Kaitlyn was captain of the team!"
+    ],
+    [
+     "And another two Asian players had joined the Tigers."
+    ],
+    [
+     "Then Kaitlyn transferred (轉學) to the University of Connecticut."
+    ],
+    [
+     "And she helped the UConn team win the college basketball championship!"
+    ]
+   ],
+   "zh": "身高175公分的陳凱玲過去是普林斯頓女籃主將，後來轉學到康大，在NCAA女籃冠軍賽和他的隊友起拿下第一名。",
+   "h": {
+    "en": "First Player of Taiwan Descent Heads to the WNBA",
+    "zh": "台裔籃球員陳凱玲加入WNBA",
+    "news": 1
+   },
+   "t": [
+    [
+     48.42
+    ],
+    [
+     51.78
+    ],
+    [
+     55.23
+    ],
+    [
+     58.68
+    ],
+    [
+     62.28
+    ],
+    [
+     64.98
+    ],
+    [
+     74.31
+    ],
+    [
+     80.69
+    ],
+    [
+     82.91
+    ],
+    [
+     88.49
+    ],
+    [
+     91.19
+    ],
+    [
+     94.13
+    ],
+    [
+     97.21
+    ],
+    [
+     102.63
+    ],
+    [
+     106.27
+    ],
+    [
+     109.13
+    ],
+    [
+     113.45
+    ],
+    [
+     119.25
+    ],
+    [
+     122.57
+    ],
+    [
+     126.75
+    ],
+    [
+     132.21
+    ]
+   ],
+   "e": [
+    [
+     51.78
+    ],
+    [
+     53.91
+    ],
+    [
+     58.68
+    ],
+    [
+     61.97
+    ],
+    [
+     64.59
+    ],
+    [
+     71.99
+    ],
+    [
+     78.3
+    ],
+    [
+     82.76
+    ],
+    [
+     87.46
+    ],
+    [
+     90.98
+    ],
+    [
+     93.36
+    ],
+    [
+     96.64
+    ],
+    [
+     102.34
+    ],
+    [
+     105.52
+    ],
+    [
+     109.13
+    ],
+    [
+     113.45
+    ],
+    [
+     119.08
+    ],
+    [
+     122.52
+    ],
+    [
+     125.78
+    ],
+    [
+     131.96
+    ],
+    [
+     137.38
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Now, Kaitlyn is joining the WNBA."
+    ],
+    [
+     "She'll be playing for a new team, the Golden State Valkyries."
+    ]
+   ],
+   "zh": "台裔籃球員陳凱玲在WNBA選秀會中，被Golden State Valkyries選中。",
+   "t": [
+    [
+     152.03
+    ],
+    [
+     155.47
+    ]
+   ],
+   "e": [
+    [
+     154.68
+    ],
+    [
+     159.78
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "One of her coaches says Kaitlyn works very hard."
+    ],
+    [
+     "They say she's a great role model for the younger players."
+    ],
+    [
+     "Kaitlyn says she hopes to inspire more young Asian Americans to embrace sports."
+    ],
+    [
+     "She says it's a lot of fun, and there's no harm in trying."
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     166.85
+    ],
+    [
+     170.25
+    ],
+    [
+     173.89
+    ],
+    [
+     180.23
+    ]
+   ],
+   "e": [
+    [
+     170.22
+    ],
+    [
+     173.5
+    ],
+    [
+     179.78
+    ],
+    [
+     184.66
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "What would you look like as a toy?"
+    ],
+    [
+     "Like, a real doll, in a little box, with fun clothes and cool stuff?"
+    ],
+    [
+     "Many people are using AI to find out."
+    ],
+    [
+     "There's a trend on the internet."
+    ],
+    [
+     "People use computers to make doll versions (版本) of themselves."
+    ],
+    [
+     "Many people are calling it the AI doll trend (趨勢, 流行)."
+    ]
+   ],
+   "zh": "最近很多人用AI打造專屬於自己的「公仔盒」。",
+   "h": {
+    "en": "Tiny Toys, Big Questions: The AI Doll Trend",
+    "zh": "AI自製公仔盒好玩卻也有爭議",
+    "news": 1
+   },
+   "t": [
+    [
+     201.44
+    ],
+    [
+     204.04
+    ],
+    [
+     209.48
+    ],
+    [
+     212.9
+    ],
+    [
+     215.44
+    ],
+    [
+     220.1
+    ]
+   ],
+   "e": [
+    [
+     203.93
+    ],
+    [
+     208.93
+    ],
+    [
+     212.77
+    ],
+    [
+     215.01
+    ],
+    [
+     220.1
+    ],
+    [
+     231.81
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "It's been everywhere on social media."
+    ],
+    [
+     "And it's not too hard."
+    ],
+    [
+     "You take a picture of yourself..."
+    ],
+    [
+     "Send it to an AI program."
+    ],
+    [
+     "You tell the AI what kind of toy you want to be."
+    ],
+    [
+     "Do you want to be in a red box?"
+    ],
+    [
+     "Do you want to wear blue shoes?"
+    ]
+   ],
+   "zh": "包裝的風格、裡面的配件，還有盒子上面的字都可以自己設定。",
+   "t": [
+    [
+     232.0
     ],
     [
      235.04
     ],
     [
-     239.0
+     236.84
+    ],
+    [
+     238.84
+    ],
+    [
+     241.12
+    ],
+    [
+     244.72
+    ],
+    [
+     247.76
     ]
    ],
    "e": [
-    [
-     20.78,
-     22.09
-    ],
-    [
-     23.56
-    ],
     [
      234.87
     ],
     [
-     239.0
+     236.79
     ],
     [
-     240.98
+     238.81
+    ],
+    [
+     240.89
+    ],
+    [
+     244.49
+    ],
+    [
+     247.53
+    ],
+    [
+     250.25
     ]
    ]
   },
   {
    "paras": [
     [
-     "A new study says that 70% of Taiwanese elementary and middle schoolers are \"stuck to their screens\" (黏螢幕)."
+     "The AI takes what you want..."
     ],
     [
-     "Plus, 20% of middle schoolers have a hard time concentrating （專心） and regulating their emotions (控制情緒) because they are too dependent （依賴） on social media."
+     "And ta-da!"
     ],
     [
-     "The study comes from the Child Welfare League Foundation, and was published right before Children's Day on April 5th."
+     "It makes a picture of you as a doll!"
     ],
     [
-     "Researchers （研究員） say, most kids watch online videos in their free time and play games online."
+     "Some people will add stuff."
     ],
     [
-     "The study found that the longer kids play online games, the less happy they are."
+     "They add toy sunglasses, toy headphones, or even toy pets."
     ],
     [
-     "But, physical activities like sports and exercise were not so popular, even though kids who exercise more are usually happier."
+     "Sounds like fun, right?"
     ],
     [
-     "Yeah!",
-     "Exercise can reduce stress and anxiety."
+     "Many people are trying out this trend."
+    ],
+    [
+     "Even some big brands (大品牌) are joining in."
+    ],
+    [
+     "But before you turn yourself tiny..."
+    ],
+    [
+     "There are some things to consider (考慮)."
+    ],
+    [
+     "Making these pictures takes a lot of energy."
+    ],
+    [
+     "One expert says the computers used to power AI programs \"burn through energy\"."
+    ],
+    [
+     "The expert says one famous AI program uses more electricity in one year than 117 countries!"
+    ],
+    [
+     "So it's not exactly right to say these pictures are \"free\"..."
+    ],
+    [
+     "At least not for the environment."
+    ],
+    [
+     "And maybe this energy could be used in a better way."
+    ],
+    [
+     "There are also worries about privacy."
+    ],
+    [
+     "Some people are worried that AI programs might use photos or ideas without asking first."
     ]
    ],
-   "zh": "運動可以減少壓力和焦慮。",
-   "h": {
-    "en": "Study finds that 70% of kids are overly reliant on social media",
-    "zh": "超過70%兒童青少年 螢幕黏著度過高，且太依賴社群媒體",
-    "news": 1
-   },
+   "zh": "把自己做成公仔玩具盒很有趣，不過這一陣流行也引發了消耗能源、侵犯隱私與智慧財產權的爭議。",
    "t": [
     [
-     240.98
+     257.1
     ],
     [
-     241.97
+     259.72
     ],
     [
-     242.47
+     261.06
     ],
     [
-     242.71
+     263.9
     ],
     [
-     242.84
+     265.8
     ],
     [
-     242.9
+     270.74
     ],
     [
-     242.93,
-     242.94
+     272.76
+    ],
+    [
+     275.18
+    ],
+    [
+     280.18
+    ],
+    [
+     283.12
+    ],
+    [
+     286.78
+    ],
+    [
+     290.2
+    ],
+    [
+     296.1
+    ],
+    [
+     303.78
+    ],
+    [
+     313.74
+    ],
+    [
+     316.28
+    ],
+    [
+     319.96
+    ],
+    [
+     323.1
     ]
    ],
    "e": [
     [
-     241.97
+     259.59
     ],
     [
-     242.47
+     260.83
     ],
     [
-     242.97
+     263.33
     ],
     [
-     243.21
+     265.61
     ],
     [
-     243.34
+     270.43
     ],
     [
-     243.4
+     272.07
     ],
     [
-     243.43,
-     243.44
+     275.18
+    ],
+    [
+     279.75
+    ],
+    [
+     282.81
+    ],
+    [
+     285.27
+    ],
+    [
+     289.73
+    ],
+    [
+     295.91
+    ],
+    [
+     303.78
+    ],
+    [
+     313.53
+    ],
+    [
+     315.85
+    ],
+    [
+     319.81
+    ],
+    [
+     322.29
+    ],
+    [
+     329.14
     ]
    ]
   },
   {
    "paras": [
     [
-     "And it doesn't just get rid of negative emotions, it also increases positive emotions like happiness."
+     "So, overall, the AI doll trend is fun."
     ],
     [
-     "But kids want to exercise less and less as they get older."
-    ],
-    [
-     "In elementary school, 58% of kids are interested in exercising."
-    ],
-    [
-     "But in middle school, its only 48%!"
-    ],
-    [
-     "A lot of middle schoolers also say, they need to be on social media for a long time every day, and 30% of them feel physically uncomfortable because they use it too much."
-    ],
-    [
-     "The Child Welfare League Foundation calls on parents to help kids exercise more."
-    ],
-    [
-     "They suggest （建議）that parents take kids to participate in outdoor activities on vacation."
-    ],
-    [
-     "They also say, schools should offer more physical education classes or hold sports competitions （運動賽事）to encourage （鼓勵）kids to exercise more, in fun ways."
-    ],
-    [
-     "In terms of （關於）social media use, the foundation also recommends that parents manage the use of cell phones."
-    ],
-    [
-     "Data shows that kids that use cell phones for one to two hours a day have the highest rates of life satisfaction, while using a phone for more than 2 hours daily can cause physical discomfort and negative emotions."
-    ]
-   ],
-   "zh": "小朋友每天使用手機1到2小時的生活滿意度最高，但超過2小時的話可能降低生活品質。",
-   "t": [
-    [
-     242.95
-    ],
-    [
-     242.96
-    ],
-    [
-     265.56
-    ],
-    [
-     276.86
-    ],
-    [
-     288.16
-    ],
-    [
-     303.31
-    ],
-    [
-     310.88
-    ],
-    [
-     314.67
-    ],
-    [
-     316.57
-    ],
-    [
-     317.51
-    ]
-   ],
-   "e": [
-    [
-     243.45
-    ],
-    [
-     246.65
-    ],
-    [
-     276.86
-    ],
-    [
-     288.16
-    ],
-    [
-     298.27
-    ],
-    [
-     310.88
-    ],
-    [
-     314.67
-    ],
-    [
-     316.57
-    ],
-    [
-     317.51
-    ],
-    [
-     318.01
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Parents are recommended to come up with an agreement with kids, so they can track and manage screen-free time."
+     "But it's also good to think about how we use technology and AI."
     ]
    ],
    "zh": "",
    "t": [
     [
-     317.99
+     329.14
+    ],
+    [
+     346.14
     ]
    ],
    "e": [
     [
-     318.49
+     345.93
+    ],
+    [
+     350.67
     ]
    ]
   },
   {
    "paras": [
     [
-     "Businesses and lawmakers （議員） in the US are trying to fix the US housing crisis (住房危機) in creative ways."
+     "So, in today's News Bites:"
     ],
     [
-     "Some companies are using 3D printing （三D列印） to make houses, or making building blocks with hemp （麻）."
+     "Kaitlyn Chen is the first female player with Taiwan roots to be drafted to the WNBA."
     ],
     [
-     "Right now in the US, there are not enough affordable homes （負擔得起的房子） for people to buy or rent."
+     "Kaitlyn's parents are from Taiwan."
     ],
     [
-     "Some people are having to pay more in rent than they can afford, but they also can't move out of their house, because there's no cheaper option."
+     "She says growing up, her parents taught her a lot about hard work."
     ],
     [
-     "Alternative ways of building houses cost less and can construct the houses faster."
+     "She'll be playing for a new team, the Golden State Valkyries."
     ],
     [
-     "One business in the state of Colorado （科羅拉多州） has made more than 500 homes since it opened three years ago."
-    ],
-    [
-     "Each house takes just 5-7 days to build."
-    ],
-    [
-     "Most of the people who live in the homes had to move out of expensive towns but need to be close to those towns for work."
-    ],
-    [
-     "Most of the homes are on the smaller side, but can hold a family or more."
-    ],
-    [
-     "To make the 3-D printed homes, a robotic （機器人） arm puts down lines of concrete （混凝土） to build up the walls of a home."
-    ],
-    [
-     "It can move very quickly, and make curved walls (有弧度的牆壁)."
-    ],
-    [
-     "A mixture of hemp and the mineral lime （石灰） can also be used to make houses."
-    ],
-    [
-     "The mixture, called \"hempcrete,\" is mold- and fire-resistant and can be the outer wall, inner wall, and insulation."
-    ]
-   ],
-   "zh": "麻和石灰的混合物可以防霉又防火。還能用這個hempcrete製造外墻、?墻和隔熱材料)。",
-   "h": {
-    "en": "Businesses in the US are finding alternative ways to build homes",
-    "zh": "美國公司尋找另類方式蓋房子",
-    "news": 1
-   },
-   "t": [
-    [
-     318.22
-    ],
-    [
-     318.34
-    ],
-    [
-     318.46
-    ],
-    [
-     323.1
-    ],
-    [
-     339.56
-    ],
-    [
-     347.79
-    ],
-    [
-     351.9
-    ],
-    [
-     353.96
-    ],
-    [
-     354.99
-    ],
-    [
-     355.51
-    ],
-    [
-     355.76
-    ],
-    [
-     355.89
-    ],
-    [
-     355.96
-    ]
-   ],
-   "e": [
-    [
-     318.72
-    ],
-    [
-     318.84
-    ],
-    [
-     323.1
-    ],
-    [
-     331.49
-    ],
-    [
-     347.79
-    ],
-    [
-     351.9
-    ],
-    [
-     353.96
-    ],
-    [
-     354.99
-    ],
-    [
-     355.51
-    ],
-    [
-     356.01
-    ],
-    [
-     356.26
-    ],
-    [
-     356.39
-    ],
-    [
-     356.46
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Hempcrete still needs wood to frame the walls (仍然需要木頭把牆面撐起來), but it makes it easier to build houses."
-    ],
-    [
-     "Hopefully, this will make it easier for people to buy and rent affordable homes."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     355.99
-    ],
-    [
-     356.0
-    ]
-   ],
-   "e": [
-    [
-     356.49
-    ],
-    [
-     356.5
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So, in today's news bites:"
-    ],
-    [
-     "A study finds that most Taiwanese middle and elementary schoolers are overly reliant on their phones and social media."
-    ],
-    [
-     "Plus, a lot of kids exercise less because they spend so much time on social media, even though exercise makes people happier and less stressed."
-    ],
-    [
-     "Experts recommend that parents and kids come up with an agreement about phone usage."
+     "Kaitlyn says she hopes to inspire more young Asian Americans to embrace sports."
     ]
    ],
    "zh": "",
@@ -441,16 +704,22 @@
    },
    "t": [
     [
-     356.02
+     356.04
     ],
     [
-     377.99
+     360.74
     ],
     [
-     399.96
+     368.22
     ],
     [
-     400.97
+     370.84
+    ],
+    [
+     375.92
+    ],
+    [
+     380.62
     ]
    ],
    "e": [
@@ -458,13 +727,19 @@
      360.29
     ],
     [
-     399.96
+     367.47
     ],
     [
-     400.97
+     370.41
     ],
     [
-     401.48
+     375.49
+    ],
+    [
+     379.59
+    ],
+    [
+     386.29
     ]
    ]
   },
@@ -474,96 +749,101 @@
      "And..."
     ],
     [
-     "Businesses in the US are finding new ways of building houses."
+     "There's a trend on the internet, with people using AI to make doll versions of themselves."
     ],
     [
-     "A lot of homes in the US are too expensive for people to afford now."
+     "Many people are calling it the AI doll trend."
     ],
     [
-     "So, people are using cheaper methods to build houses."
+     "It's fun, but making these pictures takes a lot of energy."
     ],
     [
-     "They use things like 3D printing and hemp."
+     "And some people are worried that AI programs might use photos or ideas without asking first."
+    ],
+    [
+     "So, overall, the AI doll trend is fun."
+    ],
+    [
+     "But it's also good to think about how we use technology and AI."
     ]
    ],
    "zh": "",
    "t": [
     [
-     401.48
+     387.4
     ],
     [
-     401.73
+     387.7
     ],
     [
-     401.85
+     394.5
     ],
     [
-     401.98
+     397.72
     ],
     [
-     412.34
+     401.82
+    ],
+    [
+     408.78
+    ],
+    [
+     411.86
     ]
    ],
    "e": [
     [
-     401.98
+     387.9
     ],
     [
-     402.23
+     394.01
     ],
     [
-     402.35
+     397.71
     ],
     [
-     405.03
+     401.57
     ],
     [
-     422.7
+     408.35
+    ],
+    [
+     411.86
+    ],
+    [
+     416.79
     ]
    ]
   },
   {
    "paras": [
     [
-     "On a Tasty Tidbit before, we learned how to say \"sorry\" in French, Spanish and Hakka."
+     "In today's Tasty Tidbit:"
     ],
     [
-     "Today, let's try learning how to say \"thank you\" in some other languages too!"
+     "Here's your daily dose of the giggles.",
+     "You ready?"
     ],
     [
-     "First, let's start with Spanish."
+     "What did one plate say to the other plate?"
     ],
     [
-     "Paz, can you teach us how to say \"thank you\" in Spanish?"
+     "Dinner is on me!"
     ],
     [
-     "Sure!",
-     "It's \"gracias.\""
+     "And....."
     ],
     [
-     "And, if you're extra thankful, you can say \"muchas gracias,\" which means \"many thanks.\""
+     "What does every birthday end with?"
     ],
     [
-     "Muchas gracias, Paz."
+     "The letter Y!"
     ],
     [
-     "Next, let's try in Korean."
+     "If you have a fun fact, a joke or an interesting news story you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
-     "We will invite our other friend, Janet, to help us with this."
-    ],
-    [
-     "Janet: Hi guys!",
-     "Korean for \"thank you\" is gamsahabnida."
-    ],
-    [
-     "Gamsahabnida for teaching us, Janet!"
-    ],
-    [
-     "And, let's try one more."
-    ],
-    [
-     "French for \"thanks\" is \"merci,\" or if you're extra thankful, you can say \"merci beaucoup!\""
+     "We'll see you next time for an exciting new episode of News Bites!"
     ]
    ],
    "zh": "",
@@ -573,124 +853,62 @@
    },
    "t": [
     [
-     422.7
+     422.64
     ],
     [
-     431.99
+     424.62,
+     427.1
     ],
     [
-     436.64
+     428.62
     ],
     [
-     438.96
+     430.78
     ],
     [
-     440.12,
-     440.7
+     435.48
     ],
     [
-     440.99
+     436.16
     ],
     [
-     441.13
+     439.52
     ],
     [
-     441.21
+     441.16
     ],
     [
-     441.24
-    ],
-    [
-     441.26,
-     441.27
-    ],
-    [
-     441.28
-    ],
-    [
-     441.28
-    ],
-    [
-     441.28
+     456.32
     ]
    ],
    "e": [
     [
-     428.23
+     424.61
     ],
     [
-     436.64
+     427.1,
+     427.81
     ],
     [
-     438.96
+     430.78
     ],
     [
-     440.12
+     433.59
     ],
     [
-     440.7,
-     441.2
+     436.16
     ],
     [
-     441.49
+     439.11
     ],
     [
-     441.63
+     440.71
     ],
     [
-     441.71
+     456.32
     ],
     [
-     441.74
-    ],
-    [
-     441.76,
-     441.77
-    ],
-    [
-     441.78
-    ],
-    [
-     441.78
-    ],
-    [
-     441.78
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "That's all for today's episode!"
-    ],
-    [
-     "If you have a fun fact or joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
-    ],
-    [
-     "See you next time, for another new episode of News Bites!"
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     441.28
-    ],
-    [
-     441.28
-    ],
-    [
-     457.56
-    ]
-   ],
-   "e": [
-    [
-     441.78
-    ],
-    [
-     456.69
-    ],
-    [
-     461.63
+     461.65
     ]
    ]
   }
@@ -701,8 +919,7 @@
   "label": "NEWS FLASH 今日單字"
  },
  "quiz": [],
- "zhSum": "超過70%兒童青少年 螢幕黏著度過高，且太依賴社群媒體／美國公司尋找另類方式蓋房子",
+ "zhSum": "台裔籃球員陳凱玲加入WNBA／AI自製公仔盒好玩卻也有爭議",
  "k": 2,
- "show": "nb",
- "aligned": 0.09
+ "srcDate": "2025-05-02"
 }

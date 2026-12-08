@@ -245,21 +245,33 @@
  },
  "quiz": [
   {
-   "q": "How much does the big Kaohsiung cabbage weigh? A: Almost 150 kilos B: Almost 5 kilos C: Almost 15 kilos",
-   "opts": [],
-   "a": -1,
+   "q": "How much does the big Kaohsiung cabbage weigh?",
+   "opts": [
+    "Almost 150 kilos",
+    "Almost 5 kilos",
+    "Almost 15 kilos"
+   ],
+   "a": 2,
    "t": 233.23
   },
   {
-   "q": "What's one special thing the farmers did for the cabbage? A: They played music for it B: They played video games with it C: They screamed at it",
-   "opts": [],
-   "a": -1,
+   "q": "What's one special thing the farmers did for the cabbage?",
+   "opts": [
+    "They played music for it",
+    "They played video games with it",
+    "They screamed at it"
+   ],
+   "a": 0,
    "t": 249.17
   },
   {
-   "q": "What do the farmers hope we can learn? A: How to grow better vegetables with no chemicals B: How to swim C: How to listen to music",
-   "opts": [],
-   "a": -1,
+   "q": "What do the farmers hope we can learn?",
+   "opts": [
+    "How to grow better vegetables with no chemicals",
+    "How to swim",
+    "How to listen to music"
+   ],
+   "a": 0,
    "t": 263.61
   }
  ],

@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "It is 1:30 p.m. in Taiwan. What time is it in New York? A: 1:30 AM B: 1:30 PM C: 2:30 PM",
-   "opts": [],
+   "q": "It is 1:30 p.m. in Taiwan. What time is it in New York?",
+   "opts": [
+    "1:30 AM",
+    "1:30 PM",
+    "2:30 PM"
+   ],
    "a": 0,
    "t": 243.1
   },
   {
-   "q": "What is the problem with time on the moon? A: Gravity B: Too many astronauts C: Slow clocks",
-   "opts": [],
+   "q": "What is the problem with time on the moon?",
+   "opts": [
+    "Gravity",
+    "Too many astronauts",
+    "Slow clocks"
+   ],
    "a": 0,
    "t": 260.36
   },
   {
-   "q": "What do scientists want to make? A: A moon time zone B: More gravity C: A new moon",
-   "opts": [],
+   "q": "What do scientists want to make?",
+   "opts": [
+    "A moon time zone",
+    "More gravity",
+    "A new moon"
+   ],
    "a": 0,
    "t": 274.13
   }

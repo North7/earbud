@@ -267,20 +267,32 @@
  },
  "quiz": [
   {
-   "q": "What is this story about? A: The hardest sport to play B: How sports make people tough C: Why people like to play sports",
-   "opts": [],
+   "q": "What is this story about?",
+   "opts": [
+    "The hardest sport to play",
+    "How sports make people tough",
+    "Why people like to play sports"
+   ],
    "a": 1,
    "t": 247.83
   },
   {
-   "q": "Where did the scientists work? A: A German restaurant B: An American university C: A Nigerian caf?",
-   "opts": [],
+   "q": "Where did the scientists work?",
+   "opts": [
+    "A German restaurant",
+    "An American university",
+    "A Nigerian caf?"
+   ],
    "a": 1,
    "t": 261.49
   },
   {
-   "q": "What does give up mean? A: To quit B: To be generous C: To work harder",
-   "opts": [],
+   "q": "What does give up mean?",
+   "opts": [
+    "To quit",
+    "To be generous",
+    "To work harder"
+   ],
    "a": 0,
    "t": 273.49
   }

@@ -289,20 +289,32 @@
  },
  "quiz": [
   {
-   "q": "What is a desert? A: A place without water B: A plant C: Good soil",
-   "opts": [],
+   "q": "What is a desert?",
+   "opts": [
+    "A place without water",
+    "A plant",
+    "Good soil"
+   ],
    "a": 0,
    "t": 243.28
   },
   {
-   "q": "What can grow when tree roots help the soil hold water? A: Strong winds B: No plants C: More plants",
-   "opts": [],
+   "q": "What can grow when tree roots help the soil hold water?",
+   "opts": [
+    "Strong winds",
+    "No plants",
+    "More plants"
+   ],
    "a": 2,
    "t": 254.89
   },
   {
-   "q": "How many trees do they plan to plant in Iraq? A: 5 B: A million C: 5 million",
-   "opts": [],
+   "q": "How many trees do they plan to plant in Iraq?",
+   "opts": [
+    "5",
+    "A million",
+    "5 million"
+   ],
    "a": 2,
    "t": 270.54
   }

@@ -6,6 +6,8 @@
  "en": "What are some treasures? Gold, diamonds, and lots of money are! Looking for treasure is fun and exciting.",
  "rssTitle": "Diving for Treasure",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250224NK.mp3",
+ "show": "nfk",
+ "aligned": 0.98,
  "title": "Diving for Treasure",
  "story": [
   {
@@ -19,16 +21,16 @@
    "zh": "黃金跟鑽石都是很珍貴的寶藏，尋寶非常好玩刺激哦！",
    "t": [
     [
-     10.72,
-     22.72,
-     27.14
+     16.14,
+     24.04,
+     26.94
     ]
    ],
    "e": [
     [
-     22.72,
-     27.14,
-     31.41
+     23.03,
+     26.94,
+     31.43
     ]
    ]
   },
@@ -47,24 +49,24 @@
    "zh": "一個十歲的小男孩找到寶藏，是帶著牙齒的魚下頜骨！咦？這算寶藏嗎？當然囉！因為這條魚來自兩億年前哦！",
    "t": [
     [
-     39.02,
+     39.0,
      41.92,
-     45.68
+     43.85
     ],
     [
-     46.48,
-     48.84
+     45.78,
+     49.34
     ]
    ],
    "e": [
     [
      41.69,
-     45.03,
-     46.39
+     43.85,
+     45.78
     ],
     [
      48.49,
-     55.75
+     55.77
     ]
    ]
   },
@@ -81,17 +83,17 @@
    "t": [
     [
      69.64,
-     73.6,
+     73.46,
      75.84,
-     77.36
+     77.38
     ]
    ],
    "e": [
     [
-     73.6,
+     73.46,
      75.84,
      77.23,
-     79.35
+     79.43
     ]
    ]
   },
@@ -106,15 +108,15 @@
    "zh": "直到有一天，這個男子學會潛水，他又開始尋寶！他在深海沈船附近到處找，看看有沒有珍貴的東西。",
    "t": [
     [
-     86.76,
-     91.14,
-     94.14
+     86.82,
+     90.66,
+     94.06
     ]
    ],
    "e": [
     [
-     91.07,
-     93.85,
+     90.66,
+     93.87,
      98.05
     ]
    ]
@@ -132,20 +134,20 @@
    "zh": "他用金屬探測儀，這台機器可以找到金、銀和其他的金屬，有一天，機器發出聲音，偵測到沙子裡的一大片黃金！",
    "t": [
     [
-     106.12,
+     109.32,
      113.36,
      117.64,
-     121.6,
-     124.76
+     121.5,
+     124.78
     ]
    ],
    "e": [
     [
-     113.09,
-     117.21,
-     121.6,
+     113.11,
+     117.17,
+     121.5,
      124.53,
-     129.17
+     129.15
     ]
    ]
   },
@@ -159,13 +161,13 @@
    "zh": "這個男人尋寶好幾年，他找到了黃金、非常古老的劍，還有許多其他的寶藏。",
    "t": [
     [
-     142.66,
-     147.52
+     143.22,
+     147.8
     ]
    ],
    "e": [
     [
-     147.52,
+     147.8,
      153.19
     ]
    ]
@@ -180,14 +182,14 @@
    "zh": "他把找到的東西都給了一間博物館，現在全世界都能看到他找到的寶藏！",
    "t": [
     [
-     162.07,
-     166.8
+     162.0,
+     166.76
     ]
    ],
    "e": [
     [
-     166.35,
-     170.63
+     166.37,
+     170.67
     ]
    ]
   },
@@ -202,23 +204,104 @@
    "zh": "",
    "t": [
     [
-     179.08,
+     179.5,
      182.7,
-     183.96
+     183.94
     ]
    ],
    "e": [
     [
-     182.33,
-     183.96,
-     187.31
+     182.35,
+     183.94,
+     187.29
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "找到古老魚骨頭的小男孩，長大之後開始尋找海底寶藏。treasure 寶藏。Jane, let's go on a treasure hunt. 我們去尋寶吧。A treasure hunt! That sounds exciting! 尋寶，聽起來很精彩!What are we looking for? 要找什麼呢?gold 黃金。Gold and silver coins, maybe even diamond rings. 金幣銀幣，也許還有鑽戒。Where can we find such things? 哪裡可以找到那些東西?At the bottom of the sea, of course. 當然是在海裡囉。dive 潛水。You're joking, right? 你在開玩笑吧?I can't even swim. 我甚至不會游泳。You can learn to dive. 你可以學潛水。look for 尋找。Think of all the money you could make. 想想看你會賺到的錢。You know what, Paz? I'll just look for seashells. 你知道嗎，我只想找貝殼。你有做過尋寶的美夢嗎? 來一起讀單字。treasure寶藏 gold黃金 dive潛水 look for尋找?",
-  "items": []
+  "intro": "找到古老魚骨頭的小男孩，長大之後開始尋找海底寶藏。",
+  "items": [
+   {
+    "word": "treasure",
+    "zh": "寶藏",
+    "ex": [
+     {
+      "en": "Jane, let's go on a treasure hunt.",
+      "zh": "我們去尋寶吧。"
+     },
+     {
+      "en": "A treasure hunt! That sounds exciting!",
+      "zh": "尋寶，聽起來很精彩!"
+     },
+     {
+      "en": "What are we looking for?",
+      "zh": "要找什麼呢?"
+     }
+    ],
+    "t": 194.28
+   },
+   {
+    "word": "gold",
+    "zh": "黃金",
+    "ex": [
+     {
+      "en": "Gold and silver coins, maybe even diamond rings.",
+      "zh": "金幣銀幣，也許還有鑽戒。"
+     },
+     {
+      "en": "Where can we find such things?",
+      "zh": "哪裡可以找到那些東西?"
+     },
+     {
+      "en": "At the bottom of the sea, of course.",
+      "zh": "當然是在海裡囉。"
+     }
+    ],
+    "t": 209.86
+   },
+   {
+    "word": "dive",
+    "zh": "潛水",
+    "ex": [
+     {
+      "en": "You're joking, right?",
+      "zh": "你在開玩笑吧?"
+     },
+     {
+      "en": "I can't even swim.",
+      "zh": "我甚至不會游泳。"
+     },
+     {
+      "en": "You can learn to dive.",
+      "zh": "你可以學潛水。"
+     }
+    ],
+    "t": 229.32
+   },
+   {
+    "word": "look for",
+    "zh": "尋找",
+    "ex": [
+     {
+      "en": "Think of all the money you could make.",
+      "zh": "想想看你會賺到的錢。"
+     },
+     {
+      "en": "You know what, Paz? I'll just look for seashells.",
+      "zh": "你知道嗎，我只想找貝殼。"
+     },
+     {
+      "en": "",
+      "zh": "你有做過尋寶的美夢嗎? 來一起讀單字。"
+     },
+     {
+      "en": "treasure",
+      "zh": "寶藏 gold黃金 dive潛水 look for尋找?"
+     }
+    ],
+    "t": 239.24
+   }
+  ]
  },
  "quiz": [
   {
@@ -229,7 +312,7 @@
     "A sword"
    ],
    "a": 1,
-   "t": 273.44
+   "t": 273.68
   },
   {
    "q": "Where did the man look for treasure?",
@@ -239,7 +322,7 @@
     "Everywhere in the world"
    ],
    "a": 0,
-   "t": 286.07
+   "t": 286.55
   },
   {
    "q": "What did the man give his treasures to?",
@@ -249,9 +332,7 @@
     "A museum"
    ],
    "a": 2,
-   "t": 299.96
+   "t": 299.94
   }
- ],
- "show": "nfk",
- "aligned": 0.991
+ ]
 }

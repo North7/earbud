@@ -282,20 +282,32 @@
  },
  "quiz": [
   {
-   "q": "What is the story about? A: Some cool buildings B: Taipei 101 C: Earthquakes and fires",
-   "opts": [],
+   "q": "What is the story about?",
+   "opts": [
+    "Some cool buildings",
+    "Taipei 101",
+    "Earthquakes and fires"
+   ],
    "a": 0,
    "t": 247.82
   },
   {
-   "q": "What is true about the houses in the summer? A: They're hot B: They're cool C: They're not comfortable",
-   "opts": [],
+   "q": "What is true about the houses in the summer?",
+   "opts": [
+    "They're hot",
+    "They're cool",
+    "They're not comfortable"
+   ],
    "a": 1,
    "t": 261.8
   },
   {
-   "q": "What happens to the houses in an earthquake? A: They fall down B: They are safe C: They catch on fire",
-   "opts": [],
+   "q": "What happens to the houses in an earthquake?",
+   "opts": [
+    "They fall down",
+    "They are safe",
+    "They catch on fire"
+   ],
    "a": 1,
    "t": 275.45
   }

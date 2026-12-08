@@ -257,20 +257,32 @@
  },
  "quiz": [
   {
-   "q": "How do some people talk? A: By screaming B: By whistling C: By jumping up and down",
-   "opts": [],
+   "q": "How do some people talk?",
+   "opts": [
+    "By screaming",
+    "By whistling",
+    "By jumping up and down"
+   ],
    "a": 1,
    "t": 234.18
   },
   {
-   "q": "Why do some people use whistling to talk? A: They can't speak English B: Whistling is louder and clearer C: They think they are birds",
-   "opts": [],
+   "q": "Why do some people use whistling to talk?",
+   "opts": [
+    "They can't speak English",
+    "Whistling is louder and clearer",
+    "They think they are birds"
+   ],
    "a": 1,
    "t": 249.08
   },
   {
-   "q": "What are English, Japanese, and Chinese? A: Languages B: Places C: Animals",
-   "opts": [],
+   "q": "What are English, Japanese, and Chinese?",
+   "opts": [
+    "Languages",
+    "Places",
+    "Animals"
+   ],
    "a": 0,
    "t": 267.71
   }

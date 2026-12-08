@@ -282,20 +282,32 @@
  },
  "quiz": [
   {
-   "q": "What is the name of the island in the story? A: Pear Island B: Piel Island C: Lonely Island",
-   "opts": [],
+   "q": "What is the name of the island in the story?",
+   "opts": [
+    "Pear Island",
+    "Piel Island",
+    "Lonely Island"
+   ],
    "a": 1,
    "t": 247.17
   },
   {
-   "q": "Where is the island? A: In France B: In England C: In South Korea",
-   "opts": [],
+   "q": "Where is the island?",
+   "opts": [
+    "In France",
+    "In England",
+    "In South Korea"
+   ],
    "a": 1,
    "t": 260.59
   },
   {
-   "q": "Which of these does the island have? A: A farm B: A castle C: A school",
-   "opts": [],
+   "q": "Which of these does the island have?",
+   "opts": [
+    "A farm",
+    "A castle",
+    "A school"
+   ],
    "a": 1,
    "t": 271.67
   }

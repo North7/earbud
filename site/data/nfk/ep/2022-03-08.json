@@ -266,20 +266,32 @@
  },
  "quiz": [
   {
-   "q": "Where can you find blue cows? A: Los Angeles B: Latvia C: Greenland",
-   "opts": [],
+   "q": "Where can you find blue cows?",
+   "opts": [
+    "Los Angeles",
+    "Latvia",
+    "Greenland"
+   ],
    "a": 1,
    "t": 243.96
   },
   {
-   "q": "Why are the cows blue? A: Who knows? Nature does interesting things B: People painted them C: They are sad",
-   "opts": [],
+   "q": "Why are the cows blue?",
+   "opts": [
+    "Who knows? Nature does interesting things",
+    "People painted them",
+    "They are sad"
+   ],
    "a": 0,
    "t": 256.31
   },
   {
-   "q": "What's one special animal we have in Taiwan? A: The Taiwan hippo B: The Taiwanese elephant C: The Taiwan Black Bear",
-   "opts": [],
+   "q": "What's one special animal we have in Taiwan?",
+   "opts": [
+    "The Taiwan hippo",
+    "The Taiwanese elephant",
+    "The Taiwan Black Bear"
+   ],
    "a": 2,
    "t": 269.77
   }

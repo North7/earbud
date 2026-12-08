@@ -334,20 +334,32 @@
  },
  "quiz": [
   {
-   "q": "Why did Mr. Chen leave his boat? A: To go catch fish B: To go make friends C: To go eat dinner",
-   "opts": [],
+   "q": "Why did Mr. Chen leave his boat?",
+   "opts": [
+    "To go catch fish",
+    "To go make friends",
+    "To go eat dinner"
+   ],
    "a": 1,
    "t": 247.8
   },
   {
-   "q": "Where did Mr. Chen spend 40 years? A: Japan B: Canada C: Spain",
-   "opts": [],
+   "q": "Where did Mr. Chen spend 40 years?",
+   "opts": [
+    "Japan",
+    "Canada",
+    "Spain"
+   ],
    "a": 2,
    "t": 262.08
   },
   {
-   "q": "What does Mr. Chen want to do now? A: Come back to Taiwan B: Fall asleep C: Get married",
-   "opts": [],
+   "q": "What does Mr. Chen want to do now?",
+   "opts": [
+    "Come back to Taiwan",
+    "Fall asleep",
+    "Get married"
+   ],
    "a": 0,
    "t": 274.7
   }

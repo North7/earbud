@@ -6,13 +6,17 @@
  "en": "Skiing down a snowy mountain is fast and fun! But what's faster and more fun? Ski parachuting is! That is skiing with a parachute on your back!",
  "rssTitle": "This Cat Can Fly!",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250505NK.mp3",
+ "show": "nfk",
+ "aligned": 0.96,
  "title": "This Cat Can Fly!",
  "story": [
   {
    "paras": [
     [
      "Skiing down a snowy mountain is fast and fun!",
-     "But what's faster and more fun?",
+     "But what's faster and more fun?"
+    ],
+    [
      "Ski parachuting is!",
      "That is skiing with a parachute on your back!"
     ]
@@ -21,15 +25,19 @@
    "t": [
     [
      21.42,
-     26.1,
+     25.92
+    ],
+    [
      29.78,
      31.82
     ]
    ],
    "e": [
     [
-     25.69,
-     29.43,
+     25.67,
+     29.45
+    ],
+    [
      31.82,
      36.13
     ]
@@ -48,9 +56,9 @@
    "zh": "這種運動怎麼玩?你揹著降落傘從山上往下跳，因為風的關係會飛一陣子，有時候穿著雪板的雙腳也會碰到地面，然後又飛起來。",
    "t": [
     [
-     36.42,
+     36.44,
      49.18,
-     51.32,
+     51.82,
      54.84,
      58.42
     ]
@@ -58,10 +66,10 @@
    "e": [
     [
      48.81,
-     51.32,
-     54.31,
+     51.69,
+     54.29,
      58.03,
-     60.61
+     60.59
     ]
    ]
   },
@@ -79,21 +87,21 @@
    "zh": "一名男子很喜歡滑雪跳傘，而且還帶著他的貓一起。為了安全起見，主人會戴安全帽，貓咪也會戴小小的安全帽。",
    "t": [
     [
-     76.56,
-     79.64,
-     81.68,
-     84.86,
-     89.38,
+     76.58,
+     79.22,
+     82.22,
+     85.4,
+     89.22,
      91.7
     ]
    ],
    "e": [
     [
-     79.59,
-     81.68,
-     84.86,
-     88.75,
-     91.31,
+     79.22,
+     82.01,
+     84.93,
+     88.69,
+     91.33,
      94.11
     ]
    ]
@@ -111,20 +119,20 @@
    "zh": "山上很冷，主人跟貓咪都會穿上厚衣服，主人把貓咪抱在胸前，讓牠保持溫暖。",
    "t": [
     [
-     100.9,
-     110.1,
+     107.52,
+     110.74,
      114.12,
-     117.54,
-     121.16
+     117.5,
+     120.34
     ]
    ],
    "e": [
     [
-     110.1,
+     110.41,
      113.61,
      116.91,
-     120.71,
-     124.03
+     120.34,
+     124.05
     ]
    ]
   },
@@ -140,18 +148,18 @@
    "zh": "人跟貓一起滑雪跳傘! 貓咪都不害怕。",
    "t": [
     [
-     134.56,
-     137.28,
-     138.9,
-     140.4
+     134.4,
+     137.38,
+     139.6,
+     140.64
     ]
    ],
    "e": [
     [
      136.63,
-     138.9,
-     140.09,
-     143.53
+     139.21,
+     140.13,
+     143.07
     ]
    ]
   },
@@ -167,17 +175,17 @@
    "zh": "他們也一起騎腳踏車，游泳，玩滑雪板。",
    "t": [
     [
-     143.8,
+     145.52,
      152.5,
-     154.24,
-     156.18
+     154.14,
+     156.2
     ]
    ],
    "e": [
     [
-     152.17,
+     152.15,
      153.81,
-     156.18,
+     156.2,
      159.63
     ]
    ]
@@ -185,112 +193,110 @@
   {
    "paras": [
     [
-     "This man is cool, and his cat is too! ------------------------------------------------------------------------------------------------------------Vocabulary"
-    ]
-   ],
-   "zh": "這隻貓咪的主人喜歡各種戶外活動，跟他的貓同樂。",
-   "t": [
-    [
-     159.78
-    ]
-   ],
-   "e": [
-    [
-     168.95
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "1. a lot of 很多的。 I'm going bird watching this weekend. 我這周末要去賞鳥。 Kitty likes bird watching! 小貓也喜歡賞鳥!",
-     "Take her with you. 帶她一起去吧。 It'll be a lot of fun! 會很好玩的!"
-    ],
-    [
-     "2. back 背部。 For her, maybe, but not for me. 對她也許是，對我不是。"
-    ]
-   ],
-   "zh": "She's a nice cat. 她是一隻乖乖貓。",
-   "t": [
-    [
-     176.5,
-     186.58
-    ],
-    [
-     194.1
-    ]
-   ],
-   "e": [
-    [
-     185.45,
-     191.09
-    ],
-    [
-     198.41
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "No.",
-     "I can't carry her on my back,不要，我不能揹著她， and I can't hold her. 也不能抱著她。"
-    ],
-    [
-     "3. fly 飛。 And if she meows, birds will be scared. 要是她喵喵叫，會嚇到鳥。 They'll fly away. 他們會飛走。"
-    ],
-    [
-     "4. of course 當然。 Birds are scared of cats, of course. 鳥兒當然怕貓。 Okay, Kitty stays with me. 好吧，小貓跟我一起。"
-    ]
-   ],
-   "zh": "來一起讀單字。",
-   "t": [
-    [
-     205.0,
-     206.14
-    ],
-    [
-     216.36
-    ],
-    [
-     226.38
-    ]
-   ],
-   "e": [
-    [
-     205.99,
-     213.37
-    ],
-    [
-     225.51
-    ],
-    [
-     236.93
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "a lot of很多的 back背部 fly飛 of course當然"
+     "This man is cool, and his cat is too!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     240.84
+     164.74
     ]
    ],
    "e": [
     [
-     244.11
+     168.65
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這隻貓咪的主人喜歡各種戶外活動，跟他的貓同樂。",
+  "items": [
+   {
+    "word": "a lot of",
+    "zh": "很多的",
+    "ex": [
+     {
+      "en": "I'm going bird watching this weekend.",
+      "zh": "我這周末要去賞鳥。"
+     },
+     {
+      "en": "Kitty likes bird watching!",
+      "zh": "小貓也喜歡賞鳥!"
+     },
+     {
+      "en": "Take her with you.",
+      "zh": "帶她一起去吧。"
+     },
+     {
+      "en": "It'll be a lot of fun!",
+      "zh": "會很好玩的!"
+     }
+    ],
+    "t": 176.76
+   },
+   {
+    "word": "back",
+    "zh": "背部",
+    "ex": [
+     {
+      "en": "For her, maybe, but not for me.",
+      "zh": "對她也許是，對我不是。"
+     },
+     {
+      "en": "She's a nice cat.",
+      "zh": "她是一隻乖乖貓。"
+     },
+     {
+      "en": "No. I can't carry her on my back,",
+      "zh": "不要，我不能揹著她，"
+     },
+     {
+      "en": "and I can't hold her.",
+      "zh": "也不能抱著她。"
+     }
+    ],
+    "t": 194.46
+   },
+   {
+    "word": "fly",
+    "zh": "飛",
+    "ex": [
+     {
+      "en": "And if she meows, birds will be scared.",
+      "zh": "要是她喵喵叫，會嚇到鳥。"
+     },
+     {
+      "en": "They'll fly away.",
+      "zh": "他們會飛走。"
+     }
+    ],
+    "t": 216.66
+   },
+   {
+    "word": "of course",
+    "zh": "當然",
+    "ex": [
+     {
+      "en": "Birds are scared of cats, of course.",
+      "zh": "鳥兒當然怕貓。"
+     },
+     {
+      "en": "Okay, Kitty stays with me.",
+      "zh": "好吧，小貓跟我一起。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "a lot of",
+      "zh": "很多的 back背部 fly飛 of course當然"
+     }
+    ],
+    "t": 227.56
+   }
+  ]
  },
  "quiz": [
   {
@@ -301,7 +307,7 @@
     "Ski parachuting"
    ],
    "a": 2,
-   "t": 258.26
+   "t": 258.36
   },
   {
    "q": "What does the cat wear when doing the sport?",
@@ -323,7 +329,5 @@
    "a": 1,
    "t": 282.46
   }
- ],
- "show": "nfk",
- "aligned": 0.915
+ ]
 }

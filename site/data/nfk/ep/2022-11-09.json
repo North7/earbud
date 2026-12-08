@@ -304,20 +304,32 @@
  },
  "quiz": [
   {
-   "q": "Why did Ashley sleep in a tent for over a year? A: He doesn't like sleeping in a house. B: He wants to play with his dog. C: He wants to get money to help dogs.",
-   "opts": [],
+   "q": "Why did Ashley sleep in a tent for over a year?",
+   "opts": [
+    "He doesn't like sleeping in a house.",
+    "He wants to play with his dog.",
+    "He wants to get money to help dogs."
+   ],
    "a": 2,
    "t": 243.41
   },
   {
-   "q": "What will Ashley do with the money? A: Put it in the bank B: Give it to a charity C: Buy a bigger tent",
-   "opts": [],
+   "q": "What will Ashley do with the money?",
+   "opts": [
+    "Put it in the bank",
+    "Give it to a charity",
+    "Buy a bigger tent"
+   ],
    "a": 1,
    "t": 259.29
   },
   {
-   "q": "Who or what is Bertie? A: Ashley's pet dog B: Ashley's school friend C: A charity that helps dogs",
-   "opts": [],
+   "q": "Who or what is Bertie?",
+   "opts": [
+    "Ashley's pet dog",
+    "Ashley's school friend",
+    "A charity that helps dogs"
+   ],
    "a": 0,
    "t": 271.64
   }

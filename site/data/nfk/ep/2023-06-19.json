@@ -279,20 +279,32 @@
  },
  "quiz": [
   {
-   "q": "What is the husband known as? A: Mr. Joy Planter B: Uncle Happy Farmer C: Grandpa Fun Rancher",
-   "opts": [],
+   "q": "What is the husband known as?",
+   "opts": [
+    "Mr. Joy Planter",
+    "Uncle Happy Farmer",
+    "Grandpa Fun Rancher"
+   ],
    "a": 1,
    "t": 246.07
   },
   {
-   "q": "Where do the husband and wife live? A: The USA B: Taiwan C: Malaysia",
-   "opts": [],
+   "q": "Where do the husband and wife live?",
+   "opts": [
+    "The USA",
+    "Taiwan",
+    "Malaysia"
+   ],
    "a": 0,
    "t": 259.94
   },
   {
-   "q": "What did the pair start their fruit farm with? A: Wax apple seeds B: A wax apple tree C: Tropical vegetables",
-   "opts": [],
+   "q": "What did the pair start their fruit farm with?",
+   "opts": [
+    "Wax apple seeds",
+    "A wax apple tree",
+    "Tropical vegetables"
+   ],
    "a": 1,
    "t": 271.61
   }

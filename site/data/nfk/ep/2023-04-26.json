@@ -297,20 +297,32 @@
  },
  "quiz": [
   {
-   "q": "Where did Rene and Max have their wedding? A: At home B: At a concert C: At a 7-11",
-   "opts": [],
+   "q": "Where did Rene and Max have their wedding?",
+   "opts": [
+    "At home",
+    "At a concert",
+    "At a 7-11"
+   ],
    "a": 1,
    "t": 246.0
   },
   {
-   "q": "How many times have people watched their wedding video? A: 6 million times B: 6 billion times C: 6 trillion times",
-   "opts": [],
+   "q": "How many times have people watched their wedding video?",
+   "opts": [
+    "6 million times",
+    "6 billion times",
+    "6 trillion times"
+   ],
    "a": 0,
    "t": 258.32
   },
   {
-   "q": "What is a \"Swiftie\"? A: A nice black suit B: A beautiful white dress C: A Taylor Swift superfan",
-   "opts": [],
+   "q": "What is a \"Swiftie\"?",
+   "opts": [
+    "A nice black suit",
+    "A beautiful white dress",
+    "A Taylor Swift superfan"
+   ],
    "a": 2,
    "t": 274.2
   }

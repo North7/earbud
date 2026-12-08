@@ -6,6 +6,8 @@
  "en": "At a junior high school in the U.S., teachers teach. Kids learn. Everyone eats lunch. Later, everyone goes home. At the end of the day, no one is at the school.",
  "rssTitle": "Did This Snake Start a Fire?",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261008NK.mp3",
+ "show": "nfk",
+ "aligned": 0.937,
  "title": "Did This Snake Start a Fire?",
  "story": [
   {
@@ -34,160 +36,179 @@
      "No one knows how the fire started.",
      "Maybe it was the snake.",
      "Maybe it wasn't.",
-     "But everyone says the snake wasn't trying to start the fire! ---------------------------------------------------------------------------------------------------------------- Vocabulary A snake escaped its cage, causing quite a misunderstanding.",
-     "1. classroom My son brought home a classroom pet yesterday.",
-     "A stick insect.",
-     "That sounds interesting!",
-     "2. first time Yeah, and it's his first time taking care of a living thing.",
-     "So is the bug staying with you?",
-     "Just for one week.",
-     "3. school He'll take it back to school afterwards.",
-     "That's not a long time.",
-     "4. learn.",
-     "No.",
-     "But I think he can still learn a lot.",
-     "I'm just hoping we can find it when it's time to go!",
-     "Have you ever had a pet?",
-     "Let's read the words. classroom, first time, school, learn . ---------------------------------------------------------------------------------------------------------------- Quiz 1.",
-     "Where was the fire? a.",
-     "A junior high school b.",
-     "A high school c.",
-     "A fire station 2.",
-     "Who thinks the snake started the fire? a.",
-     "The teacher b.",
-     "The tortoise c.",
-     "The firefighters"
-    ],
-    [
-     "3.",
-     "Where does the snake live now? a.",
-     "At the school b.",
-     "At the teacher's home c.",
-     "At a firefighter's home"
+     "But everyone says the snake wasn't trying to start the fire!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     21.05,
-     25.97,
-     28.19,
-     30.75,
-     34.71
+     20.51,
+     26.19,
+     27.91,
+     31.55,
+     34.61
     ],
     [
-     40.39,
-     71.42,
-     74.36,
-     78.06,
-     82.74,
-     87.36,
-     89.64,
-     122.68,
-     126.28,
-     130.96,
-     133.4,
-     136.14,
-     139.46,
-     141.42,
-     145.98,
-     148.86,
-     151.38,
-     163.6,
-     171.88,
-     175.22,
-     179.7,
-     191.3,
-     195.88,
-     200.84,
-     207.8,
-     210.88,
-     212.88,
-     214.2,
-     220.98,
-     226.44,
-     231.9,
-     249.56,
-     251.66,
-     254.16,
-     255.94,
-     260.72,
-     263.9,
-     265.36,
-     267.36
-    ],
-    [
-     271.62,
-     272.54,
-     275.8,
-     277.92,
-     280.36
+     39.95,
+     72.06,
+     74.84,
+     78.3,
+     83.14,
+     87.76,
+     90.1,
+     122.52,
+     126.2,
+     130.88,
+     133.36,
+     136.06,
+     139.44,
+     141.32,
+     145.62,
+     148.58,
+     151.14
     ]
    ],
    "e": [
     [
-     25.46,
-     27.08,
-     29.84,
-     34.3,
-     39.0
+     25.32,
+     27.14,
+     29.68,
+     34.16,
+     38.88
     ],
     [
-     71.42,
-     74.36,
-     77.85,
-     82.74,
-     86.83,
-     89.64,
-     122.27,
-     125.75,
-     130.75,
-     133.21,
-     135.85,
-     139.37,
-     141.42,
-     145.41,
-     148.53,
-     150.57,
-     159.35,
-     169.03,
-     174.37,
-     178.01,
-     187.89,
-     194.13,
-     198.27,
-     204.77,
-     209.63,
-     212.17,
-     214.03,
-     217.57,
-     226.11,
-     231.9,
-     249.39,
-     251.66,
-     253.97,
-     255.93,
-     260.65,
-     263.9,
-     265.36,
-     267.36,
-     268.63
-    ],
-    [
-     272.37,
-     275.8,
-     277.87,
-     280.36,
-     282.71
+     71.65,
+     74.59,
+     77.55,
+     82.97,
+     86.65,
+     89.71,
+     121.93,
+     125.59,
+     130.63,
+     133.07,
+     135.75,
+     139.25,
+     141.32,
+     145.13,
+     148.33,
+     150.53,
+     156.17
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "Vocabulary A snake escaped its cage, causing quite a misunderstanding.",
+  "items": [
+   {
+    "word": "classroom",
+    "zh": "",
+    "ex": [
+     {
+      "en": "My son brought home a classroom pet yesterday.",
+      "zh": ""
+     },
+     {
+      "en": "A stick insect.",
+      "zh": ""
+     },
+     {
+      "en": "That sounds interesting!",
+      "zh": ""
+     }
+    ],
+    "t": 164.88
+   },
+   {
+    "word": "first time",
+    "zh": "",
+    "ex": [
+     {
+      "en": "Yeah, and it's his first time taking care of a living thing.",
+      "zh": ""
+     },
+     {
+      "en": "So is the bug staying with you?",
+      "zh": ""
+     },
+     {
+      "en": "Just for one week.",
+      "zh": ""
+     }
+    ],
+    "t": 179.82
+   },
+   {
+    "word": "school",
+    "zh": "",
+    "ex": [
+     {
+      "en": "He'll take it back to school afterwards.",
+      "zh": ""
+     },
+     {
+      "en": "That's not a long time.",
+      "zh": ""
+     }
+    ],
+    "t": 204.8
+   },
+   {
+    "word": "learn",
+    "zh": "",
+    "ex": [
+     {
+      "en": "No.",
+      "zh": ""
+     },
+     {
+      "en": "But I think he can still learn a lot.",
+      "zh": ""
+     },
+     {
+      "en": "I'm just hoping we can find it when it's time to go!",
+      "zh": ""
+     },
+     {
+      "en": "Have you ever had a pet?",
+      "zh": ""
+     }
+    ],
+    "t": 209.88
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.907
+ "quiz": [
+  {
+   "q": "Where was the fire?",
+   "opts": [
+    "A junior high school",
+    "A high school",
+    "A fire station"
+   ],
+   "a": 0,
+   "t": 249.74
+  },
+  {
+   "q": "Who thinks the snake started the fire?",
+   "opts": [
+    "The teacher",
+    "The tortoise",
+    "The firefighters"
+   ],
+   "a": 2,
+   "t": 260.52
+  },
+  {
+   "q": "Where does the snake live now?",
+   "opts": [
+    "At the school",
+    "At the teacher's home",
+    "At a firefighter's home"
+   ],
+   "a": 1,
+   "t": 272.04
+  }
+ ]
 }

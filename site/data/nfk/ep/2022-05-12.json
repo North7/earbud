@@ -282,20 +282,32 @@
  },
  "quiz": [
   {
-   "q": "How can scientists make meat without hurting an animal? A: Take cells from the animal, copy them, and grow them B: They ask them nicely C: They take hair from the animal and copy it",
-   "opts": [],
+   "q": "How can scientists make meat without hurting an animal?",
+   "opts": [
+    "Take cells from the animal, copy them, and grow them",
+    "They ask them nicely",
+    "They take hair from the animal and copy it"
+   ],
    "a": 0,
    "t": 232.3
   },
   {
-   "q": "What does one company want to do? A: They want to eat vegetables B: They want to copy lions C: They want to make meat without hurting animals.",
-   "opts": [],
+   "q": "What does one company want to do?",
+   "opts": [
+    "They want to eat vegetables",
+    "They want to copy lions",
+    "They want to make meat without hurting animals."
+   ],
    "a": 2,
    "t": 250.16
   },
   {
-   "q": "Is the idea of making meat with cells possible? A: Yes. Scientists have already done it! B: No, but it's a cool idea C: Maybe, but we can only make hippo hamburgers",
-   "opts": [],
+   "q": "Is the idea of making meat with cells possible?",
+   "opts": [
+    "Yes. Scientists have already done it!",
+    "No, but it's a cool idea",
+    "Maybe, but we can only make hippo hamburgers"
+   ],
    "a": 0,
    "t": 265.01
   }

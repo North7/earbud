@@ -309,20 +309,32 @@
  },
  "quiz": [
   {
-   "q": "Where did scientists find the tallest tree? A: Near Hsinchu B: Near Hualien C: Near Alishan",
-   "opts": [],
+   "q": "Where did scientists find the tallest tree?",
+   "opts": [
+    "Near Hsinchu",
+    "Near Hualien",
+    "Near Alishan"
+   ],
    "a": 0,
    "t": 255.69
   },
   {
-   "q": "About how tall was the tree? A: 30 meters B: 50 meters C: 80 meters",
-   "opts": [],
+   "q": "About how tall was the tree?",
+   "opts": [
+    "30 meters",
+    "50 meters",
+    "80 meters"
+   ],
    "a": 2,
    "t": 268.01
   },
   {
-   "q": "What will they do with the tree? A: Study it B: Cut it down C: Build a tree house",
-   "opts": [],
+   "q": "What will they do with the tree?",
+   "opts": [
+    "Study it",
+    "Cut it down",
+    "Build a tree house"
+   ],
    "a": 0,
    "t": 279.74
   }

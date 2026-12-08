@@ -270,20 +270,32 @@
  },
  "quiz": [
   {
-   "q": "How much money did the man win? A: Almost $2 million dollars B: Almost $20 million dollars C: Almost $220 million dollars",
-   "opts": [],
+   "q": "How much money did the man win?",
+   "opts": [
+    "Almost $2 million dollars",
+    "Almost $20 million dollars",
+    "Almost $220 million dollars"
+   ],
    "a": 2,
    "t": 238.39
   },
   {
-   "q": "What did the man do with the money? A: He bought an airplane B: He bought a sports car C: He gave it away",
-   "opts": [],
+   "q": "What did the man do with the money?",
+   "opts": [
+    "He bought an airplane",
+    "He bought a sports car",
+    "He gave it away"
+   ],
    "a": 2,
    "t": 254.28
   },
   {
-   "q": "Where does the man live? A: In the United States B: In France C: In Spain",
-   "opts": [],
+   "q": "Where does the man live?",
+   "opts": [
+    "In the United States",
+    "In France",
+    "In Spain"
+   ],
    "a": 1,
    "t": 267.56
   }

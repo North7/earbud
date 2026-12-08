@@ -280,20 +280,32 @@
  },
  "quiz": [
   {
-   "q": "Where is Penn State University? A: The UK B: The UAE C: The USA",
-   "opts": [],
+   "q": "Where is Penn State University?",
+   "opts": [
+    "The UK",
+    "The UAE",
+    "The USA"
+   ],
    "a": 2,
    "t": 241.69
   },
   {
-   "q": "How many hours is the world's biggest dance marathon? A: 426 hours B: 4 to 6 hours C: 46 hours",
-   "opts": [],
+   "q": "How many hours is the world's biggest dance marathon?",
+   "opts": [
+    "426 hours",
+    "4 to 6 hours",
+    "46 hours"
+   ],
    "a": 2,
    "t": 254.74
   },
   {
-   "q": "How much money did the students get this year? A: 15 million US dollars B: 707 million US dollars C: 458 million US dollars",
-   "opts": [],
+   "q": "How much money did the students get this year?",
+   "opts": [
+    "15 million US dollars",
+    "707 million US dollars",
+    "458 million US dollars"
+   ],
    "a": 0,
    "t": 271.98
   }

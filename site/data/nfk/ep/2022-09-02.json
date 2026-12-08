@@ -312,20 +312,32 @@
  },
  "quiz": [
   {
-   "q": "How do you buy things at an auction house? A: By bidding the least money B: By bidding the most money C: By baking a cake",
-   "opts": [],
+   "q": "How do you buy things at an auction house?",
+   "opts": [
+    "By bidding the least money",
+    "By bidding the most money",
+    "By baking a cake"
+   ],
    "a": 1,
    "t": 249.43
   },
   {
-   "q": "What was a Gorgosaurus? A: A dinosaur B: A bowl of soup C: A big fat cat",
-   "opts": [],
+   "q": "What was a Gorgosaurus?",
+   "opts": [
+    "A dinosaur",
+    "A bowl of soup",
+    "A big fat cat"
+   ],
    "a": 0,
    "t": 262.25
   },
   {
-   "q": "How old do they think this Gorgosaurus skeleton is? A: 7 hundred years old B: 17 thousand years old C: 77 million years old",
-   "opts": [],
+   "q": "How old do they think this Gorgosaurus skeleton is?",
+   "opts": [
+    "7 hundred years old",
+    "17 thousand years old",
+    "77 million years old"
+   ],
    "a": 2,
    "t": 274.16
   }

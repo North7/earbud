@@ -275,20 +275,32 @@
  },
  "quiz": [
   {
-   "q": "What is an oil spill? A: When we spill oil on the table B: When we use oil while cooking C: When oil spills into the ocean",
-   "opts": [],
+   "q": "What is an oil spill?",
+   "opts": [
+    "When we spill oil on the table",
+    "When we use oil while cooking",
+    "When oil spills into the ocean"
+   ],
    "a": 2,
    "t": 245.38
   },
   {
-   "q": "What does oil do to the environment? A: It makes everything dirty B: It cleans everything up C: It disappears on its own",
-   "opts": [],
+   "q": "What does oil do to the environment?",
+   "opts": [
+    "It makes everything dirty",
+    "It cleans everything up",
+    "It disappears on its own"
+   ],
    "a": 0,
    "t": 260.5
   },
   {
-   "q": "What is mentioned in this story to clean up oil spills? A: Hair B: Towels C: Soap",
-   "opts": [],
+   "q": "What is mentioned in this story to clean up oil spills?",
+   "opts": [
+    "Hair",
+    "Towels",
+    "Soap"
+   ],
    "a": 0,
    "t": 274.32
   }

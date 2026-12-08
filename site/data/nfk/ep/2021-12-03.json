@@ -251,20 +251,32 @@
  },
  "quiz": [
   {
-   "q": "What is a 'busker'? A: A bus driver B: A person who plays music at home C: A person who does a show on the street",
-   "opts": [],
+   "q": "What is a 'busker'?",
+   "opts": [
+    "A bus driver",
+    "A person who plays music at home",
+    "A person who does a show on the street"
+   ],
    "a": 2,
    "t": 235.76
   },
   {
-   "q": "What kind of shows can you see on the street? A: Music shows, magic shows, and human statues! B: Dancing elephants C: Swimming and scuba diving",
-   "opts": [],
+   "q": "What kind of shows can you see on the street?",
+   "opts": [
+    "Music shows, magic shows, and human statues!",
+    "Dancing elephants",
+    "Swimming and scuba diving"
+   ],
    "a": 0,
    "t": 249.58
   },
   {
-   "q": "How do buskers make money? A: If people like the show, they give the busker money B: Their mommy and daddy give them money C: The city government gives them money",
-   "opts": [],
+   "q": "How do buskers make money?",
+   "opts": [
+    "If people like the show, they give the busker money",
+    "Their mommy and daddy give them money",
+    "The city government gives them money"
+   ],
    "a": 0,
    "t": 266.96
   }

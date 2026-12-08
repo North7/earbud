@@ -312,20 +312,32 @@
  },
  "quiz": [
   {
-   "q": "How did scientists find a new galaxy in the universe? A: With a new pair of sunglasses B: With a very big telescope C: With a very small video camera",
-   "opts": [],
+   "q": "How did scientists find a new galaxy in the universe?",
+   "opts": [
+    "With a new pair of sunglasses",
+    "With a very big telescope",
+    "With a very small video camera"
+   ],
    "a": 1,
    "t": 240.96
   },
   {
-   "q": "What is the name of our own galaxy? A: The Milky Way B: The Buttery Path C: The Creamy Road",
-   "opts": [],
+   "q": "What is the name of our own galaxy?",
+   "opts": [
+    "The Milky Way",
+    "The Buttery Path",
+    "The Creamy Road"
+   ],
    "a": 0,
    "t": 257.42
   },
   {
-   "q": "What is exciting about this new galaxy? A: It is full of cake and ice-cream B: It is bigger and older than any other galaxy C: It is made of cheese and dreams",
-   "opts": [],
+   "q": "What is exciting about this new galaxy?",
+   "opts": [
+    "It is full of cake and ice-cream",
+    "It is bigger and older than any other galaxy",
+    "It is made of cheese and dreams"
+   ],
    "a": 1,
    "t": 270.36
   }

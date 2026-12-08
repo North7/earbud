@@ -340,20 +340,32 @@
  },
  "quiz": [
   {
-   "q": "What was perfect for deer hunters long ago? A: Rocks B: Cats C: Bows and arrows",
-   "opts": [],
+   "q": "What was perfect for deer hunters long ago?",
+   "opts": [
+    "Rocks",
+    "Cats",
+    "Bows and arrows"
+   ],
    "a": 2,
    "t": 240.83
   },
   {
-   "q": "Why were bows and arrows perfect for hunters? A: They were powerful B: Deer liked them C: They looked cool",
-   "opts": [],
+   "q": "Why were bows and arrows perfect for hunters?",
+   "opts": [
+    "They were powerful",
+    "Deer liked them",
+    "They looked cool"
+   ],
    "a": 0,
    "t": 254.01
   },
   {
-   "q": "Where were bows and arrows used first? A: Asia B: Africa C: Europe",
-   "opts": [],
+   "q": "Where were bows and arrows used first?",
+   "opts": [
+    "Asia",
+    "Africa",
+    "Europe"
+   ],
    "a": 1,
    "t": 268.07
   }

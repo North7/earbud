@@ -305,20 +305,32 @@
  },
  "quiz": [
   {
-   "q": "What day is Boxing Day on? A: December 25th B: December 26th C: December 32nd",
-   "opts": [],
+   "q": "What day is Boxing Day on?",
+   "opts": [
+    "December 25th",
+    "December 26th",
+    "December 32nd"
+   ],
    "a": 1,
    "t": 235.44
   },
   {
-   "q": "What's the story of Boxing Day? A: On the day after Christmas, people gave gifts to poor people B: On the day after Christmas, people went to watch boxing C: On the night before Christmas, people looked at boxes",
-   "opts": [],
+   "q": "What's the story of Boxing Day?",
+   "opts": [
+    "On the day after Christmas, people gave gifts to poor people",
+    "On the day after Christmas, people went to watch boxing",
+    "On the night before Christmas, people looked at boxes"
+   ],
    "a": 0,
    "t": 249.88
   },
   {
-   "q": "What do many people do on Boxing Day now? A: They play with boxes B: They go to church C: They go shopping",
-   "opts": [],
+   "q": "What do many people do on Boxing Day now?",
+   "opts": [
+    "They play with boxes",
+    "They go to church",
+    "They go shopping"
+   ],
    "a": 2,
    "t": 270.54
   }

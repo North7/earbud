@@ -5,6 +5,8 @@
  "zh": "Gardens are great! They are places people grow vegetables. They can be on the ground and on people's roofs. They can even be on balconies. 蔬菜可以種在地上，陽台或是屋頂上。 But, did you know there is also a garden under the sea? 連海底也可以種蔬菜。 It's called Nemo's Garden. It's under the ocean near Italy. 尼莫的菜園在義大利附近的海中。 How do you grow vegetables under the sea? That's a good question. People put the plants inside balls. They call these balls \"pods.\" Inside the pods are vegetables, like lettuce, tomatoes, peas, and mushrooms. 把蔬菜的種子放進圓球狀的容器裡面，可以種生菜，番茄，豌豆，還有蘑菇。 The pods are tied to the bottom of the sea with chains. They are about eight meters under the ocean. People say the vegetables grow faster underwater and taste better, too. 圓球用鐵鍊固定在海底，距離海面大約八公尺。 There are not many pods right now. Nemo's garden is an experiment. People want to see if growing vegetables underwater is a good idea. 這個菜園是一個實驗，人們想知道是不是個好主意。 海裡種蔬菜，是種在容器裡面，而不是種在海水中。 1. Vegetable 蔬菜。 Do you like eating vegetables? 你喜歡吃蔬菜嗎？ Yes, I like salad. 喜歡，我愛吃沙拉。 Tuna and egg salad is my favorite. 我最愛鮪魚雞蛋沙拉。 But there's no vegetables in that. 可是它裡面沒有蔬菜。 2. Grow 種植。 My mom grows a lot of tomatoes in her garden. 我媽媽在園子裡種好多番茄。 How fast do they grow? 它們長多快？ Very fast. 很快。 3. Inside 在裡面。 There's something inside the box. 盒子裡面有東西。 Let's open it. 我們來打開它。 No, we can't. It's locked. 沒辦法，它上鎖了。 4. Experiment 實驗。 Let's do an experiment. 我們來做個實驗。 What experiment? 什麼實驗？ One with frogs.青蛙的實驗。 vegetable 蔬菜 grow 種植 inside 在裡面 experiment 實驗",
  "en": "Growing vegetables under the sea is a lot of work. People need to wear scuba equipment. I hope the Nemo's Garden experiment works well. Maybe it can help us grow lots of vegetables in the future. That would be great! ________________________________ Vocabulary Please try to use these words in your conversation. ________________________________ Quiz Q1: What is this story about? A: A man named Nemo B: A special garden under the ocean C: The importance of eating vegetables Q2: What do people say about the vegetables? A: They grow faster and taste better. B: They don't grow very well. C: They look like balls. Q3: What is true about Nemo's Garden? A: People live there in plastic balls. B: It is a kind of experiment. C: It is near the United States. Answers 1. B 2. A 3. B -- Hosting provided by SoundOn",
  "rssTitle": "Garden Grows Vegetables under the Sea",
+ "show": "nfk",
+ "aligned": 0.921,
  "title": "Garden Grows Vegetables under the Sea",
  "story": [
   {
@@ -19,18 +21,18 @@
    "zh": "蔬菜可以種在地上，陽台或是屋頂上。",
    "t": [
     [
-     19.49,
-     22.03,
+     19.43,
+     21.99,
      25.23,
-     29.11
+     28.99
     ]
    ],
    "e": [
     [
-     21.58,
-     24.78,
-     29.11,
-     32.7
+     21.46,
+     24.54,
+     28.99,
+     32.56
     ]
    ]
   },
@@ -47,20 +49,20 @@
    "zh": "尼莫的菜園在義大利附近的海中。",
    "t": [
     [
-     37.85
+     38.15
     ],
     [
-     46.61,
-     50.23
+     47.13,
+     50.07
     ]
    ],
    "e": [
     [
-     43.12
+     43.0
     ],
     [
-     49.86,
-     52.94
+     49.68,
+     52.72
     ]
    ]
   },
@@ -77,20 +79,20 @@
    "zh": "把蔬菜的種子放進圓球狀的容器裡面，可以種生菜，番茄，豌豆，還有蘑菇。",
    "t": [
     [
-     56.61,
-     60.45,
-     62.91,
-     66.75,
-     70.39
+     56.55,
+     60.37,
+     62.69,
+     66.61,
+     69.69
     ]
    ],
    "e": [
     [
-     60.06,
-     62.28,
-     66.36,
-     69.36,
-     77.1
+     59.94,
+     62.2,
+     66.1,
+     69.24,
+     76.76
     ]
    ]
   },
@@ -105,16 +107,16 @@
    "zh": "taste better, too. 圓球用鐵鍊固定在海底，距離海面大約八公尺。",
    "t": [
     [
-     86.45,
-     92.45,
-     95.61
+     87.69,
+     92.35,
+     95.59
     ]
    ],
    "e": [
     [
-     92.0,
-     95.44,
-     100.72
+     91.72,
+     95.24,
+     100.58
     ]
    ]
   },
@@ -129,16 +131,16 @@
    "zh": "這個菜園是一個實驗，人們想知道是不是個好主意。",
    "t": [
     [
-     109.15,
-     112.23,
-     115.29
+     108.69,
+     112.01,
+     115.15
     ]
    ],
    "e": [
     [
-     112.0,
-     114.76,
-     121.1
+     111.76,
+     114.54,
+     120.92
     ]
    ]
   },
@@ -155,20 +157,20 @@
    "zh": "",
    "t": [
     [
-     127.01,
-     130.67,
-     134.65,
-     138.37,
-     143.03
+     122.99,
+     130.83,
+     134.47,
+     138.17,
+     143.09
     ]
    ],
    "e": [
     [
-     130.67,
-     134.04,
-     138.12,
-     142.92,
-     144.54
+     130.83,
+     133.66,
+     137.98,
+     142.86,
+     144.36
     ]
    ]
   }
@@ -197,7 +199,7 @@
       "zh": "可是它裡面沒有蔬菜。"
      }
     ],
-    "t": 152.43
+    "t": 155.81
    },
    {
     "word": "Grow",
@@ -216,7 +218,7 @@
       "zh": "很快。"
      }
     ],
-    "t": 171.93
+    "t": 173.55
    },
    {
     "word": "Inside",
@@ -235,7 +237,7 @@
       "zh": "沒辦法，它上鎖了。"
      }
     ],
-    "t": 185.43
+    "t": 187.11
    },
    {
     "word": "Experiment",
@@ -274,11 +276,40 @@
       "zh": "實驗"
      }
     ],
-    "t": 201.43
+    "t": 202.21
    }
   ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.964
+ "quiz": [
+  {
+   "q": "What is this story about?",
+   "opts": [
+    "A man named Nemo",
+    "A special garden under the ocean",
+    "The importance of eating vegetables"
+   ],
+   "a": 1,
+   "t": 234.05
+  },
+  {
+   "q": "What do people say about the vegetables?",
+   "opts": [
+    "They grow faster and taste better.",
+    "They don't grow very well.",
+    "They look like balls."
+   ],
+   "a": 0,
+   "t": 250.33
+  },
+  {
+   "q": "What is true about Nemo's Garden?",
+   "opts": [
+    "People live there in plastic balls.",
+    "It is a kind of experiment.",
+    "It is near the United States."
+   ],
+   "a": 1,
+   "t": 266.11
+  }
+ ]
 }

@@ -298,21 +298,33 @@
  },
  "quiz": [
   {
-   "q": "What is Black Friday? A: A Halloween Party B: A Friday where the sun never comes up C: A shopping day with super sales",
-   "opts": [],
-   "a": -1,
+   "q": "What is Black Friday?",
+   "opts": [
+    "A Halloween Party",
+    "A Friday where the sun never comes up",
+    "A shopping day with super sales"
+   ],
+   "a": 2,
    "t": 234.51
   },
   {
-   "q": "What do people do on Black Friday? A: Go shopping at stores or online to find cheap deals! B: Stay at home and prepare for Thanksgiving C: Dress up like pirates and ghosts",
-   "opts": [],
-   "a": -1,
+   "q": "What do people do on Black Friday?",
+   "opts": [
+    "Go shopping at stores or online to find cheap deals!",
+    "Stay at home and prepare for Thanksgiving",
+    "Dress up like pirates and ghosts"
+   ],
+   "a": 0,
    "t": 250.61
   },
   {
-   "q": "What's one problem with Black Friday? A: It's too dark B: Some people get too crazy when they go shopping! C: It's on the same day as Thanksgiving",
-   "opts": [],
-   "a": -1,
+   "q": "What's one problem with Black Friday?",
+   "opts": [
+    "It's too dark",
+    "Some people get too crazy when they go shopping!",
+    "It's on the same day as Thanksgiving"
+   ],
+   "a": 1,
    "t": 270.02
   }
  ],

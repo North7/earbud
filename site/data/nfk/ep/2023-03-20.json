@@ -315,20 +315,32 @@
  },
  "quiz": [
   {
-   "q": "What day is today? A: World Engineering Day B: St. Patrick's Day C: World Storytelling Day",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "World Engineering Day",
+    "St. Patrick's Day",
+    "World Storytelling Day"
+   ],
    "a": 2,
    "t": 263.64
   },
   {
-   "q": "Where did Bruno live? A: Germany B: Japan C: Jamaica",
-   "opts": [],
+   "q": "Where did Bruno live?",
+   "opts": [
+    "Germany",
+    "Japan",
+    "Jamaica"
+   ],
    "a": 0,
    "t": 276.62
   },
   {
-   "q": "Where did Bruno keep his books? A: His office B: His home C: His school",
-   "opts": [],
+   "q": "Where did Bruno keep his books?",
+   "opts": [
+    "His office",
+    "His home",
+    "His school"
+   ],
    "a": 1,
    "t": 286.59
   }

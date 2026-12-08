@@ -284,20 +284,32 @@
  },
  "quiz": [
   {
-   "q": "What sauce is the story about? A: Mustard B: Mayonnaise C: Ketchup",
-   "opts": [],
+   "q": "What sauce is the story about?",
+   "opts": [
+    "Mustard",
+    "Mayonnaise",
+    "Ketchup"
+   ],
    "a": 2,
    "t": 231.9
   },
   {
-   "q": "Which of these ingredients are used to make this sauce? A: Bananas B: Tomatoes C: Potatoes",
-   "opts": [],
+   "q": "Which of these ingredients are used to make this sauce?",
+   "opts": [
+    "Bananas",
+    "Tomatoes",
+    "Potatoes"
+   ],
    "a": 1,
    "t": 244.34
   },
   {
-   "q": "What planet's conditions were used to grow this ingredient? A: Conditions like those on Earth B: Conditions like those on Mars C: Conditions like those on Jupiter",
-   "opts": [],
+   "q": "What planet's conditions were used to grow this ingredient?",
+   "opts": [
+    "Conditions like those on Earth",
+    "Conditions like those on Mars",
+    "Conditions like those on Jupiter"
+   ],
    "a": 1,
    "t": 259.08
   }

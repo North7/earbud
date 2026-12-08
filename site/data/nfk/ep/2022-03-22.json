@@ -267,20 +267,32 @@
  },
  "quiz": [
   {
-   "q": "What country is mentioned in the story? A: Sweden B: Switzerland C: Italy",
-   "opts": [],
+   "q": "What country is mentioned in the story?",
+   "opts": [
+    "Sweden",
+    "Switzerland",
+    "Italy"
+   ],
    "a": 1,
    "t": 248.24
   },
   {
-   "q": "What kind of place will people be staying in? A: A school B: A hotel C: A jail",
-   "opts": [],
+   "q": "What kind of place will people be staying in?",
+   "opts": [
+    "A school",
+    "A hotel",
+    "A jail"
+   ],
    "a": 2,
    "t": 259.03
   },
   {
-   "q": "How much does the stay cost? A: 900 NT B: It's free C: They pay you 5000 NT",
-   "opts": [],
+   "q": "How much does the stay cost?",
+   "opts": [
+    "900 NT",
+    "It's free",
+    "They pay you 5000 NT"
+   ],
    "a": 1,
    "t": 272.2
   }

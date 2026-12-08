@@ -280,20 +280,32 @@
  },
  "quiz": [
   {
-   "q": "What did a fried chicken restaurant do? A: Stop selling all chicken B: Change its name C: Introduce some new food",
-   "opts": [],
+   "q": "What did a fried chicken restaurant do?",
+   "opts": [
+    "Stop selling all chicken",
+    "Change its name",
+    "Introduce some new food"
+   ],
    "a": 2,
    "t": 238.52
   },
   {
-   "q": "What did people say about the new chicken nuggets? A: They tasted like regular nuggets. B: They were very different from regular chicken. C: They didn't taste very good.",
-   "opts": [],
+   "q": "What did people say about the new chicken nuggets?",
+   "opts": [
+    "They tasted like regular nuggets.",
+    "They were very different from regular chicken.",
+    "They didn't taste very good."
+   ],
    "a": 0,
    "t": 252.71
   },
   {
-   "q": "Which is true about the new chicken nuggets? A: This restaurant will sell them forever. B: They are not very healthy. C: The restaurant only sold them for a short time.",
-   "opts": [],
+   "q": "Which is true about the new chicken nuggets?",
+   "opts": [
+    "This restaurant will sell them forever.",
+    "They are not very healthy.",
+    "The restaurant only sold them for a short time."
+   ],
    "a": 2,
    "t": 268.71
   }

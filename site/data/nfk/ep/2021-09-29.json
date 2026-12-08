@@ -5,6 +5,8 @@
  "zh": "Oh, excuse me. In some parts of India, the pollution is really, really bad. But India is trying to make its air cleaner. It built a tower that eats pollution. 印度空氣汙染嚴重，為了淨化空氣，他們建了一座可以大口吞下髒空氣的塔樓。 塔樓最上面有四十座巨大的電扇，會吸入髒空氣，在塔樓裡面淨化，然後把乾淨空氣吹出來。 I hope it works! Maybe they can build a smog tower in Taiwan, too! 如果這個塔樓很有用，還會建造更多。也許台灣也需要這樣的建築。 印度這座超大的空氣清淨機，是不是很有創意？ 1) Air pollution 空氣汙染。 There's so much air pollution today! 今天的空氣汙染好嚴重！ Yeah, even the sky is grey. 對啊，連天空都是灰的。 2) Fan 電扇。 Here, this fan should blow away the bad air. 來，這座電扇應該可以吹走髒空氣。 One fan is not enough. 一座電扇不夠。 3) Tired 很累。 You look tired. 你看起來很累。 I feel tired. 我覺得很累。 Maybe you should go to bed earlier. 也許你應該早一點上床。 No, I've got work to do. 不行，我還有工作要做。 4) Work 工作。 You're working too hard! 你工作太辛苦了！ You're not a robot, you know. 你要知道你不是機器人。 I know. 我知道。 air pollution 空氣汙染 fan 電扇 tired 很累 work 工作",
  "en": "Pollution is a big problem around the world. It's really bad for your health. It can make you cough. Well, it doesn't eat the pollution like that. It sounds more like this. The top of the tower has 40 huge fans. These 40 fans suck in the dirty air. The air is cleaned in the tower. Then, the tower blows the clean air out. Like this: the dirty air comes in… And the clean air comes out. Again… Whew! That's making me tired. But the fans never get tired. They keep working and working. If the tower works well, India will make more of these smog towers. Oh, sorry, smog is a kind of pollution. So, a smog tower is a pollution tower. ________________________________ Vocabulary Let's read the words together. ________________________________ Quiz Q1: Where is the pollution tower? A: In India B: In Canada C: In America Q2: How many fans does the tower have? A: 14 B: 40 C: 400 Q3: What will India do if the tower works well? A: Build more towers B: Put more fans in the towers C: Sell towers to other countries Answers 1. A 2. B 3. A -- Hosting provided by SoundOn",
  "rssTitle": "Towers that Eat Pollution",
+ "show": "nfk",
+ "aligned": 0.954,
  "title": "Towers that Eat Pollution",
  "story": [
   {
@@ -24,26 +26,26 @@
    "zh": "印度空氣汙染嚴重，為了淨化空氣，他們建了一座可以大口吞下髒空氣的塔樓。",
    "t": [
     [
-     20.1,
-     24.46,
+     20.14,
+     24.56,
      27.26
     ],
     [
-     33.96,
-     37.1,
-     42.92,
-     47.72
+     34.96,
+     36.68,
+     43.0,
+     47.66
     ]
    ],
    "e": [
     [
-     24.31,
+     24.29,
      27.01,
-     28.63
+     28.65
     ],
     [
-     36.81,
-     42.87,
+     36.68,
+     42.89,
      47.13,
      51.21
     ]
@@ -65,11 +67,11 @@
    "zh": "塔樓最上面有四十座巨大的電扇，會吸入髒空氣，在塔樓裡面淨化，然後把乾淨空氣吹出來。",
    "t": [
     [
-     63.19,
+     63.23,
      67.99
     ],
     [
-     70.99,
+     71.03,
      76.45,
      80.65,
      84.95
@@ -83,8 +85,8 @@
     [
      76.2,
      80.65,
-     84.5,
-     89.0
+     84.52,
+     88.98
     ]
    ]
   },
@@ -114,12 +116,12 @@
    "zh": "如果這個塔樓很有用，還會建造更多。也許台灣也需要這樣的建築。",
    "t": [
     [
-     102.45,
-     106.13,
-     109.79
+     98.65,
+     106.23,
+     109.91
     ],
     [
-     114.48,
+     114.54,
      119.17,
      121.11,
      124.63
@@ -127,10 +129,10 @@
     [
      127.95,
      134.01,
-     138.19
+     137.41
     ],
     [
-     143.09,
+     143.07,
      145.05
     ]
    ],
@@ -142,17 +144,17 @@
     ],
     [
      119.17,
-     120.7,
-     124.36,
-     127.34
+     120.68,
+     124.34,
+     127.36
     ],
     [
      133.52,
-     137.82,
-     142.8
+     137.41,
+     142.84
     ],
     [
-     144.5,
+     144.48,
      149.46
     ]
    ]
@@ -174,7 +176,7 @@
       "zh": "對啊，連天空都是灰的。"
      }
     ],
-    "t": 168.03
+    "t": 165.19
    },
    {
     "word": "Fan",
@@ -189,7 +191,7 @@
       "zh": "一座電扇不夠。"
      }
     ],
-    "t": 178.15
+    "t": 180.03
    },
    {
     "word": "Tired",
@@ -212,7 +214,7 @@
       "zh": "不行，我還有工作要做。"
      }
     ],
-    "t": 193.35
+    "t": 193.31
    },
    {
     "word": "Work",
@@ -251,11 +253,40 @@
       "zh": "工作"
      }
     ],
-    "t": 210.75
+    "t": 209.49
    }
   ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.921
+ "quiz": [
+  {
+   "q": "Where is the pollution tower?",
+   "opts": [
+    "In India",
+    "In Canada",
+    "In America"
+   ],
+   "a": 0,
+   "t": 241.85
+  },
+  {
+   "q": "How many fans does the tower have?",
+   "opts": [
+    "14",
+    "40",
+    "400"
+   ],
+   "a": 1,
+   "t": 254.8
+  },
+  {
+   "q": "What will India do if the tower works well?",
+   "opts": [
+    "Build more towers",
+    "Put more fans in the towers",
+    "Sell towers to other countries"
+   ],
+   "a": 0,
+   "t": 267.2
+  }
+ ]
 }

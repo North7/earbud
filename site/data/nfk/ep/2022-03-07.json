@@ -271,20 +271,32 @@
  },
  "quiz": [
   {
-   "q": "Where does the surfing cat live? A: Hokkaido, Japan B: Penghu, Taiwan C: Hawaii, USA",
-   "opts": [],
+   "q": "Where does the surfing cat live?",
+   "opts": [
+    "Hokkaido, Japan",
+    "Penghu, Taiwan",
+    "Hawaii, USA"
+   ],
    "a": 2,
    "t": 230.78
   },
   {
-   "q": "What can Hokule'a the cat do? A: He can fly and drive a car B: He can swim and ride a surfboard C: He can jump higher than a kangaroo",
-   "opts": [],
+   "q": "What can Hokule'a the cat do?",
+   "opts": [
+    "He can fly and drive a car",
+    "He can swim and ride a surfboard",
+    "He can jump higher than a kangaroo"
+   ],
    "a": 1,
    "t": 244.87
   },
   {
-   "q": "What is true about Hokule'a the cat? A: He was adopted by 2 people B: He swam from Taiwan to China C: He can eat more than 12 pizzas in one day",
-   "opts": [],
+   "q": "What is true about Hokule'a the cat?",
+   "opts": [
+    "He was adopted by 2 people",
+    "He swam from Taiwan to China",
+    "He can eat more than 12 pizzas in one day"
+   ],
    "a": 0,
    "t": 260.74
   }

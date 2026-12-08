@@ -317,20 +317,32 @@
  },
  "quiz": [
   {
-   "q": "How old is the world's oldest dog? A: 250 years old B: 75 years old C: 21 years old",
-   "opts": [],
+   "q": "How old is the world's oldest dog?",
+   "opts": [
+    "250 years old",
+    "75 years old",
+    "21 years old"
+   ],
    "a": 2,
    "t": 238.96
   },
   {
-   "q": "What kind of dog is the world's oldest dog? A: A chihuahua B: A Taiwan black dog C: A poodle",
-   "opts": [],
+   "q": "What kind of dog is the world's oldest dog?",
+   "opts": [
+    "A chihuahua",
+    "A Taiwan black dog",
+    "A poodle"
+   ],
    "a": 0,
    "t": 254.51
   },
   {
-   "q": "In the story, it says a woman in France lived for how many years? A: 122 B: 1035 C: 102",
-   "opts": [],
+   "q": "In the story, it says a woman in France lived for how many years?",
+   "opts": [
+    "122",
+    "1035",
+    "102"
+   ],
    "a": 0,
    "t": 268.14
   }

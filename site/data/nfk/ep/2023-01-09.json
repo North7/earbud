@@ -266,20 +266,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the world's biggest water battery? A: Sweden B: Swaziland C: Switzerland",
-   "opts": [],
+   "q": "Where is the world's biggest water battery?",
+   "opts": [
+    "Sweden",
+    "Swaziland",
+    "Switzerland"
+   ],
    "a": 2,
    "t": 237.98
   },
   {
-   "q": "What's inside the water battery's big long tunnels? A: Smelly smoke B: Huge turbines C: Dirty pollution",
-   "opts": [],
+   "q": "What's inside the water battery's big long tunnels?",
+   "opts": [
+    "Smelly smoke",
+    "Huge turbines",
+    "Dirty pollution"
+   ],
    "a": 1,
    "t": 261.35
   },
   {
-   "q": "How long did this water battery take to build? A: 43 years B: 14 years C: 40 years",
-   "opts": [],
+   "q": "How long did this water battery take to build?",
+   "opts": [
+    "43 years",
+    "14 years",
+    "40 years"
+   ],
    "a": 1,
    "t": 274.95
   }

@@ -279,20 +279,32 @@
  },
  "quiz": [
   {
-   "q": "Why did people build the bus shelters? A:So people could see more bees and butterflies B: So bees and butterflies wouldn't bother people C: So bees and butterflies could visit more places",
-   "opts": [],
+   "q": "Why did people build the bus shelters?",
+   "opts": [
+    "So people could see more bees and butterflies",
+    "So bees and butterflies wouldn't bother people",
+    "So bees and butterflies could visit more places"
+   ],
    "a": 2,
    "t": 237.34
   },
   {
-   "q": "Why are there fewer bees and butterflies? A: They have moved away from cities B: They can't visit as many places C: They are getting killed by buses",
-   "opts": [],
+   "q": "Why are there fewer bees and butterflies?",
+   "opts": [
+    "They have moved away from cities",
+    "They can't visit as many places",
+    "They are getting killed by buses"
+   ],
    "a": 1,
    "t": 256.59
   },
   {
-   "q": "Which place first made the special bus shelters? A: England B: France C: The Netherlands",
-   "opts": [],
+   "q": "Which place first made the special bus shelters?",
+   "opts": [
+    "England",
+    "France",
+    "The Netherlands"
+   ],
    "a": 2,
    "t": 272.26
   }

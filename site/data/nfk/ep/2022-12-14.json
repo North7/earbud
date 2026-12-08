@@ -290,20 +290,32 @@
  },
  "quiz": [
   {
-   "q": "Where is Taiwan's \"Weird Building\"? A: Tainan B: Taoyuan C: Taipei",
-   "opts": [],
+   "q": "Where is Taiwan's \"Weird Building\"?",
+   "opts": [
+    "Tainan",
+    "Taoyuan",
+    "Taipei"
+   ],
    "a": 1,
    "t": 252.22
   },
   {
-   "q": "How old was the owner when he began building? A: 33 B: 34 C: 35",
-   "opts": [],
+   "q": "How old was the owner when he began building?",
+   "opts": [
+    "33",
+    "34",
+    "35"
+   ],
    "a": 2,
    "t": 263.48
   },
   {
-   "q": "Right now, how tall is the building? A: 19 floors B: 90 floors C: 9 floors",
-   "opts": [],
+   "q": "Right now, how tall is the building?",
+   "opts": [
+    "19 floors",
+    "90 floors",
+    "9 floors"
+   ],
    "a": 2,
    "t": 276.39
   }

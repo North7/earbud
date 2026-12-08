@@ -300,20 +300,32 @@
  },
  "quiz": [
   {
-   "q": "Where did Eugene see the alligator? A: In some water near his home B: In a garbage can C: Around his neighbor's home",
-   "opts": [],
+   "q": "Where did Eugene see the alligator?",
+   "opts": [
+    "In some water near his home",
+    "In a garbage can",
+    "Around his neighbor's home"
+   ],
    "a": 2,
    "t": 236.58
   },
   {
-   "q": "How fast can alligators run? A: About 5 kilometers an hour B: About 15 kilometers an hour C: About 50 kilometers an hour",
-   "opts": [],
+   "q": "How fast can alligators run?",
+   "opts": [
+    "About 5 kilometers an hour",
+    "About 15 kilometers an hour",
+    "About 50 kilometers an hour"
+   ],
    "a": 2,
    "t": 252.07
   },
   {
-   "q": "What did Eugene do with the alligator? A: He let it go in a pond. B: He took it to a zoo. C: He gave it to his neighbor.",
-   "opts": [],
+   "q": "What did Eugene do with the alligator?",
+   "opts": [
+    "He let it go in a pond.",
+    "He took it to a zoo.",
+    "He gave it to his neighbor."
+   ],
    "a": 0,
    "t": 268.2
   }

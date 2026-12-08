@@ -6,6 +6,8 @@
  "en": "Our world is full of cool things! To find new things, we use our senses …",
  "rssTitle": "A Sense for Music",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250317NK.mp3",
+ "show": "nfk",
+ "aligned": 0.843,
  "title": "A Sense for Music",
  "story": [
   {
@@ -42,7 +44,7 @@
     [
      34.71,
      38.69,
-     47.63
+     47.61
     ]
    ],
    "e": [
@@ -64,16 +66,16 @@
    "zh": "我們隨時都在使用五感，沒有它們，生活會非常困難。",
    "t": [
     [
-     62.37,
-     67.01,
-     68.87
+     63.01,
+     66.97,
+     69.05
     ]
    ],
    "e": [
     [
      66.84,
-     68.7,
-     72.48
+     68.92,
+     72.52
     ]
    ]
   },
@@ -90,20 +92,20 @@
    "zh": "林昊恩是來自花蓮的阿美族鋼琴家，他非常優秀，贏得各大比賽獎項，令人驚訝的是，他的眼睛看不到。",
    "t": [
     [
-     78.45,
+     78.43,
      83.23,
-     87.39,
-     91.85,
+     87.35,
+     91.75,
      94.99
     ]
    ],
    "e": [
     [
      83.23,
-     87.28,
-     91.34,
+     87.26,
+     91.3,
      94.76,
-     97.94
+     97.9
     ]
    ]
   },
@@ -131,7 +133,7 @@
     [
      114.38,
      119.76,
-     122.16,
+     122.14,
      125.39,
      128.66
     ]
@@ -151,7 +153,7 @@
     [
      143.29,
      147.83,
-     150.61,
+     150.55,
      152.33
     ]
    ],
@@ -160,7 +162,7 @@
      147.52,
      150.36,
      152.33,
-     158.64
+     158.58
     ]
    ]
   },
@@ -174,8 +176,8 @@
    "zh": "",
    "t": [
     [
-     166.37,
-     170.73
+     166.29,
+     170.71
     ]
    ],
    "e": [
@@ -187,8 +189,77 @@
   }
  ],
  "vocab": {
-  "intro": "一名眼盲的音樂家，用他的觸覺和聽覺學會彈鋼琴。feel 感覺。Ah, life is full of beauty! 生命多麼美妙!Just see the trees, hear the birds, and feel the sun on your face. 你只需要看看樹，聽聽鳥叫，感覺陽光灑在臉上。smell 聞到。You’re right. 你說得對。But I also smell barbecued chicken, and I’m hungry.但是我也聞到烤雞的香味，我餓了。nose 鼻子。I don’t smell a thing. 我什麼都沒聞到。Can your nose tell us where it is? 你的鼻子能不能告訴我們在哪裡?I believe it’s coming from that family. 我想是從那一家人來的。taste 品嘗。Don’t go and ask them to share the food. 你別去求他們分享食物。Can I just ask to taste the chicken? 我能不能只去嘗一下烤雞?No! 不行。",
-  "items": []
+  "intro": "一名眼盲的音樂家，用他的觸覺和聽覺學會彈鋼琴。",
+  "items": [
+   {
+    "word": "feel",
+    "zh": "感覺",
+    "ex": [
+     {
+      "en": "Ah, life is full of beauty!",
+      "zh": "生命多麼美妙!"
+     },
+     {
+      "en": "Just see the trees, hear the birds, and feel the sun on your face.",
+      "zh": "你只需要看看樹，聽聽鳥叫，感覺陽光灑在臉上。"
+     }
+    ],
+    "t": 184.99
+   },
+   {
+    "word": "smell",
+    "zh": "聞到",
+    "ex": [
+     {
+      "en": "You’re right.",
+      "zh": "你說得對。"
+     },
+     {
+      "en": "But I also smell barbecued chicken, and I’m hungry.",
+      "zh": "但是我也聞到烤雞的香味，我餓了。"
+     }
+    ],
+    "t": 201.09
+   },
+   {
+    "word": "nose",
+    "zh": "鼻子",
+    "ex": [
+     {
+      "en": "I don’t smell a thing.",
+      "zh": "我什麼都沒聞到。"
+     },
+     {
+      "en": "Can your nose tell us where it is?",
+      "zh": "你的鼻子能不能告訴我們在哪裡?"
+     },
+     {
+      "en": "I believe it’s coming from that family.",
+      "zh": "我想是從那一家人來的。"
+     }
+    ],
+    "t": 214.63
+   },
+   {
+    "word": "taste",
+    "zh": "品嘗",
+    "ex": [
+     {
+      "en": "Don’t go and ask them to share the food.",
+      "zh": "你別去求他們分享食物。"
+     },
+     {
+      "en": "Can I just ask to taste the chicken?",
+      "zh": "我能不能只去嘗一下烤雞?"
+     },
+     {
+      "en": "No!",
+      "zh": "不行。"
+     }
+    ],
+    "t": 229.87
+   }
+  ]
  },
  "quiz": [
   {
@@ -198,8 +269,8 @@
     "Four",
     "Five"
    ],
-   "a": -1,
-   "t": 261.05
+   "a": 2,
+   "t": 261.09
   },
   {
    "q": "Where is Lín from?",
@@ -208,8 +279,8 @@
     "Hollywood",
     "Hualien"
    ],
-   "a": -1,
-   "t": 272.83
+   "a": 2,
+   "t": 272.79
   },
   {
    "q": "What can’t Lin do?",
@@ -218,10 +289,8 @@
     "Smell",
     "Touch"
    ],
-   "a": -1,
+   "a": 0,
    "t": 282.78
   }
- ],
- "show": "nfk",
- "aligned": 0.833
+ ]
 }

@@ -267,20 +267,32 @@
  },
  "quiz": [
   {
-   "q": "How much tuna do fishermen catch every year? A: Seven billion kilograms B: Seven billion tuna fish C: Seven billion grams",
-   "opts": [],
+   "q": "How much tuna do fishermen catch every year?",
+   "opts": [
+    "Seven billion kilograms",
+    "Seven billion tuna fish",
+    "Seven billion grams"
+   ],
    "a": 0,
    "t": 238.27
   },
   {
-   "q": "What happens when the number of tuna fish gets too small? A: It is healthy B: It can't get big again C: We can eat more tuna",
-   "opts": [],
+   "q": "What happens when the number of tuna fish gets too small?",
+   "opts": [
+    "It is healthy",
+    "It can't get big again",
+    "We can eat more tuna"
+   ],
    "a": 1,
    "t": 253.88
   },
   {
-   "q": "What kind of tuna does the new company make? A: Fish-based B: Plant-based C: Tuna-based",
-   "opts": [],
+   "q": "What kind of tuna does the new company make?",
+   "opts": [
+    "Fish-based",
+    "Plant-based",
+    "Tuna-based"
+   ],
    "a": 1,
    "t": 269.46
   }

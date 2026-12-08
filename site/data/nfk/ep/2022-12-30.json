@@ -267,20 +267,32 @@
  },
  "quiz": [
   {
-   "q": "Where is Taiwan's famous New Year's Eve fireworks show? A: Taipei Zoo B: Taroko Gorge C: Taipei 101",
-   "opts": [],
+   "q": "Where is Taiwan's famous New Year's Eve fireworks show?",
+   "opts": [
+    "Taipei Zoo",
+    "Taroko Gorge",
+    "Taipei 101"
+   ],
    "a": 2,
    "t": 246.55
   },
   {
-   "q": "How long will Hong Kong's laser show be this year? A: 20 minutes B: 10 minutes C: 2 minutes",
-   "opts": [],
+   "q": "How long will Hong Kong's laser show be this year?",
+   "opts": [
+    "20 minutes",
+    "10 minutes",
+    "2 minutes"
+   ],
    "a": 1,
    "t": 261.07
   },
   {
-   "q": "Which world-famous pianist will play in Hong Kong? A: Mewtwo B: Niu Niu C: Winnie the Pooh",
-   "opts": [],
+   "q": "Which world-famous pianist will play in Hong Kong?",
+   "opts": [
+    "Mewtwo",
+    "Niu Niu",
+    "Winnie the Pooh"
+   ],
    "a": 1,
    "t": 273.41
   }

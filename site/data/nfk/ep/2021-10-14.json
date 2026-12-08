@@ -5,6 +5,8 @@
  "zh": "Do you like art? Today, I'm going to tell you about a very interesting artist. She makes art from trash. You know what trash is, right? You could call it junk, or garbage. It's something you just throw away. 美國有一個很有趣的藝術家，她利用垃圾做藝術品。 她把別人不要的東西挑出來，做成動物的樣子。像是乒乓球當作眼睛，塑膠叉子變成貓頭鷹身上的羽毛，芭比娃娃的腿變成了獨角獸頭上的角。 Stephanie started using trash to make art after she quit her job. She didn't have enough money to buy art supplies. So, she used junk. It sounds dirty to use garbage. But Stephanie only uses clean trash. She gets the trash from her family and friends. Sometimes, people on Facebook give her junk, too. 這位藝術家在離職之後沒錢買藝術作品的材料，於是想到利用垃圾。聽起來有點不衛生，不過她只用乾淨的，從親朋好友那裏收集來的垃圾。有時候臉書上的好友也會把不要的東西給她。 Stephanie把垃圾變成藝術作品，真是化腐朽為神奇！ 1. Garbage 垃圾。 Did you throw away your bag? 你把包包扔掉了嗎？ Yeah, it's in the garbage can now. 扔掉了，它現在就在垃圾桶裡。 Are you sure you don't want it? 你確定你不要它了？ I'm sure. 我確定。 2. Junk 垃圾。 You're eating too much junk food, Nancy. 你吃太多垃圾食物了，南西。 No, I'm not. Fried pork chop is not junk food. 我沒有，炸豬排不算垃圾食物。 3. Use 使用。 I don't know how to use this can opener. 我不知道怎麼用這個開罐器。 Here, let me show you.我來做給你看。 4. Artist 藝術家。 My mom is an artist. 我媽媽是藝術家。 Wow, so she paints pictures? 哇，所以她畫畫？ No, she makes salad that looks like art. 不是，她做的沙拉看起來像藝術品。 今天的單字你記住了幾個？ garbage 垃圾 junk 垃圾 use 使用 artist 藝術家",
  "en": "Stephanie Hongo lives in America. She makes beautiful art with things people don't want anymore. She turns the trash into animals. She uses ping pong balls for eyes. She uses plastic forks to make feathers for owls. And she used the leg of a Barbie doll for the horn of a unicorn. Is a unicorn an animal? Well, maybe. It's great that Stephanie uses trash to make art. She can help the environment. She can also make money by selling her art! ________________________________ Vocabulary ________________________________ Quiz Q1: Which is NOT another name for trash? A: Stuff B: Garbage C: Junk Q2: What does Stephanie make with trash? A: Toys for pets B: Art that looks like animals C: Ping pong balls Q3: Where does Stephanie get the trash? A: From garbage cans B: From her friends C: From stores Answers 1. A 2. B 3. B -- Hosting provided by SoundOn",
  "rssTitle": "Woman Makes Art from Trash",
+ "show": "nfk",
+ "aligned": 0.959,
  "title": "Woman Makes Art from Trash",
  "story": [
   {
@@ -21,22 +23,22 @@
    "zh": "美國有一個很有趣的藝術家，她利用垃圾做藝術品。",
    "t": [
     [
-     19.21,
-     21.69,
-     26.71,
-     30.57,
-     33.21,
+     19.25,
+     21.85,
+     27.45,
+     29.57,
+     33.43,
      37.09
     ]
    ],
    "e": [
     [
      21.22,
-     26.71,
-     29.9,
-     32.88,
+     27.08,
+     29.57,
+     32.86,
      36.36,
-     39.46
+     39.48
     ]
    ]
   },
@@ -56,26 +58,26 @@
    "zh": "她把別人不要的東西挑出來，做成動物的樣子。像是乒乓球當作眼睛，塑膠叉子變成貓頭鷹身上的羽毛，芭比娃娃的腿變成了獨角獸頭上的角。",
    "t": [
     [
-     46.65,
-     49.93,
-     54.95,
+     47.13,
+     49.99,
+     54.97,
      59.85,
      64.01,
      69.15,
-     75.91,
+     75.95,
      78.17
     ]
    ],
    "e": [
     [
-     49.36,
-     54.95,
+     49.4,
+     54.97,
      59.04,
      62.9,
-     68.72,
+     69.0,
      75.26,
-     77.84,
-     79.82
+     77.82,
+     79.8
     ]
    ]
   },
@@ -95,17 +97,17 @@
    "t": [
     [
      98.27,
-     103.67,
-     107.73,
+     103.69,
+     107.75,
      110.73,
      113.43,
      117.39,
-     121.07
+     121.09
     ]
    ],
    "e": [
     [
-     103.5,
+     103.48,
      107.32,
      110.16,
      112.98,
@@ -126,15 +128,15 @@
    "zh": "",
    "t": [
     [
-     146.51,
-     151.09,
-     152.41
+     145.63,
+     150.45,
+     153.15
     ]
    ],
    "e": [
     [
-     150.78,
-     152.41,
+     150.45,
+     152.7,
      156.26
     ]
    ]
@@ -164,7 +166,7 @@
       "zh": "我確定。"
      }
     ],
-    "t": 164.99
+    "t": 165.15
    },
    {
     "word": "Junk",
@@ -179,7 +181,7 @@
       "zh": "我沒有，炸豬排不算垃圾食物。"
      }
     ],
-    "t": 185.45
+    "t": 182.47
    },
    {
     "word": "Use",
@@ -194,7 +196,7 @@
       "zh": "我來做給你看。"
      }
     ],
-    "t": 193.91
+    "t": 198.39
    },
    {
     "word": "Artist",
@@ -233,11 +235,40 @@
       "zh": "藝術家"
      }
     ],
-    "t": 210.05
+    "t": 210.13
    }
   ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.945
+ "quiz": [
+  {
+   "q": "Which is NOT another name for trash?",
+   "opts": [
+    "Stuff",
+    "Garbage",
+    "Junk"
+   ],
+   "a": 0,
+   "t": 245.95
+  },
+  {
+   "q": "What does Stephanie make with trash?",
+   "opts": [
+    "Toys for pets",
+    "Art that looks like animals",
+    "Ping pong balls"
+   ],
+   "a": 1,
+   "t": 258.75
+  },
+  {
+   "q": "Where does Stephanie get the trash?",
+   "opts": [
+    "From garbage cans",
+    "From her friends",
+    "From stores"
+   ],
+   "a": 1,
+   "t": 273.26
+  }
+ ]
 }

@@ -290,20 +290,32 @@
  },
  "quiz": [
   {
-   "q": "What did the bees play with? A: Flowers B: Balls C: People",
-   "opts": [],
+   "q": "What did the bees play with?",
+   "opts": [
+    "Flowers",
+    "Balls",
+    "People"
+   ],
    "a": 1,
    "t": 254.29
   },
   {
-   "q": "What is true about young bees? A: The like to play more than adults. B: They don't like to play much. C: They like to play as much as adults do.",
-   "opts": [],
+   "q": "What is true about young bees?",
+   "opts": [
+    "The like to play more than adults.",
+    "They don't like to play much.",
+    "They like to play as much as adults do."
+   ],
    "a": 0,
    "t": 265.02
   },
   {
-   "q": "What does the phrase, \"having a ball\" mean? A: Being busy B: Throwing a ball C: Having fun",
-   "opts": [],
+   "q": "What does the phrase, \"having a ball\" mean?",
+   "opts": [
+    "Being busy",
+    "Throwing a ball",
+    "Having fun"
+   ],
    "a": 2,
    "t": 281.78
   }

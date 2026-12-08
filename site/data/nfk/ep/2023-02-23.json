@@ -277,20 +277,32 @@
  },
  "quiz": [
   {
-   "q": "Where is Frodsham Golf Course? A: Ireland B: Scotland C: England",
-   "opts": [],
+   "q": "Where is Frodsham Golf Course?",
+   "opts": [
+    "Ireland",
+    "Scotland",
+    "England"
+   ],
    "a": 2,
    "t": 243.35
   },
   {
-   "q": "What will the golf course become? A: A swimming pool B: A public park C: A busy city",
-   "opts": [],
+   "q": "What will the golf course become?",
+   "opts": [
+    "A swimming pool",
+    "A public park",
+    "A busy city"
+   ],
    "a": 1,
    "t": 254.98
   },
   {
-   "q": "Who can enjoy a public park? A: Everyone B: Only golfers C: Only dogs",
-   "opts": [],
+   "q": "Who can enjoy a public park?",
+   "opts": [
+    "Everyone",
+    "Only golfers",
+    "Only dogs"
+   ],
    "a": 0,
    "t": 267.09
   }

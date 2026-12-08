@@ -282,20 +282,32 @@
  },
  "quiz": [
   {
-   "q": "What does \"set a record\" mean? A: Do something the most or best B: Teach social studies well C: Study history and cultures",
-   "opts": [],
+   "q": "What does \"set a record\" mean?",
+   "opts": [
+    "Do something the most or best",
+    "Teach social studies well",
+    "Study history and cultures"
+   ],
    "a": 0,
    "t": 246.86
   },
   {
-   "q": "How many years has Mr. Durietz been a social studies teacher? A: 23 B: 53 C: 76",
-   "opts": [],
+   "q": "How many years has Mr. Durietz been a social studies teacher?",
+   "opts": [
+    "23",
+    "53",
+    "76"
+   ],
    "a": 1,
    "t": 262.4
   },
   {
-   "q": "Who made Mr. Durietz interested in history? A: His teacher B: His old student C: His father",
-   "opts": [],
+   "q": "Who made Mr. Durietz interested in history?",
+   "opts": [
+    "His teacher",
+    "His old student",
+    "His father"
+   ],
    "a": 2,
    "t": 277.02
   }

@@ -315,20 +315,32 @@
  },
  "quiz": [
   {
-   "q": "Where did the dragon dance start? A: China B: Taiwan C: Japan",
-   "opts": [],
+   "q": "Where did the dragon dance start?",
+   "opts": [
+    "China",
+    "Taiwan",
+    "Japan"
+   ],
    "a": 0,
    "t": 231.82
   },
   {
-   "q": "Why is the dragon dance in Taoyuan different? A: Kids use different animals B: Kids do it on skates C: Kids ride bicycles",
-   "opts": [],
+   "q": "Why is the dragon dance in Taoyuan different?",
+   "opts": [
+    "Kids use different animals",
+    "Kids do it on skates",
+    "Kids ride bicycles"
+   ],
    "a": 1,
    "t": 254.01
   },
   {
-   "q": "Who made the dragon at the Taoyuan school? A: The teachers B: The parents C: The kids",
-   "opts": [],
+   "q": "Who made the dragon at the Taoyuan school?",
+   "opts": [
+    "The teachers",
+    "The parents",
+    "The kids"
+   ],
    "a": 2,
    "t": 270.18
   }

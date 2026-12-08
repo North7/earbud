@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "What word means to give your stuff away for free to help people? A: Donut B: Donate C: Debate",
-   "opts": [],
+   "q": "What word means to give your stuff away for free to help people?",
+   "opts": [
+    "Donut",
+    "Donate",
+    "Debate"
+   ],
    "a": 1,
    "t": 253.44
   },
   {
-   "q": "Where can you go to give away your old stuff? A: Clarity stops B: Hilarity pops C: Charity shops",
-   "opts": [],
+   "q": "Where can you go to give away your old stuff?",
+   "opts": [
+    "Clarity stops",
+    "Hilarity pops",
+    "Charity shops"
+   ],
    "a": 2,
    "t": 267.36
   },
   {
-   "q": "What color was the photo in the card? A: Black and blue B: Black and white C: Blue and white",
-   "opts": [],
+   "q": "What color was the photo in the card?",
+   "opts": [
+    "Black and blue",
+    "Black and white",
+    "Blue and white"
+   ],
    "a": 1,
    "t": 281.85
   }

@@ -263,20 +263,32 @@
  },
  "quiz": [
   {
-   "q": "What happens on your birthday? A: You get older B: You get younger C: You get hungry",
-   "opts": [],
+   "q": "What happens on your birthday?",
+   "opts": [
+    "You get older",
+    "You get younger",
+    "You get hungry"
+   ],
    "a": 0,
    "t": 245.38
   },
   {
-   "q": "In the past, when did South Koreans get older? A: New Year's Day B: Christmas Day C: Saturday",
-   "opts": [],
+   "q": "In the past, when did South Koreans get older?",
+   "opts": [
+    "New Year's Day",
+    "Christmas Day",
+    "Saturday"
+   ],
    "a": 0,
    "t": 257.24
   },
   {
-   "q": "How did the old way make South Koreans feel? A: Too cold B: Too bold C: Too old",
-   "opts": [],
+   "q": "How did the old way make South Koreans feel?",
+   "opts": [
+    "Too cold",
+    "Too bold",
+    "Too old"
+   ],
    "a": 2,
    "t": 270.65
   }

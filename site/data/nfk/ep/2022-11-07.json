@@ -305,20 +305,32 @@
  },
  "quiz": [
   {
-   "q": "Where are people learning to climb trees like monkeys? A: Kaohsiung B: South Africa C: Spain",
-   "opts": [],
+   "q": "Where are people learning to climb trees like monkeys?",
+   "opts": [
+    "Kaohsiung",
+    "South Africa",
+    "Spain"
+   ],
    "a": 2,
    "t": 244.25
   },
   {
-   "q": "Are people monkeys? A: No, we are fish! B: No, we are a kind of ape! C: No, we are trees!",
-   "opts": [],
+   "q": "Are people monkeys?",
+   "opts": [
+    "No, we are fish!",
+    "No, we are a kind of ape!",
+    "No, we are trees!"
+   ],
    "a": 1,
    "t": 257.07
   },
   {
-   "q": "What do people call the climb-like-a-monkey teacher? A: Tarzan B: Zoltan C: He-Man",
-   "opts": [],
+   "q": "What do people call the climb-like-a-monkey teacher?",
+   "opts": [
+    "Tarzan",
+    "Zoltan",
+    "He-Man"
+   ],
    "a": 0,
    "t": 271.68
   }

@@ -291,20 +291,32 @@
  },
  "quiz": [
   {
-   "q": "Why did they fix the zoo in Kaohsiung? A: It was too big B: It was too small C: It was in Taipei",
-   "opts": [],
+   "q": "Why did they fix the zoo in Kaohsiung?",
+   "opts": [
+    "It was too big",
+    "It was too small",
+    "It was in Taipei"
+   ],
    "a": 1,
    "t": 251.21
   },
   {
-   "q": "Why are there \"skywalks\" at the zoo? A: To see the animals better B: To help the chimps climb trees C: They just look pretty",
-   "opts": [],
+   "q": "Why are there \"skywalks\" at the zoo?",
+   "opts": [
+    "To see the animals better",
+    "To help the chimps climb trees",
+    "They just look pretty"
+   ],
    "a": 0,
    "t": 265.64
   },
   {
-   "q": "What will they do with the old chimp cage? A: Use it as a farm B: Use it as a restaurant C: Use it as a bank",
-   "opts": [],
+   "q": "What will they do with the old chimp cage?",
+   "opts": [
+    "Use it as a farm",
+    "Use it as a restaurant",
+    "Use it as a bank"
+   ],
    "a": 1,
    "t": 280.91
   }

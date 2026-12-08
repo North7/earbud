@@ -290,20 +290,32 @@
  },
  "quiz": [
   {
-   "q": "Where do the man and woman live? A: In a city B: On a farm C: In America",
-   "opts": [],
+   "q": "Where do the man and woman live?",
+   "opts": [
+    "In a city",
+    "On a farm",
+    "In America"
+   ],
    "a": 0,
    "t": 246.18
   },
   {
-   "q": "Why are the man and woman mad at their neighbor? A: He hurt their rooster B: He has too many animals C: His rooster is very noisy",
-   "opts": [],
+   "q": "Why are the man and woman mad at their neighbor?",
+   "opts": [
+    "He hurt their rooster",
+    "He has too many animals",
+    "His rooster is very noisy"
+   ],
    "a": 2,
    "t": 258.58
   },
   {
-   "q": "How many times a day does the rooster crow? A: 100 B: 200 C: 300",
-   "opts": [],
+   "q": "How many times a day does the rooster crow?",
+   "opts": [
+    "100",
+    "200",
+    "300"
+   ],
    "a": 1,
    "t": 274.47
   }

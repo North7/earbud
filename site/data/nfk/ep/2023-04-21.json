@@ -306,20 +306,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the National Museum of Natural Science? A: Tainan B: Taichung C: Taipei",
-   "opts": [],
+   "q": "Where is the National Museum of Natural Science?",
+   "opts": [
+    "Tainan",
+    "Taichung",
+    "Taipei"
+   ],
    "a": 1,
    "t": 246.64
   },
   {
-   "q": "What are some insects? A: Stones and plants B: Bees and butterflies C: Cars and people",
-   "opts": [],
+   "q": "What are some insects?",
+   "opts": [
+    "Stones and plants",
+    "Bees and butterflies",
+    "Cars and people"
+   ],
    "a": 1,
    "t": 259.24
   },
   {
-   "q": "What do kids record for the project? A: Noise and insects on a road B: Museums and scientists C: Earth Day in the UK",
-   "opts": [],
+   "q": "What do kids record for the project?",
+   "opts": [
+    "Noise and insects on a road",
+    "Museums and scientists",
+    "Earth Day in the UK"
+   ],
    "a": 0,
    "t": 273.54
   }

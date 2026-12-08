@@ -5,6 +5,8 @@
  "zh": "",
  "en": "Hi everyone, welcome back to another new episode of News Bites. Coming up in today's news: Taiwan ranks 12th in 2024 Democracy Rankings...and 40% of British people haven't read a book in a year. And in this episode's tasty tidbit: 30,000 butterflies cross a freeway, closing part of a road in Yunlin.",
  "rssTitle": "Taiwan Democracy Rankings & Brits Aren't Reading",
+ "show": "nb",
+ "aligned": 0.916,
  "title": "Taiwan Democracy Rankings & Brits Aren't Reading",
  "story": [
   {
@@ -28,36 +30,36 @@
    "zh": "",
    "t": [
     [
-     16.73
+     6.68
     ],
     [
-     21.45
+     21.33
     ],
     [
      22.73
     ],
     [
-     24.65
+     24.41
     ],
     [
-     36.33
+     35.81
     ]
    ],
    "e": [
     [
-     21.36
+     21.3
     ],
     [
-     22.66
+     22.62
     ],
     [
-     24.24
+     24.14
     ],
     [
-     35.54
+     35.36
     ],
     [
-     44.24
+     44.18
     ]
    ]
   },
@@ -94,50 +96,50 @@
    },
    "t": [
     [
-     57.97
+     58.81
     ],
     [
-     65.65,
+     65.27,
      66.35
     ],
     [
-     72.95
+     72.71
     ],
     [
-     77.47
+     77.35
     ],
     [
-     85.79
+     85.73
     ],
     [
-     97.77
+     97.49
     ],
     [
-     99.95
+     99.87
     ]
    ],
    "e": [
     [
-     65.14
+     65.2
     ],
     [
-     66.35,
-     71.66
+     66.3,
+     71.52
     ],
     [
-     77.12
+     76.82
     ],
     [
-     84.72
+     84.52
     ],
     [
-     97.44
+     97.36
     ],
     [
-     99.76
+     99.66
     ],
     [
-     118.82
+     118.6
     ]
    ]
   },
@@ -158,28 +160,28 @@
    "zh": "台灣從2022年和2023年下降了。",
    "t": [
     [
-     128.77
+     128.53
     ],
     [
-     131.43,
-     132.85
+     131.29,
+     132.23
     ],
     [
-     137.15,
-     138.17
+     137.05,
+     138.07
     ]
    ],
    "e": [
     [
-     131.32
+     131.29
     ],
     [
-     132.12,
-     137.15
+     132.02,
+     137.05
     ],
     [
-     138.17,
-     141.39
+     138.07,
+     142.82
     ]
    ]
   },
@@ -192,12 +194,12 @@
    "zh": "台灣選舉程序獲得滿分，但最差的分數是在參政上。",
    "t": [
     [
-     141.39
+     147.39
     ]
    ],
    "e": [
     [
-     154.02
+     153.66
     ]
    ]
   },
@@ -232,56 +234,56 @@
    "zh": "雖然台灣排第12名，但全球很多的民主國家有在退步；像韓國和美國。",
    "t": [
     [
-     157.51
+     158.05
     ],
     [
-     181.13
+     181.57
     ],
     [
-     184.13
+     184.03
     ],
     [
-     188.83
+     188.67
     ],
     [
-     200.07
+     199.87
     ],
     [
-     204.55,
-     205.49
+     204.17,
+     205.47
     ],
     [
-     209.73
+     209.87
     ],
     [
-     213.43
+     213.37
     ]
    ],
    "e": [
     [
-     179.46
+     179.98
     ],
     [
-     183.98
+     183.92
     ],
     [
-     188.62
+     188.44
     ],
     [
-     199.08
+     199.02
     ],
     [
-     204.14
+     204.08
     ],
     [
-     205.32,
-     209.6
+     205.04,
+     209.5
     ],
     [
-     213.08
+     212.86
     ],
     [
-     222.14
+     221.96
     ]
    ]
   },
@@ -321,56 +323,56 @@
    },
    "t": [
     [
-     243.75
+     243.89
     ],
     [
-     246.29
+     246.89
     ],
     [
-     250.47,
-     251.11
+     250.27,
+     251.05
     ],
     [
-     256.31
+     256.03
     ],
     [
-     266.79
+     266.05
     ],
     [
-     270.65
+     270.55
     ],
     [
-     271.15
+     271.73
     ],
     [
-     281.87
+     281.03
     ]
    ],
    "e": [
     [
-     246.29
+     246.58
     ],
     [
-     250.34
+     250.22
     ],
     [
-     251.11,
-     255.86
+     251.05,
+     255.72
     ],
     [
-     265.78
+     265.66
     ],
     [
      270.44
     ],
     [
-     271.15
+     271.44
     ],
     [
-     281.54
+     281.03
     ],
     [
-     286.84
+     286.66
     ]
    ]
   },
@@ -386,18 +388,18 @@
    "zh": "專家說，閱讀自己喜歡閱讀的東西對於提升閱讀能力很重要。",
    "t": [
     [
-     292.29
+     292.23
     ],
     [
-     305.51
+     305.03
     ]
    ],
    "e": [
     [
-     304.96
+     304.8
     ],
     [
-     312.02
+     311.84
     ]
    ]
   },
@@ -416,24 +418,24 @@
    "zh": "若想要讀一本一百頁的書，每天讀十頁就可以十天?看完了！",
    "t": [
     [
-     318.81
+     312.19
     ],
     [
-     326.15
+     326.69
     ],
     [
-     334.29
+     333.63
     ]
    ],
    "e": [
     [
-     326.15
+     326.4
     ],
     [
-     334.2
+     333.63
     ],
     [
-     349.07
+     342.32
     ]
    ]
   },
@@ -446,12 +448,12 @@
    "zh": "",
    "t": [
     [
-     349.07
+     349.23
     ]
    ],
    "e": [
     [
-     355.9
+     355.82
     ]
    ]
   },
@@ -477,30 +479,30 @@
    },
    "t": [
     [
-     359.35
+     360.57
     ],
     [
-     363.29
+     363.07
     ],
     [
-     369.51
+     369.59
     ],
     [
-     377.09
+     377.01
     ]
    ],
    "e": [
     [
-     363.12
+     362.92
     ],
     [
-     369.3
+     369.14
     ],
     [
-     376.5
+     376.28
     ],
     [
-     381.14
+     380.98
     ]
    ]
   },
@@ -522,30 +524,30 @@
    "zh": "",
    "t": [
     [
-     381.77
+     381.55
     ],
     [
-     382.03
+     381.97
     ],
     [
-     386.45
+     386.31
     ],
     [
-     392.55
+     392.59
     ]
    ],
    "e": [
     [
-     382.27
+     382.05
     ],
     [
-     386.45
+     386.31
     ],
     [
-     392.44
+     392.32
     ],
     [
-     396.64
+     396.54
     ]
    ]
   },
@@ -618,124 +620,124 @@
    },
    "t": [
     [
-     401.51
+     401.03
     ],
     [
-     404.21
+     404.03
     ],
     [
-     405.79
+     405.67
     ],
     [
-     408.17
+     408.07
     ],
     [
-     411.07,
-     412.05
+     411.03,
+     412.03
     ],
     [
-     416.87
+     414.57
     ],
     [
-     417.27
+     417.11
     ],
     [
-     427.09
+     426.93
     ],
     [
-     435.23
+     435.17
     ],
     [
-     436.25
+     436.15
     ],
     [
-     441.71,
-     443.03
+     441.55,
+     442.99
     ],
     [
-     443.69
+     443.53
     ],
     [
-     449.95
+     449.63
     ],
     [
-     457.55
+     457.49
     ],
     [
-     461.43
+     461.09
     ],
     [
-     466.89
+     466.67
     ],
     [
-     471.63
+     471.55
     ],
     [
-     477.39
+     477.27
     ],
     [
-     483.73
+     483.49
     ]
    ],
    "e": [
     [
-     404.06
+     404.02
     ],
     [
-     405.79
+     405.67
     ],
     [
-     407.9
+     407.82
     ],
     [
-     411.07
+     410.96
     ],
     [
-     411.98,
-     415.84
+     411.9,
+     414.57
     ],
     [
-     417.37
+     417.11
     ],
     [
      426.78
     ],
     [
-     435.14
+     434.88
     ],
     [
-     436.2
+     436.1
     ],
     [
-     441.32
+     441.24
     ],
     [
-     443.03,
-     443.69
+     442.88,
+     443.53
     ],
     [
-     449.66
+     449.44
     ],
     [
-     457.36
+     457.22
     ],
     [
-     460.92
+     460.78
     ],
     [
-     466.42
+     466.2
     ],
     [
-     471.63
+     471.55
     ],
     [
-     477.08
+     476.9
     ],
     [
-     483.26
+     483.2
     ],
     [
-     487.38
+     487.36
     ]
    ]
   },
@@ -769,1512 +771,54 @@
    "zh": "",
    "t": [
     [
-     491.69
+     491.67
     ],
     [
-     493.65
+     493.67
     ],
     [
-     505.61
+     505.53
     ],
     [
-     520.23
+     505.53
     ],
     [
-     520.23
+     505.53
     ],
     [
-     520.23
+     505.53
     ],
     [
-     520.23
+     505.53
     ],
     [
-     520.23
+     505.53
     ]
    ],
    "e": [
     [
-     493.62
+     493.4
     ],
     [
-     505.36
+     505.26
     ],
     [
-     508.96
+     506.03
     ],
     [
-     520.73
+     506.03
     ],
     [
-     520.73
+     506.03
     ],
     [
-     520.73
+     506.03
     ],
     [
-     520.73
+     506.03
     ],
     [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Alright so, we all know that Taiwan is a democratic （民主） country."
-    ],
-    [
-     "That's right.",
-     "That means, the people decide the direction of the country, by doing things like voting （投票）."
-    ],
-    [
-     "Voting is one of the most important parts of democracy!"
-    ],
-    [
-     "But, there are also other things, like participating in protests （抗議）and talking to your representatives （民意代表）."
-    ],
-    [
-     "So yes, it's true that Taiwan is a democratic country, but a new ranking says that Taiwan is one of the best democracies in the world!"
-    ],
-    [
-     "Wait… what do you mean \"best\"?"
-    ],
-    [
-     "Well, it's a bit complicated, but basically, the researchers look at 5 important things to decide how healthy a democracy is: election process, function of government, political participation, political culture, and civil liberties."
-    ]
-   ],
-   "zh": "基本上，研究員考慮了5個因素：選舉程序、政府運作、參政、政治文化及民權。",
-   "h": {
-    "en": "Taiwan Ranks 12th in 2024 Democracy Rankings",
-    "zh": "台灣在2024年民主國家排名拿到第12名！",
-    "news": 1
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So Taiwan did pretty well on those things?"
-    ],
-    [
-     "Yes!",
-     "Taiwan was number 12 in the whole world, and first in Asia."
-    ],
-    [
-     "But...",
-     "Taiwan's score actually went down from 2023 and 2022."
-    ]
-   ],
-   "zh": "台灣從2022年和2023年下降了。",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Taiwan got a full score in election process, but its worst score was in political participation."
-    ]
-   ],
-   "zh": "台灣選舉程序獲得滿分，但最差的分數是在參政上。",
-   "t": [
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "The researchers from Economist Intelligence Unit also differentiate （分類） all the countries as \"full democracy\" （完全民主）, \"flawed democracy\" (有缺陷的民主),\"hybrid regime\" (混合制度), or \"authoritarian regime\" (威權政權)."
-    ],
-    [
-     "Taiwan is a \"full democracy.\""
-    ],
-    [
-     "The only other Asian country that is a \"full democracy\" is Japan."
-    ],
-    [
-     "Korea was a full democracy last year, but this year it was a flawed democracy because of the president instituting martial law (戒嚴)."
-    ],
-    [
-     "Wait so Taiwan was number 12... what's number one?"
-    ],
-    [
-     "Norway!",
-     "Norway has been number one for 16 years."
-    ],
-    [
-     "New Zealand and Sweden are the next countries."
-    ],
-    [
-     "Although Taiwan's score is good, a lot of democracies around the world are actually becoming less healthy- like Korea and the US."
-    ]
-   ],
-   "zh": "雖然台灣排第12名，但全球很多的民主國家有在退步；像韓國和美國。",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Hey Nancy, have you read a book in the last year?"
-    ],
-    [
-     "Well, yes, I read three books last year."
-    ],
-    [
-     "That's great!",
-     "It means, you're reading more than at least 40% of British people!"
-    ],
-    [
-     "A poll （民意調查） by YouGov for World Book Day found that 40% of British people have not read a book in a year."
-    ],
-    [
-     "Experts （專家） say, the findings aren't surprising."
-    ],
-    [
-     "Why's that?"
-    ],
-    [
-     "Well, an organization （組織） called \"School Readers\" says that people work too much, so they don't have as much time to read."
-    ],
-    [
-     "Also, people may be spending more time on their phones and social media."
-    ]
-   ],
-   "zh": "還有，有些人可能花更多時間在手機或社群媒體上。",
-   "h": {
-    "en": "40% of British People Haven't Read a Book in the Past Year",
-    "zh": "40%的英國人一年?一本書都沒有讀過",
-    "news": 1
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Another study says that only one third （三分之一） of British 8 to 18 year olds enjoy reading in their free time -- that's the lowest in 19 years."
-    ],
-    [
-     "Experts say, it's important to read things that you like to read in order to become better at reading."
-    ]
-   ],
-   "zh": "專家說，閱讀自己喜歡閱讀的東西對於提升閱讀能力很重要。",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "They say that kids who read for fun at the age of 11 are a lot more likely to do well in school and in life."
-    ],
-    [
-     "That way, you can make it a habit （習慣）, even if you just read for a few minutes every day."
-    ],
-    [
-     "Yeah, like if you want to read a 100-page-book, if you read just 10 pages a day, you can finish in 10 days!"
-    ]
-   ],
-   "zh": "若想要讀一本一百頁的書，每天讀十頁就可以十天?看完了！",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So, in between your homework, instead of scrolling on Instagram, try picking up a book."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So, in today's news bites:"
-    ],
-    [
-     "Taiwan is ranked as the world's 12th most democratic country, and ranked number one in Asia."
-    ],
-    [
-     "The study looks at five different parts of democracy, like election process and political participation."
-    ],
-    [
-     "Norway, New Zealand, and Sweden are the top democratic countries."
-    ]
-   ],
-   "zh": "",
-   "h": {
-    "en": "Recap",
-    "zh": "重點回顧"
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "And…"
-    ],
-    [
-     "40% of British people haven't read a book in the past year."
-    ],
-    [
-     "It's probably because people use screens more and have less free time."
-    ],
-    [
-     "But reading is really good for you, especially for kids."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Hey Nancy, I have a fun joke for you today."
-    ],
-    [
-     "Alright, let's hear it."
-    ],
-    [
-     "Why did the butterfly cross the road?"
-    ],
-    [
-     "I don't know... to get to the other side?"
-    ],
-    [
-     "Not quite.",
-     "Actually these butterflies crossed the road because of climate change （氣候變遷）."
-    ],
-    [
-     "Oh…"
-    ],
-    [
-     "30,000 （三萬）butterflies crossed a freeway in Yunlin, and people had to close part of the road to keep the insects safe."
-    ],
-    [
-     "The butterflies travel north from Kaohsiung every year before the tomb sweeping festival （清明節）, but this year, they came early."
-    ],
-    [
-     "Why's that?"
-    ],
-    [
-     "Well, the winter was extra cold and extra long, and then it suddenly got warmer."
-    ],
-    [
-     "Oh, I get it.",
-     "Climate change."
-    ],
-    [
-     "At one point, there were almost 700 butterflies crossing the road each minute."
-    ],
-    [
-     "Officials want to protect the Purple Crow butterflies, so they set up a net so that people wouldn't hit the bugs."
-    ],
-    [
-     "Why do the butterflies need to fly north in the spring?"
-    ],
-    [
-     "Well, they need to migrate （遷飛） twice a year when the weather changes."
-    ],
-    [
-     "Butterflies are very sensitive to cold weather because they have cold blood."
-    ],
-    [
-     "They also need to be close to locations with flowers so they can eat."
-    ],
-    [
-     "The butterfly migrations in Maolin, Kaohsiung are one of the biggest butterfly migrations in the world!"
-    ],
-    [
-     "Maybe we can go see them in the fall when they head south!"
-    ]
-   ],
-   "zh": "也許南飛過冬時我們會有機會看到他們!",
-   "h": {
-    "en": "Tasty Tidbit",
-    "zh": "趣味小點"
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "That's all for today's episode!"
-    ],
-    [
-     "If you have a fun fact or joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
-    ],
-    [
-     "See you next time, for another new episode of News Bites!",
-     "Hi everyone, welcome back to another new episode of News Bites."
-    ],
-    [
-     "I'm Allie Highsmith."
-    ],
-    [
-     "And I'm Nancy Sun."
-    ],
-    [
-     "Coming up in today's news: Taiwan ranks 12th in 2024 Democracy Rankings...and 40% of British people haven't read a book in a year."
-    ],
-    [
-     "And in this episode's tasty tidbit: 30,000 butterflies cross a freeway, closing part of a road in Yunlin."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Alright so, we all know that Taiwan is a democratic （民主） country."
-    ],
-    [
-     "That's right.",
-     "That means, the people decide the direction of the country, by doing things like voting （投票）."
-    ],
-    [
-     "Voting is one of the most important parts of democracy!"
-    ],
-    [
-     "But, there are also other things, like participating in protests （抗議）and talking to your representatives （民意代表）."
-    ],
-    [
-     "So yes, it's true that Taiwan is a democratic country, but a new ranking says that Taiwan is one of the best democracies in the world!"
-    ],
-    [
-     "Wait… what do you mean \"best\"?"
-    ],
-    [
-     "Well, it's a bit complicated, but basically, the researchers look at 5 important things to decide how healthy a democracy is: election process, function of government, political participation, political culture, and civil liberties."
-    ]
-   ],
-   "zh": "基本上，研究員考慮了5個因素：選舉程序、政府運作、參政、政治文化及民權。",
-   "h": {
-    "en": "Taiwan Ranks 12th in 2024 Democracy Rankings",
-    "zh": "台灣在2024年民主國家排名拿到第12名！",
-    "news": 1
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So Taiwan did pretty well on those things?"
-    ],
-    [
-     "Yes!",
-     "Taiwan was number 12 in the whole world, and first in Asia."
-    ],
-    [
-     "But...",
-     "Taiwan's score actually went down from 2023 and 2022."
-    ]
-   ],
-   "zh": "台灣從2022年和2023年下降了。",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Taiwan got a full score in election process, but its worst score was in political participation."
-    ]
-   ],
-   "zh": "台灣選舉程序獲得滿分，但最差的分數是在參政上。",
-   "t": [
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "The researchers from Economist Intelligence Unit also differentiate （分類） all the countries as \"full democracy\" （完全民主）, \"flawed democracy\" (有缺陷的民主),\"hybrid regime\" (混合制度), or \"authoritarian regime\" (威權政權)."
-    ],
-    [
-     "Taiwan is a \"full democracy.\""
-    ],
-    [
-     "The only other Asian country that is a \"full democracy\" is Japan."
-    ],
-    [
-     "Korea was a full democracy last year, but this year it was a flawed democracy because of the president instituting martial law (戒嚴)."
-    ],
-    [
-     "Wait so Taiwan was number 12... what's number one?"
-    ],
-    [
-     "Norway!",
-     "Norway has been number one for 16 years."
-    ],
-    [
-     "New Zealand and Sweden are the next countries."
-    ],
-    [
-     "Although Taiwan's score is good, a lot of democracies around the world are actually becoming less healthy- like Korea and the US."
-    ]
-   ],
-   "zh": "雖然台灣排第12名，但全球很多的民主國家有在退步；像韓國和美國。",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Hey Nancy, have you read a book in the last year?"
-    ],
-    [
-     "Well, yes, I read three books last year."
-    ],
-    [
-     "That's great!",
-     "It means, you're reading more than at least 40% of British people!"
-    ],
-    [
-     "A poll （民意調查） by YouGov for World Book Day found that 40% of British people have not read a book in a year."
-    ],
-    [
-     "Experts （專家） say, the findings aren't surprising."
-    ],
-    [
-     "Why's that?"
-    ],
-    [
-     "Well, an organization （組織） called \"School Readers\" says that people work too much, so they don't have as much time to read."
-    ],
-    [
-     "Also, people may be spending more time on their phones and social media."
-    ]
-   ],
-   "zh": "還有，有些人可能花更多時間在手機或社群媒體上。",
-   "h": {
-    "en": "40% of British People Haven't Read a Book in the Past Year",
-    "zh": "40%的英國人一年?一本書都沒有讀過",
-    "news": 1
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Another study says that only one third （三分之一） of British 8 to 18 year olds enjoy reading in their free time -- that's the lowest in 19 years."
-    ],
-    [
-     "Experts say, it's important to read things that you like to read in order to become better at reading."
-    ]
-   ],
-   "zh": "專家說，閱讀自己喜歡閱讀的東西對於提升閱讀能力很重要。",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "They say that kids who read for fun at the age of 11 are a lot more likely to do well in school and in life."
-    ],
-    [
-     "That way, you can make it a habit （習慣）, even if you just read for a few minutes every day."
-    ],
-    [
-     "Yeah, like if you want to read a 100-page-book, if you read just 10 pages a day, you can finish in 10 days!"
-    ]
-   ],
-   "zh": "若想要讀一本一百頁的書，每天讀十頁就可以十天?看完了！",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So, in between your homework, instead of scrolling on Instagram, try picking up a book."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "So, in today's news bites:"
-    ],
-    [
-     "Taiwan is ranked as the world's 12th most democratic country, and ranked number one in Asia."
-    ],
-    [
-     "The study looks at five different parts of democracy, like election process and political participation."
-    ],
-    [
-     "Norway, New Zealand, and Sweden are the top democratic countries."
-    ]
-   ],
-   "zh": "",
-   "h": {
-    "en": "Recap",
-    "zh": "重點回顧"
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "And…"
-    ],
-    [
-     "40% of British people haven't read a book in the past year."
-    ],
-    [
-     "It's probably because people use screens more and have less free time."
-    ],
-    [
-     "But reading is really good for you, especially for kids."
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Hey Nancy, I have a fun joke for you today."
-    ],
-    [
-     "Alright, let's hear it."
-    ],
-    [
-     "Why did the butterfly cross the road?"
-    ],
-    [
-     "I don't know... to get to the other side?"
-    ],
-    [
-     "Not quite.",
-     "Actually these butterflies crossed the road because of climate change （氣候變遷）."
-    ],
-    [
-     "Oh…"
-    ],
-    [
-     "30,000 （三萬）butterflies crossed a freeway in Yunlin, and people had to close part of the road to keep the insects safe."
-    ],
-    [
-     "The butterflies travel north from Kaohsiung every year before the tomb sweeping festival （清明節）, but this year, they came early."
-    ],
-    [
-     "Why's that?"
-    ],
-    [
-     "Well, the winter was extra cold and extra long, and then it suddenly got warmer."
-    ],
-    [
-     "Oh, I get it.",
-     "Climate change."
-    ],
-    [
-     "At one point, there were almost 700 butterflies crossing the road each minute."
-    ],
-    [
-     "Officials want to protect the Purple Crow butterflies, so they set up a net so that people wouldn't hit the bugs."
-    ],
-    [
-     "Why do the butterflies need to fly north in the spring?"
-    ],
-    [
-     "Well, they need to migrate （遷飛） twice a year when the weather changes."
-    ],
-    [
-     "Butterflies are very sensitive to cold weather because they have cold blood."
-    ],
-    [
-     "They also need to be close to locations with flowers so they can eat."
-    ],
-    [
-     "The butterfly migrations in Maolin, Kaohsiung are one of the biggest butterfly migrations in the world!"
-    ],
-    [
-     "Maybe we can go see them in the fall when they head south!"
-    ]
-   ],
-   "zh": "也許南飛過冬時我們會有機會看到他們!",
-   "h": {
-    "en": "Tasty Tidbit",
-    "zh": "趣味小點"
-   },
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23,
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73,
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ],
-    [
-     520.73
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "That's all for today's episode!"
-    ],
-    [
-     "If you have a fun fact or joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
-    ]
-   ],
-   "zh": "",
-   "t": [
-    [
-     520.23
-    ],
-    [
-     520.23
-    ]
-   ],
-   "e": [
-    [
-     520.73
-    ],
-    [
-     524.23
+     509.53
     ]
    ]
   }
@@ -2285,8 +829,6 @@
   "label": "NEWS FLASH 今日單字"
  },
  "quiz": [],
- "zhSum": "台灣在2024年民主國家排名拿到第12名！／40%的英國人一年?一本書都沒有讀過／台灣在2024年民主國家排名拿到第12名！／40%的英國人一年?一本書都沒有讀過／台灣在2024年民主國家排名拿到第12名！／40%的英國人一年?一本書都沒有讀過",
- "k": 6,
- "show": "nb",
- "aligned": 0.327
+ "zhSum": "台灣在2024年民主國家排名拿到第12名！／40%的英國人一年?一本書都沒有讀過",
+ "k": 2
 }

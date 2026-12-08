@@ -310,20 +310,32 @@
  },
  "quiz": [
   {
-   "q": "What is the loud noise in a storm? A: Thor B: Thunder C: Thursday",
-   "opts": [],
+   "q": "What is the loud noise in a storm?",
+   "opts": [
+    "Thor",
+    "Thunder",
+    "Thursday"
+   ],
    "a": 1,
    "t": 245.52
   },
   {
-   "q": "What will scientists use to control lightning? A: A laser B: A fan C: A tree",
-   "opts": [],
+   "q": "What will scientists use to control lightning?",
+   "opts": [
+    "A laser",
+    "A fan",
+    "A tree"
+   ],
    "a": 0,
    "t": 258.66
   },
   {
-   "q": "Where did scientists try to control lightning? A: On a mountain B: In a forest C: On the ocean",
-   "opts": [],
+   "q": "Where did scientists try to control lightning?",
+   "opts": [
+    "On a mountain",
+    "In a forest",
+    "On the ocean"
+   ],
    "a": 0,
    "t": 272.19
   }

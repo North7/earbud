@@ -1,10 +1,13 @@
 {
  "date": "2024-01-08",
- "title": "Big Iceberg Floats and Feeds the Ocean",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678766/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655310-44100-2-6eb77962e821c10b.mp3",
  "dur": 313,
  "zh": "什麼是A23a? 它比新北市還大兩倍，跟台北101一樣高。 A23a是一座冰山。冰山有一大部分沉在水裡，而且很重。但是它可以漂在海面上。 A23a是現今世界上最大的冰山。它隨著洋流緩慢地移動。 幾年過去了，這座冰山的養分慢慢溶到海裡。 這些養分幫助很小的植物生長，小型的海生動物吃這些植物，再被大一點的動物吃掉，以此類推。 洋流把A23a推到冰山巷，很多冰山都被推向那裡，之後會在大西洋慢慢地融化。 世界最大的冰山慢慢融解，同時也滋養著海洋生物。 1.    melt 融化 Are you staring at your drink? 你是在瞪著你的飲料嗎? Yes, I want to see how the ice melts. 對，我要看冰塊怎麼融化。 2.    slowly 慢慢地 Why are you interested in that? 為什麼你對那個有興趣呢? Because it's getting smaller very slowly now. 因為它現在很慢地變小。Sometimes it melts very fast. 有時候它很快就融了。 3.    ocean 海洋 It melts fast if the drink is hot. 要是飲料是熱的，它很快就會融化。 Just like an iceberg. 就像冰山一樣。 If the ocean water is warm, it'll disappear quickly. 要是海水溫暖，它很快就會不見。 4.    milk tea 奶茶 All this talk about ice makes me want a milk tea. 這個冰塊話題讓我想喝奶茶。 I love milk tea! 我很喜歡奶茶! 讀單字時間到了。 melt融化 slowly慢慢地 ocean海洋 milk tea奶茶",
  "en": "Big Iceberg Floats and Feeds the Ocean What is A23a? It's two times bigger than New Taipei City. It's almost as tall as Taipei 101! A23a is an iceberg! That's a mountain of ice. Most of it is underwater. It's very heavy. But it floats in the ocean, the same as an ice cube in your milk tea! A23a is the biggest iceberg in the world now. Ocean waves push it and it moves… very, very slowly… As years go by, the iceberg slowly melts and gives nutrients to the ocean. The nutrients help very, very small plants grow. Small ocean animals eat these plants and grow! Then bigger ocean animals eat the smaller ones. Then… this goes on and on! Waves are pushing A23a to Iceberg Alley, an ocean path where many icebergs are. Then it will melt away in the Atlantic Ocean… Icebergs make the ocean healthy, yes… But now, there are more and more icebergs. They're melting faster. This shows our Earth is too hot. Let's cool the Earth! ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1.    What does A23a give as it melts? a.    Pollution b.    Plants c.    Nutrients 2.    What is NOT true about A23a? a.    It's heavy. b.    It's big. c.    It's fast. 3.    What pushes A23a? a.    Waves b.    Fish c.    People Answers: 1.    c 2.    c 3.    a -- Hosting provided by SoundOn",
+ "show": "nfk",
+ "rssTitle": "Big Iceberg Floats and Feeds the Ocean",
+ "aligned": 0.854,
+ "title": "Big Iceberg Floats and Feeds the Ocean",
  "story": [
   {
    "paras": [
@@ -24,9 +27,9 @@
    ],
    "e": [
     [
-     22.76,
+     22.75,
      26.21,
-     29.65
+     29.57
     ]
    ]
   },
@@ -43,20 +46,20 @@
    "zh": "A23a是一座冰山。冰山有一大部分沉在水裡，而且很重。但是它可以漂在海面上。",
    "t": [
     [
-     38.66,
-     41.4,
-     43.66,
-     45.9,
-     47.78
+     38.68,
+     41.38,
+     43.64,
+     45.88,
+     47.9
     ]
    ],
    "e": [
     [
      41.15,
-     43.39,
-     45.69,
+     43.41,
+     45.39,
      47.55,
-     53.91
+     53.89
     ]
    ]
   },
@@ -70,13 +73,13 @@
    "zh": "A23a是現今世界上最大的冰山。它隨著洋流緩慢地移動。",
    "t": [
     [
-     56.54,
-     69.42
+     55.1,
+     69.02
     ]
    ],
    "e": [
     [
-     69.17,
+     69.02,
      74.69
     ]
    ]
@@ -90,7 +93,7 @@
    "zh": "幾年過去了，這座冰山的養分慢慢溶到海裡。",
    "t": [
     [
-     76.4
+     82.88
     ]
    ],
    "e": [
@@ -111,18 +114,18 @@
    "zh": "這些養分幫助很小的植物生長，小型的海生動物吃這些植物，再被大一點的動物吃掉，以此類推。",
    "t": [
     [
-     95.2,
-     99.66,
-     104.4,
-     109.72
+     95.26,
+     99.68,
+     104.32,
+     109.64
     ]
    ],
    "e": [
     [
-     99.33,
-     103.19,
+     99.35,
+     103.15,
      109.11,
-     113.05
+     113.31
     ]
    ]
   },
@@ -136,14 +139,14 @@
    "zh": "洋流把A23a推到冰山巷，很多冰山都被推向那裡，之後會在大西洋慢慢地融化。",
    "t": [
     [
-     126.11,
-     135.93
+     126.83,
+     135.47
     ]
    ],
    "e": [
     [
-     135.86,
-     139.88
+     135.47,
+     140.1
     ]
    ]
   },
@@ -160,30 +163,127 @@
    "zh": "",
    "t": [
     [
-     150.49,
-     153.47,
-     157.49,
-     159.33,
-     162.53
+     150.01,
+     153.65,
+     157.45,
+     159.29,
+     162.55
     ]
    ],
    "e": [
     [
-     153.36,
-     157.49,
-     159.24,
+     153.65,
+     157.45,
+     159.22,
      162.22,
-     164.16
+     164.14
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "世界最大的冰山慢慢融解，同時也滋養著海洋生物。melt 融化Are you staring at your drink? 你是在瞪著你的飲料嗎?Yes, I want to see how the ice melts. 對，我要看冰塊怎麼融化。slowly 慢慢地Why are you interested in that? 為什麼你對那個有興趣呢?Because it’s getting smaller very slowly now. 因為它現在很慢地變小。Sometimes it melts very fast. 有時候它很快就融了。ocean 海洋It melts fast if the drink is hot. 要是飲料是熱的，它很快就會融化。Just like an iceberg. 就像冰山一樣。If the ocean water is warm, it’ll disappear quickly. 要是海水溫暖，它很快就會不見。milk tea 奶茶All this talk about ice makes me want a milk tea. 這個冰塊話題讓我想喝奶茶。I love milk tea! 我很喜歡奶茶!讀單字時間到了。melt融化slowly慢慢地ocean海洋milk tea奶茶",
-  "items": []
+  "intro": "世界最大的冰山慢慢融解，同時也滋養著海洋生物。",
+  "items": [
+   {
+    "word": "melt",
+    "zh": "融化",
+    "ex": [
+     {
+      "en": "Are you staring at your drink?",
+      "zh": "你是在瞪著你的飲料嗎?"
+     },
+     {
+      "en": "Yes, I want to see how the ice melts.",
+      "zh": "對，我要看冰塊怎麼融化。"
+     }
+    ],
+    "t": 173.88
+   },
+   {
+    "word": "slowly",
+    "zh": "慢慢地",
+    "ex": [
+     {
+      "en": "Why are you interested in that?",
+      "zh": "為什麼你對那個有興趣呢?"
+     },
+     {
+      "en": "Because it’s getting smaller very slowly now.",
+      "zh": "因為它現在很慢地變小。Sometimes it melts very fast. 有時候它很快就融了。"
+     }
+    ],
+    "t": 185.58
+   },
+   {
+    "word": "ocean",
+    "zh": "海洋",
+    "ex": [
+     {
+      "en": "It melts fast if the drink is hot.",
+      "zh": "要是飲料是熱的，它很快就會融化。"
+     },
+     {
+      "en": "Just like an iceberg.",
+      "zh": "就像冰山一樣。"
+     },
+     {
+      "en": "If the ocean water is warm, it’ll disappear quickly.",
+      "zh": "要是海水溫暖，它很快就會不見。"
+     }
+    ],
+    "t": 203.36
+   },
+   {
+    "word": "milk tea",
+    "zh": "奶茶",
+    "ex": [
+     {
+      "en": "All this talk about ice makes me want a milk tea.",
+      "zh": "這個冰塊話題讓我想喝奶茶。"
+     },
+     {
+      "en": "I love milk tea!",
+      "zh": "我很喜歡奶茶!"
+     },
+     {
+      "en": "",
+      "zh": "讀單字時間到了。"
+     }
+    ],
+    "t": 222.08
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "rssTitle": "Big Iceberg Floats and Feeds the Ocean",
- "aligned": 0.934
+ "quiz": [
+  {
+   "q": "What does A23a give as it melts?",
+   "opts": [
+    "Pollution",
+    "Plants",
+    "Nutrients"
+   ],
+   "a": 2,
+   "t": 250.37
+  },
+  {
+   "q": "What is NOT true about A23a?",
+   "opts": [
+    "It’s heavy.",
+    "It’s big.",
+    "It’s fast."
+   ],
+   "a": 2,
+   "t": 264.52
+  },
+  {
+   "q": "What pushes A23a?",
+   "opts": [
+    "Waves",
+    "Fish",
+    "People"
+   ],
+   "a": 0,
+   "t": 278.66
+  }
+ ]
 }

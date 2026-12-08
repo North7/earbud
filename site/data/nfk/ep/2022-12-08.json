@@ -270,20 +270,32 @@
  },
  "quiz": [
   {
-   "q": "What is a mermaid? A: Half human, half cow B: Half cow, half fish C: Half fish, half human",
-   "opts": [],
+   "q": "What is a mermaid?",
+   "opts": [
+    "Half human, half cow",
+    "Half cow, half fish",
+    "Half fish, half human"
+   ],
    "a": 2,
    "t": 247.66
   },
   {
-   "q": "Where was Pablo diving with his friends? A: California B: Corsica C: Krakatoa",
-   "opts": [],
+   "q": "Where was Pablo diving with his friends?",
+   "opts": [
+    "California",
+    "Corsica",
+    "Krakatoa"
+   ],
    "a": 0,
    "t": 262.02
   },
   {
-   "q": "Which mermaid was also a trained firefighter? A: Elaina B: Ariel C: Pablo",
-   "opts": [],
+   "q": "Which mermaid was also a trained firefighter?",
+   "opts": [
+    "Elaina",
+    "Ariel",
+    "Pablo"
+   ],
    "a": 0,
    "t": 274.58
   }

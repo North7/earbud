@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of weird weather is the story about? A: Cake rain B: Animal rain C: Dry rain",
-   "opts": [],
+   "q": "What kind of weird weather is the story about?",
+   "opts": [
+    "Cake rain",
+    "Animal rain",
+    "Dry rain"
+   ],
    "a": 1,
    "t": 242.01
   },
   {
-   "q": "Where did this kind of weather recently happen? A: Texas B: Paris C: Singapore",
-   "opts": [],
+   "q": "Where did this kind of weather recently happen?",
+   "opts": [
+    "Texas",
+    "Paris",
+    "Singapore"
+   ],
    "a": 0,
    "t": 255.95
   },
   {
-   "q": "What came down with the rain? A: Fish and frogs B: Cats and frogs C: Bears and pigs",
-   "opts": [],
+   "q": "What came down with the rain?",
+   "opts": [
+    "Fish and frogs",
+    "Cats and frogs",
+    "Bears and pigs"
+   ],
    "a": 0,
    "t": 268.69
   }

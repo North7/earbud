@@ -271,21 +271,33 @@
  },
  "quiz": [
   {
-   "q": "What is a desert? A: A big, hot, open area with lots of sand B: A place with lots of trees and elephants C: A place in the sky, near the moon",
-   "opts": [],
-   "a": -1,
+   "q": "What is a desert?",
+   "opts": [
+    "A big, hot, open area with lots of sand",
+    "A place with lots of trees and elephants",
+    "A place in the sky, near the moon"
+   ],
+   "a": 0,
    "t": 241.2
   },
   {
-   "q": "What country is the young race car driver from? A: India B: South Africa C: Egypt",
-   "opts": [],
-   "a": -1,
+   "q": "What country is the young race car driver from?",
+   "opts": [
+    "India",
+    "South Africa",
+    "Egypt"
+   ],
+   "a": 2,
    "t": 259.41
   },
   {
-   "q": "Who helps the race car driver? A: His father. B: His mother. C: His neighbor.",
-   "opts": [],
-   "a": -1,
+   "q": "Who helps the race car driver?",
+   "opts": [
+    "His father.",
+    "His mother.",
+    "His neighbor."
+   ],
+   "a": 0,
    "t": 272.71
   }
  ],

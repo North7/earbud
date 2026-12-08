@@ -264,20 +264,32 @@
  },
  "quiz": [
   {
-   "q": "Where do Irish people come from? A: America B: Ireland C: Iceland",
-   "opts": [],
+   "q": "Where do Irish people come from?",
+   "opts": [
+    "America",
+    "Ireland",
+    "Iceland"
+   ],
    "a": 1,
    "t": 240.05
   },
   {
-   "q": "Which American city dyes its river green for St. Patrick's Day? A: Chicago B: New York C: Europe",
-   "opts": [],
+   "q": "Which American city dyes its river green for St. Patrick's Day?",
+   "opts": [
+    "Chicago",
+    "New York",
+    "Europe"
+   ],
    "a": 0,
    "t": 253.34
   },
   {
-   "q": "In what year did America's oldest parade start? A: 1772 B: 1762 C: 1672",
-   "opts": [],
+   "q": "In what year did America's oldest parade start?",
+   "opts": [
+    "1772",
+    "1762",
+    "1672"
+   ],
    "a": 1,
    "t": 267.84
   }

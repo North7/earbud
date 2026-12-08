@@ -321,20 +321,32 @@
  },
  "quiz": [
   {
-   "q": "What did the company called ZipCharge make? A: A small electric vehicle B: A battery that lasts a long time C: A charger for EVs",
-   "opts": [],
+   "q": "What did the company called ZipCharge make?",
+   "opts": [
+    "A small electric vehicle",
+    "A battery that lasts a long time",
+    "A charger for EVs"
+   ],
    "a": 2,
    "t": 241.92
   },
   {
-   "q": "What does \"portable\" mean? A: Something is easy to carry. B: Something is easy to use. C: Something is very quick.",
-   "opts": [],
+   "q": "What does \"portable\" mean?",
+   "opts": [
+    "Something is easy to carry.",
+    "Something is easy to use.",
+    "Something is very quick."
+   ],
    "a": 0,
    "t": 257.16
   },
   {
-   "q": "Which is NOT true about ZipCharge Go? A: It is very light. B: It is convenient. C: It looks like a small suitcase.",
-   "opts": [],
+   "q": "Which is NOT true about ZipCharge Go?",
+   "opts": [
+    "It is very light.",
+    "It is convenient.",
+    "It looks like a small suitcase."
+   ],
    "a": 0,
    "t": 270.64
   }

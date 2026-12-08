@@ -328,20 +328,32 @@
  },
  "quiz": [
   {
-   "q": "What \"tasty food\" can you eat at Christmas? A: Oolong tea B: Beef jerky C: Roast turkey",
-   "opts": [],
+   "q": "What \"tasty food\" can you eat at Christmas?",
+   "opts": [
+    "Oolong tea",
+    "Beef jerky",
+    "Roast turkey"
+   ],
    "a": 2,
    "t": 247.92
   },
   {
-   "q": "Why is Christmas shopping good for your health? A: It makes you happy B: It gets you friends C: It gives you exercise",
-   "opts": [],
+   "q": "Why is Christmas shopping good for your health?",
+   "opts": [
+    "It makes you happy",
+    "It gets you friends",
+    "It gives you exercise"
+   ],
    "a": 0,
    "t": 260.58
   },
   {
-   "q": "What is a \"good deal\"? A: A great present B: A healthy feeling C: A low price",
-   "opts": [],
+   "q": "What is a \"good deal\"?",
+   "opts": [
+    "A great present",
+    "A healthy feeling",
+    "A low price"
+   ],
    "a": 2,
    "t": 274.68
   }

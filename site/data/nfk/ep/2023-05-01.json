@@ -328,20 +328,32 @@
  },
  "quiz": [
   {
-   "q": "Where does Blossom live? A: On a pond B: In an office C: At a window",
-   "opts": [],
+   "q": "Where does Blossom live?",
+   "opts": [
+    "On a pond",
+    "In an office",
+    "At a window"
+   ],
    "a": 0,
    "t": 253.78
   },
   {
-   "q": "Who sent a letter to a newspaper? A: Blossom B: Dorie C: Frankie",
-   "opts": [],
+   "q": "Who sent a letter to a newspaper?",
+   "opts": [
+    "Blossom",
+    "Dorie",
+    "Frankie"
+   ],
    "a": 1,
    "t": 264.62
   },
   {
-   "q": "Who is Frankie? A: Blossom's new wife B: Blossom's new husband C: Blossom's new mate",
-   "opts": [],
+   "q": "Who is Frankie?",
+   "opts": [
+    "Blossom's new wife",
+    "Blossom's new husband",
+    "Blossom's new mate"
+   ],
    "a": 2,
    "t": 274.86
   }

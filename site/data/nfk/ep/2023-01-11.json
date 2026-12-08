@@ -302,20 +302,32 @@
  },
  "quiz": [
   {
-   "q": "Where does this owl live? A: In Tainan B: In South Africa C: In Scotland",
-   "opts": [],
+   "q": "Where does this owl live?",
+   "opts": [
+    "In Tainan",
+    "In South Africa",
+    "In Scotland"
+   ],
    "a": 2,
    "t": 249.22
   },
   {
-   "q": "What happened to the owl in this story? A: It flew too far B: It ate too much C: It slept too long",
-   "opts": [],
+   "q": "What happened to the owl in this story?",
+   "opts": [
+    "It flew too far",
+    "It ate too much",
+    "It slept too long"
+   ],
    "a": 0,
    "t": 261.74
   },
   {
-   "q": "Who saved the owl? A: Some seagulls B: A dolphin C: Some fishermen",
-   "opts": [],
+   "q": "Who saved the owl?",
+   "opts": [
+    "Some seagulls",
+    "A dolphin",
+    "Some fishermen"
+   ],
    "a": 2,
    "t": 276.73
   }

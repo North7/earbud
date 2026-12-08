@@ -272,20 +272,32 @@
  },
  "quiz": [
   {
-   "q": "What is a vending machine? A: A washing machine B: A selling machine C: A computer",
-   "opts": [],
+   "q": "What is a vending machine?",
+   "opts": [
+    "A washing machine",
+    "A selling machine",
+    "A computer"
+   ],
    "a": 1,
    "t": 241.86
   },
   {
-   "q": "How many dollars is one egg? A: 5 B: 15 C: 25",
-   "opts": [],
+   "q": "How many dollars is one egg?",
+   "opts": [
+    "5",
+    "15",
+    "25"
+   ],
    "a": 2,
    "t": 253.92
   },
   {
-   "q": "Why do some eggs get stuck? A: They're different sizes B: They're too heavy C: They break",
-   "opts": [],
+   "q": "Why do some eggs get stuck?",
+   "opts": [
+    "They're different sizes",
+    "They're too heavy",
+    "They break"
+   ],
    "a": 0,
    "t": 266.74
   }

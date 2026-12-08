@@ -289,20 +289,32 @@
  },
  "quiz": [
   {
-   "q": "What is an \"academy\"? A: A kind of school B: A kind of chocolate C: A kind of pepper",
-   "opts": [],
+   "q": "What is an \"academy\"?",
+   "opts": [
+    "A kind of school",
+    "A kind of chocolate",
+    "A kind of pepper"
+   ],
    "a": 0,
    "t": 242.54
   },
   {
-   "q": "What is the U.K. Academy's big competition called? A: Food Fight B: Choccy Pros C: The Golden Bean Awards",
-   "opts": [],
+   "q": "What is the U.K. Academy's big competition called?",
+   "opts": [
+    "Food Fight",
+    "Choccy Pros",
+    "The Golden Bean Awards"
+   ],
    "a": 2,
    "t": 255.2
   },
   {
-   "q": "Where do they grow cocoa trees in Taiwan? A: Pingtung B: Taipei C: Hsinchu",
-   "opts": [],
+   "q": "Where do they grow cocoa trees in Taiwan?",
+   "opts": [
+    "Pingtung",
+    "Taipei",
+    "Hsinchu"
+   ],
    "a": 0,
    "t": 270.68
   }

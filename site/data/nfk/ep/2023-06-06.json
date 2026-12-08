@@ -304,20 +304,32 @@
  },
  "quiz": [
   {
-   "q": "Where does this story take place? A: A very hot place B: A very dry place C: A very cold place",
-   "opts": [],
+   "q": "Where does this story take place?",
+   "opts": [
+    "A very hot place",
+    "A very dry place",
+    "A very cold place"
+   ],
    "a": 2,
    "t": 253.14
   },
   {
-   "q": "What is Nanuq? A: A cat B: A dog C: A bird",
-   "opts": [],
+   "q": "What is Nanuq?",
+   "opts": [
+    "A cat",
+    "A dog",
+    "A bird"
+   ],
    "a": 1,
    "t": 266.9
   },
   {
-   "q": "What does Nanuq's family think he walked across? A: Fire B: Air C: Ice",
-   "opts": [],
+   "q": "What does Nanuq's family think he walked across?",
+   "opts": [
+    "Fire",
+    "Air",
+    "Ice"
+   ],
    "a": 2,
    "t": 276.77
   }

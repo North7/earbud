@@ -274,20 +274,32 @@
  },
  "quiz": [
   {
-   "q": "What is special about the shrimp in the story? A: It's super big! B: It can eat a whole elephant! C: It has a super-strong punch!",
-   "opts": [],
+   "q": "What is special about the shrimp in the story?",
+   "opts": [
+    "It's super big!",
+    "It can eat a whole elephant!",
+    "It has a super-strong punch!"
+   ],
    "a": 2,
    "t": 231.46
   },
   {
-   "q": "How fast can the shrimp punch? A: As fast as a bullet. B: As fast as a train. C: As fast as a horse.",
-   "opts": [],
+   "q": "How fast can the shrimp punch?",
+   "opts": [
+    "As fast as a bullet.",
+    "As fast as a train.",
+    "As fast as a horse."
+   ],
    "a": 0,
    "t": 249.72
   },
   {
-   "q": "Why should you be careful if you keep this shrimp as a pet? A: It can break the glass of a fish tank! B: It can eat you! C: It likes to sing very loudly!",
-   "opts": [],
+   "q": "Why should you be careful if you keep this shrimp as a pet?",
+   "opts": [
+    "It can break the glass of a fish tank!",
+    "It can eat you!",
+    "It likes to sing very loudly!"
+   ],
    "a": 0,
    "t": 266.2
   }

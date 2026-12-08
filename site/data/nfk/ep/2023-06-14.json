@@ -282,20 +282,32 @@
  },
  "quiz": [
   {
-   "q": "Who sends report cards in the mail? A: Your family B: A detective C: Your school",
-   "opts": [],
+   "q": "Who sends report cards in the mail?",
+   "opts": [
+    "Your family",
+    "A detective",
+    "Your school"
+   ],
    "a": 2,
    "t": 243.47
   },
   {
-   "q": "What kind of grades are shown on a report card? A: Bad grades B: Good grades C: All grades",
-   "opts": [],
+   "q": "What kind of grades are shown on a report card?",
+   "opts": [
+    "Bad grades",
+    "Good grades",
+    "All grades"
+   ],
    "a": 2,
    "t": 256.12
   },
   {
-   "q": "How much do detectives cost? A: Not much B: Nothing C: A lot",
-   "opts": [],
+   "q": "How much do detectives cost?",
+   "opts": [
+    "Not much",
+    "Nothing",
+    "A lot"
+   ],
    "a": 2,
    "t": 270.29
   }

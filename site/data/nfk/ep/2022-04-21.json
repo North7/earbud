@@ -293,20 +293,32 @@
  },
  "quiz": [
   {
-   "q": "What's the name of the Queen of the U.K.? A: Queen Elsa B: Queen Elizabeth the First C: Queen Elizabeth the Second",
-   "opts": [],
+   "q": "What's the name of the Queen of the U.K.?",
+   "opts": [
+    "Queen Elsa",
+    "Queen Elizabeth the First",
+    "Queen Elizabeth the Second"
+   ],
    "a": 2,
    "t": 243.06
   },
   {
-   "q": "How long has she been the queen? A: 700 years B: 95 years C: 70 years",
-   "opts": [],
+   "q": "How long has she been the queen?",
+   "opts": [
+    "700 years",
+    "95 years",
+    "70 years"
+   ],
    "a": 2,
    "t": 256.58
   },
   {
-   "q": "Why is the queen popular with many people? A: They think she helped the U.K. stay strong, even in bad times B: Because she is young and beautiful C: They think she has a nice son",
-   "opts": [],
+   "q": "Why is the queen popular with many people?",
+   "opts": [
+    "They think she helped the U.K. stay strong, even in bad times",
+    "Because she is young and beautiful",
+    "They think she has a nice son"
+   ],
    "a": 0,
    "t": 269.74
   }

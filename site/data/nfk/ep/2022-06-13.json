@@ -335,20 +335,32 @@
  },
  "quiz": [
   {
-   "q": "Where were the special cameras? A: On farms B: In space C: In America",
-   "opts": [],
+   "q": "Where were the special cameras?",
+   "opts": [
+    "On farms",
+    "In space",
+    "In America"
+   ],
    "a": 1,
    "t": 246.56
   },
   {
-   "q": "Why are cow burps bad for the world? A: They make a bad smell. B: They hurt other animals. C: They make the world hotter.",
-   "opts": [],
+   "q": "Why are cow burps bad for the world?",
+   "opts": [
+    "They make a bad smell.",
+    "They hurt other animals.",
+    "They make the world hotter."
+   ],
    "a": 2,
    "t": 258.48
   },
   {
-   "q": "What color is a cow burp? A: Blue B: Brown C: Purple",
-   "opts": [],
+   "q": "What color is a cow burp?",
+   "opts": [
+    "Blue",
+    "Brown",
+    "Purple"
+   ],
    "a": 0,
    "t": 273.81
   }

@@ -6,6 +6,8 @@
  "en": "How much money have you spent today? It is more than you think!",
  "rssTitle": "Workers March on Labor Day",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260430NK.mp3",
+ "show": "nfk",
+ "aligned": 0.555,
  "title": "Workers",
  "story": [
   {
@@ -71,225 +73,249 @@
      "But many are low-paying jobs.",
      "This year, workers' signs will be about AI.",
      "They will say things like \"humans first, not AI\" or \"make AI good for workers too.\"",
-     "What will workers march for when you grow up? ________________________________________ Vocabulary: May Day is a holiday celebrated by workers worldwide.",
-     "1. grow up: to mature.",
-     "I'm so tired.",
-     "I need a vacation!",
-     "You know, when I was growing up, I never thought I'd end up an office worker.",
-     "2. how much.",
-     "And yet…here you are.",
-     "Yeah…here I am.",
-     "Tell me, how much money do we really need to live?",
-     "3. everywhere.",
-     "More than you think.",
-     "The cost of living is going up everywhere.",
-     "4. pay.",
-     "That's the problem.",
-     "My pay never feels enough Please review the vocabulary with me. grow uphow mucheverywhere pays wages_________________________________________ Quiz 1.",
-     "When is Labor Day in Taiwan? a.",
-     "March 1st b.",
-     "May 1st c.",
-     "September 1st 2.",
-     "What do workers carry with them when they march? a.",
-     "Toothbrushes b.",
-     "Computers c.",
-     "Signs 3.",
-     "What are workers worried about this year? a.",
-     "AI b.",
-     "Water c.",
-     "Growing up Answers 1. b 2. c 3. a"
+     "What will workers march for when you grow up?"
     ]
    ],
    "zh": "",
    "t": [
     [
      19.2,
-     23.08,
-     28.82,
-     31.84,
-     34.92,
-     36.32,
-     39.42,
+     23.06,
+     29.24,
+     31.72,
+     34.88,
+     36.38,
+     39.4,
      41.26,
-     54.06,
-     58.12,
-     60.58,
-     70.84,
-     74.82,
+     54.96,
+     61.81,
+     65.24,
+     68.66,
+     74.86,
      77.96,
-     80.92,
-     82.3
+     80.9,
+     82.32
     ],
     [
-     95.16,
+     95.04,
      102.08
     ],
     [
-     107.81
+     106.83
     ],
     [
-     110.68,
-     112.11,
-     112.82
+     109.2,
+     110.39,
+     110.99
     ],
     [
-     113.18,
-     113.36
+     111.28,
+     111.43
     ],
     [
-     113.45
+     111.51
     ],
     [
-     113.5,
-     113.52,
-     113.53
+     111.54,
+     111.56,
+     111.57
     ],
     [
-     113.53,
-     113.54
+     111.58,
+     111.58
     ],
     [
-     113.54
+     111.58
     ],
     [
-     113.54,
-     116.63
+     111.58,
+     115.65
     ],
     [
      119.72,
-     135.04,
-     140.88,
-     143.88,
-     145.76,
-     160.22,
-     164.72,
-     183.02,
-     192.5,
-     195.18,
-     198.06,
-     202.02,
-     213.28,
-     215.66,
-     219.08,
-     224.96,
-     229.99,
-     235.02,
-     237.42,
-     241.59,
-     245.76,
-     249.34,
-     272.42,
-     276.08,
-     277.7,
-     280.22,
-     284.73,
-     289.33,
-     291.17,
-     293.03,
-     297.46,
-     301.4,
-     302.56,
-     304.16
+     137.08,
+     141.1,
+     143.92,
+     146.06,
+     160.2,
+     164.88,
+     183.08
     ]
    ],
    "e": [
     [
      22.95,
-     24.79,
+     24.77,
      31.57,
      34.69,
-     36.27,
+     36.25,
      38.05,
      41.09,
-     42.77,
-     58.09,
-     60.43,
-     63.21,
-     74.25,
-     77.61,
-     80.91,
+     42.73,
+     61.81,
+     65.24,
+     68.66,
+     74.29,
+     77.63,
+     80.89,
      82.23,
      84.59
     ],
     [
      102.08,
-     106.91
+     106.83
     ],
     [
-     110.68
+     109.2
     ],
     [
-     112.11,
-     112.82,
-     113.32
+     110.39,
+     110.99,
+     111.49
     ],
     [
-     113.68,
-     113.86
+     111.78,
+     111.93
     ],
     [
-     113.95
+     112.01
     ],
     [
-     114.0,
-     114.02,
-     114.03
+     112.04,
+     112.06,
+     112.07
     ],
     [
-     114.03,
-     114.04
+     112.08,
+     112.08
     ],
     [
-     114.04
+     112.08
     ],
     [
-     115.53,
+     115.57,
      119.72
     ],
     [
-     127.49,
-     140.88,
-     143.69,
-     145.59,
+     127.53,
+     141.07,
+     143.65,
+     145.61,
      149.09,
-     164.43,
-     172.57,
-     191.03,
-     195.18,
-     198.03,
-     200.73,
-     210.61,
-     214.69,
-     217.67,
-     222.35,
-     228.95,
-     235.02,
-     236.35,
-     240.67,
-     245.76,
-     247.37,
-     272.29,
-     276.05,
-     277.67,
-     279.85,
-     284.7,
-     289.18,
-     291.06,
-     292.88,
-     297.43,
-     301.03,
-     302.55,
-     304.01,
-     307.23
+     164.63,
+     172.79,
+     186.57
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "Vocabulary: May Day is a holiday celebrated by workers worldwide.",
+  "items": [
+   {
+    "word": "grow up",
+    "zh": "",
+    "ex": [
+     {
+      "en": "to mature.",
+      "zh": ""
+     },
+     {
+      "en": "I'm so tired.",
+      "zh": ""
+     },
+     {
+      "en": "I need a vacation!",
+      "zh": ""
+     },
+     {
+      "en": "You know, when I was growing up, I never thought I'd end up an office worker.",
+      "zh": ""
+     }
+    ],
+    "t": 194.36
+   },
+   {
+    "word": "how much",
+    "zh": "",
+    "ex": [
+     {
+      "en": "And yet…here you are.",
+      "zh": ""
+     },
+     {
+      "en": "Yeah…here I am.",
+      "zh": ""
+     },
+     {
+      "en": "Tell me, how much money do we really need to live?",
+      "zh": ""
+     }
+    ],
+    "t": 213.5
+   },
+   {
+    "word": "everywhere",
+    "zh": "",
+    "ex": [
+     {
+      "en": "More than you think.",
+      "zh": ""
+     },
+     {
+      "en": "The cost of living is going up everywhere.",
+      "zh": ""
+     }
+    ],
+    "t": 234.66
+   },
+   {
+    "word": "pay",
+    "zh": "",
+    "ex": [
+     {
+      "en": "That's the problem.",
+      "zh": ""
+     },
+     {
+      "en": "My pay never feels enough",
+      "zh": ""
+     }
+    ],
+    "t": 245.56
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.59
+ "quiz": [
+  {
+   "q": "When is Labor Day in Taiwan?",
+   "opts": [
+    "March 1st",
+    "May 1st",
+    "September 1st"
+   ],
+   "a": 1,
+   "t": 271.94
+  },
+  {
+   "q": "What do workers carry with them when they march?",
+   "opts": [
+    "Toothbrushes",
+    "Computers",
+    "Signs"
+   ],
+   "a": 2,
+   "t": 284.73
+  },
+  {
+   "q": "What are workers worried about this year?",
+   "opts": [
+    "AI",
+    "Water",
+    "Growing up"
+   ],
+   "a": 0,
+   "t": 297.5
+  }
+ ]
 }

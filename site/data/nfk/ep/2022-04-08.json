@@ -347,20 +347,32 @@
  },
  "quiz": [
   {
-   "q": "How big was the frog? A: The size of a hand B: The size of a finger C: The size of a fingernail",
-   "opts": [],
+   "q": "How big was the frog?",
+   "opts": [
+    "The size of a hand",
+    "The size of a finger",
+    "The size of a fingernail"
+   ],
    "a": 2,
    "t": 242.14
   },
   {
-   "q": "Who found the frog? A: A teacher B: Some people who look after animals C: Some school children",
-   "opts": [],
+   "q": "Who found the frog?",
+   "opts": [
+    "A teacher",
+    "Some people who look after animals",
+    "Some school children"
+   ],
    "a": 2,
    "t": 255.79
   },
   {
-   "q": "What happened to the frog? A: A child ate it. B: People took it away. C: It went back home.",
-   "opts": [],
+   "q": "What happened to the frog?",
+   "opts": [
+    "A child ate it.",
+    "People took it away.",
+    "It went back home."
+   ],
    "a": 1,
    "t": 268.72
   }

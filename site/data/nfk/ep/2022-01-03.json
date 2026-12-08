@@ -330,20 +330,32 @@
  },
  "quiz": [
   {
-   "q": "Where did they find the potato called 'Doug'? A: In Australia B: In Taichung C: In New Zealand",
-   "opts": [],
+   "q": "Where did they find the potato called 'Doug'?",
+   "opts": [
+    "In Australia",
+    "In Taichung",
+    "In New Zealand"
+   ],
    "a": 2,
    "t": 243.48
   },
   {
-   "q": "How heavy is Doug the potato? A: About 8 kilos B: About 100 kilos C: About 80 kilos",
-   "opts": [],
+   "q": "How heavy is Doug the potato?",
+   "opts": [
+    "About 8 kilos",
+    "About 100 kilos",
+    "About 80 kilos"
+   ],
    "a": 0,
    "t": 255.97
   },
   {
-   "q": "Doug the potato is about the size of what? A: A small dog B: A small bus C: A big monkey",
-   "opts": [],
+   "q": "Doug the potato is about the size of what?",
+   "opts": [
+    "A small dog",
+    "A small bus",
+    "A big monkey"
+   ],
    "a": 0,
    "t": 269.99
   }

@@ -296,20 +296,32 @@
  },
  "quiz": [
   {
-   "q": "What is a 'flood'? A: Lots and lots of lollipops B: Lots and lots of water C: Lots and lots of panda bears",
-   "opts": [],
+   "q": "What is a 'flood'?",
+   "opts": [
+    "Lots and lots of lollipops",
+    "Lots and lots of water",
+    "Lots and lots of panda bears"
+   ],
    "a": 1,
    "t": 251.78
   },
   {
-   "q": "When do scientists think there will be more floods? A: When the planet gets bigger B: When the planet gets colder C: When the planet gets hotter",
-   "opts": [],
+   "q": "When do scientists think there will be more floods?",
+   "opts": [
+    "When the planet gets bigger",
+    "When the planet gets colder",
+    "When the planet gets hotter"
+   ],
    "a": 2,
    "t": 265.62
   },
   {
-   "q": "What video game are UK students playing to help them fight floods? A: Mountaincraft B: Rivercraft C: Skycraft",
-   "opts": [],
+   "q": "What video game are UK students playing to help them fight floods?",
+   "opts": [
+    "Mountaincraft",
+    "Rivercraft",
+    "Skycraft"
+   ],
    "a": 1,
    "t": 280.24
   }

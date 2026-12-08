@@ -320,20 +320,32 @@
  },
  "quiz": [
   {
-   "q": "When was the woman's video made? A: Last year B: Last month C: Last Christmas",
-   "opts": [],
+   "q": "When was the woman's video made?",
+   "opts": [
+    "Last year",
+    "Last month",
+    "Last Christmas"
+   ],
    "a": 1,
    "t": 250.98
   },
   {
-   "q": "How much money did the dog eat? A: 2000 U.S. Dollars B: 2 U.S. Dollars C: 200,000 U.S. Dollars",
-   "opts": [],
+   "q": "How much money did the dog eat?",
+   "opts": [
+    "2000 U.S. Dollars",
+    "2 U.S. Dollars",
+    "200,000 U.S. Dollars"
+   ],
    "a": 0,
    "t": 262.78
   },
   {
-   "q": "How did they fix some of the cash? A: Glue B: Safety pins C: Sticky tape",
-   "opts": [],
+   "q": "How did they fix some of the cash?",
+   "opts": [
+    "Glue",
+    "Safety pins",
+    "Sticky tape"
+   ],
    "a": 2,
    "t": 277.06
   }

@@ -6,6 +6,8 @@
  "en": "Taipei had big parades on two nights. People came from all over Taiwan and the world. Musicians played music. Dancers danced on the street. Three big elephants walked on the street with them! The elephants' heads slowly went up and down. Their big ears slowly moved. A rider sat on each elephant!",
  "rssTitle": "A Taipei Story with Elephants",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261105NK.mp3",
+ "show": "nfk",
+ "aligned": 0.929,
  "title": "A Taipei Story with Elephants",
  "story": [
   {
@@ -36,167 +38,191 @@
      "The second night was the 100th time the parade was done!",
      "People sang a birthday song!",
      "The artists made a Taipei story with their elephant puppets.",
-     "Taipei will remember these parades for a long, long time! ---------------------------------------------------------------------------------------------------------------- Vocabulary Did you see the mechanical elephants walking on the streets of Taipei?",
-     "1. night It's a nice night.",
-     "Let's go for a walk.",
-     "Sure.",
-     "I want to buy some fruit, too.",
-     "2. street There's a fruit shop on this street.",
-     "Oh, look!",
-     "Why are all those people here?",
-     "3. music There's a band!",
-     "I love this music.",
-     "Me too.",
-     "And people are dancing!",
-     "4. watch Let's watch them for a few minutes.",
-     "Okay.",
-     "We can buy fruit later.",
-     "Let's say it again: night street music watch ---------------------------------------------------------------------------------------------------------------- Quiz 1.",
-     "What kind of puppets were in the parade? a.",
-     "Musician and dancer puppets b.",
-     "Elephant and bird puppets c .",
-     "Tall giraffe puppets 2.",
-     "How many cities did this parade go to? a.",
-     "Eight b.",
-     "Eighteen c.",
-     "Thirty 3.",
-     "What was the parade about? a.",
-     "Taipei Zoo b.",
-     "France c.",
-     "Lin Wang Answers"
-    ],
-    [
-     "1. b 2. c 3. a"
+     "Taipei will remember these parades for a long, long time!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     20.52,
-     25.02,
-     29.08,
-     32.98
+     20.16,
+     24.88,
+     29.15,
+     33.42
     ],
     [
-     35.84,
-     40.92,
-     46.76,
-     49.96,
-     70.96,
-     73.7,
-     79.86,
-     84.46,
-     92.04,
-     95.5,
-     100.2,
-     106.64,
-     109.54,
-     136.44,
-     138.04,
-     144.66,
-     148.48,
-     154.64,
+     35.56,
+     40.78,
+     46.52,
+     49.94,
+     70.68,
+     73.56,
+     79.56,
+     84.38,
+     91.58,
+     95.36,
+     99.86,
+     106.86,
+     109.43,
+     136.32,
+     137.94,
+     144.5,
+     148.42,
+     154.4,
      157.58,
-     162.46,
-     175.94,
-     178.24,
-     182.98,
-     184.1,
-     191.86,
-     197.04,
-     200.44,
-     204.26,
-     209.46,
-     213.04,
-     215.74,
-     219.02,
-     227.1,
-     228.46,
-     234.9,
-     253.84,
-     257.08,
-     260.36,
-     263.08,
-     267.89,
-     271.11,
-     272.29,
-     276.96,
-     278.02,
-     280.74,
-     282.32,
-     284.42
-    ],
-    [
-     284.42
+     163.24
     ]
    ],
    "e": [
     [
-     24.51,
-     29.08,
-     32.35,
-     35.23
+     24.31,
+     29.15,
+     33.42,
+     35.05
     ],
     [
-     40.41,
-     46.11,
-     49.39,
-     53.09,
-     73.05,
-     79.29,
-     84.46,
-     91.29,
-     94.97,
-     99.29,
-     105.99,
-     108.89,
-     135.97,
-     138.04,
-     144.15,
-     147.91,
-     153.63,
-     156.99,
-     162.46,
-     172.93,
-     178.24,
-     179.83,
-     184.07,
-     186.93,
-     194.67,
-     199.47,
-     202.79,
-     207.95,
-     211.15,
-     214.63,
-     217.57,
-     225.49,
-     228.37,
-     230.31,
-     253.73,
-     257.08,
-     260.13,
-     263.01,
-     267.89,
-     271.11,
-     272.29,
-     274.0,
-     278.01,
-     280.67,
-     282.32,
-     284.13,
-     284.92
-    ],
-    [
-     288.42
+     40.27,
+     46.03,
+     49.25,
+     52.91,
+     72.93,
+     79.07,
+     84.38,
+     91.17,
+     94.69,
+     98.87,
+     105.87,
+     108.73,
+     113.07,
+     137.94,
+     144.03,
+     147.75,
+     153.51,
+     156.87,
+     162.73,
+     168.49
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "Vocabulary Did you see the mechanical elephants walking on the streets of Taipei?",
+  "items": [
+   {
+    "word": "night",
+    "zh": "",
+    "ex": [
+     {
+      "en": "It's a nice night.",
+      "zh": ""
+     },
+     {
+      "en": "Let's go for a walk.",
+      "zh": ""
+     },
+     {
+      "en": "Sure.",
+      "zh": ""
+     },
+     {
+      "en": "I want to buy some fruit, too.",
+      "zh": ""
+     }
+    ],
+    "t": 176.5
+   },
+   {
+    "word": "street",
+    "zh": "",
+    "ex": [
+     {
+      "en": "There's a fruit shop on this street.",
+      "zh": ""
+     },
+     {
+      "en": "Oh, look!",
+      "zh": ""
+     },
+     {
+      "en": "Why are all those people here?",
+      "zh": ""
+     }
+    ],
+    "t": 191.86
+   },
+   {
+    "word": "music",
+    "zh": "",
+    "ex": [
+     {
+      "en": "There's a band!",
+      "zh": ""
+     },
+     {
+      "en": "I love this music.",
+      "zh": ""
+     },
+     {
+      "en": "Me too.",
+      "zh": ""
+     },
+     {
+      "en": "And people are dancing!",
+      "zh": ""
+     }
+    ],
+    "t": 206.32
+   },
+   {
+    "word": "watch",
+    "zh": "",
+    "ex": [
+     {
+      "en": "Let's watch them for a few minutes.",
+      "zh": ""
+     },
+     {
+      "en": "Okay.",
+      "zh": ""
+     },
+     {
+      "en": "We can buy fruit later.",
+      "zh": ""
+     }
+    ],
+    "t": 222.24
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "aligned": 0.883
+ "quiz": [
+  {
+   "q": "What kind of puppets were in the parade?",
+   "opts": [
+    "Musician and dancer puppets",
+    "Elephant and bird puppets",
+    "Tall giraffe puppets"
+   ],
+   "a": 1,
+   "t": 253.6
+  },
+  {
+   "q": "How many cities did this parade go to?",
+   "opts": [
+    "Eight",
+    "Eighteen",
+    "Thirty"
+   ],
+   "a": 2,
+   "t": 267.83
+  },
+  {
+   "q": "What was the parade about?",
+   "opts": [
+    "Taipei Zoo",
+    "France",
+    "Lin Wang"
+   ],
+   "a": 0,
+   "t": 278.08
+  }
+ ]
 }

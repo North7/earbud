@@ -300,14 +300,22 @@
    "t": 255.73
   },
   {
-   "q": "What do people throw at Songkran? A: Water guns B: Big drums C: Lots of water",
-   "opts": [],
+   "q": "What do people throw at Songkran?",
+   "opts": [
+    "Water guns",
+    "Big drums",
+    "Lots of water"
+   ],
    "a": 2,
    "t": 268.14
   },
   {
-   "q": "Where do Buddhists go for Songkran? A: A mosque B: A church C: A temple",
-   "opts": [],
+   "q": "Where do Buddhists go for Songkran?",
+   "opts": [
+    "A mosque",
+    "A church",
+    "A temple"
+   ],
    "a": 2,
    "t": 280.91
   }

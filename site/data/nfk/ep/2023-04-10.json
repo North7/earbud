@@ -343,20 +343,32 @@
  },
  "quiz": [
   {
-   "q": "What are siblings? A: Parents and children B: Mothers and fathers C: Brothers and sisters",
-   "opts": [],
+   "q": "What are siblings?",
+   "opts": [
+    "Parents and children",
+    "Mothers and fathers",
+    "Brothers and sisters"
+   ],
    "a": 2,
    "t": 248.93
   },
   {
-   "q": "Where do Dacina and Traian live now? A: Romania B: Canada C: Colombia",
-   "opts": [],
+   "q": "Where do Dacina and Traian live now?",
+   "opts": [
+    "Romania",
+    "Canada",
+    "Colombia"
+   ],
    "a": 1,
    "t": 262.94
   },
   {
-   "q": "How do Dacina and Traian know they are siblings? A: They took a DNA test B: They are from Romania C: Their sons told them",
-   "opts": [],
+   "q": "How do Dacina and Traian know they are siblings?",
+   "opts": [
+    "They took a DNA test",
+    "They are from Romania",
+    "Their sons told them"
+   ],
    "a": 0,
    "t": 274.88
   }

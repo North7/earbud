@@ -290,20 +290,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of vehicle did the group rent? A: A cancelled airplane B: A tall ship C: A huge van",
-   "opts": [],
+   "q": "What kind of vehicle did the group rent?",
+   "opts": [
+    "A cancelled airplane",
+    "A tall ship",
+    "A huge van"
+   ],
    "a": 2,
    "t": 244.37
   },
   {
-   "q": "How far is the journey from Orlando to Knoxville? A: 640 miles B: 650 miles C: 1630 miles",
-   "opts": [],
+   "q": "How far is the journey from Orlando to Knoxville?",
+   "opts": [
+    "640 miles",
+    "650 miles",
+    "1630 miles"
+   ],
    "a": 1,
    "t": 257.88
   },
   {
-   "q": "How long did the journey take? A: 10 hours B: 2 hours C: 12 hours",
-   "opts": [],
+   "q": "How long did the journey take?",
+   "opts": [
+    "10 hours",
+    "2 hours",
+    "12 hours"
+   ],
    "a": 0,
    "t": 274.23
   }

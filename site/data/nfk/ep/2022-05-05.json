@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "Where did the scientists do their research? A: England B: Spain C: Canada",
-   "opts": [],
+   "q": "Where did the scientists do their research?",
+   "opts": [
+    "England",
+    "Spain",
+    "Canada"
+   ],
    "a": 1,
    "t": 250.19
   },
   {
-   "q": "How close must people live to a park to be healthier? A: 3 meters B: 30 meters C: 300 meters",
-   "opts": [],
+   "q": "How close must people live to a park to be healthier?",
+   "opts": [
+    "3 meters",
+    "30 meters",
+    "300 meters"
+   ],
    "a": 2,
    "t": 261.53
   },
   {
-   "q": "Why is living near a park probably healthier? A: It is quieter B: It is cleaner C: It is prettier",
-   "opts": [],
+   "q": "Why is living near a park probably healthier?",
+   "opts": [
+    "It is quieter",
+    "It is cleaner",
+    "It is prettier"
+   ],
    "a": 1,
    "t": 275.24
   }

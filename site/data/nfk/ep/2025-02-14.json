@@ -323,7 +323,7 @@
     "Teacher’s Day",
     "Children’s Day"
    ],
-   "a": -1,
+   "a": 0,
    "t": 259.34
   },
   {
@@ -333,7 +333,7 @@
     "10,000 kilometers",
     "10,000,000 kilometers"
    ],
-   "a": -1,
+   "a": 1,
    "t": 270.7
   },
   {
@@ -343,7 +343,7 @@
     "Thirty years",
     "Forty years"
    ],
-   "a": -1,
+   "a": 0,
    "t": 286.68
   }
  ],

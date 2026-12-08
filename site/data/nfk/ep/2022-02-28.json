@@ -283,20 +283,32 @@
  },
  "quiz": [
   {
-   "q": "What was the special jet fuel made from? A: A drink B: A meat C: A vegetable",
-   "opts": [],
+   "q": "What was the special jet fuel made from?",
+   "opts": [
+    "A drink",
+    "A meat",
+    "A vegetable"
+   ],
    "a": 2,
    "t": 240.76
   },
   {
-   "q": "What country did the plane fly in? A: The United States B: Canada C: Mexico",
-   "opts": [],
+   "q": "What country did the plane fly in?",
+   "opts": [
+    "The United States",
+    "Canada",
+    "Mexico"
+   ],
    "a": 0,
    "t": 252.8
   },
   {
-   "q": "What does \"make history\" mean? A: Study the past B: Do something for the first time C: Help the environment",
-   "opts": [],
+   "q": "What does \"make history\" mean?",
+   "opts": [
+    "Study the past",
+    "Do something for the first time",
+    "Help the environment"
+   ],
    "a": 1,
    "t": 264.58
   }

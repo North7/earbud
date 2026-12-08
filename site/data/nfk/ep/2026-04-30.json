@@ -6,6 +6,8 @@
  "en": "Wetlands are land covered in water. Taiwan has many wetlands. Go for a walk in one. You will lose your boots in the mud! Wetlands are full of life! Many animals and plants livethere.",
  "rssTitle": "Kigali Is Bringing Back Its Wetlands",
  "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260429NK.mp3",
+ "show": "nfk",
+ "aligned": 0.924,
  "title": "Kigali Is Bringing Back Its Wetlands",
  "story": [
   {
@@ -24,26 +26,26 @@
    "zh": "濕地是被水覆蓋的土地，有很多動物跟植物住在那裡！走在濕地上，只要一不小心鞋子就可能會陷在泥巴裡！",
    "t": [
     [
-     19.79,
+     19.89,
      23.07,
-     25.63,
-     27.71
+     24.69,
+     27.73
     ],
     [
-     30.65,
-     33.09
+     30.49,
+     33.07
     ]
    ],
    "e": [
     [
-     22.92,
-     25.08,
+     22.94,
+     24.69,
      27.4,
-     30.08
+     30.12
     ],
     [
-     32.86,
-     35.84
+     32.84,
+     35.8
     ]
    ]
   },
@@ -67,34 +69,34 @@
    "zh": "濕地能夠保護我們。下雨的時候雨水會被濕地吸收！但是，氣候變遷正在傷害濕地，降雨的時間跟雨量也都在改變。現在全世界大約四分之一的濕地已經消失，另外四分之一狀況不佳。",
    "t": [
     [
-     49.47,
-     51.53,
-     55.15
+     48.77,
+     50.89,
+     54.53
     ],
     [
-     57.21,
-     61.85
+     57.31,
+     61.79
     ],
     [
-     66.95,
-     69.21,
-     73.75
+     66.89,
+     69.17,
+     73.23
     ]
    ],
    "e": [
     [
-     51.24,
-     54.78,
-     57.21
+     50.89,
+     54.53,
+     57.31
     ],
     [
-     61.3,
-     66.54
+     61.26,
+     66.56
     ],
     [
      68.96,
-     72.84,
-     76.32
+     72.86,
+     76.3
     ]
    ]
   },
@@ -110,16 +112,16 @@
    "zh": "非洲國家盧安達的基加利市常常下大雨，也很容易發生洪水。洪水破壞房屋跟商店，也會傷害居民。",
    "t": [
     [
-     89.31,
-     104.87,
-     108.55,
-     111.91
+     88.94,
+     104.65,
+     108.83,
+     111.89
     ]
    ],
    "e": [
     [
-     104.87,
-     108.18,
+     104.65,
+     108.16,
      111.5,
      113.28
     ]
@@ -141,26 +143,26 @@
    "zh": "以前基加利有很多濕地，但都變成漁業跟農業用地。現在當地人想要濕地回來。他們建造小島、挖掘湖泊跟池塘，並且栽種植物，讓河流重新出現！",
    "t": [
     [
-     126.13,
+     126.47,
      129.19
     ],
     [
-     132.53,
-     137.09,
-     141.13,
-     143.39
+     132.71,
+     137.03,
+     140.95,
+     143.37
     ]
    ],
    "e": [
     [
      128.6,
-     132.2
+     132.22
     ],
     [
      136.78,
-     140.64,
-     142.86,
-     144.86
+     140.58,
+     143.22,
+     144.88
     ]
    ]
   },
@@ -176,18 +178,18 @@
    "zh": "其中一個濕地已經被救回來了！那裡有水、有生命、有森林，能有效減少洪水的發生。基加利預計今年還會再恢復五個濕地！",
    "t": [
     [
-     164.61,
+     163.53,
      168.15,
-     171.67,
-     173.93
+     171.59,
+     174.17
     ]
    ],
    "e": [
     [
      167.94,
-     171.36,
+     171.38,
      173.72,
-     177.5
+     177.52
     ]
    ]
   },
@@ -201,21 +203,98 @@
    "zh": "",
    "t": [
     [
-     193.69,
-     196.45
+     185.01,
+     195.85
     ]
    ],
    "e": [
     [
-     196.06,
-     199.04
+     195.85,
+     205.37
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "在非洲的基加利市，政府和人民合作搶救濕地。o island 島嶼。Going birdwatching next weekend? 下個周末要去賞鳥嗎?Yeah, this time we're heading to the Matsu islands. 對，這次我們要去馬祖。o water 水。Aren't those just tiny islands? 不就是很小的幾個島?Small, yeah, but packed with water birds. 是很小，但是有很多水鳥。o full 充滿的。I don't get it. What's so interesting about birds? 我真不懂，鳥怎麼會有趣?Just wait till you see them flying over the islands;你等看到牠們飛越小島就知道了，the whole place is so full of life!整個地方都生氣蓬勃!o rain 下雨。Okay, that does sound cool. 好吧，聽起來是很酷。And after a little rain, the birds will look for food. It's cute!而且下過雨牠們會找食物，很可愛。我們一起讀單字。island島嶼 water水 full充滿的 rain下雨",
-  "items": []
+  "intro": "在非洲的基加利市，政府和人民合作搶救濕地。",
+  "items": [
+   {
+    "word": "island",
+    "zh": "島嶼",
+    "ex": [
+     {
+      "en": "Going birdwatching next weekend?",
+      "zh": "下個周末要去賞鳥嗎?"
+     },
+     {
+      "en": "Yeah, this time we're heading to the Matsu islands.",
+      "zh": "對，這次我們要去馬祖。"
+     }
+    ],
+    "t": 205.37
+   },
+   {
+    "word": "water",
+    "zh": "水",
+    "ex": [
+     {
+      "en": "Aren't those just tiny islands?",
+      "zh": "不就是很小的幾個島?"
+     },
+     {
+      "en": "Small, yeah, but packed with water birds.",
+      "zh": "是很小，但是有很多水鳥。"
+     }
+    ],
+    "t": 219.95
+   },
+   {
+    "word": "full",
+    "zh": "充滿的",
+    "ex": [
+     {
+      "en": "I don't get it. What's so interesting about birds?",
+      "zh": "我真不懂，鳥怎麼會有趣?"
+     },
+     {
+      "en": "Just wait till you see them flying over the islands;",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你等看到牠們飛越小島就知道了，the whole place is so full of life!"
+     },
+     {
+      "en": "",
+      "zh": "整個地方都生氣蓬勃!"
+     }
+    ],
+    "t": 234.15
+   },
+   {
+    "word": "rain",
+    "zh": "下雨",
+    "ex": [
+     {
+      "en": "Okay, that does sound cool.",
+      "zh": "好吧，聽起來是很酷。"
+     },
+     {
+      "en": "And after a little rain, the birds will look for food. It's cute!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "而且下過雨牠們會找食物，很可愛。"
+     },
+     {
+      "en": "",
+      "zh": "我們一起讀單字。island島嶼 water水 full充滿的 rain下雨"
+     }
+    ],
+    "t": 254.73
+   }
+  ]
  },
  "quiz": [
   {
@@ -226,7 +305,7 @@
     "Land covered with life"
    ],
    "a": 0,
-   "t": 286.23
+   "t": 286.31
   },
   {
    "q": "What is hurting wetlands?",
@@ -236,7 +315,7 @@
     "Animals"
    ],
    "a": 1,
-   "t": 300.31
+   "t": 300.33
   },
   {
    "q": "Where is Kigali?",
@@ -246,9 +325,7 @@
     "Russia"
    ],
    "a": 1,
-   "t": 311.58
+   "t": 311.26
   }
- ],
- "show": "nfk",
- "aligned": 0.929
+ ]
 }

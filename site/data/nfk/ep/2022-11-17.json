@@ -303,20 +303,32 @@
  },
  "quiz": [
   {
-   "q": "What animals can you see in the jungle? A: Black bears B: Toucan birds C: African elephants",
-   "opts": [],
+   "q": "What animals can you see in the jungle?",
+   "opts": [
+    "Black bears",
+    "Toucan birds",
+    "African elephants"
+   ],
    "a": 1,
    "t": 239.75
   },
   {
-   "q": "What people live along the trail? A: French people B: Korean people C: Mayan people",
-   "opts": [],
+   "q": "What people live along the trail?",
+   "opts": [
+    "French people",
+    "Korean people",
+    "Mayan people"
+   ],
    "a": 2,
    "t": 252.9
   },
   {
-   "q": "How many days does the trail take to finish? A: One day B: Three days C: Five days",
-   "opts": [],
+   "q": "How many days does the trail take to finish?",
+   "opts": [
+    "One day",
+    "Three days",
+    "Five days"
+   ],
    "a": 2,
    "t": 266.22
   }

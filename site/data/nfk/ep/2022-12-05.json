@@ -307,20 +307,32 @@
  },
  "quiz": [
   {
-   "q": "What does \"conservation\" mean? A: Using something B: Saving something C: Wasting something",
-   "opts": [],
+   "q": "What does \"conservation\" mean?",
+   "opts": [
+    "Using something",
+    "Saving something",
+    "Wasting something"
+   ],
    "a": 1,
    "t": 244.63
   },
   {
-   "q": "How much have animal populations gone down? A: 7 percent B: 17 percent C: 70 percent",
-   "opts": [],
+   "q": "How much have animal populations gone down?",
+   "opts": [
+    "7 percent",
+    "17 percent",
+    "70 percent"
+   ],
    "a": 2,
    "t": 256.56
   },
   {
-   "q": "Which environmental problem is NOT mentioned? A: Pollution B: Cutting down trees C: Plastic in the ocean",
-   "opts": [],
+   "q": "Which environmental problem is NOT mentioned?",
+   "opts": [
+    "Pollution",
+    "Cutting down trees",
+    "Plastic in the ocean"
+   ],
    "a": 2,
    "t": 270.0
   }

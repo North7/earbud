@@ -301,20 +301,32 @@
  },
  "quiz": [
   {
-   "q": "What does the ozone layer do? A: It makes the air dirty B: It makes problems with our skin C: It keeps us safe from the sun",
-   "opts": [],
+   "q": "What does the ozone layer do?",
+   "opts": [
+    "It makes the air dirty",
+    "It makes problems with our skin",
+    "It keeps us safe from the sun"
+   ],
    "a": 2,
    "t": 243.53
   },
   {
-   "q": "What made the hole in the ozone layer? A: Pollution B: The sun C: Clouds",
-   "opts": [],
+   "q": "What made the hole in the ozone layer?",
+   "opts": [
+    "Pollution",
+    "The sun",
+    "Clouds"
+   ],
    "a": 0,
    "t": 258.36
   },
   {
-   "q": "What is the great news about the ozone layer? A: It is getting bigger B: It is not changing C: It is healing",
-   "opts": [],
+   "q": "What is the great news about the ozone layer?",
+   "opts": [
+    "It is getting bigger",
+    "It is not changing",
+    "It is healing"
+   ],
    "a": 2,
    "t": 269.84
   }

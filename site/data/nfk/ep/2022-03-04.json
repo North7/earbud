@@ -284,20 +284,32 @@
  },
  "quiz": [
   {
-   "q": "What is the third-most popular type of pet? A: Dogs B: Fish C: Giraffes",
-   "opts": [],
+   "q": "What is the third-most popular type of pet?",
+   "opts": [
+    "Dogs",
+    "Fish",
+    "Giraffes"
+   ],
    "a": 1,
    "t": 239.96
   },
   {
-   "q": "Which of these does a pet fish need? A: A filter B: A bikini C: A towel",
-   "opts": [],
+   "q": "Which of these does a pet fish need?",
+   "opts": [
+    "A filter",
+    "A bikini",
+    "A towel"
+   ],
    "a": 0,
    "t": 253.62
   },
   {
-   "q": "What should you not do to a pet fish? A: Put them in a fish bowl B: Feed them C: Give them water",
-   "opts": [],
+   "q": "What should you not do to a pet fish?",
+   "opts": [
+    "Put them in a fish bowl",
+    "Feed them",
+    "Give them water"
+   ],
    "a": 0,
    "t": 266.18
   }

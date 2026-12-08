@@ -289,20 +289,32 @@
  },
  "quiz": [
   {
-   "q": "What is the name of the bird in the story? A: The Crossfit B: The Crosseye C: The Crossbill",
-   "opts": [],
+   "q": "What is the name of the bird in the story?",
+   "opts": [
+    "The Crossfit",
+    "The Crosseye",
+    "The Crossbill"
+   ],
    "a": 2,
    "t": 247.44
   },
   {
-   "q": "Why are these birds red? A: They eat red things, and their food turns their feathers red B: They paint themselves red C: They eat red birds, so they turn red too",
-   "opts": [],
+   "q": "Why are these birds red?",
+   "opts": [
+    "They eat red things, and their food turns their feathers red",
+    "They paint themselves red",
+    "They eat red birds, so they turn red too"
+   ],
    "a": 0,
    "t": 258.96
   },
   {
-   "q": "Why are some of the male birds more red? A: They eat more red food B: They sleep more C: They exercise more",
-   "opts": [],
+   "q": "Why are some of the male birds more red?",
+   "opts": [
+    "They eat more red food",
+    "They sleep more",
+    "They exercise more"
+   ],
    "a": 2,
    "t": 275.73
   }

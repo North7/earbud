@@ -378,20 +378,32 @@
  },
  "quiz": [
   {
-   "q": "What does \"barefoot\" mean? A: Wearing socks but no shoes. B: Wearing nothing on the feet. C: Wearing shoes but no socks.",
-   "opts": [],
+   "q": "What does \"barefoot\" mean?",
+   "opts": [
+    "Wearing socks but no shoes.",
+    "Wearing nothing on the feet.",
+    "Wearing shoes but no socks."
+   ],
    "a": 1,
    "t": 245.55
   },
   {
-   "q": "Why does George Woodville go barefoot? A: He likes it. B: His doctor told him to do it. C: He has no money for shoes.",
-   "opts": [],
+   "q": "Why does George Woodville go barefoot?",
+   "opts": [
+    "He likes it.",
+    "His doctor told him to do it.",
+    "He has no money for shoes."
+   ],
    "a": 0,
    "t": 260.89
   },
   {
-   "q": "What bad thing happened to George? A: He stepped on some glass. B: He lost his shoes. C: He got really sick.",
-   "opts": [],
+   "q": "What bad thing happened to George?",
+   "opts": [
+    "He stepped on some glass.",
+    "He lost his shoes.",
+    "He got really sick."
+   ],
    "a": 0,
    "t": 274.87
   }

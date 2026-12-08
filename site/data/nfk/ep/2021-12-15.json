@@ -283,20 +283,32 @@
  },
  "quiz": [
   {
-   "q": "How do elephants drink water? A: They drink it through their trunk like a straw. B: They suck it into their trunk and put it in their mouth. C: They blow into the water and catch it with their mouth.",
-   "opts": [],
+   "q": "How do elephants drink water?",
+   "opts": [
+    "They drink it through their trunk like a straw.",
+    "They suck it into their trunk and put it in their mouth.",
+    "They blow into the water and catch it with their mouth."
+   ],
    "a": 1,
    "t": 236.25
   },
   {
-   "q": "What is the name of the elephant that scientists studied? A: Kelly B: Sally C: Betty",
-   "opts": [],
+   "q": "What is the name of the elephant that scientists studied?",
+   "opts": [
+    "Kelly",
+    "Sally",
+    "Betty"
+   ],
    "a": 0,
    "t": 255.88
   },
   {
-   "q": "Why are scientists interested in elephant trunks? A: To make elephants more healthy B: To make better robots C: To help elephants drink water better",
-   "opts": [],
+   "q": "Why are scientists interested in elephant trunks?",
+   "opts": [
+    "To make elephants more healthy",
+    "To make better robots",
+    "To help elephants drink water better"
+   ],
    "a": 1,
    "t": 268.48
   }

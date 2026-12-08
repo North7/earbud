@@ -312,21 +312,33 @@
  },
  "quiz": [
   {
-   "q": "What is \"litter\"? A: Something to send to Santa Claus B: A kind of bird C: Garbage people throw on the ground",
-   "opts": [],
-   "a": -1,
+   "q": "What is \"litter\"?",
+   "opts": [
+    "Something to send to Santa Claus",
+    "A kind of bird",
+    "Garbage people throw on the ground"
+   ],
+   "a": 2,
    "t": 247.54
   },
   {
-   "q": "Where are they teaching crows to clean-up the streets? A: Sweden B: Switzerland C: Swaziland",
-   "opts": [],
-   "a": -1,
+   "q": "Where are they teaching crows to clean-up the streets?",
+   "opts": [
+    "Sweden",
+    "Switzerland",
+    "Swaziland"
+   ],
+   "a": 0,
    "t": 261.17
   },
   {
-   "q": "How smart are crows? A: As smart as a dog! B: As smart as the American president! C: As smart as a 7-year-old child",
-   "opts": [],
-   "a": -1,
+   "q": "How smart are crows?",
+   "opts": [
+    "As smart as a dog!",
+    "As smart as the American president!",
+    "As smart as a 7-year-old child"
+   ],
+   "a": 2,
    "t": 273.5
   }
  ],

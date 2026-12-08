@@ -333,20 +333,32 @@
  },
  "quiz": [
   {
-   "q": "What is true about the story? A: It comes from a movie B: It is a true story. C: It happened many years ago.",
-   "opts": [],
+   "q": "What is true about the story?",
+   "opts": [
+    "It comes from a movie",
+    "It is a true story.",
+    "It happened many years ago."
+   ],
    "a": 1,
    "t": 242.29
   },
   {
-   "q": "Where did the plane crash? A: Near a train station B: On some train tracks C: On top of a train",
-   "opts": [],
+   "q": "Where did the plane crash?",
+   "opts": [
+    "Near a train station",
+    "On some train tracks",
+    "On top of a train"
+   ],
    "a": 1,
    "t": 255.85
   },
   {
-   "q": "How badly was the pilot hurt in the accident? A: He was killed B: He was hurt very badly C: He was hurt only a little",
-   "opts": [],
+   "q": "How badly was the pilot hurt in the accident?",
+   "opts": [
+    "He was killed",
+    "He was hurt very badly",
+    "He was hurt only a little"
+   ],
    "a": 2,
    "t": 268.77
   }

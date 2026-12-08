@@ -302,20 +302,32 @@
  },
  "quiz": [
   {
-   "q": "How much popcorn did the young people get? A: 6100 liters B: 16000 liters C: 1600 liters",
-   "opts": [],
+   "q": "How much popcorn did the young people get?",
+   "opts": [
+    "6100 liters",
+    "16000 liters",
+    "1600 liters"
+   ],
    "a": 2,
    "t": 256.14
   },
   {
-   "q": "How did they carry the popcorn bucket away? A: With their hands B: With a truck C: With a helicopter",
-   "opts": [],
+   "q": "How did they carry the popcorn bucket away?",
+   "opts": [
+    "With their hands",
+    "With a truck",
+    "With a helicopter"
+   ],
    "a": 1,
    "t": 271.57
   },
   {
-   "q": "Who did the young people give the popcorn to? A: Their family B: Their classmates C: Homeless people",
-   "opts": [],
+   "q": "Who did the young people give the popcorn to?",
+   "opts": [
+    "Their family",
+    "Their classmates",
+    "Homeless people"
+   ],
    "a": 2,
    "t": 284.84
   }

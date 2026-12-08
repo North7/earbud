@@ -310,20 +310,32 @@
  },
  "quiz": [
   {
-   "q": "Where does rain come from? A: The sun B: The moon C: The clouds",
-   "opts": [],
+   "q": "Where does rain come from?",
+   "opts": [
+    "The sun",
+    "The moon",
+    "The clouds"
+   ],
    "a": 2,
    "t": 252.53
   },
   {
-   "q": "How can we make clouds rain? A: Burn them with fire B: Tell them \"more rain please\" C: Zap them with electricity",
-   "opts": [],
+   "q": "How can we make clouds rain?",
+   "opts": [
+    "Burn them with fire",
+    "Tell them \"more rain please\"",
+    "Zap them with electricity"
+   ],
    "a": 2,
    "t": 263.27
   },
   {
-   "q": "When do clouds become rain? A: When they get too heavy B: When they get too light C: When they get too sad",
-   "opts": [],
+   "q": "When do clouds become rain?",
+   "opts": [
+    "When they get too heavy",
+    "When they get too light",
+    "When they get too sad"
+   ],
    "a": 0,
    "t": 277.03
   }

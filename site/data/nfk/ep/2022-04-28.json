@@ -326,20 +326,32 @@
  },
  "quiz": [
   {
-   "q": "What is true about the shield? A: It is made of metal. B: It is very heavy. C: It easy to carry.",
-   "opts": [],
+   "q": "What is true about the shield?",
+   "opts": [
+    "It is made of metal.",
+    "It is very heavy.",
+    "It easy to carry."
+   ],
    "a": 2,
    "t": 250.44
   },
   {
-   "q": "How many sizes does the shield come in? A: 1 B: 2 C: 3",
-   "opts": [],
+   "q": "How many sizes does the shield come in?",
+   "opts": [
+    "1",
+    "2",
+    "3"
+   ],
    "a": 1,
    "t": 263.33
   },
   {
-   "q": "When does the shield work the best? A: When it is sunny B: On cloudy days C: At night",
-   "opts": [],
+   "q": "When does the shield work the best?",
+   "opts": [
+    "When it is sunny",
+    "On cloudy days",
+    "At night"
+   ],
    "a": 0,
    "t": 274.41
   }

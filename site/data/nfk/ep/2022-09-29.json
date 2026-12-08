@@ -295,20 +295,32 @@
  },
  "quiz": [
   {
-   "q": "Where are the wings of the Switchblade hidden? A: On top of the car B: On the sides of the car C: Under the car",
-   "opts": [],
+   "q": "Where are the wings of the Switchblade hidden?",
+   "opts": [
+    "On top of the car",
+    "On the sides of the car",
+    "Under the car"
+   ],
    "a": 2,
    "t": 249.62
   },
   {
-   "q": "How fast can the Switchblade travel on land? A: 305 kilometers an hour B: 400 kilometers an hour C: 200 kilometers an hour",
-   "opts": [],
+   "q": "How fast can the Switchblade travel on land?",
+   "opts": [
+    "305 kilometers an hour",
+    "400 kilometers an hour",
+    "200 kilometers an hour"
+   ],
    "a": 2,
    "t": 262.18
   },
   {
-   "q": "How many wheels will the Switchblade have? A: 2 B: 3 C: 4",
-   "opts": [],
+   "q": "How many wheels will the Switchblade have?",
+   "opts": [
+    "2",
+    "3",
+    "4"
+   ],
    "a": 1,
    "t": 277.82
   }

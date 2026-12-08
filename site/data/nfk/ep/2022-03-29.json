@@ -293,21 +293,33 @@
  },
  "quiz": [
   {
-   "q": "Where is the zoo in the story? A: In Tainan B: In Thailand C: In Muzha",
-   "opts": [],
-   "a": -1,
+   "q": "Where is the zoo in the story?",
+   "opts": [
+    "In Tainan",
+    "In Thailand",
+    "In Muzha"
+   ],
+   "a": 1,
    "t": 241.38
   },
   {
-   "q": "Why was the zoo closed? A: Because the penguins don't like people B: Because of COVID-19 C: Because the South Pole is too cold",
-   "opts": [],
-   "a": -1,
+   "q": "Why was the zoo closed?",
+   "opts": [
+    "Because the penguins don't like people",
+    "Because of COVID-19",
+    "Because the South Pole is too cold"
+   ],
+   "a": 1,
    "t": 254.62
   },
   {
-   "q": "What did the zookeepers say about the penguins? A: They said the penguins missed people B: They said the penguins wanted to eat strawberries C: They said the monkeys were angry at the penguins",
-   "opts": [],
-   "a": -1,
+   "q": "What did the zookeepers say about the penguins?",
+   "opts": [
+    "They said the penguins missed people",
+    "They said the penguins wanted to eat strawberries",
+    "They said the monkeys were angry at the penguins"
+   ],
+   "a": 0,
    "t": 269.83
   }
  ],

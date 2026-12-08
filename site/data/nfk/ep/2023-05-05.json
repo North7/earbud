@@ -298,20 +298,32 @@
  },
  "quiz": [
   {
-   "q": "What is a drone? A: A new cellphone B: A kind of car C: A machine that can fly",
-   "opts": [],
+   "q": "What is a drone?",
+   "opts": [
+    "A new cellphone",
+    "A kind of car",
+    "A machine that can fly"
+   ],
    "a": 2,
    "t": 242.41
   },
   {
-   "q": "Where does Casey live? A: Origin B: Oregon C: Oregano",
-   "opts": [],
+   "q": "Where does Casey live?",
+   "opts": [
+    "Origin",
+    "Oregon",
+    "Oregano"
+   ],
    "a": 1,
    "t": 256.48
   },
   {
-   "q": "What is Casey's job? A: Mountain climber B: Driver C: Photographer",
-   "opts": [],
+   "q": "What is Casey's job?",
+   "opts": [
+    "Mountain climber",
+    "Driver",
+    "Photographer"
+   ],
    "a": 2,
    "t": 269.07
   }

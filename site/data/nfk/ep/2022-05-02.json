@@ -301,20 +301,32 @@
  },
  "quiz": [
   {
-   "q": "Why do toads move so slowly? A: They are unfit B: They are lazy C: They have short legs",
-   "opts": [],
+   "q": "Why do toads move so slowly?",
+   "opts": [
+    "They are unfit",
+    "They are lazy",
+    "They have short legs"
+   ],
    "a": 2,
    "t": 249.51
   },
   {
-   "q": "How long is the road closed for toads? A: A week B: A month C: About half a year",
-   "opts": [],
+   "q": "How long is the road closed for toads?",
+   "opts": [
+    "A week",
+    "A month",
+    "About half a year"
+   ],
    "a": 1,
    "t": 262.0
   },
   {
-   "q": "What is a frog's skin like? A: It is smooth, like a tomato B: It is rough, like a melon C: It is made of plastic, like a coca cola bottle",
-   "opts": [],
+   "q": "What is a frog's skin like?",
+   "opts": [
+    "It is smooth, like a tomato",
+    "It is rough, like a melon",
+    "It is made of plastic, like a coca cola bottle"
+   ],
    "a": 0,
    "t": 273.67
   }

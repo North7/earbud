@@ -292,20 +292,32 @@
  },
  "quiz": [
   {
-   "q": "What can mosquitoes do? A: Eat pizza B: See and smell people C: Read books",
-   "opts": [],
+   "q": "What can mosquitoes do?",
+   "opts": [
+    "Eat pizza",
+    "See and smell people",
+    "Read books"
+   ],
    "a": 1,
    "t": 242.73
   },
   {
-   "q": "What did scientists learn about mosquitoes? A: They like some people's smell B: They like some people's hair C: They like some people's shoes",
-   "opts": [],
+   "q": "What did scientists learn about mosquitoes?",
+   "opts": [
+    "They like some people's smell",
+    "They like some people's hair",
+    "They like some people's shoes"
+   ],
    "a": 0,
    "t": 255.49
   },
   {
-   "q": "What are scientists trying to do? A: Cover people's smell B: See people in the dark C: Talk to mosquitoes",
-   "opts": [],
+   "q": "What are scientists trying to do?",
+   "opts": [
+    "Cover people's smell",
+    "See people in the dark",
+    "Talk to mosquitoes"
+   ],
    "a": 0,
    "t": 272.09
   }

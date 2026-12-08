@@ -261,20 +261,32 @@
  },
  "quiz": [
   {
-   "q": "Why do elephants come into some villages in Africa? A: They want to say 'hello.' B: They are looking for other elephants C: They want to find food",
-   "opts": [],
+   "q": "Why do elephants come into some villages in Africa?",
+   "opts": [
+    "They want to say 'hello.'",
+    "They are looking for other elephants",
+    "They want to find food"
+   ],
    "a": 2,
    "t": 232.56
   },
   {
-   "q": "Why are elephants afraid of bees? A: They don't like that buzzing sound B: The bees take the elephants' food C: The bees sting them...sometimes in their trunks!",
-   "opts": [],
+   "q": "Why are elephants afraid of bees?",
+   "opts": [
+    "They don't like that buzzing sound",
+    "The bees take the elephants' food",
+    "The bees sting them...sometimes in their trunks!"
+   ],
    "a": 2,
    "t": 249.33
   },
   {
-   "q": "How did people stop elephants from coming into villages? A: They made a fence with boxes of bees on it B: They screamed really loudly C: They put up a sign saying, \"No Elephants!\"",
-   "opts": [],
+   "q": "How did people stop elephants from coming into villages?",
+   "opts": [
+    "They made a fence with boxes of bees on it",
+    "They screamed really loudly",
+    "They put up a sign saying, \"No Elephants!\""
+   ],
    "a": 0,
    "t": 267.52
   }

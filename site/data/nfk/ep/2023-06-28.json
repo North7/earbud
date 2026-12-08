@@ -272,20 +272,32 @@
  },
  "quiz": [
   {
-   "q": "How many American students came to Taiwan? A: 9 B: 19 C: 90",
-   "opts": [],
+   "q": "How many American students came to Taiwan?",
+   "opts": [
+    "9",
+    "19",
+    "90"
+   ],
    "a": 0,
    "t": 237.52
   },
   {
-   "q": "What made the students think Taiwan's cities like nature? A: Tall buildings B: Trees growing freely C: Parks",
-   "opts": [],
+   "q": "What made the students think Taiwan's cities like nature?",
+   "opts": [
+    "Tall buildings",
+    "Trees growing freely",
+    "Parks"
+   ],
    "a": 1,
    "t": 250.64
   },
   {
-   "q": "What did people do when a student made a mistake in Chinese? A: Got angry B: Helped the student C: Said it wasn't okay",
-   "opts": [],
+   "q": "What did people do when a student made a mistake in Chinese?",
+   "opts": [
+    "Got angry",
+    "Helped the student",
+    "Said it wasn't okay"
+   ],
    "a": 1,
    "t": 266.2
   }

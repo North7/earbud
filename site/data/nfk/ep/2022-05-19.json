@@ -302,20 +302,32 @@
  },
  "quiz": [
   {
-   "q": "What animal is mentioned in this story? A: Cats B: Dogs C: Gerbils",
-   "opts": [],
+   "q": "What animal is mentioned in this story?",
+   "opts": [
+    "Cats",
+    "Dogs",
+    "Gerbils"
+   ],
    "a": 1,
    "t": 242.2
   },
   {
-   "q": "What does the study in this story say? A: Dogs probably feel sad like people do B: Dogs have no emotions C: Dogs are smarter than cats",
-   "opts": [],
+   "q": "What does the study in this story say?",
+   "opts": [
+    "Dogs probably feel sad like people do",
+    "Dogs have no emotions",
+    "Dogs are smarter than cats"
+   ],
    "a": 0,
    "t": 254.4
   },
   {
-   "q": "What should people do to help dogs feel better? A: Spend more time with them B: Leave them alone C: People can't make them feel better",
-   "opts": [],
+   "q": "What should people do to help dogs feel better?",
+   "opts": [
+    "Spend more time with them",
+    "Leave them alone",
+    "People can't make them feel better"
+   ],
    "a": 0,
    "t": 270.32
   }

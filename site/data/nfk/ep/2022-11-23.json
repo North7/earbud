@@ -269,20 +269,32 @@
  },
  "quiz": [
   {
-   "q": "What are horse's shoes made from? A: Metal B: Rubber C: Leather",
-   "opts": [],
+   "q": "What are horse's shoes made from?",
+   "opts": [
+    "Metal",
+    "Rubber",
+    "Leather"
+   ],
    "a": 0,
    "t": 249.22
   },
   {
-   "q": "What do horses have instead of feet? A: Hands B: Wheels C: Hooves",
-   "opts": [],
+   "q": "What do horses have instead of feet?",
+   "opts": [
+    "Hands",
+    "Wheels",
+    "Hooves"
+   ],
    "a": 2,
    "t": 259.68
   },
   {
-   "q": "How much does one horse sneaker cost? A: $40,000 NT B: $160,000 NT C: $60,000 NT",
-   "opts": [],
+   "q": "How much does one horse sneaker cost?",
+   "opts": [
+    "$40,000 NT",
+    "$160,000 NT",
+    "$60,000 NT"
+   ],
    "a": 0,
    "t": 272.46
   }

@@ -321,20 +321,32 @@
  },
  "quiz": [
   {
-   "q": "What is this story mostly about? A: The most popular type of steak B: A steak that was made with no meat C: The problems with eating beef",
-   "opts": [],
+   "q": "What is this story mostly about?",
+   "opts": [
+    "The most popular type of steak",
+    "A steak that was made with no meat",
+    "The problems with eating beef"
+   ],
    "a": 1,
    "t": 245.8
   },
   {
-   "q": "Which ingredient did the university NOT use to make steaks? A: A vegetable B: Cow meat C: An egg",
-   "opts": [],
+   "q": "Which ingredient did the university NOT use to make steaks?",
+   "opts": [
+    "A vegetable",
+    "Cow meat",
+    "An egg"
+   ],
    "a": 1,
    "t": 261.46
   },
   {
-   "q": "Which texture of food is best for very old people? A: Soft B: Medium C: Hard",
-   "opts": [],
+   "q": "Which texture of food is best for very old people?",
+   "opts": [
+    "Soft",
+    "Medium",
+    "Hard"
+   ],
    "a": 0,
    "t": 274.79
   }

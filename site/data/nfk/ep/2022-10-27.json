@@ -271,20 +271,32 @@
  },
  "quiz": [
   {
-   "q": "What did the worker find? A: A cow B: A mammoth C: A dinosaur",
-   "opts": [],
+   "q": "What did the worker find?",
+   "opts": [
+    "A cow",
+    "A mammoth",
+    "A dinosaur"
+   ],
    "a": 1,
    "t": 245.64
   },
   {
-   "q": "How old was the animal? A: Ten thousand years old B: Thirty thousand years old C: A million years old",
-   "opts": [],
+   "q": "How old was the animal?",
+   "opts": [
+    "Ten thousand years old",
+    "Thirty thousand years old",
+    "A million years old"
+   ],
    "a": 1,
    "t": 257.59
   },
   {
-   "q": "What did scientists learn about the animal? A: It was a baby girl B: It was a momma C: It was a teenager",
-   "opts": [],
+   "q": "What did scientists learn about the animal?",
+   "opts": [
+    "It was a baby girl",
+    "It was a momma",
+    "It was a teenager"
+   ],
    "a": 0,
    "t": 272.39
   }

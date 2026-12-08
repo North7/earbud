@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "Do people always know when someone is lying? A: Yes! People always know. B: No, but moms and dads usually know. C: No! Scientists say no one is good at knowing when someone is lying.",
-   "opts": [],
+   "q": "Do people always know when someone is lying?",
+   "opts": [
+    "Yes! People always know.",
+    "No, but moms and dads usually know.",
+    "No! Scientists say no one is good at knowing when someone is lying."
+   ],
    "a": 2,
    "t": 230.22
   },
   {
-   "q": "What does a new computer use to catch liars? A: A sticker you put on someone's face B: A hat you put on someone's head C: A fish you put on someone's shoulder",
-   "opts": [],
+   "q": "What does a new computer use to catch liars?",
+   "opts": [
+    "A sticker you put on someone's face",
+    "A hat you put on someone's head",
+    "A fish you put on someone's shoulder"
+   ],
    "a": 0,
    "t": 251.06
   },
   {
-   "q": "How often can the computer catch a liar? A: More than 70% of the time B: More than 10% of the time C: More than 100% of the time",
-   "opts": [],
+   "q": "How often can the computer catch a liar?",
+   "opts": [
+    "More than 70% of the time",
+    "More than 10% of the time",
+    "More than 100% of the time"
+   ],
    "a": 0,
    "t": 269.24
   }

@@ -298,20 +298,32 @@
  },
  "quiz": [
   {
-   "q": "What is this story mostly about? A: Mission Impossible B: A station in space C: A movie shot in space",
-   "opts": [],
+   "q": "What is this story mostly about?",
+   "opts": [
+    "Mission Impossible",
+    "A station in space",
+    "A movie shot in space"
+   ],
    "a": 2,
    "t": 239.32
   },
   {
-   "q": "When did the actor and director go into space? A: In September B: In October C: In November",
-   "opts": [],
+   "q": "When did the actor and director go into space?",
+   "opts": [
+    "In September",
+    "In October",
+    "In November"
+   ],
    "a": 1,
    "t": 256.07
   },
   {
-   "q": "How long did they spend in space? A: One week B: 12 days C: 20 days",
-   "opts": [],
+   "q": "How long did they spend in space?",
+   "opts": [
+    "One week",
+    "12 days",
+    "20 days"
+   ],
    "a": 1,
    "t": 269.92
   }

@@ -252,20 +252,32 @@
  },
  "quiz": [
   {
-   "q": "Which city hosts the Rio Carnival every year? A: Rio Verde B: Rio Branco C: Rio de Janeiro",
-   "opts": [],
+   "q": "Which city hosts the Rio Carnival every year?",
+   "opts": [
+    "Rio Verde",
+    "Rio Branco",
+    "Rio de Janeiro"
+   ],
    "a": 2,
    "t": 242.68
   },
   {
-   "q": "What is the biggest dance in Brazil? A: Salsa B: Samba C: Rhumba",
-   "opts": [],
+   "q": "What is the biggest dance in Brazil?",
+   "opts": [
+    "Salsa",
+    "Samba",
+    "Rhumba"
+   ],
    "a": 1,
    "t": 256.64
   },
   {
-   "q": "How many times has Brazil won the FIFA World Cup? A: 3 B: 4 C: 5",
-   "opts": [],
+   "q": "How many times has Brazil won the FIFA World Cup?",
+   "opts": [
+    "3",
+    "4",
+    "5"
+   ],
    "a": 2,
    "t": 268.48
   }

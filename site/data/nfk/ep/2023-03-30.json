@@ -269,20 +269,32 @@
  },
  "quiz": [
   {
-   "q": "What do bald men have? A: No hair B: Lots of hair C: Long hair",
-   "opts": [],
+   "q": "What do bald men have?",
+   "opts": [
+    "No hair",
+    "Lots of hair",
+    "Long hair"
+   ],
    "a": 0,
    "t": 247.15
   },
   {
-   "q": "Where is the bald men's tournament held? A: Tokyo B: Tsuruta C: Tsuruga",
-   "opts": [],
+   "q": "Where is the bald men's tournament held?",
+   "opts": [
+    "Tokyo",
+    "Tsuruta",
+    "Tsuruga"
+   ],
    "a": 1,
    "t": 258.71
   },
   {
-   "q": "What do bald men need to play this sport? A: Hair B: Two teams and a rope C: Two suction cups and string",
-   "opts": [],
+   "q": "What do bald men need to play this sport?",
+   "opts": [
+    "Hair",
+    "Two teams and a rope",
+    "Two suction cups and string"
+   ],
    "a": 2,
    "t": 270.5
   }

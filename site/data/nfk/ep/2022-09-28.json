@@ -283,20 +283,32 @@
  },
  "quiz": [
   {
-   "q": "Why did the subway system hire the man with a hawk? A: To keep people safe from pigeon poo B: To make people laugh C: To get more people to ride the subway",
-   "opts": [],
+   "q": "Why did the subway system hire the man with a hawk?",
+   "opts": [
+    "To keep people safe from pigeon poo",
+    "To make people laugh",
+    "To get more people to ride the subway"
+   ],
    "a": 0,
    "t": 236.44
   },
   {
-   "q": "What does the hawk do? A: It eats pigeons B: It scares pigeons C: It eats food so pigeons can't get it",
-   "opts": [],
+   "q": "What does the hawk do?",
+   "opts": [
+    "It eats pigeons",
+    "It scares pigeons",
+    "It eats food so pigeons can't get it"
+   ],
    "a": 1,
    "t": 253.32
   },
   {
-   "q": "Why does the man feed the hawk lots of food and treats? A: So it works harder B: So it doesn't bite the man C: So it doesn't eat pigeons",
-   "opts": [],
+   "q": "Why does the man feed the hawk lots of food and treats?",
+   "opts": [
+    "So it works harder",
+    "So it doesn't bite the man",
+    "So it doesn't eat pigeons"
+   ],
    "a": 2,
    "t": 267.86
   }

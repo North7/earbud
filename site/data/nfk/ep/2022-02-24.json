@@ -267,21 +267,33 @@
  },
  "quiz": [
   {
-   "q": "What is special about some beaches in Hualien? A: There isn't any water B: There are lots of stones C: There is too much sand",
-   "opts": [],
-   "a": -1,
+   "q": "What is special about some beaches in Hualien?",
+   "opts": [
+    "There isn't any water",
+    "There are lots of stones",
+    "There is too much sand"
+   ],
+   "a": 1,
    "t": 240.08
   },
   {
-   "q": "What did a person send to Hualien in a letter? A: They sent back a stone B: They sent some sand C: They sent some bananas",
-   "opts": [],
-   "a": -1,
+   "q": "What did a person send to Hualien in a letter?",
+   "opts": [
+    "They sent back a stone",
+    "They sent some sand",
+    "They sent some bananas"
+   ],
+   "a": 0,
    "t": 255.7
   },
   {
-   "q": "What should we do when we make a mistake? A: Say \"sorry\" and try to make things right B: Stay home and eat a pizza C: Say nothing and go to sleep",
-   "opts": [],
-   "a": -1,
+   "q": "What should we do when we make a mistake?",
+   "opts": [
+    "Say \"sorry\" and try to make things right",
+    "Stay home and eat a pizza",
+    "Say nothing and go to sleep"
+   ],
+   "a": 0,
    "t": 268.54
   }
  ],

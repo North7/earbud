@@ -268,20 +268,32 @@
  },
  "quiz": [
   {
-   "q": "What do the special glasses do? A: Let people hear sounds B: Let people read spoken words C: Let people speak louder",
-   "opts": [],
+   "q": "What do the special glasses do?",
+   "opts": [
+    "Let people hear sounds",
+    "Let people read spoken words",
+    "Let people speak louder"
+   ],
    "a": 1,
    "t": 239.01
   },
   {
-   "q": "What are the words seen in a movie called? A: Titles B: Conversations C: Subtitles",
-   "opts": [],
+   "q": "What are the words seen in a movie called?",
+   "opts": [
+    "Titles",
+    "Conversations",
+    "Subtitles"
+   ],
    "a": 2,
    "t": 254.82
   },
   {
-   "q": "What must the glasses be connected to? A: A TV set B: A smartphone C: Some speakers",
-   "opts": [],
+   "q": "What must the glasses be connected to?",
+   "opts": [
+    "A TV set",
+    "A smartphone",
+    "Some speakers"
+   ],
    "a": 1,
    "t": 268.47
   }

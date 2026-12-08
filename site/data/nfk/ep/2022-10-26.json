@@ -296,20 +296,32 @@
  },
  "quiz": [
   {
-   "q": "What is \"space junk?\" A: Pieces of rockets B: Kitchen garbage C: Dirty socks and shoes",
-   "opts": [],
+   "q": "What is \"space junk?\"",
+   "opts": [
+    "Pieces of rockets",
+    "Kitchen garbage",
+    "Dirty socks and shoes"
+   ],
    "a": 0,
    "t": 250.51
   },
   {
-   "q": "What happens when space junk crashes? A: It eats ice cream B: It gets smaller C: Nothing",
-   "opts": [],
+   "q": "What happens when space junk crashes?",
+   "opts": [
+    "It eats ice cream",
+    "It gets smaller",
+    "Nothing"
+   ],
    "a": 1,
    "t": 263.67
   },
   {
-   "q": "How fast does space junk fly around the earth? A: As fast as a running horse B: Not very fast C: Super fast",
-   "opts": [],
+   "q": "How fast does space junk fly around the earth?",
+   "opts": [
+    "As fast as a running horse",
+    "Not very fast",
+    "Super fast"
+   ],
    "a": 2,
    "t": 276.25
   }

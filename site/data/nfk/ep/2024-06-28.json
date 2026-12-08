@@ -265,20 +265,32 @@
  },
  "quiz": [
   {
-   "q": "What is a tornado? A: A type of cloud B: A tower of spinning wind C: A big rainstorm",
-   "opts": [],
+   "q": "What is a tornado?",
+   "opts": [
+    "A type of cloud",
+    "A tower of spinning wind",
+    "A big rainstorm"
+   ],
    "a": 1,
    "t": 249.44
   },
   {
-   "q": "How do tornadoes form? A: When it rains a lot B: When the sun shines very bright C: When hot and cold air mix and spin really fast",
-   "opts": [],
+   "q": "How do tornadoes form?",
+   "opts": [
+    "When it rains a lot",
+    "When the sun shines very bright",
+    "When hot and cold air mix and spin really fast"
+   ],
    "a": 2,
    "t": 264.02
   },
   {
-   "q": "What does the story say about small tornadoes? A: They can pull off roof tiles B: They can lift cars C: They can destroy buildings",
-   "opts": [],
+   "q": "What does the story say about small tornadoes?",
+   "opts": [
+    "They can pull off roof tiles",
+    "They can lift cars",
+    "They can destroy buildings"
+   ],
    "a": 0,
    "t": 281.74
   }

@@ -304,20 +304,32 @@
  },
  "quiz": [
   {
-   "q": "What is Holi famous for? A: Wood B: Color C: Farmers",
-   "opts": [],
+   "q": "What is Holi famous for?",
+   "opts": [
+    "Wood",
+    "Color",
+    "Farmers"
+   ],
    "a": 1,
    "t": 257.54
   },
   {
-   "q": "What do people throw at each other during Holi? A: Money B: Paint C: Paper",
-   "opts": [],
+   "q": "What do people throw at each other during Holi?",
+   "opts": [
+    "Money",
+    "Paint",
+    "Paper"
+   ],
    "a": 1,
    "t": 267.79
   },
   {
-   "q": "What is 300 tons of cow poop as heavy as? A: 33 blue whales B: 303 blue whales C: 3 blue whales",
-   "opts": [],
+   "q": "What is 300 tons of cow poop as heavy as?",
+   "opts": [
+    "33 blue whales",
+    "303 blue whales",
+    "3 blue whales"
+   ],
    "a": 2,
    "t": 279.04
   }

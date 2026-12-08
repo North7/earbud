@@ -309,20 +309,32 @@
  },
  "quiz": [
   {
-   "q": "What is the Supreme Court? A: America's top court B: A place to play basketball C: A police station",
-   "opts": [],
+   "q": "What is the Supreme Court?",
+   "opts": [
+    "America's top court",
+    "A place to play basketball",
+    "A police station"
+   ],
    "a": 0,
    "t": 250.05
   },
   {
-   "q": "How many judges are on the Supreme Court? A: 9 B: 6 C: 906",
-   "opts": [],
+   "q": "How many judges are on the Supreme Court?",
+   "opts": [
+    "9",
+    "6",
+    "906"
+   ],
    "a": 0,
    "t": 262.19
   },
   {
-   "q": "Judge Kentanji Brown Jackson is the________? A: The first black woman Supreme Court judge B: The first child Supreme Court judge C: The first white man Supreme Court judge",
-   "opts": [],
+   "q": "Judge Kentanji Brown Jackson is the________?",
+   "opts": [
+    "The first black woman Supreme Court judge",
+    "The first child Supreme Court judge",
+    "The first white man Supreme Court judge"
+   ],
    "a": 0,
    "t": 273.77
   }

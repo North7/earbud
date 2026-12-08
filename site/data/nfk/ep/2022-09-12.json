@@ -280,20 +280,32 @@
  },
  "quiz": [
   {
-   "q": "What is the real name of Taiwan's wild monkeys? A: American Snake Monkeys B: Japanese Yellow Hair Monkeys C: Formosan Macaques",
-   "opts": [],
+   "q": "What is the real name of Taiwan's wild monkeys?",
+   "opts": [
+    "American Snake Monkeys",
+    "Japanese Yellow Hair Monkeys",
+    "Formosan Macaques"
+   ],
    "a": 2,
    "t": 238.48
   },
   {
-   "q": "Should wild animals be pets? A: No, they should be free B: Yes, they are cute C: No, they are smelly",
-   "opts": [],
+   "q": "Should wild animals be pets?",
+   "opts": [
+    "No, they should be free",
+    "Yes, they are cute",
+    "No, they are smelly"
+   ],
    "a": 0,
    "t": 254.76
   },
   {
-   "q": "What does this new rule do? A: Teaches wild monkeys B: Protects wild monkeys C: Feeds wild monkeys",
-   "opts": [],
+   "q": "What does this new rule do?",
+   "opts": [
+    "Teaches wild monkeys",
+    "Protects wild monkeys",
+    "Feeds wild monkeys"
+   ],
    "a": 1,
    "t": 268.76
   }

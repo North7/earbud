@@ -276,20 +276,32 @@
  },
  "quiz": [
   {
-   "q": "Who is Chen Nien-Chin? A: Taiwan's Skipping King B: Taiwan's Hopping Prince C: Taiwan's Boxing Queen",
-   "opts": [],
+   "q": "Who is Chen Nien-Chin?",
+   "opts": [
+    "Taiwan's Skipping King",
+    "Taiwan's Hopping Prince",
+    "Taiwan's Boxing Queen"
+   ],
    "a": 2,
    "t": 246.56
   },
   {
-   "q": "What did Chen Nien-Chin win in 2018? A: The Women's World Boxing Championship B: The Asian Elite Boxing Championship C: The Olympics",
-   "opts": [],
+   "q": "What did Chen Nien-Chin win in 2018?",
+   "opts": [
+    "The Women's World Boxing Championship",
+    "The Asian Elite Boxing Championship",
+    "The Olympics"
+   ],
    "a": 0,
    "t": 260.18
   },
   {
-   "q": "Who did Chen Nien-Chin beat last month? A: A beagle from Swaziland B: A bulldog from Ireland C: A boxer from Thailand",
-   "opts": [],
+   "q": "Who did Chen Nien-Chin beat last month?",
+   "opts": [
+    "A beagle from Swaziland",
+    "A bulldog from Ireland",
+    "A boxer from Thailand"
+   ],
    "a": 2,
    "t": 276.31
   }

@@ -278,20 +278,32 @@
  },
  "quiz": [
   {
-   "q": "What is another word that means a \"bug?\" A: A giraffe B: A spider C: An insect",
-   "opts": [],
+   "q": "What is another word that means a \"bug?\"",
+   "opts": [
+    "A giraffe",
+    "A spider",
+    "An insect"
+   ],
    "a": 2,
    "t": 227.54
   },
   {
-   "q": "What is in a new vending machine in Japan? A: Soda and cookies. B: Pizza and hot dogs. C: Snacks made out of insects",
-   "opts": [],
+   "q": "What is in a new vending machine in Japan?",
+   "opts": [
+    "Soda and cookies.",
+    "Pizza and hot dogs.",
+    "Snacks made out of insects"
+   ],
    "a": 2,
    "t": 242.71
   },
   {
-   "q": "What do insects have? A: Six legs and usually wings B: Eight legs and four arms C: Two legs and eight wings",
-   "opts": [],
+   "q": "What do insects have?",
+   "opts": [
+    "Six legs and usually wings",
+    "Eight legs and four arms",
+    "Two legs and eight wings"
+   ],
    "a": 0,
    "t": 262.7
   }

@@ -297,20 +297,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal did the woman lose in this story? A: A dog B: A cat C: A bird",
-   "opts": [],
+   "q": "What kind of animal did the woman lose in this story?",
+   "opts": [
+    "A dog",
+    "A cat",
+    "A bird"
+   ],
    "a": 1,
    "t": 245.09
   },
   {
-   "q": "How long was the pet missing? A: Nine days B: Nine years C: Nine hours",
-   "opts": [],
+   "q": "How long was the pet missing?",
+   "opts": [
+    "Nine days",
+    "Nine years",
+    "Nine hours"
+   ],
    "a": 1,
    "t": 258.48
   },
   {
-   "q": "Where was the pet found? A: In California B: In Idaho C: In Mexico",
-   "opts": [],
+   "q": "Where was the pet found?",
+   "opts": [
+    "In California",
+    "In Idaho",
+    "In Mexico"
+   ],
    "a": 1,
    "t": 270.57
   }

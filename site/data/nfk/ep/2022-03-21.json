@@ -270,20 +270,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of animal had a problem? A: An alligator B: A chicken C: A crocodile",
-   "opts": [],
+   "q": "What kind of animal had a problem?",
+   "opts": [
+    "An alligator",
+    "A chicken",
+    "A crocodile"
+   ],
    "a": 2,
    "t": 246.55
   },
   {
-   "q": "What was the animal's problem? A: Its foot was stuck in the mud B: Its neck was stuck in a tire C: It couldn't find its mom",
-   "opts": [],
+   "q": "What was the animal's problem?",
+   "opts": [
+    "Its foot was stuck in the mud",
+    "Its neck was stuck in a tire",
+    "It couldn't find its mom"
+   ],
    "a": 1,
    "t": 257.96
   },
   {
-   "q": "How long did the problem last? A: Six weeks B: Six years C: Nine days",
-   "opts": [],
+   "q": "How long did the problem last?",
+   "opts": [
+    "Six weeks",
+    "Six years",
+    "Nine days"
+   ],
    "a": 1,
    "t": 272.57
   }

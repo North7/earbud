@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "Where can people go camping in a church? A: In America B: In England C: In Canada",
-   "opts": [],
+   "q": "Where can people go camping in a church?",
+   "opts": [
+    "In America",
+    "In England",
+    "In Canada"
+   ],
    "a": 1,
    "t": 240.71
   },
   {
-   "q": "What can you NOT do when you go camping in a church? A: Go to the toilet B: Sleep on a bed C: Take a shower",
-   "opts": [],
+   "q": "What can you NOT do when you go camping in a church?",
+   "opts": [
+    "Go to the toilet",
+    "Sleep on a bed",
+    "Take a shower"
+   ],
    "a": 2,
    "t": 253.94
   },
   {
-   "q": "What is camping in a church called? A: \"Church Camp\" B: \"Champing\" C: \"Churching\"",
-   "opts": [],
+   "q": "What is camping in a church called?",
+   "opts": [
+    "\"Church Camp\"",
+    "\"Champing\"",
+    "\"Churching\""
+   ],
    "a": 1,
    "t": 269.1
   }

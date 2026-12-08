@@ -312,20 +312,32 @@
  },
  "quiz": [
   {
-   "q": "How many miles of hiking paths are there in the USA? A: Exactly 200,000 miles B: Under 200,000 miles C: Over 200,000 miles",
-   "opts": [],
+   "q": "How many miles of hiking paths are there in the USA?",
+   "opts": [
+    "Exactly 200,000 miles",
+    "Under 200,000 miles",
+    "Over 200,000 miles"
+   ],
    "a": 2,
    "t": 250.17
   },
   {
-   "q": "What is the name of the world's tallest tree? A: Wildflower B: Hyperion C: Garbage",
-   "opts": [],
+   "q": "What is the name of the world's tallest tree?",
+   "opts": [
+    "Wildflower",
+    "Hyperion",
+    "Garbage"
+   ],
    "a": 1,
    "t": 265.73
   },
   {
-   "q": "How are people hurting the world's tallest tree? A: Standing on it for selfies B: Hitting it with a hammer C: Pushing it off a cliff",
-   "opts": [],
+   "q": "How are people hurting the world's tallest tree?",
+   "opts": [
+    "Standing on it for selfies",
+    "Hitting it with a hammer",
+    "Pushing it off a cliff"
+   ],
    "a": 0,
    "t": 277.59
   }

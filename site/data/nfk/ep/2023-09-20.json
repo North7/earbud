@@ -5,307 +5,335 @@
  "zh": "A kayak is a very small boat. Only one person can use it. 去湖邊玩可以游泳、坐船。有一些人會划獨木舟，kayak這種獨木舟，只能容納一個人。 獨木舟可以划得很遠嗎？ 不會，大多數人只會划幾個小時。 He went to one of the biggest lakes in the world, Lake Superior! Zane有個很棒的想法，他想要划著獨木舟繞湖一圈，他去了蘇必略湖，是世界最大湖之一。 His kayak moved slowly around the lake. 他用槳來划獨木舟，慢慢地繞湖一圈。 一路上他看到很多漂亮的風景，島嶼、樹木、還有許多鳥跟魚。 Zane兩個月後回來了，Zane坐獨木舟划了多遠呢? 一共划了一千九百公里!一千五百個小時! Zane喜歡划船，他花了兩個月的時間划獨木舟。 1.month 月。 What’s our plan for tomorrow? 我們明天的計劃是什麼? For your first free day in one month? 你一個月來的第一天自由日嗎? 2.kayak 獨木舟。 Let’s go kayaking on Sun Moon Lake. 我們去日月潭划獨木舟吧。What a wonderful idea! 真棒的主意! That lake is beautiful! 那個湖很美呢! 3.hour 小時。 So we’ll kayak for about 3 hours in the morning, and then….所以我們上午划獨木舟三個鐘頭，然後…. Wait, 3 HOURS? 等一下，三個鐘頭嗎? 4.long 長的。 Why? Is that too long for you? 為什麼? 太長了嗎? Yeah, I was thinking half an hour. 對啊，我想的是半個鐘頭。You can’t go anywhere in half an hour. 半個鐘頭你哪裡都去不了。 我們一起讀今天的單字。month月 kayak獨木舟 hour小時 long長的",
  "en": "It’s fun to go to a lake. You can swim or ride in a boat. Some people use kayaks. Do kayaks go far? No, they usually don’t. Most people use them for a few hours. But one young man likes to go to new places. Zane and his kayak went very, very, VERY far. He used his kayak for many, many, MANY hours. What?!? Zane had a big idea. He wanted to ride his kayak around a lake. Zane used a paddle to move the kayak. It was hard work. He saw many beautiful things. He saw islands, trees, and many birds and fish. Zane came back two months later. How far did his kayak go? It went 1,900 kilometers! How many hours did he use his kayak? Hmmm … 63 days is… about 1,500 hours! Zane was happy. He went a long way in a little kayak! ---------------------------------------------------------------------------------------------------------------- Vocabulary ---------------------------------------------------------------------------------------------------------------- Quiz 1. What is a kayak? A: A boat B: A car C: A lake 2. How far did Zane’s kayak go? A: 1,000 kilometers B: 1,500 kilometers C: 1,900 kilometers 3. How many days did Zane use his kayak? A: 16 days B: 63 days C: 630 days Answers A C B -- Hosting provided by SoundOn",
  "rssTitle": "Man Takes Little Boat for Big Ride",
- "title": "A Robot Sweats to Help People",
+ "show": "nfk",
+ "aligned": 0.959,
+ "title": "Man Takes Little Boat for Big Ride",
  "story": [
   {
    "paras": [
     [
-     "Oh, it's hot!",
-     "Hot weather makes us sweat.",
-     "Sweat comes out on our faces, under our arms, and on our backs.",
-     "Sweat helps us to cool down.",
-     "But in very hot weather, we need more help to cool down."
-    ]
-   ],
-   "zh": "天氣熱的時候，我們會流汗來讓身體降溫。",
-   "t": [
-    [
-     11.38,
-     17.07,
-     19.92,
-     21.34,
-     22.05
-    ]
-   ],
-   "e": [
-    [
-     17.07,
-     19.92,
-     21.34,
-     22.05,
-     22.55
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "But many people don't have air conditioners.",
-     "Many don't have electric fans.",
-     "They can't cool down.",
-     "When they're too hot, they can get very sick."
-    ]
-   ],
-   "zh": "可是很多人沒有冷氣，也沒有電風扇。他們的身體無法降溫，就會容易生病。",
-   "t": [
-    [
-     22.4,
-     22.58,
-     22.67,
-     22.72
-    ]
-   ],
-   "e": [
-    [
-     22.9,
-     23.08,
-     23.17,
-     23.22
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "How do people feel heat in very hot weather?",
-     "Scientists are studying this.",
-     "But it's dangerous for people to be too hot.",
-     "So the scientists made a robot."
-    ]
-   ],
-   "zh": "It breathes! It sweats! 人們天氣熱的時候會感到多熱呢?科學家也在做研究，他們做了一個機器人，它會呼吸，還會流汗。",
-   "t": [
-    [
-     22.74,
-     22.75,
-     22.75,
-     22.76
-    ]
-   ],
-   "e": [
-    [
-     23.24,
-     23.25,
-     23.25,
-     23.26
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "When the weather is hot and dry, hot and wet, or hot and windy, how does the robot feel heat?",
-     "The scientists can change the robot's settings.",
-     "Young, older, sick, or healthy - how does it feel heat?"
-    ]
-   ],
-   "zh": "這個機器人還可以切換不同設定，來感受天氣多熱，是不是很乾燥、有沒有風。",
-   "t": [
-    [
-     22.76,
-     22.76,
-     22.76
-    ]
-   ],
-   "e": [
-    [
-     23.26,
-     23.26,
-     23.26
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "What can we learn from this robot's sweat?",
-     "We can learn what to do in very hot weather.",
-     "We can make clothes that keep us cooler.",
-     "Our cities can learn"
-    ]
-   ],
-   "zh": "how to keep people safe. 這個機器人能讓我們知道天氣很熱的時候應該要怎麼做。",
-   "t": [
-    [
-     22.76,
-     22.76,
-     22.76,
-     22.76
-    ]
-   ],
-   "e": [
-    [
-     23.26,
-     23.26,
-     23.26,
-     23.26
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "One sweaty robot can help us live safely in a hotter world!",
-     "Cool!"
+     "It's fun to go to a lake.",
+     "You can swim or ride in a boat.",
+     "Some people use kayaks."
     ],
     [
-     "************************************************************************************************"
+     "A kayak is a very small boat.",
+     "Only one person can use it."
+    ]
+   ],
+   "zh": "去湖邊玩可以游泳、坐船。有一些人會划獨木舟，kayak這種獨木舟，只能容納一個人。",
+   "t": [
+    [
+     15.82,
+     22.9,
+     26.92
+    ],
+    [
+     29.06,
+     33.14
+    ]
+   ],
+   "e": [
+    [
+     22.65,
+     26.37,
+     29.06
+    ],
+    [
+     32.81,
+     35.63
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Do kayaks go far?",
+     "No, they usually don't.",
+     "Most people use them for a few hours."
+    ]
+   ],
+   "zh": "獨木舟可以划得很遠嗎？ 不會，大多數人只會划幾個小時。",
+   "t": [
+    [
+     45.46,
+     47.78,
+     50.52
+    ]
+   ],
+   "e": [
+    [
+     47.69,
+     50.35,
+     53.57
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "But one young man likes to go to new places."
+    ],
+    [
+     "Zane and his kayak went very, very, VERY far.",
+     "He used his kayak for many, many, MANY hours.",
+     "What?!?"
+    ],
+    [
+     "Zane had a big idea.",
+     "He wanted to ride his kayak around a lake."
+    ],
+    [
+     "He went to one of the biggest lakes in the world, Lake Superior!"
+    ]
+   ],
+   "zh": "Zane有個很棒的想法，他想要划著獨木舟繞湖一圈，他去了蘇必略湖，是世界最大湖之一。",
+   "t": [
+    [
+     61.3
+    ],
+    [
+     65.6,
+     71.14,
+     75.72
+    ],
+    [
+     76.88,
+     79.22
+    ],
+    [
+     83.26
+    ]
+   ],
+   "e": [
+    [
+     64.89
+    ],
+    [
+     70.75,
+     75.65,
+     76.47
+    ],
+    [
+     79.21,
+     83.05
+    ],
+    [
+     88.43
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Zane used a paddle to move the kayak.",
+     "It was hard work."
+    ],
+    [
+     "His kayak moved slowly around the lake. 他用槳來划獨木舟，慢慢地繞湖一圈。"
+    ],
+    [
+     "He saw many beautiful things.",
+     "He saw islands, trees, and many birds and fish."
+    ]
+   ],
+   "zh": "一路上他看到很多漂亮的風景，島嶼、樹木、還有許多鳥跟魚。",
+   "t": [
+    [
+     97.12,
+     103.62
+    ],
+    [
+     105.54
+    ],
+    [
+     112.62,
+     116.44
+    ]
+   ],
+   "e": [
+    [
+     103.39,
+     105.29
+    ],
+    [
+     108.85
+    ],
+    [
+     116.19,
+     120.81
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Zane came back two months later.",
+     "How far did his kayak go?"
+    ],
+    [
+     "It went 1,900 kilometers!",
+     "How many hours did he use his kayak?",
+     "Hmmm ...",
+     "63 days is… about 1,500 hours!"
+    ]
+   ],
+   "zh": "Zane兩個月後回來了，Zane坐獨木舟划了多遠呢?一共划了一千九百公里!一千五百個小時!",
+   "t": [
+    [
+     128.96,
+     131.5
+    ],
+    [
+     133.82,
+     138.78,
+     140.82,
+     142.86
+    ]
+   ],
+   "e": [
+    [
+     131.39,
+     133.82
+    ],
+    [
+     138.25,
+     140.82,
+     142.86,
+     148.39
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Zane was happy.",
+     "He went a long way in a little kayak!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     22.76,
-     154.6
-    ],
-    [
-     220.51
+     159.76,
+     160.86
     ]
    ],
    "e": [
     [
-     26.63,
-     220.51
-    ],
-    [
-     253.47
+     160.86,
+     165.47
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "能夠感覺到天氣變化的機器人，可以教我們怎麼克服炎熱。",
+  "intro": "Zane喜歡划船，他花了兩個月的時間划獨木舟。",
   "items": [
    {
-    "word": "sweat",
-    "zh": "流汗",
+    "word": "month",
+    "zh": "月",
     "ex": [
      {
-      "en": "Wow, you're sweating all over!",
-      "zh": "哇，你滿身大汗!"
+      "en": "What's our plan for tomorrow?",
+      "zh": "我們明天的計劃是什麼?"
      },
      {
-      "en": "I am. I walk too fast.",
-      "zh": "確實，我走太快了。"
-     },
-     {
-      "en": "It's so hot out there!",
-      "zh": "外面好熱!"
+      "en": "For your first free day in one month?",
+      "zh": "你一個月來的第一天自由日嗎?"
      }
     ],
-    "t": 253.47
+    "t": 171.98
    },
    {
-    "word": "heat",
-    "zh": "熱度",
+    "word": "kayak",
+    "zh": "獨木舟",
     "ex": [
      {
-      "en": "Let me turn on the fan for you.",
-      "zh": "我來替你開電扇。"
+      "en": "Let's go kayaking on Sun Moon Lake.",
+      "zh": "我們去日月潭划獨木舟吧。"
      },
      {
-      "en": "Thank you! Exactly what I need.",
-      "zh": "謝謝，正是我需要的。"
-     },
-     {
-      "en": "This heat is killing me!",
-      "zh": "這種熱氣真要命!"
+      "en": "What a wonderful idea!",
+      "zh": "真棒的主意! That lake is beautiful! 那個湖很美呢!"
      }
     ],
-    "t": 286.43
+    "t": 185.18
    },
    {
-    "word": "change",
-    "zh": "改變",
+    "word": "hour",
+    "zh": "小時",
     "ex": [
      {
-      "en": "It's about to change.",
-      "zh": "天氣就要變了。"
-     },
-     {
-      "en": "Change? A typhoon is coming?",
-      "zh": "變了? 有颱風要來嗎?"
-     },
-     {
-      "en": "Yeah, the CWB says it will hit Taiwan soon.",
-      "zh": "對，氣象局說很快就會侵襲台灣。"
-     }
-    ],
-    "t": 286.43
-   },
-   {
-    "word": "dangerous",
-    "zh": "危險的",
-    "ex": [
-     {
-      "en": "But I'm traveling to Taipingshan tomorrow.",
-      "zh": "但是我明天要上太平山。"
-     },
-     {
-      "en": "Driving on the mountain road will be dangerous.",
-      "zh": "在山路上開車會危險。"
-     },
-     {
-      "en": "Can you remember these words?",
+      "en": "So we'll kayak for about 3 hours in the morning, and",
       "zh": ""
      },
      {
-      "en": "sweat",
-      "zh": "流汗"
+      "en": "then….",
+      "zh": "所以我們上午划獨木舟三個鐘頭，然後...."
      },
      {
-      "en": "heat",
-      "zh": "熱氣"
-     },
-     {
-      "en": "change",
-      "zh": "改變"
-     },
-     {
-      "en": "dangerous",
-      "zh": "危險的"
-     },
-     {
-      "en": "************************************************************************************************",
-      "zh": ""
+      "en": "Wait, 3 HOURS?",
+      "zh": "等一下，三個鐘頭嗎?"
      }
     ],
-    "t": 286.43
+    "t": 198.08
+   },
+   {
+    "word": "long",
+    "zh": "長的",
+    "ex": [
+     {
+      "en": "Why? Is that too long for you?",
+      "zh": "為什麼? 太長了嗎?"
+     },
+     {
+      "en": "Yeah, I was thinking half an hour.",
+      "zh": "對啊，我想的是半個鐘頭。"
+     },
+     {
+      "en": "You can't go anywhere in half an hour.",
+      "zh": "半個鐘頭你哪裡都去不了。"
+     },
+     {
+      "en": "",
+      "zh": "我們一起讀今天的單字。month月 kayak獨木舟 hour小時 long長的"
+     }
+    ],
+    "t": 211.68
    }
   ]
  },
  "quiz": [
   {
-   "q": "What kind of weather makes us sweat?",
+   "q": "What is a kayak?",
    "opts": [
-    "Cold weather.",
-    "Hot weather.",
-    "Wet weather."
+    "A boat",
+    "A car",
+    "A lake"
    ],
-   "a": 1,
-   "t": 286.43
+   "a": 0,
+   "t": 248.54
   },
   {
-   "q": "What can help people cool down?",
+   "q": "How far did Zane's kayak go?",
    "opts": [
-    "Heat.",
-    "Danger.",
-    "An electric fan."
+    "1,000 kilometers",
+    "1,500 kilometers",
+    "1,900 kilometers"
    ],
    "a": 2,
-   "t": 286.43
+   "t": 258.62
   },
   {
-   "q": "What can the robot do?",
+   "q": "How many days did Zane use his kayak?",
    "opts": [
-    "Eat.",
-    "Sweat.",
-    "Sleep."
+    "16 days",
+    "63 days",
+    "630 days"
    ],
    "a": 1,
-   "t": 286.43
+   "t": 274.37
   }
  ],
- "show": "nfk",
- "aligned": 0.014
+ "srcDate": "2023-09-21"
 }

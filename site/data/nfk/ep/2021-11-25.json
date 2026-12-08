@@ -305,20 +305,32 @@
  },
  "quiz": [
   {
-   "q": "What city is the story about? A: Varanasi B: Mexico City C: Beijing",
-   "opts": [],
+   "q": "What city is the story about?",
+   "opts": [
+    "Varanasi",
+    "Mexico City",
+    "Beijing"
+   ],
    "a": 0,
    "t": 251.71
   },
   {
-   "q": "What country is this city in? A: Japan B: Russia C: India",
-   "opts": [],
+   "q": "What country is this city in?",
+   "opts": [
+    "Japan",
+    "Russia",
+    "India"
+   ],
    "a": 2,
    "t": 263.59
   },
   {
-   "q": "What can you not eat in this city? A: Potatoes B: Sweetcorn C: Chicken",
-   "opts": [],
+   "q": "What can you not eat in this city?",
+   "opts": [
+    "Potatoes",
+    "Sweetcorn",
+    "Chicken"
+   ],
    "a": 2,
    "t": 275.26
   }

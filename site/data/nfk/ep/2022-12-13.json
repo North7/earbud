@@ -261,20 +261,32 @@
  },
  "quiz": [
   {
-   "q": "Where does seagrass grow? A: In the ocean B: On mountains C: On trees",
-   "opts": [],
+   "q": "Where does seagrass grow?",
+   "opts": [
+    "In the ocean",
+    "On mountains",
+    "On trees"
+   ],
    "a": 0,
    "t": 249.5
   },
   {
-   "q": "Why is seagrass important to study? A: It's interesting B: It's delicious C: It absorbs CO2",
-   "opts": [],
+   "q": "Why is seagrass important to study?",
+   "opts": [
+    "It's interesting",
+    "It's delicious",
+    "It absorbs CO2"
+   ],
    "a": 2,
    "t": 261.86
   },
   {
-   "q": "What does CO2 cause? A: Seagrass B: Global warming C: Sharp teeth",
-   "opts": [],
+   "q": "What does CO2 cause?",
+   "opts": [
+    "Seagrass",
+    "Global warming",
+    "Sharp teeth"
+   ],
    "a": 1,
    "t": 276.41
   }

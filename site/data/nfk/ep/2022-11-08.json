@@ -284,20 +284,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the ATM in this story? A: On a mountain in Pakistan B: On a beach in China C: On a hill in Taichung",
-   "opts": [],
+   "q": "Where is the ATM in this story?",
+   "opts": [
+    "On a mountain in Pakistan",
+    "On a beach in China",
+    "On a hill in Taichung"
+   ],
    "a": 0,
    "t": 248.1
   },
   {
-   "q": "What can you get from an ATM? A: Soldiers B: Money C: Goats",
-   "opts": [],
+   "q": "What can you get from an ATM?",
+   "opts": [
+    "Soldiers",
+    "Money",
+    "Goats"
+   ],
    "a": 1,
    "t": 261.95
   },
   {
-   "q": "How tall is the mountain in Pakistan? A: More than 4,500 meters B: Less than 4,500 meters C: Nearly 4,500 meters",
-   "opts": [],
+   "q": "How tall is the mountain in Pakistan?",
+   "opts": [
+    "More than 4,500 meters",
+    "Less than 4,500 meters",
+    "Nearly 4,500 meters"
+   ],
    "a": 0,
    "t": 273.26
   }

@@ -320,20 +320,32 @@
  },
  "quiz": [
   {
-   "q": "What will African clawed frogs eat? A: Eggs B: Swimmers C: Anything!",
-   "opts": [],
+   "q": "What will African clawed frogs eat?",
+   "opts": [
+    "Eggs",
+    "Swimmers",
+    "Anything!"
+   ],
    "a": 2,
    "t": 260.95
   },
   {
-   "q": "What do these frogs use their claws for? A: Ripping B: Breathing C: Tasting",
-   "opts": [],
+   "q": "What do these frogs use their claws for?",
+   "opts": [
+    "Ripping",
+    "Breathing",
+    "Tasting"
+   ],
    "a": 0,
    "t": 272.01
   },
   {
-   "q": "How many eggs can these frogs lay? A: Hundreds B: Thousands C: Millions",
-   "opts": [],
+   "q": "How many eggs can these frogs lay?",
+   "opts": [
+    "Hundreds",
+    "Thousands",
+    "Millions"
+   ],
    "a": 1,
    "t": 283.28
   }

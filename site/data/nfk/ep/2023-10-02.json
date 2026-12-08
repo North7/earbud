@@ -5,332 +5,384 @@
  "zh": "K*News for Kids 文字檔 (國小) They cleaned up a river, but we can clean up this park! 你聽說過印尼一群朋友他們的事蹟嗎? 他們看到河裡有很多垃圾，就把河川清理乾淨。 There were plastic bags, water bottles, and old clothes. The trash stopped the river! 河川裡的垃圾很多，而且又髒又臭，還有塑膠袋、寶特瓶還有舊衣服阻塞了整條河! Then they cleaned up more rivers! They cleaned up beaches! 這群朋友組成的小組清理出很多袋的垃圾，他們也繼續清理別的河流跟海灘。 The group made many videos of their work. They shared their videos online. 他們把整個過程拍成影片，上傳到網路上。 They clean up rivers and beaches all over Indonesia! 很多人看到他們的影片，也加入他們一起清理印尼的河川跟海攤。 這群朋友不但清理家附近的河川，也擴大到其他地方。 1.    trash 垃圾 What smells so awful? 什麼東西這麼難聞? Sorry, I forgot to take out the trash. 真抱歉，我忘了倒垃圾。 2.    bag 袋子 You have 5 bags of trash? 你有五袋垃圾? That's a lot for one person! 一個人有這麼多垃圾! I know. I can't wait to get rid of them. 我知道，我也等不及要把它們扔掉了。 3.    friend 朋友 Some of my friends came here on the weekend.一些朋友周末來這裡。 They brought lots of food. 他們帶了一堆吃的。 4.    share 分享 We shared 6 pizzas, 3 bottles of coke and lots of fruit.我們分享六個披薩，三瓶可樂還有好多水果。 Hmmm, why was I not invited? 怎麼沒有邀請我? 你今天學到哪些單字? trash垃圾 bag袋子 friend朋友 share分享",
  "en": "________________________________ Wow, this park is nice. What's that?! And that?! Oh no, it's trash … Yuck. Hey, did you hear what five friends in Indonesia did? They saw lots of trash. So they cleaned it up! The trash in this park is not very bad. But the trash in the river was a big problem. It was dirty. It smelled bad. The friends wanted to help the river. So they made a group. The group cleaned up the river. They took away many bags of trash. Millions of people saw the videos! Now many people help the group. Five friends cleaned up one river. Now they clean up many rivers and beaches with their new friends. Oh, look! Our park is clean. What's next? ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1.    Where do the friends clean up rivers? a.    Indonesia b.    India c.    Japan 2.    Where did the friends share their videos? a.    At school b.    In a river c.    Online 3.    How many people saw the videos? a.    Hundreds b.    Millions c.    Billions Answers: 1.    a 2.    c 3.    b -- Hosting provided by SoundOn",
  "rssTitle": "Friends Clean Up Rivers",
- "title": "These Forests Are Very Small",
+ "show": "nfk",
+ "aligned": 0.962,
+ "title": "Friends Clean Up Rivers",
  "story": [
   {
    "paras": [
     [
-     "Forests are great.",
-     "They have many trees.",
-     "The air is clean.",
-     "You can hear birds.",
-     "And forests are very big, right?"
-    ]
-   ],
-   "zh": "森林有很多樹，空氣也很新鮮，還能聽到鳥叫聲，而且森林都很大對吧?",
-   "t": [
-    [
-     16.97,
-     25.45,
-     29.69,
-     31.81,
-     32.87
-    ]
-   ],
-   "e": [
-    [
-     25.45,
-     29.69,
-     31.81,
-     32.87,
-     33.4
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "Well, many forests are big.",
-     "But some are small.",
-     "How small?",
-     "Some are the size of a basketball court!",
-     "They're very small!"
-    ]
-   ],
-   "zh": "很多森林都很大一片。但也有迷你的小森林。有多小呢? 居然只有一個籃球場這麼大。",
-   "t": [
-    [
-     33.4,
-     33.66,
-     33.8,
-     33.86,
-     33.9
-    ]
-   ],
-   "e": [
-    [
-     33.9,
-     34.16,
-     34.3,
-     34.36,
-     34.4
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "The idea of very small forests is from Japan.",
-     "Japan has thousands of these forests!",
-     "People in many countries like this idea.",
-     "Now there are many of these forests in Asia, Europe, Africa, North and South America - hey, that's almost everywhere!"
-    ]
-   ],
-   "zh": "迷你森林的概念來自日本。其他國家的人也喜歡這個想法，現在世界各地都有迷你森林。",
-   "t": [
-    [
-     33.91,
-     33.92,
-     33.93,
-     33.93
-    ]
-   ],
-   "e": [
-    [
-     34.41,
-     34.42,
-     34.43,
-     34.43
-    ]
-   ]
-  },
-  {
-   "paras": [
-    [
-     "These forests are great for cities.",
-     "They make places cooler in the summer."
+     "Wow, this park is nice.",
+     "What's that?!",
+     "And that?!",
+     "Oh no, it's trash ...",
+     "Yuck."
     ],
     [
-     "They make the air cleaner.",
-     "That's important in cities.",
-     "Some of the forests are also nice to walk in."
-    ]
-   ],
-   "zh": "這種森林很重要，它可以讓都市在夏天的時候涼快一點，也能讓空氣更新鮮。",
-   "t": [
-    [
-     33.93,
-     33.93
+     "Hey, did you hear what five friends in Indonesia did?"
     ],
     [
-     33.93,
-     33.93,
-     33.93
+     "They saw lots of trash.",
+     "So they cleaned it up!"
+    ],
+    [
+     "They cleaned up a river, but we can clean up this park!"
+    ]
+   ],
+   "zh": "你聽說過印尼一群朋友他們的事蹟嗎? 他們看到河裡有很多垃圾，就把河川清理乾淨。",
+   "t": [
+    [
+     22.23,
+     25.79,
+     27.61,
+     28.85,
+     32.01
+    ],
+    [
+     33.23
+    ],
+    [
+     38.09,
+     39.81
+    ],
+    [
+     42.25
     ]
    ],
    "e": [
     [
-     34.43,
-     34.43
+     24.54,
+     26.58,
+     28.58,
+     31.24,
+     32.54
     ],
     [
-     34.43,
-     34.43,
-     34.43
+     37.9
+    ],
+    [
+     39.81,
+     42.1
+    ],
+    [
+     46.78
     ]
    ]
   },
   {
    "paras": [
     [
-     "The forests are very small, but they're full of life.",
-     "All of them have many local trees and plants.",
-     "Geckos, frogs, and other small animals live in the forests.",
-     "There are butterflies and other insects too!"
+     "The trash in this park is not very bad."
+    ],
+    [
+     "But the trash in the river was a big problem.",
+     "It was dirty.",
+     "It smelled bad."
+    ],
+    [
+     "There were plastic bags, water bottles, and old clothes.",
+     "The trash stopped the river!"
     ]
    ],
-   "zh": "雖然迷你森林面積很小，卻充滿生機。不但有原生的樹木花草，也有動物跟昆蟲棲息。",
+   "zh": "河川裡的垃圾很多，而且又髒又臭，還有塑膠袋、寶特瓶還有舊衣服阻塞了整條河!",
    "t": [
     [
-     33.93,
-     33.93,
-     33.93,
-     33.93
+     56.63
+    ],
+    [
+     59.49,
+     63.93,
+     65.75
+    ],
+    [
+     67.63,
+     72.05
     ]
    ],
    "e": [
     [
-     34.43,
-     34.43,
-     34.43,
-     34.43
+     59.49
+    ],
+    [
+     63.84,
+     65.44,
+     67.38
+    ],
+    [
+     71.86,
+     74.56
     ]
    ]
   },
   {
    "paras": [
     [
-     "These very small forests help cities, people, animals, and insects.",
-     "Does"
+     "The friends wanted to help the river."
     ],
     [
-     "Taiwan have any of these forests?",
-     "I want one near my home.",
-     "Do you?"
+     "So they made a group.",
+     "The group cleaned up the river."
+    ],
+    [
+     "They took away many bags of trash."
+    ],
+    [
+     "Then they cleaned up more rivers!",
+     "They cleaned up beaches!"
+    ]
+   ],
+   "zh": "這群朋友組成的小組清理出很多袋的垃圾，他們也繼續清理別的河流跟海灘。",
+   "t": [
+    [
+     84.33
+    ],
+    [
+     87.69,
+     90.23
+    ],
+    [
+     92.33
+    ],
+    [
+     95.45,
+     99.98
+    ]
+   ],
+   "e": [
+    [
+     87.69
+    ],
+    [
+     89.86,
+     92.2
+    ],
+    [
+     95.26
+    ],
+    [
+     98.28,
+     101.79
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The group made many videos of their work.",
+     "They shared their videos online."
+    ]
+   ],
+   "zh": "他們把整個過程拍成影片，上傳到網路上。",
+   "t": [
+    [
+     113.42,
+     117.34
+    ]
+   ],
+   "e": [
+    [
+     117.21,
+     119.69
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Millions of people saw the videos!"
+    ],
+    [
+     "Now many people help the group."
+    ],
+    [
+     "They clean up rivers and beaches all over Indonesia!"
+    ]
+   ],
+   "zh": "很多人看到他們的影片，也加入他們一起清理印尼的河川跟海攤。",
+   "t": [
+    [
+     124.2
+    ],
+    [
+     129.64
+    ],
+    [
+     133.68
+    ]
+   ],
+   "e": [
+    [
+     127.95
+    ],
+    [
+     132.47
+    ],
+    [
+     137.65
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Five friends cleaned up one river.",
+     "Now they clean up many rivers and beaches with their new friends."
+    ],
+    [
+     "Oh, look!",
+     "Our park is clean.",
+     "What's next?"
     ]
    ],
    "zh": "",
    "t": [
     [
-     33.93,
-     33.93
+     144.58,
+     148.0
     ],
     [
-     33.93,
-     33.93,
-     33.93
+     156.9,
+     157.52,
+     159.2
     ]
    ],
    "e": [
     [
-     34.43,
-     34.43
+     148.0,
+     153.47
     ],
     [
-     34.43,
-     34.43,
-     34.43
+     157.49,
+     158.97,
+     160.39
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "迷你森林對於動物植物和人類，都很有貢獻。",
+  "intro": "這群朋友不但清理家附近的河川，也擴大到其他地方。",
   "items": [
    {
-    "word": "hear",
-    "zh": "聽到",
+    "word": "trash",
+    "zh": "垃圾",
     "ex": [
      {
-      "en": "Did you hear that?",
-      "zh": "你聽到了嗎?"
+      "en": "What smells so awful?",
+      "zh": "什麼東西這麼難聞?"
      },
      {
-      "en": "Yeah, some kind of bird?",
-      "zh": "有啊，是某種鳥類嗎?"
-     },
-     {
-      "en": "No, they're squirrels.",
-      "zh": "不是，是松鼠。"
-     },
-     {
-      "en": "I see them in this park all the time.",
-      "zh": "我經常在這公園裡看到牠們。"
+      "en": "Sorry, I forgot to take out the trash.",
+      "zh": "真抱歉，我忘了倒垃圾。"
      }
     ],
-    "t": 33.93
+    "t": 169.22
    },
    {
-    "word": "tree",
-    "zh": "樹木",
+    "word": "bag",
+    "zh": "袋子",
     "ex": [
      {
-      "en": "So they like this park?",
-      "zh": "所以牠們喜歡這個公園?"
+      "en": "You have 5 bags of trash?",
+      "zh": "你有五袋垃圾?"
      },
      {
-      "en": "Very much.",
-      "zh": "很喜歡。"
+      "en": "That's a lot for one person!",
+      "zh": "一個人有這麼多垃圾!"
      },
      {
-      "en": "There, can you see one in that tree?",
-      "zh": "在那裡，你看到有一隻在樹上嗎?"
-     },
-     {
-      "en": "Yeah, so cute!",
-      "zh": "有啊，好可愛!"
+      "en": "I know. I can't wait to get rid of them.",
+      "zh": "我知道，我也等不及要把它們扔掉了。"
      }
     ],
-    "t": 87.39
+    "t": 181.26
    },
    {
-    "word": "city",
-    "zh": "城市",
+    "word": "friend",
+    "zh": "朋友",
     "ex": [
      {
-      "en": "Squirrels are very common in Taipei City, right?",
-      "zh": "松鼠在台北市很常見吧?"
+      "en": "Some of my friends came here on the weekend.",
+      "zh": "一些朋友周末來這裡。"
      },
      {
-      "en": "They are. In parks big and small.",
-      "zh": "沒錯，大小公園裡都有。"
+      "en": "They brought lots of food.",
+      "zh": "他們帶了一堆吃的。"
      }
     ],
-    "t": 87.39
+    "t": 197.12
    },
    {
-    "word": "bird",
-    "zh": "鳥類",
+    "word": "share",
+    "zh": "分享",
     "ex": [
      {
-      "en": "But I like birds better.",
-      "zh": "不過我比較喜歡鳥類。"
+      "en": "We shared 6 pizzas, 3 bottles of coke and lots of",
+      "zh": ""
      },
      {
-      "en": "Like sparrows?",
-      "zh": "比如說麻雀?"
+      "en": "fruit.",
+      "zh": "我們分享六個披薩，三瓶可樂還有好多水果。"
      },
      {
-      "en": "Sparrows and Japanese white-eyes.",
-      "zh": "麻雀和綠繡眼。"
+      "en": "Hmmm, why was I not invited?",
+      "zh": "怎麼沒有邀請我?"
      },
      {
       "en": "",
-      "zh": "一起來讀單字。"
+      "zh": "你今天學到哪些單字?"
      },
      {
-      "en": "hear",
-      "zh": "聽到"
+      "en": "trash",
+      "zh": "垃圾"
      },
      {
-      "en": "tree",
-      "zh": "樹木"
+      "en": "bag",
+      "zh": "袋子"
      },
      {
-      "en": "city",
-      "zh": "城市"
+      "en": "friend",
+      "zh": "朋友"
      },
      {
-      "en": "bird",
-      "zh": "鳥類"
+      "en": "share",
+      "zh": "分享"
      }
     ],
-    "t": 87.39
+    "t": 207.76
    }
   ]
  },
  "quiz": [
   {
-   "q": "Where is the idea for very small forests from?",
+   "q": "Where do the friends clean up rivers?",
    "opts": [
-    "Europe",
-    "Japan",
-    "Africa"
-   ],
-   "a": 1,
-   "t": 87.39
-  },
-  {
-   "q": "Where are these forests?",
-   "opts": [
-    "Many countries",
-    "Two or three countries",
-    "Only one country"
+    "Indonesia",
+    "India",
+    "Japan"
    ],
    "a": 0,
-   "t": 87.39
+   "t": 243.08
   },
   {
-   "q": "How do these forests help cities?",
+   "q": "Where did the friends share their videos?",
    "opts": [
-    "They're warm in the winter.",
-    "They use basketball courts.",
-    "They make the air cleaner."
+    "At school",
+    "In a river",
+    "Online"
    ],
    "a": 2,
-   "t": 87.39
+   "t": 255.53
+  },
+  {
+   "q": "How many people saw the videos?",
+   "opts": [
+    "Hundreds",
+    "Millions",
+    "Billions"
+   ],
+   "a": 1,
+   "t": 268.72
   }
  ],
- "show": "nfk",
- "aligned": 0.027
+ "srcDate": "2023-10-03"
 }

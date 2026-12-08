@@ -313,20 +313,32 @@
  },
  "quiz": [
   {
-   "q": "How many marathons did Jacky run? A: Four marathons B: 14 marathons C: 104 marathons",
-   "opts": [],
+   "q": "How many marathons did Jacky run?",
+   "opts": [
+    "Four marathons",
+    "14 marathons",
+    "104 marathons"
+   ],
    "a": 2,
    "t": 248.68
   },
   {
-   "q": "In how many days did she accomplish this? A: Four days B: 14 days C: 104 days",
-   "opts": [],
+   "q": "In how many days did she accomplish this?",
+   "opts": [
+    "Four days",
+    "14 days",
+    "104 days"
+   ],
    "a": 2,
    "t": 262.3
   },
   {
-   "q": "How many legs does Jacky have? A: Two B: One C: None",
-   "opts": [],
+   "q": "How many legs does Jacky have?",
+   "opts": [
+    "Two",
+    "One",
+    "None"
+   ],
    "a": 1,
    "t": 275.86
   }

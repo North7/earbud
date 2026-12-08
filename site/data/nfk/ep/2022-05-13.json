@@ -273,20 +273,32 @@
  },
  "quiz": [
   {
-   "q": "Where was A-mei performing her concert? A: In her kitchen B: In a 7-11 C: At The Taipei Arena",
-   "opts": [],
+   "q": "Where was A-mei performing her concert?",
+   "opts": [
+    "In her kitchen",
+    "In a 7-11",
+    "At The Taipei Arena"
+   ],
    "a": 2,
    "t": 245.01
   },
   {
-   "q": "What happens when there are 'tremors'? A: The air gets really hot B: The ground shakes C: The clouds go red",
-   "opts": [],
+   "q": "What happens when there are 'tremors'?",
+   "opts": [
+    "The air gets really hot",
+    "The ground shakes",
+    "The clouds go red"
+   ],
    "a": 1,
    "t": 257.05
   },
   {
-   "q": "How many tickets did A-mei sell for her show? A: None of the tickets B: All of the tickets C: 2 of the tickets",
-   "opts": [],
+   "q": "How many tickets did A-mei sell for her show?",
+   "opts": [
+    "None of the tickets",
+    "All of the tickets",
+    "2 of the tickets"
+   ],
    "a": 1,
    "t": 269.77
   }

@@ -351,20 +351,32 @@
  },
  "quiz": [
   {
-   "q": "At the start of the race, how did Tommy feel? A: Confident B: Scared C: Tired",
-   "opts": [],
+   "q": "At the start of the race, how did Tommy feel?",
+   "opts": [
+    "Confident",
+    "Scared",
+    "Tired"
+   ],
    "a": 0,
    "t": 249.5
   },
   {
-   "q": "How far did Tommy run? A: 42 kilometers B: 300 kilometers C: 700 kilometers",
-   "opts": [],
+   "q": "How far did Tommy run?",
+   "opts": [
+    "42 kilometers",
+    "300 kilometers",
+    "700 kilometers"
+   ],
    "a": 2,
    "t": 261.82
   },
   {
-   "q": "At the end of the race, what did Tommy do? A: Cry B: Sing C: Dance",
-   "opts": [],
+   "q": "At the end of the race, what did Tommy do?",
+   "opts": [
+    "Cry",
+    "Sing",
+    "Dance"
+   ],
    "a": 2,
    "t": 275.57
   }

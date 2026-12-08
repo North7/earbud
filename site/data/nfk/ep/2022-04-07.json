@@ -298,21 +298,33 @@
  },
  "quiz": [
   {
-   "q": "Where are there a lot of electric buses? A: Hualien B: Kenting C: Kaohsiung",
-   "opts": [],
-   "a": -1,
+   "q": "Where are there a lot of electric buses?",
+   "opts": [
+    "Hualien",
+    "Kenting",
+    "Kaohsiung"
+   ],
+   "a": 2,
    "t": 240.64
   },
   {
-   "q": "What is special about the new electric bus in the story? A: It is made in Taiwan! B: It can turn into a boat! C: It's super tiny!",
-   "opts": [],
-   "a": -1,
+   "q": "What is special about the new electric bus in the story?",
+   "opts": [
+    "It is made in Taiwan!",
+    "It can turn into a boat!",
+    "It's super tiny!"
+   ],
+   "a": 0,
    "t": 251.32
   },
   {
-   "q": "What is the plan in Kaohsiung City? A: When a bus gets too old, they will buy a new, electric bus B: When a bus gets too old, they will push it in the Love River C: When a bus gets too old, they will buy an airplane",
-   "opts": [],
-   "a": -1,
+   "q": "What is the plan in Kaohsiung City?",
+   "opts": [
+    "When a bus gets too old, they will buy a new, electric bus",
+    "When a bus gets too old, they will push it in the Love River",
+    "When a bus gets too old, they will buy an airplane"
+   ],
+   "a": 0,
    "t": 266.76
   }
  ],

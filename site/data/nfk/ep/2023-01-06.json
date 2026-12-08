@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "How much is 20 million U.S. dollars in NT dollars? A: Over 615 million NT B: Exactly 615 million NT C: Nearly 615 million NT",
-   "opts": [],
+   "q": "How much is 20 million U.S. dollars in NT dollars?",
+   "opts": [
+    "Over 615 million NT",
+    "Exactly 615 million NT",
+    "Nearly 615 million NT"
+   ],
    "a": 2,
    "t": 242.56
   },
   {
-   "q": "What does a 3D printer shoot into the air? A: Liquid plastic B: Solid water C: Gassy beans",
-   "opts": [],
+   "q": "What does a 3D printer shoot into the air?",
+   "opts": [
+    "Liquid plastic",
+    "Solid water",
+    "Gassy beans"
+   ],
    "a": 0,
    "t": 263.23
   },
   {
-   "q": "What other instrument has been 3D printed before? A: A saxophone B: A piano C: A church organ",
-   "opts": [],
+   "q": "What other instrument has been 3D printed before?",
+   "opts": [
+    "A saxophone",
+    "A piano",
+    "A church organ"
+   ],
    "a": 0,
    "t": 277.32
   }

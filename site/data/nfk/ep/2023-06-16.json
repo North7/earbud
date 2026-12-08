@@ -283,20 +283,32 @@
  },
  "quiz": [
   {
-   "q": "How many kinds of butterflies are there? A: 19 B: 1,000 C: 19,000",
-   "opts": [],
+   "q": "How many kinds of butterflies are there?",
+   "opts": [
+    "19",
+    "1,000",
+    "19,000"
+   ],
    "a": 2,
    "t": 250.93
   },
   {
-   "q": "Which animals have lots of beautiful, bright colors? A: Moths B: Butterflies C: Dinosaurs",
-   "opts": [],
+   "q": "Which animals have lots of beautiful, bright colors?",
+   "opts": [
+    "Moths",
+    "Butterflies",
+    "Dinosaurs"
+   ],
    "a": 1,
    "t": 263.97
   },
   {
-   "q": "Why do most moths have dark colors? A: To keep safe B: To fly C: To look cool",
-   "opts": [],
+   "q": "Why do most moths have dark colors?",
+   "opts": [
+    "To keep safe",
+    "To fly",
+    "To look cool"
+   ],
    "a": 0,
    "t": 276.7
   }

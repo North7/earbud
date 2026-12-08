@@ -5,322 +5,365 @@
  "zh": "K*News for Kids 文字檔 (國小) In Australia, there's a race. It's very tough. 澳洲有一場艱難的比賽。 The drivers drive 3,000 kilometers. They cross a hot desert. Not all cars can do it. Only the toughest cars try. 賽車手要開3000公里跨越炎熱的沙漠，只有最堅固的汽車才有辦法。 A Taiwanese team is racing this year. They're National Kaohsiung University of Science and Technology students! 台灣有一支團隊會參加今年的比賽。他們是國立高雄科技大學的學生。 These students want to help change the world. They built a special car. It's called Apollo IX. (\"nine\") 這些學生想要改變世界。他們打造一台特別的車子，叫做阿波羅九號。 Most cars run on gas, but some cars run on electricity. Well, this car has solar panels. It runs on sunlight! 這是一台電動車，並不特別，對不對? 但它可是一台用太陽能發動的車子。 The electricity fills the car's battery. 這台車的車頂跟前面的引擎蓋有太陽能板。晴天的時候，它可以吸收陽光轉化成電力。 The race is a big test for Apollo IX. It can go 518 kilometers with a full battery. But it needs sunlight. 這個比賽是阿波羅九號的大挑戰。它充飽電可以跑518公里，但是它需要陽光。 The car needs to go 3,000 kilometers! In bad weather, can Apollo IX win the race? 如果天氣不好，阿波羅九號能贏得比賽嗎? 台灣學生製造的賽車，是否經得起澳洲沙漠的考驗? 1.    desert 沙漠 Why would anyone want to drive a car across the desert? 為什麼有人會想開車橫越沙漠? Why not? 為什麼不呢? Didn't you want to challenge yourself when you were younger? 難道你年少時沒想過挑戰自己? 2.    sunlight 陽光 I did try to stay in bed for 24 hours.我有嘗試躺在床上24小時。 Away from the sunlight.並且遠離陽光。 Wow. That's…uh, that's really something. 那真不簡單。 3.    change 改變 It didn't change the world, I know.我知道那沒有改變世界。 But it helped me win a race. 不過有幫我贏得比賽。 4.    race 比賽 The race of who can sleep longer? 看誰睡得比較久的比賽? Yes! How did you know? 對啊，你怎麼知道的? desert沙漠 sunlight陽光 change改變 race比賽",
  "en": "________________________________ It's an electric car. That's nothing special, right? Apollo IX's hood and roof have solar panels. In sunny weather, they take in sunlight. The solar panels turn sunlight into electricity. These students are doing important work. Cars that run on sunlight can change the world. Let's hope they win! ________________________________________ Vocabulary Let's read today's vocabulary. ________________________________________ Quiz 1.    How many kilometers in this race? a.    9 b.    518 c.    3,000 2.    What did the students name their car? a.    Sunny IX b.    Solar IX c.    Apollo IX 3.    What does the car run on? a.    Gas b.    Sunlight c.    Australia Answers: 1.    c 2.    c d.    b -- Hosting provided by SoundOn",
  "rssTitle": "Kaohsiung Students Build a Car That Runs on Sunlight",
- "title": "Man Takes Little Boat for Big Ride",
+ "show": "nfk",
+ "aligned": 0.751,
+ "title": "Kaohsiung Students Build a Car That Runs on Sunlight",
  "story": [
   {
    "paras": [
     [
-     "It's fun to go to a lake.",
-     "You can swim or ride in a boat.",
-     "Some people use kayaks."
+     "In Australia, there's a race.",
+     "It's very tough. 澳洲有一場艱難的比賽。"
     ],
     [
-     "A kayak is a very small boat.",
-     "Only one person can use it."
+     "The drivers drive 3,000 kilometers.",
+     "They cross a hot desert.",
+     "Not all cars can do it.",
+     "Only the toughest cars try."
     ]
    ],
-   "zh": "去湖邊玩可以游泳、坐船。有一些人會划獨木舟，kayak這種獨木舟，只能容納一個人。",
+   "zh": "賽車手要開3000公里跨越炎熱的沙漠，只有最堅固的汽車才有辦法。",
    "t": [
     [
-     151.37,
-     184.58,
-     201.18
+     19.31,
+     22.51
     ],
     [
-     209.49,
-     213.64
+     26.77,
+     29.51,
+     32.73,
+     34.85
     ]
    ],
    "e": [
     [
-     153.76,
-     201.18,
-     209.49
+     21.52,
+     24.02
     ],
     [
-     213.64,
-     215.71
+     29.14,
+     32.4,
+     34.84,
+     37.6
     ]
    ]
   },
   {
    "paras": [
     [
-     "Do kayaks go far?",
-     "No, they usually don't.",
-     "Most people use them for a few hours."
+     "A Taiwanese team is racing this year.",
+     "They're National Kaohsiung University of Science and Technology students!"
     ]
    ],
-   "zh": "獨木舟可以划得很遠嗎？ 不會，大多數人只會划幾個小時。",
+   "zh": "台灣有一支團隊會參加今年的比賽。他們是國立高雄科技大學的學生。",
    "t": [
     [
-     215.71,
-     216.75,
-     217.79
+     45.97,
+     50.59
     ]
    ],
    "e": [
     [
-     216.75,
-     217.79,
-     220.53
+     49.74,
+     54.82
     ]
    ]
   },
   {
    "paras": [
     [
-     "But one young man likes to go to new places."
-    ],
-    [
-     "Zane and his kayak went very, very, VERY far.",
-     "He used his kayak for many, many, MANY hours.",
-     "What?!?"
-    ],
-    [
-     "Zane had a big idea.",
-     "He wanted to ride his kayak around a lake."
-    ],
-    [
-     "He went to one of the biggest lakes in the world, Lake Superior!"
+     "These students want to help change the world.",
+     "They built a special car.",
+     "It's called Apollo IX.",
+     "(\"nine\")"
     ]
    ],
-   "zh": "Zane有個很棒的想法，他想要划著獨木舟繞湖一圈，他去了蘇必略湖，是世界最大湖之一。",
+   "zh": "這些學生想要改變世界。他們打造一台特別的車子，叫做阿波羅九號。",
    "t": [
     [
-     220.53
-    ],
-    [
-     237.82,
-     246.46,
-     250.79
-    ],
-    [
-     252.95,
-     254.03
-    ],
-    [
-     254.57
+     63.89,
+     67.55,
+     69.83,
+     75.46
     ]
    ],
    "e": [
     [
-     224.08
-    ],
-    [
-     246.46,
-     250.79,
-     252.95
-    ],
-    [
-     254.03,
-     254.57
-    ],
-    [
-     255.07
+     67.34,
+     69.72,
+     72.0,
+     81.09
     ]
    ]
   },
   {
    "paras": [
     [
-     "Zane used a paddle to move the kayak.",
-     "It was hard work."
+     "It's an electric car.",
+     "That's nothing special, right?"
     ],
     [
-     "His kayak moved slowly around the lake. 他用槳來划獨木舟，慢慢地繞湖一圈。"
-    ],
-    [
-     "He saw many beautiful things.",
-     "He saw islands, trees, and many birds and fish."
+     "Most cars run on gas, but some cars run on electricity.",
+     "Well, this car has"
     ]
    ],
-   "zh": "一路上他看到很多漂亮的風景，島嶼、樹木、還有許多鳥跟魚。",
+   "zh": "solar panels. It runs on sunlight! 這是一台電動車，並不特別，對不對?但它可是一台用太陽能發動的車子。",
    "t": [
     [
-     254.84,
-     254.97
+     81.09,
+     82.95
     ],
     [
-     255.04
-    ],
-    [
-     255.08,
-     255.09
+     86.07,
+     91.35
     ]
    ],
    "e": [
     [
-     255.34,
-     255.47
+     82.95,
+     85.6
     ],
     [
-     255.54
-    ],
-    [
-     255.58,
-     255.59
+     90.8,
+     91.85
     ]
    ]
   },
   {
    "paras": [
     [
-     "Zane came back two months later.",
-     "How far did his kayak go?"
+     "Apollo IX's hood and roof have solar panels.",
+     "In sunny weather, they take in sunlight.",
+     "The solar panels turn sunlight into electricity."
     ],
     [
-     "It went 1,900 kilometers!",
-     "How many hours did he use his kayak?",
-     "Hmmm ...",
-     "63 days is… about 1,500 hours!"
+     "The electricity fills the car's battery."
     ]
    ],
-   "zh": "Zane兩個月後回來了，Zane坐獨木舟划了多遠呢?一共划了一千九百公里!一千五百個小時!",
+   "zh": "這台車的車頂跟前面的引擎蓋有太陽能板。晴天的時候，它可以吸收陽光轉化成電力。",
    "t": [
     [
-     255.1,
-     255.11
+     91.35,
+     94.03,
+     104.03
     ],
     [
-     255.11,
-     255.11,
-     255.11,
-     255.11
+     116.49
     ]
    ],
    "e": [
     [
-     255.6,
-     255.61
+     94.03,
+     96.88,
+     116.28
     ],
     [
-     255.61,
-     255.61,
-     255.61,
-     255.61
+     119.58
     ]
    ]
   },
   {
    "paras": [
     [
-     "Zane was happy.",
-     "He went a long way in a little kayak!"
+     "The race is a big test for Apollo IX.",
+     "It can go 518 kilometers with a full battery.",
+     "But it needs sunlight."
+    ]
+   ],
+   "zh": "這個比賽是阿波羅九號的大挑戰。它充飽電可以跑518公里，但是它需要陽光。",
+   "t": [
+    [
+     129.63,
+     134.13,
+     138.13
+    ]
+   ],
+   "e": [
+    [
+     133.82,
+     138.12,
+     140.74
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The car needs to go 3,000 kilometers!",
+     "In bad weather, can Apollo IX win the"
+    ]
+   ],
+   "zh": "race? 如果天氣不好，阿波羅九號能贏得比賽嗎?",
+   "t": [
+    [
+     149.89,
+     154.89
+    ]
+   ],
+   "e": [
+    [
+     154.36,
+     158.22
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "These students are doing important work.",
+     "Cars that run on sunlight can change the world.",
+     "Let's hope they win!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     255.11,
-     255.11
+     163.55,
+     166.49,
+     170.85
     ]
    ],
    "e": [
     [
-     255.61,
-     255.61
+     166.49,
+     170.7,
+     172.56
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "Zane喜歡划船，他花了兩個月的時間划獨木舟。",
+  "intro": "台灣學生製造的賽車，是否經得起澳洲沙漠的考驗?",
   "items": [
    {
-    "word": "month",
-    "zh": "月",
+    "word": "desert",
+    "zh": "沙漠",
     "ex": [
      {
-      "en": "What's our plan for tomorrow?",
-      "zh": "我們明天的計劃是什麼?"
-     },
-     {
-      "en": "For your first free day in one month?",
-      "zh": "你一個月來的第一天自由日嗎?"
-     }
-    ],
-    "t": 255.11
-   },
-   {
-    "word": "kayak",
-    "zh": "獨木舟",
-    "ex": [
-     {
-      "en": "Let's go kayaking on Sun Moon Lake.",
-      "zh": "我們去日月潭划獨木舟吧。"
-     },
-     {
-      "en": "What a wonderful idea!",
-      "zh": "真棒的主意! That lake is beautiful! 那個湖很美呢!"
-     }
-    ],
-    "t": 255.11
-   },
-   {
-    "word": "hour",
-    "zh": "小時",
-    "ex": [
-     {
-      "en": "So we'll kayak for about 3 hours in the morning, and",
+      "en": "Why would anyone want to drive a car across the desert?",
       "zh": ""
      },
      {
-      "en": "then….",
-      "zh": "所以我們上午划獨木舟三個鐘頭，然後...."
+      "en": "",
+      "zh": "為什麼有人會想開車橫越沙漠?"
      },
      {
-      "en": "Wait, 3 HOURS?",
-      "zh": "等一下，三個鐘頭嗎?"
-     }
-    ],
-    "t": 255.11
-   },
-   {
-    "word": "long",
-    "zh": "長的",
-    "ex": [
-     {
-      "en": "Why? Is that too long for you?",
-      "zh": "為什麼? 太長了嗎?"
+      "en": "Why not?",
+      "zh": "為什麼不呢?"
      },
      {
-      "en": "Yeah, I was thinking half an hour.",
-      "zh": "對啊，我想的是半個鐘頭。"
-     },
-     {
-      "en": "You can't go anywhere in half an hour.",
-      "zh": "半個鐘頭你哪裡都去不了。"
+      "en": "Didn't you want to challenge yourself when you were younger?",
+      "zh": ""
      },
      {
       "en": "",
-      "zh": "我們一起讀今天的單字。month月 kayak獨木舟 hour小時 long長的"
+      "zh": "難道你年少時沒想過挑戰自己?"
      }
     ],
-    "t": 255.11
+    "t": 185.05
+   },
+   {
+    "word": "sunlight",
+    "zh": "陽光",
+    "ex": [
+     {
+      "en": "I did try to stay in bed for 24 hours.",
+      "zh": "我有嘗試躺在床上24小時。"
+     },
+     {
+      "en": "Away from the sunlight.",
+      "zh": "並且遠離陽光。"
+     },
+     {
+      "en": "Wow. That's…uh, that's really something.",
+      "zh": "那真不簡單。"
+     }
+    ],
+    "t": 199.25
+   },
+   {
+    "word": "change",
+    "zh": "改變",
+    "ex": [
+     {
+      "en": "It didn't change the world, I know.",
+      "zh": "我知道那沒有改變世界。"
+     },
+     {
+      "en": "But it helped me win a race.",
+      "zh": "不過有幫我贏得比賽。"
+     }
+    ],
+    "t": 215.37
+   },
+   {
+    "word": "race",
+    "zh": "比賽",
+    "ex": [
+     {
+      "en": "The race of who can sleep longer?",
+      "zh": "看誰睡得比較久的比賽?"
+     },
+     {
+      "en": "Yes! How did you know?",
+      "zh": "對啊，你怎麼知道的?"
+     },
+     {
+      "en": "Let's read today's vocabulary.",
+      "zh": ""
+     },
+     {
+      "en": "desert",
+      "zh": "沙漠"
+     },
+     {
+      "en": "sunlight",
+      "zh": "陽光"
+     },
+     {
+      "en": "change",
+      "zh": "改變"
+     },
+     {
+      "en": "race",
+      "zh": "比賽"
+     }
+    ],
+    "t": 226.39
    }
   ]
  },
  "quiz": [
   {
-   "q": "What is a kayak? A: A boat B: A car C: A lake",
-   "opts": [],
-   "a": 0,
-   "t": 255.11
-  },
-  {
-   "q": "How far did Zane's kayak go? A: 1,000 kilometers B: 1,500 kilometers C: 1,900 kilometers",
-   "opts": [],
+   "q": "How many kilometers in this race?",
+   "opts": [
+    "9",
+    "518",
+    "3,000"
+   ],
    "a": 2,
-   "t": 255.11
+   "t": 255.13
   },
   {
-   "q": "How many days did Zane use his kayak? A: 16 days B: 63 days C: 630 days",
-   "opts": [],
-   "a": 1,
-   "t": 255.11
+   "q": "What did the students name their car?",
+   "opts": [
+    "Sunny IX",
+    "Solar IX",
+    "Apollo IX"
+   ],
+   "a": 2,
+   "t": 266.91
+  },
+  {
+   "q": "What does the car run on?",
+   "opts": [
+    "Gas",
+    "Sunlight",
+    "Australia"
+   ],
+   "a": -1,
+   "t": 281.46
   }
  ],
- "show": "nfk",
- "aligned": 0.02
+ "srcDate": "2023-09-22"
 }

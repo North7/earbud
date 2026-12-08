@@ -261,20 +261,32 @@
  },
  "quiz": [
   {
-   "q": "When were the first radios made? A: Over 100 years ago B: Under 100 years ago C: Around 100 years ago",
-   "opts": [],
+   "q": "When were the first radios made?",
+   "opts": [
+    "Over 100 years ago",
+    "Under 100 years ago",
+    "Around 100 years ago"
+   ],
    "a": 0,
    "t": 258.42
   },
   {
-   "q": "Where were radio shows kept in the old days? A: On computers B: On TV C: On tapes",
-   "opts": [],
+   "q": "Where were radio shows kept in the old days?",
+   "opts": [
+    "On computers",
+    "On TV",
+    "On tapes"
+   ],
    "a": 2,
    "t": 273.33
   },
   {
-   "q": "Which U.S. state has been saving old radio shows? A: New Mexico B: New York C: New Jersey",
-   "opts": [],
+   "q": "Which U.S. state has been saving old radio shows?",
+   "opts": [
+    "New Mexico",
+    "New York",
+    "New Jersey"
+   ],
    "a": 0,
    "t": 286.27
   }

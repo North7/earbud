@@ -364,20 +364,32 @@
  },
  "quiz": [
   {
-   "q": "What do firefighters do? A: Help people B: Make fires C: Fight people with fire",
-   "opts": [],
+   "q": "What do firefighters do?",
+   "opts": [
+    "Help people",
+    "Make fires",
+    "Fight people with fire"
+   ],
    "a": 0,
    "t": 252.42
   },
   {
-   "q": "Where were the boys? A: A car B: A sewer C: A fire truck",
-   "opts": [],
+   "q": "Where were the boys?",
+   "opts": [
+    "A car",
+    "A sewer",
+    "A fire truck"
+   ],
    "a": 1,
    "t": 264.77
   },
   {
-   "q": "What is the emergency phone number in Taiwan? A: 911 B: 191 C: 119",
-   "opts": [],
+   "q": "What is the emergency phone number in Taiwan?",
+   "opts": [
+    "911",
+    "191",
+    "119"
+   ],
    "a": 2,
    "t": 275.75
   }

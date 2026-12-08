@@ -303,20 +303,32 @@
  },
  "quiz": [
   {
-   "q": "What is the first thing you need when making a cartoon? A: A hot dog B: Lots of money C: An idea for a story",
-   "opts": [],
+   "q": "What is the first thing you need when making a cartoon?",
+   "opts": [
+    "A hot dog",
+    "Lots of money",
+    "An idea for a story"
+   ],
    "a": 2,
    "t": 239.76
   },
   {
-   "q": "Why does Elodie find it hard to make cartoons? A: She is very busy B: She is scared of pencils C: She is blind",
-   "opts": [],
+   "q": "Why does Elodie find it hard to make cartoons?",
+   "opts": [
+    "She is very busy",
+    "She is scared of pencils",
+    "She is blind"
+   ],
    "a": 2,
    "t": 253.25
   },
   {
-   "q": "What was Elodie's first cartoon about? A: A cat chasing a mouse B: A ball bouncing up and down C: A fat dinosaur called Lawrence wearing yellow boots and a pink hat who loves eating blueberry ice-cream",
-   "opts": [],
+   "q": "What was Elodie's first cartoon about?",
+   "opts": [
+    "A cat chasing a mouse",
+    "A ball bouncing up and down",
+    "A fat dinosaur called Lawrence wearing yellow boots and a pink hat who"
+   ],
    "a": 1,
    "t": 267.44
   }

@@ -293,20 +293,32 @@
  },
  "quiz": [
   {
-   "q": "Where does this supermarket get their lettuce? A: It grows in a garden. B: It grows on a farm. C: It grows inside the supermarket.",
-   "opts": [],
+   "q": "Where does this supermarket get their lettuce?",
+   "opts": [
+    "It grows in a garden.",
+    "It grows on a farm.",
+    "It grows inside the supermarket."
+   ],
    "a": 2,
    "t": 238.7
   },
   {
-   "q": "What is it called when plants grow with no soil, only water? A: Hydroponics B: Supersonic C: Electronic",
-   "opts": [],
+   "q": "What is it called when plants grow with no soil, only water?",
+   "opts": [
+    "Hydroponics",
+    "Supersonic",
+    "Electronic"
+   ],
    "a": 0,
    "t": 253.84
   },
   {
-   "q": "What is good about hydroponics? A: It can make light. B: It can save water. C: It's more dirty.",
-   "opts": [],
+   "q": "What is good about hydroponics?",
+   "opts": [
+    "It can make light.",
+    "It can save water.",
+    "It's more dirty."
+   ],
    "a": 1,
    "t": 268.27
   }

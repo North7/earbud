@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "What happens on World Car Free Day? A: Some people stop selling cars B: Some people stop buying cars C: Some people stop driving cars",
-   "opts": [],
+   "q": "What happens on World Car Free Day?",
+   "opts": [
+    "Some people stop selling cars",
+    "Some people stop buying cars",
+    "Some people stop driving cars"
+   ],
    "a": 2,
    "t": 237.82
   },
   {
-   "q": "Where do they want to stop selling gas cars? A: California B: France C: India",
-   "opts": [],
+   "q": "Where do they want to stop selling gas cars?",
+   "opts": [
+    "California",
+    "France",
+    "India"
+   ],
    "a": 0,
    "t": 255.12
   },
   {
-   "q": "When do they want to stop selling gas cars? A: By next August B: By 2035 C: By 2040",
-   "opts": [],
+   "q": "When do they want to stop selling gas cars?",
+   "opts": [
+    "By next August",
+    "By 2035",
+    "By 2040"
+   ],
    "a": 1,
    "t": 267.75
   }

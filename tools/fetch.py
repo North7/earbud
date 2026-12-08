@@ -190,7 +190,9 @@ def split_en_zh(s):
 
 
 def parse_vocab(lines):
+    """單字一般是「1. word 中文」；也有用「o word 中文」當項目符號的，和完全沒編號、單獨一行「word 中文」的。"""
     intro, items, cur = "", [], None
+    numbered = any(re.match(r"^\s*\d+[.、)）]", ln) for ln in lines)
     for ln in lines:
         s = ln.strip()
         if not s or s.lower() == "vocabulary":
@@ -203,46 +205,127 @@ def parse_vocab(lines):
             cur = {"word": word, "zh": meaning.rstrip("。"), "ex": []}
             items.append(cur)
             continue
+        m = re.match(r"^(?:o|•|●|·)\s+([A-Za-z][A-Za-z'’ -]*?)\s*([㐀-鿿][^。.!?]*)[。.]?\s*(.*)$", s)
+        if not m and not numbered:
+            m = re.match(r"^([A-Za-z][A-Za-z'’ -]{0,30}?)\s*([㐀-鿿][^A-Za-z]*?)[。.]?()$", s)
+            if m and len(m.group(1).split()) > 4:
+                m = None
+        if m:
+            cur = {"word": m.group(1).strip(), "zh": m.group(2).strip(), "ex": []}
+            items.append(cur)
+            if m.group(3):
+                en, zh = split_en_zh(m.group(3))
+                cur["ex"].append({"en": en, "zh": zh})
+            continue
         if cur is None:
             intro += s
             continue
         en, zh = split_en_zh(s)
         cur["ex"].append({"en": en, "zh": zh})
+    # 結尾「跟我一起讀」常把單字再列一次：沒有例句、又和前面同一個字的，不算新單字
+    seen, kept = set(), []
+    for v in items:
+        if v["ex"] or v["word"].lower() not in seen:
+            kept.append(v)
+        seen.add(v["word"].lower())
+    items = kept
     return {"intro": intro, "items": items}
 
 
 def parse_quiz(lines):
-    qs, answers, cur, in_ans = [], {}, None, False
-    for ln in lines:
-        s = ln.strip()
-        if not s or s.lower() == "quiz":
-            continue
+    """題號有「1.」「1)」「Q1:」；選項有「a.」「a)」「A:」；答案有「1. b」「1: C」，也有只寫一排字母的。
+    少數集數題目和選項都沒編號：問號結尾的是題目，後面幾行是選項。"""
+    qs, answers, seq, cur, in_ans = [], {}, [], None, False
+    clean = [ln.strip() for ln in lines if ln.strip() and ln.strip().lower().rstrip(":") != "quiz"]
+    numbered = any(re.match(r"^(?:Q\s?)?\d+\s?[.):：]", s, re.I) for s in clean if not s.lower().startswith("answer"))
+    for s in clean:
         if s.lower().startswith("answer"):
             in_ans = True
-            continue
+            s = re.sub(r"^answers?\s*:?\s*", "", s, flags=re.I)
+            if not s:
+                continue
         if in_ans:
-            m = re.match(r"^(\d+)[.)]\s*([a-dA-D])", s)
+            m = re.match(r"^(?:Q\s?)?(\d+)\s?[.):：]\s*([a-dA-D])\b", s)
             if m:
                 answers[int(m.group(1))] = "abcd".index(m.group(2).lower())
+            elif re.fullmatch(r"[a-dA-D]", s):
+                seq.append("abcd".index(s.lower()))
             continue
-        m = re.match(r"^(\d+)[.)]\s*(.+)$", s)
+        m = re.match(r"^(?:Q\s?)?(\d+)\s?[.):：]\s*(.+)$", s, re.I)
         if m:
             cur = {"q": m.group(2), "opts": []}
             qs.append(cur)
             continue
-        m = re.match(r"^([a-dA-D])[.)]\s*(.+)$", s)
+        m = re.match(r"^([a-dA-D])\s?[.)：:]\s*(.+)$", s)  # 選項「a.」「a)」，2021–2023 年是「A:」
         if m and cur is not None:
             cur["opts"].append(m.group(2))
             continue
+        if not numbered:
+            if s.endswith("?") and (cur is None or cur["opts"]):
+                cur = {"q": s, "opts": []}
+                qs.append(cur)
+            elif cur is not None:
+                cur["opts"].append(s)
+            continue
         if cur is not None and not cur["opts"]:
             cur["q"] += " " + s
+    if seq and not answers:
+        answers = {i: a for i, a in enumerate(seq, 1)}
     for i, q in enumerate(qs, 1):
         q["a"] = answers.get(i, -1)
     return qs
 
 
+def flat_vocab(s):
+    """擠成一行的單字段：「1. night It's a nice night. ... 2. street ...」。
+    單字和例句之間沒有分隔，取題號後面「在例句裡又出現」的最長那幾個字當單字（有冒號就取冒號前）。"""
+    head, *rest = re.split(r"(?:(?<=\s)|^)(\d{1,2})\s?\.\s", s)
+    out = [ln for ln in [head] if ln]
+    for num, body in zip(rest[::2], rest[1::2]):
+        body = re.split(r"(?i)\b(?:let'?s say it again|please review the vocabulary|what words did you learn|let'?s read the words|請跟我)", body)[0].strip()
+        m = re.match(r"^([^.:!?]{1,30}):\s*", body)
+        if m:
+            word, ex = m.group(1).strip(), body[m.end():]
+        else:
+            toks = body.split()
+            word, ex = (toks[0] if toks else ""), " ".join(toks[1:])
+            for k in range(min(4, len(toks) - 1), 0, -1):
+                w = " ".join(toks[:k]).strip(".,!?")
+                if re.search(r"(?i)\b" + re.escape(w), " ".join(toks[k:])):
+                    word, ex = w, " ".join(toks[k:])
+                    break
+        out.append(f"{num}. {word}")
+        out += split_sentences(ex)
+    return out
+
+
+def unflatten(text):
+    """少數集數整份擠成一行（沒有換行）：把行內的分段線拆開，測驗的題號、選項、答案各自換行。"""
+    out = []
+    for ln in text.replace("\r", "").split("\n"):
+        # 題目裡的填空底線（the________?）不是分段線：行內的分段線都很長
+        if re.search(r"[-_]{15,}", ln) and re.sub(r"[-_\s]", "", ln):
+            parts = [x for x in re.split(r"(?:\s*[-_]{12,})+\s*", ln)]
+            ln = "\n--------\n".join(parts)
+        out.append(ln)
+    lines = []
+    for ln in "\n".join(out).split("\n"):
+        s = ln.strip()
+        if re.match(r"^vocab\w*\s*:?\s*\S", s, re.I) and len(s) > 80 and re.search(r"\s1\s?\.\s", s):
+            lines += flat_vocab(s)
+        elif re.match(r"^(quiz|answers?)\b\s*:?\s*\S", s, re.I) and len(s) > 40:
+            s = re.sub(r"\s+(answers?\b\s*:?)", r"\n\1\n", s, flags=re.I)
+            s = re.sub(r"^(quiz)\s*:?\s*", r"\1\n", s, flags=re.I)
+            s = re.sub(r"(?:(?<=\s)|(?<=^))(\d{1,2})\s?\.\s", r"\n\1. ", s, flags=re.M)
+            s = re.sub(r"(?<=\s)([a-dA-D])\s?\.\s", r"\n\1. ", s)
+            lines += s.split("\n")
+        else:
+            lines.append(ln)
+    return lines
+
+
 def parse_transcript(text):
-    lines = text.replace("\r", "").split("\n")
+    lines = unflatten(text)
     # 依 ---- 分段
     sections, cur = [], []
     for ln in lines:
@@ -349,7 +432,7 @@ def parse_bites(text):
     lines = text.replace("\r", "").split("\n")
     secs, cur = [], []
     for ln in lines:
-        if re.match(r"^\s*[_\-=]{6,}\s*$", ln):
+        if re.match(r"^\s*[_\-=]{4,}\s*$", ln):  # 分段線大多很長，少數集數只有「____」
             secs.append(cur)
             cur = []
         else:

@@ -299,20 +299,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the ice hotel in the story? A: Switzerland B: Somalia C: Sweden",
-   "opts": [],
+   "q": "Where is the ice hotel in the story?",
+   "opts": [
+    "Switzerland",
+    "Somalia",
+    "Sweden"
+   ],
    "a": 2,
    "t": 243.89
   },
   {
-   "q": "How much does it cost to stay there for one night? A: $11,000 - $25,000 NT B: It's free! C: $500 - $5000 NT",
-   "opts": [],
+   "q": "How much does it cost to stay there for one night?",
+   "opts": [
+    "$11,000 - $25,000 NT",
+    "It's free!",
+    "$500 - $5000 NT"
+   ],
    "a": 0,
    "t": 255.1
   },
   {
-   "q": "How cold are the rooms at the ice hotel? A: Not bad… about 25 C. B: Cold! -5C! C: A little cold… about 10 degrees.",
-   "opts": [],
+   "q": "How cold are the rooms at the ice hotel?",
+   "opts": [
+    "Not bad… about 25 C.",
+    "Cold! -5C!",
+    "A little cold… about 10 degrees."
+   ],
    "a": 1,
    "t": 270.81
   }

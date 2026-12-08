@@ -298,20 +298,32 @@
  },
  "quiz": [
   {
-   "q": "Where did the scientists grow the plants? A: On Earth B: On the moon C: In a rocket",
-   "opts": [],
+   "q": "Where did the scientists grow the plants?",
+   "opts": [
+    "On Earth",
+    "On the moon",
+    "In a rocket"
+   ],
    "a": 0,
    "t": 231.06
   },
   {
-   "q": "Why couldn't the scientists use much moon dust? A: They lost some of the moon dust B: The moon dust is so old C: There is not much moon dust on Earth",
-   "opts": [],
+   "q": "Why couldn't the scientists use much moon dust?",
+   "opts": [
+    "They lost some of the moon dust",
+    "The moon dust is so old",
+    "There is not much moon dust on Earth"
+   ],
    "a": 2,
    "t": 243.9
   },
   {
-   "q": "Why did scientists want to grow plants in moon dust? A: They taste better than plants on Earth B: People may live on the moon one day C: Plants grown in moon dust grow better",
-   "opts": [],
+   "q": "Why did scientists want to grow plants in moon dust?",
+   "opts": [
+    "They taste better than plants on Earth",
+    "People may live on the moon one day",
+    "Plants grown in moon dust grow better"
+   ],
    "a": 1,
    "t": 261.2
   }

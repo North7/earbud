@@ -285,20 +285,32 @@
  },
  "quiz": [
   {
-   "q": "What is an asteroid? A: A type of rocket B: A big rock in space C: A kind of bomb",
-   "opts": [],
+   "q": "What is an asteroid?",
+   "opts": [
+    "A type of rocket",
+    "A big rock in space",
+    "A kind of bomb"
+   ],
    "a": 1,
    "t": 248.29
   },
   {
-   "q": "How long did it take the rocket to hit the asteroid? A: 10 days B: 10 weeks C: 10 months",
-   "opts": [],
+   "q": "How long did it take the rocket to hit the asteroid?",
+   "opts": [
+    "10 days",
+    "10 weeks",
+    "10 months"
+   ],
    "a": 2,
    "t": 261.98
   },
   {
-   "q": "What happened when the rocket hit the asteroid? A: The rocket exploded. B: The asteroid exploded. C: The asteroid almost hit Earth.",
-   "opts": [],
+   "q": "What happened when the rocket hit the asteroid?",
+   "opts": [
+    "The rocket exploded.",
+    "The asteroid exploded.",
+    "The asteroid almost hit Earth."
+   ],
    "a": 0,
    "t": 275.44
   }

@@ -5,333 +5,357 @@
  "zh": "K*News for Kids 文字檔 (國小) 天啊，失火了!趕快叫消防車。 除了滅火，消防員也會緊急救援。南投縣消防局也會上山救援。 有一群登山客去南投縣爬山。天氣冷，路上又結冰，他們為了安全走得很慢。但是花了太多時間，把東西都吃完了。 肚子餓的登山客打電話給消防局，希望可以送食物給他們。 消防員真的送了食物嗎?沒有，消防局又不是外送。而且登山客很安全，沒有緊急事件。 別擔心! 後來登山客聯絡高山協作公司，有一位高山嚮導送食物上山。 消防局後來再聯絡登山客，問他們有沒有拿到食物。有。安全嗎? 是的。也告訴他們下次要多帶一點食物跟水。 消防人員的任務是緊急救難，可不能請他們外送。 1.    hiker 登山客 Spring is really here.春天真的來了。 Let's go hiking up on Daxueshan. 我們去大雪山健行吧。 That's a high mountain! 那是高山呢! I'm not much of a hiker, you know. 你要知道我是不高明的登山客。 2.    trail 步道 I know that, but no worries. 我知道，不過別擔心。 The hiking trail I chose is easy. 我選的登山步道很簡單的。 3.    take 攜帶 We have to take a pot up there. 我們得帶個鍋子上去。 What? Do you plan to cook on the mountain? 什麼? 你要在山上煮東西? 4.    hungry 飢餓的 Sure. It's cold there. 當然啊，那裡很冷啊。 I get hungry very fast when it's cold. 天氣冷的時候我餓得很快。 hiker登山客 trail步道 take攜帶 hungry飢餓的",
  "en": "________________________________ Oh, there's a fire! Call the fire department! Fire departments help when there's a fire. They also help in other emergencies. The fire department in Nantou County helps with emergencies on mountains. Some hikers were hiking on mountains in Nantou County. The weather was very cold. There was ice on the hiking trails. The hikers walked very slowly to stay safe. It took a lot of time. They ate all their food! The hungry hikers called the fire department. They wanted firefighters to bring them food. What?! Did firefighters bring them food? No! They are NOT a food delivery service! The hikers were safe. There was no emergency! But don't worry! The hikers called a mountain guide service. A mountain guide took food up the mountain to them! The fire department talked to the hikers again. Did the hikers get food? Yes. Were they safe? Yes. They told the hikers to bring more food and water next time! If you go hiking, bring lots of food and water! And if you eat all your food, remember, firefighters don't deliver food! ---------------------------------------------------------------------------------------------------------------- Vocabulary Do you enjoy hiking on the mountain? ------------------------------------------------------------------------------------------------------------ Quiz 1.    What was on the hiking trail? a.    Fire b.    Bears c.    Ice 2.    What did the hikers want the fire department to do? a.    Take them home b.    Bring them food c.    Fight fires 3.    Why didn't the fire department help the hikers? a.    They were safe. b.    They had no money. c.    It was cold. Answers: 1.    c 2.    b 3.    a -- Hosting provided by SoundOn",
  "rssTitle": "Hungry Hikers Call Fire Department",
- "title": "Rocking Confidence",
+ "show": "nfk",
+ "aligned": 0.974,
+ "title": "Hungry Hikers Call Fire Department",
  "story": [
   {
    "paras": [
     [
-     "Do you want to be a rock star?",
-     "Imagine... you're on a stage.",
-     "The lights are bright.",
-     "You're playing a guitar.",
-     "How scary!",
-     "But how exciting!"
+     "Oh, there's a fire!",
+     "Call the fire department!"
     ]
    ],
-   "zh": "你想成為搖滾明星嗎?想像一下你站在台上彈吉他，燈光又很刺眼，感覺好嚇人但又讓人好興奮!",
+   "zh": "天啊，失火了!趕快叫消防車。",
    "t": [
     [
-     219.67,
-     220.14,
-     220.38,
-     220.49,
-     220.55,
-     220.58
+     19.97,
+     21.63
     ]
    ],
    "e": [
     [
-     220.17,
-     220.64,
-     220.88,
-     220.99,
-     221.05,
-     221.08
+     21.56,
+     23.36
     ]
    ]
   },
   {
    "paras": [
     [
-     "That's what happened to some women.",
-     "They joined a women's rock camp.",
-     "People join camps to learn things.",
-     "At this camp, the women learned how to play rock music and sing rock songs!"
+     "Fire departments help when there's a fire.",
+     "They also help in other emergencies.",
+     "The fire department in Nantou County helps with emergencies on mountains."
     ]
    ],
-   "zh": "有一群女性就遇到這樣的事。因為她們參加女子搖滾營，學習如何彈搖滾樂、唱搖滾歌!",
+   "zh": "除了滅火，消防員也會緊急救援。南投縣消防局也會上山救援。",
    "t": [
     [
-     220.6,
-     220.6,
-     220.61,
-     220.61
+     27.15,
+     29.85,
+     33.77
     ]
    ],
    "e": [
     [
-     221.1,
-     221.1,
-     221.11,
-     221.11
+     29.85,
+     33.22,
+     39.36
     ]
    ]
   },
   {
    "paras": [
     [
-     "Some women were shy.",
-     "But they tried many new things!",
-     "They became brave!"
+     "Some hikers were hiking on mountains in Nantou County.",
+     "The weather was very cold.",
+     "There was ice on the hiking trails.",
+     "The hikers walked very slowly to stay safe.",
+     "It took a lot of time.",
+     "They ate all their food!"
     ]
    ],
-   "zh": "她們有的很害羞，但是嘗試新的東西後，就變得很勇敢!",
+   "zh": "有一群登山客去南投縣爬山。天氣冷，路上又結冰，他們為了安全走得很慢。但是花了太多時間，把東西都吃完了。",
    "t": [
     [
-     220.61,
-     220.61,
-     220.61
+     47.89,
+     52.19,
+     54.61,
+     56.65,
+     62.17,
+     64.69
     ]
    ],
    "e": [
     [
-     221.11,
-     221.11,
-     221.11
+     51.94,
+     54.42,
+     56.65,
+     62.1,
+     64.34,
+     66.74
     ]
    ]
   },
   {
    "paras": [
     [
-     "They did these things again and again.",
-     "They helped each other.",
-     "They became good at these things.",
-     "They became confident!"
+     "The hungry hikers called the fire department.",
+     "They wanted firefighters to bring them food.",
+     "What?!"
     ]
    ],
-   "zh": "她們互相幫忙，不斷地練習。她們越來越厲害，變得很有自信。",
+   "zh": "肚子餓的登山客打電話給消防局，希望可以送食物給他們。",
    "t": [
     [
-     220.61,
-     220.61,
-     220.61,
-     220.61
+     77.81,
+     84.27,
+     88.33
     ]
    ],
    "e": [
     [
-     221.11,
-     221.11,
-     221.11,
-     221.11
+     84.27,
+     88.12,
+     89.0
     ]
    ]
   },
   {
    "paras": [
     [
-     "On the last day, they gave a big concert!",
-     "One woman was a little scared at first.",
-     "But she knew she was good.",
-     "She was confident!",
-     "She went on the stage."
+     "Did firefighters bring them food?",
+     "No!",
+     "They are NOT a food delivery service!"
     ],
     [
-     "She sang very well!"
+     "The hikers were safe.",
+     "There was no emergency!"
     ]
    ],
-   "zh": "搖滾營最後一天會舉辦盛大的演唱會。有一個女子一開始有點害怕，但是她知道自己很厲害，自信地走上台，還唱得非常好!",
+   "zh": "消防員真的送了食物嗎?沒有，消防局又不是外送。而且登山客很安全，沒有緊急事件。",
    "t": [
     [
-     220.61,
-     229.27,
-     233.6,
-     235.76,
-     237.93
+     95.51,
+     98.47,
+     99.61
     ],
     [
-     246.56
+     102.67,
+     104.39
     ]
    ],
    "e": [
     [
-     223.44,
-     233.6,
-     235.76,
-     237.93,
-     239.72
+     98.4,
+     99.4,
+     102.58
     ],
     [
-     250.88
+     104.39,
+     106.08
     ]
    ]
   },
   {
    "paras": [
     [
-     "The camp taught the women how to play music and sing.",
-     "They did new things and became brave and confident!",
-     "You can do new things too!",
-     "Be brave!",
-     "Be confident!",
-     "And one day, you can be a rock star... or anything you want!"
+     "But don't worry!",
+     "The hikers called a mountain guide service.",
+     "A mountain guide took food up the mountain to them!"
+    ]
+   ],
+   "zh": "別擔心! 後來登山客聯絡高山協作公司，有一位高山嚮導送食物上山。",
+   "t": [
+    [
+     118.07,
+     119.33,
+     123.11
+    ]
+   ],
+   "e": [
+    [
+     119.26,
+     122.78,
+     127.0
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "The fire department talked to the hikers again.",
+     "Did the hikers get food?",
+     "Yes."
+    ],
+    [
+     "Were they safe?",
+     "Yes.",
+     "They told the hikers to bring more food and water next time!"
+    ]
+   ],
+   "zh": "消防局後來再聯絡登山客，問他們有沒有拿到食物。有。安全嗎?是的。也告訴他們下次要多帶一點食物跟水。",
+   "t": [
+    [
+     135.33,
+     139.77,
+     142.37
+    ],
+    [
+     143.39,
+     144.89,
+     146.11
+    ]
+   ],
+   "e": [
+    [
+     139.77,
+     142.1,
+     143.12
+    ],
+    [
+     144.6,
+     145.7,
+     150.5
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "If you go hiking, bring lots of food and water!",
+     "And if you eat all your food, remember, firefighters don't deliver food!"
     ]
    ],
    "zh": "",
    "t": [
     [
-     250.88,
-     253.03,
-     254.11,
-     254.65,
-     254.92,
-     255.06
+     162.17,
+     166.79
     ]
    ],
    "e": [
     [
-     253.03,
-     254.11,
-     254.65,
-     255.15,
-     255.42,
-     255.56
+     166.79,
+     174.32
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "想玩搖滾樂嗎?沒有那麼困難喔!",
+  "intro": "消防人員的任務是緊急救難，可不能請他們外送。",
   "items": [
    {
-    "word": "play",
-    "zh": "彈奏",
+    "word": "hiker",
+    "zh": "登山客",
     "ex": [
      {
-      "en": "Do you know how to play music?",
-      "zh": "你會彈奏音樂嗎?"
+      "en": "Spring is really here.",
+      "zh": "春天真的來了。"
      },
      {
-      "en": "Like playing the piano?",
-      "zh": "比如說彈鋼琴?"
+      "en": "Let's go hiking up on Daxueshan.",
+      "zh": "我們去大雪山健行吧。"
      },
      {
-      "en": "No, I don't.",
-      "zh": "我不會。"
+      "en": "That's a high mountain!",
+      "zh": "那是高山呢!"
+     },
+     {
+      "en": "I'm not much of a hiker, you know.",
+      "zh": "你要知道我是不高明的登山客。"
      }
     ],
-    "t": 255.12
+    "t": 183.37
    },
    {
-    "word": "sing",
-    "zh": "唱歌",
+    "word": "trail",
+    "zh": "步道",
     "ex": [
      {
-      "en": "Do you sing?",
-      "zh": "你唱歌嗎?"
+      "en": "I know that, but no worries.",
+      "zh": "我知道，不過別擔心。"
      },
      {
-      "en": "Sometimes.",
-      "zh": "有時候。"
-     },
-     {
-      "en": "Good, I need you to join our concert.",
-      "zh": "很好，我需要你加入我們的音樂會。"
-     },
-     {
-      "en": "Me? I sing like a frog!",
-      "zh": "我?我唱歌像青蛙叫!"
+      "en": "The hiking trail I chose is easy.",
+      "zh": "我選的登山步道很簡單的。"
      }
     ],
-    "t": 255.16
+    "t": 201.95
    },
    {
-    "word": "learn",
-    "zh": "學習",
+    "word": "take",
+    "zh": "攜帶",
     "ex": [
      {
-      "en": "That's okay. Just move your mouth.",
-      "zh": "沒關係，你只要動動嘴巴。"
+      "en": "We have to take a pot up there.",
+      "zh": "我們得帶個鍋子上去。"
      },
      {
-      "en": "You can learn that, right?",
-      "zh": "那你學得會吧?"
-     },
-     {
-      "en": "Yeah, but why me?",
-      "zh": "可以，但是為什麼找我?"
+      "en": "What? Do you plan to cook on the mountain?",
+      "zh": "什麼? 你要在山上煮東西?"
      }
     ],
-    "t": 255.17
+    "t": 212.01
    },
    {
-    "word": "brave",
-    "zh": "勇敢的",
+    "word": "hungry",
+    "zh": "飢餓的",
     "ex": [
      {
-      "en": "I need someone that's brave enough.",
-      "zh": "我需要夠勇敢的人。"
+      "en": "Sure. It's cold there.",
+      "zh": "當然啊，那裡很冷啊。"
      },
      {
-      "en": "To stand on the stage?",
-      "zh": "好站在舞台上?"
+      "en": "I get hungry very fast when it's cold.",
+      "zh": "天氣冷的時候我餓得很快。"
      },
      {
-      "en": "To sing and dance with us.",
-      "zh": "好跟我們一起唱歌跳舞。"
+      "en": "Do you enjoy hiking on the mountain?",
+      "zh": ""
      },
      {
-      "en": "But I can't dance!",
-      "zh": "可是我不會跳舞!"
+      "en": "hiker",
+      "zh": "登山客"
      },
      {
-      "en": "Do you play the guitar or drums?",
-      "zh": "我們來讀單字。"
+      "en": "trail",
+      "zh": "步道"
      },
      {
-      "en": "play",
-      "zh": "彈奏"
+      "en": "take",
+      "zh": "攜帶"
      },
      {
-      "en": "sing",
-      "zh": "唱歌"
-     },
-     {
-      "en": "learn",
-      "zh": "學習"
-     },
-     {
-      "en": "brave",
-      "zh": "勇敢的"
+      "en": "hungry",
+      "zh": "飢餓的"
      }
     ],
-    "t": 255.19
+    "t": 224.03
    }
   ]
  },
  "quiz": [
   {
-   "q": "What kind of camp did the women join?",
+   "q": "What was on the hiking trail?",
    "opts": [
-    "Rock",
-    "Star",
-    "Dance"
+    "Fire",
+    "Bears",
+    "Ice"
+   ],
+   "a": 2,
+   "t": 257.13
+  },
+  {
+   "q": "What did the hikers want the fire department to do?",
+   "opts": [
+    "Take them home",
+    "Bring them food",
+    "Fight fires"
+   ],
+   "a": 1,
+   "t": 268.35
+  },
+  {
+   "q": "Why didn't the fire department help the hikers?",
+   "opts": [
+    "They were safe.",
+    "They had no money.",
+    "It was cold."
    ],
    "a": 0,
-   "t": 261.8
-  },
-  {
-   "q": "What did the women become at the camp?",
-   "opts": [
-    "Shy",
-    "Scary",
-    "Confident"
-   ],
-   "a": 2,
-   "t": 268.41
-  },
-  {
-   "q": "What did they do on the last day?",
-   "opts": [
-    "Play with rocks",
-    "Study stars",
-    "Give a concert"
-   ],
-   "a": 2,
-   "t": 293.89
+   "t": 282.03
   }
  ],
- "show": "nfk",
- "aligned": 0.045
+ "srcDate": "2024-04-08"
 }

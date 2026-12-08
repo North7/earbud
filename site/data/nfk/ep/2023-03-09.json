@@ -286,20 +286,32 @@
  },
  "quiz": [
   {
-   "q": "What are these wildcats called? A: Pet cats B: Leopards C: Pallas's cats",
-   "opts": [],
+   "q": "What are these wildcats called?",
+   "opts": [
+    "Pet cats",
+    "Leopards",
+    "Pallas's cats"
+   ],
    "a": 2,
    "t": 252.9
   },
   {
-   "q": "Where did scientists find the cats living? A: At the bottom of the ocean B: At the South Pole C: On Mount Everest",
-   "opts": [],
+   "q": "Where did scientists find the cats living?",
+   "opts": [
+    "At the bottom of the ocean",
+    "At the South Pole",
+    "On Mount Everest"
+   ],
    "a": 2,
    "t": 264.54
   },
   {
-   "q": "Why do these cats need such thick fur? A: To keep cool B: To keep warm C: To hunt",
-   "opts": [],
+   "q": "Why do these cats need such thick fur?",
+   "opts": [
+    "To keep cool",
+    "To keep warm",
+    "To hunt"
+   ],
    "a": 1,
    "t": 278.22
   }

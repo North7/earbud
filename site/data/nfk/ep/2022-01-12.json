@@ -364,20 +364,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of birds are talked about in the story? A: Parrots B: Seagulls C: Pigeons",
-   "opts": [],
+   "q": "What kind of birds are talked about in the story?",
+   "opts": [
+    "Parrots",
+    "Seagulls",
+    "Pigeons"
+   ],
    "a": 1,
    "t": 241.56
   },
   {
-   "q": "Where are these birds causing problems? A: Sydney Harbour B: Taipei 101 C: The North Pole",
-   "opts": [],
+   "q": "Where are these birds causing problems?",
+   "opts": [
+    "Sydney Harbour",
+    "Taipei 101",
+    "The North Pole"
+   ],
    "a": 0,
    "t": 254.5
   },
   {
-   "q": "What are they using to scare the birds away? A: Loud music B: Big spiders C: Trained dogs",
-   "opts": [],
+   "q": "What are they using to scare the birds away?",
+   "opts": [
+    "Loud music",
+    "Big spiders",
+    "Trained dogs"
+   ],
    "a": 2,
    "t": 268.42
   }

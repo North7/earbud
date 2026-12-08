@@ -302,7 +302,7 @@
     "Goldfish",
     "Cuttlefish"
    ],
-   "a": -1,
+   "a": 2,
    "t": 238.87
   },
   {
@@ -312,7 +312,7 @@
     "They talked to them",
     "They gave them cool hairstyles"
    ],
-   "a": -1,
+   "a": 0,
    "t": 252.05
   },
   {
@@ -322,7 +322,7 @@
     "They can eat a lot",
     "Their memories stay strong even when they are old"
    ],
-   "a": -1,
+   "a": 2,
    "t": 269.2
   }
  ],

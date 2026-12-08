@@ -1,10 +1,13 @@
 {
  "date": "2024-11-21",
- "title": "As Glaciers Melt, Submarine Looks at Mud Piles",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94790390/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-22%2F469a1d18-0619-51da-22a9-369f2e5a786e.mp3",
  "dur": 317,
  "zh": "在冰島，因為氣候快速變遷，巨大的冰川正在融化。",
  "en": "In Greenland, big, slow ice rivers are melting. These are glaciers. Climate change is melting them.",
+ "show": "nfk",
+ "rssTitle": "As Glaciers Melt, Submarine Looks at Mud Piles",
+ "aligned": 0.937,
+ "title": "As Glaciers Melt, Submarine Looks at Mud Piles",
  "story": [
   {
    "paras": [
@@ -17,16 +20,16 @@
    "zh": "在冰島，因為氣候快速變遷，巨大的冰川正在融化。",
    "t": [
     [
-     18.96,
-     25.98,
-     29.04
+     21.86,
+     26.88,
+     29.42
     ]
    ],
    "e": [
     [
-     25.98,
-     28.33,
-     31.65
+     26.51,
+     28.57,
+     31.75
     ]
    ]
   },
@@ -41,16 +44,16 @@
    "zh": "融化的冰川讓海平面升高，可能會淹沒海邊的城市！有十億個人住在這些城市裡。",
    "t": [
     [
-     38.6,
-     44.32,
-     47.52
+     38.88,
+     44.38,
+     48.36
     ]
    ],
    "e": [
     [
-     43.21,
-     47.52,
-     51.49
+     43.49,
+     48.09,
+     51.69
     ]
    ]
   },
@@ -66,18 +69,18 @@
    "zh": "科學家正在研究冰川前的堆積物，它們是由泥土和岩石組成。也許能把溫暖的海水擋在冰川外面，讓冰川融化得慢一點!",
    "t": [
     [
-     62.06,
-     66.98,
-     69.94,
-     74.12
+     61.82,
+     67.2,
+     70.1,
+     75.18
     ]
    ],
    "e": [
     [
-     66.43,
-     69.53,
-     74.12,
-     78.91
+     66.77,
+     69.79,
+     74.73,
+     79.05
     ]
    ]
   },
@@ -93,18 +96,18 @@
    "zh": "但是，親自調查那些堆積物很危險，隨時會有冰塊掉落！所以科學家們派了一艘機器潛水艇，並用遙控器控制！",
    "t": [
     [
-     87.37,
-     100.62,
-     103.72,
-     107.94
+     94.74,
+     100.08,
+     103.66,
+     107.84
     ]
    ],
    "e": [
     [
-     100.62,
-     102.85,
-     107.51,
-     110.87
+     99.15,
+     103.01,
+     107.71,
+     111.11
     ]
    ]
   },
@@ -119,16 +122,16 @@
    "zh": "科學家現在更加了解那些堆積物，也許有一天，冰川前面會有一道高牆來保護它們!",
    "t": [
     [
-     123.58,
-     128.68,
-     133.2
+     123.94,
+     128.72,
+     133.4
     ]
    ],
    "e": [
     [
-     128.37,
-     132.79,
-     137.89
+     128.61,
+     133.07,
+     138.21
     ]
    ]
   },
@@ -142,21 +145,106 @@
    "zh": "",
    "t": [
     [
-     148.1,
-     152.92
+     148.32,
+     153.24
     ]
    ],
    "e": [
     [
-     152.67,
-     157.41
+     152.81,
+     157.67
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "科學家想要更了解冰河，希望減緩它的融解速度。ice 冰。Have you ever seen glaciers?你有看過冰河嗎?Yeah, in Iceland. 有，在冰島。What are they like? 它們是什麼樣子?More like a big, long piece of dirty ice. 比較像一塊很大很長的，髒髒的冰塊。slowly 慢的。So it doesn’t look like a river? 所以看起來不像河流?No, not at all.一點也不像。It moves so slowly you’d think it just stays there.它移動得很慢，慢到你以為它就待在那裏。made of 做成。Did you touch it? 你有碰到它嗎?Yeah, it’s cold. 有，是冷的。After all, it’s made of ice. 它畢竟是由冰塊組成的。melt 融化。Does a glacier melt in summer time? 夏天的時候冰河會不會融化?I believe it does, but not much.我想會，但是融的不多。你想要拜訪冰河嗎?ice冰    slowly慢的    made of做成    melt融化",
-  "items": []
+  "intro": "科學家想要更了解冰河，希望減緩它的融解速度。",
+  "items": [
+   {
+    "word": "ice",
+    "zh": "冰",
+    "ex": [
+     {
+      "en": "Have you ever seen glaciers?",
+      "zh": "你有看過冰河嗎?"
+     },
+     {
+      "en": "Yeah, in Iceland.",
+      "zh": "有，在冰島。"
+     },
+     {
+      "en": "What are they like?",
+      "zh": "它們是什麼樣子?"
+     },
+     {
+      "en": "More like a big, long piece of dirty ice.",
+      "zh": "比較像一塊很大很長的，髒髒的冰塊。"
+     }
+    ],
+    "t": 166.8
+   },
+   {
+    "word": "slowly",
+    "zh": "慢的",
+    "ex": [
+     {
+      "en": "So it doesn’t look like a river?",
+      "zh": "所以看起來不像河流?"
+     },
+     {
+      "en": "No, not at all.",
+      "zh": "一點也不像。"
+     },
+     {
+      "en": "It moves so slowly you’d think it just stays there.",
+      "zh": "它移動得很慢，慢到你以為它就待在那裏。"
+     }
+    ],
+    "t": 185.41
+   },
+   {
+    "word": "made of",
+    "zh": "做成",
+    "ex": [
+     {
+      "en": "Did you touch it?",
+      "zh": "你有碰到它嗎?"
+     },
+     {
+      "en": "Yeah, it’s cold.",
+      "zh": "有，是冷的。"
+     },
+     {
+      "en": "After all, it’s made of ice.",
+      "zh": "它畢竟是由冰塊組成的。"
+     }
+    ],
+    "t": 201.72
+   },
+   {
+    "word": "melt",
+    "zh": "融化",
+    "ex": [
+     {
+      "en": "Does a glacier melt in summer time?",
+      "zh": "夏天的時候冰河會不會融化?"
+     },
+     {
+      "en": "I believe it does, but not much.",
+      "zh": "我想會，但是融的不多。"
+     },
+     {
+      "en": "",
+      "zh": "你想要拜訪冰河嗎?"
+     },
+     {
+      "en": "ice",
+      "zh": "冰    slowly慢的    made of做成    melt融化"
+     }
+    ],
+    "t": 215.24
+   }
+  ]
  },
  "quiz": [
   {
@@ -167,7 +255,7 @@
     "Rain falls"
    ],
    "a": 1,
-   "t": 248.6
+   "t": 248.74
   },
   {
    "q": "What did scientists use to study the piles?",
@@ -177,7 +265,7 @@
     "A submarine"
    ],
    "a": 2,
-   "t": 262.75
+   "t": 262.95
   },
   {
    "q": "What do the piles do for the glacier?",
@@ -187,10 +275,7 @@
     "Make the glacier bigger"
    ],
    "a": 0,
-   "t": 276.89
+   "t": 276.81
   }
- ],
- "show": "nfk",
- "rssTitle": "As Glaciers Melt, Submarine Looks at Mud Piles",
- "aligned": 0.906
+ ]
 }

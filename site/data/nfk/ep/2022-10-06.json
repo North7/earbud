@@ -263,20 +263,32 @@
  },
  "quiz": [
   {
-   "q": "What kind of whale is this story about? A: Happyback whales B: Monkeyback whales C: Humpback whales",
-   "opts": [],
+   "q": "What kind of whale is this story about?",
+   "opts": [
+    "Happyback whales",
+    "Monkeyback whales",
+    "Humpback whales"
+   ],
    "a": 2,
    "t": 238.78
   },
   {
-   "q": "What do whales do when they like a new song? A: They dance to it B: They stay really quiet C: They share it with their friends",
-   "opts": [],
+   "q": "What do whales do when they like a new song?",
+   "opts": [
+    "They dance to it",
+    "They stay really quiet",
+    "They share it with their friends"
+   ],
    "a": 2,
    "t": 252.62
   },
   {
-   "q": "How far away can new whale songs spread? A: More than 10,000 kilometers B: More than 5 centimeters C: To the moon and back",
-   "opts": [],
+   "q": "How far away can new whale songs spread?",
+   "opts": [
+    "More than 10,000 kilometers",
+    "More than 5 centimeters",
+    "To the moon and back"
+   ],
    "a": 0,
    "t": 267.18
   }

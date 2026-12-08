@@ -229,21 +229,33 @@
  },
  "quiz": [
   {
-   "q": "Where is the new music center? A: In Korea B: In Kaohsiung C: In Cambodia",
-   "opts": [],
-   "a": -1,
+   "q": "Where is the new music center?",
+   "opts": [
+    "In Korea",
+    "In Kaohsiung",
+    "In Cambodia"
+   ],
+   "a": 1,
    "t": 225.83
   },
   {
-   "q": "What kind of music shows will people be able to hear? A: Rock concerts, pop concerts, and DJ shows B: Dolphin and whale singing C: Alien music",
-   "opts": [],
-   "a": -1,
+   "q": "What kind of music shows will people be able to hear?",
+   "opts": [
+    "Rock concerts, pop concerts, and DJ shows",
+    "Dolphin and whale singing",
+    "Alien music"
+   ],
+   "a": 0,
    "t": 238.82
   },
   {
-   "q": "How many people can fit in the music center? A: 5,000 inside and 8,000 outside B: 40 inside and 6 outside C: 100 inside and 100,000 outside",
-   "opts": [],
-   "a": -1,
+   "q": "How many people can fit in the music center?",
+   "opts": [
+    "5,000 inside and 8,000 outside",
+    "40 inside and 6 outside",
+    "100 inside and 100,000 outside"
+   ],
+   "a": 0,
    "t": 258.45
   }
  ],

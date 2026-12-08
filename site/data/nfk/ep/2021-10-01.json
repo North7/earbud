@@ -257,7 +257,7 @@
     "A shrimp",
     "An octopus"
    ],
-   "a": -1,
+   "a": 2,
    "t": 241.93
   },
   {
@@ -267,7 +267,7 @@
     "Nine",
     "Fourteen"
    ],
-   "a": -1,
+   "a": 1,
    "t": 256.09
   },
   {
@@ -277,7 +277,7 @@
     "It can jump over a bus",
     "It can drive a bus"
    ],
-   "a": -1,
+   "a": 0,
    "t": 270.19
   }
  ],

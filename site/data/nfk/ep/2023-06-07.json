@@ -281,20 +281,32 @@
  },
  "quiz": [
   {
-   "q": "Which of these is not a team sport? A: Basketball B: Jogging C: Baseball",
-   "opts": [],
+   "q": "Which of these is not a team sport?",
+   "opts": [
+    "Basketball",
+    "Jogging",
+    "Baseball"
+   ],
    "a": 1,
    "t": 244.86
   },
   {
-   "q": "How do students get ready to read as a sport? A: Throw books B: Study books C: Kick books",
-   "opts": [],
+   "q": "How do students get ready to read as a sport?",
+   "opts": [
+    "Throw books",
+    "Study books",
+    "Kick books"
+   ],
    "a": 1,
    "t": 257.32
   },
   {
-   "q": "How many books did the teams have to read? A: 8 B: 20 C: 10",
-   "opts": [],
+   "q": "How many books did the teams have to read?",
+   "opts": [
+    "8",
+    "20",
+    "10"
+   ],
    "a": 2,
    "t": 271.73
   }

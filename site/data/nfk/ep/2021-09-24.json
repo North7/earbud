@@ -234,20 +234,32 @@
  },
  "quiz": [
   {
-   "q": "Where are the two big zoos in Taiwan? A: Jinmen and Tainan B: Changhua and Pingtung C: Taipei and Kaohsiung",
-   "opts": [],
+   "q": "Where are the two big zoos in Taiwan?",
+   "opts": [
+    "Jinmen and Tainan",
+    "Changhua and Pingtung",
+    "Taipei and Kaohsiung"
+   ],
    "a": 2,
    "t": 219.88
   },
   {
-   "q": "Why are they fixing the Kaohsiung Zoo? A: Because it's too old and the animals need more space B: Because the zoo is too big C: Because the zoo has too many elephants",
-   "opts": [],
+   "q": "Why are they fixing the Kaohsiung Zoo?",
+   "opts": [
+    "Because it's too old and the animals need more space",
+    "Because the zoo is too big",
+    "Because the zoo has too many elephants"
+   ],
    "a": 0,
    "t": 248.19
   },
   {
-   "q": "Where will a restaurant be at the Kaohsiung Zoo? A: Next to the lions B: In a big monkey cage C: In the trees",
-   "opts": [],
+   "q": "Where will a restaurant be at the Kaohsiung Zoo?",
+   "opts": [
+    "Next to the lions",
+    "In a big monkey cage",
+    "In the trees"
+   ],
    "a": 1,
    "t": 268.86
   }

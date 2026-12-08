@@ -329,20 +329,32 @@
  },
  "quiz": [
   {
-   "q": "What is Mr. Cooper called? A: \"Brother of the cell phone\" B: \"Father of the cell phone\" C: \"Uncle of the cell phone\"",
-   "opts": [],
+   "q": "What is Mr. Cooper called?",
+   "opts": [
+    "\"Brother of the cell phone\"",
+    "\"Father of the cell phone\"",
+    "\"Uncle of the cell phone\""
+   ],
    "a": 1,
    "t": 243.67
   },
   {
-   "q": "How many kilograms was the first cell phone? A: 1 B: 25 C: 50",
-   "opts": [],
+   "q": "How many kilograms was the first cell phone?",
+   "opts": [
+    "1",
+    "25",
+    "50"
+   ],
    "a": 0,
    "t": 258.61
   },
   {
-   "q": "What did Mr. Cooper say about cell phones? A: People look at them too much B: He doesn't have one C: People like them",
-   "opts": [],
+   "q": "What did Mr. Cooper say about cell phones?",
+   "opts": [
+    "People look at them too much",
+    "He doesn't have one",
+    "People like them"
+   ],
    "a": 0,
    "t": 270.84
   }

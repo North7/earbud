@@ -290,20 +290,32 @@
  },
  "quiz": [
   {
-   "q": "Does the mayor of New York City like rats? A: Yes B: No C: Maybe",
-   "opts": [],
+   "q": "Does the mayor of New York City like rats?",
+   "opts": [
+    "Yes",
+    "No",
+    "Maybe"
+   ],
    "a": 1,
    "t": 245.61
   },
   {
-   "q": "Who has the job of getting rid of rats in New York City? A: The mayor B: Kathleen Corradi C: Wild rats",
-   "opts": [],
+   "q": "Who has the job of getting rid of rats in New York City?",
+   "opts": [
+    "The mayor",
+    "Kathleen Corradi",
+    "Wild rats"
+   ],
    "a": 1,
    "t": 257.38
   },
   {
-   "q": "What should you do if you see a wild rat? A: Kiss it B: Fight it C: Stay away",
-   "opts": [],
+   "q": "What should you do if you see a wild rat?",
+   "opts": [
+    "Kiss it",
+    "Fight it",
+    "Stay away"
+   ],
    "a": 2,
    "t": 271.64
   }

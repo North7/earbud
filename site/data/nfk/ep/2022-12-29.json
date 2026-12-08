@@ -306,20 +306,32 @@
  },
  "quiz": [
   {
-   "q": "Where does Grace come from? A: USA B: Zimbabwe C: India",
-   "opts": [],
+   "q": "Where does Grace come from?",
+   "opts": [
+    "USA",
+    "Zimbabwe",
+    "India"
+   ],
    "a": 1,
    "t": 249.76
   },
   {
-   "q": "Why did Grace start playing chess? A: Her teacher told her to B: She saw other girls playing C: She wanted to win money",
-   "opts": [],
+   "q": "Why did Grace start playing chess?",
+   "opts": [
+    "Her teacher told her to",
+    "She saw other girls playing",
+    "She wanted to win money"
+   ],
    "a": 1,
    "t": 260.63
   },
   {
-   "q": "What is Grace's goal for the future? A: To start a family B: To get rich C: To be a nurse and a chess player",
-   "opts": [],
+   "q": "What is Grace's goal for the future?",
+   "opts": [
+    "To start a family",
+    "To get rich",
+    "To be a nurse and a chess player"
+   ],
    "a": 2,
    "t": 275.46
   }

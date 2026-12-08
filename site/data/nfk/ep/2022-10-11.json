@@ -298,20 +298,32 @@
  },
  "quiz": [
   {
-   "q": "What are tigers, lions, and leopards called? A: Asian cats B: Danger cats C: Big cats",
-   "opts": [],
+   "q": "What are tigers, lions, and leopards called?",
+   "opts": [
+    "Asian cats",
+    "Danger cats",
+    "Big cats"
+   ],
    "a": 2,
    "t": 248.6
   },
   {
-   "q": "If an animal is \"endangered\" what does that mean? A: It could die out B: It is a dangerous animal C: It has a disease",
-   "opts": [],
+   "q": "If an animal is \"endangered\" what does that mean?",
+   "opts": [
+    "It could die out",
+    "It is a dangerous animal",
+    "It has a disease"
+   ],
    "a": 0,
    "t": 262.2
   },
   {
-   "q": "Why are there more tigers in Nepal now? A: More tigers moved there B: Nepal helped to protect them C: Some new zoos opened in Nepal",
-   "opts": [],
+   "q": "Why are there more tigers in Nepal now?",
+   "opts": [
+    "More tigers moved there",
+    "Nepal helped to protect them",
+    "Some new zoos opened in Nepal"
+   ],
    "a": 1,
    "t": 277.73
   }

@@ -324,20 +324,32 @@
  },
  "quiz": [
   {
-   "q": "Where is the 58-year-old man from? A: Pakistan B: Iran C: Iraq",
-   "opts": [],
+   "q": "Where is the 58-year-old man from?",
+   "opts": [
+    "Pakistan",
+    "Iran",
+    "Iraq"
+   ],
    "a": 1,
    "t": 254.39
   },
   {
-   "q": "When did the man stop eating food? A: 2006 B: 2007 C: 2017",
-   "opts": [],
+   "q": "When did the man stop eating food?",
+   "opts": [
+    "2006",
+    "2007",
+    "2017"
+   ],
    "a": 0,
    "t": 266.5
   },
   {
-   "q": "How many meals should we eat every day? A: 1 B: 2 C: 3",
-   "opts": [],
+   "q": "How many meals should we eat every day?",
+   "opts": [
+    "1",
+    "2",
+    "3"
+   ],
    "a": 2,
    "t": 279.88
   }

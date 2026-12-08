@@ -292,20 +292,32 @@
  },
  "quiz": [
   {
-   "q": "What do we call the place where people dance? A: Dance door B: Dance floor C: Dance wall",
-   "opts": [],
+   "q": "What do we call the place where people dance?",
+   "opts": [
+    "Dance door",
+    "Dance floor",
+    "Dance wall"
+   ],
    "a": 1,
    "t": 240.42
   },
   {
-   "q": "Where in the world is this dance club? A: Scotland B: Sweden C: Singapore",
-   "opts": [],
+   "q": "Where in the world is this dance club?",
+   "opts": [
+    "Scotland",
+    "Sweden",
+    "Singapore"
+   ],
    "a": 0,
    "t": 253.31
   },
   {
-   "q": "How can the dance club use the heat? A: To sell to other clubs B: To make people dance more C: To warm up on a cold day",
-   "opts": [],
+   "q": "How can the dance club use the heat?",
+   "opts": [
+    "To sell to other clubs",
+    "To make people dance more",
+    "To warm up on a cold day"
+   ],
    "a": 2,
    "t": 266.07
   }

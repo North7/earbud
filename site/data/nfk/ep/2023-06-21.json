@@ -289,20 +289,32 @@
  },
  "quiz": [
   {
-   "q": "Where in the UK is Ossyfest? A: Fizzel Wizzel B: Oswaldtwistle C: Lethal Bizzle",
-   "opts": [],
+   "q": "Where in the UK is Ossyfest?",
+   "opts": [
+    "Fizzel Wizzel",
+    "Oswaldtwistle",
+    "Lethal Bizzle"
+   ],
    "a": 1,
    "t": 254.72
   },
   {
-   "q": "How many music classes did Ossyfest pay for last year? A: 40 B: 400 C: 440",
-   "opts": [],
+   "q": "How many music classes did Ossyfest pay for last year?",
+   "opts": [
+    "40",
+    "400",
+    "440"
+   ],
    "a": 1,
    "t": 266.8
   },
   {
-   "q": "What day is today? A: Make Music Day B: Christmas Day C: Monday",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "Make Music Day",
+    "Christmas Day",
+    "Monday"
+   ],
    "a": 0,
    "t": 279.56
   }

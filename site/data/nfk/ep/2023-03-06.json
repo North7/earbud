@@ -288,20 +288,32 @@
  },
  "quiz": [
   {
-   "q": "Where is Molly's home? A: Ukraine B: The USA C: Uruguay",
-   "opts": [],
+   "q": "Where is Molly's home?",
+   "opts": [
+    "Ukraine",
+    "The USA",
+    "Uruguay"
+   ],
    "a": 1,
    "t": 257.59
   },
   {
-   "q": "Where did Molly find the tooth? A: On the beach B: At the park C: In the river",
-   "opts": [],
+   "q": "Where did Molly find the tooth?",
+   "opts": [
+    "On the beach",
+    "At the park",
+    "In the river"
+   ],
    "a": 0,
    "t": 268.16
   },
   {
-   "q": "What animal did the tooth come from? A: A big elephant B: A small fish C: An ancient shark",
-   "opts": [],
+   "q": "What animal did the tooth come from?",
+   "opts": [
+    "A big elephant",
+    "A small fish",
+    "An ancient shark"
+   ],
    "a": 2,
    "t": 279.55
   }

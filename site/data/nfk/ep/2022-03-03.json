@@ -294,20 +294,32 @@
  },
  "quiz": [
   {
-   "q": "Why did John take the donkey away from its mother? A: Its mother died B: The mother didn't want it C: He liked the donkey so much",
-   "opts": [],
+   "q": "Why did John take the donkey away from its mother?",
+   "opts": [
+    "Its mother died",
+    "The mother didn't want it",
+    "He liked the donkey so much"
+   ],
    "a": 1,
    "t": 244.77
   },
   {
-   "q": "How often did John have to give the donkey milk? A: Every hour B: Every two hours C: Every four hours",
-   "opts": [],
+   "q": "How often did John have to give the donkey milk?",
+   "opts": [
+    "Every hour",
+    "Every two hours",
+    "Every four hours"
+   ],
    "a": 1,
    "t": 258.03
   },
   {
-   "q": "Why did the donkey think it was a dog? A: It lived around dogs. B: John taught it to be a dog. C: It ate dog food.",
-   "opts": [],
+   "q": "Why did the donkey think it was a dog?",
+   "opts": [
+    "It lived around dogs.",
+    "John taught it to be a dog.",
+    "It ate dog food."
+   ],
    "a": 0,
    "t": 271.07
   }

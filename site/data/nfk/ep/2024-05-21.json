@@ -5,6 +5,8 @@
  "zh": "跑、跳、丟!每天都做這些事，做 個四到八年看看! 運動員為了奧運就要準備這麼長的時間，需要很多努力。 法國邀請知名的藝術家跟漫畫家製作和巴黎奧運相關的藝術作品。他們花了三年的時間才完成，將近是運動員準備奧運的時間。 這個色彩豐富的作品分別掛在三個看板上，就像是漫畫裡的分格。作品呈現運動員在艾菲爾鐵塔旁運動。 中間的看板是一男一女朝向對方跑去，他們的手觸碰奧運聖火。 左邊是有一個丟標槍的女子，作品上方的星星跟月亮閃閃發光。 右邊的看板有個滑板玩家在表演特技，也有個霹靂舞選手在跳舞，還有一顆太陽在天際照耀巴黎。 巴黎奧運這幅藝術作品，結合了運動和美感。 Olympics 奧林匹克運動會 I'll be very busy this summer. 我這個夏天會很忙。 Oh, with your work? 忙著工作嗎? No. I'll be watching the Olympics every day. 不是，我要每天看奧運。 sports 運動 Wow! So you're going to Paris!? 哇，所有你要去巴黎!? I wish. 我真希望是。 No, I'll just watch it on TV. 不，我只會看電視。 I didn't know you're a sports fan. 我不知道你是運動迷。 run 奔跑 You didn't know I can run, swim, breakdance, and box? 你不知道我會跑會游泳，跳霹靂舞跟拳擊? That's real news to me! 這可真是新聞了。 athlete 運動員 Oh yes, I'm quite an athlete. 沒錯，我可是厲害的運動員。 You're full of hot air! 你是吹牛大王! Olympics 奧林匹克運動會 sports運動 run奔跑 athlete運動員",
  "en": "Art for the Paris Olympics Run! Jump! Throw! Do these things every day! Do them for four to eight years! That's how long athletes take to get ready for the Olympics. That's a lot of hard work! France asked a famous artist and graphic novelist to make an artwork about the Paris Olympics. It took three years to make the artwork! That's almost as many years as some athletes take to get ready for the Olympics! It was a lot of hard work! The colorful artwork has three panels. They are like panels in a graphic novel! The panels show athletes playing sports by the Eiffel Tower. On the middle panel, a man and woman are running to each other! They're touching the Olympic flame! On the left panel, a woman is throwing a javelin! The moon and stars are shining! On the right panel, a skateboarder is doing a trick! A breakdancer is breaking! And a big yellow sun is shining on the Paris skyline! In this artwork, we can see the joy that hard work can bring. Let's watch the Paris Olympics! Vocabulary Will you watch the Olympics in July? Quiz 1. How many years do athletes take to get ready for the Olympics? a. 1 b. 2 to 3 c. 4 to 8 2. Where will the Olympics be? a. Paris b. London c. Beijing 3. What is on the middle panel? a. The Olympic flame b. A graphic novel c. A big sun Answers: 1. c 2. a 3. a -- Hosting provided by SoundOn",
  "rssTitle": "Art for the Paris Olympics",
+ "show": "nfk",
+ "aligned": 0.936,
  "title": "Art for the Paris Olympics",
  "story": [
   {
@@ -24,28 +26,28 @@
    "zh": "跑、跳、丟!每天都做這些事，做 個四到八年看看!運動員為了奧運就要準備這麼長的時間，需要很多努力。",
    "t": [
     [
-     1.67,
-     2.5,
-     2.92,
-     3.34,
-     26.3
+     19.42,
+     20.86,
+     22.08,
+     23.42,
+     26.38
     ],
     [
-     31.34,
-     36.38
+     31.14,
+     36.4
     ]
    ],
    "e": [
     [
-     2.5,
-     3.0,
-     3.42,
-     26.3,
-     29.23
+     20.11,
+     21.85,
+     22.87,
+     26.38,
+     29.47
     ],
     [
-     35.79,
-     38.49
+     36.01,
+     38.87
     ]
    ]
   },
@@ -61,18 +63,18 @@
    "zh": "法國邀請知名的藝術家跟漫畫家製作和巴黎奧運相關的藝術作品。他們花了三年的時間才完成，將近是運動員準備奧運的時間。",
    "t": [
     [
-     52.88,
-     60.1,
-     63.84,
-     70.58
+     52.56,
+     60.28,
+     63.32,
+     70.56
     ]
    ],
    "e": [
     [
-     59.99,
-     63.37,
-     70.05,
-     73.09
+     59.97,
+     63.32,
+     70.11,
+     73.45
     ]
    ]
   },
@@ -87,16 +89,16 @@
    "zh": "這個色彩豐富的作品分別掛在三個看板上，就像是漫畫裡的分格。作品呈現運動員在艾菲爾鐵塔旁運動。",
    "t": [
     [
-     88.68,
-     92.16,
-     95.42
+     87.2,
+     92.18,
+     95.46
     ]
    ],
    "e": [
     [
-     91.81,
-     95.11,
-     100.45
+     92.03,
+     95.29,
+     100.61
     ]
    ]
   },
@@ -110,14 +112,14 @@
    "zh": "中間的看板是一男一女朝向對方跑去，他們的手觸碰奧運聖火。",
    "t": [
     [
-     113.86,
-     118.66
+     113.84,
+     118.74
     ]
    ],
    "e": [
     [
-     118.66,
-     120.99
+     118.74,
+     121.17
     ]
    ]
   },
@@ -131,14 +133,14 @@
    "zh": "左邊是有一個丟標槍的女子，作品上方的星星跟月亮閃閃發光。",
    "t": [
     [
-     121.34,
-     132.22
+     128.96,
+     132.24
     ]
    ],
    "e": [
     [
-     132.17,
-     134.49
+     132.24,
+     134.75
     ]
    ]
   },
@@ -153,16 +155,16 @@
    "zh": "右邊的看板有個滑板玩家在表演特技，也有個霹靂舞選手在跳舞，還有一顆太陽在天際照耀巴黎。",
    "t": [
     [
-     141.96,
-     146.66,
-     148.76
+     142.44,
+     146.72,
+     148.9
     ]
    ],
    "e": [
     [
-     146.35,
-     148.45,
-     164.84
+     146.51,
+     148.69,
+     153.61
     ]
    ]
   },
@@ -179,27 +181,108 @@
    "zh": "",
    "t": [
     [
-     164.84,
-     169.62
+     164.04,
+     170.24
     ],
     [
-     171.1
+     171.16
     ]
    ],
    "e": [
     [
-     169.62,
-     171.1
+     170.17,
+     171.16
     ],
     [
-     172.17
+     172.45
     ]
    ]
   }
  ],
  "vocab": {
-  "intro": "巴黎奧運這幅藝術作品，結合了運動和美感。Olympics 奧林匹克運動會I'll be very busy this summer. 我這個夏天會很忙。Oh, with your work? 忙著工作嗎?No. I'll be watching the Olympics every day. 不是，我要每天看奧運。sports 運動Wow! So you're going to Paris!? 哇，所有你要去巴黎!?I wish. 我真希望是。No, I'll just watch it on TV. 不，我只會看電視。I didn't know you're a sports fan. 我不知道你是運動迷。run 奔跑You didn't know I can run, swim, breakdance, and box?你不知道我會跑會游泳，跳霹靂舞跟拳擊?That's real news to me! 這可真是新聞了。athlete 運動員Oh yes, I'm quite an athlete. 沒錯，我可是厲害的運動員。You're full of hot air! 你是吹牛大王!Will you watch the Olympics in July?Olympics 奧林匹克運動會sports運動run奔跑athlete運動員",
-  "items": []
+  "intro": "巴黎奧運這幅藝術作品，結合了運動和美感。",
+  "items": [
+   {
+    "word": "Olympics",
+    "zh": "奧林匹克運動會",
+    "ex": [
+     {
+      "en": "I'll be very busy this summer.",
+      "zh": "我這個夏天會很忙。"
+     },
+     {
+      "en": "Oh, with your work?",
+      "zh": "忙著工作嗎?"
+     },
+     {
+      "en": "No. I'll be watching the Olympics every day.",
+      "zh": "不是，我要每天看奧運。"
+     }
+    ],
+    "t": 181.46
+   },
+   {
+    "word": "sports",
+    "zh": "運動",
+    "ex": [
+     {
+      "en": "Wow! So you're going to Paris!?",
+      "zh": "哇，所有你要去巴黎!?"
+     },
+     {
+      "en": "I wish.",
+      "zh": "我真希望是。"
+     },
+     {
+      "en": "No, I'll just watch it on TV.",
+      "zh": "不，我只會看電視。"
+     },
+     {
+      "en": "I didn't know you're a sports fan.",
+      "zh": "我不知道你是運動迷。"
+     }
+    ],
+    "t": 201.98
+   },
+   {
+    "word": "run",
+    "zh": "奔跑",
+    "ex": [
+     {
+      "en": "You didn't know I can run, swim, breakdance, and box?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你不知道我會跑會游泳，跳霹靂舞跟拳擊?"
+     },
+     {
+      "en": "That's real news to me!",
+      "zh": "這可真是新聞了。"
+     }
+    ],
+    "t": 214.43
+   },
+   {
+    "word": "athlete",
+    "zh": "運動員",
+    "ex": [
+     {
+      "en": "Oh yes, I'm quite an athlete.",
+      "zh": "沒錯，我可是厲害的運動員。"
+     },
+     {
+      "en": "You're full of hot air!",
+      "zh": "你是吹牛大王!"
+     },
+     {
+      "en": "Will you watch the Olympics in July?",
+      "zh": ""
+     }
+    ],
+    "t": 228.78
+   }
+  ]
  },
  "quiz": [
   {
@@ -210,7 +293,7 @@
     "4 to 8"
    ],
    "a": 2,
-   "t": 259.18
+   "t": 258.86
   },
   {
    "q": "Where will the Olympics be?",
@@ -220,7 +303,7 @@
     "Beijing"
    ],
    "a": 0,
-   "t": 274.8
+   "t": 275.26
   },
   {
    "q": "What is on the middle panel?",
@@ -230,9 +313,7 @@
     "A big sun"
    ],
    "a": 0,
-   "t": 285.93
+   "t": 286.11
   }
- ],
- "show": "nfk",
- "aligned": 0.9
+ ]
 }

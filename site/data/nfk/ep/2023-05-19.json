@@ -324,20 +324,32 @@
  },
  "quiz": [
   {
-   "q": "What color are sparrows? A: Blue B: Brown C: Black",
-   "opts": [],
+   "q": "What color are sparrows?",
+   "opts": [
+    "Blue",
+    "Brown",
+    "Black"
+   ],
    "a": 1,
    "t": 251.91
   },
   {
-   "q": "What is the Nest Man of India's name? A: Rakesh Khatri B: Delhi C: Nest Man",
-   "opts": [],
+   "q": "What is the Nest Man of India's name?",
+   "opts": [
+    "Rakesh Khatri",
+    "Delhi",
+    "Nest Man"
+   ],
    "a": 0,
    "t": 261.97
   },
   {
-   "q": "How many students can make nests now? A: 250,000 B: 3,500 C: 100,000",
-   "opts": [],
+   "q": "How many students can make nests now?",
+   "opts": [
+    "250,000",
+    "3,500",
+    "100,000"
+   ],
    "a": 2,
    "t": 274.18
   }

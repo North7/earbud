@@ -308,20 +308,32 @@
  },
  "quiz": [
   {
-   "q": "What is the new kind of vegetable mentioned in this story? A: Grapes B: Eggplants C: Tomatoes",
-   "opts": [],
+   "q": "What is the new kind of vegetable mentioned in this story?",
+   "opts": [
+    "Grapes",
+    "Eggplants",
+    "Tomatoes"
+   ],
    "a": 2,
    "t": 241.77
   },
   {
-   "q": "What color is the new vegetable? A: Purple B: Yellow C: Pink",
-   "opts": [],
+   "q": "What color is the new vegetable?",
+   "opts": [
+    "Purple",
+    "Yellow",
+    "Pink"
+   ],
    "a": 0,
    "t": 254.55
   },
   {
-   "q": "What else is special about this vegetable? A: It stays fresh longer B: It does not stay fresh as long C: There's nothing else special about it",
-   "opts": [],
+   "q": "What else is special about this vegetable?",
+   "opts": [
+    "It stays fresh longer",
+    "It does not stay fresh as long",
+    "There's nothing else special about it"
+   ],
    "a": 0,
    "t": 264.6
   }

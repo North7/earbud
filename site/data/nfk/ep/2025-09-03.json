@@ -330,20 +330,32 @@
  },
  "quiz": [
   {
-   "q": "What does a claw machine look like? A: A driving game B: Some candy C: A big glass box",
-   "opts": [],
+   "q": "What does a claw machine look like?",
+   "opts": [
+    "A driving game",
+    "Some candy",
+    "A big glass box"
+   ],
    "a": 2,
    "t": 242.96
   },
   {
-   "q": "What is always inside a claw machine? A: A boy B: A prize C: An arcade",
-   "opts": [],
+   "q": "What is always inside a claw machine?",
+   "opts": [
+    "A boy",
+    "A prize",
+    "An arcade"
+   ],
    "a": 1,
    "t": 256.58
   },
   {
-   "q": "When can the boy play the claw machine again? A: One week B: One month C: One year",
-   "opts": [],
+   "q": "When can the boy play the claw machine again?",
+   "opts": [
+    "One week",
+    "One month",
+    "One year"
+   ],
    "a": 2,
    "t": 270.44
   }

@@ -272,20 +272,32 @@
  },
  "quiz": [
   {
-   "q": "What item is the story about? A: A book B: A car C: A pencil",
-   "opts": [],
+   "q": "What item is the story about?",
+   "opts": [
+    "A book",
+    "A car",
+    "A pencil"
+   ],
    "a": 0,
    "t": 242.12
   },
   {
-   "q": "Where was it made? A: Germany B: Spain C: Canada",
-   "opts": [],
+   "q": "Where was it made?",
+   "opts": [
+    "Germany",
+    "Spain",
+    "Canada"
+   ],
    "a": 0,
    "t": 254.67
   },
   {
-   "q": "What is special about the item? A: It's huge B: It's tiny C: It glows in the dark",
-   "opts": [],
+   "q": "What is special about the item?",
+   "opts": [
+    "It's huge",
+    "It's tiny",
+    "It glows in the dark"
+   ],
    "a": 1,
    "t": 266.21
   }

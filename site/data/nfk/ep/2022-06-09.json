@@ -309,20 +309,32 @@
  },
  "quiz": [
   {
-   "q": "What is not an animal or a plant, but is alive? A: Pizza B: Mushrooms C: Computers",
-   "opts": [],
+   "q": "What is not an animal or a plant, but is alive?",
+   "opts": [
+    "Pizza",
+    "Mushrooms",
+    "Computers"
+   ],
    "a": 1,
    "t": 245.75
   },
   {
-   "q": "How do mushrooms talk? A: By screaming really loudly B: They use electric messages C: They use cell phones",
-   "opts": [],
+   "q": "How do mushrooms talk?",
+   "opts": [
+    "By screaming really loudly",
+    "They use electric messages",
+    "They use cell phones"
+   ],
    "a": 1,
    "t": 257.53
   },
   {
-   "q": "What do scientists think they found? A: They think they found a mushroom language B: They think they found some jelly beans C: They think they found a dancing dog",
-   "opts": [],
+   "q": "What do scientists think they found?",
+   "opts": [
+    "They think they found a mushroom language",
+    "They think they found some jelly beans",
+    "They think they found a dancing dog"
+   ],
    "a": 0,
    "t": 271.61
   }

@@ -299,20 +299,32 @@
  },
  "quiz": [
   {
-   "q": "Where can you find algae? A: Only in lakes B: Only in oceans C: In all kinds of water",
-   "opts": [],
+   "q": "Where can you find algae?",
+   "opts": [
+    "Only in lakes",
+    "Only in oceans",
+    "In all kinds of water"
+   ],
    "a": 2,
    "t": 236.2
   },
   {
-   "q": "What did scientists use algae to do? A: Build a small computer B: Give power to a small computer C: Clean the ocean",
-   "opts": [],
+   "q": "What did scientists use algae to do?",
+   "opts": [
+    "Build a small computer",
+    "Give power to a small computer",
+    "Clean the ocean"
+   ],
    "a": 1,
    "t": 249.13
   },
   {
-   "q": "Why is energy from algae like energy from the wind and sun? A: They are all clean energy B: They are all easy to use C: They all use photosynthesis",
-   "opts": [],
+   "q": "Why is energy from algae like energy from the wind and sun?",
+   "opts": [
+    "They are all clean energy",
+    "They are all easy to use",
+    "They all use photosynthesis"
+   ],
    "a": 0,
    "t": 263.29
   }

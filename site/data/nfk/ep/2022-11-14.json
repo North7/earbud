@@ -380,20 +380,32 @@
  },
  "quiz": [
   {
-   "q": "What is true about Isaac? A: He gives food to poor people. B: He works at a bank. C: His family is very poor.",
-   "opts": [],
+   "q": "What is true about Isaac?",
+   "opts": [
+    "He gives food to poor people.",
+    "He works at a bank.",
+    "His family is very poor."
+   ],
    "a": 0,
    "t": 246.62
   },
   {
-   "q": "Where does Isaac get the food? A: Other people give it to him. B: His parents give it to him. C: He buys it from a supermarket.",
-   "opts": [],
+   "q": "Where does Isaac get the food?",
+   "opts": [
+    "Other people give it to him.",
+    "His parents give it to him.",
+    "He buys it from a supermarket."
+   ],
    "a": 0,
    "t": 260.59
   },
   {
-   "q": "According to the story, how do people contact Isaac? A: By calling him on the phone B: By using Facebook C: By talking to his parents",
-   "opts": [],
+   "q": "According to the story, how do people contact Isaac?",
+   "opts": [
+    "By calling him on the phone",
+    "By using Facebook",
+    "By talking to his parents"
+   ],
    "a": 1,
    "t": 274.17
   }

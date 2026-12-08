@@ -339,20 +339,32 @@
  },
  "quiz": [
   {
-   "q": "Where was the man lost? A: In a desert B: At sea C: In a jungle",
-   "opts": [],
+   "q": "Where was the man lost?",
+   "opts": [
+    "In a desert",
+    "At sea",
+    "In a jungle"
+   ],
    "a": 1,
    "t": 257.17
   },
   {
-   "q": "What did he have to eat? A: Ketchup B: Rice C: Hamburgers",
-   "opts": [],
+   "q": "What did he have to eat?",
+   "opts": [
+    "Ketchup",
+    "Rice",
+    "Hamburgers"
+   ],
    "a": 0,
    "t": 268.85
   },
   {
-   "q": "How long was he lost? A: 24 days B: 4 days C: 20 days",
-   "opts": [],
+   "q": "How long was he lost?",
+   "opts": [
+    "24 days",
+    "4 days",
+    "20 days"
+   ],
    "a": 0,
    "t": 279.7
   }

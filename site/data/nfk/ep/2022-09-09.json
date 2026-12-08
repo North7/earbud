@@ -273,20 +273,32 @@
  },
  "quiz": [
   {
-   "q": "Who was the Goddess of the Moon's husband? A: Hou Yi B: A rabbit C: A big fat ugly toad",
-   "opts": [],
+   "q": "Who was the Goddess of the Moon's husband?",
+   "opts": [
+    "Hou Yi",
+    "A rabbit",
+    "A big fat ugly toad"
+   ],
    "a": 0,
    "t": 249.54
   },
   {
-   "q": "Who drank the magical drink? A: Chang'e B: The gods C: The moon",
-   "opts": [],
+   "q": "Who drank the magical drink?",
+   "opts": [
+    "Chang'e",
+    "The gods",
+    "The moon"
+   ],
    "a": 0,
    "t": 263.24
   },
   {
-   "q": "Why did Chang'e fly to the moon? A: For a vacation B: To live there C: To make mooncakes",
-   "opts": [],
+   "q": "Why did Chang'e fly to the moon?",
+   "opts": [
+    "For a vacation",
+    "To live there",
+    "To make mooncakes"
+   ],
    "a": 1,
    "t": 274.42
   }

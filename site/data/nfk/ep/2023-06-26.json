@@ -283,20 +283,32 @@
  },
  "quiz": [
   {
-   "q": "What does Maya's group help? A: Stores B: Plastic stickers C: The environment",
-   "opts": [],
+   "q": "What does Maya's group help?",
+   "opts": [
+    "Stores",
+    "Plastic stickers",
+    "The environment"
+   ],
    "a": 2,
    "t": 253.11
   },
   {
-   "q": "What is true about the plastic stickers? A: They're big B: They're paper C: They're small",
-   "opts": [],
+   "q": "What is true about the plastic stickers?",
+   "opts": [
+    "They're big",
+    "They're paper",
+    "They're small"
+   ],
    "a": 2,
    "t": 265.3
   },
   {
-   "q": "Why do stores like the plastic stickers? A: They're strong B: They're colorful C: They're pretty",
-   "opts": [],
+   "q": "Why do stores like the plastic stickers?",
+   "opts": [
+    "They're strong",
+    "They're colorful",
+    "They're pretty"
+   ],
    "a": 0,
    "t": 277.68
   }

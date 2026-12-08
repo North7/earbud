@@ -296,20 +296,32 @@
  },
  "quiz": [
   {
-   "q": "What is an 'album'? A: Songs or music B: A dinosaur C: A bird",
-   "opts": [],
+   "q": "What is an 'album'?",
+   "opts": [
+    "Songs or music",
+    "A dinosaur",
+    "A bird"
+   ],
    "a": 0,
    "t": 239.15
   },
   {
-   "q": "What place does the story happen in? A: Australia B: The North Pole C: Canada",
-   "opts": [],
+   "q": "What place does the story happen in?",
+   "opts": [
+    "Australia",
+    "The North Pole",
+    "Canada"
+   ],
    "a": 0,
    "t": 251.77
   },
   {
-   "q": "Why did so many people buy the bird song album? A: To hear the birds, and help save them B: Because they will give it to their cats C: Because they don't like pop music",
-   "opts": [],
+   "q": "Why did so many people buy the bird song album?",
+   "opts": [
+    "To hear the birds, and help save them",
+    "Because they will give it to their cats",
+    "Because they don't like pop music"
+   ],
    "a": 0,
    "t": 263.59
   }

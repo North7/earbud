@@ -259,20 +259,32 @@
  },
  "quiz": [
   {
-   "q": "What was the name of the cat in the story? A: The Japanese Longtail Cat B: The Japanese Bobtail Cat C: Hello Kitty",
-   "opts": [],
+   "q": "What was the name of the cat in the story?",
+   "opts": [
+    "The Japanese Longtail Cat",
+    "The Japanese Bobtail Cat",
+    "Hello Kitty"
+   ],
    "a": 1,
    "t": 232.35
   },
   {
-   "q": "How did these cats help people before? A: They helped protect silkworms B: They chased away dogs C: They made super cute paintings",
-   "opts": [],
+   "q": "How did these cats help people before?",
+   "opts": [
+    "They helped protect silkworms",
+    "They chased away dogs",
+    "They made super cute paintings"
+   ],
    "a": 0,
    "t": 247.58
   },
   {
-   "q": "Why does this Japanese cat have a short tail? A: The cats' DNA changed B: These cats are half rabbit C: The cats think short tails are 'kawaii'!",
-   "opts": [],
+   "q": "Why does this Japanese cat have a short tail?",
+   "opts": [
+    "The cats' DNA changed",
+    "These cats are half rabbit",
+    "The cats think short tails are 'kawaii'!"
+   ],
    "a": 0,
    "t": 262.92
   }

@@ -320,20 +320,32 @@
  },
  "quiz": [
   {
-   "q": "Which U.S. state is Kayla from? A: Iowa B: Texas C: Idaho",
-   "opts": [],
+   "q": "Which U.S. state is Kayla from?",
+   "opts": [
+    "Iowa",
+    "Texas",
+    "Idaho"
+   ],
    "a": 2,
    "t": 260.28
   },
   {
-   "q": "Where can Kayla go next? A: The Iowa State Spelling Bee B: The National Spelling Bee C: The World Spelling Bee",
-   "opts": [],
+   "q": "Where can Kayla go next?",
+   "opts": [
+    "The Iowa State Spelling Bee",
+    "The National Spelling Bee",
+    "The World Spelling Bee"
+   ],
    "a": 1,
    "t": 271.3
   },
   {
-   "q": "At spelling bees, how do students spell words? A: They write letters B: They say letters C: They read letters",
-   "opts": [],
+   "q": "At spelling bees, how do students spell words?",
+   "opts": [
+    "They write letters",
+    "They say letters",
+    "They read letters"
+   ],
    "a": 1,
    "t": 285.94
   }

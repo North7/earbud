@@ -259,20 +259,32 @@
  },
  "quiz": [
   {
-   "q": "Where do emperor penguins live? A: Australia B: Antarctica C: America",
-   "opts": [],
+   "q": "Where do emperor penguins live?",
+   "opts": [
+    "Australia",
+    "Antarctica",
+    "America"
+   ],
    "a": 1,
    "t": 255.22
   },
   {
-   "q": "What did scientists use to find the penguins? A: A satellite B: A submarine C: A soccer ball",
-   "opts": [],
+   "q": "What did scientists use to find the penguins?",
+   "opts": [
+    "A satellite",
+    "A submarine",
+    "A soccer ball"
+   ],
    "a": 0,
    "t": 266.02
   },
   {
-   "q": "What day is today? A: Icy Cold Day B: Happy Penguin Day C: World Wildlife Day",
-   "opts": [],
+   "q": "What day is today?",
+   "opts": [
+    "Icy Cold Day",
+    "Happy Penguin Day",
+    "World Wildlife Day"
+   ],
    "a": 2,
    "t": 278.5
   }

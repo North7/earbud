@@ -318,20 +318,32 @@
  },
  "quiz": [
   {
-   "q": "What sound was NOT played? A: An airplane flying B: Dogs barking C: Birds singing",
-   "opts": [],
+   "q": "What sound was NOT played?",
+   "opts": [
+    "An airplane flying",
+    "Dogs barking",
+    "Birds singing"
+   ],
    "a": 1,
    "t": 233.88
   },
   {
-   "q": "What kind of company did the survey? A: A company that sells glasses B: A company that sells music C: A company that helps nature",
-   "opts": [],
+   "q": "What kind of company did the survey?",
+   "opts": [
+    "A company that sells glasses",
+    "A company that sells music",
+    "A company that helps nature"
+   ],
    "a": 0,
    "t": 248.38
   },
   {
-   "q": "What sound makes people the happiest? A: Waves of the ocean B: Rain on the window C: A song they like",
-   "opts": [],
+   "q": "What sound makes people the happiest?",
+   "opts": [
+    "Waves of the ocean",
+    "Rain on the window",
+    "A song they like"
+   ],
    "a": 2,
    "t": 265.36
   }

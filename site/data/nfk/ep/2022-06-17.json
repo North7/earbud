@@ -311,20 +311,32 @@
  },
  "quiz": [
   {
-   "q": "What country created marine parks in this story? A: Australia B: Taiwan C: USA",
-   "opts": [],
+   "q": "What country created marine parks in this story?",
+   "opts": [
+    "Australia",
+    "Taiwan",
+    "USA"
+   ],
    "a": 0,
    "t": 245.12
   },
   {
-   "q": "How big is the total size of the marine parks? A: About the size of 20 Pacific Oceans B: About the size of 20 Taiwans C: The size of Australia",
-   "opts": [],
+   "q": "How big is the total size of the marine parks?",
+   "opts": [
+    "About the size of 20 Pacific Oceans",
+    "About the size of 20 Taiwans",
+    "The size of Australia"
+   ],
    "a": 1,
    "t": 257.57
   },
   {
-   "q": "What is a marine park? A: A park in the forest B: A park in the sky C: A park in the ocean",
-   "opts": [],
+   "q": "What is a marine park?",
+   "opts": [
+    "A park in the forest",
+    "A park in the sky",
+    "A park in the ocean"
+   ],
    "a": 2,
    "t": 274.05
   }
