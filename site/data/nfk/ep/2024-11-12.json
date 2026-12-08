@@ -1,0 +1,223 @@
+{
+ "date": "2024-11-12",
+ "title": "Mushroom Mycelia Move Robots",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94296548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-12%2Fcc5f0210-a8cf-7e33-10db-229d0f8e56dc.mp3",
+ "dur": 322,
+ "zh": "機器人可以做很多事，科學家正在找出不用電池或電線就能移動的方法，這樣機器人就可以做更多事!",
+ "en": "Mushroom Mycelia Move Robots Robots can do many things. But they need to moveto do those things. Scientists are looking for new ways to make robots move.With no batteries or wires, robots could do many more things.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Robots can do many things.",
+     "But they need to move to do those things."
+    ],
+    [
+     "Scientists are looking for new ways to make robots move.",
+     "With no batteries or"
+    ],
+    [
+     "wires, robots could do many more things."
+    ]
+   ],
+   "zh": "機器人可以做很多事，科學家正在找出不用電池或電線就能移動的方法，這樣機器人就可以做更多事!"
+  },
+  {
+   "paras": [
+    [
+     "Can a mushroom move a robot?",
+     "What???",
+     "That sounds funny!",
+     "But mushrooms have"
+    ],
+    [
+     "mycelia."
+    ]
+   ],
+   "zh": "也許蘑菇可以移動機器人哦! 雖然聽起來好笑，但蘑菇裡有 mycelia ，也就是菌絲體。"
+  },
+  {
+   "paras": [
+    [
+     "Mycelia are thin white lines in mushroom roots.",
+     "Mycelia can send electric"
+    ],
+    [
+     "signals!"
+    ]
+   ],
+   "zh": "菌絲體是磨菇根部細細的白色絲狀物，它們可以傳送電訊！"
+  },
+  {
+   "paras": [
+    [
+     "Scientists made two robots.",
+     "One robot has legs.",
+     "The other robot has wheels."
+    ],
+    [
+     "They grew mycelia in the robots.",
+     "Then they used the mycelia's electric"
+    ],
+    [
+     "signals.",
+     "The robots moved!"
+    ]
+   ],
+   "zh": "科學家做了兩種機器人，一種有雙腳，一種裝有輪子。他們在機器人裡面培養菌絲體，並利用牠們傳遞訊號，讓機器人動起來！"
+  },
+  {
+   "paras": [
+    [
+     "Mycelia are very strong.",
+     "They can live in very cold places.",
+     "They can live in"
+    ],
+    [
+     "salt water.",
+     "They can live in some places that are too dangerous for people!"
+    ],
+    [
+     "Maybe mycelia can help robots do more."
+    ]
+   ],
+   "zh": "菌絲體很強，可以在低溫、鹽水或是其他人類無法生存的地方生長，也許牠們能夠幫助機器人做更多事情。"
+  },
+  {
+   "paras": [
+    [
+     "Moving robots with mycelia is great!",
+     "Living things and machines can work"
+    ],
+    [
+     "together!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "機器人不用電池電線，就可以自行移動，這是一大進步。",
+  "items": [
+   {
+    "word": "have",
+    "zh": "有",
+    "ex": [
+     {
+      "en": "I still can't imagine having a robot in my house.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我還是不能想像有個機器人在家裡。"
+     },
+     {
+      "en": "That's because you don't have one.",
+      "zh": "那是因為你沒有。"
+     },
+     {
+      "en": "No, even if I could buy one, I don't want it.",
+      "zh": "不是，就算我能買，我也不要。"
+     }
+    ]
+   },
+   {
+    "word": "leg",
+    "zh": "腿",
+    "ex": [
+     {
+      "en": "I especially don't want a robot with legs and",
+      "zh": ""
+     },
+     {
+      "en": "hands.",
+      "zh": "我尤其不要有腿有手的機器人。"
+     },
+     {
+      "en": "It's too scary!",
+      "zh": "太恐怖了!"
+     },
+     {
+      "en": "What if it can cook for you?",
+      "zh": "要是它能替你做飯呢?"
+     },
+     {
+      "en": "No.",
+      "zh": "不要。"
+     }
+    ]
+   },
+   {
+    "word": "machine",
+    "zh": "機器",
+    "ex": [
+     {
+      "en": "Why not?",
+      "zh": "為什麼不要?"
+     },
+     {
+      "en": "Because it's a machine!",
+      "zh": "因為它是機器。"
+     },
+     {
+      "en": "Come on, you have machines all around you.",
+      "zh": "好了，你周圍都是機器。"
+     }
+    ]
+   },
+   {
+    "word": "make",
+    "zh": "命令",
+    "ex": [
+     {
+      "en": "Yeah, but they don't move.",
+      "zh": "對，但是它們不會動。"
+     },
+     {
+      "en": "A robot doesn't move unless you make it.",
+      "zh": "機器人也不會動，除非你叫它動。"
+     },
+     {
+      "en": "Would you like a robot at home?",
+      "zh": "來讀單字。"
+     },
+     {
+      "en": "have",
+      "zh": "有 leg腿 machine機器 make命令"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What can mycelia do?",
+   "opts": [
+    "Move like mice",
+    "Send electrical signals",
+    "Make mushrooms walk"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What does one robot made by the scientists have?",
+   "opts": [
+    "Legs",
+    "Arms",
+    "Eyes"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is good about using mycelia in robots?",
+   "opts": [
+    "They are tasty.",
+    "They are strong.",
+    "They are big."
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Mushroom Mycelia Move Robots"
+}

@@ -1,0 +1,224 @@
+{
+ "date": "2024-10-15",
+ "title": "Going for Go",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93009246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-14%2Fda2d7ad1-42cb-a82e-b9d7-825420806159.mp3",
+ "dur": 323,
+ "zh": "",
+ "en": "Discover the ancient game of Go, a strategic board game played for over 4,000 years. In this episode, we'll explore its history, how it's played, and how 22-year-old Taiwanese player Lai Jun-fu made history by winning a major tournament in South Korea. Click HERE to see the full episode transcript, including vocabulary and a quiz!",
+ "story": [
+  {
+   "paras": [
+    [
+     "People have been playing Go for 4,000 years.",
+     "In one story, a Chinese emperor"
+    ],
+    [
+     "made the game for his son.",
+     "He wanted him to become a good leader."
+    ]
+   ],
+   "zh": "圍棋已經有 4千年的歷史，傳說中，一位中國的皇帝，希望他的兒子能成為好的領袖，因此發明了圍棋。"
+  },
+  {
+   "paras": [
+    [
+     "Now, older people in China and Japan like Go.",
+     "Younger people in Taiwan and"
+    ],
+    [
+     "South Korea like Go."
+    ]
+   ],
+   "zh": "如今中國跟日本的老一輩人喜歡下棋，台灣跟南韓的年輕族群也喜歡。"
+  },
+  {
+   "paras": [
+    [
+     "Go is like chess.",
+     "Winning these games takes time, thinking, and skill …"
+    ]
+   ],
+   "zh": "圍棋跟西洋棋很像，都需要花時間思考跟技巧，才能贏得比賽。"
+  },
+  {
+   "paras": [
+    [
+     "Go has two players.",
+     "One player has black stones.",
+     "The other has white stones."
+    ]
+   ],
+   "zh": "圍棋需要兩個玩家，一個下黑棋，一個下白棋。"
+  },
+  {
+   "paras": [
+    [
+     "Go is played on a board.",
+     "Lines go across the board.",
+     "Lines go down it too.",
+     "The"
+    ],
+    [
+     "players take turns.",
+     "They put a stone where two lines touch.",
+     "The player who"
+    ],
+    [
+     "gets the biggest part of the board wins!"
+    ]
+   ],
+   "zh": "圍棋要在圍棋板上玩，板上有格子，玩家們在交叉的點上放自己的棋子。誰能佔領最大的區域，誰就贏得比賽。"
+  },
+  {
+   "paras": [
+    [
+     "This year, a 22-year-old player from Taiwan surprised everyone.",
+     "Lai Jun-fu"
+    ],
+    [
+     "played in a big tournament in South Korea.",
+     "He was number 59 in the world."
+    ]
+   ],
+   "zh": "今年，台灣的選手讓大家很驚訝。22歲的賴均輔到南韓參加大型的比賽，他原本的世界排名是 59 。"
+  },
+  {
+   "paras": [
+    [
+     "Lai played against the number one player.",
+     "And Lai won... by half a point!"
+    ],
+    [
+     "He's the first Taiwanese to win this tournament!"
+    ]
+   ],
+   "zh": "賴均輔贏了最厲害的選手半分，得到冠軍! 他是第一個贏得這項比賽的台灣選手!"
+  },
+  {
+   "paras": [
+    [
+     "Lai won more than two million Taiwan dollars!",
+     "Wow!",
+     "Let's go and give Go a go!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "來自台灣的年輕圍棋手，在這項重要的比賽勇奪冠軍!",
+  "items": [
+   {
+    "word": "surprise",
+    "zh": "驚訝",
+    "ex": [
+     {
+      "en": "Wow, chess!",
+      "zh": "哇，西洋棋!"
+     },
+     {
+      "en": "You're playing chess on the computer!",
+      "zh": "你在電腦上下西洋棋!"
+     },
+     {
+      "en": "Yeah, does this surprise you?",
+      "zh": "這讓你驚訝嗎?"
+     },
+     {
+      "en": "Indeed I'm surprised.",
+      "zh": "我確實很驚訝。"
+     }
+    ]
+   },
+   {
+    "word": "skill",
+    "zh": "技巧",
+    "ex": [
+     {
+      "en": "I know you're smart.",
+      "zh": "我知道你很聰明。"
+     },
+     {
+      "en": "I didn't know you're that smart!",
+      "zh": "沒想到你這麼聰明。"
+     },
+     {
+      "en": "Well, you just need a little skill for these",
+      "zh": ""
+     },
+     {
+      "en": "games.",
+      "zh": "這個嘛，這種遊戲只需要一點兒技巧。"
+     }
+    ]
+   },
+   {
+    "word": "think",
+    "zh": "思考",
+    "ex": [
+     {
+      "en": "It takes a lot of thinking too.",
+      "zh": "也需要很多思考。"
+     },
+     {
+      "en": "That's what players do in the movies.",
+      "zh": "電影上的棋手都那樣。"
+     }
+    ]
+   },
+   {
+    "word": "player",
+    "zh": "玩家",
+    "ex": [
+     {
+      "en": "Maybe the good players do.",
+      "zh": "好的棋手也許會那樣。"
+     },
+     {
+      "en": "I don't.",
+      "zh": "我不會。"
+     },
+     {
+      "en": "",
+      "zh": "你會下哪一種棋呢? 我們一塊兒來讀單字。"
+     },
+     {
+      "en": "surprise",
+      "zh": "驚訝 skill技巧 think思考 player玩家"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which country has younger Go players?",
+   "opts": [
+    "China",
+    "Japan",
+    "Taiwan"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What colors are the stones in Go?",
+   "opts": [
+    "Blue and white",
+    "Black and white",
+    "Black and blue"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who is the first Taiwanese winner of the South Korean tournament?",
+   "opts": [
+    "Lin Yu-ting",
+    "Tai Tzu-ying",
+    "Lai Jun-fu"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Going for Go"
+}

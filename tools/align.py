@@ -130,6 +130,13 @@ def align(ep, words):
     return matched
 
 
+def save(f, ep):
+    # 先寫暫存檔再換名字：同時有別的程式在讀（重寫清單、提交）也不會讀到寫一半的檔案
+    tmp = f.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
+    tmp.replace(f)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="small.en")
@@ -139,7 +146,10 @@ def main():
     ap.add_argument("dates", nargs="*")
     args = ap.parse_args()
     from faster_whisper import WhisperModel
-    model = WhisperModel(args.model, device="cpu", compute_type="int8")
+    # 同時開好幾個程序時用 ALIGN_THREADS 分核心，不然每個都想用滿全部核心，互相搶反而慢很多
+    import os
+    model = WhisperModel(args.model, device="cpu", compute_type="int8",
+                         cpu_threads=int(os.environ.get("ALIGN_THREADS", "0")))
     files = []
     for sh in SHOWS:
         if not args.show or sh["id"] == args.show:
@@ -168,10 +178,10 @@ def main():
         except Exception as e:
             print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
             ep["align_fail"] = ep.get("align_fail", 0) + 1
-            f.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
+            save(f, ep)
             continue
         ep.pop("align_fail", None)
-        f.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
+        save(f, ep)
         flag = "" if m > 0.6 else "  ⚠ 對上的字偏少"
         print(f"  ✓ {f.parent.parent.name} {ep['date']} 對上 {m:.0%} 的字（音檔 {len(words)} 字）{flag}", flush=True)
 

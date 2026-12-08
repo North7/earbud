@@ -1,0 +1,206 @@
+{
+ "date": "2024-10-28",
+ "title": "Typhoon Holidays",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93521627/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-25%2F18ac332a-f398-e7bc-a027-8b44042f7912.mp3",
+ "dur": 321,
+ "zh": "颱風有很強的威力，它帶來的強風跟豪雨可能造成很多破壞，甚至奪走人的生命。",
+ "en": "Typhoon Holidays Typhoons can be very strong. Their fast winds and heavy rain cause lots of damage. Typhoons can kill people.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Typhoons can be very strong.",
+     "Their fast winds and heavy rain cause lots of"
+    ],
+    [
+     "damage.",
+     "Typhoons can kill people."
+    ]
+   ],
+   "zh": "颱風有很強的威力，它帶來的強風跟豪雨可能造成很多破壞，甚至奪走人的生命。"
+  },
+  {
+   "paras": [
+    [
+     "That's why Taiwan has typhoon holidays.",
+     "These holidays keep everyone safe."
+    ],
+    [
+     "Your parents don't have to go to work.",
+     "And you don't have to go to school!"
+    ]
+   ],
+   "zh": "所以台灣有颱風假，來保護大家的安全，放假時你的爸媽不用去上班，你也不用上學!"
+  },
+  {
+   "paras": [
+    [
+     "Each city says when there's a typhoon holiday.",
+     "But it's hard to know how"
+    ],
+    [
+     "strong a typhoon will be.",
+     "Maybe a typhoon gets weak when it leaves the ocean."
+    ],
+    [
+     "It's also hard to know where it will go!",
+     "Maybe it will turn and go to another"
+    ],
+    [
+     "place.",
+     "Surprise!"
+    ]
+   ],
+   "zh": "每個城市的政府會自己決定要不要放假，不過颱風強度很難預測，可能一離開海就變弱，移動的路線也是，它一轉彎就可能跑到別的地方!"
+  },
+  {
+   "paras": [
+    [
+     "Sometimes there's a typhoon holiday, but the typhoon isn't strong.",
+     "You and"
+    ],
+    [
+     "your friends can have fun outside!",
+     "Everyone is happy!",
+     "But companies aren't"
+    ],
+    [
+     "happy.",
+     "They have to pay their workers for no work!"
+    ]
+   ],
+   "zh": "有時候放颱風假後，天氣沒有不好，你跟你的朋友就會開心地在外面玩!但有公司不開心，他們要付錢給沒有工作的員工!"
+  },
+  {
+   "paras": [
+    [
+     "And sometimes there's no typhoon holiday, but the typhoon is strong!",
+     "Your"
+    ],
+    [
+     "parents have to go to work.",
+     "You have to go to school.",
+     "And everyone gets wet"
+    ],
+    [
+     "in the wind and heavy rain.",
+     "Ugh!",
+     "Nobody is happy then."
+    ]
+   ],
+   "zh": "也有時候沒有放假，但是颱風非常強!你跟爸媽都需要去上班上課，所以每一個人都淋得全身濕透，大家都不開心!"
+  },
+  {
+   "paras": [
+    [
+     "On your next typhoon holiday, stay safe!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "颱風假有利有弊，不是大家都喜歡颱風假。",
+  "items": [
+   {
+    "word": "have to",
+    "zh": "必須",
+    "ex": [
+     {
+      "en": "Another day-off tomorrow!",
+      "zh": "明天又放一天!"
+     },
+     {
+      "en": "No work and school!",
+      "zh": "不用上班上學。"
+     },
+     {
+      "en": "Oh no, there are things I have to do!",
+      "zh": "糟糕，我有事情一定要做呢!"
+     }
+    ]
+   },
+   {
+    "word": "wind",
+    "zh": "風",
+    "ex": [
+     {
+      "en": "Do it at home.",
+      "zh": "在家做啊。"
+     },
+     {
+      "en": "I can't! I must do it at the office!",
+      "zh": "沒辦法，一定得在辦公室。"
+     },
+     {
+      "en": "Besides, the winds are not strong.",
+      "zh": "而且風並不強。"
+     }
+    ]
+   },
+   {
+    "word": "outside",
+    "zh": "外面",
+    "ex": [
+     {
+      "en": "The rain is really heavy now.",
+      "zh": "現在雨真的很大。"
+     },
+     {
+      "en": "Heavy rain never bothers me.",
+      "zh": "大雨從來不影響我。"
+     },
+     {
+      "en": "Wait, are you going outside now?",
+      "zh": "等等，你現在要去外面?"
+     }
+    ]
+   },
+   {
+    "word": "another",
+    "zh": "另一個",
+    "ex": [
+     {
+      "en": "Yeah, I can't wait for another day.",
+      "zh": "對，我不能再等一天。"
+     },
+     {
+      "en": "I'll go and bring my computer back.",
+      "zh": "我要去把我的電腦拿回來。"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Why does Taiwan have typhoon holidays?",
+   "opts": [
+    "To pay your parents",
+    "To keep everyone safe",
+    "To cause damage"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who says when there is a typhoon holiday?",
+   "opts": [
+    "The city",
+    "The president",
+    "Teachers"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What happens when there's a typhoon but no typhoon holiday?",
+   "opts": [
+    "Everyone is happy!",
+    "Everyone is safe!",
+    "Everyone gets wet!"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Typhoon Holidays"
+}

@@ -1,0 +1,202 @@
+{
+ "date": "2021-09-07",
+ "title": "Pizza Chain Using AI to Make Recommendations",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679339/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655883-44100-1-21ec2fd369b81b26.mp3",
+ "dur": 331,
+ "zh": "I'm hungry! Oh no… but it's raining outside! 我很呃，但是在下雨！ I guess I'll order some food and have it delivered to my house. 我想吃一點東西，最好送到家裡來。What do I feel like eating? Hmm… pizza might be a good idea! 吃披薩應該不錯吧！ In fact, that is what one pizza restaurant is trying to do. They're trying to gather information on customers to guess what people feel like eating before they even order anything! 你還沒有點餐，餐廳已經知道你想吃甚麼了。 And if the restaurant learns that I like to order pepperoni pizza on rainy days, then when it rains in the future, the restaurant might offer me pepperoni pizza… before I even ask! 以後每次碰到下雨，那家餐廳就知道我要點披薩了，我都不用講。 How cool is that? 很酷吧？ If more restaurants do this, I won't have to think about what I want in the future, they can just tell me! 顧客還沒有開口，餐廳已經知道他想點什麼，這是不是很神奇？ 1. Restaurant 餐廳。 Have you been to any Michelin restaurants? 你去過任何一家米其林餐廳嗎？ No, but I'd love to. 沒有，不過我很想去。 Yeah, me too. But those restaurants can be expensive. 我也是，不過那些餐廳可能很貴。 2. Order 點(餐)。 So what would you like to order? 你想點什麼？ Uh… Grilled fish looks nice. 烤魚看起來很不錯。 3. Information 資訊。 Where can I find information about pizza? 我到哪裡可以找到有關披薩的資訊？ Do you want information on how to make it? 你想要怎麼做披薩的資料嗎？ No. On where to eat it. 不，是要去哪裡吃。 4. Rain 下雨。 Is it raining outside? 外面在下雨嗎？ Oh, yes. It's raining hard. 是的，下得很大。 Restaurant 餐廳 order 點餐 information 資訊 rain 下雨",
+ "en": "Wouldn't it be great if restaurants knew exactly what you wanted to eat before you even knew? For example, if people usually drink a lot of cola on sunny days, this pizza restaurant will know they need to have a lot of cola ready when the weather is nice outside. ________________________________ Vocabulary Please read after me. ________________________________ Quiz 1. What kind of restaurant is mentioned in this story? a. A hot dog restaurant b. A pizza restaurant c. A hamburger restaurant 2. What does the restaurant want to do? a. Guess what food customers want b. Put more cheese on pizza c. Serve more Coke 3. What does the narrator decide to order in this story? a. Hamburgers b. Thai food c. Pizza Answers 1. B 2. A 3. C -- Hosting provided by SoundOn",
+ "story": [
+  {
+   "paras": [
+    [
+     "I'm hungry!",
+     "Oh no… but it's raining outside! 我很餓，但是在下雨！"
+    ],
+    [
+     "I guess I'll order some food and have it delivered to my house."
+    ],
+    [
+     "我想吃一點東西，最好送到家裡來。What do I feel like eating?",
+     "Hmm… pizza might"
+    ]
+   ],
+   "zh": "be a good idea! 吃披薩應該不錯吧！"
+  },
+  {
+   "paras": [
+    [
+     "Wouldn't it be great if restaurants knew exactly what you wanted to eat"
+    ],
+    [
+     "before you even knew?"
+    ],
+    [
+     "In fact, that is what one pizza restaurant is trying to do.",
+     "They're trying to"
+    ],
+    [
+     "gather information on customers to guess what people feel like eating before"
+    ]
+   ],
+   "zh": "they even order anything! 你還沒有點餐，餐廳已經知道你想吃甚麼了。"
+  },
+  {
+   "paras": [
+    [
+     "For example, if people usually drink a lot of cola on sunny days, this pizza"
+    ],
+    [
+     "restaurant will know they need to have a lot of cola ready when the weather"
+    ],
+    [
+     "is nice outside."
+    ],
+    [
+     "And if the restaurant learns that I like to order pepperoni pizza on rainy"
+    ],
+    [
+     "days, then when it rains in the future, the restaurant might offer me"
+    ],
+    [
+     "pepperoni pizza… before I even ask!"
+    ]
+   ],
+   "zh": "以後每次碰到下雨，那家餐廳就知道我要點披薩了，我都不用講。"
+  },
+  {
+   "paras": [
+    [
+     "How cool is that? 很酷吧？ If more restaurants do this, I won't have to think"
+    ],
+    [
+     "about what I want in the future, they can just tell me!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "顧客還沒有開口，餐廳已經知道他想點什麼，這是不是很神奇？",
+  "items": [
+   {
+    "word": "Restaurant",
+    "zh": "餐廳",
+    "ex": [
+     {
+      "en": "Have you been to any Michelin restaurants?",
+      "zh": "你去過任何一家米其林餐廳嗎？"
+     },
+     {
+      "en": "No, but I'd love to.",
+      "zh": "沒有，不過我很想去。"
+     },
+     {
+      "en": "Yeah, me too. But those restaurants can be expensive.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我也是，不過那些餐廳可能很貴。"
+     }
+    ]
+   },
+   {
+    "word": "Order",
+    "zh": "點(餐)",
+    "ex": [
+     {
+      "en": "So what would you like to order?",
+      "zh": "你想點什麼？"
+     },
+     {
+      "en": "Uh… Grilled fish looks nice.",
+      "zh": "烤魚看起來很不錯。"
+     }
+    ]
+   },
+   {
+    "word": "Information",
+    "zh": "資訊",
+    "ex": [
+     {
+      "en": "Where can I find information about pizza?",
+      "zh": "我到哪裡可以找到有關披薩的資訊？"
+     },
+     {
+      "en": "Do you want information on how to make it?",
+      "zh": "你想要怎麼做披薩的資料嗎？"
+     },
+     {
+      "en": "No. On where to eat it.",
+      "zh": "不，是要去哪裡吃。"
+     }
+    ]
+   },
+   {
+    "word": "Rain",
+    "zh": "下雨",
+    "ex": [
+     {
+      "en": "Is it raining outside?",
+      "zh": "外面在下雨嗎？"
+     },
+     {
+      "en": "Oh, yes. It's raining hard.",
+      "zh": "是的，下得很大。"
+     },
+     {
+      "en": "Please read after me.",
+      "zh": ""
+     },
+     {
+      "en": "Restaurant",
+      "zh": "餐廳"
+     },
+     {
+      "en": "order",
+      "zh": "點餐"
+     },
+     {
+      "en": "information",
+      "zh": "資訊"
+     },
+     {
+      "en": "rain",
+      "zh": "下雨"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What kind of restaurant is mentioned in this story?",
+   "opts": [
+    "A hot dog restaurant",
+    "A pizza restaurant",
+    "A hamburger restaurant"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What does the restaurant want to do?",
+   "opts": [
+    "Guess what food customers want",
+    "Put more cheese on pizza",
+    "Serve more Coke"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What does the narrator decide to order in this story?",
+   "opts": [
+    "Hamburgers",
+    "Thai food",
+    "Pizza"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Pizza Chain Using AI to Make Recommendations"
+}
