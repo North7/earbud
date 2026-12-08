@@ -1,23 +1,18 @@
 {
  "date": "2024-10-23",
- "title": "Socktober Helps People Stay Warm",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93380203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-22%2F36673d6d-72e7-b765-00dc-b03a05a9d17d.mp3",
  "dur": 324,
  "zh": "有一年的十月，美國幾位兒童得知有人無家可歸，就問老師怎麼幫助那些人。",
  "en": "Socktober Helps People Stay Warm One October, some kids in the U.S. learned about people with no homes. The kids wanted to help them very much. They talked to their teacher about helping.",
+ "rssTitle": "Socktober Helps People Stay Warm",
+ "title": "Socktober Helps People Stay Warm",
  "story": [
   {
    "paras": [
     [
      "One October, some kids in the U.S. learned about people with no homes.",
-     "The"
-    ],
-    [
-     "kids wanted to help them very much.",
-     "They talked to their teacher about"
-    ],
-    [
-     "helping."
+     "The kids wanted to help them very much.",
+     "They talked to their teacher about helping."
     ]
    ],
    "zh": "有一年的十月，美國幾位兒童得知有人無家可歸，就問老師怎麼幫助這些人。"
@@ -30,10 +25,7 @@
     ],
     [
      "That's where people with no homes stay for a short time.",
-     "The shelter said it"
-    ],
-    [
-     "needed socks!"
+     "The shelter said it needed socks!"
     ]
    ],
    "zh": "老師不知道怎麼回答，所以詢問當地的遊民收容所，收容所說他們需要襪子!"
@@ -42,10 +34,7 @@
    "paras": [
     [
      "Winter was coming, and new socks help keep people warm.",
-     "The kids were"
-    ],
-    [
-     "excited!",
+     "The kids were excited!",
      "They made a project to get new socks.",
      "They named their project"
     ],
@@ -60,10 +49,7 @@
     [
      "People from their town gave socks.",
      "The project got a lot of them.",
-     "Everyone"
-    ],
-    [
-     "was surprised!"
+     "Everyone was surprised!"
     ]
    ],
    "zh": "這個計畫收到非常多的襪子，讓大家很驚喜!"
@@ -73,10 +59,7 @@
     [
      "People like Socktober.",
      "Many started their own projects.",
-     "Now, Socktober is"
-    ],
-    [
-     "worldwide!"
+     "Now, Socktober is worldwide!"
     ]
    ],
    "zh": "人們很喜歡襪子十月計畫，許多人開始在不同地方做同樣的事。現在襪子十月計畫全球都有!"
@@ -98,10 +81,7 @@
     [
      "Do you want to help?",
      "Ask your local shelter what it needs.",
-     "Ask friends and"
-    ],
-    [
-     "family about giving these things.",
+     "Ask friends and family about giving these things.",
      "Then take everything to the shelter!"
     ]
    ],
@@ -227,6 +207,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Socktober Helps People Stay Warm"
+ "show": "nfk"
 }

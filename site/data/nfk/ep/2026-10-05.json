@@ -1,20 +1,19 @@
 {
  "date": "2026-10-05",
- "title": "A Big Pizza Surprise",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126670152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-2%2Fcf89d153-538e-a8c1-86ca-2b2d3144c2d3.mp3",
  "dur": 343,
  "zh": "美國一家忙碌的披薩店接到電話訂單，竟然點了18個大披薩！",
  "en": "A pizza shop was having a busy day. But it was going to get busier! Someone called the shop. The person ordered 18 pizzas! That is a lot of pizzas!",
+ "rssTitle": "A Big Pizza Surprise",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261002NK.mp3",
+ "title": "A Big Pizza Surprise",
  "story": [
   {
    "paras": [
     [
      "A pizza shop was having a busy day.",
      "But it was going to get busier!",
-     "Someone"
-    ],
-    [
-     "called the shop.",
+     "Someone called the shop.",
      "The person ordered 18 pizzas!",
      "That is a lot of pizzas!"
     ]
@@ -29,10 +28,7 @@
     ],
     [
      "The workers worked and worked and worked.",
-     "Forty minutes later, all of the"
-    ],
-    [
-     "pizzas were ready.",
+     "Forty minutes later, all of the pizzas were ready.",
      "But… nobody came to pick them up!"
     ]
    ],
@@ -70,10 +66,7 @@
     [
      "The pizzas had nowhere to go.",
      "Then the pizza shop owner had a great idea.",
-     "He"
-    ],
-    [
-     "wanted to do something nice.",
+     "He wanted to do something nice.",
      "His friend helped him."
     ]
    ],
@@ -84,17 +77,11 @@
     [
      "His friend put the pizzas in his car.",
      "He drove to a hospital.",
-     "He gave the"
-    ],
-    [
-     "pizzas to the doctors and nurses."
+     "He gave the pizzas to the doctors and nurses."
     ],
     [
      "The doctors and nurses were very happy!",
-     "The pizzas were a big, delicious"
-    ],
-    [
-     "surprise!"
+     "The pizzas were a big, delicious surprise!"
     ]
    ],
    "zh": "朋友開車把披薩送到附近的醫院，分給醫生和護士們，讓他們非常開心。惡作劇變成了一個溫暖的驚喜。"
@@ -104,10 +91,7 @@
     [
      "The 18 pizzas were ordered for a prank.",
      "That was not nice.",
-     "But the pizza shop"
-    ],
-    [
-     "made a bad prank into something kind.",
+     "But the pizza shop made a bad prank into something kind.",
      "It shared with others!"
     ]
    ],
@@ -216,6 +200,5 @@
    "a": 0
   }
  ],
- "rssTitle": "A Big Pizza Surprise",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261002NK.mp3"
+ "show": "nfk"
 }

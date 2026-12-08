@@ -1,10 +1,11 @@
 {
  "date": "2026-10-09",
- "title": "Farm Food Waste & Teen Governor",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/127103256/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2Fcc582a0b-a0f4-cef2-1810-b45302390d82.mp3",
  "dur": 537,
  "zh": "",
  "en": "Hi everyone, welcome to a new episode of News Bites! Coming up next in today's news: Taiwan finds new ways to use farm and food waste and a teenager wants to be the leader of a U.S. state! And in today’s News Flash: learn what “run for office” means!",
+ "rssTitle": "Farm Food Waste & Teen Governor",
+ "title": "Farm Food Waste & Teen Governor",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jacob Ingram."
     ],
     [
-     "Coming up next in today's news: Taiwan finds new ways to use farm and food"
-    ],
-    [
-     "waste and a teenager wants to be the leader of a US state!"
+     "Coming up next in today's news: Taiwan finds new ways to use farm and food waste and a teenager wants to be the leader of a US state!"
     ],
     [
      "And in today's News Flash: learn what “run for office” means!"
@@ -38,10 +36,7 @@
      "Taiwan Finds New Ways to Use Farm and Food Waste"
     ],
     [
-     "Taiwan’s farmers and companies are doing a lot to cut down on farm and food"
-    ],
-    [
-     "waste."
+     "Taiwan’s farmers and companies are doing a lot to cut down on farm and food waste."
     ],
     [
      "They are doing this to cut down on the greenhouse gases this waste makes."
@@ -56,10 +51,7 @@
      "Taiwan's farms make about 2.4% of the country's greenhouse gases."
     ],
     [
-     "That does not sound like much, but in 2024, that was six and a half billion"
-    ],
-    [
-     "kilograms of one greenhouse gas."
+     "That does not sound like much, but in 2024, that was six and a half billion kilograms of one greenhouse gas."
     ],
     [
      "Don't get the wrong idea."
@@ -78,10 +70,7 @@
     ],
     [
      "Farmers have to buy fertilizer from other countries.",
-     "Then their vegetables"
-    ],
-    [
-     "and fruit can grow well .",
+     "Then their vegetables and fruit can grow well .",
      "Kilograms of oyster shells used to be thrown away every year.",
      "Now oyster farmers crush them into small pieces and heat the pieces to make a very clean powder.",
      "It is used for fertilizer and animal feed.",
@@ -106,14 +95,8 @@
     ],
     [
      "Then it has peels, pulp, and juice it does not use.",
-     "Company 3"
-    ],
-    [
-     "buys them and uses the peel to make a sweet snack.",
-     "It sells the juice to Company 4, which makes"
-    ],
-    [
-     "jelly. use all the fruit.",
+     "Company 3 buys them and uses the peel to make a sweet snack.",
+     "It sells the juice to Company 4, which makes jelly. use all the fruit.",
      "It has done this with other fruits and vegetables.",
      "These are just a few ways farms and companies are helping Taiwan’s environment. ________________________________________________________ Going Global A Teenager Wants to Lead a US State Vermont is a very small US state.",
      "It is smaller than Taiwan!",
@@ -156,13 +139,7 @@
     ],
     [
      "He is with his friends a lot.",
-     "He lives with his father, mother, and older brother in a"
-    ],
-    [
-     "town of 5,000"
-    ],
-    [
-     "people . he will run for governor again! _______________________________________________________________ Recap In today's News Bites, Taiwan's farmers and companies are finding new ways to use farm and food waste.",
+     "He lives with his father, mother, and older brother in a town of 5,000 people . he will run for governor again! _______________________________________________________________ Recap In today's News Bites, Taiwan's farmers and companies are finding new ways to use farm and food waste.",
      "This helps to cut down on the greenhouse gases this waste makes. _______________________________________________________________ And ...",
      "A teenager wants to be the governor of a US state.",
      "He wants adults to care about the things young people worry about .",
@@ -191,6 +168,5 @@
  "quiz": [],
  "zhSum": "",
  "k": 1,
- "show": "nb",
- "rssTitle": "Farm Food Waste & Teen Governor"
+ "show": "nb"
 }

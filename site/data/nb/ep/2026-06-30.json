@@ -1,10 +1,11 @@
 {
  "date": "2026-06-30",
- "title": "Malala Brave & Plastic Carbon",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/122134447/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-29%2F77c1e610-a467-be27-a0b4-8d4d5b3fca37.mp3",
  "dur": 521,
  "zh": "",
  "en": "Hi there! You’re listening to News Bites! Coming up today: Are you still brave if you're scared? And a tasty meal for bacteria that could save the planet! And in today’s News Flash: a word for being ready to do something great.",
+ "rssTitle": "Malala Brave & Plastic Carbon",
+ "title": "Malala Brave & Plastic Carbon",
  "story": [
   {
    "paras": [
@@ -23,10 +24,7 @@
     ],
     [
      "Are you still brave if you're scared?",
-     "And a tasty meal for bacteria that"
-    ],
-    [
-     "could save the planet!"
+     "And a tasty meal for bacteria that could save the planet!"
     ],
     [
      "And in today’s News Flash: a word for being ready to do something great."
@@ -112,10 +110,7 @@
      "And they said girls were not allowed to go to school anymore."
     ],
     [
-     "Malala was 11 years old when she decided she was not going to stay quiet"
-    ],
-    [
-     "about this."
+     "Malala was 11 years old when she decided she was not going to stay quiet about this."
     ],
     [
      "She started speaking out..."
@@ -221,10 +216,7 @@
      "Asking for help was one of the bravest things she ever did."
     ],
     [
-     "Malala speaks for more than 120 million girls around the world who are not in"
-    ],
-    [
-     "school."
+     "Malala speaks for more than 120 million girls around the world who are not in school."
     ],
     [
      "Girls who want to learn."
@@ -361,16 +353,10 @@
      "She went through something deeply traumatic"
     ],
     [
-     "And she wants everyone to know, that asking for help was one of the bravest"
+     "And she wants everyone to know, that asking for help was one of the bravest things she ever did."
     ],
     [
-     "things she ever did."
-    ],
-    [
-     "She also says more than 120 million girls around the world are not in school,"
-    ],
-    [
-     "but are still trying to learn."
+     "She also says more than 120 million girls around the world are not in school, but are still trying to learn."
     ],
     [
      "She says they inspire her, and she is following their footsteps."
@@ -446,6 +432,5 @@
  "quiz": [],
  "zhSum": "諾貝爾獎得主馬拉拉來台演講／用吃二氧化碳的微生物來做塑膠",
  "k": 2,
- "show": "nb",
- "rssTitle": "Malala Brave & Plastic Carbon"
+ "show": "nb"
 }

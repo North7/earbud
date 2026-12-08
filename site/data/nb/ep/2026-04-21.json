@@ -1,10 +1,11 @@
 {
  "date": "2026-04-21",
- "title": "SuperComputer & UkraineUN",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/118732450/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-20%2F214927a2-37be-4f92-51a2-fff04b51c876.mp3",
  "dur": 501,
  "zh": "",
  "en": "Hi, and welcome back to another episode of News Bites. In today's stories, a super fast computer comes online, and an Olympic athlete speaks up. And for News Flash, a word for a fight that goes on...",
+ "rssTitle": "SuperComputer & UkraineUN",
+ "title": "SuperComputer & UkraineUN",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's stories, a super fast computer comes online, and an Olympic"
-    ],
-    [
-     "athlete speaks up."
+     "In today's stories, a super fast computer comes online, and an Olympic athlete speaks up."
     ],
     [
      "And for News Flash, a word for a fight that goes on..."
@@ -86,10 +84,7 @@
      "A what-a-flop?"
     ],
     [
-     "One petaflop means the computer can do one thousand trillion calculations..."
-    ],
-    [
-     "every single second."
+     "One petaflop means the computer can do one thousand trillion calculations... every single second."
     ],
     [
      "That's a one, with fifteen zeros after it (1,000,000,000,000,000)!"
@@ -146,10 +141,7 @@
   {
    "paras": [
     [
-     "This supercomputer can help Taiwan learn new things, build new technology,"
-    ],
-    [
-     "and solve big problems."
+     "This supercomputer can help Taiwan learn new things, build new technology, and solve big problems."
     ],
     [
      "It will help Taiwan get even stronger in science and tech."
@@ -199,16 +191,10 @@
      "It is very fast and a little scary!"
     ],
     [
-     "At this year's Olympic Winter Games in Italy, Vladyslav wanted to wear a"
+     "At this year's Olympic Winter Games in Italy, Vladyslav wanted to wear a special helmet."
     ],
     [
-     "special helmet."
-    ],
-    [
-     "On the helmet were pictures of people from Ukraine who lost their lives in"
-    ],
-    [
-     "war."
+     "On the helmet were pictures of people from Ukraine who lost their lives in war."
     ],
     [
      "These people were also athletes, who died fighting against Russia."
@@ -304,16 +290,10 @@
      "It's a supercomputer that can do 82 petaflops."
     ],
     [
-     "One petaflop means the computer can do one thousand trillion calculations..."
+     "One petaflop means the computer can do one thousand trillion calculations... every single second!"
     ],
     [
-     "every single second!"
-    ],
-    [
-     "Chingchuang 26 can help Taiwan learn new things, build new technology, and"
-    ],
-    [
-     "solve big problems."
+     "Chingchuang 26 can help Taiwan learn new things, build new technology, and solve big problems."
     ]
    ],
    "zh": "",
@@ -328,28 +308,16 @@
      "And,"
     ],
     [
-     "Ukrainian skeleton athlete Vladyslav Heraskevych was banned from competing in"
+     "Ukrainian skeleton athlete Vladyslav Heraskevych was banned from competing in the Olympic Games in Italy."
     ],
     [
-     "the Olympic Games in Italy."
+     "Vladyslav wanted to wear a special helmet with pictures of Ukrainian athletes who died fighting against Russia."
     ],
     [
-     "Vladyslav wanted to wear a special helmet with pictures of Ukrainian athletes"
+     "Vladyslav was invited to speak at the United Nations, and the names of the Ukraininan athletes on his helmet were read aloud there."
     ],
     [
-     "who died fighting against Russia."
-    ],
-    [
-     "Vladyslav was invited to speak at the United Nations, and the names of the"
-    ],
-    [
-     "Ukraininan athletes on his helmet were read aloud there."
-    ],
-    [
-     "Vladyslav says he does not regret his choice, and, remembering these people"
-    ],
-    [
-     "is very important."
+     "Vladyslav says he does not regret his choice, and, remembering these people is very important."
     ]
    ],
    "zh": ""
@@ -360,10 +328,7 @@
      "For today's News Flash ... a word for a long fight."
     ],
     [
-     "A \"feud\" is when two people or groups are angry at each other for a long time"
-    ],
-    [
-     "and keep fighting again and again."
+     "A \"feud\" is when two people or groups are angry at each other for a long time and keep fighting again and again."
     ],
     [
      "Like two friends who stop talking and keep arguing for weeks?"
@@ -389,13 +354,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -412,6 +371,5 @@
  "quiz": [],
  "zhSum": "台灣最強超級電腦「晶創26」第3季上線／烏克蘭俯臥式雪橇選手 在聯合國發表演說",
  "k": 2,
- "show": "nb",
- "rssTitle": "SuperComputer & UkraineUN"
+ "show": "nb"
 }

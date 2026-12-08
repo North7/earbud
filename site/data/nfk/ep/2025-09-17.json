@@ -1,20 +1,19 @@
 {
  "date": "2025-09-17",
- "title": "Arizona Baseball Team Will Have a Taiwan Day",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/108375233/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-16%2F8912dc37-1f1a-2ee2-b072-691a18f62f1a.mp3",
  "dur": 316,
  "zh": "你可聽過美國的亞利桑那州? 台積電在美國的工廠就設在那裡，有三萬多名台灣人住在那裡。",
  "en": "Do you know someone who lives in Arizona? It's in the U.S. Thirty thousand people from Taiwan live in Arizona. And Arizona loves them!",
+ "rssTitle": "Arizona Baseball Team Will Have a Taiwan Day",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250916NK.mp3",
+ "title": "Arizona Baseball Team Will Have a Taiwan Day",
  "story": [
   {
    "paras": [
     [
      "Do you know someone who lives in Arizona?",
      "It's in the U.S.",
-     "Thirty thousand"
-    ],
-    [
-     "people from Taiwan live in Arizona.",
+     "Thirty thousand people from Taiwan live in Arizona.",
      "And Arizona loves them!"
     ]
    ],
@@ -53,10 +52,7 @@
     [
      "Fans can watch a pop group sing and dance!",
      "The six young women are cool!",
-     "Five"
-    ],
-    [
-     "are from Taiwan!"
+     "Five are from Taiwan!"
     ]
    ],
    "zh": "來自台灣的流行樂團「幻藍小熊」也會表演，六名團員中有五個是來自台灣。"
@@ -66,10 +62,7 @@
     [
      "Then fans can watch the game.",
      "A Taiwanese man will throw the first ball.",
-     "He"
-    ],
-    [
-     "was a great baseball player in Taiwan!"
+     "He was a great baseball player in Taiwan!"
     ]
    ],
    "zh": "比賽將由台灣的棒球名人張泰山開球!"
@@ -79,16 +72,10 @@
     [
      "Many fans will look for player number seven.",
      "That's Corbin Carroll.",
-     "His mom"
-    ],
-    [
-     "is from Taiwan!",
+     "His mom is from Taiwan!",
      "Corbin is very fast!",
      "He's great at stealing bases!",
-     "And he"
-    ],
-    [
-     "hits lots of home runs!"
+     "And he hits lots of home runs!"
     ]
    ],
    "zh": "很多粉絲也會尋找背號是七號的外野手卡洛爾，他的母親是台灣人，他很會盜壘，也打出過好多次全壘打!"
@@ -97,10 +84,7 @@
    "paras": [
     [
      "The team had a Taiwan Day last year.",
-     "People wanted a Taiwan Day this year"
-    ],
-    [
-     "too.",
+     "People wanted a Taiwan Day this year too.",
      "Baseball is helping Taiwan and Arizona be good friends!"
     ]
    ],
@@ -205,6 +189,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Arizona Baseball Team Will Have a Taiwan Day",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250916NK.mp3"
+ "show": "nfk"
 }

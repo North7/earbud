@@ -1,10 +1,12 @@
 {
  "date": "2026-02-09",
- "title": "Swordfish vs. Spearfishing",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/115110857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-6%2F2fc05833-2346-be48-943d-fd6f71b53b3a.mp3",
  "dur": 333,
  "zh": "旗魚很大，游得也很快。牠們有又長又尖的鼻子，看起來就像一把劍。",
  "en": "Swordfish are big fish! They swim very fast. They have long, sharp noses. Their noses look like swords.",
+ "rssTitle": "Swordfish vs. Spearfishing",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260206NK.mp3",
+ "title": "Swordfish vs. Spearfishing",
  "story": [
   {
    "paras": [
@@ -24,15 +26,9 @@
     [
      "Swordfish live in the ocean.",
      "They swim near Taiwan.",
-     "Catching them is not"
-    ],
-    [
-     "easy.",
+     "Catching them is not easy.",
      "Some fishers use a very long, sharp spear.",
-     "This way of fishing is"
-    ],
-    [
-     "called spearfishing."
+     "This way of fishing is called spearfishing."
     ]
    ],
    "zh": "台灣附近的海域也有旗魚，但要抓到牠們並不容易！有一些漁夫會用魚叉來抓魚，這種捕魚方式叫做「叉魚」。"
@@ -55,10 +51,7 @@
     [
      "These fishers fight the fish and the ocean.",
      "It is dangerous.",
-     "But some think"
-    ],
-    [
-     "it is exciting!",
+     "But some think it is exciting!",
      "The waves are strong.",
      "The fish are also strong!"
     ]
@@ -69,10 +62,7 @@
    "paras": [
     [
      "Few fishers use spears now.",
-     "So a fish market in Keelung made a place to try"
-    ],
-    [
-     "spearfishing.",
+     "So a fish market in Keelung made a place to try spearfishing.",
      "It looks like the front of a spearfishing boat!"
     ]
    ],
@@ -83,16 +73,10 @@
     [
      "There was a spear.",
      "It was heavy.",
-     "But when people held it the right way, it"
-    ],
-    [
-     "felt lighter.",
+     "But when people held it the right way, it felt lighter.",
      "People held the spear.",
      "Then they looked down.",
-     "They saw a big"
-    ],
-    [
-     "swordfish jumping out of the ocean!",
+     "They saw a big swordfish jumping out of the ocean!",
      "Hey, it was painted on the ground!"
     ]
    ],
@@ -221,6 +205,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Swordfish vs. Spearfishing",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260206NK.mp3"
+ "show": "nfk"
 }

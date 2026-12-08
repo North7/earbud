@@ -1,10 +1,12 @@
 {
  "date": "2026-10-28",
- "title": "Taiwan's Big New Park",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128164617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-27%2F3dc1cb75-ac00-fdd7-9787-53725f27471c.mp3",
  "dur": 324,
  "zh": "高雄一棟老建築裡，一座室內遊樂園最近開幕了，占地有兩個足球場那麼大！",
  "en": "There is a new big park in Taiwan! It's in a very big old building in Kaohsiung! Yes, it is indoors! And it is the size of two soccer fields. Wow!",
+ "rssTitle": "Taiwan's Big New Park",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261027NK.mp3",
+ "title": "Taiwan's Big New Park",
  "story": [
   {
    "paras": [
@@ -26,19 +28,10 @@
     [
      "The park has many fun things to do!",
      "You can climb on all kinds of walls.",
-     "You"
-    ],
-    [
-     "can climb high on a very big rope net!",
-     "You can run and roll on big gray"
-    ],
-    [
-     "blocks.",
+     "You can climb high on a very big rope net!",
+     "You can run and roll on big gray blocks.",
      "You can jump on a big white cloud.",
-     "You can ride your bike on a track"
-    ],
-    [
-     "with big bumps and curves!"
+     "You can ride your bike on a track with big bumps and curves!"
     ]
    ],
    "zh": "這裡好玩的東西可多了！你可以爬牆攀岩，在障礙方塊上跑，在雲朵彈跳床上跳，還可以在不平整的坡道騎腳踏車！"
@@ -48,15 +41,9 @@
     [
      "The park has train cars too.",
      "Why?",
-     "A long time ago, trains were fixed in this"
-    ],
-    [
-     "building.",
+     "A long time ago, trains were fixed in this building.",
      "People said it was a train hospital!",
-     "You can learn all about it at"
-    ],
-    [
-     "the park."
+     "You can learn all about it at the park."
     ]
    ],
    "zh": "園區裡有火車廂，因為很久以前，火車都在這裡維修，園區裡也有這段歷史的介紹。"
@@ -65,15 +52,9 @@
    "paras": [
     [
      "The building is open to the outdoors.",
-     "That makes the air in the park nice and"
-    ],
-    [
-     "fresh.",
+     "That makes the air in the park nice and fresh.",
      "And when Kaohsiung is hot, you can have fun cooling down here.",
-     "The"
-    ],
-    [
-     "park sprays mist!",
+     "The park sprays mist!",
      "Whoooo!",
      "You can also cool down in the water play area!"
     ]
@@ -84,10 +65,7 @@
    "paras": [
     [
      "The park is for people of all ages.",
-     "And moms and dads with baby strollers and"
-    ],
-    [
-     "people in wheelchairs can move easily here.",
+     "And moms and dads with baby strollers and people in wheelchairs can move easily here.",
      "And this park is free!"
     ]
    ],
@@ -200,6 +178,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Taiwan's Big New Park",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261027NK.mp3"
+ "show": "nfk"
 }

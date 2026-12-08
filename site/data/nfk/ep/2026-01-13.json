@@ -1,19 +1,18 @@
 {
  "date": "2026-01-13",
- "title": "Ninety-Eight-Year-Old Swimmer Shares Her Town",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113864381/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-12%2F33a2b73a-3027-3f75-a169-6e90bd13cd6d.mp3",
  "dur": 325,
  "zh": "來自恆春的唐成瑤從四歲開始就會游泳。",
  "en": "Tang Cheng-Yao is from Hengchun. She learned how to swim when she was four years old.",
+ "rssTitle": "Ninety-Eight-Year-Old Swimmer Shares Her Town",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260112NK.mp3",
+ "title": "Ninety-Eight-Year-Old Swimmer Shares Her Town",
  "story": [
   {
    "paras": [
     [
      "Tang Cheng-Yao is from Hengchun.",
-     "She learned how to swim when she was four"
-    ],
-    [
-     "years old."
+     "She learned how to swim when she was four years old."
     ]
    ],
    "zh": "來自恆春的唐成瑤從四歲開始就會游泳。"
@@ -23,10 +22,7 @@
     [
      "Now Tang is 98 years old.",
      "She cannot see well in one eye.",
-     "She cannot hear in"
-    ],
-    [
-     "one ear.",
+     "She cannot hear in one ear.",
      "But she swims 400 meters almost every day."
     ]
    ],
@@ -36,10 +32,7 @@
    "paras": [
     [
      "Tang went to a big swimming contest in Singapore.",
-     "She was the oldest woman to"
-    ],
-    [
-     "swim.",
+     "She was the oldest woman to swim.",
      "She swam in five races!"
     ]
    ],
@@ -54,10 +47,7 @@
     [
      "She finished it!",
      "In all the years of this race, she was the fastest!",
-     "She"
-    ],
-    [
-     "finished the race in a little under 13 minutes!"
+     "She finished the race in a little under 13 minutes!"
     ]
    ],
    "zh": "其中一場比賽是兩百公尺游泳，參賽者都是95到99歲的女性。她順利游完全程，而且成績是歷年來最快的，只用了不到十三分鐘！"
@@ -67,10 +57,7 @@
     [
      "Tang won five gold medals at the contest.",
      "That was very exciting!",
-     "But"
-    ],
-    [
-     "something excited her more."
+     "But something excited her more."
     ]
    ],
    "zh": "唐成瑤在游泳比賽贏得了五面金牌，但讓她更開心的還有另一件事！"
@@ -79,10 +66,7 @@
    "paras": [
     [
      "People from all over the world were at the contest.",
-     "They know Tang loves"
-    ],
-    [
-     "swimming.",
+     "They know Tang loves swimming.",
      "And now they know she has another love too.",
      "Tang loves Hengchun!"
     ],
@@ -212,6 +196,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Ninety-Eight-Year-Old Swimmer Shares Her Town",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260112NK.mp3"
+ "show": "nfk"
 }

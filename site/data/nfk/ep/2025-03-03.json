@@ -1,10 +1,12 @@
 {
  "date": "2025-03-03",
- "title": "Too Many Green Iguanas in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99111283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-27%2F4c797cf6-fdd5-269b-8177-356e3365130e.mp3",
  "dur": 329,
  "zh": "天啊！樹上那個是一隻小恐龍嗎？啊，原來是綠鬣蜥，有一些人會飼養這種蜥蜴當寵物。",
  "en": "There’s a small dinosaur in that tree! Oh, wait. It's a green iguana! Some people keep them as pets.",
+ "rssTitle": "Too Many Green Iguanas in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250228NK.mp3",
+ "title": "Too Many Green Iguanas in Taiwan",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "There's a small dinosaur in that tree!",
      "Oh, wait.",
      "It's a green iguana!",
-     "Some"
-    ],
-    [
-     "people keep them as pets."
+     "Some people keep them as pets."
     ]
    ],
    "zh": "天啊！樹上那個是一隻小恐龍嗎？啊，原來是綠鬣蜥，有一些人會飼養這種蜥蜴當寵物。"
@@ -36,10 +35,7 @@
    "paras": [
     [
      "Then these iguanas have lots of babies.",
-     "An iguana can have 20 to 70 babies in"
-    ],
-    [
-     "one year!"
+     "An iguana can have 20 to 70 babies in one year!"
     ]
    ],
    "zh": "問題是這些綠鬣蜥繁殖很快，一隻綠鬣蜥一年可以生 20 到 70 個寶寶！"
@@ -49,15 +45,9 @@
     [
      "Now Taiwan has too many green iguanas.",
      "There are about 200,000!",
-     "Many are in"
-    ],
-    [
-     "the south and center of Taiwan.",
+     "Many are in the south and center of Taiwan.",
      "They eat lots of plants on farms.",
-     "That's very"
-    ],
-    [
-     "bad for farmers!"
+     "That's very bad for farmers!"
     ]
    ],
    "zh": "現在台灣有大約 20萬隻綠鬣蜥，太多了！牠們大部分在台灣中部跟南部，會把農作物吃掉，讓農夫很頭痛！"
@@ -66,10 +56,7 @@
    "paras": [
     [
      "Taiwan is helping these farmers.",
-     "It is spending 20 million Taiwan dollars"
-    ],
-    [
-     "this year.",
+     "It is spending 20 million Taiwan dollars this year.",
      "It wants hunters to catch 120,000 iguanas this year!"
     ]
    ],
@@ -79,10 +66,7 @@
    "paras": [
     [
      "Taiwan is paying the hunters to catch iguanas.",
-     "For one small iguana, hunters"
-    ],
-    [
-     "get 200 Taiwan dollars.",
+     "For one small iguana, hunters get 200 Taiwan dollars.",
      "For one large iguana, hunters get 500 Taiwan dollars."
     ],
     [
@@ -96,10 +80,7 @@
     [
      "Green iguanas are hard to have as pets.",
      "They need lots of care.",
-     "But if you"
-    ],
-    [
-     "have a green iguana, DON'T let it go free!",
+     "But if you have a green iguana, DON'T let it go free!",
      "That's bad for Taiwan!"
     ]
    ],
@@ -228,6 +209,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Too Many Green Iguanas in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250228NK.mp3"
+ "show": "nfk"
 }

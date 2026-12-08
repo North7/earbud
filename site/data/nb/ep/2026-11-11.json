@@ -1,10 +1,11 @@
 {
  "date": "2026-11-11",
- "title": "Baseball Art & Shirt AI",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/129172685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2Fbb2b00a3-bd75-444c-2a4f-e2d16bae529c.mp3",
  "dur": 484,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites! In today's news: An artist celebrates Taiwan's baseball heroes, and a colorful shirt puts AI to the test.",
+ "rssTitle": "Baseball Art & Shirt AI",
+ "title": "Baseball Art & Shirt AI",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
      "In today's news:"
     ],
     [
-     "An artist celebrates Taiwan's baseball heroes, and a colorful shirt puts AI"
-    ],
-    [
-     "to the test."
+     "An artist celebrates Taiwan's baseball heroes, and a colorful shirt puts AI to the test."
     ],
     [
      "Keep on listening to find out more!"
@@ -60,16 +58,10 @@
   {
    "paras": [
     [
-     "The artwork celebrates Taiwan's victory in the 2024 Premier12 baseball"
+     "The artwork celebrates Taiwan's victory in the 2024 Premier12 baseball tournament."
     ],
     [
-     "tournament."
-    ],
-    [
-     "A tournament (錦標賽) is a series of games that teams or players compete in to"
-    ],
-    [
-     "find a winner."
+     "A tournament (錦標賽) is a series of games that teams or players compete in to find a winner."
     ],
     [
      "For Taiwan's players and fans, that victory was a moment to remember."
@@ -87,22 +79,13 @@
      "Here, the objects also carry memories (這件作品也有懷舊的意思)."
     ],
     [
-     "The collection includes a ball signed by baseball great Sadaharu Oh, also"
+     "The collection includes a ball signed by baseball great Sadaharu Oh, also known as Wang Chen-chih."
     ],
     [
-     "known as Wang Chen-chih."
+     "There are also signatures from Major League Baseball stars and members of Taiwan's championship team."
     ],
     [
-     "There are also signatures from Major League Baseball stars and members of"
-    ],
-    [
-     "Taiwan's championship team."
-    ],
-    [
-     "Among the names is Wang Chien-min, the former New York Yankees pitcher who"
-    ],
-    [
-     "helped coach Taiwan's team."
+     "Among the names is Wang Chien-min, the former New York Yankees pitcher who helped coach Taiwan's team."
     ]
    ],
    "zh": "簽名包括了王貞治、王建民，以及台灣冠軍隊成員的名字。"
@@ -110,16 +93,10 @@
   {
    "paras": [
     [
-     "Former baseball tournament director George Santiago helped collect the balls"
+     "Former baseball tournament director George Santiago helped collect the balls and bats from around the world."
     ],
     [
-     "and bats from around the world."
-    ],
-    [
-     "Together, these objects connect different players, places, and moments in"
-    ],
-    [
-     "baseball."
+     "Together, these objects connect different players, places, and moments in baseball."
     ],
     [
      "The work was unveiled at Nanshan Art Gallery in New Taipei City."
@@ -128,10 +105,7 @@
      "That location (這個地點) has a special connection to Lin."
     ],
     [
-     "He studied art at Nanshan High School before continuing his studies in Japan"
-    ],
-    [
-     "and building his career in New York."
+     "He studied art at Nanshan High School before continuing his studies in Japan and building his career in New York."
     ],
     [
      "Now, his art has brought him back to his old school."
@@ -194,10 +168,7 @@
      "The project was tested with an AI system called YOLOv3."
     ],
     [
-     "According to Weckert, the system sometimes failed to identify the wearer as a"
-    ],
-    [
-     "person during testing."
+     "According to Weckert, the system sometimes failed to identify the wearer as a person during testing."
     ]
    ],
    "zh": "AI 系統有的時候看不見穿花襯衫的人影。"
@@ -214,10 +185,7 @@
      "Nor does it mean the shirt works against every AI system."
     ],
     [
-     "The results depend on things like the software, lighting, distance, and"
-    ],
-    [
-     "viewing angle."
+     "The results depend on things like the software, lighting, distance, and viewing angle."
     ]
    ],
    "zh": "不過AI靈敏度會受到軟體、光線、距離和拍攝角度影響，並不是穿上就能躲過所有AI系統。"
@@ -228,18 +196,12 @@
      "The project is also about privacy (隱私)."
     ],
     [
-     "Weckert wants people to think about cameras that use AI to watch public"
-    ],
-    [
-     "spaces."
+     "Weckert wants people to think about cameras that use AI to watch public spaces."
     ],
     [
      "Who is watching?",
      "What can the software learn?",
-     "And what happens when it makes"
-    ],
-    [
-     "a mistake?"
+     "And what happens when it makes a mistake?"
     ],
     [
      "The shirt gives us something unusual to discuss."
@@ -253,10 +215,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taiwanese artist Lin Shih-pao has created an artwork using 600 signed"
-    ],
-    [
-     "baseballs and 55 signed bats."
+     "Taiwanese artist Lin Shih-pao has created an artwork using 600 signed baseballs and 55 signed bats."
     ],
     [
      "It celebrates Taiwan's victory in the 2024 Premier12 baseball tournament."
@@ -274,16 +233,10 @@
      "And,"
     ],
     [
-     "German artist Simon Weckert has designed a colorful shirt to confuse AI"
+     "German artist Simon Weckert has designed a colorful shirt to confuse AI software that detects people."
     ],
     [
-     "software that detects people."
-    ],
-    [
-     "It worked in some tests, but it doesn't make people invisible or fool every"
-    ],
-    [
-     "system."
+     "It worked in some tests, but it doesn't make people invisible or fool every system."
     ]
    ],
    "zh": ""
@@ -344,6 +297,5 @@
  "quiz": [],
  "zhSum": "簽名棒球變藝術，向台灣隊致敬／色彩繽紛的襯衫挑戰AI辨識",
  "k": 2,
- "show": "nb",
- "rssTitle": "Baseball Art & Shirt AI"
+ "show": "nb"
 }

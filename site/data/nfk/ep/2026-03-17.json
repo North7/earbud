@@ -1,10 +1,12 @@
 {
  "date": "2026-03-17",
- "title": "Most People in Taiwan Need More Calcium",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116997932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-16%2Fc42a0523-8df2-213e-2fc6-e5fb28578b08.mp3",
  "dur": 323,
  "zh": "你喜歡牛奶、優格、或是起司嗎？",
  "en": "Do you like milk, yogurt, or cheese?",
+ "rssTitle": "Most People in Taiwan Need More Calcium",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260316NK.mp3",
+ "title": "Most People in Taiwan Need More Calcium",
  "story": [
   {
    "paras": [
@@ -31,10 +33,7 @@
    "paras": [
     [
      "Calcium is important for your body.",
-     "Maybe you know it helps your bones and"
-    ],
-    [
-     "teeth grow.",
+     "Maybe you know it helps your bones and teeth grow.",
      "But did you know it helps your muscles move too?"
     ]
    ],
@@ -43,10 +42,7 @@
   {
    "paras": [
     [
-     "In Taiwan, kids from one year old to three years old get all of the calcium"
-    ],
-    [
-     "they need.",
+     "In Taiwan, kids from one year old to three years old get all of the calcium they need.",
      "That's great!"
     ]
    ],
@@ -55,10 +51,7 @@
   {
    "paras": [
     [
-     "But, kids from four years and up, and adults, do not get all of the calcium"
-    ],
-    [
-     "they need!",
+     "But, kids from four years and up, and adults, do not get all of the calcium they need!",
      "They get half!"
     ]
    ],
@@ -68,15 +61,9 @@
    "paras": [
     [
      "What happens when your body needs more calcium?",
-     "Maybe your bones do not grow"
-    ],
-    [
-     "as long or strong as they can.",
+     "Maybe your bones do not grow as long or strong as they can.",
      "Maybe your teeth are not strong.",
-     "Or maybe your"
-    ],
-    [
-     "muscles get too tight sometimes.",
+     "Or maybe your muscles get too tight sometimes.",
      "Ouch!"
     ]
    ],
@@ -88,14 +75,8 @@
      "But calcium is easy to get!",
      "Drink some milk!",
      "Eat yogurt and cheese!",
-     "Black"
-    ],
-    [
-     "sesame and small dried fish also have lots of calcium.",
-     "Many other foods do"
-    ],
-    [
-     "too.",
+     "Black sesame and small dried fish also have lots of calcium.",
+     "Many other foods do too.",
      "And sunlight helps your body take in more calcium."
     ]
    ],
@@ -236,6 +217,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Most People in Taiwan Need More Calcium",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260316NK.mp3"
+ "show": "nfk"
 }

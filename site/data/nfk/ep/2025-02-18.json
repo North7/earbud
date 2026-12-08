@@ -1,10 +1,12 @@
 {
  "date": "2025-02-18",
- "title": "Saving Giant Yams",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98614760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-17%2Fea501be7-b16b-f7fb-ca65-cd965578d7f7.mp3",
  "dur": 323,
  "zh": "你知道我們吃的一些蔬菜，像胡蘿蔔跟馬鈴薯，是其他植物的根嗎?它們在地底下生長，而好吃的地瓜就是一種大型根莖類蔬菜。",
  "en": "Many plants have roots. Roots grow underground. Some roots are vegetables. Carrots and potatoes are root vegetables. Yams are big root vegetables!",
+ "rssTitle": "Saving Giant Yams",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250217NK.mp3",
+ "title": "Saving Giant Yams",
  "story": [
   {
    "paras": [
@@ -29,10 +31,7 @@
     [
      "Indigenous group ate yams every day.",
      "Families cooked them in many ways.",
-     "But"
-    ],
-    [
-     "now, the group eats yams less and less.",
+     "But now, the group eats yams less and less.",
      "The group eats rice and bread."
     ]
    ],
@@ -42,14 +41,8 @@
    "paras": [
     [
      "The women want people to like yams and other root vegetables again.",
-     "They find"
-    ],
-    [
-     "plants and grow them.",
-     "They have found one hundred eighty kinds of root"
-    ],
-    [
-     "vegetables!"
+     "They find plants and grow them.",
+     "They have found one hundred eighty kinds of root vegetables!"
     ]
    ],
    "zh": "這些婦女希望大家重新愛上番薯跟其他根莖類蔬菜，所以她們總共找了 180種根莖類蔬菜，並開始種植。"
@@ -59,10 +52,7 @@
     [
      "Growing root vegetables is hard work.",
      "The women dig all day.",
-     "They use"
-    ],
-    [
-     "tools... and their hands.",
+     "They use tools... and their hands.",
      "Some yams are taller than the women!"
     ]
    ],
@@ -72,10 +62,7 @@
    "paras": [
     [
      "Sometimes monkeys and elephants eat the plants.",
-     "Too much rain and heat are"
-    ],
-    [
-     "bad for the plants too.",
+     "Too much rain and heat are bad for the plants too.",
      "But the women don't give up."
     ]
    ],
@@ -86,15 +73,9 @@
     [
      "Every year, there's a big festival.",
      "It's about indigenous vegetables.",
-     "The"
-    ],
-    [
-     "women show visitors their yams.",
+     "The women show visitors their yams.",
      "These women are heroes!",
-     "They are saving giant"
-    ],
-    [
-     "yams for everyone!"
+     "They are saving giant yams for everyone!"
     ]
    ],
    "zh": ""
@@ -214,6 +195,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Saving Giant Yams",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250217NK.mp3"
+ "show": "nfk"
 }

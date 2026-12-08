@@ -1,10 +1,12 @@
 {
  "date": "2026-04-03",
- "title": "Man Wants Big Home for Birds",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117848737/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-2%2F615a0a4f-ddf5-fb62-7fc2-d33054d565f9.mp3",
  "dur": 328,
  "zh": "在肯亞，有個小男孩住在湖邊，這個湖在大公園裡。",
  "en": "In Kenya, a boy lived near a lake in a big park. Many birds lived there too.",
+ "rssTitle": "Man Wants Big Home for Birds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260402NK.mp3",
+ "title": "Man Wants Big Home for Birds",
  "story": [
   {
    "paras": [
@@ -61,10 +63,7 @@
      "So the man helps birds again.",
      "He feeds them.",
      "He cares for them.",
-     "But his home"
-    ],
-    [
-     "is very small.",
+     "But his home is very small.",
      "He cannot keep the birds until they get better."
     ]
    ],
@@ -86,10 +85,7 @@
    "paras": [
     [
      "The man wants to take care of more birds.",
-     "He wants to have a big home for"
-    ],
-    [
-     "them.",
+     "He wants to have a big home for them.",
      "It will be a safe place for them to get better."
     ]
    ],
@@ -99,10 +95,7 @@
    "paras": [
     [
      "With some help, maybe the Nairobi Birdman can have a big home for birds.",
-     "Then"
-    ],
-    [
-     "this young man can help more birds!"
+     "Then this young man can help more birds!"
     ]
    ],
    "zh": ""
@@ -222,6 +215,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Man Wants Big Home for Birds",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260402NK.mp3"
+ "show": "nfk"
 }

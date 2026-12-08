@@ -1,10 +1,12 @@
 {
  "date": "2026-06-04",
- "title": "These Delivery Women Do More Than Deliver",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120945095/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-3%2Fd774d748-83d8-5911-6862-3f2f67def4b4.mp3",
  "dur": 317,
  "zh": "有人按門鈴！打開門看，原來是送飲料的阿姨！她面帶笑容，穿著制服，手上拿著幾瓶小小的飲料。",
  "en": "Narrator: Eh? There is someone at the door! Who is it? Delivery woman: How are you today, sir? Narrator: Ah! It is the delivery woman! She is smiling. She is wearing a uniform. And she is holding some very small drinks.",
+ "rssTitle": "These Delivery Women Do More Than Deliver",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260603NK.mp3",
+ "title": "These Delivery Women Do More Than Deliver",
  "story": [
   {
    "paras": [
@@ -20,10 +22,7 @@
      "Narrator: Ah!",
      "It is the delivery woman!",
      "She is smiling.",
-     "She is wearing a"
-    ],
-    [
-     "uniform.",
+     "She is wearing a uniform.",
      "And she is holding some very small drinks."
     ]
    ],
@@ -34,10 +33,7 @@
     [
      "These women work for a drink company in Japan.",
      "They have many customers.",
-     "The"
-    ],
-    [
-     "women go to their customers' homes.",
+     "The women go to their customers' homes.",
      "They go one time every week."
     ],
     [
@@ -54,10 +50,7 @@
     [
      "Many of the customers are older.",
      "Some live alone.",
-     "Some do not see many"
-    ],
-    [
-     "people.",
+     "Some do not see many people.",
      "Some may have no other visitors!"
     ]
    ],
@@ -92,14 +85,8 @@
    "paras": [
     [
      "The drink company has eighty thousand delivery women.",
-     "They work in Japan,"
-    ],
-    [
-     "Brazil, Mexico, and many countries in Asia.",
-     "They have worked in Taiwan for"
-    ],
-    [
-     "sixty years!"
+     "They work in Japan, Brazil, Mexico, and many countries in Asia.",
+     "They have worked in Taiwan for sixty years!"
     ]
    ],
    "zh": "這家飲料公司有八萬名送貨員。巴西、墨西哥跟許多亞洲國家都有她們的身影。她們已經在台灣服務六十年了！"
@@ -108,10 +95,7 @@
    "paras": [
     [
      "These delivery women do more than deliver drinks.",
-     "They help their older"
-    ],
-    [
-     "customers feel less alone!"
+     "They help their older customers feel less alone!"
     ]
    ],
    "zh": ""
@@ -235,6 +219,5 @@
    "a": 0
   }
  ],
- "rssTitle": "These Delivery Women Do More Than Deliver",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260603NK.mp3"
+ "show": "nfk"
 }

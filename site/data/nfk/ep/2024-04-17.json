@@ -1,25 +1,20 @@
 {
  "date": "2024-04-17",
- "title": "This Guide Is a Penguin",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679098/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655636-44100-2-8d51865587b837bb.mp3",
  "dur": 302,
  "zh": "英國動物園有一隻企鵝的眼睛狀況不佳，行動很不方便。有時候她會撞到同伴或牆壁，也會被石頭絆倒。 餵食的時候也很危險，很多企鵝會衝到食物前，用牠們長長、尖銳的嘴巴吃東西。 但是這隻企鵝看不到同伴的尖嘴。她需要幫忙讓她不受傷。 另外一隻害羞的企鵝沒有加入其他的企鵝，反而跟她成為朋友。 他會帶著她走，不會讓她撞到牆或其他的企鵝，也會幫忙拿食物。 有了朋友的幫助，這隻企鵝不再害怕，也更有自信。幫助她的企鵝也不再害羞，同樣也增強了信心。 眼睛不好的企鵝有了朋友，生活大不同。 1.    run 跑 Don't run so fast, Lisa! 不要跑這麼快，麗莎! You may fall. 你會跌倒。 But I'm going to be late. 但是我要遲到了。 You fell the other day and it hurt, remember? 你前幾天跌倒，很痛，記得嗎? 2.    hurt 痛、受傷 Yeah, I remember. 記得。 I don't want to get hurt again. 我不想再受傷了。 Right, and it's still early. 對啊，而且現在還早。 3.    make sure 確定 I just want to make sure I won't be late. 我只是想要確定我不會遲到。 I can't wait to see my friend. 我等不及要跟朋友見面。 4.    friend 朋友 Who's this friend? 這個朋友是誰? It's Kate. We like to do things together. 是凱特。我們喜歡一起做事情。 來一起讀單字。 run跑 hurt痛、受傷 make sure確定 friend朋友",
  "en": "This Guide Is a Penguin At a zoo in England, a young penguin cannot see well. It was hard for her to do things. Sometimes she bumped into walls or other penguins. Oops! And sometimes she fell over rocks. Ouch! Getting food was scary. When it was time to eat, lots of hungry penguins ran to the food! They got food with their long, sharp beaks. But she couldn't see their beaks! She didn't want to get hurt. She needed help! Another penguin was shy. He didn't join the other penguins. But one day, this shy penguin became her friend. Now he's her guide. He helps her walk around. He makes sure she doesn't bump into walls or other penguins. He helps her get food. With his help, she isn't scared anymore. This young penguin knows she can do things now, so she's more confident! From helping her, he isn't shy anymore. He knows he can do things now too, so he's more confident! These good friends help each other! Do you help your friends? Do they help you? ------------------------------------------------------------------------------------------------------------ Vocabulary ---------------------------------------------------------------------------------------------------------------- Quiz 1.    Where do these penguins live? a.    England b.    China c.    Antarctica 2.    What can't the young penguin do well? a.    Hear b.    See c.    Smell 3.    What does the shy penguin help the young penguin do? a.    Bump into walls b.    Fall over rocks c.    Get food Answers: 1.    a 2.    b 3.    c -- Hosting provided by SoundOn",
+ "rssTitle": "This Guide Is a Penguin",
+ "title": "This Guide Is a Penguin",
  "story": [
   {
    "paras": [
     [
      "At a zoo in England, a young penguin cannot see well.",
-     "It was hard for her to"
-    ],
-    [
-     "do things.",
+     "It was hard for her to do things.",
      "Sometimes she bumped into walls or other penguins.",
      "Oops!",
-     "And"
-    ],
-    [
-     "sometimes she fell over rocks.",
+     "And sometimes she fell over rocks.",
      "Ouch!"
     ]
    ],
@@ -29,10 +24,7 @@
    "paras": [
     [
      "Getting food was scary.",
-     "When it was time to eat, lots of hungry penguins ran"
-    ],
-    [
-     "to the food!",
+     "When it was time to eat, lots of hungry penguins ran to the food!",
      "They got food with their long, sharp beaks."
     ]
    ],
@@ -43,10 +35,7 @@
     [
      "But she couldn't see their beaks!",
      "She didn't want to get hurt.",
-     "She needed"
-    ],
-    [
-     "help!"
+     "She needed help!"
     ]
    ],
    "zh": "但是這隻企鵝看不到同伴的尖嘴。她需要幫忙讓她不受傷。"
@@ -56,10 +45,7 @@
     [
      "Another penguin was shy.",
      "He didn't join the other penguins.",
-     "But one day, this"
-    ],
-    [
-     "shy penguin became her friend."
+     "But one day, this shy penguin became her friend."
     ]
    ],
    "zh": "另外一隻害羞的企鵝沒有加入其他的企鵝，反而跟她成為朋友。"
@@ -69,10 +55,7 @@
     [
      "Now he's her guide.",
      "He helps her walk around.",
-     "He makes sure she doesn't bump"
-    ],
-    [
-     "into walls or other penguins.",
+     "He makes sure she doesn't bump into walls or other penguins.",
      "He helps her get food."
     ]
    ],
@@ -82,10 +65,7 @@
    "paras": [
     [
      "With his help, she isn't scared anymore.",
-     "This young penguin knows she can do"
-    ],
-    [
-     "things now, so she's more confident!",
+     "This young penguin knows she can do things now, so she's more confident!",
      "From helping her, he isn't shy anymore."
     ],
     [
@@ -99,10 +79,7 @@
     [
      "These good friends help each other!",
      "Do you help your friends?",
-     "Do they help"
-    ],
-    [
-     "you?"
+     "Do they help you?"
     ]
    ],
    "zh": ""
@@ -230,6 +207,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "This Guide Is a Penguin"
+ "show": "nfk"
 }

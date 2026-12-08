@@ -1,19 +1,17 @@
 {
  "date": "2024-10-22",
- "title": "Scientists Studying Small Human Bones on Island",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93323760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-21%2Fda01c79f-fed5-cd82-62f4-c3cef8142578.mp3",
  "dur": 323,
  "zh": "二十年前，科學家在印尼一座小島上，發現一些人骨化石，大約有六萬到十萬年的歷史!",
  "en": "Scientists Studying Small Human Bones on Island Twenty years ago, scientists found bones on an island in Indonesia. The bones are from sixty thousand to one hundred thousand years old!",
+ "rssTitle": "Scientists Studying Small Human Bones on Island",
+ "title": "Scientists Studying Small Human Bones on Island",
  "story": [
   {
    "paras": [
     [
      "Twenty years ago, scientists found bones on an island in Indonesia.",
-     "The bones"
-    ],
-    [
-     "are from sixty thousand to one hundred thousand years old!"
+     "The bones are from sixty thousand to one hundred thousand years old!"
     ]
    ],
    "zh": "二十年前，科學家在印尼一座小島上，發現一些人骨化石，大約有六萬到十萬年的歷史!"
@@ -23,10 +21,7 @@
     [
      "These bones are from very short humans.",
      "Why were they short?",
-     "Were they short"
-    ],
-    [
-     "when they came to the island?",
+     "Were they short when they came to the island?",
      "Or were they sick?",
      "Or did they need more food?"
     ],
@@ -40,15 +35,9 @@
    "paras": [
     [
      "The scientists needed to know more.",
-     "So they looked for more bones on the"
-    ],
-    [
-     "island.",
+     "So they looked for more bones on the island.",
      "Ten years later, they found an older arm bone.",
-     "It's seven hundred"
-    ],
-    [
-     "thousand years old!"
+     "It's seven hundred thousand years old!"
     ]
    ],
    "zh": "科學家們希望知道更多，所以他們在島上尋找更多骨頭，十年之後終於找到一根七十萬年前的手臂骨頭!"
@@ -67,14 +56,8 @@
     [
      "They had small brains and big teeth.",
      "They had short legs and big feet.",
-     "The"
-    ],
-    [
-     "scientists thought of the short hobbits in a famous book.",
-     "Now these humans"
-    ],
-    [
-     "are called hobbits."
+     "The scientists thought of the short hobbits in a famous book.",
+     "Now these humans are called hobbits."
     ]
    ],
    "zh": "他們有很小的腦袋和大大的牙齒，還有很短的腿以及大腳丫。科學家們用小說裡的哈比人來稱呼這個族群。"
@@ -84,10 +67,7 @@
     [
      "These hobbits made stone tools.",
      "They hunted small elephants and big rats.",
-     "And"
-    ],
-    [
-     "maybe they used fire!"
+     "And maybe they used fire!"
     ]
    ],
    "zh": "這些哈比人會做石頭工具，用來捕獵身材小的大象跟大老鼠，也許他們也會用火!"
@@ -212,6 +192,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Scientists Studying Small Human Bones on Island"
+ "show": "nfk"
 }

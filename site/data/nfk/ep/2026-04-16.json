@@ -1,25 +1,21 @@
 {
  "date": "2026-04-16",
- "title": "Stinky Tofu on a Mountain in Keelung",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118494443/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-15%2F5e16fc03-0a02-5bd1-245f-3223fbeaf17c.mp3",
  "dur": 324,
  "zh": "基隆山上有一家臭豆腐店，老闆兼廚師，名叫阿興，他的小店外面有很多樹叢，大大的標誌都是他手寫的。",
  "en": "On a mountain in Keelung, there is a stinky tofu shop. One man runs it. His name is A-hsing. Many trees are around the small shop. It has lots of signs outside. A-hsing wrote them.",
+ "rssTitle": "Stinky Tofu on a Mountain in Keelung",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260415NK.mp3",
+ "title": "Stinky Tofu on a Mountain in Keelung",
  "story": [
   {
    "paras": [
     [
      "On a mountain in Keelung, there is a stinky tofu shop.",
      "One man runs it.",
-     "His"
-    ],
-    [
-     "name is A-hsing.",
+     "His name is A-hsing.",
      "Many trees are around the small shop.",
-     "It has lots of signs"
-    ],
-    [
-     "outside.",
+     "It has lots of signs outside.",
      "A-hsing wrote them."
     ]
    ],
@@ -29,10 +25,7 @@
    "paras": [
     [
      "Eating at this shop is not easy.",
-     "First, people have to shout the password"
-    ],
-    [
-     "outside.",
+     "First, people have to shout the password outside.",
      "Can you guess it?"
     ]
    ],
@@ -43,10 +36,7 @@
     [
      "The password is \"A-hsing!",
      "I want stinky tofu!\"",
-     "You have to shout this a few"
-    ],
-    [
-     "times.",
+     "You have to shout this a few times.",
      "If you do not, maybe A-hsing will not come out!"
     ]
    ],
@@ -57,10 +47,7 @@
     [
      "The shop has many stinky tofu dishes.",
      "Some are fried and crispy.",
-     "Others are"
-    ],
-    [
-     "soft like pudding."
+     "Others are soft like pudding."
     ]
    ],
    "zh": "這家店有多種不同的臭豆腐吃法，有的是油炸的酥脆口感，有的滑嫩像布丁。"
@@ -69,10 +56,7 @@
    "paras": [
     [
      "You can choose how stinky your tofu is.",
-     "There is stinky, very stinky, or"
-    ],
-    [
-     "extra stinky tofu!"
+     "There is stinky, very stinky, or extra stinky tofu!"
     ]
    ],
    "zh": "連臭味也可以選，中臭，大臭，或是特別臭!"
@@ -81,10 +65,7 @@
    "paras": [
     [
      "Some people think eating stinky tofu on a mountain is strange.",
-     "But some drive"
-    ],
-    [
-     "a long way to eat it!",
+     "But some drive a long way to eat it!",
      "People say it smells strong.",
      "But it is fun to try!"
     ],
@@ -97,10 +78,7 @@
   {
    "paras": [
     [
-     "If you eat this stinky tofu in the city, maybe your neighbors will not like"
-    ],
-    [
-     "the smell.",
+     "If you eat this stinky tofu in the city, maybe your neighbors will not like the smell.",
      "But on this mountain in Keelung, A-hsing's tofu is a stinky star!"
     ]
    ],
@@ -221,6 +199,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Stinky Tofu on a Mountain in Keelung",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260415NK.mp3"
+ "show": "nfk"
 }

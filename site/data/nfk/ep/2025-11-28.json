@@ -1,10 +1,12 @@
 {
  "date": "2025-11-28",
- "title": "The Old Music Player",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111785777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-27%2Fe3568324-f6c7-72d7-5ec0-c3a394a4aeaf.mp3",
  "dur": 323,
  "zh": "噓??仔細聽！音樂是從哪裡傳出來的呢？阿，原來是從留聲機傳出來的！",
  "en": "Shhh… listen. Where is that beautiful music coming from? Oh! It is from a music player!",
+ "rssTitle": "The Old Music Player",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251127NK.mp3",
+ "title": "The Old Music Player",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "Shhh… listen.",
      "Where is that beautiful music coming from?",
      "Oh!",
-     "It is from a"
-    ],
-    [
-     "music player!"
+     "It is from a music player!"
     ]
    ],
    "zh": "噓??仔細聽！音樂是從哪裡傳出來的呢？阿，原來是從留聲機傳出來的！"
@@ -24,10 +23,7 @@
    "paras": [
     [
      "About one hundred thirty years ago, a very important man went to Germany.",
-     "He"
-    ],
-    [
-     "got a new music player there.",
+     "He got a new music player there.",
      "Then he took it to his palace in Indonesia!"
     ]
    ],
@@ -37,10 +33,7 @@
    "paras": [
     [
      "This music player plays music with metal plates.",
-     "They are almost one meter"
-    ],
-    [
-     "wide!",
+     "They are almost one meter wide!",
      "These round plates have music on them.",
      "One plate has Beethoven's music!"
     ],
@@ -55,14 +48,8 @@
     [
      "The music player does not use electricity.",
      "So how does it play music?",
-     "Well,"
-    ],
-    [
-     "you have to help it.",
-     "First, put one of the metal plates onto the music"
-    ],
-    [
-     "player.",
+     "Well, you have to help it.",
+     "First, put one of the metal plates onto the music player.",
      "Be careful!",
      "One plate is five kilograms!"
     ]
@@ -74,10 +61,7 @@
     [
      "The music player has a handle.",
      "Turn the handle many times!",
-     "That makes the"
-    ],
-    [
-     "plate move.",
+     "That makes the plate move.",
      "And then beautiful music comes out!"
     ]
    ],
@@ -87,10 +71,7 @@
    "paras": [
     [
      "The music player is very old now.",
-     "It plays music when important people come"
-    ],
-    [
-     "to the palace.",
+     "It plays music when important people come to the palace.",
      "But it is mostly quiet."
     ]
    ],
@@ -211,6 +192,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Old Music Player",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251127NK.mp3"
+ "show": "nfk"
 }

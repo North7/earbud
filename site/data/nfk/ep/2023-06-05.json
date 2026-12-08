@@ -1,10 +1,11 @@
 {
  "date": "2023-06-05",
- "title": "Robots Find Salt Water on Mars",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655465-44100-1-273200221267d591.mp3",
  "dur": 305,
  "zh": "什麼是環境呢？出去走走，到處看看，躺在草皮上，望向天空。我們的環境就是空氣、植物、動物跟天空中的雲。 地球的環境讓我們有空氣可以呼吸，我們有水可以喝，有食物可以吃。 但地球有八十億人口！它需要幫助。 我們幫得上忙。但另一個星球也可以幫忙嗎? 有一些星球太熱，有一些星球太冷。有一些星球還可以的，但它們有水嗎？ 火星不會太熱或太冷。科學家派機器人去了解。 他們找到了甚麼呢？一台機器人找到鹽水。火星很久以前有鹽水，或許現在有淡水了！ 有水的地方可能就有生命，科學家很想知道別的行星是否有水。 1. sky 天空 Hey, you're back! 你回來了！ How's Hehuanshan? 合歡山如何啊？ It was great! The air was fresh and the sky seemed bigger. 很棒，空氣新鮮，天空好像變大了。 2. cloud 雲 There were no clouds at night so we watched the stars. 晚上沒有雲，所以我們看星星。 That's wonderful! 太棒了！ 3. grass 草地 So you just laid on the ground outside? 所以你們就躺在外面地上？ Yeah, we laid on the grass until midnight. 對，躺在草地上到半夜。 4. long time ago 很久以前 I love stargazing. 我喜歡觀星。 I saw many shooting stars on Taipingshan a long time ago. 我很久以前在太平山看到好多流星。 今天的單字很好記。 sky 天空 cloud 雲 grass 草地 long time ago 很久以前",
  "en": "What does \"environment\" mean? Go outside. Look around. Lie on the grass. Look at the sky. Our environment is the natural things around us. It is the air, plants, animals, the clouds in the sky… The Earth's environment keeps us alive. We have air to breathe. We have water to drink and food to eat. But our planet has 8 billion people! It needs help. We can help. But can another planet help too? Can people live there one day? Hmmm…which planet? Some planets are too hot or too cold. Some are okay. But do they have water? The planet Mars is not too hot or too cold. Scientists are learning more about its environment. They sent robots to look around. Guess what one robot found?! Salt water! Mars had salt water a long time ago. Maybe Mars has water now! Can people live on Mars one day? Scientists need to find out more. For now, let's help our environment here on Earth! ________________________________ Vocabulary ________________________________ Quiz 1. What does the Earth's environment do? A: Makes us special B: Keeps us alive C: Learns about Mars 2. What did scientists send to Mars? A: Air B: Robots C: Clouds 3. What did Mars have a long time ago? A: Animals B: Salt water C: Plants Answers 1. B 2. B 3. B -- Hosting provided by SoundOn",
+ "rssTitle": "Robots Find Salt Water on Mars",
+ "title": "Robots Find Salt Water on Mars",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
     ],
     [
      "Our environment is the natural things around us.",
-     "It is the air, plants,"
-    ],
-    [
-     "animals, the clouds in the sky…"
+     "It is the air, plants, animals, the clouds in the sky…"
     ]
    ],
    "zh": "什麼是環境呢？出去走走，到處看看，躺在草皮上，望向天空。我們的環境就是空氣、植物、動物跟天空中的雲。"
@@ -32,10 +30,7 @@
     [
      "The Earth's environment keeps us alive.",
      "We have air to breathe.",
-     "We have water"
-    ],
-    [
-     "to drink and food to eat."
+     "We have water to drink and food to eat."
     ]
    ],
    "zh": "地球的環境讓我們有空氣可以呼吸，我們有水可以喝，有食物可以吃。"
@@ -60,10 +55,7 @@
      "Hmmm...which planet?",
      "Some planets are too hot or too cold.",
      "Some are okay.",
-     "But"
-    ],
-    [
-     "do they have water?"
+     "But do they have water?"
     ]
    ],
    "zh": "我們幫得上忙。但另一個星球也可以幫忙嗎?有一些星球太熱，有一些星球太冷。有一些星球還可以的，但它們有水嗎？"
@@ -72,10 +64,7 @@
    "paras": [
     [
      "The planet Mars is not too hot or too cold.",
-     "Scientists are learning more"
-    ],
-    [
-     "about its environment.",
+     "Scientists are learning more about its environment.",
      "They sent robots to look around."
     ]
    ],
@@ -86,9 +75,7 @@
     [
      "Guess what one robot found?!",
      "Salt water!",
-     "Mars had salt water a long time ago."
-    ],
-    [
+     "Mars had salt water a long time ago.",
      "Maybe Mars has water now!"
     ]
    ],
@@ -99,10 +86,7 @@
     [
      "Can people live on Mars one day?",
      "Scientists need to find out more.",
-     "For now,"
-    ],
-    [
-     "let's help our environment here on Earth!"
+     "For now, let's help our environment here on Earth!"
     ]
    ],
    "zh": ""
@@ -222,6 +206,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Robots Find Salt Water on Mars"
+ "show": "nfk"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2025-02-25",
- "title": "Diving for Treasure",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98936203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-24%2Ff667b055-d8b9-ad73-a0bf-d341445e100b.mp3",
  "dur": 334,
  "zh": "黃金跟鑽石都是很珍貴的寶藏，尋寶非常好玩刺激哦！",
  "en": "What are some treasures? Gold, diamonds, and lots of money are! Looking for treasure is fun and exciting.",
+ "rssTitle": "Diving for Treasure",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250224NK.mp3",
+ "title": "Diving for Treasure",
  "story": [
   {
    "paras": [
     [
      "What are some treasures?",
      "Gold, diamonds, and lots of money are!",
-     "Looking for"
-    ],
-    [
-     "treasure is fun and exciting."
+     "Looking for treasure is fun and exciting."
     ]
    ],
    "zh": "黃金跟鑽石都是很珍貴的寶藏，尋寶非常好玩刺激哦！"
@@ -39,10 +38,7 @@
      "The boy kept looking for treasure.",
      "But he grew up.",
      "He got a job.",
-     "He stopped"
-    ],
-    [
-     "looking."
+     "He stopped looking."
     ]
    ],
    "zh": "這個男孩繼續尋找寶藏，但在他長大有工作後，他就停止尋寶。"
@@ -52,10 +48,7 @@
     [
      "Then the man learned how to scuba dive.",
      "And he looked for treasure again!",
-     "He"
-    ],
-    [
-     "looked around old ships at the bottom of the sea."
+     "He looked around old ships at the bottom of the sea."
     ]
    ],
    "zh": "直到有一天，這個男子學會潛水，他又開始尋寶！他在深海沈船附近到處找，看看有沒有珍貴的東西。"
@@ -65,15 +58,9 @@
     [
      "The man used a metal detector.",
      "It finds gold, silver, and other metals.",
-     "One"
-    ],
-    [
-     "day, his metal detector beeped!",
+     "One day, his metal detector beeped!",
      "He put his hand in the sand.",
-     "And he found a"
-    ],
-    [
-     "big piece of gold!"
+     "And he found a big piece of gold!"
     ]
    ],
    "zh": "他用金屬探測儀，這台機器可以找到金、銀和其他的金屬，有一天，機器發出聲音，偵測到沙子裡的一大片黃金！"
@@ -82,10 +69,7 @@
    "paras": [
     [
      "The man has looked for treasure for many years now.",
-     "He has found gold money,"
-    ],
-    [
-     "a very old sword, and more."
+     "He has found gold money, a very old sword, and more."
     ]
    ],
    "zh": "這個男人尋寶好幾年，他找到了黃金、非常古老的劍，還有許多其他的寶藏。"
@@ -94,10 +78,7 @@
    "paras": [
     [
      "The man gave everything he found to a museum.",
-     "Now the world can see his"
-    ],
-    [
-     "treasures!"
+     "Now the world can see his treasures!"
     ]
    ],
    "zh": "他把找到的東西都給了一間博物館，現在全世界都能看到他找到的寶藏！"
@@ -107,10 +88,7 @@
     [
      "You can look for treasure too!",
      "Look around you.",
-     "Maybe you'll find something"
-    ],
-    [
-     "exciting!"
+     "Maybe you'll find something exciting!"
     ]
    ],
    "zh": ""
@@ -149,6 +127,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Diving for Treasure",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250224NK.mp3"
+ "show": "nfk"
 }

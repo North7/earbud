@@ -1,10 +1,12 @@
 {
  "date": "2026-01-27",
- "title": "An Island Teaches Scientists About Life",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114553031/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-26%2Fdef94a67-c4a9-c87c-d12b-5fa3b7480e99.mp3",
  "dur": 327,
  "zh": "六十多年前，一群漁夫在漁船靠近冰島時，目睹黑色火山灰從海裡衝上雲霄，高度達到九公里! 那是海底火山爆發!",
  "en": "More than sixty years ago, some fishers were on a boat. They were near Iceland. They saw black ash! It went up nine kilometers! It came from a volcano in the ocean! It was scary!",
+ "rssTitle": "An Island Teaches Scientists About Life",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260126NK.mp3",
+ "title": "An Island Teaches Scientists About Life",
  "story": [
   {
    "paras": [
@@ -16,10 +18,7 @@
      "Iceland.",
      "They saw black ash!",
      "It went up nine kilometers!",
-     "It came from a"
-    ],
-    [
-     "volcano in the ocean!",
+     "It came from a volcano in the ocean!",
      "It was scary!"
     ]
    ],
@@ -29,15 +28,9 @@
    "paras": [
     [
      "The next day, a small island came out of the ocean.",
-     "Rocks and lava came out"
-    ],
-    [
-     "of the volcano!",
+     "Rocks and lava came out of the volcano!",
      "Every day, the island was taller and longer.",
-     "Three and a half"
-    ],
-    [
-     "years later, the volcano stopped."
+     "Three and a half years later, the volcano stopped."
     ]
    ],
    "zh": "第二天岩漿就形成了一個小島，而因為岩漿跟岩石繼續噴發，小島持續長高變長。三年半之後，火山活動終於停止。"
@@ -46,14 +39,8 @@
    "paras": [
     [
      "Scientists wanted to learn how plant and animal life start on a new land.",
-     "But"
-    ],
-    [
-     "people bring changes to new lands.",
-     "So Iceland keeps this island safe from"
-    ],
-    [
-     "people.",
+     "But people bring changes to new lands.",
+     "So Iceland keeps this island safe from people.",
      "Some scientists can go there.",
      "But no one else can."
     ]
@@ -69,10 +56,7 @@
     [
      "Insects come on the wind or the ocean.",
      "Birds fly to the island.",
-     "They bring"
-    ],
-    [
-     "more seeds.",
+     "They bring more seeds.",
      "Seals swim to the island."
     ]
    ],
@@ -82,10 +66,7 @@
    "paras": [
     [
      "Bird waste and seal waste help plants grow.",
-     "The island has slowly become"
-    ],
-    [
-     "green."
+     "The island has slowly become green."
     ]
    ],
    "zh": "鳥類跟海豹的排泄物成為肥料，讓植物蓬勃生長，小島慢慢變成了綠色。"
@@ -94,10 +75,7 @@
    "paras": [
     [
      "Scientists learned plants and animals find new lands in many ways.",
-     "They"
-    ],
-    [
-     "learned what helps new lands become green too!"
+     "They learned what helps new lands become green too!"
     ]
    ],
    "zh": ""
@@ -225,6 +203,5 @@
    "a": 1
   }
  ],
- "rssTitle": "An Island Teaches Scientists About Life",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260126NK.mp3"
+ "show": "nfk"
 }

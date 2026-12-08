@@ -1,24 +1,20 @@
 {
  "date": "2026-09-14",
- "title": "Young Woman Learns How to Ride a Bike",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125581480/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-11%2F66d1fc49-8460-b36b-351d-b7714a6f7bac.mp3",
  "dur": 350,
  "zh": "你會不會騎腳踏車? 南非有個年輕女孩，她會做很多事，就是不會騎腳踏車。",
  "en": "Do you know how to ride a bike? A young woman in South Africa knew how to do many things. But she did not know how to ride a bike. When she was a girl, she tried to learn how to ride.",
+ "rssTitle": "Young Woman Learns How to Ride a Bike",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260911NK.mp3",
+ "title": "Young Woman Learns How to Ride a Bike",
  "story": [
   {
    "paras": [
     [
      "Do you know how to ride a bike?",
-     "A young woman in South Africa knew how to do"
-    ],
-    [
-     "many things.",
+     "A young woman in South Africa knew how to do many things.",
      "But she did not know how to ride a bike.",
-     "When she was a girl,"
-    ],
-    [
-     "she tried to learn how to ride."
+     "When she was a girl, she tried to learn how to ride."
     ]
    ],
    "zh": "你會不會騎腳踏車? 南非有個年輕女孩，她會做很多事，就是不會騎腳踏車。"
@@ -29,25 +25,13 @@
      "But the girl wobbled on the bike.",
      "The bike wobbled too.",
      "Oh no!",
-     "Very young"
-    ],
-    [
-     "kids wobble when they are learning how to walk.",
-     "Their bodies wobble left and"
-    ],
-    [
-     "right, left and right, left and right, and oh no!",
+     "Very young kids wobble when they are learning how to walk.",
+     "Their bodies wobble left and right, left and right, left and right, and oh no!",
      "They fall!",
-     "Well, the girl"
-    ],
-    [
-     "fell off the bike.",
+     "Well, the girl fell off the bike.",
      "The bike fell too.",
      "Falling scared her a lot.",
-     "She did not"
-    ],
-    [
-     "want to try again!"
+     "She did not want to try again!"
     ]
    ],
    "zh": "這個小女孩一上車就搖搖晃晃，左拐右拐，還從腳踏車上摔下來，嚇得她再也不敢騎了。"
@@ -62,15 +46,9 @@
     [
      "That woman has a bike shop.",
      "The woman sells new bikes.",
-     "She fixes broken"
-    ],
-    [
-     "bikes.",
+     "She fixes broken bikes.",
      "She teaches girls and women how to ride bikes!",
-     "She says riding a bike"
-    ],
-    [
-     "gives them more freedom.",
+     "She says riding a bike gives them more freedom.",
      "They can go anywhere by themselves on a bike!"
     ]
    ],
@@ -80,22 +58,13 @@
    "paras": [
     [
      "The young woman wanted to go to places by herself too.",
-     "So she tried to learn"
-    ],
-    [
-     "how to ride a bike again.",
+     "So she tried to learn how to ride a bike again.",
      "She wobbled!",
      "The bike wobbled!",
      "She was scared!",
-     "She"
-    ],
-    [
-     "wanted to give up.",
+     "She wanted to give up.",
      "Then she saw some girls learning how to ride.",
-     "So she kept"
-    ],
-    [
-     "trying.",
+     "So she kept trying.",
      "And then... she was riding her bike!",
      "She was riding it by herself!"
     ]
@@ -106,10 +75,7 @@
    "paras": [
     [
      "Riding a bike gives the young woman more freedom.",
-     "Now she can ride her bike"
-    ],
-    [
-     "and go anywhere!"
+     "Now she can ride her bike and go anywhere!"
     ]
    ],
    "zh": ""
@@ -221,6 +187,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Young Woman Learns How to Ride a Bike",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260911NK.mp3"
+ "show": "nfk"
 }

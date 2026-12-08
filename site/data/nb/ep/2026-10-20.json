@@ -1,10 +1,11 @@
 {
  "date": "2026-10-20",
- "title": "Van Gogh & Sea Spider",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/127704451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-19%2F36170249-180d-fc31-c97c-f1f5492a8c74.mp3",
  "dur": 539,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today’s episode, Taipei streets go van Gogh, and a spidery surprise in the sea. And in today's News Flash, a piece of a word that's all about you!",
+ "rssTitle": "Van Gogh & Sea Spider",
+ "title": "Van Gogh & Sea Spider",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I’m Jacob Ingram."
     ],
     [
-     "In today’s episode, Taipei streets go van Gogh, and a spidery surprise in the"
-    ],
-    [
-     "sea."
+     "In today’s episode, Taipei streets go van Gogh, and a spidery surprise in the sea."
     ],
     [
      "And in today's News Flash, a piece of a word that's all about you!"
@@ -78,10 +76,7 @@
      "If you go there..."
     ],
     [
-     "You'll see a giant reproduction (複製品) of van Gogh's \"Self-Portrait with Grey"
-    ],
-    [
-     "Felt Hat\"..."
+     "You'll see a giant reproduction (複製品) of van Gogh's \"Self-Portrait with Grey Felt Hat\"..."
     ],
     [
      "On the grand staircase in front of the building!"
@@ -152,10 +147,7 @@
   {
    "paras": [
     [
-     "It's almost Halloween, and 12-year-old Naomi from Taipei has a fa-boo-lous"
-    ],
-    [
-     "joke to tell us!"
+     "It's almost Halloween, and 12-year-old Naomi from Taipei has a fa-boo-lous joke to tell us!"
     ],
     [
      "***Bite-Sized Break***"
@@ -195,10 +187,7 @@
      "They found them while diving in the Salish Sea."
     ],
     [
-     "That is the ocean between the Canadian province of British Columbia, and the"
-    ],
-    [
-     "US state of Washington."
+     "That is the ocean between the Canadian province of British Columbia, and the US state of Washington."
     ]
    ],
    "zh": "科學家海中發現兩種新的海蜘蛛。",
@@ -286,10 +275,7 @@
      "The name kiixin, comes from a sound."
     ],
     [
-     "It's the sound of waves crashing near the indigenous village where the animal"
-    ],
-    [
-     "was found."
+     "It's the sound of waves crashing near the indigenous village where the animal was found."
     ],
     [
      "By finding and naming these new species..."
@@ -333,10 +319,7 @@
      "First, there's the Hairy-Footed Spider, with red eyes, and three lips!"
     ],
     [
-     "There's also the Tanystylum kiixin, with a name that comes from the sound of"
-    ],
-    [
-     "crashing waves."
+     "There's also the Tanystylum kiixin, with a name that comes from the sound of crashing waves."
     ]
    ],
    "zh": ""
@@ -381,6 +364,5 @@
  "quiz": [],
  "zhSum": "走上台北街頭賞梵谷名畫／科學家發現新海蜘蛛物種",
  "k": 3,
- "show": "nb",
- "rssTitle": "Van Gogh & Sea Spider"
+ "show": "nb"
 }

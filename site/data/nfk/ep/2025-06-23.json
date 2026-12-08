@@ -1,19 +1,18 @@
 {
  "date": "2025-06-23",
- "title": "Making Ghost Money",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104402015/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-20%2F5adc26cf-a83a-c9dc-3dd9-72657ace49c0.mp3",
  "dur": 314,
  "zh": "紙錢是活人燒給神明和已經過世的人使用，又叫做冥紙。",
  "en": "Joss paper is burned for gods and people who have passed away. It's also called ghost money.",
+ "rssTitle": "Making Ghost Money",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250620NK.mp3",
+ "title": "Making Ghost Money",
  "story": [
   {
    "paras": [
     [
      "Joss paper is burned for gods and people who have passed away.",
-     "It's also"
-    ],
-    [
-     "called ghost money."
+     "It's also called ghost money."
     ]
    ],
    "zh": "紙錢是活人燒給神明和已經過世的人使用，又叫做冥紙。"
@@ -23,10 +22,7 @@
     [
      "Many people burn joss paper.",
      "They burn gold joss paper for gods.",
-     "They burn"
-    ],
-    [
-     "silver joss paper for people who have passed away."
+     "They burn silver joss paper for people who have passed away."
     ]
    ],
    "zh": "金色的紙錢獻給神明，銀色的則獻給已經過世的人。"
@@ -35,10 +31,7 @@
    "paras": [
     [
      "Most joss paper is made with machines.",
-     "But a shop in New Taipei makes it by"
-    ],
-    [
-     "hand.",
+     "But a shop in New Taipei makes it by hand.",
      "It has been making joss paper for more than 100 years."
     ]
    ],
@@ -48,10 +41,7 @@
    "paras": [
     [
      "The shop uses a machine to cut many papers at one time.",
-     "But the workers put"
-    ],
-    [
-     "foil, paint, and red seals on each paper by hand."
+     "But the workers put foil, paint, and red seals on each paper by hand."
     ]
    ],
    "zh": "他們只用機器裁切紙張，其他包括一張張上錫箔、塗漆或蓋印，都是純手工!"
@@ -63,10 +53,7 @@
      "During the Lunar New Year, the"
     ],
     [
-     "Tomb Sweeping Festival, Ghost Month, and other times, many people burn joss"
-    ],
-    [
-     "paper."
+     "Tomb Sweeping Festival, Ghost Month, and other times, many people burn joss paper."
     ]
    ],
    "zh": "每到新年、清明和鬼月，人們都需要燒紙錢，重視環保的老闆想到個好妙招!"
@@ -75,15 +62,9 @@
    "paras": [
     [
      "So the shop uses bamboo paper and one kind of foil.",
-     "These are better for the"
-    ],
-    [
-     "environment.",
+     "These are better for the environment.",
      "It also puts a bigger foil on each paper.",
-     "A bigger foil means a"
-    ],
-    [
-     "paper has a lot of ghost money.",
+     "A bigger foil means a paper has a lot of ghost money.",
      "Then less joss paper is burned!"
     ]
    ],
@@ -208,6 +189,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Making Ghost Money",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250620NK.mp3"
+ "show": "nfk"
 }

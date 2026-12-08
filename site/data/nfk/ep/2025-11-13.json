@@ -1,10 +1,12 @@
 {
  "date": "2025-11-13",
- "title": "Delicious Treasure Is Going to Yilan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111067668/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-12%2Fbef9f43a-6929-1d20-ab50-044693763cbd.mp3",
  "dur": 322,
  "zh": "台灣人超愛五花肉，滷肉飯、刈包裡面都有！豬皮下面可以看到一層瘦一層肥的肉！",
  "en": "Narrator: Mmmmmm! Taiwan loves pork belly! It is the meat in lu rou fan, gua bao, and other dishes. It is delicious! Pork belly looks delicious too. Under the pork skin, you can see fat, meat, fat, and meat. Ooohh!",
+ "rssTitle": "Delicious Treasure Is Going to Yilan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251112NK.mp3",
+ "title": "Delicious Treasure Is Going to Yilan",
  "story": [
   {
    "paras": [
@@ -14,10 +16,7 @@
      "It is the meat in lǔ ròu fàn, guà bāo, and other dishes.",
      "It is delicious!",
      "Pork belly looks delicious too.",
-     "Under"
-    ],
-    [
-     "the pork skin, you can see fat, meat, fat, and meat.",
+     "Under the pork skin, you can see fat, meat, fat, and meat.",
      "Ooohh!"
     ]
    ],
@@ -27,15 +26,10 @@
    "paras": [
     [
      "There is a beautiful piece of pork belly.",
-     "It's at the National Palace Museum"
-    ],
-    [
-     "in Taipei.",
+     "It's at the National Palace Museum in Taipei.",
      "But wait!",
      "It's not at the cafe.",
-     "You cannot eat it."
-    ],
-    [
+     "You cannot eat it.",
      "Crowd: What?!"
     ],
     [
@@ -52,15 +46,9 @@
      "Who made it?",
      "No one knows.",
      "The top of the stone has many little cuts.",
-     "It"
-    ],
-    [
-     "looks like pork skin.",
+     "It looks like pork skin.",
      "The sides are colored.",
-     "They look like delicious fat and"
-    ],
-    [
-     "meat."
+     "They look like delicious fat and meat."
     ]
    ],
    "zh": "石頭表面上有淺淺的痕跡，四周也都有顏色，看起來就像美味的豬肉。"
@@ -69,10 +57,7 @@
    "paras": [
     [
      "The museum has many treasures.",
-     "People say this stone is the most important"
-    ],
-    [
-     "treasure!"
+     "People say this stone is the most important treasure!"
     ]
    ],
    "zh": "故宮有許多寶貝，有人說肉形石是最重要的收藏品之一！"
@@ -81,19 +66,10 @@
    "paras": [
     [
      "But the pork belly stone will leave the museum for a few months.",
-     "It is going"
-    ],
-    [
-     "to Yilan for the first time.",
-     "The stone will be in a big show at Lanyang"
-    ],
-    [
-     "Museum.",
+     "It is going to Yilan for the first time.",
+     "The stone will be in a big show at Lanyang Museum.",
      "The show is from December 23rd to March 22nd.",
-     "You can see Yilan's"
-    ],
-    [
-     "treasures there too!"
+     "You can see Yilan's treasures there too!"
     ]
    ],
    "zh": "這塊石頭要暫時搬家了！從12月23號到3月22號，它將首次前往宜蘭。大家也可以在蘭陽博物館欣賞到很多宜蘭的寶藏喔！"
@@ -217,6 +193,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Delicious Treasure Is Going to Yilan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251112NK.mp3"
+ "show": "nfk"
 }

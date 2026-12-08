@@ -1,19 +1,18 @@
 {
  "date": "2026-04-24",
- "title": "Tires on Two Taichung Trees",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118919711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-23%2F8711e80c-ba90-81d3-3c11-778215f61d44.mp3",
  "dur": 331,
  "zh": "台中有一戶人家門口種了兩棵芒果樹。大家經過的時候都會停下來看兩眼，因為芒果樹的底部有點怪怪的。",
  "en": "In Taichung, there are two mango trees in front of a house. Some people driving or walking by see the trees. They stop. They look at the trees again. There is something strange around the bottom of the trees…",
+ "rssTitle": "Tires on Two Taichung Trees",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260423NK.mp3",
+ "title": "Tires on Two Taichung Trees",
  "story": [
   {
    "paras": [
     [
      "In Taichung, there are two mango trees in front of a house.",
-     "Some people"
-    ],
-    [
-     "driving or walking by see the trees.",
+     "Some people driving or walking by see the trees.",
      "They stop.",
      "They look at the trees again."
     ],
@@ -28,10 +27,7 @@
     [
      "The strange things are car tires!",
      "But the tires are not cut.",
-     "How did they get"
-    ],
-    [
-     "there?",
+     "How did they get there?",
      "Everyone wanted to know the answer."
     ]
    ],
@@ -42,10 +38,7 @@
     [
      "The tree branches are big.",
      "Tires cannot go on the trees from the top.",
-     "The"
-    ],
-    [
-     "roots are deep.",
+     "The roots are deep.",
      "Tires cannot go on the trees from the bottom."
     ]
    ],
@@ -55,10 +48,7 @@
    "paras": [
     [
      "Maybe someone used magic to put the tires there!",
-     "Or maybe someone put lots of"
-    ],
-    [
-     "lotion on the tires!"
+     "Or maybe someone put lots of lotion on the tires!"
     ]
    ],
    "zh": "也許是有人用魔法? 或者是有人把乳液抹在輪胎上！"
@@ -67,15 +57,9 @@
    "paras": [
     [
      "The owner of the house knew the answer.",
-     "Twenty years ago, the trees were"
-    ],
-    [
-     "small.",
+     "Twenty years ago, the trees were small.",
      "His father planted them in the tires.",
-     "He wanted to keep the trees safe"
-    ],
-    [
-     "from dogs."
+     "He wanted to keep the trees safe from dogs."
     ]
    ],
    "zh": "那間房子的主人知道答案。二十年前，這兩棵芒果樹還很矮小。為了防止狗狗尿尿，主人的爸爸就把輪胎套著樹幹加以保護！"
@@ -84,10 +68,7 @@
    "paras": [
     [
      "Now, the trees are more than six meters tall.",
-     "Do the tires keep the trees"
-    ],
-    [
-     "safe from dogs now?",
+     "Do the tires keep the trees safe from dogs now?",
      "Well, some dogs still try to... you know... water them!"
     ]
    ],
@@ -221,6 +202,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Tires on Two Taichung Trees",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260423NK.mp3"
+ "show": "nfk"
 }

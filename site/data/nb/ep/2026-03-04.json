@@ -1,10 +1,11 @@
 {
  "date": "2026-03-04",
- "title": "Taipei Hantavirus & NASA Delays Moon Launch",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/116321053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-3%2F17754e78-502a-518d-1d87-e67b9836a917.mp3",
  "dur": 523,
  "zh": "",
  "en": "Hi, and welcome back to another episode of News Bites. Coming up today: a dangerous virus in Taipei, and NASA delays a rocket launch. And for News Flash, the word 'mission'.",
+ "rssTitle": "Taipei Hantavirus & NASA Delays Moon Launch",
+ "title": "Taipei Hantavirus & NASA Delays Moon Launch",
  "story": [
   {
    "paras": [
@@ -57,16 +58,10 @@
   {
    "paras": [
     [
-     "To stay alive, they need to enter a living host (宿主)-like a human, an"
+     "To stay alive, they need to enter a living host (宿主)-like a human, an animal, or even a plant."
     ],
     [
-     "animal, or even a plant."
-    ],
-    [
-     "Once they are inside, they make copies of themselves and then spread to"
-    ],
-    [
-     "others."
+     "Once they are inside, they make copies of themselves and then spread to others."
     ],
     [
      "Many viruses are zoonotic (人畜共通傳染病)."
@@ -78,10 +73,7 @@
      "This happened to a 70-year-old man in Taipei."
     ],
     [
-     "He got a dangerous virus called Hantavirus (漢他病毒), and sadly, died as a"
-    ],
-    [
-     "result."
+     "He got a dangerous virus called Hantavirus (漢他病毒), and sadly, died as a result."
     ],
     [
      "Health workers discovered rodent activity (鼠類活動) near his home."
@@ -96,10 +88,7 @@
      "Antibodies can also show if a person or animal is or had been infected."
     ],
     [
-     "Experts say people can get Hantavirus by breathing in or touching dust and"
-    ],
-    [
-     "objects contaminated with rodent waste."
+     "Experts say people can get Hantavirus by breathing in or touching dust and objects contaminated with rodent waste."
     ]
    ],
    "zh": "專家說，人類假如吸入或是接觸被嚙齒類動物排泄物或是唾液汙染的灰塵和物體，就可能被感染。"
@@ -115,10 +104,7 @@
   {
    "paras": [
     [
-     "The incubation period (潛伏期) is the time from when you get a virus to the"
-    ],
-    [
-     "time you start feeling sick."
+     "The incubation period (潛伏期) is the time from when you get a virus to the time you start feeling sick."
     ],
     [
      "It can differ for each type of virus."
@@ -130,31 +116,19 @@
      "This means you can carry the virus for that long and not realize you have it."
     ],
     [
-     "Health experts say early symptoms (早期症狀) include a persistent fever"
+     "Health experts say early symptoms (早期症狀) include a persistent fever (持續發燒), headache, or vomiting (嘔吐)."
     ],
     [
-     "(持續發燒), headache, or vomiting (嘔吐)."
+     "Hantavirus is can lead to serious kidney problems (腎臟問題) ... or cause multi-organ failure (多種器官衰竭)."
     ],
     [
-     "Hantavirus is can lead to serious kidney problems (腎臟問題) ... or cause"
-    ],
-    [
-     "multi-organ failure (多種器官衰竭)."
-    ],
-    [
-     "The Centers for Disease Control (疾管署) says this is the only case this year"
-    ],
-    [
-     "so far."
+     "The Centers for Disease Control (疾管署) says this is the only case this year so far."
     ],
     [
      "But it's still important to be careful, and prevent infection (預防感染)."
     ],
     [
-     "Things you can do include sealing entry points (封堵入口), like holes in"
-    ],
-    [
-     "walls and storing food in strong containers."
+     "Things you can do include sealing entry points (封堵入口), like holes in walls and storing food in strong containers."
     ],
     [
      "You should also clean up cluttered [雜亂的] spaces where mice like to hide."
@@ -168,10 +142,7 @@
   {
    "paras": [
     [
-     "America's top space agency has announced a delay (延後) to its long-awaited"
-    ],
-    [
-     "moon mission with astronauts."
+     "America's top space agency has announced a delay (延後) to its long-awaited moon mission with astronauts."
     ],
     [
      "The launch will now happen no earlier than March."
@@ -180,10 +151,7 @@
      "The delay was caused by hydrogen fuel leaks (氫燃料外洩)."
     ],
     [
-     "These leeks were discovered during a major test at Kennedy Space Center"
-    ],
-    [
-     "(甘迺迪太空中心) in the United States."
+     "These leeks were discovered during a major test at Kennedy Space Center (甘迺迪太空中心) in the United States."
     ],
     [
      "The test was a full 'dress rehearsal'."
@@ -202,10 +170,7 @@
   {
    "paras": [
     [
-     "During the rehearsal, engineers (工程師) found hydrogen leaking from the"
-    ],
-    [
-     "giant Space Launch System (太空發射系統) rocket."
+     "During the rehearsal, engineers (工程師) found hydrogen leaking from the giant Space Launch System (太空發射系統) rocket."
     ],
     [
      "This type of leak is not new."
@@ -217,25 +182,16 @@
      "Before this latest issue, NASA hoped to launch as soon as early February."
     ],
     [
-     "Instead, the agency will conduct another fueling test (加油測試) before"
+     "Instead, the agency will conduct another fueling test (加油測試) before choosing a new launch date."
     ],
     [
-     "choosing a new launch date."
-    ],
-    [
-     "The mission will send four astronauts-three from the United States and one"
-    ],
-    [
-     "from Canada-on a 10-day lunar fly-around (繞月飛行)."
+     "The mission will send four astronauts-three from the United States and one from Canada-on a 10-day lunar fly-around (繞月飛行)."
     ],
     [
      "They will not land."
     ],
     [
-     "Instead, they will test life-support systems (生命維持系統) and other"
-    ],
-    [
-     "important equipment for future lunar missions."
+     "Instead, they will test life-support systems (生命維持系統) and other important equipment for future lunar missions."
     ],
     [
      "NASA said safety remains the top priority."
@@ -255,16 +211,10 @@
      "This upcoming mission is part of NASA's larger Artemis program (阿提米絲計畫)."
     ],
     [
-     "Through the Artemis program, the agency hopes to return humans to the lunar"
+     "Through the Artemis program, the agency hopes to return humans to the lunar surface."
     ],
     [
-     "surface."
-    ],
-    [
-     "They hope to explore new regions such as the moon's South Pole (南極), and"
-    ],
-    [
-     "eventually stay there longer."
+     "They hope to explore new regions such as the moon's South Pole (南極), and eventually stay there longer."
     ],
     [
      "Space travel is difficult."
@@ -328,16 +278,10 @@
      "A mission is an important job or task that people work together to complete."
     ],
     [
-     "In science and space news, a mission means sending astronauts or robots into"
+     "In science and space news, a mission means sending astronauts or robots into space to explore (探索), collect data (蒐集資料), or test new technology."
     ],
     [
-     "space to explore (探索), collect data (蒐集資料), or test new technology."
-    ],
-    [
-     "Space agencies like NASA spend a lot of time planning missions to the Moon or"
-    ],
-    [
-     "Mars."
+     "Space agencies like NASA spend a lot of time planning missions to the Moon or Mars."
     ]
    ],
    "zh": ""
@@ -345,13 +289,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -368,6 +306,5 @@
  "quiz": [],
  "zhSum": "台北通報今年首例漢他病毒病例／美國太空總署 延後登陸月球",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taipei Hantavirus & NASA Delays Moon Launch"
+ "show": "nb"
 }

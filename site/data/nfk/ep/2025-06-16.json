@@ -1,10 +1,12 @@
 {
  "date": "2025-06-16",
- "title": "Taiwan's First Rocket Home",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104066803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-13%2Ff0c34383-7ff7-c49f-2ebc-56d016e5c576.mp3",
  "dur": 312,
  "zh": "台灣將要蓋第一座火箭發射場，之後可以從這裡發射火箭到太空。",
  "en": "Ground control: All systems are ready... Ten... nine... eight ... Narrator: Taiwan is getting its first rocket launch site! Rockets going to space will be launched from there.",
+ "rssTitle": "Taiwan's First Rocket Home",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250613NK.mp3",
+ "title": "Taiwan's First Rocket Home",
  "story": [
   {
    "paras": [
@@ -14,10 +16,7 @@
     ],
     [
      "Narrator: Taiwan is getting its first rocket launch site!",
-     "Rockets going to"
-    ],
-    [
-     "space will be launched from there."
+     "Rockets going to space will be launched from there."
     ]
    ],
    "zh": "台灣將要蓋第一座火箭發射場，之後可以從這裡發射火箭到太空。"
@@ -27,10 +26,7 @@
     [
      "Scientists looked at many places.",
      "They thought very hard.",
-     "They needed to find"
-    ],
-    [
-     "the best place."
+     "They needed to find the best place."
     ]
    ],
    "zh": "科學家考慮過許多地點，想找個最好的。"
@@ -40,14 +36,8 @@
     [
      "What things make a good launch site?",
      "One: the place is big.",
-     "Two: it is far"
-    ],
-    [
-     "from places with many people.",
-     "Three: it has no animals that must be kept"
-    ],
-    [
-     "safe.",
+     "Two: it is far from places with many people.",
+     "Three: it has no animals that must be kept safe.",
      "Four: it is easy to build on."
     ]
    ],
@@ -57,10 +47,7 @@
    "paras": [
     [
      "They chose a small village in Pingtung.",
-     "This place has all of the things for"
-    ],
-    [
-     "a good launch site.",
+     "This place has all of the things for a good launch site.",
      "It is perfect for rocket launches!"
     ],
     [
@@ -68,10 +55,7 @@
     ],
     [
      "Narrator: The launch site will take about six years to finish.",
-     "After that,"
-    ],
-    [
-     "rockets can take off from Taiwan!"
+     "After that, rockets can take off from Taiwan!"
     ]
    ],
    "zh": "屏東一個小鎮滿足所有條件，被選中蓋火箭發射場，六年工程後，火箭就能從台灣起飛!"
@@ -80,14 +64,8 @@
    "paras": [
     [
      "Scientists also want people to learn about space.",
-     "They want everyone to know"
-    ],
-    [
-     "what Taiwan is doing in space.",
-     "So they may build a space museum in the"
-    ],
-    [
-     "village.",
+     "They want everyone to know what Taiwan is doing in space.",
+     "So they may build a space museum in the village.",
      "Kids and their families could visit and learn!"
     ]
    ],
@@ -211,6 +189,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Taiwan's First Rocket Home",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250613NK.mp3"
+ "show": "nfk"
 }

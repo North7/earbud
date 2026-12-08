@@ -1,10 +1,11 @@
 {
  "date": "2026-05-22",
- "title": "Taiwan Travelogue & El Niño",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/120321322/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-21%2F560d5e72-b1db-7fbd-1bb6-27726f322777.mp3",
  "dur": 490,
  "zh": "",
  "en": "Hi there! Welcome back to another episode of News Bites. Coming up today: A Taiwanese novel makes history, andscientists warn that a powerful El Nino could be on the way. And in today's News Flash: identity.",
+ "rssTitle": "Taiwan Travelogue & El Niño",
+ "title": "Taiwan Travelogue & El Niño",
  "story": [
   {
    "paras": [
@@ -22,10 +23,7 @@
      "Coming up today:"
     ],
     [
-     "A Taiwanese novel makes history, and scientists warn that a powerful El Nino"
-    ],
-    [
-     "could be on the way."
+     "A Taiwanese novel makes history, and scientists warn that a powerful El Nino could be on the way."
     ],
     [
      "And in today's News Flash: identity."
@@ -42,10 +40,7 @@
      "Taiwan just made history (創造了歷史) in the world of books."
     ],
     [
-     "A novel called \"Taiwan Travelogue\" has won the 2026 International Booker"
-    ],
-    [
-     "Prize."
+     "A novel called \"Taiwan Travelogue\" has won the 2026 International Booker Prize."
     ]
    ],
    "zh": "一本叫做《臺灣漫遊錄》的小說贏得了2026年的國際布克獎。",
@@ -91,10 +86,7 @@
      "They travel across Taiwan together by train and enjoy local food."
     ],
     [
-     "Through their journey, the story explores friendship, identity (身份), and"
-    ],
-    [
-     "culture."
+     "Through their journey, the story explores friendship, identity (身份), and culture."
     ],
     [
      "The book was first published (出版) in 2020."
@@ -103,10 +95,7 @@
      "This is not its first big award."
     ],
     [
-     "In 2024, Lin King's English translation won the US National Book Award for"
-    ],
-    [
-     "Translated Literature."
+     "In 2024, Lin King's English translation won the US National Book Award for Translated Literature."
     ]
    ],
    "zh": "2024年，金翎的英文譯本贏得了美國國家圖書獎翻譯文學獎。"
@@ -155,10 +144,7 @@
      "Some people are calling it a \"super\" El Nino (超級聖嬰)."
     ],
     [
-     "Researchers in the United States say there is a 65 percent chance it will"
-    ],
-    [
-     "arrive by October."
+     "Researchers in the United States say there is a 65 percent chance it will arrive by October."
     ]
    ],
    "zh": "美國的研究人員說，它有65%的機率會在十月到來。",
@@ -174,10 +160,7 @@
      "They expect it to last (會持續) until February 2027."
     ],
     [
-     "If this happens, it could be one of the strongest El Ninos in all of recorded"
-    ],
-    [
-     "history."
+     "If this happens, it could be one of the strongest El Ninos in all of recorded history."
     ]
    ],
    "zh": "它可能是有記錄以來最強烈的聖嬰現象之一。"
@@ -202,10 +185,7 @@
      "That makes life harder for many families around the world."
     ],
     [
-     "A very strong El Nino in 1997 and 1998 cost the world between 32 and 96"
-    ],
-    [
-     "billion US dollars (損失了320億到960億美元)."
+     "A very strong El Nino in 1997 and 1998 cost the world between 32 and 96 billion US dollars (損失了320億到960億美元)."
     ],
     [
      "Scientists are watching the ocean very closely right now."
@@ -222,19 +202,13 @@
      "So in today's News Bites,"
     ],
     [
-     "A novel called \"Taiwan Travelogue\" has won the 2026 International Booker"
-    ],
-    [
-     "Prize."
+     "A novel called \"Taiwan Travelogue\" has won the 2026 International Booker Prize."
     ],
     [
      "It is the first time a Taiwanese work has ever won this award."
     ],
     [
-     "The book was written by Yang Shuang-zi and translated into English by Lin"
-    ],
-    [
-     "King."
+     "The book was written by Yang Shuang-zi and translated into English by Lin King."
     ],
     [
      "The novel is now being translated into more than 20 languages."
@@ -258,10 +232,7 @@
      "They say it could be one of the strongest in recorded history."
     ],
     [
-     "A super El Nino can cause droughts, flooding, and rising food prices around"
-    ],
-    [
-     "the world."
+     "A super El Nino can cause droughts, flooding, and rising food prices around the world."
     ]
    ],
    "zh": ""
@@ -322,6 +293,5 @@
  "quiz": [],
  "zhSum": "台灣作家楊双子的小說贏得國際布克獎／超級聖嬰現象即將來襲",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan Travelogue & El Niño"
+ "show": "nb"
 }

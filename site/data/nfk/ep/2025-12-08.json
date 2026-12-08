@@ -1,19 +1,18 @@
 {
  "date": "2025-12-08",
- "title": "Man's Tooth Helps Him See",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112183283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-5%2Fb8aa1eee-eb9a-1a87-a1a5-312c574b7269.mp3",
  "dur": 325,
  "zh": "每天有數以百萬計的人安全服用一種很普通的藥。但一個十三歲的小男孩卻在服藥之後眼睛受傷。他住院很長一段時間接受治療。",
  "en": "Narrator: A 13-year-old boy took some medicine. Every day, millions of people take this medicine safely. But it hurt the boy's eyes. Boy: Oh! My eye! Narrator: He was in the hospital for a long time.",
+ "rssTitle": "Man's Tooth Helps Him See",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251205NK.mp3",
+ "title": "Man's Tooth Helps Him See",
  "story": [
   {
    "paras": [
     [
      "Narrator: A 13-year-old boy took some medicine.",
-     "Every day, millions of people"
-    ],
-    [
-     "take this medicine safely.",
+     "Every day, millions of people take this medicine safely.",
      "But it hurt the boy's eyes."
     ],
     [
@@ -31,15 +30,9 @@
     [
      "Doctors could not save one eye.",
      "His other eye could not see.",
-     "Doctors tried to"
-    ],
-    [
-     "fix this eye for 21 years!",
+     "Doctors tried to fix this eye for 21 years!",
      "The man had fifty operations.",
-     "He got a new eye"
-    ],
-    [
-     "part many times.",
+     "He got a new eye part many times.",
      "But his body did not want to keep them."
     ]
    ],
@@ -50,10 +43,7 @@
     [
      "There was one more operation to try.",
      "Almost no one has this operation.",
-     "It's"
-    ],
-    [
-     "very hard.",
+     "It's very hard.",
      "But the man wanted to see again."
     ]
    ],
@@ -64,10 +54,7 @@
     [
      "Doctors took one of the man's teeth.",
      "They made a hole in the tooth.",
-     "They put"
-    ],
-    [
-     "a lens in the hole.",
+     "They put a lens in the hole.",
      "Then the doctors put the tooth in the man's eye!"
     ]
    ],
@@ -78,10 +65,7 @@
     [
      "Why did the doctors use the man's tooth?",
      "Teeth are very strong.",
-     "A tooth holds"
-    ],
-    [
-     "a lens well.",
+     "A tooth holds a lens well.",
      "And the man's body knows his tooth.",
      "His body will keep it."
     ]
@@ -93,10 +77,7 @@
     [
      "Now the man can see his family and friends.",
      "He can see his city!",
-     "His tooth"
-    ],
-    [
-     "lets him see everything again!"
+     "His tooth lets him see everything again!"
     ]
    ],
    "zh": ""
@@ -200,6 +181,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Man's Tooth Helps Him See",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251205NK.mp3"
+ "show": "nfk"
 }

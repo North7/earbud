@@ -1,19 +1,18 @@
 {
  "date": "2026-06-05",
- "title": "Star’s Light Shows Scientists a Surprise",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120999246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-4%2F74260cd2-b724-b514-4584-fea194cd088c.mp3",
  "dur": 346,
  "zh": "科學家們正在觀察一顆星星。這顆星的光以前都很穩定，但是最近它開始閃爍個不停！",
  "en": "One day, scientists looked at a star. Before, the star's light stayed the same. But then it went off and on many times!",
+ "rssTitle": "Star’s Light Shows Scientists a Surprise",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260604NK.mp3",
+ "title": "Star’s Light Shows Scientists a Surprise",
  "story": [
   {
    "paras": [
     [
      "One day, scientists looked at a star.",
-     "Before, the star's light stayed the"
-    ],
-    [
-     "same.",
+     "Before, the star's light stayed the same.",
      "But then it went off and on many times!"
     ]
    ],
@@ -24,10 +23,7 @@
     [
      "The scientists studied the star.",
      "They got a surprise!",
-     "They found the star's"
-    ],
-    [
-     "light was not going off and on!",
+     "They found the star's light was not going off and on!",
      "It stayed the same!"
     ]
    ],
@@ -37,15 +33,9 @@
    "paras": [
     [
      "Lots of dust and rocks were between the Earth and the star.",
-     "The dust and"
-    ],
-    [
-     "rocks moved.",
+     "The dust and rocks moved.",
      "So sometimes the scientists did not see the star's light.",
-     "It is"
-    ],
-    [
-     "like when clouds hide the sun's light from us."
+     "It is like when clouds hide the sun's light from us."
     ]
    ],
    "zh": "在地球和這顆恆星之間，有很多灰塵跟石頭。它們會移動，有可能擋住星光，就像雲會把太陽光遮住一樣。"
@@ -56,14 +46,8 @@
      "The dust and rocks were made by a big crash.",
      "BOOM!",
      "Two planets crashed!",
-     "These"
-    ],
-    [
-     "planets were eleven thousand light years away from Earth.",
-     "That is very, very"
-    ],
-    [
-     "far away."
+     "These planets were eleven thousand light years away from Earth.",
+     "That is very, very far away."
     ]
    ],
    "zh": "那些灰塵跟石頭是一次巨大的撞擊造成的。距離地球一萬一千光年之外的兩顆行星相撞，還好離我們非常遙遠。"
@@ -72,10 +56,7 @@
    "paras": [
     [
      "Scientists say a big rock crashed into the Earth long ago.",
-     "That crash made"
-    ],
-    [
-     "our moon!",
+     "That crash made our moon!",
      "Maybe this new crash will make a new moon!"
     ]
    ],
@@ -85,14 +66,8 @@
    "paras": [
     [
      "Now a big new telescope can find many more crashes.",
-     "Then scientists can learn"
-    ],
-    [
-     "more about moons and planets.",
-     "This will help them find planets we can live"
-    ],
-    [
-     "on."
+     "Then scientists can learn more about moons and planets.",
+     "This will help them find planets we can live on."
     ]
    ],
    "zh": "現在，有一台新的大型望遠鏡，可以發現更多這樣的撞擊事件。科學家想更了解月球跟行星的資訊，尋找適合人類居住的星球。"
@@ -224,6 +199,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Star’s Light Shows Scientists a Surprise",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260604NK.mp3"
+ "show": "nfk"
 }

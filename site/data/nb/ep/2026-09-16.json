@@ -1,10 +1,11 @@
 {
  "date": "2026-09-16",
- "title": "Literature AI & AI Rules for Students",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/125757451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-15%2Fabcceb34-e9be-45a3-bbbd-ec3de15914ba.mp3",
  "dur": 536,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites! In today’s news: A Taiwanese writer says AI is causing big problems for literary awards...and in the U.S., teenagers are making their own rules for AI at school.",
+ "rssTitle": "Literature AI & AI Rules for Students",
+ "title": "Literature AI & AI Rules for Students",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
      "In today’s news:"
     ],
     [
-     "A Taiwanese writer says AI is causing big problems for literary awards...and"
-    ],
-    [
-     "in the U.S., teenagers are making their own rules for AI at school."
+     "A Taiwanese writer says AI is causing big problems for literary awards...and in the U.S., teenagers are making their own rules for AI at school."
     ],
     [
      "Let’s begin!"
@@ -44,16 +42,10 @@
      "But artificial intelligence is making that much harder to know."
     ],
     [
-     "Taiwanese writer Chu Yu-hsun (朱宥勳) says AI-generated writing is creating a"
+     "Taiwanese writer Chu Yu-hsun (朱宥勳) says AI-generated writing is creating a serious problem for literary awards (文學獎)."
     ],
     [
-     "serious problem for literary awards (文學獎)."
-    ],
-    [
-     "A literary award is a prize given to excellent writing, such as a novel,"
-    ],
-    [
-     "poem, or short story."
+     "A literary award is a prize given to excellent writing, such as a novel, poem, or short story."
     ],
     [
      "Chu has worked as a judge for many writing contests."
@@ -62,10 +54,7 @@
      "And he says this year has been especially difficult."
     ],
     [
-     "He estimates that nearly 40 percent of the novel submissions (投稿作品) he"
-    ],
-    [
-     "reviewed this year appeared to be written with AI."
+     "He estimates that nearly 40 percent of the novel submissions (投稿作品) he reviewed this year appeared to be written with AI."
     ]
    ],
    "zh": "朱宥勳估計，他今年評審的小說投稿中，將近四成看起來可能是AI生成的。",
@@ -81,10 +70,7 @@
      "He said it was not always easy to notice."
     ],
     [
-     "Sometimes he would read many stories before realizing that several had the"
-    ],
-    [
-     "same writing style."
+     "Sometimes he would read many stories before realizing that several had the same writing style."
     ],
     [
      "That made judging much harder."
@@ -126,19 +112,13 @@
      "So what should writing contests do?"
     ],
     [
-     "Chu says that starting next year, he will not judge awards unless they"
-    ],
-    [
-     "clearly ban AI-generated work."
+     "Chu says that starting next year, he will not judge awards unless they clearly ban AI-generated work."
     ],
     [
      "He also wants stronger rules (更嚴格的規定)."
     ],
     [
-     "For example, writers could be asked to sign a statement saying their work is"
-    ],
-    [
-     "original (原創的)."
+     "For example, writers could be asked to sign a statement saying their work is original (原創的)."
     ],
     [
      "They could also keep notes or records showing how they created their stories."
@@ -147,13 +127,7 @@
      "AI can help people write."
     ],
     [
-     "But for literary awards, Chu says judges need to know whose creativity they"
-    ],
-    [
-     "are really judging."
-    ],
-    [
-     "---"
+     "But for literary awards, Chu says judges need to know whose creativity they are really judging. ---"
     ]
    ],
    "zh": "學生自己訂AI規則"
@@ -195,10 +169,7 @@
      "Instead, they acted like lawmakers for a weekend."
     ],
     [
-     "Their goal was to create a policy (政策、規定) for how schools should use"
-    ],
-    [
-     "artificial intelligence."
+     "Their goal was to create a policy (政策、規定) for how schools should use artificial intelligence."
     ]
    ],
    "zh": "98名來自美國50個州的高中生齊聚波士頓，一起制定校園AI使用規則。"
@@ -218,38 +189,23 @@
      "What should teachers do if they think someone used AI to cheat (作弊)?"
     ],
     [
-     "After debating and changing their ideas, the students created something"
-    ],
-    [
-     "called the Students First Act."
+     "After debating and changing their ideas, the students created something called the Students First Act."
     ],
     [
      "They voted 82 to 16 to approve it.",
-     "But the Students First Act is not a real"
+     "But the Students First Act is not a real law."
     ],
     [
-     "law."
-    ],
-    [
-     "It is a set of recommendations that school leaders can use when making their"
-    ],
-    [
-     "own AI rules."
+     "It is a set of recommendations that school leaders can use when making their own AI rules."
     ],
     [
      "One of the students' biggest ideas was AI literacy (AI素養)."
     ],
     [
-     "AI literacy means understanding what AI can do, what its risks are (有什麼風險),"
+     "AI literacy means understanding what AI can do, what its risks are (有什麼風險), and how to use it responsibly."
     ],
     [
-     "and how to use it responsibly."
-    ],
-    [
-     "The students said schools should start teaching this as soon as children"
-    ],
-    [
-     "begin using digital devices in class."
+     "The students said schools should start teaching this as soon as children begin using digital devices in class."
     ],
     [
      "They also proposed banning AI during graded tests."
@@ -258,10 +214,7 @@
      "And they said students should not use AI to write their homework."
     ],
     [
-     "However, older students could use it for things such as brainstorming,"
-    ],
-    [
-     "editing, and studying."
+     "However, older students could use it for things such as brainstorming, editing, and studying."
     ]
    ],
    "zh": "學生認為，AI可以幫助學習，但不應該代替學生自己思考。"
@@ -275,37 +228,22 @@
      "AI detectors sometimes make mistakes."
     ],
     [
-     "So if a computer says a student may have used AI improperly (不恰當地使用), the"
-    ],
-    [
-     "students said teachers should investigate (調查) before accusing anyone of"
-    ],
-    [
-     "cheating."
+     "So if a computer says a student may have used AI improperly (不恰當地使用), the students said teachers should investigate (調查) before accusing anyone of cheating."
     ],
     [
      "They also suggested asking students to explain their projects in person."
     ],
     [
-     "That way, teachers can check whether students really understand their own"
+     "That way, teachers can check whether students really understand their own work."
     ],
     [
-     "work."
-    ],
-    [
-     "The students' policy will now be shared with thousands of school leaders"
-    ],
-    [
-     "across the United States."
+     "The students' policy will now be shared with thousands of school leaders across the United States."
     ],
     [
      "It may not be a real law."
     ],
     [
-     "But the people most affected by AI in school are now helping adults decide"
-    ],
-    [
-     "what the rules should be."
+     "But the people most affected by AI in school are now helping adults decide what the rules should be."
     ]
    ],
    "zh": ""
@@ -316,16 +254,10 @@
      "So, in today’s News Bites:"
     ],
     [
-     "Taiwanese writer Chu Yu-hsun says AI-generated writing is making literary"
+     "Taiwanese writer Chu Yu-hsun says AI-generated writing is making literary awards much harder to judge."
     ],
     [
-     "awards much harder to judge."
-    ],
-    [
-     "Starting next year, he says he will only judge contests that clearly ban"
-    ],
-    [
-     "AI-generated entries."
+     "Starting next year, he says he will only judge contests that clearly ban AI-generated entries."
     ]
    ],
    "zh": "",
@@ -340,22 +272,13 @@
      "And,"
     ],
     [
-     "Ninety-eight high school students in the US met in Boston to create their own"
+     "Ninety-eight high school students in the US met in Boston to create their own rules for AI in schools."
     ],
     [
-     "rules for AI in schools."
+     "Their Students First Act says schools should teach AI literacy, ban AI during graded tests, and make sure students still do their own thinking."
     ],
     [
-     "Their Students First Act says schools should teach AI literacy, ban AI during"
-    ],
-    [
-     "graded tests, and make sure students still do their own thinking."
-    ],
-    [
-     "The proposal is not a real law, but it will be shared with school leaders"
-    ],
-    [
-     "across the United States."
+     "The proposal is not a real law, but it will be shared with school leaders across the United States."
     ]
    ],
    "zh": ""
@@ -404,6 +327,5 @@
  "quiz": [],
  "zhSum": "AI寫小說？台灣文學獎遇到新難題",
  "k": 1,
- "show": "nb",
- "rssTitle": "Literature AI & AI Rules for Students"
+ "show": "nb"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-01-23",
- "title": "Danjiang Bridge & Fries on Beach",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/114377779/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-22%2Ff00bebbb-3d03-2e8c-bef9-61f86c6f3531.mp3",
  "dur": 482,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites, more than just a bridge, and a beach meets fast food! And in this episode's News Flash, a phrase for how the world works together.",
+ "rssTitle": "Danjiang Bridge & Fries on Beach",
+ "title": "Danjiang Bridge & Fries on Beach",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "In this episode of News Bites, more than just a bridge, and a beach meets"
-    ],
-    [
-     "fast food!"
+     "In this episode of News Bites, more than just a bridge, and a beach meets fast food!"
     ],
     [
      "And in this episode's News Flash, a phrase for how the world works together."
@@ -68,10 +66,7 @@
      "Now the Danjiang Bridge will open to cars on May 12th."
     ],
     [
-     "When the bridge opens, it will help people travel faster between Tamsui and"
-    ],
-    [
-     "Bali."
+     "When the bridge opens, it will help people travel faster between Tamsui and Bali."
     ],
     [
      "The trip will be shorter and about 25 minutes faster."
@@ -95,10 +90,7 @@
      "And this bridge was made by people from many countries!"
     ],
     [
-     "Parts came from Austria, Italy, Switzerland, and Germany, and engineers came"
-    ],
-    [
-     "from Japan, the UK, and other countries"
+     "Parts came from Austria, Italy, Switzerland, and Germany, and engineers came from Japan, the UK, and other countries"
     ],
     [
      "But before cars go on the bridge, there are lots of fun events."
@@ -107,10 +99,7 @@
      "People can visit the bridge from April 25th to May 9th."
     ],
     [
-     "They can walk across the bridge, watch a parade (遊行) with music, and enjoy"
-    ],
-    [
-     "shows by local art groups."
+     "They can walk across the bridge, watch a parade (遊行) with music, and enjoy shows by local art groups."
     ],
     [
      "There will also be a concert at night."
@@ -274,10 +263,7 @@
      "Sometimes, the sea brings surprises."
     ],
     [
-     "And when it does, people have to work together to keep the beach clean and"
-    ],
-    [
-     "safe."
+     "And when it does, people have to work together to keep the beach clean and safe."
     ]
    ],
    "zh": ""
@@ -291,10 +277,7 @@
      "Danjiang Bridge will open to cars on May 12th."
     ],
     [
-     "When the bridge opens, it will help people travel faster between Tamsui and"
-    ],
-    [
-     "Bali."
+     "When the bridge opens, it will help people travel faster between Tamsui and Bali."
     ],
     [
      "But before cars go on the bridge, there are lots of fun events."
@@ -366,6 +349,5 @@
  "quiz": [],
  "zhSum": "淡江大橋要通車了／薯條淹沒英國海灘",
  "k": 2,
- "show": "nb",
- "rssTitle": "Danjiang Bridge & Fries on Beach"
+ "show": "nb"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-09-23",
- "title": "Kaohsiung Drinks & Ned the Snail",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/108637038/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-22%2F8718991a-2f0e-048b-58f5-6a19aa46605c.mp3",
  "dur": 492,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In today's episode of News Bites, hand-shaken drinks all over this southern city and the quest for love for this unique snail. And for today's News Flash, a word that's in the news for many countries.",
+ "rssTitle": "Kaohsiung Drinks & Ned the Snail",
+ "title": "Kaohsiung Drinks & Ned the Snail",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's episode of News Bites, hand-shaken drinks all over this southern"
-    ],
-    [
-     "city and the quest for love for this unique snail."
+     "In today's episode of News Bites, hand-shaken drinks all over this southern city and the quest for love for this unique snail."
     ],
     [
      "And for today's News Flash, a word that's in the news for many countries."
@@ -48,19 +46,13 @@
      "In Taiwan, people really love hand-shaken drinks (手搖杯)."
     ],
     [
-     "You know - the kind with the cup, the straw, and all the shaking before you"
-    ],
-    [
-     "drink it."
+     "You know - the kind with the cup, the straw, and all the shaking before you drink it."
     ],
     [
      "There are a lot of hand-shaken drink shops in Taiwan."
     ],
     [
-     "In fact, from January to June this year, there were almost 16,000 of these"
-    ],
-    [
-     "drink shops."
+     "In fact, from January to June this year, there were almost 16,000 of these drink shops."
     ],
     [
      "And guess which city had the most?"
@@ -134,10 +126,7 @@
      "If you use your own cup..."
     ],
     [
-     "You stay healthier, help the environment, and sometimes you might a discount"
-    ],
-    [
-     "(折扣) at the shop!"
+     "You stay healthier, help the environment, and sometimes you might a discount (折扣) at the shop!"
     ],
     [
      "You have many options (選項)."
@@ -233,16 +222,10 @@
      "When she saw Ned with his lefty shell, she knew he was special!"
     ],
     [
-     "She gave him the name Ned, after a left-handed character from a cartoon"
+     "She gave him the name Ned, after a left-handed character from a cartoon called \"The Simpsons\"."
     ],
     [
-     "called \"The Simpsons\"."
-    ],
-    [
-     "Now, people all across New Zealand are trying to help Ned find a snail"
-    ],
-    [
-     "friend."
+     "Now, people all across New Zealand are trying to help Ned find a snail friend."
     ],
     [
      "But so far, no lefty snails have been found."
@@ -325,10 +308,7 @@
      "But remember, it's best to bring your own reusable cup or bottle."
     ],
     [
-     "You stay healthier, help the environment, and sometimes you might a discount"
-    ],
-    [
-     "at the shop!"
+     "You stay healthier, help the environment, and sometimes you might a discount at the shop!"
     ]
    ],
    "zh": "",
@@ -400,6 +380,5 @@
  "quiz": [],
  "zhSum": "高雄市手搖飲店居全國之冠／母胎單身 罕見左旋蝸牛尋愛！",
  "k": 2,
- "show": "nb",
- "rssTitle": "Kaohsiung Drinks & Ned the Snail"
+ "show": "nb"
 }

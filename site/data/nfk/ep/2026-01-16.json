@@ -1,20 +1,19 @@
 {
  "date": "2026-01-16",
- "title": "Robot Rabbits Are Saving Florida's Wild Animals",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114034859/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-15%2F10aeaeaa-be23-738d-6160-00c7f6e42df0.mp3",
  "dur": 336,
  "zh": "蟒蛇力氣大又危險，是世界上最大的蛇類之一。有一些蟒蛇甚至長達六公尺！",
  "en": "Pythons are one of the world's biggest snakes. Some are six meters long! They are strong and dangerous.",
+ "rssTitle": "Robot Rabbits Are Saving Florida's Wild Animals",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260115NK.mp3",
+ "title": "Robot Rabbits Are Saving Florida's Wild Animals",
  "story": [
   {
    "paras": [
     [
      "Pythons are one of the world's biggest snakes.",
      "Some are six meters long!",
-     "They"
-    ],
-    [
-     "are strong and dangerous."
+     "They are strong and dangerous."
     ]
    ],
    "zh": "蟒蛇力氣大又危險，是世界上最大的蛇類之一。有一些蟒蛇甚至長達六公尺！"
@@ -37,10 +36,7 @@
     [
      "These pet pythons grew and grew!",
      "People could not take care of them.",
-     "Many put"
-    ],
-    [
-     "their pythons out in the wild."
+     "Many put their pythons out in the wild."
     ]
    ],
    "zh": "這些蟒蛇越長越大，讓人無法照顧，就把蛇送到野外放生。"
@@ -49,15 +45,9 @@
    "paras": [
     [
      "In Florida, a U.S. state, pythons eat many wild animals.",
-     "Florida is worried"
-    ],
-    [
-     "about these animals.",
+     "Florida is worried about these animals.",
      "So it does not want pythons in the wild.",
-     "But pythons are"
-    ],
-    [
-     "hard to find.",
+     "But pythons are hard to find.",
      "It can take ten hours to catch one!"
     ]
    ],
@@ -67,20 +57,11 @@
    "paras": [
     [
      "Now scientists are catching pythons with robots.",
-     "Pythons eat rabbits, so the"
-    ],
-    [
-     "scientists made small robot rabbits.",
+     "Pythons eat rabbits, so the scientists made small robot rabbits.",
      "These robots look like rabbits.",
-     "They"
-    ],
-    [
-     "move like rabbits.",
+     "They move like rabbits.",
      "They are warm like rabbits.",
-     "Pythons think they are real"
-    ],
-    [
-     "rabbits!"
+     "Pythons think they are real rabbits!"
     ]
    ],
    "zh": "蟒蛇會吃兔子，因此科學家做了小小的機器兔，外表跟行為跟體溫都很像真的兔子，所以蟒蛇以為是真正的！"
@@ -220,6 +201,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Robot Rabbits Are Saving Florida's Wild Animals",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260115NK.mp3"
+ "show": "nfk"
 }

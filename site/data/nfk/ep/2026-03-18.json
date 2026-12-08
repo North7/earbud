@@ -1,10 +1,12 @@
 {
  "date": "2026-03-18",
- "title": "Families Cannot Eat Jollof Rice Every Week in Nigeria",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117053925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-17%2F01b25293-3339-31a5-2ccf-daaa570c4699.mp3",
  "dur": 311,
  "zh": "在奈及利亞，很多人都喜歡吃加羅夫飯。這道紅色的菜餚又辣又美味！",
  "en": "In Nigeria, many people love jollof rice. This food is red. It is spicy! It tastes very good.",
+ "rssTitle": "Families Cannot Eat Jollof Rice Every Week in Nigeria",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260317NK.mp3",
+ "title": "Families Cannot Eat Jollof Rice Every Week in Nigeria",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "In Nigeria, many people love jollof rice.",
      "This food is red.",
      "It is spicy!",
-     "It"
-    ],
-    [
-     "tastes very good."
+     "It tastes very good."
     ]
    ],
    "zh": "在奈及利亞，很多人都喜歡吃加羅夫飯。這道紅色的菜餚又辣又美味！"
@@ -24,10 +23,7 @@
    "paras": [
     [
      "Every family's jollof rice is a little different.",
-     "People make it with rice,"
-    ],
-    [
-     "tomatoes, peppers, onion, and spices.",
+     "People make it with rice, tomatoes, peppers, onion, and spices.",
      "They cook it for a long time."
     ]
    ],
@@ -37,10 +33,7 @@
    "paras": [
     [
      "Families eat jollof rice with chicken or beef.",
-     "They also eat it with fried"
-    ],
-    [
-     "plantains."
+     "They also eat it with fried plantains."
     ]
    ],
    "zh": "加羅夫飯通常會搭配雞肉或牛肉一起吃，也會配炸大蕉。"
@@ -53,10 +46,7 @@
     ],
     [
      "But now, jollof rice costs a lot of money.",
-     "Many families cannot eat it every"
-    ],
-    [
-     "week.",
+     "Many families cannot eat it every week.",
      "They cannot eat it every month!"
     ]
    ],
@@ -71,10 +61,7 @@
     [
      "They make it with fish.",
      "They do not make it with tomatoes or chicken.",
-     "This"
-    ],
-    [
-     "rice dish tastes good.",
+     "This rice dish tastes good.",
      "But it is not as tasty as jollof rice."
     ]
    ],
@@ -84,10 +71,7 @@
    "paras": [
     [
      "Families cannot eat jollof rice every week.",
-     "Many families make jollof rice"
-    ],
-    [
-     "and chicken for Christmas now.",
+     "Many families make jollof rice and chicken for Christmas now.",
      "They make it for parties too."
     ]
    ],
@@ -204,6 +188,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Families Cannot Eat Jollof Rice Every Week in Nigeria",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260317NK.mp3"
+ "show": "nfk"
 }

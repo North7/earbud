@@ -1,10 +1,11 @@
 {
  "date": "2024-11-08",
- "title": "Taiwan Sends Two Satellites into Space",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94087195/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-7%2Ff10ea02d-5d5c-f8d9-29f0-eff530e2db72.mp3",
  "dur": 321,
  "zh": "你知道台灣有太空總署 TASA 嗎? 他們會做些很酷的事情。",
  "en": "Taiwan Sends Two Satellites into Space Did you know Taiwan has a space agency? It's called TASA. It does cool things!",
+ "rssTitle": "Taiwan Sends Two Satellites into Space",
+ "title": "Taiwan Sends Two Satellites into Space",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
     [
      "TASA sent two satellites into space.",
      "Satellites go around the Earth.",
-     "They get"
-    ],
-    [
-     "information or help with communication."
+     "They get information or help with communication."
     ]
    ],
    "zh": "TASA 發射了兩枚人造衛星到太空，它們環繞地球，收集各項資料或是協助通訊。"
@@ -33,10 +31,7 @@
    "paras": [
     [
      "The Taiwanese satellites are very small.",
-     "They're thirty centimeters long, ten"
-    ],
-    [
-     "centimeters tall, and ten centimeters wide!"
+     "They're thirty centimeters long, ten centimeters tall, and ten centimeters wide!"
     ]
    ],
    "zh": "這些人造衛星非常小，只有 30 公分長、10 公分高，10 公分寬!"
@@ -45,14 +40,8 @@
    "paras": [
     [
      "TASA paid a company to take the satellites into space.",
-     "One day, the company's"
-    ],
-    [
-     "rocket took off.",
-     "Two and a half hours later, the satellites were going around"
-    ],
-    [
-     "and around the Earth!"
+     "One day, the company's rocket took off.",
+     "Two and a half hours later, the satellites were going around and around the Earth!"
     ]
    ],
    "zh": "TASA 請了一個公司用火箭發射衛星，火箭起飛後短短的 2個半小時，衛星就開始繞著地球轉!"
@@ -61,10 +50,7 @@
    "paras": [
     [
      "Taiwanese companies made these satellites.",
-     "They want to enter the space"
-    ],
-    [
-     "business.",
+     "They want to enter the space business.",
      "If their satellites work well, maybe they can!"
     ]
    ],
@@ -85,10 +71,7 @@
   {
    "paras": [
     [
-     "The other satellite sees if satellites in space are communicating with"
-    ],
-    [
-     "machines on Earth."
+     "The other satellite sees if satellites in space are communicating with machines on Earth."
     ]
    ],
    "zh": "另一個衛星確保太空的衛星與地球通訊良好。"
@@ -232,6 +215,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Taiwan Sends Two Satellites into Space"
+ "show": "nfk"
 }

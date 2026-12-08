@@ -1,10 +1,11 @@
 {
  "date": "2024-11-20",
- "title": "F1 Race Car in Taichung",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94634160/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-19%2F92bf4db6-f84c-7ce1-1d44-d362ed92e5fd.mp3",
  "dur": 325,
  "zh": "台中有一件刺激的事情！一輛超快的賽車在市政路上飆車，吸引六萬人來觀看，是熱鬧的一天！",
  "en": "Something very exciting happened in Taichung. Afast race car raced on Shizheng Road! Sixty thousand people came to watch! It was a fun, noisy day! ...",
+ "rssTitle": "F1 Race Car in Taichung",
+ "title": "F1 Race Car in Taichung",
  "story": [
   {
    "paras": [
@@ -24,10 +25,7 @@
    "paras": [
     [
      "This was Taiwan's first F1 showrun!",
-     "In a showrun, race cars drive on city"
-    ],
-    [
-     "streets.",
+     "In a showrun, race cars drive on city streets.",
      "People are close to the race cars!"
     ]
    ],
@@ -38,21 +36,12 @@
     [
      "But what is an F1 car?",
      "\"F1\" means \"Formula One.\"",
-     "That's a very fast racing"
-    ],
-    [
-     "sport.",
+     "That's a very fast racing sport.",
      "F1 cars are very fast.",
      "They have one seat.",
-     "The cars are open, so F1"
-    ],
-    [
-     "drivers wear a helmet.",
+     "The cars are open, so F1 drivers wear a helmet.",
      "The big, wide tires are outside of the car.",
-     "These cars"
-    ],
-    [
-     "race on racetracks all around the world."
+     "These cars race on racetracks all around the world."
     ],
     [
      "F1 的意思是 Formula"
@@ -64,10 +53,7 @@
    "paras": [
     [
      "For the showrun, Taichung made sure the road was smooth.",
-     "An F1 driver zoomed"
-    ],
-    [
-     "along the road!",
+     "An F1 driver zoomed along the road!",
      "His race car roared!",
      "He made the car spin!"
     ]
@@ -80,14 +66,8 @@
      "He drove three times.",
      "Each time he did more.",
      "He made the car slide!",
-     "His tires"
-    ],
-    [
-     "drew circles on the road!",
-     "He turned very fast, and smoke and fire came from a"
-    ],
-    [
-     "tire!",
+     "His tires drew circles on the road!",
+     "He turned very fast, and smoke and fire came from a tire!",
      "Whoaaaa!"
     ]
    ],
@@ -97,10 +77,7 @@
    "paras": [
     [
      "The showrun was very exciting!",
-     "For people who love F1 cars and racing, it was"
-    ],
-    [
-     "a great day!"
+     "For people who love F1 cars and racing, it was a great day!"
     ]
    ],
    "zh": ""
@@ -212,6 +189,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "F1 Race Car in Taichung"
+ "show": "nfk"
 }

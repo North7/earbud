@@ -1,10 +1,12 @@
 {
  "date": "2026-01-05",
- "title": "Kiwis are birds. They have long beaks and soft feathers. They are the same",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113391920/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-2%2Fc357e1e3-3e28-d2ee-c17c-d5db8a758b74.mp3",
  "dur": 328,
  "zh": "奇異鳥有長長的嘴巴跟柔軟的羽毛。牠們跟雞差不多大，也不會飛行。只有在紐西蘭才見得到奇異鳥喔！",
  "en": "Kiwis are birds. They have long beaks and soft feathers. They are the same size as chickens. They cannot fly. Kiwis live in New Zealand. They do not live in other countries.",
+ "rssTitle": "Kiwis Are Saving Kiwis",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260102NK.mp3",
+ "title": "Kiwis are birds. They have long beaks and soft feathers. They are the same",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "size as chickens.",
      "They cannot fly.",
      "Kiwis live in New Zealand.",
-     "They do not"
-    ],
-    [
-     "live in other countries."
+     "They do not live in other countries."
     ]
    ],
    "zh": "奇異鳥有長長的嘴巴跟柔軟的羽毛。牠們跟雞差不多大，也不會飛行。只有在紐西蘭才見得到奇異鳥喔！"
@@ -46,15 +45,9 @@
    "paras": [
     [
      "Two small animals are not good for them.",
-     "Rats and possums eat bird eggs and"
-    ],
-    [
-     "baby birds.",
+     "Rats and possums eat bird eggs and baby birds.",
      "Possums also eat lots of leaves, flowers, and fruit.",
-     "Now birds"
-    ],
-    [
-     "have fewer places to live.",
+     "Now birds have fewer places to live.",
      "They also have less food."
     ]
    ],
@@ -76,10 +69,7 @@
    "paras": [
     [
      "Grownups and kids want to help kiwis and other birds.",
-     "So they put rat and"
-    ],
-    [
-     "possum traps in gardens, parks, and forests."
+     "So they put rat and possum traps in gardens, parks, and forests."
     ]
    ],
    "zh": "大人跟小孩都一起幫忙，在花園、公園跟森林裡放陷阱捕捉大老鼠跟袋貂！"
@@ -89,10 +79,7 @@
     [
      "The birds need more help.",
      "There are many rats and possums to catch.",
-     "But now"
-    ],
-    [
-     "people in New Zealand see more kiwis and other birds!",
+     "But now people in New Zealand see more kiwis and other birds!",
      "Kiwis are saving kiwis!"
     ]
    ],
@@ -205,6 +192,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Kiwis Are Saving Kiwis",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260102NK.mp3"
+ "show": "nfk"
 }

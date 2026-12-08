@@ -1,10 +1,12 @@
 {
  "date": "2025-01-06",
- "title": "Sailing the Humpback Highway to Help Save Humpbacks",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96545510/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-3%2F8b15c1e5-7c98-964d-5337-bd9abea51b7e.mp3",
  "dur": 327,
  "zh": "毛利人是紐西蘭原住民，座頭鯨對他們很重要，它提供了鯨魚肉、奶、魚油等資源。",
  "en": "The Maori are New Zealand's Indigenous people. Whales are important to them. These very big ocean animals gave the Maori meat, milk, oil, and more.",
+ "rssTitle": "Sailing the Humpback Highway to Help Save Humpbacks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250103NK.mp3",
+ "title": "Sailing the Humpback Highway to Help Save Humpbacks",
  "story": [
   {
    "paras": [
@@ -22,10 +24,7 @@
    "paras": [
     [
      "The Maori went from Polynesia to New Zealand long ago.",
-     "They say whales kept"
-    ],
-    [
-     "them safe on the sea.",
+     "They say whales kept them safe on the sea.",
      "So the Maori are called \"whale riders.\""
     ]
    ],
@@ -35,14 +34,8 @@
    "paras": [
     [
      "Every year, these whales swim from New Zealand to Polynesia.",
-     "They swim one"
-    ],
-    [
-     "thousand six hundred kilometers!",
-     "The way they go is called the \"humpback"
-    ],
-    [
-     "highway.\""
+     "They swim one thousand six hundred kilometers!",
+     "The way they go is called the \"humpback highway.\""
     ]
    ],
    "zh": "每一年，座頭鯨從紐西蘭游到波利尼西亞，總共要游一千六百公里!這條路線被稱為「座頭鯨公路」！"
@@ -51,15 +44,9 @@
    "paras": [
     [
      "One hundred years ago, there were twenty thousand humpback whales.",
-     "There are"
-    ],
-    [
-     "about ten thousand now.",
+     "There are about ten thousand now.",
      "They need to be kept safe.",
-     "The Maori want the world"
-    ],
-    [
-     "to know this."
+     "The Maori want the world to know this."
     ]
    ],
    "zh": "一百年前，有兩萬頭座頭鯨，現在只剩下大約一萬頭。毛利人希望全世界知道，這些鯨魚需要被保護。"
@@ -68,14 +55,8 @@
    "paras": [
     [
      "They sent ten Indigenous women sailors to the humpback highway.",
-     "The sailors"
-    ],
-    [
-     "sailed a small Polynesian ship.",
-     "This kind of ship has been used for thousands"
-    ],
-    [
-     "of years."
+     "The sailors sailed a small Polynesian ship.",
+     "This kind of ship has been used for thousands of years."
     ]
    ],
    "zh": "毛利人派出十個女水手，搭一種有千年歷史的小船，到「座頭鯨公路」。"
@@ -84,10 +65,7 @@
    "paras": [
     [
      "The women took DNA from the humpback highway.",
-     "Now New Zealand scientists can"
-    ],
-    [
-     "find out which whales are swimming there."
+     "Now New Zealand scientists can find out which whales are swimming there."
     ]
    ],
    "zh": "他們收集鯨魚DNA，讓紐西蘭的科學家研究游過那裡的鯨魚。"
@@ -211,6 +189,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Sailing the Humpback Highway to Help Save Humpbacks",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250103NK.mp3"
+ "show": "nfk"
 }

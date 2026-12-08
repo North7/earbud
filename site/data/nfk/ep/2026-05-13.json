@@ -1,26 +1,22 @@
 {
  "date": "2026-05-13",
- "title": "Six-Year-Old Kid Lifts Big Barbell",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119870795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-12%2F43582cdb-ef65-b0f6-2d8a-59ef535b815e.mp3",
  "dur": 331,
  "zh": "很多小朋友喜歡模仿他們爸爸媽媽的行為。這個六歲的小女孩會跟她媽媽一起去健身房，並且跟媽媽一起做力量強化訓練！",
  "en": "Do you like to do what your parents do? Many kids do. One six-year-old girl does. Her mom goes to the gym. So the girl goes, with her mom. Her mom does strength training. So, the girl does!",
+ "rssTitle": "Six-Year-Old Kid Lifts Big Barbell",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260512NK.mp3",
+ "title": "Six-Year-Old Kid Lifts Big Barbell",
  "story": [
   {
    "paras": [
     [
      "Do you like to do what your parents do?",
      "Many kids do.",
-     "One six-year-old girl"
-    ],
-    [
-     "does.",
+     "One six-year-old girl does.",
      "Her mom goes to the gym.",
      "So the girl goes, with her mom.",
-     "Her mom does"
-    ],
-    [
-     "strength training.",
+     "Her mom does strength training.",
      "So, the girl does!"
     ]
    ],
@@ -30,15 +26,9 @@
    "paras": [
     [
      "The girl learned how to lift barbells safely.",
-     "Barbells are long bars with"
-    ],
-    [
-     "circles at the ends.",
+     "Barbells are long bars with circles at the ends.",
      "One day, she wanted to lift a heavy barbell.",
-     "Her mom"
-    ],
-    [
-     "watched."
+     "Her mom watched."
     ]
    ],
    "zh": "槓鈴是一根兩端有圓形鐵片的桿子。在健身房，這個女孩學會了如何安全的舉槓鈴！有一天，她想挑戰一個很重的槓鈴，她的媽媽就在旁邊看著。"
@@ -48,15 +38,9 @@
     [
      "The girl stood in front of the barbell.",
      "She bent down from her hips.",
-     "She bent"
-    ],
-    [
-     "her knees.",
+     "She bent her knees.",
      "Then, she picked up the barbell with her hands.",
-     "She stood and"
-    ],
-    [
-     "lifted it to her hips!"
+     "She stood and lifted it to her hips!"
     ]
    ],
    "zh": "小女孩站在槓鈴前，彎下身體，再彎曲膝蓋，接著用雙手把槓鈴抓起來。她慢慢站直，最後成功把槓鈴舉到臀部的位置！"
@@ -77,10 +61,7 @@
      "Some do squats."
     ],
     [
-     "Squats are like sitting down and then standing up from a chair ... again and"
-    ],
-    [
-     "again!",
+     "Squats are like sitting down and then standing up from a chair ... again and again!",
      "But there is no chair!",
      "Strength training helps make kids stronger."
     ],
@@ -94,10 +75,7 @@
    "paras": [
     [
      "But, if you try strength training, an adult should watch you.",
-     "Then you can"
-    ],
-    [
-     "get stronger safely!"
+     "Then you can get stronger safely!"
     ]
    ],
    "zh": ""
@@ -229,6 +207,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Six-Year-Old Kid Lifts Big Barbell",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260512NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-11-17",
- "title": "Danjiang Lights & Finland Puppies",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/129522577/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2Fc6607d38-29c6-6849-8611-70627ba2d7c6.mp3",
  "dur": 510,
  "zh": "",
  "en": "Hello and welcome back to a brand-new episode of News Bites! In today's news: Danjiang Bridge lights up for the seasons, and Finland puppies help with winter blues. And in today's News Flash, a word for how stuff gets done.",
+ "rssTitle": "Danjiang Lights & Finland Puppies",
+ "title": "Danjiang Lights & Finland Puppies",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's news: Danjiang Bridge lights up for the seasons, and Finland"
-    ],
-    [
-     "puppies help with winter blues."
+     "In today's news: Danjiang Bridge lights up for the seasons, and Finland puppies help with winter blues."
     ],
     [
      "And in today's News Flash, a word for how stuff gets done."
@@ -71,19 +69,13 @@
      "The lights change for the four seasons: spring, summer, autumn and winter."
     ],
     [
-     "In spring and summer, the lights are a mix of green, white and blue, like new"
-    ],
-    [
-     "grass and blue skies."
+     "In spring and summer, the lights are a mix of green, white and blue, like new grass and blue skies."
     ],
     [
      "For autumn, the lights mix in orange and yellow, like falling leaves."
     ],
     [
-     "In winter, there's more red, purple and blue, deep and cozy, like a winter"
-    ],
-    [
-     "night."
+     "In winter, there's more red, purple and blue, deep and cozy, like a winter night."
     ],
     [
      "Four seasons.",
@@ -446,6 +438,5 @@
  "quiz": [],
  "zhSum": "淡江大橋舉辦光雕展演／芬蘭24小時直播六隻小狗生活",
  "k": 2,
- "show": "nb",
- "rssTitle": "Danjiang Lights & Finland Puppies"
+ "show": "nb"
 }

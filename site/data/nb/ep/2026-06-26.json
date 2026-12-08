@@ -1,10 +1,11 @@
 {
  "date": "2026-06-26",
- "title": "Teacher Pressure & Whale Necropolis",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/121968423/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-25%2F5b3e3979-8657-2dff-cddc-8e8fecd97b61.mp3",
  "dur": 482,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites! In today's news: Teachers in Taiwan ask for the right to rest after work, and scientists find a whale graveyard deep in the ocean. And in today's News Flash, our word is: pressure.",
+ "rssTitle": "Teacher Pressure & Whale Necropolis",
+ "title": "Teacher Pressure & Whale Necropolis",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
      "In today's news:"
     ],
     [
-     "Teachers in Taiwan ask for the right to rest after work, and scientists find"
-    ],
-    [
-     "a whale graveyard deep in the ocean."
+     "Teachers in Taiwan ask for the right to rest after work, and scientists find a whale graveyard deep in the ocean."
     ],
     [
      "And in today's News Flash, our word is: pressure."
@@ -74,10 +72,7 @@
      "Many do not receive mental health support (心理支持)."
     ],
     [
-     "Recently, a South Korean TV drama called \"Teach You a Lesson\" became popular"
-    ],
-    [
-     "in Taiwan."
+     "Recently, a South Korean TV drama called \"Teach You a Lesson\" became popular in Taiwan."
     ]
    ],
    "zh": "最近，一部批評學校體制的韓國戲劇在台灣引發廣泛討論。",
@@ -111,20 +106,14 @@
      "This way, schools can focus on education, not on investigations."
     ],
     [
-     "Lawmakers also said teachers should have the right to disconnect (離線權) after"
-    ],
-    [
-     "work."
+     "Lawmakers also said teachers should have the right to disconnect (離線權) after work."
     ],
     [
      "This means teachers do not need to answer calls or messages after work hours."
     ],
     [
      "As one lawmaker said: \"Teachers are also humans.",
-     "They can make mistakes, get"
-    ],
-    [
-     "hurt, and need help.\""
+     "They can make mistakes, get hurt, and need help.\""
     ],
     [
      "The Ministry of Education has already made some small changes."
@@ -169,10 +158,7 @@
   {
    "paras": [
     [
-     "In early 2023, a team of scientists used a special deep-sea submarine (深海潛水艇)"
-    ],
-    [
-     "to explore this area."
+     "In early 2023, a team of scientists used a special deep-sea submarine (深海潛水艇) to explore this area."
     ],
     [
      "They made 32 dives to the ocean floor."
@@ -181,10 +167,7 @@
      "And they found 476 whale fossils (鯨魚化石)."
     ],
     [
-     "They also found five places where whale bodies had recently sunk to the"
-    ],
-    [
-     "bottom."
+     "They also found five places where whale bodies had recently sunk to the bottom."
     ],
     [
      "Scientists have a special name for this."
@@ -239,10 +222,7 @@
      "The deep ocean still holds many secrets."
     ],
     [
-     "And this discovery shows that some of those secrets have been waiting for"
-    ],
-    [
-     "millions of years."
+     "And this discovery shows that some of those secrets have been waiting for millions of years."
     ]
    ],
    "zh": ""
@@ -256,10 +236,7 @@
      "Last week, lawmakers in Taiwan called for changes to help teachers."
     ],
     [
-     "They said teachers face too much pressure from parents and the complaint"
-    ],
-    [
-     "system."
+     "They said teachers face too much pressure from parents and the complaint system."
     ],
     [
      "Lawmakers want teachers to have the right to disconnect after work hours."
@@ -277,10 +254,7 @@
      "And,"
     ],
     [
-     "Scientists discovered a huge underwater graveyard for whales deep in the"
-    ],
-    [
-     "Indian Ocean."
+     "Scientists discovered a huge underwater graveyard for whales deep in the Indian Ocean."
     ],
     [
      "Some whale bones were more than five million years old."
@@ -351,6 +325,5 @@
  "quiz": [],
  "zhSum": "台灣老師的壓力／深海的鯨魚墓地",
  "k": 2,
- "show": "nb",
- "rssTitle": "Teacher Pressure & Whale Necropolis"
+ "show": "nb"
 }

@@ -1,19 +1,18 @@
 {
  "date": "2025-05-26",
- "title": "Japanese Man Sees Taiwan's Most Beautiful Scenery",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103094817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-23%2F70325a13-835a-cce9-7200-1fe245eaaabd.mp3",
  "dur": 318,
  "zh": "一個日本年輕人想看台灣最美麗的風景，所以他跳上腳踏車，要繞台灣一圈。",
  "en": "A young man from Japan visited Taiwan. He wanted to see Taiwan's beautiful scenery. He got on his bike. He wanted to ride all the way around Taiwan.",
+ "rssTitle": "Japanese Man Sees Taiwan's Most Beautiful Scenery",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250523NK.mp3",
+ "title": "Japanese Man Sees Taiwan's Most Beautiful Scenery",
  "story": [
   {
    "paras": [
     [
      "A young man from Japan visited Taiwan.",
-     "He wanted to see Taiwan's beautiful"
-    ],
-    [
-     "scenery.",
+     "He wanted to see Taiwan's beautiful scenery.",
      "He got on his bike.",
      "He wanted to ride all the way around Taiwan."
     ]
@@ -25,10 +24,7 @@
     [
      "But in Yunlin, his tire popped!",
      "He stood on the side of a busy road.",
-     "He"
-    ],
-    [
-     "waited for help."
+     "He waited for help."
     ]
    ],
    "zh": "但腳踏車的輪胎在雲林爆胎了!他只好站在路邊等待幫手。"
@@ -37,10 +33,7 @@
    "paras": [
     [
      "Two people on bikes stopped to help.",
-     "But the two people and the Japanese man"
-    ],
-    [
-     "couldn't understand each other."
+     "But the two people and the Japanese man couldn't understand each other."
     ]
    ],
    "zh": "兩個腳踏車騎士停下來想幫他，但是他們沒辦法跟日本遊客溝通。"
@@ -49,14 +42,8 @@
    "paras": [
     [
      "Then a police officer saw the three people on the side of the road.",
-     "He"
-    ],
-    [
-     "stopped to help.",
-     "But the officer and the Japanese man couldn't understand"
-    ],
-    [
-     "each other."
+     "He stopped to help.",
+     "But the officer and the Japanese man couldn't understand each other."
     ]
    ],
    "zh": "警察看到路邊站了三個人，也停下來幫忙，但警察也沒辦法跟日本遊客溝通。"
@@ -66,10 +53,7 @@
     [
      "They used their hands to talk.",
      "That was hard to understand.",
-     "But they didn't"
-    ],
-    [
-     "give up.",
+     "But they didn't give up.",
      "The officer used an app on his phone.",
      "They talked!"
     ]
@@ -221,6 +205,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Japanese Man Sees Taiwan's Most Beautiful Scenery",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250523NK.mp3"
+ "show": "nfk"
 }

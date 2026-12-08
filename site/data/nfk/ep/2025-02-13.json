@@ -1,19 +1,18 @@
 {
  "date": "2025-02-13",
- "title": "Growing Toilet Paper",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98386994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-12%2F9fb5f8e0-0bbb-91bb-72b6-44f4b1823c2b.mp3",
  "dur": 327,
  "zh": "衛生紙是超級方便的發明，但是你知道嗎?每一年都有 1 百萬棵樹被砍下來做衛生紙!",
  "en": "Toilet paper makes our lives better. But how many trees are cut down for toilet paper every year? One million trees are cut down!",
+ "rssTitle": "Growing Toilet Paper",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250212NK.mp3",
+ "title": "Growing Toilet Paper",
  "story": [
   {
    "paras": [
     [
      "Toilet paper makes our lives better.",
-     "But how many trees are cut down for"
-    ],
-    [
-     "toilet paper every year?",
+     "But how many trees are cut down for toilet paper every year?",
      "One million trees are cut down!"
     ]
    ],
@@ -23,16 +22,10 @@
    "paras": [
     [
      "But in Kenya, some people grow their own toilet paper!",
-     "These people grow one"
-    ],
-    [
-     "kind of plant.",
+     "These people grow one kind of plant.",
      "It is easy to grow.",
      "It grows tall very fast.",
-     "And it has soft"
-    ],
-    [
-     "leaves."
+     "And it has soft leaves."
     ]
    ],
    "zh": "在肯亞，有一些人則自己做衛生紙，他們種植一種長的很快的植物，這種植物有軟軟的葉子。"
@@ -43,10 +36,7 @@
      "The leaves feel nice.",
      "They smell like lemon.",
      "They are strong.",
-     "And they are"
-    ],
-    [
-     "about as big as a toilet paper square.",
+     "And they are about as big as a toilet paper square.",
      "These leaves are easy to use!"
     ]
    ],
@@ -56,10 +46,7 @@
    "paras": [
     [
      "Some people teach others how to grow the plant.",
-     "They think it can help save"
-    ],
-    [
-     "trees.",
+     "They think it can help save trees.",
      "And saving trees helps the Earth!"
     ]
    ],
@@ -69,10 +56,7 @@
    "paras": [
     [
      "But in some places, people cannot grow the plant.",
-     "These plants can start"
-    ],
-    [
-     "growing everywhere.",
+     "These plants can start growing everywhere.",
      "They push out other plants."
     ]
    ],
@@ -94,10 +78,7 @@
    "paras": [
     [
      "But these people like growing their own toilet paper.",
-     "They want to help trees"
-    ],
-    [
-     "and the Earth."
+     "They want to help trees and the Earth."
     ]
    ],
    "zh": "這些肯亞人還是很喜歡自己種植衛生紙，因為他們想幫助地球和樹木。"
@@ -225,6 +206,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Growing Toilet Paper",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250212NK.mp3"
+ "show": "nfk"
 }

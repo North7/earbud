@@ -1,10 +1,11 @@
 {
  "date": "2025-06-12",
- "title": "Dongyin Joins Cittaslow Network & Kirakira Names",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/103968428/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F3e4916be-afbb-25b2-ce0f-bfc32fdfc23f.mp3",
  "dur": 515,
  "zh": "",
  "en": "Hello and welcome to an exciting new episode of News Bites! Coming up in today's news, Dongyin takes it slow, and Japan changes the name game.",
+ "rssTitle": "Dongyin Joins Cittaslow Network & Kirakira Names",
+ "title": "Dongyin Joins Cittaslow Network & Kirakira Names",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Paz Bueno."
     ],
     [
-     "Coming up in today's news, Dongyin takes it slow, and Japan changes the name"
-    ],
-    [
-     "game."
+     "Coming up in today's news, Dongyin takes it slow, and Japan changes the name game."
     ],
     [
      "Stay tuned for more on those stories!"
@@ -108,10 +106,7 @@
      "It's the 7th slow town in Taiwan."
     ],
     [
-     "Other Cittaslow towns in Taiwan include places like Fenglin, Dalin, Sanyi,"
-    ],
-    [
-     "and more."
+     "Other Cittaslow towns in Taiwan include places like Fenglin, Dalin, Sanyi, and more."
     ]
    ],
    "zh": "源起義大利的「國際慢城」，強調放慢生活節奏，已經發展到全球超過三十個國家。"
@@ -152,10 +147,7 @@
     ],
     [
      "\"What's in a name?",
-     "That which we call a rose by any other name would smell as"
-    ],
-    [
-     "sweet\"."
+     "That which we call a rose by any other name would smell as sweet\"."
     ]
    ],
    "zh": "「玫瑰不論以什麼為名，都會一樣芬芳。」",
@@ -244,10 +236,7 @@
      "And many countries have rules for this too."
     ],
     [
-     "In the US state of California, names can only use the 26 letters of the"
-    ],
-    [
-     "alphabet."
+     "In the US state of California, names can only use the 26 letters of the alphabet."
     ],
     [
      "In Germany, they've stopped parents from naming a child \"Gastritis\"(胃炎)."
@@ -352,13 +341,7 @@
      "And that's it for today's episode of News Bites!"
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send your Tasty Tidbit to us at"
-    ],
-    [
-     "newsbites@icrt.com.tw."
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send your Tasty Tidbit to us at newsbites@icrt.com.tw."
     ],
     [
      "You might hear it at the end of an episode!"
@@ -378,6 +361,5 @@
  "quiz": [],
  "zhSum": "馬祖東引獲「國際慢城」認證／日本閃亮亮名字新規範",
  "k": 3,
- "show": "nb",
- "rssTitle": "Dongyin Joins Cittaslow Network & Kirakira Names"
+ "show": "nb"
 }

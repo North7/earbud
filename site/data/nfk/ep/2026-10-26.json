@@ -1,10 +1,12 @@
 {
  "date": "2026-10-26",
- "title": "The Mold Shop",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127936915/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-23%2Fe24a70e8-a360-47c2-66ea-d0b37ee64b90.mp3",
  "dur": 340,
  "zh": "九月的高雄下雨下個不停，整個城市都變得非常潮濕！ 一旦房屋裡的空氣和物品充滿濕氣，就可能造成發霉。",
  "en": "In September, it rained... and rained... and rained. It was very wet in Kaohsiung! When it rains so much, the air in homes can get wet. That makes things in homes wet. When things stay wet, mold can grow.",
+ "rssTitle": "The Mold Shop",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261023NK.mp3",
+ "title": "The Mold Shop",
  "story": [
   {
    "paras": [
@@ -22,10 +24,7 @@
    "paras": [
     [
      "When it rains so much, the air in homes can get wet.",
-     "That makes things in"
-    ],
-    [
-     "homes wet.",
+     "That makes things in homes wet.",
      "When things stay wet, mold can grow."
     ]
    ],
@@ -50,10 +49,7 @@
     [
      "Many people went to a shop.",
      "This shop knows how to clean mold.",
-     "The people"
-    ],
-    [
-     "brought lots of moldy shoes, bags, and jackets."
+     "The people brought lots of moldy shoes, bags, and jackets."
     ]
    ],
    "zh": "在高雄，很多人帶著發霉的鞋子、包包和夾克到一家商店，希望店家能幫忙清除黴菌。"
@@ -62,10 +58,7 @@
    "paras": [
     [
      "Workers at the shop were very, very busy.",
-     "They needed to clean everything"
-    ],
-    [
-     "fast.",
+     "They needed to clean everything fast.",
      "Mold grows and grows!",
      "It gets worse fast."
     ]
@@ -76,15 +69,9 @@
    "paras": [
     [
      "Mold is not good for health.",
-     "The workers wore masks and gloves to clean"
-    ],
-    [
-     "things safely.",
+     "The workers wore masks and gloves to clean things safely.",
      "They washed the moldy things by hand.",
-     "They made sure all the"
-    ],
-    [
-     "mold was gone!"
+     "They made sure all the mold was gone!"
     ]
    ],
    "zh": "黴菌對身體有害，所以員工都會戴著口罩和手套工作，並且確保黴菌完全清掉。"
@@ -93,10 +80,7 @@
    "paras": [
     [
      "So how can you keep mold away?",
-     "Do not leave wet shoes or bags in a closed"
-    ],
-    [
-     "box.",
+     "Do not leave wet shoes or bags in a closed box.",
      "Fresh air helps keep mold away."
     ]
    ],
@@ -106,10 +90,7 @@
    "paras": [
     [
      "The next time it rains a lot, try to keep your things dry!",
-     "Or you might find"
-    ],
-    [
-     "mold on your things too..."
+     "Or you might find mold on your things too..."
     ]
    ],
    "zh": ""
@@ -209,6 +190,5 @@
    "a": 0
   }
  ],
- "rssTitle": "The Mold Shop",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261023NK.mp3"
+ "show": "nfk"
 }

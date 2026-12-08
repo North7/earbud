@@ -1,25 +1,21 @@
 {
  "date": "2025-03-19",
- "title": "Taiwan to Be Green Fuel Station for Planes",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100028519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-18%2F2b212acb-3ab4-6557-60f2-f437af9a962f.mp3",
  "dur": 334,
  "zh": "飛機需要燃料才能起飛，這些燃料產生很多空氣污染。但是你知道嗎? 現在飛機也可以選擇更乾淨的環保燃料!",
  "en": "Planes need fuel to fly. Now planes use fuel that makes the air dirty. It's a fossil fuel. But did you know planes can use new, cleaner fuel? It makes less dirty air!",
+ "rssTitle": "Taiwan to Be Green Fuel Station for Planes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250318NK.mp3",
+ "title": "Taiwan to Be Green Fuel Station for Planes",
  "story": [
   {
    "paras": [
     [
      "Planes need fuel to fly.",
      "Now planes use fuel that makes the air dirty.",
-     "It's a"
-    ],
-    [
-     "fossil fuel.",
+     "It's a fossil fuel.",
      "But did you know planes can use new, cleaner fuel?",
-     "It makes less"
-    ],
-    [
-     "dirty air!"
+     "It makes less dirty air!"
     ]
    ],
    "zh": "飛機需要燃料才能起飛，這些燃料產生很多空氣污染。但是你知道嗎?現在飛機也可以選擇更乾淨的環保燃料!"
@@ -29,10 +25,7 @@
     [
      "Taiwan wants to help!",
      "It's going to use cleaner fuel.",
-     "This fuel is made from"
-    ],
-    [
-     "old cooking oil, wood, and plants.",
+     "This fuel is made from old cooking oil, wood, and plants.",
      "It's better for the Earth."
     ]
    ],
@@ -42,19 +35,10 @@
    "paras": [
     [
      "This year, Taiwan is buying this fuel from other countries.",
-     "The fuel is mixed"
-    ],
-    [
-     "with fossil fuel.",
-     "Taiwan's airlines can use this fuel mix for their planes"
-    ],
-    [
-     "that fly in Taiwan.",
+     "The fuel is mixed with fossil fuel.",
+     "Taiwan's airlines can use this fuel mix for their planes that fly in Taiwan.",
      "Next year, Taiwan will make its own cleaner fuel.",
-     "It's"
-    ],
-    [
-     "trying ways to do this now."
+     "It's trying ways to do this now."
     ]
    ],
    "zh": "今年，台灣從國外買回這種燃料，把它和舊的燃料混在一起使用。明年，台灣也將自己製造新的環保燃料。"
@@ -63,14 +47,8 @@
    "paras": [
     [
      "Taiwan wants all planes to make less dirty air.",
-     "By 2030, it wants Taiwan's"
-    ],
-    [
-     "airlines to use the fuel mix in planes flying to other countries.",
-     "By 2050, it"
-    ],
-    [
-     "wants planes to make very little dirty air!"
+     "By 2030, it wants Taiwan's airlines to use the fuel mix in planes flying to other countries.",
+     "By 2050, it wants planes to make very little dirty air!"
     ]
    ],
    "zh": "台灣希望飛機不再造成空氣污染。到2030年年底，台灣的所有飛機都會改用混和燃料，這樣2050年的天空會很乾淨!"
@@ -79,10 +57,7 @@
    "paras": [
     [
      "What about planes from other countries?",
-     "Well, Taiwan wants them to refuel"
-    ],
-    [
-     "here.",
+     "Well, Taiwan wants them to refuel here.",
      "It wants to become a green fuel station for planes!"
     ]
    ],
@@ -216,6 +191,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Taiwan to Be Green Fuel Station for Planes",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250318NK.mp3"
+ "show": "nfk"
 }

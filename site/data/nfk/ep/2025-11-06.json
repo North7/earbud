@@ -1,20 +1,19 @@
 {
  "date": "2025-11-06",
- "title": "Tomatoes Are Fun in This Town",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110728713/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-5%2F9fb3c88c-82f5-884f-6c7f-f690a26fc2de.mp3",
  "dur": 326,
  "zh": "載著番茄的大卡車正在開往西班牙的一個小鎮。他們要舉辦一場盛大的番茄大戰！",
  "en": "Everyone in a small town in Spain is excited. Big trucks are coming! They are full of tomatoes! It's time for a big tomato fight!",
+ "rssTitle": "Tomatoes Are Fun in This Town",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251105NK.mp3",
+ "title": "Tomatoes Are Fun in This Town",
  "story": [
   {
    "paras": [
     [
      "Everyone in a small town in Spain is excited.",
      "Big trucks are coming!",
-     "They are"
-    ],
-    [
-     "full of tomatoes!",
+     "They are full of tomatoes!",
      "It's time for a big tomato fight!"
     ]
    ],
@@ -24,10 +23,7 @@
    "paras": [
     [
      "Eighty years ago, some kids in the town got mad.",
-     "They threw tomatoes at each"
-    ],
-    [
-     "other!",
+     "They threw tomatoes at each other!",
      "That's how the town's tomato fight started."
     ]
    ],
@@ -50,10 +46,7 @@
     [
      "There's a rule.",
      "Everyone has to squash their tomatoes.",
-     "That way, no one gets"
-    ],
-    [
-     "hurt."
+     "That way, no one gets hurt."
     ]
    ],
    "zh": "番茄大戰有一個規則：所有的番茄都要先壓扁才能丟，這樣才能避免番茄砸傷別人！"
@@ -64,10 +57,7 @@
      "The fun starts!",
      "People squash their tomatoes.",
      "They throw them!",
-     "They get more"
-    ],
-    [
-     "tomatoes!",
+     "They get more tomatoes!",
      "They throw 120 tons of tomatoes!"
     ]
    ],
@@ -79,10 +69,7 @@
      "Wait …",
      "Does this tomato fight waste food?",
      "Nope!",
-     "These tomatoes are not good"
-    ],
-    [
-     "for eating."
+     "These tomatoes are not good for eating."
     ]
    ],
    "zh": "番茄大戰並不會浪費糧食，因為這些番茄本來就不是拿來吃的。"
@@ -92,16 +79,10 @@
     [
      "After one hour, the fight stops.",
      "The town is very red.",
-     "Tomatoes are"
-    ],
-    [
-     "everywhere!",
+     "Tomatoes are everywhere!",
      "Then, fire trucks come.",
      "They clean the streets.",
-     "People take"
-    ],
-    [
-     "showers outside, with their clothes on."
+     "People take showers outside, with their clothes on."
     ]
    ],
    "zh": "一個小時後，番茄大戰結束了！小鎮裡到處都是紅紅的番茄汁。消防車開入小鎮，用水柱把大戰後的街道清洗乾淨！大家也都在戶外穿著衣服把自己洗乾淨。"
@@ -225,6 +206,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Tomatoes Are Fun in This Town",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251105NK.mp3"
+ "show": "nfk"
 }

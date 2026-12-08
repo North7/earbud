@@ -1,10 +1,11 @@
 {
  "date": "2022-09-29",
- "title": "New Flying Car Coming Soon",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679291/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655835-44100-1-dc9fa7b02623724d.mp3",
  "dur": 336,
  "zh": "飛天汽車很酷吧！這台車在陸地跟一般的車子一樣，但它也有翅膀，可以讓它飛起來！ 有一家叫做Samson的公司做了一台叫飛天車，名字叫做「彈簧刀」。它的翅膀可以折疊收起來。 他只有三個輪子，但是可以跟跑車一樣快！在陸地上可以跑到時速200公里，飛起來可以達到時速305公里。 這一台車還有降落傘，如果車子突然壞了也可以安全降落。 有了飛天車，我就不會塞到車了！ 但是它要四百萬台幣，好貴！ 如果汽車都可以飛上天，還需要飛機嗎？ 1. wing 翅膀 My God! That's not a plane in the air. 天哪，那架在空中的不是飛機。 It's a car! 是汽車！ And it has two wings! 它並且還有兩隻翅膀！ 2. fold 折疊 It's folding back the wings now. 它現在把翅膀收起來了。 How amazing! 真驚人！ Wings that can come out and fold back. 翅膀可以打開，收起來。 3. ground 地面 Now it's touching the ground. 現在它碰到地面了。 Let's go take a look. 我們過去瞧瞧。 Hey, I can't run so fast! 我沒辦法跑那麼快！ 4. wheel 車輪 See, it's only got 3 wheels. 你看，它只有三個輪子。 Yeah, one wheel under the nose, and 2 in the back. 對，一個在鼻子下面，兩個在後面。 It really looks like a toy! 真像個玩具呢！ 你想搭乘飛天汽車嗎？一起來讀單字。 wing 翅膀 fold 摺疊 ground 地面 wheel 車輪",
  "en": "Hey students! Do you know what's cool? Flying cars! They can drive on roads like regular cars. But they have wings that let them fly in the air, too! Today, I want to talk about a company called Samson. Samson wants to make a flying car called the Switchblade. When the car flies, the wings swing out from under the car. They fold back when it is on the road, so the wings are hidden. The Switchblade has just three wheels, not four. But it can go really fast, like a sports car. On land, it can travel 200 kilometers an hour. In the air, it can go even faster… 305 kilometers an hour! The Switchblade also comes with a parachute. If the motor stops in the air, the parachute will come out. Then the car can just float down to the ground. It would be great to have a flying car! I would no longer get stuck in traffic jams. But it would be expensive, more than $4 million NT! I don't think I can pay for that. I guess I'll just have to keep taking the MRT. ________________________________ Vocabulary ________________________________ Quiz 1. Where are the wings of the Switchblade hidden? A: On top of the car B: On the sides of the car C: Under the car 2. How fast can the Switchblade travel on land? A: 305 kilometers an hour B: 400 kilometers an hour C: 200 kilometers an hour 3. How many wheels will the Switchblade have? A: 2 B: 3 C: 4 Answers 1. C 2. C 3. B -- Hosting provided by SoundOn",
+ "rssTitle": "New Flying Car Coming Soon",
+ "title": "New Flying Car Coming Soon",
  "story": [
   {
    "paras": [
@@ -12,10 +13,7 @@
      "Hey students!",
      "Do you know what's cool?",
      "Flying cars!",
-     "They can drive on roads"
-    ],
-    [
-     "like regular cars.",
+     "They can drive on roads like regular cars.",
      "But they have wings that let them fly in the air, too!"
     ]
    ],
@@ -25,18 +23,9 @@
    "paras": [
     [
      "Today, I want to talk about a company called Samson.",
-     "Samson wants to make a"
-    ],
-    [
-     "flying car called the Switchblade.",
-     "When the car flies, the wings swing out"
-    ],
-    [
-     "from under the car.",
-     "They fold back when it is on the road, so the wings are"
-    ],
-    [
-     "hidden."
+     "Samson wants to make a flying car called the Switchblade.",
+     "When the car flies, the wings swing out from under the car.",
+     "They fold back when it is on the road, so the wings are hidden."
     ]
    ],
    "zh": "有一家叫做Samson的公司做了一台叫飛天車，名字叫做「彈簧刀」。它的翅膀可以折疊收起來。"
@@ -45,15 +34,9 @@
    "paras": [
     [
      "The Switchblade has just three wheels, not four.",
-     "But it can go really fast,"
-    ],
-    [
-     "like a sports car.",
+     "But it can go really fast, like a sports car.",
      "On land, it can travel 200 kilometers an hour.",
-     "In the air,"
-    ],
-    [
-     "it can go even faster...",
+     "In the air, it can go even faster...",
      "305 kilometers an hour!"
     ]
    ],
@@ -63,10 +46,7 @@
    "paras": [
     [
      "The Switchblade also comes with a parachute.",
-     "If the motor stops in the air,"
-    ],
-    [
-     "the parachute will come out.",
+     "If the motor stops in the air, the parachute will come out.",
      "Then the car can just float down to the ground."
     ]
    ],
@@ -76,10 +56,7 @@
    "paras": [
     [
      "It would be great to have a flying car!",
-     "I would no longer get stuck in"
-    ],
-    [
-     "traffic jams."
+     "I would no longer get stuck in traffic jams."
     ]
    ],
    "zh": "有了飛天車，我就不會塞到車了！"
@@ -223,6 +200,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "New Flying Car Coming Soon"
+ "show": "nfk"
 }

@@ -1,19 +1,18 @@
 {
  "date": "2025-04-29",
- "title": "Whales are Picky Eaters",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101881456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-28%2F6ca7d3b5-3df6-29df-8ab2-03f9f0a0c64d.mp3",
  "dur": 322,
  "zh": "座頭鯨是大型海洋動物，牠們會張開嘴大口吃小魚小蝦，還有其他小動物。",
  "en": "Humpback Whales are big ocean animals. They eat small fish, little shrimp, and other small ocean animals.",
+ "rssTitle": "Whales are Picky Eaters",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250428NK.mp3",
+ "title": "Whales are Picky Eaters",
  "story": [
   {
    "paras": [
     [
      "Humpback Whales are big ocean animals.",
-     "They eat small fish, little shrimp,"
-    ],
-    [
-     "and other small ocean animals."
+     "They eat small fish, little shrimp, and other small ocean animals."
     ]
    ],
    "zh": "座頭鯨是大型海洋動物，牠們會張開嘴大口吃小魚小蝦，還有其他小動物。"
@@ -23,10 +22,7 @@
     [
      "They can't eat big things.",
      "They don't have teeth.",
-     "And their throats are"
-    ],
-    [
-     "small.",
+     "And their throats are small.",
      "Big things can't go in.",
      "So they find small things to eat."
     ]
@@ -37,10 +33,7 @@
    "paras": [
     [
      "One day, a father and son were riding small boats in the ocean.",
-     "They were"
-    ],
-    [
-     "having a great time!",
+     "They were having a great time!",
      "Then something very big came out of the water!"
     ]
    ],
@@ -51,10 +44,7 @@
     [
      "It was a Humpback Whale!",
      "It took the son into its mouth.",
-     "Then it went under"
-    ],
-    [
-     "the water again.",
+     "Then it went under the water again.",
      "That was scary!"
     ]
    ],
@@ -69,10 +59,7 @@
     [
      "He came up out of the water.",
      "He was safe!",
-     "The father and son were very"
-    ],
-    [
-     "surprised!"
+     "The father and son were very surprised!"
     ]
    ],
    "zh": "但這隻鯨魚不吃這麼大的東西，很快放孩子離開，爸爸和孩子都很驚喜他撿回一命!"
@@ -82,10 +69,7 @@
     [
      "The father's video camera was on his boat.",
      "It filmed everything!",
-     "They put the"
-    ],
-    [
-     "video on social media.",
+     "They put the video on social media.",
      "People around the world saw it!"
     ]
    ],
@@ -95,14 +79,8 @@
    "paras": [
     [
      "Scientists think the whale was surprised by the son in its mouth.",
-     "The son"
-    ],
-    [
-     "doesn't want to surprise a whale again.",
-     "He's going to be very careful from"
-    ],
-    [
-     "now on!"
+     "The son doesn't want to surprise a whale again.",
+     "He's going to be very careful from now on!"
     ]
    ],
    "zh": ""
@@ -218,6 +196,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Whales are Picky Eaters",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250428NK.mp3"
+ "show": "nfk"
 }

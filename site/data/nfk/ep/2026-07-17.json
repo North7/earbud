@@ -1,10 +1,12 @@
 {
  "date": "2026-07-17",
- "title": "A Big Beautiful Balloon in a Backyard",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122902564/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-16%2Fefaf7f64-15d4-7c61-d64f-003ada2e38dc.mp3",
  "dur": 344,
  "zh": "熱氣球非常巨大，可以飛到高空。熱氣球下方有一個大籃子，搭載飛行員跟乘客。",
  "en": "Hot air balloons are very big balloons. They go high in the sky. A big basket is under each balloon. A pilot and riders are in it.",
+ "rssTitle": "A Big Beautiful Balloon in a Backyard",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260716NK.mp3",
+ "title": "A Big Beautiful Balloon in a Backyard",
  "story": [
   {
    "paras": [
@@ -24,10 +26,7 @@
     [
      "These balloons need fuel to make hot air.",
      "Hot air goes up.",
-     "With hot air"
-    ],
-    [
-     "inside, the balloons go up!"
+     "With hot air inside, the balloons go up!"
     ],
     [
      "They go high, above trees and houses!",
@@ -45,10 +44,7 @@
     ],
     [
      "Then someone knocked on their door.",
-     "He said a big balloon was in their"
-    ],
-    [
-     "backyard!",
+     "He said a big balloon was in their backyard!",
      "How weird!"
     ]
    ],
@@ -68,10 +64,7 @@
     [
      "The balloon pilot was very good.",
      "The balloon did not hit the house.",
-     "It did"
-    ],
-    [
-     "not hit the trees!"
+     "It did not hit the trees!"
     ]
    ],
    "zh": "這對夫妻趕緊跑到後院，果然看到一顆漂亮的巨大熱氣球！儘管後院很小，技術超高的飛行員倒是沒有撞到房子或是樹木。"
@@ -94,10 +87,7 @@
     [
      "Twelve riders were in the balloon basket.",
      "They were scared.",
-     "But the pilot"
-    ],
-    [
-     "landed safely!"
+     "But the pilot landed safely!"
     ]
    ],
    "zh": "搭乘熱氣球的12名乘客都嚇壞了! 但至少飛行員讓它安全降落，大家都平安無事！"
@@ -205,6 +195,5 @@
    "a": 2
   }
  ],
- "rssTitle": "A Big Beautiful Balloon in a Backyard",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260716NK.mp3"
+ "show": "nfk"
 }

@@ -1,19 +1,18 @@
 {
  "date": "2025-10-16",
- "title": "Japan's Magic Umbrellas",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109708739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-15%2F6d48a903-1a56-0156-4862-d7e88121e835.mp3",
  "dur": 322,
  "zh": "你知道在日本雨傘是有魔法的嗎？",
  "en": "Everyone wants an umbrella on rainy days. But did you know umbrellas can have magic? They do in Japan!",
+ "rssTitle": "Japan's Magic Umbrellas",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251015NK.mp3",
+ "title": "Japan's Magic Umbrellas",
  "story": [
   {
    "paras": [
     [
      "Everyone wants an umbrella on rainy days.",
-     "But did you know umbrellas can have"
-    ],
-    [
-     "magic?",
+     "But did you know umbrellas can have magic?",
      "They do in Japan!"
     ]
    ],
@@ -23,14 +22,8 @@
    "paras": [
     [
      "A long time ago, umbrellas were for very important people there.",
-     "Workers held"
-    ],
-    [
-     "the umbrellas high over these people!",
-     "This showed these people had power in"
-    ],
-    [
-     "their country, or with spirits."
+     "Workers held the umbrellas high over these people!",
+     "This showed these people had power in their country, or with spirits."
     ]
    ],
    "zh": "很久以前，在日本只有重要人物才有人幫他們撐傘。這個象徵他們在國內或者在神鬼之間有權有勢。"
@@ -60,10 +53,7 @@
    "paras": [
     [
      "At one festival there, people spin beautiful umbrellas.",
-     "They say these"
-    ],
-    [
-     "umbrellas take away sickness!"
+     "They say these umbrellas take away sickness!"
     ]
    ],
    "zh": "在日本的一個祭典上，大家會旋轉漂亮的雨傘。據說這些雨傘可以帶走病痛！"
@@ -72,10 +62,7 @@
    "paras": [
     [
      "At another festival, big floats drive in a parade.",
-     "The floats have umbrellas"
-    ],
-    [
-     "on them.",
+     "The floats have umbrellas on them.",
      "People walk under the umbrellas.",
      "They say this brings good luck!"
     ]
@@ -86,10 +73,7 @@
    "paras": [
     [
      "On one island in Japan, people do a dance every two years.",
-     "They dance with"
-    ],
-    [
-     "colorful umbrellas for one night.",
+     "They dance with colorful umbrellas for one night.",
      "This helps spirits go home safely!"
     ]
    ],
@@ -99,10 +83,7 @@
    "paras": [
     [
      "So, when you open an umbrella, look at it.",
-     "Is it full of magic and good luck"
-    ],
-    [
-     "too?"
+     "Is it full of magic and good luck too?"
     ]
    ],
    "zh": ""
@@ -210,6 +191,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Japan's Magic Umbrellas",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251015NK.mp3"
+ "show": "nfk"
 }

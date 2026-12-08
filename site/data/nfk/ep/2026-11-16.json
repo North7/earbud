@@ -1,20 +1,19 @@
 {
  "date": "2026-11-16",
- "title": "Eating Noodles with 1,000 People",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129368279/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F6f22bddb-450c-7037-a5dc-f3c99860da63.mp3",
  "dur": 322,
  "zh": "吃泡麵竟然也能祈福？南投有一間宮廟舉辦了中秋節泡麵祈福活動。你有沒有聽說呢？",
  "en": "Every Mid-Autumn Festival, families eat together. Some eat at home. Some go to a river and eat. Some go to a temple in Nantou and eat. What? This temple is famous for instant noodles. People ask for good luck there. When they get lucky, they go back to the temple. They give thanks with lots of noodles!",
+ "rssTitle": "Eating Noodles with 1000 People",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261113NK.mp3",
+ "title": "Eating Noodles with 1,000 People",
  "story": [
   {
    "paras": [
     [
      "Every Mid-Autumn Festival, families eat together.",
      "Some eat at home.",
-     "Some go"
-    ],
-    [
-     "to a river and eat.",
+     "Some go to a river and eat.",
      "Some go to a temple in Nantou and eat.",
      "What?"
     ],
@@ -24,10 +23,7 @@
     ],
     [
      "When they get lucky, they go back to the temple.",
-     "They give thanks with lots"
-    ],
-    [
-     "of noodles!"
+     "They give thanks with lots of noodles!"
     ]
    ],
    "zh": "吃泡麵竟然也能祈福？南投有一間宮廟舉辦了中秋節泡麵祈福活動。你有沒有聽說呢？"
@@ -37,22 +33,13 @@
     [
      "You can eat these noodles... for free!",
      "There are many kinds.",
-     "You can choose"
-    ],
-    [
-     "the one you want.",
+     "You can choose the one you want.",
      "Then you make your noodles.",
-     "You can get hot water at the"
-    ],
-    [
-     "temple."
+     "You can get hot water at the temple."
     ],
     [
      "A few minutes later, you have a tasty bowl of noodles!",
-     "The hot noodles smell"
-    ],
-    [
-     "good.",
+     "The hot noodles smell good.",
      "Some people say they taste better at the temple."
     ]
    ],
@@ -66,10 +53,7 @@
     ],
     [
      "They had a good time eating noodles together.",
-     "People felt like they were part"
-    ],
-    [
-     "of a big family!"
+     "People felt like they were part of a big family!"
     ]
    ],
    "zh": "今年的活動約有一千人參加，他們覺得一起吃泡麵很有團圓的感覺，好像一個大家庭。你會想參加嗎？宮廟每天都有開放，不用等到明年喔！"
@@ -78,15 +62,9 @@
    "paras": [
     [
      "You do not have to wait for next year's festival.",
-     "The temple is open every"
-    ],
-    [
-     "day.",
+     "The temple is open every day.",
      "You can ask for good luck.",
-     "Then you can eat a nice bowl of hot noodles"
-    ],
-    [
-     "with others!"
+     "Then you can eat a nice bowl of hot noodles with others!"
     ]
    ],
    "zh": ""
@@ -194,6 +172,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Eating Noodles with 1000 People",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261113NK.mp3"
+ "show": "nfk"
 }

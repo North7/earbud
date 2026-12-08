@@ -1,10 +1,12 @@
 {
  "date": "2025-11-05",
- "title": "Saving Eels in England",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110667435/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-4%2Fa74dc4d1-ae9a-d5a5-d8d7-fa97584d2dcf.mp3",
  "dur": 329,
  "zh": "鰻魚長得像蛇，動作也像蛇，但牠們其實是水生動物！",
  "en": "Eels look like snakes. They move like snakes. But they live in water! Eels are very long fish.",
+ "rssTitle": "Saving Eels in England",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251104NK.mp3",
+ "title": "Saving Eels in England",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "Eels look like snakes.",
      "They move like snakes.",
      "But they live in water!",
-     "Eels"
-    ],
-    [
-     "are very long fish."
+     "Eels are very long fish."
     ]
    ],
    "zh": "鰻魚長得像蛇，動作也像蛇，但牠們其實是水生動物！"
@@ -24,10 +23,7 @@
    "paras": [
     [
      "Long ago, rivers in one part of England had many eels!",
-     "People could catch two"
-    ],
-    [
-     "hundred eels in one night!",
+     "People could catch two hundred eels in one night!",
      "But now people can catch one in one night.",
      "Maybe."
     ]
@@ -40,10 +36,7 @@
      "Why?",
      "Rivers are dirty.",
      "Eels cannot find food.",
-     "And they cannot go to other"
-    ],
-    [
-     "rivers for food.",
+     "And they cannot go to other rivers for food.",
      "River walls stop them."
     ],
     [
@@ -57,16 +50,10 @@
    "paras": [
     [
      "Some people are telling others about eels.",
-     "One teacher gives baby eels to"
-    ],
-    [
-     "many schools.",
+     "One teacher gives baby eels to many schools.",
      "The kids give their eels food.",
      "They clean the eel tanks.",
-     "They"
-    ],
-    [
-     "study all about eels.",
+     "They study all about eels.",
      "A few weeks later, the kids put their eels in a river."
     ],
     [
@@ -80,15 +67,9 @@
     [
      "Other people are helping eels find food.",
      "They make big ropes.",
-     "They put them"
-    ],
-    [
-     "on river walls.",
+     "They put them on river walls.",
      "The ropes help eels go over the walls.",
-     "Then they find food in"
-    ],
-    [
-     "other rivers."
+     "Then they find food in other rivers."
     ]
    ],
    "zh": "還有其他人也在想辦法幫助鰻魚覓食。他們在河堤上放繩索，幫助鰻魚跨越河堤，到別的河流吃東西！"
@@ -98,10 +79,7 @@
     [
      "Now more people know eels need help.",
      "And more people are helping.",
-     "Let's hope"
-    ],
-    [
-     "there will be many eels again in England!"
+     "Let's hope there will be many eels again in England!"
     ]
    ],
    "zh": ""
@@ -225,6 +203,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Saving Eels in England",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251104NK.mp3"
+ "show": "nfk"
 }

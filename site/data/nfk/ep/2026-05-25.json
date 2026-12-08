@@ -1,20 +1,19 @@
 {
  "date": "2026-05-25",
- "title": "You Can Fly on a Cute Plane",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120377646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-22%2Fd4629582-bc02-f30c-88e6-e2f11ce37f4d.mp3",
  "dur": 341,
  "zh": "很多大人跟小朋友都喜歡可愛的角色。漫畫書或電玩裡的可愛角色會被印在卡片跟貼紙上，也會被做成玩具！",
  "en": "Many kids like cute characters. Some grownups like them too. Some characters are in comic books or video games. Some are on trading cards and stickers. Many are toys too.",
+ "rssTitle": "You Can Fly on a Cute Plane",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260522NK.mp3",
+ "title": "You Can Fly on a Cute Plane",
  "story": [
   {
    "paras": [
     [
      "Many kids like cute characters.",
      "Some grownups like them too.",
-     "Some characters"
-    ],
-    [
-     "are in comic books or video games.",
+     "Some characters are in comic books or video games.",
      "Some are on trading cards and stickers."
     ],
     [
@@ -32,10 +31,7 @@
     [
      "Japanese cat character on seven planes!",
      "They painted her friends too.",
-     "These"
-    ],
-    [
-     "planes are cute!"
+     "These planes are cute!"
     ]
    ],
    "zh": "因為台灣的航空公司知道大家喜歡這些角色，其中一間公司就把一隻來自日本貓咪的角色跟她的朋友們畫在七架飛機上。這些彩繪過的飛機超級可愛！"
@@ -56,10 +52,7 @@
    "paras": [
     [
      "This year's plane is cute too.",
-     "The airline painted thirteen monster"
-    ],
-    [
-     "characters on it.",
+     "The airline painted thirteen monster characters on it.",
      "One is yellow.",
      "It has round black eyes.",
      "It has red cheeks."
@@ -85,10 +78,7 @@
     [
      "In the plane, the characters are on kids' meal boxes.",
      "How fun!",
-     "They are on"
-    ],
-    [
-     "paper cups, napkins, and other things.",
+     "They are on paper cups, napkins, and other things.",
      "You can buy a pen with them on it too!"
     ]
    ],
@@ -98,10 +88,7 @@
    "paras": [
     [
      "This plane flies to Japan, the U.S., Australia, and New Zealand!",
-     "Have you"
-    ],
-    [
-     "seen these planes?",
+     "Have you seen these planes?",
      "Do you want to fly on them?"
     ]
    ],
@@ -218,6 +205,5 @@
    "a": 1
   }
  ],
- "rssTitle": "You Can Fly on a Cute Plane",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260522NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-04-02",
- "title": "Taiwan Happiness & Blobfish",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/100716607/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-2%2F16d2557a-429f-3d16-adc8-cafd1b2e4247.mp3",
  "dur": 489,
  "zh": "",
  "en": "Hi there. It's time for an all-new episode of News Bites. In today's episode... How happy is Taiwan? And a shape-shifting blob of a fish takes a top spot!",
+ "rssTitle": "Taiwan Happiness & Blobfish",
+ "title": "Taiwan Happiness & Blobfish",
  "story": [
   {
    "paras": [
@@ -45,10 +46,7 @@
      "That's according to the World Happiness Report 2025."
     ],
     [
-     "The report was put together by the United Nations, and scientists at the"
-    ],
-    [
-     "University of Oxford."
+     "The report was put together by the United Nations, and scientists at the University of Oxford."
     ],
     [
      "The report looked at 140 countries around the world."
@@ -82,10 +80,7 @@
      "So, what makes a country happy?"
     ],
     [
-     "The report looks at things like health, money, friends, and kindness"
-    ],
-    [
-     "(仁慈，好心)."
+     "The report looks at things like health, money, friends, and kindness (仁慈，好心)."
     ],
     [
      "And guess what?"
@@ -118,10 +113,7 @@
      "The number of wallets returned (還), was much higher than people thought!"
     ],
     [
-     "In one country, only 23 percent of people thought a stranger would give back"
-    ],
-    [
-     "a lost wallet."
+     "In one country, only 23 percent of people thought a stranger would give back a lost wallet."
     ],
     [
      "But then, over 80 percent of strangers really gave back the lost wallet!"
@@ -130,10 +122,7 @@
      "Of course this is great news!"
     ],
     [
-     "But the researchers also found that people who believed others were kind,"
-    ],
-    [
-     "were happier."
+     "But the researchers also found that people who believed others were kind, were happier."
     ],
     [
      "And another interesting thing..."
@@ -154,10 +143,7 @@
      "It's been years since the pandemic."
     ],
     [
-     "But the report finds that kind acts (行為，舉動) are still 10 percent higher"
-    ],
-    [
-     "than before the pandemic."
+     "But the report finds that kind acts (行為，舉動) are still 10 percent higher than before the pandemic."
     ],
     [
      "So, what can we learn from this?"
@@ -166,10 +152,7 @@
      "Kindness matters!"
     ],
     [
-     "We can all lend a hand and make the world a happier place, one good deed at a"
-    ],
-    [
-     "time."
+     "We can all lend a hand and make the world a happier place, one good deed at a time."
     ]
    ],
    "zh": ""
@@ -180,10 +163,7 @@
      "This fish has a face that could stop traffic."
     ],
     [
-     "A squishy, mushy, funny-looking fish has just won Fish of the Year in New"
-    ],
-    [
-     "Zealand!"
+     "A squishy, mushy, funny-looking fish has just won Fish of the Year in New Zealand!"
     ],
     [
      "The blobfish lives way deep down in the ocean."
@@ -232,19 +212,13 @@
   {
    "paras": [
     [
-     "And now, an environmental group in New Zealand has named the blobfish the"
-    ],
-    [
-     "\"Fish of the Year\"."
+     "And now, an environmental group in New Zealand has named the blobfish the \"Fish of the Year\"."
     ],
     [
      "The group holds a vote (投票) every year."
     ],
     [
-     "It wants people to know more about animals that live in the waters of New"
-    ],
-    [
-     "Zealand."
+     "It wants people to know more about animals that live in the waters of New Zealand."
     ],
     [
      "And this year the blobfish won the most votes!"
@@ -262,10 +236,7 @@
      "That includes the blobfish."
     ],
     [
-     "Sometimes, people pull giant nets across the bottom of the ocean to catch"
-    ],
-    [
-     "fish."
+     "Sometimes, people pull giant nets across the bottom of the ocean to catch fish."
     ],
     [
      "But this net destroys (破壞) everything living on the ocean floor."
@@ -327,16 +298,10 @@
      "And..."
     ],
     [
-     "An environmental group in New Zealand has named the blobfish the \"Fish of the"
+     "An environmental group in New Zealand has named the blobfish the \"Fish of the Year\"."
     ],
     [
-     "Year\"."
-    ],
-    [
-     "The group holds a vote every year because it wants people to know more about"
-    ],
-    [
-     "animals that live in the waters of New Zealand."
+     "The group holds a vote every year because it wants people to know more about animals that live in the waters of New Zealand."
     ],
     [
      "And this year the blobfish won the most votes!"
@@ -368,13 +333,7 @@
      "And that does it for today's episode."
     ],
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -395,6 +354,5 @@
  "quiz": [],
  "zhSum": "全球最快樂國家排名出爐！台灣排名27／「鹹魚」翻身！水滴魚獲選年度之魚",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan Happiness & Blobfish"
+ "show": "nb"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2026-09-09",
- "title": "Watermelons for Good Luck",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125384174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-8%2F761400e9-77cb-57c5-4e25-3b35a0d22a23.mp3",
  "dur": 338,
  "zh": "西瓜除了拿來吃、打成西瓜汁之外，還能做什麼呢？",
  "en": "What can you do with a watermelon? You can eat it. You can make juice with it. Or... you can make it stand to bring good luck! What?",
+ "rssTitle": "Watermelons for Good Luck",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260908NK.mp3",
+ "title": "Watermelons for Good Luck",
  "story": [
   {
    "paras": [
     [
      "What can you do with a watermelon?",
      "You can eat it.",
-     "You can make juice with"
-    ],
-    [
-     "it.",
+     "You can make juice with it.",
      "Or... you can make it stand to bring good luck!",
      "What?"
     ]
@@ -25,20 +24,11 @@
    "paras": [
     [
      "On Dragon Boat Festival Day in Taiwan, people make eggs stand.",
-     "They do this"
-    ],
-    [
-     "at noon.",
+     "They do this at noon.",
      "It is hard!",
-     "But people say making an egg stand brings one year of"
-    ],
-    [
-     "good luck!",
+     "But people say making an egg stand brings one year of good luck!",
      "Well, Pingtung has a Dragon Boat Festival every year.",
-     "Nine years"
-    ],
-    [
-     "ago, the festival started using big watermelons, not eggs!",
+     "Nine years ago, the festival started using big watermelons, not eggs!",
      "Whoa!",
      "Why?"
     ]
@@ -49,18 +39,9 @@
    "paras": [
     [
      "It is because Pingtung is famous for watermelons.",
-     "Pingtung grows more than 60"
-    ],
-    [
-     "percent of Taiwan's watermelon seedlings.",
-     "These are young plants that grow"
-    ],
-    [
-     "from small black watermelon seeds!",
-     "Farmers in many places in Taiwan grow"
-    ],
-    [
-     "watermelons from Pingtung seedlings."
+     "Pingtung grows more than 60 percent of Taiwan's watermelon seedlings.",
+     "These are young plants that grow from small black watermelon seeds!",
+     "Farmers in many places in Taiwan grow watermelons from Pingtung seedlings."
     ]
    ],
    "zh": "這是因為屏東盛產西瓜苗，佔了全台灣的6成以上！各地農夫都來買回去種。"
@@ -69,18 +50,9 @@
    "paras": [
     [
      "Nine years ago, people made 168 watermelons stand at the festival.",
-     "Last"
-    ],
-    [
-     "year, they made 888 watermelons stand.",
-     "This year, they made more than 1,000"
-    ],
-    [
-     "watermelons stand!",
-     "They used plates, water bottles, ice, and more to make"
-    ],
-    [
-     "them stand.",
+     "Last year, they made 888 watermelons stand.",
+     "This year, they made more than 1,000 watermelons stand!",
+     "They used plates, water bottles, ice, and more to make them stand.",
      "There is a lot of good luck this year!"
     ],
     [
@@ -90,10 +62,7 @@
     [
      "Some painted pictures on them.",
      "Some put clothes on them.",
-     "The winner made a"
-    ],
-    [
-     "wax apple fairy with hers.",
+     "The winner made a wax apple fairy with hers.",
      "Pingtung is famous for wax apples too!"
     ]
    ],
@@ -219,6 +188,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Watermelons for Good Luck",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260908NK.mp3"
+ "show": "nfk"
 }

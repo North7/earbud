@@ -1,10 +1,11 @@
 {
  "date": "2026-05-26",
- "title": "Taipei Rodents & Soil-Eating Monkeys",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/120502922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-25%2F55b30926-847e-0b42-041f-320264e717ec.mp3",
  "dur": 538,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! Today, we'll be talking about Taipei's new efforts to fight rodent infestations, and monkeys that have learned a surprising way to deal with junk food. And for News Flash, we'll explain what \"buffer\" means.",
+ "rssTitle": "Taipei Rodents & Soil-Eating Monkeys",
+ "title": "Taipei Rodents & Soil-Eating Monkeys",
  "story": [
   {
    "paras": [
@@ -18,13 +19,7 @@
      "And I'm Jeffrey Mo."
     ],
     [
-     "Today, we'll be talking about Taipei's new efforts to fight rodent"
-    ],
-    [
-     "infestations, and monkeys that have learned a surprising way to deal with"
-    ],
-    [
-     "junk food."
+     "Today, we'll be talking about Taipei's new efforts to fight rodent infestations, and monkeys that have learned a surprising way to deal with junk food."
     ],
     [
      "And for News Flash, we'll explain what \"buffer\" means."
@@ -38,40 +33,25 @@
   {
    "paras": [
     [
-     "Have you ever seen a rat (老鼠) running through a night market or near a"
-    ],
-    [
-     "garbage area?"
+     "Have you ever seen a rat (老鼠) running through a night market or near a garbage area?"
     ],
     [
      "Most people probably don't enjoy seeing rodents (囓齒動物) nearby."
     ],
     [
-     "That's one reason Taipei is increasing efforts to fight rodent infestations"
+     "That's one reason Taipei is increasing efforts to fight rodent infestations (鼠患)."
     ],
     [
-     "(鼠患)."
+     "The city’s Department of Environmental Protection recently launched a new community rodent detection service."
     ],
     [
-     "The city’s Department of Environmental Protection recently launched a new"
-    ],
-    [
-     "community rodent detection service."
-    ],
-    [
-     "Officials say Taiwan still does not have a unified national system for"
-    ],
-    [
-     "measuring rat populations."
+     "Officials say Taiwan still does not have a unified national system for measuring rat populations."
     ],
     [
      "One important method is the \"trap-night\" method."
     ],
     [
-     "In this method, workers place baited traps (誘餌陷阱) before and after pest"
-    ],
-    [
-     "control efforts."
+     "In this method, workers place baited traps (誘餌陷阱) before and after pest control efforts."
     ],
     [
      "Then they compare how many rodents are captured."
@@ -80,10 +60,7 @@
      "The city is also tracking active rat burrows (鼠窩) and reports from residents."
     ],
     [
-     "Officials hope this information will show where infestations are getting"
-    ],
-    [
-     "worse."
+     "Officials hope this information will show where infestations are getting worse."
     ]
    ],
    "zh": "台北市希望透過這些方法，更清楚掌握鼠患狀況。",
@@ -99,10 +76,7 @@
      "The city is also offering free professional rodent inspection services."
     ],
     [
-     "According to the department, Taipei has more than 80 disinfection specialists"
-    ],
-    [
-     "(消毒專員)."
+     "According to the department, Taipei has more than 80 disinfection specialists (消毒專員)."
     ],
     [
      "These workers inspect homes."
@@ -138,16 +112,10 @@
      "Then there is the house mouse (家鼠), the smallest of the three."
     ],
     [
-     "The city says good sanitation (環境衛生) is one of the best ways to reduce rodent"
+     "The city says good sanitation (環境衛生) is one of the best ways to reduce rodent problems."
     ],
     [
-     "problems."
-    ],
-    [
-     "That means cleaning up trash, removing food sources, and blocking entry"
-    ],
-    [
-     "points."
+     "That means cleaning up trash, removing food sources, and blocking entry points."
     ]
    ],
    "zh": ""
@@ -155,10 +123,7 @@
   {
    "paras": [
     [
-     "Today, we have Cutie from Chenggong Elementary School in Changhua County, who"
-    ],
-    [
-     "tells us a bit about herself and her family."
+     "Today, we have Cutie from Chenggong Elementary School in Changhua County, who tells us a bit about herself and her family."
     ],
     [
      "***"
@@ -196,10 +161,7 @@
      "Well, humans aren't the only ones who eat junk food."
     ],
     [
-     "Researchers say monkeys living in Gibraltar have developed a very unusual"
-    ],
-    [
-     "habit."
+     "Researchers say monkeys living in Gibraltar have developed a very unusual habit."
     ],
     [
      "They eat soil after eating snacks from tourists."
@@ -217,10 +179,7 @@
      "Why would they do that?"
     ],
     [
-     "Researchers from Cambridge University believe the soil helps calm upset"
-    ],
-    [
-     "stomachs caused by junk food."
+     "Researchers from Cambridge University believe the soil helps calm upset stomachs caused by junk food."
     ]
    ],
    "zh": "劍橋大學科學家認為，泥土可能有助於減輕猴子的腸胃不適。",
@@ -233,10 +192,7 @@
   {
    "paras": [
     [
-     "Foods like chocolate bars, and ice cream are very different from the monkeys'"
-    ],
-    [
-     "natural diet."
+     "Foods like chocolate bars, and ice cream are very different from the monkeys' natural diet."
     ],
     [
      "Normally, macaques eat herbs, leaves, seeds, and insects."
@@ -248,22 +204,13 @@
      "And that's not always good for monkeys."
     ],
     [
-     "For example, many primates cannot properly digest lactose (乳糖), which is"
+     "For example, many primates cannot properly digest lactose (乳糖), which is found in ice cream and other dairy products (乳製品)."
     ],
     [
-     "found in ice cream and other dairy products (乳製品)."
+     "Scientists think the soil may act like a protective barrier (保護屏障) inside the digestive system."
     ],
     [
-     "Scientists think the soil may act like a protective barrier (保護屏障) inside the"
-    ],
-    [
-     "digestive system."
-    ],
-    [
-     "In other words, it may ‘buffer’ the stomach against irritation caused by"
-    ],
-    [
-     "unhealthy food."
+     "In other words, it may ‘buffer’ the stomach against irritation caused by unhealthy food."
     ]
    ],
    "zh": "泥土也許能減少不健康食物對胃部的刺激。"
@@ -271,52 +218,25 @@
   {
    "paras": [
     [
-     "Researchers also think the dirt may provide minerals and bacteria missing"
+     "Researchers also think the dirt may provide minerals and bacteria missing from junk food."
     ],
     [
-     "from junk food."
+     "Soil-eating increased during busy tourist seasons, suggesting the behavior is linked to human food."
     ],
     [
-     "Soil-eating increased during busy tourist seasons, suggesting the behavior is"
+     "Different monkey groups also seemed to prefer different types of soil, which scientists say may indicate the behavior is cultural (文化性的), not purely instinctive."
     ],
     [
-     "linked to human food."
+     "One researcher explained that junk food may trigger the same evolutionary cravings (演化出的渴望) in monkeys that humans experience."
     ],
     [
-     "Different monkey groups also seemed to prefer different types of soil, which"
+     "Just as humans evolved to seek high-energy foods during difficult times, monkeys may also be attracted to foods high in sugar and fat, even when those foods upset their stomachs."
     ],
     [
-     "scientists say may indicate the behavior is cultural (文化性的), not purely"
+     "Scientists say the behavior shows how animals can adapt (適應) to human environments in surprising ways."
     ],
     [
-     "instinctive."
-    ],
-    [
-     "One researcher explained that junk food may trigger the same evolutionary"
-    ],
-    [
-     "cravings (演化出的渴望) in monkeys that humans experience."
-    ],
-    [
-     "Just as humans evolved to seek high-energy foods during difficult times,"
-    ],
-    [
-     "monkeys may also be attracted to foods high in sugar and fat, even when those"
-    ],
-    [
-     "foods upset their stomachs."
-    ],
-    [
-     "Scientists say the behavior shows how animals can adapt (適應) to human"
-    ],
-    [
-     "environments in surprising ways."
-    ],
-    [
-     "However, experts warn that feeding wildlife can harm animal health and alter"
-    ],
-    [
-     "natural behavior."
+     "However, experts warn that feeding wildlife can harm animal health and alter natural behavior."
     ],
     [
      "So it's a good idea to think twice before sharing snacks with wild animals!"
@@ -333,10 +253,7 @@
      "Taipei is increasing efforts to fight rodent infestations."
     ],
     [
-     "The city is expanding rat tracking methods and offering free home inspections"
-    ],
-    [
-     "to help residents prevent rodent problems."
+     "The city is expanding rat tracking methods and offering free home inspections to help residents prevent rodent problems."
     ]
    ],
    "zh": "",
@@ -351,16 +268,10 @@
      "And,"
     ],
     [
-     "Researchers found that monkeys in Gibraltar eat soil after eating junk food"
+     "Researchers found that monkeys in Gibraltar eat soil after eating junk food from tourists."
     ],
     [
-     "from tourists."
-    ],
-    [
-     "Scientists believe the dirt helps protect the monkeys' digestive systems from"
-    ],
-    [
-     "unhealthy snacks."
+     "Scientists believe the dirt helps protect the monkeys' digestive systems from unhealthy snacks."
     ]
    ],
    "zh": ""
@@ -374,16 +285,10 @@
      "A 'buffer' is something that protects or reduces harmful effects."
     ],
     [
-     "For example, a helmet (安全帽) acts as a buffer to protect your head during a"
+     "For example, a helmet (安全帽) acts as a buffer to protect your head during a fall."
     ],
     [
-     "fall."
-    ],
-    [
-     "In today's monkey story, scientists think soil may help buffer the monkeys'"
-    ],
-    [
-     "stomachs from junk food."
+     "In today's monkey story, scientists think soil may help buffer the monkeys' stomachs from junk food."
     ],
     [
      "You can also use the word ‘buffer’ to mean ‘protect’ or ‘serve as a barrier’."
@@ -394,13 +299,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or an interesting news story you'd like to"
-    ],
-    [
-     "share with us, record your message and send your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw."
+     "If you have a fun fact, a joke or an interesting news story you'd like to share with us, record your message and send your Bite-Sized Break to newsbites@icrt.com.tw."
     ],
     [
      "You might hear it in an episode!"
@@ -420,6 +319,5 @@
  "quiz": [],
  "zhSum": "台北加強防治鼠患／猴子吃土整腸胃",
  "k": 3,
- "show": "nb",
- "rssTitle": "Taipei Rodents & Soil-Eating Monkeys"
+ "show": "nb"
 }

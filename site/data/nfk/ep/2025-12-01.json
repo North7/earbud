@@ -1,20 +1,19 @@
 {
  "date": "2025-12-01",
- "title": "Ice Cream on the Mountain",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111838750/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-28%2F0ace2a1d-9eed-ef98-1f1a-d0a617b22dd3.mp3",
  "dur": 324,
  "zh": "一組登山客爬上了一座美國的高山，他們又熱又累。",
  "en": "Narrator: Hikers hiked up a tall mountain. It is in the U.S. It is four thousand two hundred meters tall. The hikers were tired and hot.",
+ "rssTitle": "Ice Cream on the Mountain",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251128NK.mp3",
+ "title": "Ice Cream on the Mountain",
  "story": [
   {
    "paras": [
     [
      "Narrator: Hikers hiked up a tall mountain.",
      "It is in the U.S.",
-     "It is four"
-    ],
-    [
-     "thousand two hundred meters tall.",
+     "It is four thousand two hundred meters tall.",
      "The hikers were tired and hot."
     ]
    ],
@@ -26,16 +25,10 @@
      "There was a surprise at the top.",
      "It was a big ice cream cone.",
      "Huh?",
-     "No, wait"
-    ],
-    [
-     "…",
+     "No, wait …",
      "It was a man!",
      "He was wearing an ice cream cone costume.",
-     "But it wasn't"
-    ],
-    [
-     "Halloween!"
+     "But it wasn't Halloween!"
     ]
    ],
    "zh": "山頂上有個很大的冰淇淋甜筒！不對，那是一位打扮成甜筒的男子！"
@@ -45,15 +38,9 @@
     [
      "The man had a big bag.",
      "It was twenty-seven kilograms.",
-     "It had lots of ice"
-    ],
-    [
-     "cream sandwiches and ice cream bars!",
+     "It had lots of ice cream sandwiches and ice cream bars!",
      "It had dry ice too.",
-     "This cold, cold ice"
-    ],
-    [
-     "kept the ice cream cold."
+     "This cold, cold ice kept the ice cream cold."
     ]
    ],
    "zh": "那名男子揹著一個很重的大袋子，裡面裝滿了冰淇淋三明治跟冰棒！為了確保冰淇淋不會融化，袋子裡還放了乾冰。"
@@ -69,10 +56,7 @@
     [
      "Narrator: Some kids ran to the ice cream man.",
      "He gave them ice cream.",
-     "The"
-    ],
-    [
-     "kids were very happy!"
+     "The kids were very happy!"
     ]
    ],
    "zh": "登山客高興的歡呼：「哇，是冰淇淋！」一些小朋友開心地跑去找冰淇淋先生，享用美味的冰淇淋！"
@@ -82,16 +66,10 @@
     [
      "The ice cream man is strong.",
      "It is hard to hike up the mountain.",
-     "It is harder"
-    ],
-    [
-     "with a big bag!",
+     "It is harder with a big bag!",
      "But he hikes up and down the mountain.",
      "He hikes fast!",
-     "Maybe"
-    ],
-    [
-     "he wants to get more ice cream!"
+     "Maybe he wants to get more ice cream!"
     ]
    ],
    "zh": "要揹著裝滿冰淇淋的大袋子爬山非常困難。但是冰淇淋先生很強壯，他可以快速地上山又下山！"
@@ -100,10 +78,7 @@
    "paras": [
     [
      "Hikers look for this man now.",
-     "When he is at the top of the mountain, they are"
-    ],
-    [
-     "happier!"
+     "When he is at the top of the mountain, they are happier!"
     ]
    ],
    "zh": "現在，登山客都會期待冰淇淋先生的出現。有冰淇淋先生在山頂上，大家就會很開心！"
@@ -227,6 +202,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Ice Cream on the Mountain",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251128NK.mp3"
+ "show": "nfk"
 }

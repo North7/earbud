@@ -1,10 +1,11 @@
 {
  "date": "2026-01-07",
- "title": "RareNames,Suvivors'Care",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/113577012/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-6%2F92758763-8456-081a-03d3-86769ef0e0c0.mp3",
  "dur": 538,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites: Taichung hosts an event for people with uncommon last names. And, Germany helps pay for Holocaust survivors' home care. And in this episode's News Flash, to contribute.",
+ "rssTitle": "RareNames,Suvivors'Care",
+ "title": "RareNames,Suvivors'Care",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jacob Ingram."
     ],
     [
-     "In this episode of News Bites: Taichung hosts an event for people with"
-    ],
-    [
-     "uncommon last names."
+     "In this episode of News Bites: Taichung hosts an event for people with uncommon last names."
     ],
     [
      "And, Germany helps pay for Holocaust survivors' home care."
@@ -48,10 +46,7 @@
     ],
     [
      "Right!",
-     "Chen is the most common last name in Taiwan, and about 11% of people"
-    ],
-    [
-     "in Taiwan have that last name."
+     "Chen is the most common last name in Taiwan, and about 11% of people in Taiwan have that last name."
     ],
     [
      "And numbers three, four, and five are Huang, Zhang, and Li."
@@ -76,16 +71,10 @@
      "Taichung recently held an event for people with some of those last names."
     ],
     [
-     "It was meant for participants to explore the origins (來源) of those rare"
+     "It was meant for participants to explore the origins (來源) of those rare names and to help them make new connections with each other."
     ],
     [
-     "names and to help them make new connections with each other."
-    ],
-    [
-     "Former Taichung Deputy Mayor Linghu Jung-da (臺中前副市長令狐榮達) said that"
-    ],
-    [
-     "the 100 most common last names in Taiwan make up over 96% of the population."
+     "Former Taichung Deputy Mayor Linghu Jung-da (臺中前副市長令狐榮達) said that the 100 most common last names in Taiwan make up over 96% of the population."
     ],
     [
      "That means, there's only 4% left over for the other names."
@@ -94,10 +83,7 @@
      "Linghu organized the event."
     ],
     [
-     "He said that he started to be interested in this topic because his own last"
-    ],
-    [
-     "name is quite rare."
+     "He said that he started to be interested in this topic because his own last name is quite rare."
     ],
     [
      "More than 80 people attended the event."
@@ -133,19 +119,10 @@
      "For some of them, only one person has them!"
     ],
     [
-     "For example there is only one person each with the last name Pa"
+     "For example there is only one person each with the last name Pa (八)...七八九的八...and Chang (唱) like 唱歌的唱 in Taiwan."
     ],
     [
-     "(八)...七八九的八...and Chang (唱) like 唱歌的唱 in Taiwan."
-    ],
-    [
-     "There's also over one hundred last names in Taiwan that only two people have,"
-    ],
-    [
-     "like Ju (入) as in 入口的入..."
-    ],
-    [
-     "and Hsia (下), which is 下車的下."
+     "There's also over one hundred last names in Taiwan that only two people have, like Ju (入) as in 入口的入... and Hsia (下), which is 下車的下."
     ]
    ],
    "zh": ""
@@ -153,10 +130,7 @@
   {
    "paras": [
     [
-     "In this episode's bite-sized break, we hear from 13-year-old Ivy from Yushan"
-    ],
-    [
-     "Junior High School in Chiayi City."
+     "In this episode's bite-sized break, we hear from 13-year-old Ivy from Yushan Junior High School in Chiayi City."
     ],
     [
      "***BITE-SIZED BREAK***"
@@ -167,16 +141,10 @@
   {
    "paras": [
     [
-     "Maybe some of our listeners have heard about the Holocaust (納粹大屠殺) in"
+     "Maybe some of our listeners have heard about the Holocaust (納粹大屠殺) in school."
     ],
     [
-     "school."
-    ],
-    [
-     "It happened a long time ago, but many victims (受害者) of the Holocaust are"
-    ],
-    [
-     "still alive today."
+     "It happened a long time ago, but many victims (受害者) of the Holocaust are still alive today."
     ],
     [
      "There's an organization called the Claims Conference."
@@ -185,25 +153,16 @@
      "They help victims of the Holocaust to get compensation (賠償) from Germany."
     ],
     [
-     "Recently, Germany announced that it would give more than 1 billion US dollars"
-    ],
-    [
-     "to pay for Holocaust survivors' home care around the world."
+     "Recently, Germany announced that it would give more than 1 billion US dollars to pay for Holocaust survivors' home care around the world."
     ],
     [
      "That's more than they have given in the past."
     ],
     [
-     "The Claims Conference says that the average age (平均年齡) of Holocaust"
+     "The Claims Conference says that the average age (平均年齡) of Holocaust survivors that get home care right now is 88."
     ],
     [
-     "survivors that get home care right now is 88."
-    ],
-    [
-     "Many of them have complicated health problems, like Alzheimer's disease,"
-    ],
-    [
-     "Parkinson's disease, and dementia."
+     "Many of them have complicated health problems, like Alzheimer's disease, Parkinson's disease, and dementia."
     ]
    ],
    "zh": "目前許多生還者罹患一些棘手的慢性疾病，例如阿?海默症、帕金森氏症和失智症。",
@@ -222,10 +181,7 @@
      "They're called \"Righteous rescuers.\""
     ],
     [
-     "That's a group of people that are not Jewish, but risked their lives to save"
-    ],
-    [
-     "Jewish people during the Holocaust."
+     "That's a group of people that are not Jewish, but risked their lives to save Jewish people during the Holocaust."
     ]
    ],
    "zh": "除了大屠殺生還者以外，還有另外一個團體會收到金錢援助；就是志願的拯救人員。這些人不是猶太人，但還是幫助援救猶太受害者。"
@@ -236,46 +192,22 @@
      "And there will also be money to pay for Holocaust education."
     ],
     [
-     "Experts say that there is less awareness (意識) about the Holocaust and more"
+     "Experts say that there is less awareness (意識) about the Holocaust and more and more antisemitism (反猶太主義), so it's very important to keep teaching about the Holocaust."
     ],
     [
-     "and more antisemitism (反猶太主義), so it's very important to keep teaching"
+     "This money will be used to train teachers, do research to learn more, and use new forms of media- like movies and VR- to teach people about the Holocaust."
     ],
     [
-     "about the Holocaust."
+     "Experts say it's very important to invest in (投資) Holocaust education while there are still survivors alive today who can share their experiences."
     ],
     [
-     "This money will be used to train teachers, do research to learn more, and use"
+     "The Claims Conference said before that there are about 200,000 Holocaust survivors still alive today."
     ],
     [
-     "new forms of media- like movies and VR- to teach people about the Holocaust."
+     "One Holocaust survivor who is part of the Claims Conference is called Colette Avital."
     ],
     [
-     "Experts say it's very important to invest in (投資) Holocaust education while"
-    ],
-    [
-     "there are still survivors alive today who can share their experiences."
-    ],
-    [
-     "The Claims Conference said before that there are about 200,000 Holocaust"
-    ],
-    [
-     "survivors still alive today."
-    ],
-    [
-     "One Holocaust survivor who is part of the Claims Conference is called Colette"
-    ],
-    [
-     "Avital."
-    ],
-    [
-     "She says that it's very meaningful that, even 80 years after the Holocaust"
-    ],
-    [
-     "ended, the German government still keeps its responsibility (持續負責任) to"
-    ],
-    [
-     "care for people who suffered during that time."
+     "She says that it's very meaningful that, even 80 years after the Holocaust ended, the German government still keeps its responsibility (持續負責任) to care for people who suffered during that time."
     ]
    ],
    "zh": ""
@@ -355,6 +287,5 @@
  "quiz": [],
  "zhSum": "臺中舉辦稀有姓名的活動／德國將貢獻十億美金 協助照顧納粹大屠殺的生還者",
  "k": 2,
- "show": "nb",
- "rssTitle": "RareNames,Suvivors'Care"
+ "show": "nb"
 }

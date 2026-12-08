@@ -1,10 +1,11 @@
 {
  "date": "2024-10-11",
- "title": "Python Laundromat and Moo Deng",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/92827505/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-10%2F5a7fbd31-0948-db94-c891-465f20b1de14.mp3",
  "dur": 494,
  "zh": "",
  "en": "In today's News Bites: A sssssurprise at the laundromat, and a bouncy new star at a Thai zoo! And in today's Tasty Tidbit…some fun animal puns. If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode! We'll see you next time for an exciting new episode of News Bites!",
+ "rssTitle": "Python Laundromat and Moo Deng",
+ "title": "Python Laundromat and Moo Deng",
  "story": [
   {
    "paras": [
@@ -114,10 +115,7 @@
      "Sixteen people applied to adopt the snake."
     ],
     [
-     "Experts say that people who keep pythons as pets should pay more attention to"
-    ],
-    [
-     "them."
+     "Experts say that people who keep pythons as pets should pay more attention to them."
     ],
     [
      "Pythons are powerful creatures."
@@ -154,10 +152,7 @@
      "The name \"Moo Deng\" means bouncy pork in Thai."
     ],
     [
-     "The adorable (可愛的) hippo has attracted tens of thousands of visitors to"
-    ],
-    [
-     "the zoo."
+     "The adorable (可愛的) hippo has attracted tens of thousands of visitors to the zoo."
     ],
     [
      "How popular was she?"
@@ -169,10 +164,7 @@
      "Moo Deng is helping the zoo make more money."
     ],
     [
-     "The zoo says in September, they made almost $600,000 US dollars from selling"
-    ],
-    [
-     "tickets!"
+     "The zoo says in September, they made almost $600,000 US dollars from selling tickets!"
     ],
     [
      "Moo Deng has many fans in Thailand."
@@ -221,10 +213,7 @@
      "There are only 2,000 to 2,500 left in the world."
     ],
     [
-     "Experts hope that all the love for Moo Deng will help people learn more about"
-    ],
-    [
-     "protecting pygmy hippos."
+     "Experts hope that all the love for Moo Deng will help people learn more about protecting pygmy hippos."
     ]
    ],
    "zh": ""
@@ -235,10 +224,7 @@
      "So, in today's News Bites..."
     ],
     [
-     "Firefighters in Changhua County recently got a report about a big snake in a"
-    ],
-    [
-     "laundromat."
+     "Firefighters in Changhua County recently got a report about a big snake in a laundromat."
     ],
     [
      "The Burmese python was 1.7 meters long!"
@@ -268,10 +254,7 @@
      "The adorable hippo has attracted tens of thousands of visitors to the zoo."
     ],
     [
-     "Experts hope that all the love for Moo Deng will help people learn more about"
-    ],
-    [
-     "protecting pygmy hippos."
+     "Experts hope that all the love for Moo Deng will help people learn more about protecting pygmy hippos."
     ]
    ],
    "zh": ""
@@ -303,13 +286,7 @@
      "And that does it for today's episode of News Bites."
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -330,6 +307,5 @@
  "quiz": [],
  "zhSum": "自助洗衣店蛇出沒／河馬寶寶成為動物園明星",
  "k": 2,
- "show": "nb",
- "rssTitle": "Python Laundromat and Moo Deng"
+ "show": "nb"
 }

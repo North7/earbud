@@ -1,10 +1,12 @@
 {
  "date": "2026-03-06",
- "title": "U.S. Sells Last New Pennies",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116431652/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-5%2F7f3496f3-8ff5-8c23-471f-729e179b410b.mp3",
  "dur": 327,
  "zh": "你有看過美國的錢幣嗎？美國錢叫做美元，一美元等於一百美分。",
  "en": "Have you seen U.S. money? Like Taiwan's money, U.S. money is called \"dollar.\" One U.S. dollar has 100 cents.",
+ "rssTitle": "U.S. Sells Last New Pennies",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260305NK.mp3",
+ "title": "U.S. Sells Last New Pennies",
  "story": [
   {
    "paras": [
@@ -22,10 +24,7 @@
    "paras": [
     [
      "The one-cent coin is called a penny.",
-     "The penny looks a lot like Taiwan's"
-    ],
-    [
-     "one-dollar coin.",
+     "The penny looks a lot like Taiwan's one-dollar coin.",
      "The two coins are brown.",
      "They are about the same size."
     ]
@@ -36,15 +35,9 @@
    "paras": [
     [
      "Some people like coins very much.",
-     "They try to get new coins, old coins, or"
-    ],
-    [
-     "rare coins.",
+     "They try to get new coins, old coins, or rare coins.",
      "Rare means there are almost no others.",
-     "The U.S. stopped making"
-    ],
-    [
-     "pennies in 2025.",
+     "The U.S. stopped making pennies in 2025.",
      "So the last pennies are new and rare."
     ]
    ],
@@ -78,10 +71,7 @@
    "paras": [
     [
      "So how much did these 696 pennies sell for?",
-     "They sold for 530 million Taiwan"
-    ],
-    [
-     "dollars!",
+     "They sold for 530 million Taiwan dollars!",
      "Whoa!"
     ]
    ],
@@ -202,6 +192,5 @@
    "a": 2
   }
  ],
- "rssTitle": "U.S. Sells Last New Pennies",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260305NK.mp3"
+ "show": "nfk"
 }

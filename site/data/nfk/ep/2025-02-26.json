@@ -1,10 +1,12 @@
 {
  "date": "2025-02-26",
- "title": "Man Finds Hero Who Saved Him",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99000022/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-25%2F48769685-d507-cea8-b48c-24c037d7c5c3.mp3",
  "dur": 308,
  "zh": "如果有一個人心臟停止了，你知道怎麼幫他嗎？",
  "en": "Can you help someone whose heart stops?",
+ "rssTitle": "Man Finds Hero Who Saved Him",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250225NK.mp3",
+ "title": "Man Finds Hero Who Saved Him",
  "story": [
   {
    "paras": [
@@ -19,16 +21,10 @@
     [
      "A man was in a restaurant.",
      "But he didn't go there to eat.",
-     "He went there"
-    ],
-    [
-     "because he felt bad.",
+     "He went there because he felt bad.",
      "He wanted someone there to help him.",
      "He sat down.",
-     "Then"
-    ],
-    [
-     "his heart stopped!",
+     "Then his heart stopped!",
      "The man fell onto the floor!"
     ]
    ],
@@ -39,19 +35,13 @@
     [
      "Another man saw him on the floor.",
      "He knew the man was in big trouble.",
-     "He"
-    ],
-    [
-     "pushed on the man's chest.",
+     "He pushed on the man's chest.",
      "One!",
      "Two!",
      "Three!",
      "Four!",
      "Five!",
-     "Then he used a"
-    ],
-    [
-     "machine to start the man's heart again.",
+     "Then he used a machine to start the man's heart again.",
      "He saved the man's life!"
     ]
    ],
@@ -61,10 +51,7 @@
    "paras": [
     [
      "A helicopter took the man to the hospital.",
-     "But that's not the end of the"
-    ],
-    [
-     "story."
+     "But that's not the end of the story."
     ]
    ],
    "zh": "直升機把昏倒的男人送去醫院治療，但故事還沒結束。"
@@ -73,16 +60,10 @@
    "paras": [
     [
      "The man wanted to know who saved him.",
-     "He wanted to know what happened at the"
-    ],
-    [
-     "restaurant.",
+     "He wanted to know what happened at the restaurant.",
      "So he used social media.",
      "And he found the man who saved him!",
-     "Now"
-    ],
-    [
-     "they are good friends."
+     "Now they are good friends."
     ]
    ],
    "zh": "男人清醒後，想找他的救命恩人，透過社群媒體終於如願。現在，這兩個人成了好朋友！"
@@ -92,10 +73,7 @@
     [
      "So, can you help someone whose heart stops?",
      "Most people can't.",
-     "But you can"
-    ],
-    [
-     "learn how to push on someone's chest.",
+     "But you can learn how to push on someone's chest.",
      "It's called CPR.",
      "Maybe you can learn"
     ],
@@ -221,6 +199,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Man Finds Hero Who Saved Him",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250225NK.mp3"
+ "show": "nfk"
 }

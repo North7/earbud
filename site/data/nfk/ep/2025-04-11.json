@@ -1,19 +1,18 @@
 {
  "date": "2025-04-11",
- "title": "A New Way to Wash Your Helmet",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101105868/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-10%2F21b75fa3-e654-3db1-850c-d1e0f4e84ae2.mp3",
  "dur": 315,
  "zh": "搭機車兜風很好玩，但不要忘記戴安全帽哦!",
  "en": "Scooters are fun, let's go for a ride! But, hey, the most important thing is to be safe. Put on a helmet!",
+ "rssTitle": "A New Way to Wash Your Helmet",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250410NK.mp3",
+ "title": "A New Way to Wash Your Helmet",
  "story": [
   {
    "paras": [
     [
      "Scooters are fun, let's go for a ride!",
-     "But, hey, the most important thing is"
-    ],
-    [
-     "to be safe.",
+     "But, hey, the most important thing is to be safe.",
      "Put on a helmet!"
     ]
    ],
@@ -23,10 +22,7 @@
    "paras": [
     [
      "In Taiwan, we wear helmets when we ride scooters.",
-     "Helmets keep us safe in the"
-    ],
-    [
-     "sun, rain, and wind.",
+     "Helmets keep us safe in the sun, rain, and wind.",
      "But they're hot.",
      "They make us sweat."
     ]
@@ -38,10 +34,7 @@
     [
      "Dirty helmets need to be washed.",
      "But washing them isn't easy.",
-     "We can't wash"
-    ],
-    [
-     "them in washing machines for clothes.",
+     "We can't wash them in washing machines for clothes.",
      "So, many of us don't wash our helmets."
     ],
     [
@@ -56,15 +49,9 @@
     [
      "It's important to wash dirty helmets.",
      "There are many germs inside them.",
-     "Germs"
-    ],
-    [
-     "can make little white pieces of skin fall off our heads.",
+     "Germs can make little white pieces of skin fall off our heads.",
      "Eww!",
-     "Germs can make"
-    ],
-    [
-     "little red spots on our heads.",
+     "Germs can make little red spots on our heads.",
      "Dirty helmets can make our heads itch!"
     ]
    ],
@@ -75,15 +62,9 @@
     [
      "Now someone has made a helmet washer!",
      "But it doesn't use water or soap.",
-     "It"
-    ],
-    [
-     "uses light that kills germs.",
+     "It uses light that kills germs.",
      "It also makes smells go away.",
-     "Washing takes"
-    ],
-    [
-     "eight minutes.",
+     "Washing takes eight minutes.",
      "That's fast!"
     ]
    ],
@@ -93,10 +74,7 @@
    "paras": [
     [
      "There are about 400 helmet washers in Taiwan.",
-     "They don't cost much money to"
-    ],
-    [
-     "use."
+     "They don't cost much money to use."
     ]
    ],
    "zh": "全台灣有 400 台洗安全帽機，可以便宜使用，趕快去洗你的臭安全帽吧!"
@@ -221,6 +199,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A New Way to Wash Your Helmet",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250410NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-01-03",
- "title": "Protecting Elderly From Fraud & Urban Crows",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/96507464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-2%2Fd9da84f4-31e9-b625-3d27-44f257c31083.mp3",
  "dur": 512,
  "zh": "",
  "en": "Hi everyone, and welcome to an all new episode of News Bites! Coming up in today's news, fighting scammers, and struggling with crows.",
+ "rssTitle": "Protecting Elderly From Fraud & Urban Crows",
+ "title": "Protecting Elderly From Fraud & Urban Crows",
  "story": [
   {
    "paras": [
@@ -32,10 +33,7 @@
      "Scams (詐騙) are a big problem."
     ],
     [
-     "An anti-scam report says all together, people in Taiwan lost around $239.5"
-    ],
-    [
-     "billion NT to scams over the past year."
+     "An anti-scam report says all together, people in Taiwan lost around $239.5 billion NT to scams over the past year."
     ],
     [
      "That's around 1% of the GDP (國內生產毛額) of Taiwan."
@@ -65,10 +63,7 @@
      "Experts say Taiwan is becoming a \"super-aged society\" (超齡社會)."
     ],
     [
-     "They say scammers target retired elderly people who have financial freedom"
-    ],
-    [
-     "(財富自由)."
+     "They say scammers target retired elderly people who have financial freedom (財富自由)."
     ],
     [
      "They say the scammers usually call after 9am."
@@ -83,19 +78,13 @@
      "And according to a survey..."
     ],
     [
-     "One out of every 10 caregivers say they have seen the elderly person they're"
-    ],
-    [
-     "caring for get scammed."
+     "One out of every 10 caregivers say they have seen the elderly person they're caring for get scammed."
     ],
     [
      "Experts say there are 3 ways to help protect the elderly from scams."
     ],
     [
-     "First, seniors should get tested regularly for cognitive function"
-    ],
-    [
-     "(認知功能障礙評估)."
+     "First, seniors should get tested regularly for cognitive function (認知功能障礙評估)."
     ],
     [
      "This is to make sure that they can still make decisions with a clear mind."
@@ -132,10 +121,7 @@
      "And if a senior falls victim to a scam..."
     ],
     [
-     "Experts say their family should spend extra time with them, and help calm"
-    ],
-    [
-     "them down."
+     "Experts say their family should spend extra time with them, and help calm them down."
     ]
    ],
    "zh": ""
@@ -155,10 +141,7 @@
      "This is actually happening in cities in the United States."
     ],
     [
-     "Tens of thousands of crows, especially during winter time, flock to cities to"
-    ],
-    [
-     "spend the night."
+     "Tens of thousands of crows, especially during winter time, flock to cities to spend the night."
     ],
     [
      "Imagine these black birds flying in."
@@ -227,10 +210,7 @@
      "Others play recordings of distressed (痛苦的，危難的) crow sounds."
     ],
     [
-     "City officials say these methods are non-lethal (非致命性) and they don't"
-    ],
-    [
-     "hurt the crows."
+     "City officials say these methods are non-lethal (非致命性) and they don't hurt the crows."
     ],
     [
      "However, some find these methods cruel (殘酷)."
@@ -252,19 +232,13 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taiwan is becoming a \"super-aged society\", and scammers target retired"
-    ],
-    [
-     "elderly people who have financial freedom."
+     "Taiwan is becoming a \"super-aged society\", and scammers target retired elderly people who have financial freedom."
     ],
     [
      "Experts say people around them can help them identify scam calls."
     ],
     [
-     "And elderly people should have a plan for managing their assets, to help cut"
-    ],
-    [
-     "down the risk of fraud."
+     "And elderly people should have a plan for managing their assets, to help cut down the risk of fraud."
     ]
    ],
    "zh": "",
@@ -276,10 +250,7 @@
   {
    "paras": [
     [
-     "In the US, tens of thousands of crows flock to cities to spend the night,"
-    ],
-    [
-     "especially during winter time."
+     "In the US, tens of thousands of crows flock to cities to spend the night, especially during winter time."
     ],
     [
      "The heat from the cities keeps them warm during cold winters."
@@ -305,10 +276,7 @@
      "**********************"
     ],
     [
-     "And 10-year-old Terry, also from Xingjia Elementary, tells us about the first"
-    ],
-    [
-     "time he saw snow!"
+     "And 10-year-old Terry, also from Xingjia Elementary, tells us about the first time he saw snow!"
     ],
     [
      "**********************"
@@ -317,13 +285,7 @@
      "That's all for today's episode!"
     ],
     [
-     "If you have a fun fact or joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might"
-    ],
-    [
-     "hear it at the end of an episode!"
+     "If you have a fun fact or joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "See you all again tomorrow, for another new episode of News Bites!"
@@ -344,6 +306,5 @@
  "quiz": [],
  "zhSum": "專家提出預防長輩被詐騙的方法／城市裡的烏鴉",
  "k": 2,
- "show": "nb",
- "rssTitle": "Protecting Elderly From Fraud & Urban Crows"
+ "show": "nb"
 }

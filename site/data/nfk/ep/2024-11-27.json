@@ -1,20 +1,18 @@
 {
  "date": "2024-11-27",
- "title": "Taiwan to Stop Dolphin Shows",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94979473/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-26%2Ffa28c7b0-0396-f36d-eaef-871736cf677d.mp3",
  "dur": 311,
  "zh": "你喜歡看海豚表演特技嗎?牠們會玩球、跳躍，甚至用尾巴在水面上走!",
  "en": "Do you like to watch dolphin shows? Dolphins jump together! They play with balls! They walk on water! Yes, they walk on water... with their tails! Dolphins do many tricks in shows!",
+ "rssTitle": "Taiwan to Stop Dolphin Shows",
+ "title": "Taiwan to Stop Dolphin Shows",
  "story": [
   {
    "paras": [
     [
      "Do you like to watch dolphin shows?",
      "Dolphins jump together!",
-     "They play with"
-    ],
-    [
-     "balls!",
+     "They play with balls!",
      "They walk on water!",
      "Yes, they walk on water... with their tails!"
     ],
@@ -28,10 +26,7 @@
    "paras": [
     [
      "Many people like watching dolphin shows.",
-     "They think the shows are exciting"
-    ],
-    [
-     "and fun."
+     "They think the shows are exciting and fun."
     ]
    ],
    "zh": "很多人超愛看海豚秀，覺得那些表演非常有趣!"
@@ -40,15 +35,9 @@
    "paras": [
     [
      "But some people don't like them.",
-     "They think making dolphins do tricks isn't"
-    ],
-    [
-     "good.",
+     "They think making dolphins do tricks isn't good.",
      "They say doing tricks can hurt dolphins.",
-     "Dolphins in the ocean don't do"
-    ],
-    [
-     "these tricks."
+     "Dolphins in the ocean don't do these tricks."
     ]
    ],
    "zh": "但也有人認為，讓海豚表演會傷害牠們，畢竟牠們不是生來就會這些特技。"
@@ -57,10 +46,7 @@
    "paras": [
     [
      "Taiwan protects dolphins and many other ocean animals.",
-     "They are protected"
-    ],
-    [
-     "because there aren't many of these animals."
+     "They are protected because there aren't many of these animals."
     ]
    ],
    "zh": "台灣努力保護海豚跟其他海洋生物，因為牠們數量不多。"
@@ -73,10 +59,7 @@
     ],
     [
      "Soon, dolphin shows will stop in Taiwan!",
-     "So places that have dolphin shows"
-    ],
-    [
-     "are changing."
+     "So places that have dolphin shows are changing."
     ]
    ],
    "zh": "現在新的規定禁止保育類動物公開表演，所以海豚秀將會退出台灣!"
@@ -85,14 +68,8 @@
    "paras": [
     [
      "One place will help dolphins.",
-     "It will also teach people about dolphins and"
-    ],
-    [
-     "other ocean animals.",
-     "At another place, people are learning about dolphins'"
-    ],
-    [
-     "bodies and their lives in the ocean."
+     "It will also teach people about dolphins and other ocean animals.",
+     "At another place, people are learning about dolphins' bodies and their lives in the ocean."
     ]
    ],
    "zh": "有興趣的小朋友，也可以到台灣一些地方，學習關於海豚的身體結構，以及牠們在海洋生活的知識。"
@@ -101,10 +78,7 @@
    "paras": [
     [
      "People will learn more about dolphins.",
-     "And they'll learn dolphins are"
-    ],
-    [
-     "exciting and fun - with no tricks!"
+     "And they'll learn dolphins are exciting and fun - with no tricks!"
     ]
    ],
    "zh": ""
@@ -216,6 +190,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Taiwan to Stop Dolphin Shows"
+ "show": "nfk"
 }

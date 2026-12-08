@@ -1,10 +1,12 @@
 {
  "date": "2026-06-30",
- "title": "Two Brothers Make a Change",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122134470/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-29%2Fbe16df4a-c100-ea80-ddb7-96f96b508c0c.mp3",
  "dur": 339,
  "zh": "在印度，很多人燒垃圾，導致空氣變得很髒。有一對兄弟住在印度的大城市裡，髒空氣讓哥哥經常咳嗽。",
  "en": "Two brothers lived in a big city in India. Lots of people burn trash there. That makes the air dirty. The dirty air made the older brother cough a lot.",
+ "rssTitle": "Two Brothers Make a Change",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260629NK.mp3",
+ "title": "Two Brothers Make a Change",
  "story": [
   {
    "paras": [
@@ -24,10 +26,7 @@
     [
      "A big mountain of trash is near their city.",
      "It had a fire!",
-     "The air got"
-    ],
-    [
-     "dirtier!",
+     "The air got dirtier!",
      "That made the older brother cough and cough..."
     ]
    ],
@@ -37,21 +36,12 @@
    "paras": [
     [
      "The brothers were fourteen and eleven years old.",
-     "They wanted to make a"
-    ],
-    [
-     "change.",
+     "They wanted to make a change.",
      "They wanted a better world.",
      "They wanted cleaner air!",
-     "The brothers"
-    ],
-    [
-     "started to recycle trash.",
+     "The brothers started to recycle trash.",
      "But they did not have a lot to recycle.",
-     "So they"
-    ],
-    [
-     "asked people for trash!"
+     "So they asked people for trash!"
     ]
    ],
    "zh": "14歲跟11歲的兄弟決定要改變現況！為了讓空氣變乾淨，他們想要回收垃圾。他們開始挨家挨戶請居民提供可以回收的物品。"
@@ -60,10 +50,7 @@
    "paras": [
     [
      "At first, they got trash from fifteen homes.",
-     "Now, seven years later, they get"
-    ],
-    [
-     "trash from thirty thousand homes, schools, and businesses!"
+     "Now, seven years later, they get trash from thirty thousand homes, schools, and businesses!"
     ]
    ],
    "zh": "一開始，他們只從十五戶家庭回收垃圾。七年之後，他們總共從三萬戶家庭、學校和企業回收垃圾！"
@@ -72,19 +59,10 @@
    "paras": [
     [
      "The brothers made a group.",
-     "Its workers sort many kinds of paper, plastics,"
-    ],
-    [
-     "glass, metal, and e-waste.",
+     "Its workers sort many kinds of paper, plastics, glass, metal, and e-waste.",
      "That makes recycling easier.",
-     "The brothers have"
-    ],
-    [
-     "recycled one and a half million kilograms of trash!",
-     "Their work has won big"
-    ],
-    [
-     "awards."
+     "The brothers have recycled one and a half million kilograms of trash!",
+     "Their work has won big awards."
     ]
    ],
    "zh": "這對兄弟成立了一個組織，工作人員進行垃圾分類，讓回收更有效率。他們到現在已經回收了一百五十萬公斤的垃圾，也獲得許多重要獎項的肯定。"
@@ -94,10 +72,7 @@
     [
      "Kids can make changes for a better world.",
      "The brothers made a change.",
-     "Can you"
-    ],
-    [
-     "make one too?"
+     "Can you make one too?"
     ]
    ],
    "zh": ""
@@ -213,6 +188,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Two Brothers Make a Change",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260629NK.mp3"
+ "show": "nfk"
 }

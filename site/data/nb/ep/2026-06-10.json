@@ -1,10 +1,11 @@
 {
  "date": "2026-06-10",
- "title": "NZ Otter & Astronaut Gym",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/121222899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-9%2F73330f56-adf1-094f-17c0-13cc2448cf63.mp3",
  "dur": 519,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today’s episode, an \"otterly\" amazing journey, and keeping fit in space. And in today's News Flash, a phrase for something bad about to happen.",
+ "rssTitle": "NZ Otter & Astronaut Gym",
+ "title": "NZ Otter & Astronaut Gym",
  "story": [
   {
    "paras": [
@@ -71,10 +72,7 @@
      "It loves clean, fresh water!"
     ],
     [
-     "And the Asian small-clawed otter is listed as Vulnerable on a very important"
-    ],
-    [
-     "list called the IUCN Red List."
+     "And the Asian small-clawed otter is listed as Vulnerable on a very important list called the IUCN Red List."
     ],
     [
      "That means the species is at risk (受到威脅)."
@@ -168,10 +166,7 @@
      "Even when we are still (不動)..."
     ],
     [
-     "Our bones and muscles are always working, always pushing against gravity to"
-    ],
-    [
-     "keep us upright."
+     "Our bones and muscles are always working, always pushing against gravity to keep us upright."
     ]
    ],
    "zh": "在地球上，我們的骨骼和肌肉無時無刻都在對抗地心引力，讓我們保持直立。",
@@ -217,10 +212,7 @@
      "It's absolutely necessary (必須)!"
     ],
     [
-     "Right now on the International Space Station, astronauts spend about two"
-    ],
-    [
-     "hours every day exercising."
+     "Right now on the International Space Station, astronauts spend about two hours every day exercising."
     ],
     [
      "Scientists in the UK made a new machine."
@@ -265,10 +257,7 @@
      "And then...it dives downward at just the right angle."
     ],
     [
-     "And for about 22 seconds... everything inside the plane becomes weightless"
-    ],
-    [
-     "(無重力的)!"
+     "And for about 22 seconds... everything inside the plane becomes weightless (無重力的)!"
     ],
     [
      "People float!"
@@ -289,10 +278,7 @@
      "The plane does this over and over again..."
     ],
     [
-     "Giving scientists just 22 seconds each time to test HIFIm and collect data"
-    ],
-    [
-     "(收集數據)."
+     "Giving scientists just 22 seconds each time to test HIFIm and collect data (收集數據)."
     ],
     [
      "Astronauts say they are really excited."
@@ -345,25 +331,16 @@
      "And…"
     ],
     [
-     "Scientists in the UK made a new machine called HIFIm, to help astronauts"
+     "Scientists in the UK made a new machine called HIFIm, to help astronauts exercise."
     ],
     [
-     "exercise."
-    ],
-    [
-     "They tested HIFIm using a special plane that flies really high, then dives"
-    ],
-    [
-     "down."
+     "They tested HIFIm using a special plane that flies really high, then dives down."
     ],
     [
      "And for about 22 seconds... everything inside the plane becomes weightless!"
     ],
     [
-     "This gives scientists just 22 seconds each time to test HIFIm and collect"
-    ],
-    [
-     "data."
+     "This gives scientists just 22 seconds each time to test HIFIm and collect data."
     ]
    ],
    "zh": ""
@@ -420,6 +397,5 @@
  "quiz": [],
  "zhSum": "小爪水獺「香橙」跨海展開新生活／太空人也要運動",
  "k": 2,
- "show": "nb",
- "rssTitle": "NZ Otter & Astronaut Gym"
+ "show": "nb"
 }

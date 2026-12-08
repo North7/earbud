@@ -1,10 +1,11 @@
 {
  "date": "2026-10-28",
- "title": "Red Panda & Queen Jet",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/128164514/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-27%2Fec1a2fa9-f3fb-0d4c-ef5a-0b9650dc2c8a.mp3",
  "dur": 511,
  "zh": "",
  "en": "Hi there, it’s time for an all-new episode of News Bites. In this episode, a red panda gets comfy, and a queen takes to the skies. And in this episode’s News Flash, a word for doing it alone.",
+ "rssTitle": "Red Panda & Queen Jet",
+ "title": "Red Panda & Queen Jet",
  "story": [
   {
    "paras": [
@@ -215,10 +216,7 @@
      "Her very first solo flight in a fighter jet."
     ],
     [
-     "Queen Suthida is now the first sitting queen in the world to pilot a fighter"
-    ],
-    [
-     "jet."
+     "Queen Suthida is now the first sitting queen in the world to pilot a fighter jet."
     ]
    ],
    "zh": "素提達王后成為全世界第一位駕駛超音速戰鬥機的在位王后。",
@@ -350,10 +348,7 @@
      "Queen Suthida of Thailand flew a JAS 39C Gripen."
     ],
     [
-     "A Gripen is a very powerful fighter jet that flies at about twice the speed"
-    ],
-    [
-     "of sound."
+     "A Gripen is a very powerful fighter jet that flies at about twice the speed of sound."
     ],
     [
      "The queen is now the first sitting queen in the world to pilot a fighter jet."
@@ -409,6 +404,5 @@
  "quiz": [],
  "zhSum": "小貓熊「奇奇」從台北到新加坡亮相／泰國王后自駕超音速戰鬥機",
  "k": 2,
- "show": "nb",
- "rssTitle": "Red Panda & Queen Jet"
+ "show": "nb"
 }

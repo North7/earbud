@@ -1,24 +1,19 @@
 {
  "date": "2024-10-14",
- "title": "The Moon Water Contest",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92881815/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-11%2Fd10920cd-eefd-507b-22b8-6c68cd38287d.mp3",
  "dur": 323,
  "zh": "",
  "en": "The Moon Water Contest In this episode, we explore the exciting race to make moon water! Learn how scientists are trying to turn dirty moon ice into clean water with help from a contest hosted by the UK and Canadian space agencies.",
+ "rssTitle": "The Moon Water Contest",
+ "title": "The Moon Water Contest",
  "story": [
   {
    "paras": [
     [
      "In Taiwan, we can drink water from deep in the sea.",
-     "How about water from the"
-    ],
-    [
-     "moon?",
+     "How about water from the moon?",
      "Scientists are working hard to make moon water!",
-     "But we will need to go"
-    ],
-    [
-     "to the moon to drink it."
+     "But we will need to go to the moon to drink it."
     ]
    ],
    "zh": "我們可以從海底提煉飲用水，那從月亮可不可以呢? 科學家正試著做出月球的水。"
@@ -27,10 +22,7 @@
    "paras": [
     [
      "The UK and Canadian space agencies are having a contest.",
-     "They want ideas to"
-    ],
-    [
-     "make clean water from dirty moon ice."
+     "They want ideas to make clean water from dirty moon ice."
     ]
    ],
    "zh": "英國跟加拿大共同舉辦一項比賽，看誰能從髒髒的月亮冰塊，弄到乾淨的水。"
@@ -40,14 +32,8 @@
     [
      "Ten groups want to win the contest.",
      "Each group has a different idea.",
-     "Each"
-    ],
-    [
-     "group got more than one million Taiwan dollars.",
-     "The money helps them work on"
-    ],
-    [
-     "their ideas.",
+     "Each group got more than one million Taiwan dollars.",
+     "The money helps them work on their ideas.",
      "Some ideas use sunlight, mirrors, or diamonds!"
     ]
    ],
@@ -57,10 +43,7 @@
    "paras": [
     [
      "Making clean water on the moon is important.",
-     "The US space agency will make a"
-    ],
-    [
-     "moon base soon.",
+     "The US space agency will make a moon base soon.",
      "Astronauts will live and work in the base."
     ]
    ],
@@ -79,14 +62,8 @@
    "paras": [
     [
      "With clean water, astronauts can grow food too!",
-     "And they can live on the moon"
-    ],
-    [
-     "for a long time.",
-     "Maybe the best moon water machine from the contest will be"
-    ],
-    [
-     "there!"
+     "And they can live on the moon for a long time.",
+     "Maybe the best moon water machine from the contest will be there!"
     ]
    ],
    "zh": "這項比賽的贏家所發明的機器，也許會登上月球!有水之後，太空人就可以住在那裏很久，還可以種植農作物!"
@@ -224,6 +201,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "The Moon Water Contest"
+ "show": "nfk"
 }

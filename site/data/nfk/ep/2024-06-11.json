@@ -1,24 +1,19 @@
 {
  "date": "2024-06-11",
- "title": "Man Runs Across Africa",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679104/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655647-44100-2-a9ac8df18512bcc5.mp3",
  "dur": 314,
  "zh": "K*News for Kids 文字檔 (國小) 馬拉松是一種長跑的運動，全程差不多42公里。很多人從來沒有跑過馬拉松，但有一個人一年內跑了385場馬拉松! 這位英國男子從非洲的最南端跑到最北部，一共經過16個國家。 跑步的過程遇到許多困難，有人偷了他的錢包跟手機，他也曾經吃壞肚子。在撒哈拉沙漠，他還遇到沙塵暴跟暴風雪。 全世界的人都因為他捐款給兩家慈善機構，一家幫助無家可歸的青少年，另一家幫助撒哈拉沙漠的原住民，募款金額超過100萬英鎊，相當於4200多萬台幣。 長跑一萬六千多公里，不只是挑戰自我，也是為了做善事募款。 1.    sick 生病 Hey, there's a marathon in Taipei next month! 台北下個月有馬拉松! Last time you ran a marathon, you came back on the MRT. 上次你跑馬拉松，是坐捷運回來的。 That's because I got sick.那是因為我生病了。 2.    kilometer 公里 From running too hard.因為你跑太用力。 From eating too much. 因為我吃太多。 This time I'll join the beginner's group. 這回我要加入初學者那一組。 That's still 10 kilometers. 那還是有十公里。 3.    less than 少於 No, it's less than that. It's 5 kilometers.不到那麼多，只有五公里。 Five?! You might as well walk. 五公里?乾脆用走的好了。 4.    never 絕不 I'd never do that. I'd run all the way. 我絕不會那麼做。我會全部用跑的。 你還記得今天的單字嗎? sick生病 kilometer公里 less than少於 never絕不",
  "en": "________________________________ Marathons are very long runs. They're about 42 kilometers long! Many people never run a marathon. But one British man ran 385 marathons in less than a year! This British man ran in Africa. He ran from the most southern place to the most northern place. He ran through 16 countries. He had some problems during the run. Somebody stole his money and phone. He got very sick from eating some bad food. In the Sahara desert, he ran in sandstorms and… snowstorms! The man ran for two charities. One charity helps young people who have no homes. The other helps Indigenous people in the Sahara desert. People around the world gave them money because he ran. They gave over one million British pounds. That's over $42 million Taiwan dollars! This man ran across Africa to help people. What a great guy! ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1.    What did the man do? a.    Ran in South America b.    Ran in different marathons c.    Ran through 16 countries 2.    Why did the man run? a.    To become rich b.    To write a book about running c.    To help people 3.    What happened to the man? a.    He got lost. b.    He ran in snowstorms. c.    He broke his leg. Answers: 1.    c 2.    c 3.    b -- Hosting provided by SoundOn",
+ "rssTitle": "Man Runs Across Africa",
+ "title": "Man Runs Across Africa",
  "story": [
   {
    "paras": [
     [
      "Marathons are very long runs.",
      "They're about 42 kilometers long!",
-     "Many people"
-    ],
-    [
-     "never run a marathon.",
-     "But one British man ran 385 marathons in less than a"
-    ],
-    [
-     "year!"
+     "Many people never run a marathon.",
+     "But one British man ran 385 marathons in less than a year!"
     ]
    ],
    "zh": "馬拉松是一種長跑的運動，全程差不多42公里。很多人從來沒有跑過馬拉松，但有一個人一年內跑了385場馬拉松!"
@@ -27,10 +22,7 @@
    "paras": [
     [
      "This British man ran in Africa.",
-     "He ran from the most southern place to the"
-    ],
-    [
-     "most northern place.",
+     "He ran from the most southern place to the most northern place.",
      "He ran through 16 countries."
     ]
    ],
@@ -41,14 +33,8 @@
     [
      "He had some problems during the run.",
      "Somebody stole his money and phone.",
-     "He"
-    ],
-    [
-     "got very sick from eating some bad food.",
-     "In the Sahara desert, he ran in"
-    ],
-    [
-     "sandstorms and... snowstorms!"
+     "He got very sick from eating some bad food.",
+     "In the Sahara desert, he ran in sandstorms and... snowstorms!"
     ]
    ],
    "zh": "跑步的過程遇到許多困難，有人偷了他的錢包跟手機，他也曾經吃壞肚子。在撒哈拉沙漠，他還遇到沙塵暴跟暴風雪。"
@@ -57,19 +43,10 @@
    "paras": [
     [
      "The man ran for two charities.",
-     "One charity helps young people who have no"
-    ],
-    [
-     "homes.",
+     "One charity helps young people who have no homes.",
      "The other helps Indigenous people in the Sahara desert.",
-     "People around"
-    ],
-    [
-     "the world gave them money because he ran.",
-     "They gave over one million British"
-    ],
-    [
-     "pounds.",
+     "People around the world gave them money because he ran.",
+     "They gave over one million British pounds.",
      "That's over $42 million Taiwan dollars!"
     ]
    ],
@@ -207,6 +184,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Man Runs Across Africa"
+ "show": "nfk"
 }

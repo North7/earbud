@@ -1,25 +1,21 @@
 {
  "date": "2026-09-24",
- "title": "Time Capsule for a Big Birthday",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126179984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-23%2F1c0a03f2-63ff-87ab-7fb4-5356dd5204d4.mp3",
  "dur": 341,
  "zh": "今年夏天，美國用煙火，飛行特技等等，盛大慶祝建國250周年!",
  "en": "The U.S. had a big birthday this summer. It is now two hundred fifty years old! There were lots of parties. Fireworks went off! Cool planes flew in airshows!",
+ "rssTitle": "Time Capsule for a Big Birthday",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260923NK.mp3",
+ "title": "Time Capsule for a Big Birthday",
  "story": [
   {
    "paras": [
     [
      "The U.S. had a big birthday this summer.",
-     "It is now two hundred fifty years"
-    ],
-    [
-     "old!",
+     "It is now two hundred fifty years old!",
      "There were lots of parties.",
      "Fireworks went off!",
-     "Cool planes flew in"
-    ],
-    [
-     "airshows!"
+     "Cool planes flew in airshows!"
     ]
    ],
    "zh": "今年夏天，美國用煙火，飛行特技等等，盛大慶祝建國250周年!"
@@ -28,19 +24,11 @@
    "paras": [
     [
      "The U.S. made a time capsule too.",
-     "A time capsule holds things for a long"
-    ],
-    [
-     "time.",
+     "A time capsule holds things for a long time.",
      "This one is strong.",
-     "It will hold things for two hundred fifty years!"
-    ],
-    [
+     "It will hold things for two hundred fifty years!",
      "When it is opened, the U.S. will be five hundred years old!",
-     "That is far in"
-    ],
-    [
-     "the future!"
+     "That is far in the future!"
     ]
    ],
    "zh": "美國政府還埋下一個時間膠囊，裡面裝了許多東西，將在美國500周年時開啟。"
@@ -49,32 +37,18 @@
    "paras": [
     [
      "The fifty U.S. states gave things to put in the time capsule.",
-     "Many states"
-    ],
-    [
-     "gave coins.",
-     "These coins are NOT money for two hundred fifty years from now!"
-    ],
-    [
+     "Many states gave coins.",
+     "These coins are NOT money for two hundred fifty years from now!",
      "They show important pictures of the state or the U.S."
     ],
     [
      "Some states gave other things.",
      "One gave a bone.",
-     "It is from an endangered"
-    ],
-    [
-     "whale.",
+     "It is from an endangered whale.",
      "The state hopes these whales will be living far in the future!",
-     "One"
-    ],
-    [
-     "state is famous for computers.",
+     "One state is famous for computers.",
      "It gave a computer chip.",
-     "One state gave a"
-    ],
-    [
-     "diamond!",
+     "One state gave a diamond!",
      "It has a park with diamonds.",
      "When people find one, they can keep it!"
     ]
@@ -85,10 +59,7 @@
    "paras": [
     [
      "The biggest library in the U.S. gave notecards from kids.",
-     "These kids wrote"
-    ],
-    [
-     "what they want kids in the future to know."
+     "These kids wrote what they want kids in the future to know."
     ]
    ],
    "zh": "美國國會圖書館則收集了兒童寫的留言卡，上面寫著要對未來小孩說的話。"
@@ -97,10 +68,7 @@
    "paras": [
     [
      "Time capsules tell people in the future about us now.",
-     "What would you put in a"
-    ],
-    [
-     "time capsule?"
+     "What would you put in a time capsule?"
     ]
    ],
    "zh": ""
@@ -224,6 +192,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Time Capsule for a Big Birthday",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260923NK.mp3"
+ "show": "nfk"
 }

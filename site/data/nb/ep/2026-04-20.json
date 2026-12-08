@@ -1,10 +1,11 @@
 {
  "date": "2026-04-20",
- "title": "Fake Line Apps and Fake Dog Video",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/118600676/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-17%2Fad84389e-1956-868e-99a5-73648433abc4.mp3",
  "dur": 488,
  "zh": "",
  "en": "Hey there! Welcome back to a brand new, real, episode of News Bites! Coming up today: Fake Line apps and a fake dog video. And in today's News Flash: misinformation!",
+ "rssTitle": "Fake Line Apps and Fake Dog Video",
+ "title": "Fake Line Apps and Fake Dog Video",
  "story": [
   {
    "paras": [
@@ -43,10 +44,7 @@
      "Good answer!"
     ],
     [
-     "Because some people have been downloading a fake Line app and losing their"
-    ],
-    [
-     "passwords and personal data."
+     "Because some people have been downloading a fake Line app and losing their passwords and personal data."
     ]
    ],
    "zh": "有些人下載了假的 Line app，結果密碼和個人資料都被偷走了。",
@@ -65,16 +63,10 @@
      "How does that even happen?"
     ],
     [
-     "The Ministry of Digital Affairs (數位部) has named nine fake websites"
+     "The Ministry of Digital Affairs (數位部) has named nine fake websites pretending to be Line."
     ],
     [
-     "pretending to be Line."
-    ],
-    [
-     "We're talking about sites like \"line-tw.com\" and \"linecl.com\"... they look"
-    ],
-    [
-     "real, but they're not."
+     "We're talking about sites like \"line-tw.com\" and \"linecl.com\"... they look real, but they're not."
     ],
     [
      "And people just click on them (點進去)?"
@@ -83,16 +75,7 @@
      "Yes!"
     ],
     [
-     "People searching for the desktop version of Line saw these fake sites in"
-    ],
-    [
-     "their search results because scammers paid for ads or tricked the search"
-    ],
-    [
-     "engine."
-    ],
-    [
-     "尋找 Line"
+     "People searching for the desktop version of Line saw these fake sites in their search results because scammers paid for ads or tricked the search engine. 尋找 Line"
     ]
    ],
    "zh": "電腦版的人，在搜尋結果裡會看到這些假網站，是因為詐騙集團花了錢打廣告，或是偷偷操控搜尋引擎。"
@@ -100,10 +83,7 @@
   {
    "paras": [
     [
-     "The fake sites even offered free stickers (免費貼圖) to get people to"
-    ],
-    [
-     "download their app."
+     "The fake sites even offered free stickers (免費貼圖) to get people to download their app."
     ],
     [
      "Free stickers!"
@@ -121,10 +101,7 @@
      "Your camera could turn on by itself (相機可能會自己打開)."
     ],
     [
-     "And a hacker could even take control of your whole computer"
-    ],
-    [
-     "(甚至有駭客能控制你整台電腦)."
+     "And a hacker could even take control of your whole computer (甚至有駭客能控制你整台電腦)."
     ],
     [
      "Your passwords and personal information could be stolen too."
@@ -141,10 +118,7 @@
      "So how do we stay safe?"
     ],
     [
-     "Simple rules: only download apps from the official (官方) App Store or Google"
-    ],
-    [
-     "Play."
+     "Simple rules: only download apps from the official (官方) App Store or Google Play."
     ],
     [
      "Never click links (連結) from emails or chat messages to download apps."
@@ -158,10 +132,7 @@
   {
    "paras": [
     [
-     "In this episode's bite-sized break, we hear some ant facts from 11 year-old"
-    ],
-    [
-     "Amber from Tur Ya Kur Elementary School in New Taipei City."
+     "In this episode's bite-sized break, we hear some ant facts from 11 year-old Amber from Tur Ya Kur Elementary School in New Taipei City."
     ],
     [
      "***BITE-SIZED BREAK***"
@@ -181,17 +152,11 @@
   {
    "paras": [
     [
-     "Have you seen that video of seven dogs walking down a highway in China"
-    ],
-    [
-     "(七隻狗在中國的公路上走著)?"
+     "Have you seen that video of seven dogs walking down a highway in China (七隻狗在中國的公路上走著)?"
     ],
     [
      "Yes!",
-     "People said they escaped from a truck (從卡車逃出來) and were trying to"
-    ],
-    [
-     "get home."
+     "People said they escaped from a truck (從卡車逃出來) and were trying to get home."
     ],
     [
      "It was so touching (超感人的)!"
@@ -219,10 +184,7 @@
      "But I cried!"
     ],
     [
-     "In March, a driver filmed the dogs walking along a road in Jilin province"
-    ],
-    [
-     "(吉林省)."
+     "In March, a driver filmed the dogs walking along a road in Jilin province (吉林省)."
     ],
     [
      "He guessed they might have escaped from a truck, but he wasn't sure."
@@ -237,10 +199,7 @@
      "They said the small corgi was a brave leader (小柯基是勇敢的狗隊長)."
     ],
     [
-     "They said the German shepherd was injured (德國牧羊犬受傷了) and the others"
-    ],
-    [
-     "were protecting it."
+     "They said the German shepherd was injured (德國牧羊犬受傷了) and the others were protecting it."
     ],
     [
      "So what really happened?"
@@ -252,10 +211,7 @@
      "They often walk around freely."
     ],
     [
-     "The German shepherd was in heat (在發情期), so the other dogs just followed"
-    ],
-    [
-     "it."
+     "The German shepherd was in heat (在發情期), so the other dogs just followed it."
     ],
     [
      "That's it."
@@ -278,10 +234,7 @@
   {
    "paras": [
     [
-     "People created fake movie posters (假的電影海報) and fake trailers"
-    ],
-    [
-     "(假的預告片) for the dogs."
+     "People created fake movie posters (假的電影海報) and fake trailers (假的預告片) for the dogs."
     ],
     [
      "The video got over 90 million views (點閱次數超過九千萬)."
@@ -293,10 +246,7 @@
      "A real video plus a made-up story can spread very fast online."
     ],
     [
-     "So next time a cute animal video makes you cry, maybe double-check the story"
-    ],
-    [
-     "first (先查查清楚再說)."
+     "So next time a cute animal video makes you cry, maybe double-check the story first (先查查清楚再說)."
     ]
    ],
    "zh": ""
@@ -307,16 +257,10 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taiwan's government warned people about nine fake websites pretending to be"
+     "Taiwan's government warned people about nine fake websites pretending to be the Line app."
     ],
     [
-     "the Line app."
-    ],
-    [
-     "People who downloaded the fake app had their passwords and personal data"
-    ],
-    [
-     "stolen."
+     "People who downloaded the fake app had their passwords and personal data stolen."
     ],
     [
      "Scammers used ads and search engines to lead people to these sites."
@@ -334,16 +278,10 @@
      "And,"
     ],
     [
-     "A video of seven dogs walking on a highway in China went viral online, with"
+     "A video of seven dogs walking on a highway in China went viral online, with over 90 million views."
     ],
     [
-     "over 90 million views."
-    ],
-    [
-     "People made up a story that the dogs had escaped from a truck and were trying"
-    ],
-    [
-     "to get home."
+     "People made up a story that the dogs had escaped from a truck and were trying to get home."
     ],
     [
      "In fact, the dogs belonged to nearby villagers and simply went for a walk."
@@ -357,10 +295,7 @@
      "In today's News Flash, our word of the day is \"misinformation\"!"
     ],
     [
-     "Misinformation means wrong or false information, especially when it spreads"
-    ],
-    [
-     "quickly."
+     "Misinformation means wrong or false information, especially when it spreads quickly."
     ],
     [
      "For example, the dog video story is misinformation."
@@ -380,13 +315,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -403,6 +332,5 @@
  "quiz": [],
  "zhSum": "別上鉤！假的Line正在偷你的資料／爆紅的狗狗影片？根本是假的！",
  "k": 3,
- "show": "nb",
- "rssTitle": "Fake Line Apps and Fake Dog Video"
+ "show": "nb"
 }

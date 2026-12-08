@@ -1,20 +1,19 @@
 {
  "date": "2026-04-02",
- "title": "Some Warm Clothes Can Make Kids Itch",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117796210/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-2%2Fa091b8be-1d03-cf92-8a9a-8ec5bf87eedc.mp3",
  "dur": 330,
  "zh": "天氣變涼的時候，穿有刷毛的衣服既柔軟又保暖！",
  "en": "The weather is getting warmer all over Taiwan. But sometimes it is cold. What do you wear then? Hmmmm. Clothes with fleece inside are soft and warm…",
+ "rssTitle": "Some Warm Clothes Can Make Kids Itch",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260401NK.mp3",
+ "title": "Some Warm Clothes Can Make Kids Itch",
  "story": [
   {
    "paras": [
     [
      "The weather is getting warmer all over Taiwan.",
      "But sometimes it is cold.",
-     "What"
-    ],
-    [
-     "do you wear then?",
+     "What do you wear then?",
      "Hmmmm.",
      "Clothes with fleece inside are soft and warm…"
     ]
@@ -39,10 +38,7 @@
     [
      "Moms and dads were worried.",
      "Why was their kid's skin itchy?",
-     "Some of them took"
-    ],
-    [
-     "their kid to the doctor."
+     "Some of them took their kid to the doctor."
     ]
    ],
    "zh": "很多爸爸媽媽很擔心！為了知道小朋友皮膚癢的原因，他們還帶孩子去看醫生。"
@@ -63,15 +59,9 @@
    "paras": [
     [
      "When kids run and play, their clothes rub their skin.",
-     "When they wear fleece"
-    ],
-    [
-     "next to their skin, kids can get hot and itchy.",
+     "When they wear fleece next to their skin, kids can get hot and itchy.",
      "Kids also sweat.",
-     "This makes"
-    ],
-    [
-     "their itchy skin itch more!"
+     "This makes their itchy skin itch more!"
     ]
    ],
    "zh": "當小朋友奔跑、玩耍的時候，衣服會摩擦他們的皮膚。穿刷毛的衣服時，皮膚就會被摩擦的又紅又癢！如果小朋友流汗的話，那就更癢了！"
@@ -80,15 +70,9 @@
    "paras": [
     [
      "So when the weather is cold, what can you do?",
-     "Doctors say wearing 100% cotton"
-    ],
-    [
-     "clothes is the best.",
+     "Doctors say wearing 100% cotton clothes is the best.",
      "Wear them next to your skin.",
-     "Then you can wear fleece or"
-    ],
-    [
-     "other warm clothes on top of your cotton clothes."
+     "Then you can wear fleece or other warm clothes on top of your cotton clothes."
     ]
    ],
    "zh": "那麼天氣冷的時候到底該怎麼穿呢？醫生建議，可以在最裡面穿一件100%棉質的衣服，再套刷毛或其他保暖的衣服！"
@@ -221,6 +205,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Some Warm Clothes Can Make Kids Itch",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260401NK.mp3"
+ "show": "nfk"
 }

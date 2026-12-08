@@ -1,10 +1,11 @@
 {
  "date": "2026-01-19",
- "title": "PostBaby, UnderwaterChess",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/114078114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F2500755b-6b69-b2ed-324b-474937d45c33.mp3",
  "dur": 484,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites, another kind of delivery at the post office, and another kind of chess that tests your brains and lungs! And in this episode's News Flash, a word for getting to the truth.",
+ "rssTitle": "PostBaby, UnderwaterChess",
+ "title": "PostBaby, UnderwaterChess",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In this episode of News Bites, another kind of delivery at the post office,"
-    ],
-    [
-     "and another kind of chess that tests your brains and lungs!"
+     "In this episode of News Bites, another kind of delivery at the post office, and another kind of chess that tests your brains and lungs!"
     ],
     [
      "And in this episode's News Flash, a word for getting to the truth."
@@ -128,16 +126,10 @@
      "And he brought gifts."
     ],
     [
-     "So with quick helpers, caring neighbors, and a lot of teamwork, a little baby"
+     "So with quick helpers, caring neighbors, and a lot of teamwork, a little baby arrived safely."
     ],
     [
-     "arrived safely."
-    ],
-    [
-     "And that's how an ordinary (普通的) post office became the place of a"
-    ],
-    [
-     "brand-new beginning."
+     "And that's how an ordinary (普通的) post office became the place of a brand-new beginning."
     ]
    ],
    "zh": ""
@@ -151,10 +143,7 @@
      "Many people say the best players are also smart."
     ],
     [
-     "Well, there is one surprising sport that really mixes brawn (力量, 體力) and"
-    ],
-    [
-     "brains."
+     "Well, there is one surprising sport that really mixes brawn (力量, 體力) and brains."
     ],
     [
      "In fact, it's all about brains and breath-holding!"
@@ -236,10 +225,7 @@
      "Whew!"
     ],
     [
-     "The World Diving Chess Championship was recently held in the city of"
-    ],
-    [
-     "Groningen."
+     "The World Diving Chess Championship was recently held in the city of Groningen."
     ],
     [
      "That's a city in the Netherlands."
@@ -310,10 +296,7 @@
      "And…"
     ],
     [
-     "The World Diving Chess Championship was recently held in the city of"
-    ],
-    [
-     "Groningen."
+     "The World Diving Chess Championship was recently held in the city of Groningen."
     ],
     [
      "This was the largest diving chess game ever."
@@ -383,6 +366,5 @@
  "quiz": [],
  "zhSum": "男嬰在彰化郵局誕生／水下西洋棋考驗棋藝跟體能",
  "k": 2,
- "show": "nb",
- "rssTitle": "PostBaby, UnderwaterChess"
+ "show": "nb"
 }

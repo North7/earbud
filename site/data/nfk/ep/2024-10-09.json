@@ -1,20 +1,18 @@
 {
  "date": "2024-10-09",
- "title": "Sea Otters Do Important Work",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92729990/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-8%2F3cae29c4-0fe4-27b6-9398-79ce0da5a5bb.mp3",
  "dur": 317,
  "zh": "海獺是一種毛茸茸的可愛動物，每天吃完東西就仰躺在海上休息，好休閒 !",
  "en": "Sea Otters Do Important Work Sea otters are cute, furry animals. They look like teddy bears. They eat a lot. They rest on their backs on the ocean. What a nice life!",
+ "rssTitle": "Sea Otters Do Important Work",
+ "title": "Sea Otters Do Important Work",
  "story": [
   {
    "paras": [
     [
      "Sea otters are cute, furry animals.",
      "They look like teddy bears.",
-     "They eat a"
-    ],
-    [
-     "lot.",
+     "They eat a lot.",
      "They rest on their backs on the ocean.",
      "What a nice life!"
     ]
@@ -39,15 +37,9 @@
     [
      "Sea urchins eat kelp.",
      "Kelp is a big, brown seaweed.",
-     "Kelp grows in kelp"
-    ],
-    [
-     "forests.",
+     "Kelp grows in kelp forests.",
      "But sometimes there are too many sea urchins.",
-     "And they can eat all"
-    ],
-    [
-     "of a kelp forest."
+     "And they can eat all of a kelp forest."
     ]
    ],
    "zh": "海膽喜歡吃一種大的咖啡色海藻。但有時太多的海膽會把海藻吃光 !"
@@ -56,14 +48,8 @@
    "paras": [
     [
      "Fish, crabs, and other ocean animals live in kelp forests.",
-     "What happens when"
-    ],
-    [
-     "all of a kelp forest is eaten?",
-     "Many of these small ocean animals don't have a"
-    ],
-    [
-     "home.",
+     "What happens when all of a kelp forest is eaten?",
+     "Many of these small ocean animals don't have a home.",
      "And big ocean animals don't have small ocean animals to eat!"
     ]
    ],
@@ -73,10 +59,7 @@
    "paras": [
     [
      "But, don't worry, sea otters are saving kelp forests!",
-     "They eat lots of sea"
-    ],
-    [
-     "urchins.",
+     "They eat lots of sea urchins.",
      "They love them!"
     ]
    ],
@@ -86,10 +69,7 @@
    "paras": [
     [
      "Sea otters are the ocean's cleaners.",
-     "Too many sea urchins or other animals is"
-    ],
-    [
-     "not good for the ocean.",
+     "Too many sea urchins or other animals is not good for the ocean.",
      "Sea otters come to the rescue!"
     ]
    ],
@@ -100,10 +80,7 @@
     [
      "Sea otters do important work.",
      "They help keep kelp forests healthy.",
-     "They help"
-    ],
-    [
-     "ocean animals too... or eat them!"
+     "They help ocean animals too... or eat them!"
     ]
    ],
    "zh": ""
@@ -231,6 +208,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Sea Otters Do Important Work"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-04-13",
- "title": "SunCakePerfume, SagradaFamilia",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/118242975/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-10%2F0642697f-a084-2d11-e8e7-45af247f4e7b.mp3",
  "dur": 497,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today's stories, experience Taiwan through your nose, and a church in Spain reaches new heights. And in today's News Flash, something that takes time.",
+ "rssTitle": "SunCakePerfume, SagradaFamilia",
+ "title": "SunCakePerfume, SagradaFamilia",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "In today's stories, experience Taiwan through your nose, and a church in"
-    ],
-    [
-     "Spain reaches new heights."
+     "In today's stories, experience Taiwan through your nose, and a church in Spain reaches new heights."
     ],
     [
      "And in today's News Flash, something that takes time."
@@ -44,10 +42,7 @@
      "Or maybe it smells like the flowers by your window?"
     ],
     [
-     "Well one woman in Taiwan made a perfume to share the smell of home with the"
-    ],
-    [
-     "world."
+     "Well one woman in Taiwan made a perfume to share the smell of home with the world."
     ],
     [
      "Her name is Liu Chen-hsiang (劉禎祥)."
@@ -114,10 +109,7 @@
      "And many people love it."
     ],
     [
-     "One day, visitors from the United States said they wanted to take home a"
-    ],
-    [
-     "smell that felt like Taichung."
+     "One day, visitors from the United States said they wanted to take home a smell that felt like Taichung."
     ],
     [
      "That gave Chen-hsiang an idea."
@@ -175,10 +167,7 @@
      "And now it's finally reached its full height!"
     ],
     [
-     "This famous church in the city of Barcelona is called \"Sagrada Familia\""
-    ],
-    [
-     "(聖家堂)."
+     "This famous church in the city of Barcelona is called \"Sagrada Familia\" (聖家堂)."
     ],
     [
      "Work on the church started 144 years ago!"
@@ -306,16 +295,10 @@
      "So, in today's News Bites…"
     ],
     [
-     "Perfumer Liu Chen-hsiang cannot see well, but she has a very strong sense of"
+     "Perfumer Liu Chen-hsiang cannot see well, but she has a very strong sense of smell."
     ],
     [
-     "smell."
-    ],
-    [
-     "She helped make a perfume called \"Take a Bite of the Sun\", inspired by sun"
-    ],
-    [
-     "cakes."
+     "She helped make a perfume called \"Take a Bite of the Sun\", inspired by sun cakes."
     ],
     [
      "Chen-hsiang says she wants the world to smell Taiwan's warmth and kindness."
@@ -336,19 +319,13 @@
      "A famous church called \"Sagrada Familia\" has reached its full height."
     ],
     [
-     "A man named Antoni Gaudi designed it, and work on the church started 144"
-    ],
-    [
-     "years ago!"
+     "A man named Antoni Gaudi designed it, and work on the church started 144 years ago!"
     ],
     [
      "Just earlier this year, workers added the final top piece."
     ],
     [
-     "Now Sagrada Familia is 172.5 meters tall, making it the tallest church in the"
-    ],
-    [
-     "world!"
+     "Now Sagrada Familia is 172.5 meters tall, making it the tallest church in the world!"
     ]
    ],
    "zh": ""
@@ -360,16 +337,10 @@
     ],
     [
      "A \"project\" is something you work on for a while to make or finish.",
-     "It takes"
+     "It takes time, effort, and steps!"
     ],
     [
-     "time, effort, and steps!"
-    ],
-    [
-     "For example, a project could be making a poster about animals, or building a"
-    ],
-    [
-     "model volcano."
+     "For example, a project could be making a poster about animals, or building a model volcano."
     ],
     [
      "All of these are projects because you have to think, plan, make, and finish."
@@ -383,13 +354,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!"
     ],
     [
      "We'll see you next time for a new exciting episode of News Bites."
@@ -406,6 +371,5 @@
  "quiz": [],
  "zhSum": "調香師創太陽餅香水／聖家堂封頂 成為世界最高教堂",
  "k": 2,
- "show": "nb",
- "rssTitle": "SunCakePerfume, SagradaFamilia"
+ "show": "nb"
 }

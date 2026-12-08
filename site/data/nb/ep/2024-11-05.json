@@ -19,20 +19,12 @@
      "And I'm Nancy Sun."
     ],
     [
-     "Today's stories..."
-    ],
-    [
-     "Taiwanese scientists build the world's smallest quantum computer, and a"
-    ],
-    [
-     "signal from far, far, away!"
+     "Today's stories...",
+     "Taiwanese scientists build the world's smallest quantum computer, and a signal from far, far, away!"
     ],
     [
      "And in today's Tasty Tidbit…if you have something to say?",
-     "Say it with a"
-    ],
-    [
-     "potato!"
+     "Say it with a potato!"
     ],
     [
      "Keep on listening to find out more!"
@@ -43,19 +35,13 @@
   {
    "paras": [
     [
-     "Quantum computers are special computers that can solve very hard problems"
-    ],
-    [
-     "much faster than regular computers."
+     "Quantum computers are special computers that can solve very hard problems much faster than regular computers."
     ],
     [
      "Normal computers use \"bits\" (位元) that are either on or off."
     ],
     [
-     "But quantum computers use \"qubits\" (量子位元), which can be on, off, or both"
-    ],
-    [
-     "at the same time."
+     "But quantum computers use \"qubits\" (量子位元), which can be on, off, or both at the same time."
     ],
     [
      "This makes them very powerful and great for solving big problems."
@@ -64,10 +50,7 @@
      "Quantum computers can work with huge amounts of information."
     ],
     [
-     "And they can do calculations (計算) that would take regular computers many"
-    ],
-    [
-     "years."
+     "And they can do calculations (計算) that would take regular computers many years."
     ]
    ],
    "zh": "量子電腦能夠處理大量的資訊，並進行一般電腦需要花上數年才能完成的計算。",
@@ -80,34 +63,19 @@
   {
    "paras": [
     [
-     "They can help us discover new medicines, make data safer (保護數據安全), and"
+     "They can help us discover new medicines, make data safer (保護數據安全), and even help with big problems like climate change."
     ],
     [
-     "even help with big problems like climate change."
+     "Scientists at National Tsing Hua University (國立清華大學) in Hsinchu, have created the world's smallest quantum computer!"
     ],
     [
-     "Scientists at National Tsing Hua University (國立清華大學) in Hsinchu, have"
+     "This tiny computer uses just one particle of light (一顆光粒子), called a photon (光子), to do these hard calculations."
     ],
     [
-     "created the world's smallest quantum computer!"
+     "The computer is small but powerful, using a special method called \"Shor's algorithm\" (秀爾演算法)."
     ],
     [
-     "This tiny computer uses just one particle of light (一顆光粒子), called a"
-    ],
-    [
-     "photon (光子), to do these hard calculations."
-    ],
-    [
-     "The computer is small but powerful, using a special method called \"Shor's"
-    ],
-    [
-     "algorithm\" (秀爾演算法)."
-    ],
-    [
-     "Professor Chuu Chih-sung (褚志崧教授) says this photon-based computer is"
-    ],
-    [
-     "special because it can stay cool on its own (它可以自己保持冷卻)."
+     "Professor Chuu Chih-sung (褚志崧教授) says this photon-based computer is special because it can stay cool on its own (它可以自己保持冷卻)."
     ],
     [
      "Other quantum computers need large cooling systems."
@@ -118,22 +86,13 @@
   {
    "paras": [
     [
-     "But this one works fine at room temperature (室溫), which makes it cheaper"
+     "But this one works fine at room temperature (室溫), which makes it cheaper and easier to use."
     ],
     [
-     "and easier to use."
+     "NTHU President John Kao (清華大學校長高為元) says this is a big step for Taiwan."
     ],
     [
-     "NTHU President John Kao (清華大學校長高為元) says this is a big step for"
-    ],
-    [
-     "Taiwan."
-    ],
-    [
-     "This little quantum computer could help with big tasks like medicine, data"
-    ],
-    [
-     "safety, and artificial intelligence (人工智慧) in the future."
+     "This little quantum computer could help with big tasks like medicine, data safety, and artificial intelligence (人工智慧) in the future."
     ]
    ],
    "zh": ""
@@ -168,10 +127,7 @@
   {
    "paras": [
     [
-     "The spacecraft was launched in October 2023 to study an asteroid named"
-    ],
-    [
-     "Psyche."
+     "The spacecraft was launched in October 2023 to study an asteroid named Psyche."
     ]
    ],
    "zh": "這艘太空船在2023年10月發射，主要任務是研究一顆叫做「靈神星」的小行星。"
@@ -179,58 +135,26 @@
   {
    "paras": [
     [
-     "Along with its asteroid mission, Psyche is also testing NASA's laser"
+     "Along with its asteroid mission, Psyche is also testing NASA's laser communication system (測試太空總署的雷射通訊系統) to send data over long distances in space."
     ],
     [
-     "communication system (測試太空總署的雷射通訊系統) to send data over long"
+     "The laser traveled almost the same as the distance from Earth to Mars (幾乎相當於地球和火星之間的距離)."
     ],
     [
-     "distances in space."
+     "Before this, NASA had only sent a laser signal from 16 million kilometers away (1600萬公里)."
     ],
     [
-     "The laser traveled almost the same as the distance from Earth to Mars"
+     "Psyche even sent an ultra-high definition video (超高清的影片) from space, featuring a cat named Taters!"
     ],
     [
-     "(幾乎相當於地球和火星之間的距離)."
+     "When the spacecraft was close to Earth, it could send data at 267 megabits per second (以267 Mbps的速度傳送數據).",
+     "But at 466 million kilometers, the signal speed dropped to 8.3 megabits per second (下降到每秒8.3 Mbps)."
     ],
     [
-     "Before this, NASA had only sent a laser signal from 16 million kilometers"
+     "NASA's project leader, Meera Srinivasan, called this a \"big step\" because laser communication needs very exact aiming to work (要非常精確的對準目標才能成功)."
     ],
     [
-     "away (1600萬公里)."
-    ],
-    [
-     "Psyche even sent an ultra-high definition video (超高清的影片) from space,"
-    ],
-    [
-     "featuring a cat named Taters!"
-    ],
-    [
-     "When the spacecraft was close to Earth, it could send data at 267 megabits"
-    ],
-    [
-     "per second (以267 Mbps的速度傳送數據)."
-    ],
-    [
-     "But at 466 million kilometers, the signal speed dropped to 8.3 megabits per"
-    ],
-    [
-     "second (下降到每秒8.3 Mbps)."
-    ],
-    [
-     "NASA's project leader, Meera Srinivasan, called this a \"big step\" because"
-    ],
-    [
-     "laser communication needs very exact aiming to work"
-    ],
-    [
-     "(要非常精確的對準目標才能成功)."
-    ],
-    [
-     "NASA's chief, Bill Nelson, believes this will change space exploration"
-    ],
-    [
-     "(太空探索) in big ways."
+     "NASA's chief, Bill Nelson, believes this will change space exploration (太空探索) in big ways."
     ]
    ],
    "zh": ""
@@ -241,22 +165,13 @@
      "So, in today's News Bites..."
     ],
     [
-     "Scientists at National Tsing Hua University in Hsinchu, have created the"
+     "Scientists at National Tsing Hua University in Hsinchu, have created the world's smallest quantum computer!"
     ],
     [
-     "world's smallest quantum computer!"
+     "Quantum computers can work with huge amounts of information and do calculations that would take regular computers many years."
     ],
     [
-     "Quantum computers can work with huge amounts of information and do"
-    ],
-    [
-     "calculations that would take regular computers many years."
-    ],
-    [
-     "This tiny computer uses just one particle of light, called a photon, to do"
-    ],
-    [
-     "these hard calculations."
+     "This tiny computer uses just one particle of light, called a photon, to do these hard calculations."
     ]
    ],
    "zh": "",
@@ -277,10 +192,7 @@
      "This new record could change the way we explore space."
     ],
     [
-     "The signal came from NASA's Psyche spacecraft, which was launched in October"
-    ],
-    [
-     "2023 to study an asteroid named Psyche."
+     "The signal came from NASA's Psyche spacecraft, which was launched in October 2023 to study an asteroid named Psyche."
     ]
    ],
    "zh": ""
@@ -288,34 +200,19 @@
   {
    "paras": [
     [
-     "In Canada, there is a company that can send your message in a unique and"
-    ],
-    [
-     "funny way."
+     "In Canada, there is a company that can send your message in a unique and funny way."
     ],
     [
      "Potato Parcel lets people send a real potato with a custom message on it!"
     ],
     [
-     "For about $10 US dollars, they print anything you want on the potato, like"
+     "For about $10 US dollars, they print anything you want on the potato, like \"Happy Birthday\" or \"Get Well Soon.\""
     ],
     [
-     "\"Happy Birthday\" or \"Get Well Soon.\""
+     "It's a quirky way to send messages to friends and family-definitely more fun than a regular card!"
     ],
     [
-     "It's a quirky way to send messages to friends and family-definitely more fun"
-    ],
-    [
-     "than a regular card!"
-    ],
-    [
-     "If you have a fun fact, a joke or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+     "If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"

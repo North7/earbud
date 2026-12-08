@@ -22,10 +22,7 @@
     [
      "Some pizza shop owners want robots.",
      "They do not want them to sell pizza.",
-     "They"
-    ],
-    [
-     "do not want them to deliver it.",
+     "They do not want them to deliver it.",
      "They want robots to make it!"
     ]
    ],
@@ -35,15 +32,9 @@
    "paras": [
     [
      "Making good pizzas is easy for pizza shop workers.",
-     "But it is very hard for"
-    ],
-    [
-     "many robots.",
+     "But it is very hard for many robots.",
      "Sometimes they drop pizzas.",
-     "Sometimes they put cheese in the"
-    ],
-    [
-     "wrong place.",
+     "Sometimes they put cheese in the wrong place.",
      "Many things can go wrong!"
     ]
    ],
@@ -54,23 +45,14 @@
     [
      "Some robots can help make pizza.",
      "But other things can go wrong.",
-     "A pizza shop"
-    ],
-    [
-     "owner bought two robots.",
+     "A pizza shop owner bought two robots.",
      "They put tomato sauce and cheese on pizzas.",
-     "They put"
-    ],
-    [
-     "pepperoni on them."
+     "They put pepperoni on them."
     ],
     [
      "And now the robots need to be fixed.",
      "But the robot company is closed!",
-     "Nobody"
-    ],
-    [
-     "can fix them!"
+     "Nobody can fix them!"
     ]
    ],
    "zh": "一家披薩店老闆買了兩個機器人來幫忙，需要維修的時候，卻發現機器人公司倒閉了！"
@@ -86,10 +68,7 @@
     ],
     [
      "Some robot companies are making pizza robots too.",
-     "They want their robots to"
-    ],
-    [
-     "make pizza better than pizza shop workers or other robots."
+     "They want their robots to make pizza better than pizza shop workers or other robots."
     ]
    ],
    "zh": "但這位老闆不放棄，他想要自己設計披薩機器人。有些公司正在這麼做，希望他們創造的披薩機器人比真人還好用！"
@@ -99,10 +78,7 @@
     [
      "Will robots make good pizzas one day?",
      "Maybe they will.",
-     "But for now, pizza"
-    ],
-    [
-     "shop workers make better pizzas than robots!"
+     "But for now, pizza shop workers make better pizzas than robots!"
     ]
    ],
    "zh": ""

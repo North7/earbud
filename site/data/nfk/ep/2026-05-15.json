@@ -1,19 +1,18 @@
 {
  "date": "2026-05-15",
- "title": "Little Bird Causes Long Wait on Plane",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119978941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-14%2Fcac99da4-6e67-1c0f-ca84-78710c5ca9d5.mp3",
  "dur": 317,
  "zh": "大家上了飛機之後坐好，等待飛機起飛。但有時候，可能要等了又等！",
  "en": "Narrator: When people take a plane, they sit down. Then they wait for the plane to fly. But sometimes they have to wait and wait!",
+ "rssTitle": "Little Bird Causes Long Wait on Plane",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260514NK.mp3",
+ "title": "Little Bird Causes Long Wait on Plane",
  "story": [
   {
    "paras": [
     [
      "Narrator: When people take a plane, they sit down.",
-     "Then they wait for the"
-    ],
-    [
-     "plane to fly.",
+     "Then they wait for the plane to fly.",
      "But sometimes they have to wait and wait!"
     ]
    ],
@@ -24,15 +23,9 @@
     [
      "One day, a plane was in Hong Kong.",
      "It was going to Kaohsiung.",
-     "The plane was"
-    ],
-    [
-     "almost ready to fly.",
+     "The plane was almost ready to fly.",
      "But then, everyone got a big surprise.",
-     "Something else"
-    ],
-    [
-     "flew!"
+     "Something else flew!"
     ]
    ],
    "zh": "一架飛機準備從香港去高雄。就在飛機要起飛的時候，乘客非常驚訝地發現，有東西在飛!"
@@ -42,10 +35,7 @@
     [
      "A small bird was flying in the plane!",
      "It was brown and gray.",
-     "It was a"
-    ],
-    [
-     "sparrow!",
+     "It was a sparrow!",
      "Whose was it?",
      "It was no one's!"
     ]
@@ -66,10 +56,7 @@
     [
      "The sparrow was from Hong Kong.",
      "But it did not have a passport!",
-     "It did not"
-    ],
-    [
-     "have a plane ticket!",
+     "It did not have a plane ticket!",
      "It could not go to Kaohsiung!"
     ]
    ],
@@ -80,10 +67,7 @@
     [
      "Some people took pictures.",
      "Some tried to catch it.",
-     "The flight attendants"
-    ],
-    [
-     "helped with walkie-talkies."
+     "The flight attendants helped with walkie-talkies."
     ],
     [
      "Flight attendant: It's here!",
@@ -101,9 +85,7 @@
     [
      "Then a man caught the sparrow.",
      "He took it outside.",
-     "The long wait was over."
-    ],
-    [
+     "The long wait was over.",
      "Everyone clapped!"
     ]
    ],
@@ -232,6 +214,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Little Bird Causes Long Wait on Plane",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260514NK.mp3"
+ "show": "nfk"
 }

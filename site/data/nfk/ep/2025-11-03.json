@@ -1,10 +1,12 @@
 {
  "date": "2025-11-03",
- "title": "Bear Needs Help with a Snack Jar",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110486599/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-31%2F6c2d4109-b5ec-d69e-7b47-409991eb5ca9.mp3",
  "dur": 332,
  "zh": "大部分的熊強壯而兇猛，但有時候也需要別人幫忙！",
  "en": "Most bears are strong and dangerous. But some bears need help.",
+ "rssTitle": "Bear Needs Help with a Snack Jar",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251031NK.mp3",
+ "title": "Bear Needs Help with a Snack Jar",
  "story": [
   {
    "paras": [
@@ -19,10 +21,7 @@
    "paras": [
     [
      "A two-year-old bear in a U.S. city needed help.",
-     "His head was in a big plastic"
-    ],
-    [
-     "jar.",
+     "His head was in a big plastic jar.",
      "He could not take the jar off.",
      "Aww …",
      "Poor bear!"
@@ -35,10 +34,7 @@
     [
      "Why was the bear's head in the jar?",
      "Nobody knows.",
-     "Maybe the jar had some"
-    ],
-    [
-     "snacks in it.",
+     "Maybe the jar had some snacks in it.",
      "Maybe he ate the snacks."
     ]
    ],
@@ -67,10 +63,7 @@
     [
      "City workers tried to find him.",
      "But he walked a lot.",
-     "He walked about 80"
-    ],
-    [
-     "kilometers in one week!"
+     "He walked about 80 kilometers in one week!"
     ]
    ],
    "zh": "當地的居民看見熊到處走動，他們打給當地機構尋求幫助。但這頭熊很難找，因為牠一個星期可以走80公里！"
@@ -80,10 +73,7 @@
     [
      "Finally, the workers found the bear.",
      "They gave him medicine.",
-     "It made him"
-    ],
-    [
-     "sleep.",
+     "It made him sleep.",
      "Then, they took the jar off of his head."
     ]
    ],
@@ -94,10 +84,7 @@
     [
      "The workers let the bear go.",
      "He needs to sleep all winter soon.",
-     "But first, he"
-    ],
-    [
-     "needs to eat a lot!"
+     "But first, he needs to eat a lot!"
     ]
    ],
    "zh": "拿下罐子後，這隻熊要馬上去大吃一頓，為冬眠做準備！"
@@ -229,6 +216,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Bear Needs Help with a Snack Jar",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251031NK.mp3"
+ "show": "nfk"
 }

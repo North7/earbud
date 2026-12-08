@@ -1,10 +1,12 @@
 {
  "date": "2026-09-01",
- "title": "Scientists Find a Surprise in Very Cold Water",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/124974560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-31%2Fff82fbb9-0692-256f-e607-d2fa330749a4.mp3",
  "dur": 348,
  "zh": "格陵蘭有世界最大的國家公園，總面積比二十七個台灣還大！這個公園包括許多峽灣，峽灣的海水很冰冷！",
  "en": "The biggest park in the world is in Greenland. The park is bigger than 27 Taiwans! It has many small seas. They open to a big sea. They have tall walls of rock on three sides. The small seas are deep. The water is VERY cold.",
+ "rssTitle": "Scientists Find a Surprise in Very Cold Water",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260831NK.mp3",
+ "title": "Scientists Find a Surprise in Very Cold Water",
  "story": [
   {
    "paras": [
@@ -16,10 +18,7 @@
      "Taiwans!",
      "It has many small seas.",
      "They open to a big sea.",
-     "They have tall walls"
-    ],
-    [
-     "of rock on three sides.",
+     "They have tall walls of rock on three sides.",
      "The small seas are deep.",
      "The water is VERY cold."
     ]
@@ -30,26 +29,14 @@
    "paras": [
     [
      "Scientists put a small robot deep into the water.",
-     "The robot had lights and a"
-    ],
-    [
-     "camera.",
+     "The robot had lights and a camera.",
      "The camera showed the scientists a big surprise.",
-     "It was a very small"
-    ],
-    [
-     "squid.",
+     "It was a very small squid.",
      "A squid is a sea animal.",
      "It has a long body and ten arms.",
-     "This squid"
-    ],
-    [
-     "was orange and purple.",
+     "This squid was orange and purple.",
      "It was as long as a crayon.",
-     "And about one hundred"
-    ],
-    [
-     "squid eggs were near it."
+     "And about one hundred squid eggs were near it."
     ]
    ],
    "zh": "科學家將照相機器人送進深海，發現一隻橘色和紫色的小魷魚，讓科學家嚇一大跳!牠的身體長度跟蠟筆差不多，附近還有很多魷魚蛋。"
@@ -58,20 +45,11 @@
    "paras": [
     [
      "The scientists were excited!",
-     "This kind of squid lives in the world's largest"
-    ],
-    [
-     "park.",
+     "This kind of squid lives in the world's largest park.",
      "But it is very, very hard to find it.",
-     "This was the first time it was"
-    ],
-    [
-     "seen there!",
+     "This was the first time it was seen there!",
      "And this one squid was in very cold water.",
-     "Most animals cannot"
-    ],
-    [
-     "live in very cold water.",
+     "Most animals cannot live in very cold water.",
      "But this kind of squid can!"
     ]
    ],
@@ -82,19 +60,10 @@
     [
      "Squid can feel changes around them very fast.",
      "The seas are changing.",
-     "The ice"
-    ],
-    [
-     "is melting.",
+     "The ice is melting.",
      "The water is getting warmer.",
-     "But sometimes it takes scientists a"
-    ],
-    [
-     "long time to find more changes.",
-     "They think this kind of tiny squid can help"
-    ],
-    [
-     "them find changes faster."
+     "But sometimes it takes scientists a long time to find more changes.",
+     "They think this kind of tiny squid can help them find changes faster."
     ]
    ],
    "zh": "魷魚可以迅速感覺到海水的變化，科學家相信這對於研究海洋，以及海洋動物大有幫助。"
@@ -103,10 +72,7 @@
    "paras": [
     [
      "Scientists want to know what these changes do to sea animals.",
-     "Then maybe one"
-    ],
-    [
-     "day scientists can find ways to help them!"
+     "Then maybe one day scientists can find ways to help them!"
     ]
    ],
    "zh": ""
@@ -218,6 +184,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Scientists Find a Surprise in Very Cold Water",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260831NK.mp3"
+ "show": "nfk"
 }

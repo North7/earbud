@@ -1,20 +1,19 @@
 {
  "date": "2026-03-25",
- "title": "Cow Uses Tools to Scratch Her Back",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117400230/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-24%2Ff7fb6f3e-6c50-2dda-97cf-24edbd5e3321.mp3",
  "dur": 325,
  "zh": "我們每天都會用工具做事，讓生活更輕鬆！我們會用掃把掃地或是鐵耙清理樹葉。",
  "en": "We use tools every day. Tools help us do things more easily. We use rakes to clean up leaves in gardens. We use brooms to clean floors.",
+ "rssTitle": "Cow Uses Tools to Scratch Her Back",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260324NK.mp3",
+ "title": "Cow Uses Tools to Scratch Her Back",
  "story": [
   {
    "paras": [
     [
      "We use tools every day.",
      "Tools help us do things more easily.",
-     "We use rakes to"
-    ],
-    [
-     "clean up leaves in gardens.",
+     "We use rakes to clean up leaves in gardens.",
      "We use brooms to clean floors."
     ]
    ],
@@ -25,10 +24,7 @@
     [
      "Some animals use tools.",
      "Monkeys use sticks and stones to get food.",
-     "Elephants"
-    ],
-    [
-     "use tree branches to scratch themselves.",
+     "Elephants use tree branches to scratch themselves.",
      "But most animals do not use tools."
     ]
    ],
@@ -38,10 +34,7 @@
    "paras": [
     [
      "Cows use trees to scratch their sides.",
-     "But they cannot scratch their backs or"
-    ],
-    [
-     "bellies."
+     "But they cannot scratch their backs or bellies."
     ]
    ],
    "zh": "牛會磨蹭樹枝來抓癢，但是只能搔到身體側邊，搆不到牠的背或是肚子。"
@@ -50,10 +43,7 @@
    "paras": [
     [
      "Now scientists have seen a cow in Austria.",
-     "She can scratch her back and"
-    ],
-    [
-     "belly!",
+     "She can scratch her back and belly!",
      "She uses sticks, rakes, and brooms!",
      "She picks them up with her tongue."
     ],
@@ -67,10 +57,7 @@
    "paras": [
     [
      "The cow also changes the way she uses her tools.",
-     "She uses a broom to scratch"
-    ],
-    [
-     "her back hard.",
+     "She uses a broom to scratch her back hard.",
      "She uses the broomstick to scratch her belly softly."
     ]
    ],
@@ -81,10 +68,7 @@
     [
      "Scientists are amazed.",
      "People have had cows for ten thousand years.",
-     "This cow"
-    ],
-    [
-     "is the first to use tools!"
+     "This cow is the first to use tools!"
     ]
    ],
    "zh": "科學家都大為震驚。牛跟人類一起生活有一萬年了，這可能是第一頭會用工具的牛！"
@@ -217,6 +201,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Cow Uses Tools to Scratch Her Back",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260324NK.mp3"
+ "show": "nfk"
 }

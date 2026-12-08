@@ -1,24 +1,20 @@
 {
  "date": "2026-10-21",
- "title": "A New Way to Pay Less",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127765350/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-20%2F95266461-7fb8-f432-cf09-7e878811becc.mp3",
  "dur": 329,
  "zh": "怎麼樣用比較少的錢買到東西？可以貨比三家、等待大減價，或是用跳舞來打折！",
  "en": "What can you do to pay less for something? You can look at the prices in two or three stores. You can wait for a big sale. And at one place, you can dance to pay less!",
+ "rssTitle": "A New Way to Pay Less",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261020NK.mp3",
+ "title": "A New Way to Pay Less",
  "story": [
   {
    "paras": [
     [
      "What can you do to pay less for something?",
-     "You can look at the prices in two"
-    ],
-    [
-     "or three stores.",
+     "You can look at the prices in two or three stores.",
      "You can wait for a big sale.",
-     "And at one place, you can dance"
-    ],
-    [
-     "to pay less!"
+     "And at one place, you can dance to pay less!"
     ]
    ],
    "zh": "怎麼樣用比較少的錢買到東西？可以貨比三家、等待大減價，或是用跳舞來打折！"
@@ -27,16 +23,10 @@
    "paras": [
     [
      "A gas station in the U.S. started a fun way to save money.",
-     "Customers dance"
-    ],
-    [
-     "for fifteen seconds.",
+     "Customers dance for fifteen seconds.",
      "Some shake their bodies!",
      "Some move left to right!",
-     "Some"
-    ],
-    [
-     "wave their arms!"
+     "Some wave their arms!"
     ]
    ],
    "zh": "美國有一間加油站，顧客跳舞15秒就可以打折。有些人晃動身體，有些人擺動手臂。"
@@ -53,10 +43,7 @@
      "They can do it!",
      "Do they like to dance ballet?",
      "They can do it!",
-     "Any"
-    ],
-    [
-     "dance is okay.",
+     "Any dance is okay.",
      "Then they can pay twenty percent less for almost everything!"
     ]
    ],
@@ -66,10 +53,7 @@
    "paras": [
     [
      "Dancing makes customers happy.",
-     "The gas station workers post videos of dancing"
-    ],
-    [
-     "customers online.",
+     "The gas station workers post videos of dancing customers online.",
      "One video got millions of views!"
     ]
    ],
@@ -80,15 +64,9 @@
     [
      "Why is the gas station doing this?",
      "Well, gas prices are high.",
-     "But many people"
-    ],
-    [
-     "need to buy gas.",
+     "But many people need to buy gas.",
      "The gas station wants to help them.",
-     "Dancing makes their"
-    ],
-    [
-     "wallets and hearts happier!"
+     "Dancing makes their wallets and hearts happier!"
     ]
    ],
    "zh": "現在汽油很貴，但開車必須有汽油，所以加油站希望提供幫助，跳舞打折讓他們又省錢又快樂！"
@@ -206,6 +184,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A New Way to Pay Less",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261020NK.mp3"
+ "show": "nfk"
 }

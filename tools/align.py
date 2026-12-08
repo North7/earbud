@@ -140,6 +140,7 @@ def save(f, ep):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="small.en")
+    ap.add_argument("--fallback", help="對上的字不到 90% 時，改用這個比較準的模型再對一次（例如 small.en）")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--limit", type=int, default=0, help="這次最多對幾集（0＝不限，所有節目合計）")
     ap.add_argument("--show", help="只處理這個節目（預設全部）")
@@ -150,6 +151,7 @@ def main():
     import os
     model = WhisperModel(args.model, device="cpu", compute_type="int8",
                          cpu_threads=int(os.environ.get("ALIGN_THREADS", "0")))
+    fb_model = [None]
     files = []
     for sh in SHOWS:
         if not args.show or sh["id"] == args.show:
@@ -175,6 +177,12 @@ def main():
             path = download(ep["audio"], f"{f.parent.parent.name}-{ep['date']}")
             words = transcribe(model, path)
             m = align(ep, words)
+            if args.fallback and m < 0.9:
+                if fb_model[0] is None:
+                    fb_model[0] = WhisperModel(args.fallback, device="cpu", compute_type="int8",
+                                               cpu_threads=int(os.environ.get("ALIGN_THREADS", "0")))
+                words = transcribe(fb_model[0], path)
+                m = align(ep, words)
         except Exception as e:
             print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
             ep["align_fail"] = ep.get("align_fail", 0) + 1

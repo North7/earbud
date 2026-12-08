@@ -1,10 +1,11 @@
 {
  "date": "2026-10-13",
- "title": "Artist Emmy & Anti-AI",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/127328992/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2F8dd96e6d-a250-d89a-c925-ba9822063fa2.mp3",
  "dur": 522,
  "zh": "",
  "en": "Hello and welcome back to another episode of News Bites! In today's news: A Taiwan artist takes top prize, and pulling back on AI. And in today's News Flash, something you can add to a word, to turn it upside down!",
+ "rssTitle": "Artist Emmy & Anti-AI",
+ "title": "Artist Emmy & Anti-AI",
  "story": [
   {
    "paras": [
@@ -24,10 +25,7 @@
      "A Taiwan artist takes top prize, and pulling back on AI."
     ],
     [
-     "And in today's News Flash, something you can add to a word, to turn it upside"
-    ],
-    [
-     "down!"
+     "And in today's News Flash, something you can add to a word, to turn it upside down!"
     ],
     [
      "Keep on listening to find out more!"
@@ -53,10 +51,7 @@
      "The Emmy Awards are one of the biggest prizes in television."
     ],
     [
-     "Every year, the best TV shows, the best actors, the best directors, the best"
-    ],
-    [
-     "artists..."
+     "Every year, the best TV shows, the best actors, the best directors, the best artists..."
     ],
     [
      "They all come together."
@@ -68,10 +63,7 @@
      "It's given out as a golden trophy (獎盃)."
     ],
     [
-     "This year, a Taiwan artist won an Emmy...For \"Outstanding Individual"
-    ],
-    [
-     "Achievement in Animation\"."
+     "This year, a Taiwan artist won an Emmy...For \"Outstanding Individual Achievement in Animation\"."
     ]
    ],
    "zh": "台裔藝術家陳人豪以背景設計，獲美國電視艾美獎「 動畫類傑出個人成就獎」。",
@@ -212,10 +204,7 @@
      "A side that makes some people feel a little worried."
     ],
     [
-     "And we're meeting some creative (有創意的) people who are doing something about"
-    ],
-    [
-     "it."
+     "And we're meeting some creative (有創意的) people who are doing something about it."
     ],
     [
      "AI is everywhere now."
@@ -360,10 +349,7 @@
      "There is no easy answer."
     ],
     [
-     "It's a question that governments, designers, scientists, and regular people"
-    ],
-    [
-     "are all thinking about right now."
+     "It's a question that governments, designers, scientists, and regular people are all thinking about right now."
     ]
    ],
    "zh": ""
@@ -398,10 +384,7 @@
      "And,"
     ],
     [
-     "AI can do things that feel...not quite right, and some people want to stop"
-    ],
-    [
-     "this with some creative ideas..."
+     "AI can do things that feel...not quite right, and some people want to stop this with some creative ideas..."
     ],
     [
      "Like a shirt with patterns that confuse AI cameras..."
@@ -463,6 +446,5 @@
  "quiz": [],
  "zhSum": "台裔藝術家陳人豪奪艾美獎／反AI設計",
  "k": 2,
- "show": "nb",
- "rssTitle": "Artist Emmy & Anti-AI"
+ "show": "nb"
 }

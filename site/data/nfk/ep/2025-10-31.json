@@ -1,10 +1,12 @@
 {
  "date": "2025-10-31",
- "title": "The Biggest Pumpkin Festival",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110445888/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-30%2F0985b194-5e9a-5894-c893-867556792ef5.mp3",
  "dur": 319,
  "zh": "今天是萬聖節！你也許會在路上看到可怕的南瓜燈喔！",
  "en": "Today is Halloween. Maybe you'll see pumpkins with scary faces! BOO!",
+ "rssTitle": "The Biggest Pumpkin Festival",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251030NK.mp3",
+ "title": "The Biggest Pumpkin Festival",
  "story": [
   {
    "paras": [
@@ -20,15 +22,9 @@
    "paras": [
     [
      "Germany has the world's biggest pumpkin festival.",
-     "There are half a million"
-    ],
-    [
-     "pumpkins!",
+     "There are half a million pumpkins!",
      "Whoa!",
-     "They are orange, green, white, yellow, brown, pink, and"
-    ],
-    [
-     "black!",
+     "They are orange, green, white, yellow, brown, pink, and black!",
      "Ewwww!"
     ]
    ],
@@ -53,10 +49,7 @@
     [
      "And, you can buy pumpkins.",
      "You can make scary faces on them!",
-     "You can eat"
-    ],
-    [
-     "pumpkin ice cream!",
+     "You can eat pumpkin ice cream!",
      "And pumpkin pizza!",
      "And pumpkin french fries!"
     ]
@@ -77,15 +70,9 @@
     [
      "You can go to two contests for the biggest pumpkin!",
      "One is for Germany.",
-     "One"
-    ],
-    [
-     "is for Europe.",
+     "One is for Europe.",
      "The world's biggest pumpkin was about 1,250 kilograms.",
-     "Will"
-    ],
-    [
-     "there be a bigger one this year?"
+     "Will there be a bigger one this year?"
     ]
    ],
    "zh": "很多人會參加德國跟歐洲最大南瓜比賽。世界最大的南瓜有1250公斤重，今年會不會有南瓜破紀錄呢？"
@@ -94,10 +81,7 @@
    "paras": [
     [
      "At the end of the festival, big pumpkins are cut open.",
-     "And you can buy their"
-    ],
-    [
-     "seeds.",
+     "And you can buy their seeds.",
      "Then you can grow big pumpkins."
     ]
    ],
@@ -206,6 +190,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Biggest Pumpkin Festival",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251030NK.mp3"
+ "show": "nfk"
 }

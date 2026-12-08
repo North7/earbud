@@ -1,25 +1,21 @@
 {
  "date": "2025-05-23",
- "title": "Plants Can Talk",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103043169/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-22%2F79d257a5-bd33-12fd-af00-19c624ab55ec.mp3",
  "dur": 331,
  "zh": "你知道植物會說話嗎? 只是跟人類方式不同，我們也聽不到，那怎麼知道的呢?",
  "en": "Some of us talk to our plants. Did you know that plants talk, too? But they don't talk like we do. And we cannot hear them talk. So how do we know plants talk?",
+ "rssTitle": "Plants Can Talk",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250522NK.mp3",
+ "title": "Plants Can Talk",
  "story": [
   {
    "paras": [
     [
      "Some of us talk to our plants.",
      "Did you know that plants talk, too?",
-     "But they"
-    ],
-    [
-     "don't talk like we do.",
+     "But they don't talk like we do.",
      "And we cannot hear them talk.",
-     "So how do we know plants"
-    ],
-    [
-     "talk?"
+     "So how do we know plants talk?"
     ]
    ],
    "zh": "你知道植物會說話嗎? 只是跟人類方式不同，我們也聽不到，那怎麼知道的呢?"
@@ -40,10 +36,7 @@
    "paras": [
     [
      "The scientists put microphones next to the plants.",
-     "These microphones found"
-    ],
-    [
-     "sounds we cannot hear.",
+     "These microphones found sounds we cannot hear.",
      "The scientists made the sounds loud with a computer."
     ],
     [
@@ -58,10 +51,7 @@
     [
      "What did they find?",
      "Healthy plants make almost no sounds.",
-     "But stressed plants"
-    ],
-    [
-     "can make forty sounds in one hour!"
+     "But stressed plants can make forty sounds in one hour!"
     ]
    ],
    "zh": "他們發現什麼? 健康的植物很沉默，但壓力大的植物一小時會發出四十多次聲音!"
@@ -69,19 +59,10 @@
   {
    "paras": [
     [
-     "The scientists say maybe the clicks and pops tell other plants there's"
-    ],
-    [
-     "danger.",
+     "The scientists say maybe the clicks and pops tell other plants there's danger.",
      "They say maybe animals and insects can hear plants.",
-     "So maybe the"
-    ],
-    [
-     "animals and insects won't eat stressed plants.",
-     "Maybe insects won't put their"
-    ],
-    [
-     "eggs on stressed plants."
+     "So maybe the animals and insects won't eat stressed plants.",
+     "Maybe insects won't put their eggs on stressed plants."
     ]
    ],
    "zh": "也許那些聲音會警告其他植物有危險，也許動物或是昆蟲聽得到，就不吃那些植物，或選擇不在上面產卵。"
@@ -90,10 +71,7 @@
    "paras": [
     [
      "The scientists think farmers can use microphones someday.",
-     "Then the farmers"
-    ],
-    [
-     "will know which plants need help."
+     "Then the farmers will know which plants need help."
     ]
    ],
    "zh": "科學家認為農夫未來可以使用這些麥克風，就知道哪一些農作物有麻煩了。"
@@ -103,10 +81,7 @@
     [
      "Look at the plants around you.",
      "Do they need water?",
-     "They're trying to tell"
-    ],
-    [
-     "you!"
+     "They're trying to tell you!"
     ]
    ],
    "zh": ""
@@ -226,6 +201,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Plants Can Talk",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250522NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-06-03",
- "title": "Where's Your Helmet?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103537679/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-2%2F38c0b8f0-8120-538b-4be5-f3ff75a304a9.mp3",
  "dur": 322,
  "zh": "世界腳踏車日就是今天! 一起租 YouBike 來騎吧 !",
  "en": "Today is World Bicycle Day. What's that sound? That's right. It's a YouBike! It's a bike people can rent.",
+ "rssTitle": "Where's Your Helmet?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250602NK.mp3",
+ "title": "Where's Your Helmet?",
  "story": [
   {
    "paras": [
@@ -37,19 +39,10 @@
    "paras": [
     [
      "It's important for bike riders to wear a helmet.",
-     "Bikes are on the road with"
-    ],
-    [
-     "many scooters and cars.",
-     "When bikes are hit by a scooter or car, helmets can"
-    ],
-    [
-     "stop bike riders from getting badly hurt.",
+     "Bikes are on the road with many scooters and cars.",
+     "When bikes are hit by a scooter or car, helmets can stop bike riders from getting badly hurt.",
      "But, there's a problem.",
-     "Many bike"
-    ],
-    [
-     "riders don't wear helmets.",
+     "Many bike riders don't wear helmets.",
      "And that's not safe."
     ]
    ],
@@ -59,10 +52,7 @@
    "paras": [
     [
      "Some people say helmets are too big to carry all day.",
-     "But Taiwan wants bike"
-    ],
-    [
-     "riders to wear helmets.",
+     "But Taiwan wants bike riders to wear helmets.",
      "What can Taiwan do?"
     ]
    ],
@@ -77,15 +67,9 @@
     [
      "People can put them in their bags!",
      "Cool!",
-     "Or how about having helmets for"
-    ],
-    [
-     "rent, like YouBikes?",
+     "Or how about having helmets for rent, like YouBikes?",
      "Other countries do this!",
-     "In Japan, there are machines"
-    ],
-    [
-     "that have helmets for rent."
+     "In Japan, there are machines that have helmets for rent."
     ]
    ],
    "zh": "賣可以摺疊放包包的安全帽如何?西班牙、法國跟英國都有使用，或是可以出租安全帽，跟日本一樣!"
@@ -94,10 +78,7 @@
    "paras": [
     [
      "Your safety is very important.",
-     "Whenever you ride a bike, please wear a"
-    ],
-    [
-     "helmet!",
+     "Whenever you ride a bike, please wear a helmet!",
      "Happy World Bicycle Day!"
     ]
    ],
@@ -218,6 +199,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Where's Your Helmet?",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250602NK.mp3"
+ "show": "nfk"
 }

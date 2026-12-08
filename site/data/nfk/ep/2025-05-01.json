@@ -1,29 +1,22 @@
 {
  "date": "2025-05-01",
- "title": "Tiger Beetles Have a Superpower",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102024916/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-1%2F195cc26b-f0d5-8d8a-aa69-a102269eca61.mp3",
  "dur": 309,
  "zh": "咦?是我近視了嗎?天空中是不是有一顆熱氣球?",
  "en": "Big Colorful Balloons Coming to Taiwan Something is in the sky! Is that a bird? Is it a plane? Wait, is that a hot air balloon?",
+ "rssTitle": "Big Colorful Balloons Coming to Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250430NK.mp3",
+ "title": "Tiger Beetles Have a Superpower",
  "story": [
   {
    "paras": [
     [
      "On a dark night, a small insect is on a mission.",
-     "Its mission is to stay safe"
-    ],
-    [
-     "and not be eaten!",
-     "But the tiger beetle does this in a different way from most"
-    ],
-    [
-     "insects.",
+     "Its mission is to stay safe and not be eaten!",
+     "But the tiger beetle does this in a different way from most insects.",
      "It has a superpower!",
      "It can trick its hungry hunters!",
-     "Bats love to"
-    ],
-    [
-     "eat insects."
+     "Bats love to eat insects."
     ]
    ],
    "zh": "黑暗中，昆蟲都要保護自己，而虎甲蟲有個超能力，會欺騙想吃掉自己的獵食者!"
@@ -32,10 +25,7 @@
    "paras": [
     [
      "Bats use sound to find food in the dark.",
-     "They make sounds that bounce off"
-    ],
-    [
-     "things.",
+     "They make sounds that bounce off things.",
      "This helps them \"see\" what is around them."
     ]
    ],
@@ -46,16 +36,10 @@
     [
      "But tiger beetles have a way to stay safe.",
      "It comes from tiger moths!",
-     "Tiger"
-    ],
-    [
-     "moths make a sound.",
+     "Tiger moths make a sound.",
      "They tell bats, \"Don't eat me!",
      "I taste bad!",
-     "I'll make you"
-    ],
-    [
-     "sick!\"",
+     "I'll make you sick!\"",
      "Tiger moths taste bad to bats!"
     ]
    ],
@@ -66,10 +50,7 @@
     [
      "Tiger beetles don't taste bad.",
      "They won't make bats sick.",
-     "But they know to"
-    ],
-    [
-     "make the same sound!",
+     "But they know to make the same sound!",
      "This tricks the bat!",
      "This hungry hunter hears the sound."
     ],
@@ -84,10 +65,7 @@
    "paras": [
     [
      "This smart tiger beetle amazes scientists.",
-     "And scientists think other insects"
-    ],
-    [
-     "use sounds to stay safe too!"
+     "And scientists think other insects use sounds to stay safe too!"
     ]
    ],
    "zh": "科學家很佩服虎甲蟲的超能力，他們認為其他昆蟲也會用聲音保護自己!"
@@ -211,6 +189,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Big Colorful Balloons Coming to Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250430NK.mp3"
+ "show": "nfk"
 }

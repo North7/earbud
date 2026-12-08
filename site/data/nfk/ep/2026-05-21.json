@@ -13,10 +13,7 @@
     [
      "Someone in Japan gave gold to a city!",
      "No one knows who the person is.",
-     "The"
-    ],
-    [
-     "gold was a big surprise.",
+     "The gold was a big surprise.",
      "The person gave 21 kilograms of gold!"
     ]
    ],
@@ -35,10 +32,7 @@
    "paras": [
     [
      "This person wants the city to fix its water pipes.",
-     "Water pipes bring water to"
-    ],
-    [
-     "homes.",
+     "Water pipes bring water to homes.",
      "The pipes are underground.",
      "Fixing them costs a lot of money."
     ]
@@ -55,10 +49,7 @@
     [
      "Sometimes it makes big holes in the ground!",
      "The holes are dangerous.",
-     "Cars and"
-    ],
-    [
-     "people can fall in!"
+     "Cars and people can fall in!"
     ]
    ],
    "zh": "這座城市有很多老舊水管，每年都有水管破掉，水流了滿地。有時候路上還會出現大洞，行人跟車輛可能掉進去。"
@@ -69,16 +60,10 @@
      "The city's water is clean.",
      "But old pipes make it smell.",
      "Eew!",
-     "It smells like"
-    ],
-    [
-     "swimming pool water.",
+     "It smells like swimming pool water.",
      "It smells stronger in the summer.",
      "Ugh!",
-     "Some people do"
-    ],
-    [
-     "not want to drink it."
+     "Some people do not want to drink it."
     ]
    ],
    "zh": "這座城市的水很乾淨，但是老水管會讓水不好聞。夏天的時候更明顯，讓人不想喝。"
@@ -88,10 +73,7 @@
     [
      "The money from the gold will fix two kilometers of pipes.",
      "That is great!",
-     "But"
-    ],
-    [
-     "the city has 260 kilometers of old pipes to fix."
+     "But the city has 260 kilometers of old pipes to fix."
     ]
    ],
    "zh": "賣黃金的錢可以修理兩公里的水管，但是這座城市總共有二百六十公里的老舊水管。"

@@ -1,20 +1,19 @@
 {
  "date": "2025-03-10",
- "title": "Round Eggs Wanted",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99504975/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-7%2F6bcd65d0-c08d-ef75-899f-a8d0b1392516.mp3",
  "dur": 331,
  "zh": "大部分的雞蛋都不是圓形的，而是一邊會比另一邊更寬的橢圓形。",
  "en": "Most chicken eggs are not round. One end is wide. The other end is not as wide.",
+ "rssTitle": "Round Eggs Wanted",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250307NK.mp3",
+ "title": "Round Eggs Wanted",
  "story": [
   {
    "paras": [
     [
      "Most chicken eggs are not round.",
      "One end is wide.",
-     "The other end is not as"
-    ],
-    [
-     "wide."
+     "The other end is not as wide."
     ]
    ],
    "zh": "大部分的雞蛋都不是圓形的，而是一邊會比另一邊更寬的橢圓形。"
@@ -25,10 +24,7 @@
      "Why?",
      "A round egg rolls out of the nest.",
      "But chickens can lay round eggs.",
-     "Yes,"
-    ],
-    [
-     "an egg can be round like a ball!"
+     "Yes, an egg can be round like a ball!"
     ]
    ],
    "zh": "為什麼呢？要是雞蛋是圓形的，它們會從鳥巢滾出來。但其實母雞能下出跟球一樣圓的蛋！"
@@ -37,10 +33,7 @@
    "paras": [
     [
      "Scientists say round eggs are very hard to find.",
-     "They say one egg in one"
-    ],
-    [
-     "billion eggs is round."
+     "They say one egg in one billion eggs is round."
     ]
    ],
    "zh": "科學家說圓形的蛋很稀有，大概十億顆只會有一顆蛋是圓形的！"
@@ -49,10 +42,7 @@
    "paras": [
     [
      "But the world's chickens lay many, many billions of eggs a year!",
-     "About 1,600"
-    ],
-    [
-     "eggs a year may be round!"
+     "About 1,600 eggs a year may be round!"
     ]
    ],
    "zh": "不過全世界的母雞每年都會生幾十億顆蛋，其中大概有 1600 顆是圓形的！"
@@ -62,10 +52,7 @@
     [
      "A woman went to a supermarket.",
      "She bought a box of eggs.",
-     "She found a round"
-    ],
-    [
-     "egg in it!",
+     "She found a round egg in it!",
      "She was EGGS-cited!"
     ]
    ],
@@ -89,10 +76,7 @@
    "paras": [
     [
      "Then the buyer gave the egg to a group that helps young people.",
-     "The group"
-    ],
-    [
-     "sold the egg too!",
+     "The group sold the egg too!",
      "It got more than 8,000 Taiwan dollars!",
      "That's EGGS-cellent!"
     ]
@@ -103,10 +87,7 @@
    "paras": [
     [
      "The next time your family gets eggs, look at them.",
-     "Maybe you can find a round"
-    ],
-    [
-     "egg too!"
+     "Maybe you can find a round egg too!"
     ]
    ],
    "zh": ""
@@ -230,6 +211,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Round Eggs Wanted",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250307NK.mp3"
+ "show": "nfk"
 }

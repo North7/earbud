@@ -1,10 +1,11 @@
 {
  "date": "2024-12-26",
- "title": "Taiwan's Google Searches and Squid Sponges",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/96254590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-25%2Fc38c75da-2947-8c9b-da3d-7c59a294a87d.mp3",
  "dur": 483,
  "zh": "",
  "en": "In today's episode, top Google searches in Taiwan, and squid bones help fight microplastic. If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode.",
+ "rssTitle": "Taiwan's Google Searches and Squid Sponges",
+ "title": "Taiwan's Google Searches and Squid Sponges",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Paz Bueno."
     ],
     [
-     "In today's episode, top Google searches in Taiwan, and squid bones help fight"
-    ],
-    [
-     "microplastic."
+     "In today's episode, top Google searches in Taiwan, and squid bones help fight microplastic."
     ],
     [
      "Stay tuned for more on those stories!"
@@ -38,10 +36,7 @@
      "As we say goodbye to 2024..."
     ],
     [
-     "It's time to take a look back and see what everyone in Taiwan was curious"
-    ],
-    [
-     "about."
+     "It's time to take a look back and see what everyone in Taiwan was curious about."
     ],
     [
      "Google just shared the top searches of the year."
@@ -50,10 +45,7 @@
      "This can tell us a lot."
     ],
     [
-     "It's like a window into what people cared about the most-from big events to"
-    ],
-    [
-     "fun moments."
+     "It's like a window into what people cared about the most-from big events to fun moments."
     ],
     [
      "So, what was the number one search?"
@@ -102,10 +94,7 @@
      "Concerts!"
     ],
     [
-     "Searches for tickets went wild when Jay Chou and A-mei performed at the"
-    ],
-    [
-     "Taipei Dome."
+     "Searches for tickets went wild when Jay Chou and A-mei performed at the Taipei Dome."
     ],
     [
      "Everyone wanted to grab tickets"
@@ -132,10 +121,7 @@
      "So, there you have it!"
     ],
     [
-     "Taiwan's top searches were all about big events, fun concerts, sports, and"
-    ],
-    [
-     "even memes."
+     "Taiwan's top searches were all about big events, fun concerts, sports, and even memes."
     ],
     [
      "What would you search for if you wanted to make the list?"
@@ -161,10 +147,7 @@
      "They're in bottled water, in our food, and even in our bodies!"
     ],
     [
-     "Microplastics are bad for the environment, bad for our health, and they are"
-    ],
-    [
-     "really hard to get rid of (清除)."
+     "Microplastics are bad for the environment, bad for our health, and they are really hard to get rid of (清除)."
     ],
     [
      "Scientists have come up with many ideas for cleaning up microplastics."
@@ -207,10 +190,7 @@
      "They used water from ponds, lakes, and oceans."
     ],
     [
-     "And they say the sponge cleaned up 99.9-percent of the microplastics in that"
-    ],
-    [
-     "water."
+     "And they say the sponge cleaned up 99.9-percent of the microplastics in that water."
     ],
     [
      "The sponge also does not cost a lot of money to make."
@@ -231,10 +211,7 @@
      "But we don't know for sure if the sponges can get microplastic down there."
     ],
     [
-     "And scientists need to figure out what to do with the sponges after they are"
-    ],
-    [
-     "used."
+     "And scientists need to figure out what to do with the sponges after they are used."
     ],
     [
      "The sponges are biodegradable (生物可降解的)."
@@ -252,10 +229,7 @@
      "And of course, the best solution is to use less plastic in the first place."
     ],
     [
-     "So remember, every time you recycle or use less plastic, you're helping the"
-    ],
-    [
-     "planet stay clean and happy!"
+     "So remember, every time you recycle or use less plastic, you're helping the planet stay clean and happy!"
     ]
    ],
    "zh": ""
@@ -263,24 +237,15 @@
   {
    "paras": [
     [
-     "So in today's News Bites:"
+     "So in today's News Bites: Google just shared the top searches of the year."
     ],
     [
-     "Google just shared the top searches of the year."
-    ],
-    [
-     "Turns out, earthquakes and typhoons were on everyone's minds this year."
-    ],
-    [
+     "Turns out, earthquakes and typhoons were on everyone's minds this year.",
      "People searched to stay safe and find out what was happening."
     ],
     [
-     "Politics was also a big deal."
-    ],
-    [
-     "Taiwan and the U.S. both had elections."
-    ],
-    [
+     "Politics was also a big deal.",
+     "Taiwan and the U.S. both had elections.",
      "Phrases like \"US presidential election\" were trending."
     ]
    ],
@@ -299,10 +264,7 @@
      "Scientists in China have made a special sponge using cotton and squid bones."
     ],
     [
-     "And they say the sponge cleaned up 99.9-percent of the microplastics in that"
-    ],
-    [
-     "water."
+     "And they say the sponge cleaned up 99.9-percent of the microplastics in that water."
     ],
     [
      "But what about the microplastic inside the sponge?"
@@ -358,13 +320,7 @@
      "And that's it for today's episode of News Bites!"
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share it"
-    ],
-    [
-     "with us, record your message and send your Tasty Tidbit at"
-    ],
-    [
-     "newsbites@icrt.com.tw."
+     "If you have a fun fact, a joke, or interesting news you'd like to share it with us, record your message and send your Tasty Tidbit at newsbites@icrt.com.tw."
     ],
     [
      "You might hear it at the end of an episode!"
@@ -388,6 +344,5 @@
  "quiz": [],
  "zhSum": "Google揭曉2024台灣搜尋排行榜／烏賊骨海綿 去除微塑膠",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan's Google Searches and Squid Sponges"
+ "show": "nb"
 }

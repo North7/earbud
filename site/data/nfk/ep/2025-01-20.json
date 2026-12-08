@@ -1,10 +1,12 @@
 {
  "date": "2025-01-20",
- "title": "The Famous Baby Hippo",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/97183122/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-17%2Fedc0468b-8b47-e4cb-2ed1-3bd54f6153a8.mp3",
  "dur": 331,
  "zh": "有一隻活潑可愛的小河馬，廣受大家歡迎。",
  "en": "A baby hippo is famous. People love her cute face and playful moves.",
+ "rssTitle": "The Famous Baby Hippo",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250117NK.mp3",
+ "title": "The Famous Baby Hippo",
  "story": [
   {
    "paras": [
@@ -20,10 +22,7 @@
     [
      "Moo Deng is a pygmy hippo.",
      "Pygmy hippos are a small kind of hippo.",
-     "They live"
-    ],
-    [
-     "in forests.",
+     "They live in forests.",
      "But Moo Deng lives in a zoo."
     ]
    ],
@@ -34,10 +33,7 @@
     [
      "Moo Deng's zoo is in Thailand.",
      "Her zoo made videos of her.",
-     "People saw the"
-    ],
-    [
-     "videos online.",
+     "People saw the videos online.",
      "Everyone loved her.",
      "She became a star!"
     ],
@@ -64,10 +60,7 @@
    "paras": [
     [
      "People share funny pictures and stories about her online.",
-     "And people from all"
-    ],
-    [
-     "over Thailand go to her zoo.",
+     "And people from all over Thailand go to her zoo.",
      "They want to see her!"
     ]
    ],
@@ -77,10 +70,7 @@
    "paras": [
     [
      "The zoo sells Moo Deng t-shirts and other Moo Deng things.",
-     "The money helps"
-    ],
-    [
-     "save pygmy hippos.",
+     "The money helps save pygmy hippos.",
      "Saving pygmy hippos is important.",
      "There are only about"
     ],
@@ -106,10 +96,7 @@
    "paras": [
     [
      "Moo Deng is cute and bouncy.",
-     "This baby pygmy hippo is making people all over"
-    ],
-    [
-     "the world smile!"
+     "This baby pygmy hippo is making people all over the world smile!"
     ]
    ],
    "zh": ""
@@ -229,6 +216,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Famous Baby Hippo",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250117NK.mp3"
+ "show": "nfk"
 }

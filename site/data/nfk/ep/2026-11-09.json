@@ -1,32 +1,25 @@
 {
  "date": "2026-11-09",
- "title": "Rwanda Helps Its Kids Grow",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128909245/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2Fca3a3b77-a0fe-b732-c134-0cf4292c1068.mp3",
  "dur": 321,
  "zh": "在非洲盧安達，許多孩童吃的東西營養都不夠。政府的計畫竟然是發給每個家庭四隻雞。蛤？為什麼？",
  "en": "In one part of Rwanda, many kids need healthy food. But eggs and vegetables cost a lot of money. One woman was very worried. Her young child was too thin. Rwanda has a food program. But it does not give food. It gives four chickens to families! It teaches families how to take care of them.",
+ "rssTitle": "Rwanda Helps its Kids Grow",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261106NK.mp3",
+ "title": "Rwanda Helps Its Kids Grow",
  "story": [
   {
    "paras": [
     [
      "In one part of Rwanda, many kids need healthy food.",
-     "But eggs and vegetables"
-    ],
-    [
-     "cost a lot of money.",
+     "But eggs and vegetables cost a lot of money.",
      "One woman was very worried.",
-     "Her young child was too"
-    ],
-    [
-     "thin."
+     "Her young child was too thin."
     ],
     [
      "Rwanda has a food program.",
      "But it does not give food.",
-     "It gives four chickens"
-    ],
-    [
-     "to families!",
+     "It gives four chickens to families!",
      "It teaches families how to take care of them."
     ]
    ],
@@ -37,21 +30,12 @@
     [
      "This program helped her family!",
      "Soon they ate eggs every day.",
-     "And the child"
-    ],
-    [
-     "grew little by little!"
+     "And the child grew little by little!"
     ],
     [
      "But kids need different kinds of food so they can grow well.",
-     "So the program"
-    ],
-    [
-     "teaches families how to grow food.",
-     "Now some grow spinach, carrots, or sweet"
-    ],
-    [
-     "potatoes in their gardens.",
+     "So the program teaches families how to grow food.",
+     "Now some grow spinach, carrots, or sweet potatoes in their gardens.",
      "Some grow mushrooms."
     ]
    ],
@@ -61,17 +45,11 @@
    "paras": [
     [
      "Families share or sell food they do not need.",
-     "They can get different kinds of"
-    ],
-    [
-     "food from each other."
+     "They can get different kinds of food from each other."
     ],
     [
      "The program also teaches families how to cook healthy dishes.",
-     "Each dish has"
-    ],
-    [
-     "different kinds of food in it."
+     "Each dish has different kinds of food in it."
     ]
    ],
    "zh": "盧安達的這項計畫很棒， 不僅讓家庭可以互相交換作物，也學習到如何煮出營養的料理，幫助孩子健康長大！"
@@ -80,10 +58,7 @@
    "paras": [
     [
      "This program helps families give their kids healthy food.",
-     "And the kids are"
-    ],
-    [
-     "growing well!"
+     "And the kids are growing well!"
     ]
    ],
    "zh": ""
@@ -183,6 +158,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Rwanda Helps its Kids Grow",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261106NK.mp3"
+ "show": "nfk"
 }

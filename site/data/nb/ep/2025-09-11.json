@@ -1,10 +1,11 @@
 {
  "date": "2025-09-11",
- "title": "Taiwan Team & HK Bird Call Championship",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/108110597/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-10%2Ffb2a65e8-9b43-6937-1153-30674397f146.mp3",
  "dur": 482,
  "zh": "",
  "en": "Hi there! Welcome back to a whole new episode of News Bites! In today's news: Young Taiwan athletes take home the gold, and this Hong Kong contest is strictly for the birds. And in today's News Flash, there might be a \"round two\" for a popular movie.",
+ "rssTitle": "Taiwan Team & HK Bird Call Championship",
+ "title": "Taiwan Team & HK Bird Call Championship",
  "story": [
   {
    "paras": [
@@ -22,10 +23,7 @@
      "In today's news:"
     ],
     [
-     "Young Taiwan athletes take home the gold, and this Hong Kong contest is"
-    ],
-    [
-     "strictly for the birds."
+     "Young Taiwan athletes take home the gold, and this Hong Kong contest is strictly for the birds."
     ],
     [
      "And in today's News Flash, there might be a \"round two\" for a popular movie."
@@ -42,19 +40,13 @@
      "Taiwan hits it out of the park!"
     ],
     [
-     "A team of young athletes from Taipei's Dong Yuan Elementary School did"
-    ],
-    [
-     "something amazing."
+     "A team of young athletes from Taipei's Dong Yuan Elementary School did something amazing."
     ],
     [
      "They won the Little League Baseball World Series championship!"
     ],
     [
-     "The Little League Baseball World Series is held every summer in the US city"
-    ],
-    [
-     "of Williamsport."
+     "The Little League Baseball World Series is held every summer in the US city of Williamsport."
     ],
     [
      "Half of the teams come from the United States..."
@@ -67,10 +59,7 @@
     ],
     [
      "The Dong Yuan team beat teams from Mexico, the Caribbean and Venezuela.",
-     "That"
-    ],
-    [
-     "made them champions of the international teams."
+     "That made them champions of the international teams."
     ]
    ],
    "zh": "東園國小於亞太區資格賽突圍，進入世界賽後連續打敗墨西哥、阿魯巴與委內瑞拉。國際組冠軍戰再度對上阿魯巴，成功晉級世界冠軍戰。",
@@ -123,10 +112,7 @@
      "Head Coach Lai Min-nan said \"we finally made it\"."
     ],
     [
-     "He says there is a saying in Taiwan...that \"it takes 10 years to sharpen a"
-    ],
-    [
-     "sword\"."
+     "He says there is a saying in Taiwan...that \"it takes 10 years to sharpen a sword\"."
     ]
    ],
    "zh": ""
@@ -204,10 +190,7 @@
      "And judges are very happy that so many people came."
     ],
     [
-     "They say it's important for people to think about the birds they share the"
-    ],
-    [
-     "city with."
+     "They say it's important for people to think about the birds they share the city with."
     ],
     [
      "When we start caring, we can help protect them."
@@ -251,16 +234,10 @@
      "So, in today's News Bites:"
     ],
     [
-     "A team of young athletes from Taipei's Dong Yuan Elementary School won the"
+     "A team of young athletes from Taipei's Dong Yuan Elementary School won the Little League Baseball World Series championship!"
     ],
     [
-     "Little League Baseball World Series championship!"
-    ],
-    [
-     "The Dong Yuan team beat teams from Mexico, the Caribbean and Venezuela, then"
-    ],
-    [
-     "the US."
+     "The Dong Yuan team beat teams from Mexico, the Caribbean and Venezuela, then the US."
     ],
     [
      "The Taiwan team did a great job with defense."
@@ -284,10 +261,7 @@
      "And,"
     ],
     [
-     "The Hong Kong Bird Watching Society held a contest, where people tried to"
-    ],
-    [
-     "make bird sounds."
+     "The Hong Kong Bird Watching Society held a contest, where people tried to make bird sounds."
     ],
     [
      "The person who sounds most like a bird, wins!"
@@ -296,10 +270,7 @@
      "Almost 100 people came to try."
     ],
     [
-     "The judges say it's important for people to think about the birds they share"
-    ],
-    [
-     "the city with."
+     "The judges say it's important for people to think about the birds they share the city with."
     ],
     [
      "When we start caring, we can help protect them."
@@ -347,6 +318,5 @@
  "quiz": [],
  "zhSum": "中華隊勇奪威廉波特少棒賽總冠軍／香港舉辦鳥聲模仿大賽",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan Team & HK Bird Call Championship"
+ "show": "nb"
 }

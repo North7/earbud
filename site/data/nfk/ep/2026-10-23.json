@@ -1,10 +1,12 @@
 {
  "date": "2026-10-23",
- "title": "Warming Weather Hurts Taiwan’s Chocolate",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127880096/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F9cae6201-e5ed-6f9f-1635-c0139bb7775d.mp3",
  "dur": 317,
  "zh": "",
  "en": "Chocolate is delicious. It can be sweet. It can be bitter. It can have fruit or nuts. And it can be Swiss. It can be Japanese! But did you know it can be Taiwanese? Taiwan has been making chocolate for a short time. About 25 years ago, some farmers started to grow cacao trees. Taiwan’s hot and humid weather made them easy to grow.",
+ "rssTitle": "Warming Weather Hurts Taiwan's Chocolate",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261022NK.mp3",
+ "title": "Warming Weather Hurts Taiwan’s Chocolate",
  "story": [
   {
    "paras": [
@@ -12,90 +14,51 @@
      "Chocolate is delicious.",
      "It can be sweet.",
      "It can be bitter.",
-     "It can have fruit"
-    ],
-    [
-     "or nuts.",
+     "It can have fruit or nuts.",
      "And it can be Swiss.",
      "It can be Japanese!",
-     "But did you know it can be"
-    ],
-    [
-     "Taiwanese?"
+     "But did you know it can be Taiwanese?"
     ],
     [
      "Taiwan has been making chocolate for a short time.",
-     "About 25 years ago, some"
-    ],
-    [
-     "farmers started to grow cacao trees.",
-     "Taiwan’s hot and humid weather made them"
-    ],
-    [
-     "easy to grow."
+     "About 25 years ago, some farmers started to grow cacao trees.",
+     "Taiwan’s hot and humid weather made them easy to grow."
     ],
     [
      "Soon, the farmers had lots of cacao beans.",
-     "But they did not know how to make"
-    ],
-    [
-     "chocolate from them!"
+     "But they did not know how to make chocolate from them!"
     ],
     [
      "The farmers tried and tried.",
      "It was not easy!",
-     "There are many things to do to"
-    ],
-    [
-     "make chocolate from cacao beans!",
+     "There are many things to do to make chocolate from cacao beans!",
      "Finally, the farmers made chocolate!"
     ],
     [
      "Now Taiwan makes more chocolate every year.",
      "Most is made by hand.",
-     "It is not"
-    ],
-    [
-     "too sweet.",
+     "It is not too sweet.",
      "It is not too bitter.",
      "It is not too strong.",
-     "Sometimes it has"
-    ],
-    [
-     "Taiwanese fruit or tea in it."
+     "Sometimes it has Taiwanese fruit or tea in it."
     ],
     [
      "Taiwan's chocolate is delicious.",
      "It wins awards.",
-     "This year, chocolate makers"
-    ],
-    [
-     "won many gold, silver, and bronze awards!"
+     "This year, chocolate makers won many gold, silver, and bronze awards!"
     ],
     [
      "But now the weather is making Taiwan’s cacao trees harder to grow.",
-     "Taiwan is"
-    ],
-    [
-     "getting warmer.",
+     "Taiwan is getting warmer.",
      "Typhoons are getting stronger.",
      "There is more heavy rain.",
-     "But"
-    ],
-    [
-     "sometimes there is no rain for a long time."
+     "But sometimes there is no rain for a long time."
     ],
     [
      "Let's hope farmers can find ways to help these trees.",
-     "Chocolate makers can"
-    ],
-    [
-     "use beans from other countries.",
+     "Chocolate makers can use beans from other countries.",
      "The chocolate will be delicious.",
-     "But… it will"
-    ],
-    [
-     "not taste the same.",
+     "But… it will not taste the same.",
      "It will not taste Taiwanese!"
     ]
    ],
@@ -200,6 +163,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Warming Weather Hurts Taiwan's Chocolate",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261022NK.mp3"
+ "show": "nfk"
 }

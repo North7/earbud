@@ -1,24 +1,20 @@
 {
  "date": "2025-11-24",
- "title": "Old Church Goes to New Town",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111503555/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-21%2F172b18ca-2310-12b8-dc8b-374ff0ebf0df.mp3",
  "dur": 326,
  "zh": "一個瑞典的小鎮要搬家了！這個小鎮下面的土地很脆弱，所以很多建築物都要被移去新的地方。",
  "en": "In Sweden, a town is moving to a new place. The land under the town is getting weak. The people are leaving most buildings. But some buildings will go to the new town.",
+ "rssTitle": "Old Church Goes to New Town",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251121NK.mp3",
+ "title": "Old Church Goes to New Town",
  "story": [
   {
    "paras": [
     [
      "In Sweden, a town is moving to a new place.",
-     "The land under the town is"
-    ],
-    [
-     "getting weak.",
+     "The land under the town is getting weak.",
      "The people are leaving most buildings.",
-     "But some buildings will"
-    ],
-    [
-     "go to the new town."
+     "But some buildings will go to the new town."
     ]
    ],
    "zh": "一個瑞典的小鎮要搬家了！這個小鎮下面的土地很脆弱，所以很多建築物都要被移去新的地方。"
@@ -29,20 +25,11 @@
      "One building is a church.",
      "The people love it.",
      "It is 113 years old.",
-     "And it is"
-    ],
-    [
-     "very big!",
+     "And it is very big!",
      "The road to the new place was not big.",
-     "So workers made the road"
-    ],
-    [
-     "bigger!",
+     "So workers made the road bigger!",
      "Then other workers put the church on a very big car.",
-     "It had 224"
-    ],
-    [
-     "wheels!"
+     "It had 224 wheels!"
     ]
    ],
    "zh": "一座有113年歷史的教堂也要一起搬，因為大家很愛它！為了搬這個教堂，工人還把馬路拓寬了。他們把教堂抬到一輛大卡車上。"
@@ -52,10 +39,7 @@
     [
      "The church was ready to go!",
      "Many people came to watch.",
-     "Some came from other"
-    ],
-    [
-     "countries!",
+     "Some came from other countries!",
      "The king of Sweden came!"
     ]
    ],
@@ -76,10 +60,7 @@
     [
      "There was no driver!",
      "A worker on the road made the car go, turn, and stop.",
-     "He"
-    ],
-    [
-     "used a remote control."
+     "He used a remote control."
     ]
    ],
    "zh": "卡車上沒有司機！一名工人在用搖控器控制卡車行駛的方向。"
@@ -88,10 +69,7 @@
    "paras": [
     [
      "The new place was five kilometers away.",
-     "The church moved five hundred meters"
-    ],
-    [
-     "an hour.",
+     "The church moved five hundred meters an hour.",
      "It took two days!"
     ]
    ],
@@ -213,6 +191,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Old Church Goes to New Town",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251121NK.mp3"
+ "show": "nfk"
 }

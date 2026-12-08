@@ -1,10 +1,11 @@
 {
  "date": "2026-03-03",
- "title": "BloodMoon, OrangeBattle",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/116265899/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-2%2F74eefe0d-1b7c-ccb3-73fd-ef12e3fecc44.mp3",
  "dur": 489,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites: a special moon for the Lantern Festival, and an Italian town hits back with oranges. And in today's News Flash, a word for when people are mad and show it.",
+ "rssTitle": "BloodMoon, OrangeBattle",
+ "title": "BloodMoon, OrangeBattle",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In this episode of News Bites: a special moon for the Lantern Festival, and"
-    ],
-    [
-     "an Italian town hits back with oranges."
+     "In this episode of News Bites: a special moon for the Lantern Festival, and an Italian town hits back with oranges."
     ],
     [
      "And in today's News Flash, a word for when people are mad and show it."
@@ -38,10 +36,7 @@
      "Tonight, there will be a cool surprise in the sky."
     ],
     [
-     "The Taipei Astronomical Museum says we will see a total lunar eclipse this"
-    ],
-    [
-     "evening."
+     "The Taipei Astronomical Museum says we will see a total lunar eclipse this evening."
     ],
     [
      "And it's happening on the Lantern Festival."
@@ -160,10 +155,7 @@
      "Today we travel to a small town in Italy for a very juicy festival!"
     ],
     [
-     "In the town of Ivrea, people just held a huge and colorful event called the"
-    ],
-    [
-     "Battle of the Oranges, or \"Battaglia delle Arance\"."
+     "In the town of Ivrea, people just held a huge and colorful event called the Battle of the Oranges, or \"Battaglia delle Arance\"."
     ],
     [
      "And yes — people really throw oranges at each other!"
@@ -294,10 +286,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "The Taipei Astronomical Museum says we will see a total lunar eclipse this"
-    ],
-    [
-     "evening."
+     "The Taipei Astronomical Museum says we will see a total lunar eclipse this evening."
     ],
     [
      "And it's happening on the Lantern Festival."
@@ -306,10 +295,7 @@
      "What a perfect night for lights in the sky, and lights on the ground!"
     ],
     [
-     "The Moon rises at about 5:50pm, and around 7:30pm, the Moon will turn dark"
-    ],
-    [
-     "red."
+     "The Moon rises at about 5:50pm, and around 7:30pm, the Moon will turn dark red."
     ],
     [
      "The full eclipse will last about one hour."
@@ -327,19 +313,13 @@
      "And,"
     ],
     [
-     "In the Italian town of Ivrea, people just held a huge and colorful event"
-    ],
-    [
-     "called the Battle of the Oranges, or \"Battaglia delle Arance\"."
+     "In the Italian town of Ivrea, people just held a huge and colorful event called the Battle of the Oranges, or \"Battaglia delle Arance\"."
     ],
     [
      "People throw oranges at each other!"
     ],
     [
-     "The battle tells an old story of a brave young woman who helped people become"
-    ],
-    [
-     "free."
+     "The battle tells an old story of a brave young woman who helped people become free."
     ],
     [
      "The oranges are collected after the battle and used as fertilizer."
@@ -406,6 +386,5 @@
  "quiz": [],
  "zhSum": "元宵節看月全食／意大利古鎮的柳橙大戰",
  "k": 2,
- "show": "nb",
- "rssTitle": "BloodMoon, OrangeBattle"
+ "show": "nb"
 }

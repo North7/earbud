@@ -1,20 +1,19 @@
 {
  "date": "2026-03-16",
- "title": "Working Together to Catch Salmon",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116862132/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-13%2F8d0103c1-91d7-a0eb-8be0-fde2d02b7c83.mp3",
  "dur": 328,
  "zh": "海豚在靠近加拿大的太平洋中，成群結隊地尋找食物。",
  "en": "In the Pacific Ocean near Canada, dolphins swim. They swim in groups. They hunt for food.",
+ "rssTitle": "Working Together to Catch Salmon",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260313NK.mp3",
+ "title": "Working Together to Catch Salmon",
  "story": [
   {
    "paras": [
     [
      "In the Pacific Ocean near Canada, dolphins swim.",
      "They swim in groups.",
-     "They"
-    ],
-    [
-     "hunt for food."
+     "They hunt for food."
     ]
    ],
    "zh": "海豚在靠近加拿大的太平洋中，成群結隊地尋找食物。"
@@ -27,10 +26,7 @@
     ],
     [
      "Salmon are too big for them.",
-     "The dolphins are about two and a half meters"
-    ],
-    [
-     "long.",
+     "The dolphins are about two and a half meters long.",
      "Salmon are about one meter long!"
     ]
    ],
@@ -42,10 +38,7 @@
      "Orcas swim nearby.",
      "They are dolphins too.",
      "But they are very big.",
-     "They are"
-    ],
-    [
-     "seven or eight meters long!",
+     "They are seven or eight meters long!",
      "They are fast and strong."
     ]
    ],
@@ -55,10 +48,7 @@
    "paras": [
     [
      "These orcas eat lots of salmon.",
-     "And, they are very good at hunting for"
-    ],
-    [
-     "salmon.",
+     "And, they are very good at hunting for salmon.",
      "But scientists say these orcas and dolphins hunt for salmon together!"
     ],
     [
@@ -78,10 +68,7 @@
     [
      "The orcas eat first.",
      "Pieces of the salmon fall.",
-     "The dolphins eat these"
-    ],
-    [
-     "pieces.",
+     "The dolphins eat these pieces.",
      "The orcas let the dolphins stay and eat."
     ]
    ],
@@ -92,10 +79,7 @@
     [
      "Scientists are surprised.",
      "Orcas do not share their food.",
-     "But these orcas"
-    ],
-    [
-     "share their food with these dolphins!"
+     "But these orcas share their food with these dolphins!"
     ]
    ],
    "zh": "科學家很驚訝，因為虎鯨平常不會分享食物，這些虎鯨卻願意讓海豚共餐。"
@@ -224,6 +208,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Working Together to Catch Salmon",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260313NK.mp3"
+ "show": "nfk"
 }

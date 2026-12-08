@@ -1,10 +1,11 @@
 {
  "date": "2024-07-02",
- "title": "Watching Sports is Good for You",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678785/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655322-44100-2-6461b74b843f0fc4.mp3",
  "dur": 315,
  "zh": "棒球、籃球、足球! 從事運動可以讓我們會變得更健康，還會交到朋友，成為團隊的一份子。 大部分的人不玩運動，但我們會看運動賽事，雖然沒有做運動，還是會讓我們感到快樂。那看運動賽事對我們好嗎? 日本研究員研究看運動賽事的人，向他們問問題又看了很多數據，研究他們看完比賽後的腦部影像。 研究員說一個人看比賽有助於身心健康，跟一群人一起看會更好。 在球場看比賽的時候，我們不認識周圍的人! 但是沒關係，只要我們支持同一隊，在這幾個小時我們就是朋友，都是一個團體，我們就會很快樂! 自己去運動或者看運動賽事，都可以帶給人許多樂趣。 1.    soccer 足球。 Hey, you look bored. 你看起來很無聊。 I AM bored.我是滿無聊的。 Want to watch a soccer game? 想看足球賽嗎? There's a game going on right now? 現在有足球賽? 2.    team 隊伍。 Yeah, Germany vs. Turkey. 對啊，德國對土耳其。 Wow, I'm a German team fan! 哇，我是德國隊粉絲! You should have told me earlier! 你應該早點告訴我的。 3.    watch 看。 Come and watch it with me.來跟我一起看吧。 No, I'm going to watch it at Kevin's. 不了，我要去凱文家看。 4.    friend 朋友。 He has a bunch of friends there.他那裏有一群朋友。 Am I his friend? 我是他的朋友嗎? You will be if you go.你去了就是了。 Then what are we waiting for? 那我們在等什麼? 你今天學到哪些單字? soccer足球 team隊伍 watch看 friend朋友",
  "en": "Watching Sports is Good for You Baseball! Basketball! Soccer! Playing sports is good for us. We get exercise. We become healthier. Playing sports makes us feel happy too. We make friends. We are part of a team or a group. That's good for us too. Many of us don't play sports. But maybe we watch sports. This doesn't make us exercise. But it can make us feel happy. So… is watching sports good for us? Researchers in Japan studied people who watch sports. They looked at lots of data. They asked questions. They studied pictures of people's brains after the people watched sports. The researchers say watching sports alone is good for us. But watching with many people is better! At a sports stadium, we don't know the people around us. That's okay! We like the same team. We are friends for a few hours. We are in a big group. We feel happy we have friends and are in a group. That's good for us! Playing sports AND watching sports are good for us! Are you going to watch some sports now? ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1. What happens when we watch sports? a. We exercise. b. We play sports. c. We feel happy. 2. What makes watching sports better for us? a. Watching with many people b. Watching alone c. Watching after playing sports 3. What was something the researchers studied? a. Pictures of brains b. Videos of sports c. Pictures of sports Answers: 1. c 2. a 3. a -- Hosting provided by SoundOn",
+ "rssTitle": "Watching Sports is Good for You",
+ "title": "Watching Sports is Good for You",
  "story": [
   {
    "paras": [
@@ -32,10 +33,7 @@
     [
      "Many of us don't play sports.",
      "But maybe we watch sports.",
-     "This doesn't make us"
-    ],
-    [
-     "exercise.",
+     "This doesn't make us exercise.",
      "But it can make us feel happy.",
      "So… is watching sports good for us?"
     ]
@@ -46,15 +44,9 @@
    "paras": [
     [
      "Researchers in Japan studied people who watch sports.",
-     "They looked at lots of"
-    ],
-    [
-     "data.",
+     "They looked at lots of data.",
      "They asked questions.",
-     "They studied pictures of people's brains after"
-    ],
-    [
-     "the people watched sports."
+     "They studied pictures of people's brains after the people watched sports."
     ]
    ],
    "zh": "日本研究員研究看運動賽事的人，向他們問問題又看了很多數據，研究他們看完比賽後的腦部影像。"
@@ -63,10 +55,7 @@
    "paras": [
     [
      "The researchers say watching sports alone is good for us.",
-     "But watching with"
-    ],
-    [
-     "many people is better!"
+     "But watching with many people is better!"
     ]
    ],
    "zh": "研究員說一個人看比賽有助於身心健康，跟一群人一起看會更好。"
@@ -76,16 +65,10 @@
     [
      "At a sports stadium, we don't know the people around us.",
      "That's okay!",
-     "We like"
-    ],
-    [
-     "the same team.",
+     "We like the same team.",
      "We are friends for a few hours.",
      "We are in a big group.",
-     "We feel"
-    ],
-    [
-     "happy we have friends and are in a group.",
+     "We feel happy we have friends and are in a group.",
      "That's good for us!"
     ]
    ],
@@ -95,10 +78,7 @@
    "paras": [
     [
      "Playing sports AND watching sports are good for us!",
-     "Are you going to watch"
-    ],
-    [
-     "some sports now?"
+     "Are you going to watch some sports now?"
     ]
    ],
    "zh": ""
@@ -218,6 +198,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Watching Sports is Good for You"
+ "show": "nfk"
 }

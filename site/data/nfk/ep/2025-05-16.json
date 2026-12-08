@@ -1,20 +1,19 @@
 {
  "date": "2025-05-16",
- "title": "Laugh in This Museum",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102701006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-15%2Feab2f322-dcf3-d910-7315-7f9927a633a3.mp3",
  "dur": 314,
  "zh": "星期天是國際博物館日!博物館帶給我們很多新知識，克羅埃西亞有個歡笑博物館!",
  "en": "Sunday is International Museum Day. Museums show us many things. In Croatia, one museum is about laughter!",
+ "rssTitle": "Laugh in This Museum",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250515NK.mp3",
+ "title": "Laugh in This Museum",
  "story": [
   {
    "paras": [
     [
      "Sunday is International Museum Day.",
      "Museums show us many things.",
-     "In Croatia,"
-    ],
-    [
-     "one museum is about laughter!"
+     "In Croatia, one museum is about laughter!"
     ]
    ],
    "zh": "星期天是國際博物館日!博物館帶給我們很多新知識，克羅埃西亞有個歡笑博物館!"
@@ -42,15 +41,9 @@
    "paras": [
     [
      "When you go inside, air blows on you and your worries go away!",
-     "You go into a"
-    ],
-    [
-     "big washing machine.",
+     "You go into a big washing machine.",
      "You go around and around, and then you slide down!",
-     "White"
-    ],
-    [
-     "balls are all around you!",
+     "White balls are all around you!",
      "You can jump and play with them!"
     ]
    ],
@@ -60,10 +53,7 @@
    "paras": [
     [
      "You can laugh at rubber chickens singing songs!",
-     "You can learn about what"
-    ],
-    [
-     "makes people laugh!"
+     "You can learn about what makes people laugh!"
     ]
    ],
    "zh": "博物館裡的橡膠雞唱歌也很好笑！你可以了解什麼東西會讓人笑！"
@@ -73,19 +63,10 @@
     [
      "Telling jokes makes people laugh.",
      "Slapstick makes people laugh too.",
-     "With"
-    ],
-    [
-     "slapstick, people do silly things.",
-     "Maybe you have seen a clown slipping on a"
-    ],
-    [
-     "banana.",
+     "With slapstick, people do silly things.",
+     "Maybe you have seen a clown slipping on a banana.",
      "That's slapstick!",
-     "At the museum, you can do slapstick with sumo"
-    ],
-    [
-     "wrestling!"
+     "At the museum, you can do slapstick with sumo wrestling!"
     ],
     [
      "Slapstick"
@@ -98,10 +79,7 @@
     [
      "What makes you laugh?",
      "Whatever it is, laughter is good for you.",
-     "Maybe it is"
-    ],
-    [
-     "the best medicine!"
+     "Maybe it is the best medicine!"
     ]
    ],
    "zh": ""
@@ -213,6 +191,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Laugh in This Museum",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250515NK.mp3"
+ "show": "nfk"
 }

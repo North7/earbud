@@ -1,10 +1,11 @@
 {
  "date": "2024-12-17",
- "title": "Taipei Zoo Makes Typhoon Wood Furniture",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95890793/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-16%2Fbf68b521-6bc1-5dd5-1104-010de8f3402e.mp3",
  "dur": 309,
  "zh": "大家都知道颱風很危險，會摧毀房子跟山林，但是偶爾颱風會帶來好事!",
  "en": "Taipei Zoo Makes Typhoon Wood Furniture Woah! Typhoons are dangerous! They damage houses, mountains, trees, and more. But sometimes a good thing can come from typhoons!",
+ "rssTitle": "Taipei Zoo Makes Typhoon Wood Furniture",
+ "title": "Taipei Zoo Makes Typhoon Wood Furniture",
  "story": [
   {
    "paras": [
@@ -37,10 +38,7 @@
    "paras": [
     [
      "After the typhoon, Yilan had lots of wood from these trees.",
-     "It was on beaches"
-    ],
-    [
-     "and near rivers.",
+     "It was on beaches and near rivers.",
      "People were cleaning it up.",
      "But what could be done with it?"
     ],
@@ -58,15 +56,9 @@
     ],
     [
      "Did the zoo make beds, tables, and chairs?",
-     "Hmmm … this furniture is"
-    ],
-    [
-     "different.",
+     "Hmmm … this furniture is different.",
      "It's for the animals!",
-     "They use the wood from the typhoon in many"
-    ],
-    [
-     "ways."
+     "They use the wood from the typhoon in many ways."
     ]
    ],
    "zh": "動物園拿那些木頭來做家具，當然不是做成床、桌子跟椅子。其實這些木頭是要改造給動物使用的!"
@@ -76,15 +68,9 @@
     [
      "Otters sleep on new wood beds.",
      "They play with the wood too.",
-     "Rhinos scratch"
-    ],
-    [
-     "their horns with it.",
+     "Rhinos scratch their horns with it.",
      "Koalas and pandas climb on it.",
-     "The animals love the new"
-    ],
-    [
-     "wood!"
+     "The animals love the new wood!"
     ]
    ],
    "zh": "海獺把木頭當作睡覺的床，犀牛用它們磨自己的角，無尾熊跟貓熊在上面爬上爬下，動物們都愛死了這些木頭家具!"
@@ -94,10 +80,7 @@
     [
      "Thanks to Taipei Zoo's idea, its animals are happier!",
      "Go to the zoo.",
-     "Look for"
-    ],
-    [
-     "the typhoon wood furniture!",
+     "Look for the typhoon wood furniture!",
      "It's there, there, and there!"
     ]
    ],
@@ -214,6 +197,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Taipei Zoo Makes Typhoon Wood Furniture"
+ "show": "nfk"
 }

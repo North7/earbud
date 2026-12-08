@@ -1,10 +1,11 @@
 {
  "date": "2026-05-27",
- "title": "Taipei Astronaut & Kenya Hippo",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/120556718/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-26%2Feff08e0d-1422-a62c-06b6-0cef3f76e1f2.mp3",
  "dur": 486,
  "zh": "",
  "en": "Hello and welcome back to News Bites! Coming up today: A space man visits Taiwan, and an orphaned hippo finds a new home. And in today's News Flash: a word for when the going gets rough!",
+ "rssTitle": "Taipei Astronaut & Kenya Hippo",
+ "title": "Taipei Astronaut & Kenya Hippo",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "Coming up today: A space man visits Taiwan, and an orphaned hippo finds a new"
-    ],
-    [
-     "home."
+     "Coming up today: A space man visits Taiwan, and an orphaned hippo finds a new home."
     ],
     [
      "And in today's News Flash: a word for when the going gets rough!"
@@ -123,10 +121,7 @@
      "He says space is for everyone, not just astronauts."
     ],
     [
-     "Kjell says the space industry needs engineers, accountants, scientists,"
-    ],
-    [
-     "artists..."
+     "Kjell says the space industry needs engineers, accountants, scientists, artists..."
     ],
     [
      "All kinds of people."
@@ -174,10 +169,7 @@
      "There's more."
     ],
     [
-     "There is talk about Taiwan and the United States working together on the"
-    ],
-    [
-     "Artemis Program."
+     "There is talk about Taiwan and the United States working together on the Artemis Program."
     ],
     [
      "It is NASA's program to send humans back to the moon."
@@ -186,10 +178,7 @@
      "And eventually... maybe even to Mars!"
     ],
     [
-     "And Taiwan's scientists, engineers, and amazing tech might be part of that"
-    ],
-    [
-     "journey one day!"
+     "And Taiwan's scientists, engineers, and amazing tech might be part of that journey one day!"
     ],
     [
      "Maybe one day..."
@@ -215,10 +204,7 @@
      "And that's exactly what happened recently in Kenya."
     ],
     [
-     "It took a wildlife rescue team, a helicopter, a nursery, and a whole lot of"
-    ],
-    [
-     "milk..."
+     "It took a wildlife rescue team, a helicopter, a nursery, and a whole lot of milk..."
     ],
     [
      "To help one very tiny baby hippo."
@@ -344,10 +330,7 @@
      "And he went on space walks!"
     ],
     [
-     "Last month, Kjell came to Taiwan for a whole week, and met with government"
-    ],
-    [
-     "leaders, and young people."
+     "Last month, Kjell came to Taiwan for a whole week, and met with government leaders, and young people."
     ]
    ],
    "zh": "",
@@ -383,16 +366,10 @@
     ],
     [
      "\"Bumpy\" means full of little bumps, not smooth at all.",
-     "If something is bumpy,"
+     "If something is bumpy, it's rough, uneven, and full of ups and downs."
     ],
     [
-     "it's rough, uneven, and full of ups and downs."
-    ],
-    [
-     "You might use it to describe a rough road, like \"The road was so bumpy, my"
-    ],
-    [
-     "drink spilled everywhere!\""
+     "You might use it to describe a rough road, like \"The road was so bumpy, my drink spilled everywhere!\""
     ],
     [
      "Or for something you touch, like \"This orange feels bumpy.\""
@@ -409,13 +386,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -432,6 +403,5 @@
  "quiz": [],
  "zhSum": "首位台灣出生NASA太空人／小河馬Bumpy的幸運旅程",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taipei Astronaut & Kenya Hippo"
+ "show": "nb"
 }

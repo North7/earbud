@@ -1,10 +1,11 @@
 {
  "date": "2025-05-20",
- "title": "Taiwan Wild Side & Zimbabwe Challenges Ambassadors",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/102870953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-19%2Fad9f25eb-2109-5af1-6922-2c8d6004b0a8.mp3",
  "dur": 504,
  "zh": "",
  "en": "Hi there, welcome back to a brand new episode of News Bites. In today's news, finding Taiwan's wild side, and cooking Zimbabwe's favorite dish.",
+ "rssTitle": "Taiwan Wild Side & Zimbabwe Challenges Ambassadors",
+ "title": "Taiwan Wild Side & Zimbabwe Challenges Ambassadors",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's news, finding Taiwan's wild side, and cooking Zimbabwe's favorite"
-    ],
-    [
-     "dish."
+     "In today's news, finding Taiwan's wild side, and cooking Zimbabwe's favorite dish."
     ],
     [
      "Stay tuned for more on those stories, coming up next."
@@ -38,10 +36,7 @@
      "National Geographic is a famous magazine."
     ],
     [
-     "It shares amazing stories about nature, animals, and cultures around the"
-    ],
-    [
-     "world."
+     "It shares amazing stories about nature, animals, and cultures around the world."
     ],
     [
      "Recently, Nat Geo shared a fun list on its website."
@@ -50,16 +45,10 @@
      "It's a list of wild and wonderful places in Taiwan!"
     ],
     [
-     "The magazine is calling it Taiwan's \"hidden gems\""
+     "The magazine is calling it Taiwan's \"hidden gems\" (鮮為人知的或隱藏版的美好事物 )."
     ],
     [
-     "(鮮為人知的或隱藏版的美好事物 )."
-    ],
-    [
-     "National Geographic says these places show Taiwan's amazing biodiversity"
-    ],
-    [
-     "(生物多樣性)."
+     "National Geographic says these places show Taiwan's amazing biodiversity (生物多樣性)."
     ]
    ],
    "zh": "國家地理雜誌英文數位版說台灣這五個秘境展現台灣壯麗的自然景觀和深厚的文化傳統。",
@@ -102,10 +91,7 @@
      "Nat Geo says the district is full of green hills, birds and tree ferns (樹蕨)."
     ],
     [
-     "Next up, Xiaoliuqiu (小琉球), the island with clear warm waters, colorful"
-    ],
-    [
-     "corals, and sea turtles."
+     "Next up, Xiaoliuqiu (小琉球), the island with clear warm waters, colorful corals, and sea turtles."
     ],
     [
      "Then there's Dulan in Taitung County."
@@ -120,31 +106,19 @@
      "There's also sunny Pingtung in southern Taiwan."
     ],
     [
-     "Lots of delicious fruits are grown there, and its mountains are full of"
-    ],
-    [
-     "animals, old trees, and ancient legends."
+     "Lots of delicious fruits are grown there, and its mountains are full of animals, old trees, and ancient legends."
     ],
     [
      "And last stop is Alishan!"
     ],
     [
-     "It's home to giant trees, golden sunrises, and a very old train that chugs"
+     "It's home to giant trees, golden sunrises, and a very old train that chugs through the forest."
     ],
     [
-     "through the forest."
+     "Visitors can also taste Alishan's special mountain tea that grows in the cool misty air."
     ],
     [
-     "Visitors can also taste Alishan's special mountain tea that grows in the cool"
-    ],
-    [
-     "misty air."
-    ],
-    [
-     "Seems like Nat Geo is helping everyone learn more about Taiwan's amazing wild"
-    ],
-    [
-     "side!"
+     "Seems like Nat Geo is helping everyone learn more about Taiwan's amazing wild side!"
     ]
    ],
    "zh": ""
@@ -185,10 +159,7 @@
      "They bring ambassadors from different countries together."
     ],
     [
-     "And they test these ambassadors on how well they can cook a special"
-    ],
-    [
-     "Zimbabwean dish..."
+     "And they test these ambassadors on how well they can cook a special Zimbabwean dish..."
     ],
     [
      "It's chicken with rice in a peanut butter sauce."
@@ -255,10 +226,7 @@
      "Many people liked the videos he posted online."
     ],
     [
-     "They found it very funny to watch him go home on a public bus, holding a live"
-    ],
-    [
-     "road runner chicken."
+     "They found it very funny to watch him go home on a public bus, holding a live road runner chicken."
     ],
     [
      "But who took home the top prize?"
@@ -314,10 +282,7 @@
      "They bring ambassadors from different countries together."
     ],
     [
-     "And they test these ambassadors on how well they can cook a special"
-    ],
-    [
-     "Zimbabwean dish..."
+     "And they test these ambassadors on how well they can cook a special Zimbabwean dish..."
     ],
     [
      "It's chicken with rice in a peanut butter sauce."
@@ -365,13 +330,7 @@
      "And that does it for today's episode."
     ],
     [
-     "If you have a fun fact, interesting news, or a joke you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, interesting news, or a joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -392,6 +351,5 @@
  "quiz": [],
  "zhSum": "國家地理雜誌推台灣5秘境／各國大使挑戰辛巴威佳餚",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan Wild Side & Zimbabwe Challenges Ambassadors"
+ "show": "nb"
 }

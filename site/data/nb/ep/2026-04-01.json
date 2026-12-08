@@ -1,10 +1,11 @@
 {
  "date": "2026-04-01",
- "title": "Kaitlyn Chen & NASA Probe",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/117726624/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-31%2F23f7fa6a-fbbf-368d-e629-b3a5e570b68f.mp3",
  "dur": 497,
  "zh": "",
  "en": "Hey there! Welcome back to News Bites. Today’s episode is all about animals. Coming up today, a basketball star shares words of wisdom, and a satellite comes back to Earth. And in today’s News Flash a word for finding good players.",
+ "rssTitle": "Kaitlyn Chen & NASA Probe",
+ "title": "Kaitlyn Chen & NASA Probe",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Jeffrey Mo."
     ],
     [
-     "Coming up today, a basketball star shares words of wisdom, and a satellite"
-    ],
-    [
-     "comes back to Earth."
+     "Coming up today, a basketball star shares words of wisdom, and a satellite comes back to Earth."
     ],
     [
      "And in today's News Flash a word for finding good players."
@@ -67,10 +65,7 @@
      "She is the first Taiwanese-American player ever chosen in the WNBA draft."
     ],
     [
-     "That means she was chosen to be a player on a Women's National Basketball"
-    ],
-    [
-     "Association team."
+     "That means she was chosen to be a player on a Women's National Basketball Association team."
     ],
     [
      "Right now, she plays for the Golden State Valkyries."
@@ -179,10 +174,7 @@
      "It went to space with its partner, Van Allen Probe B."
     ],
     [
-     "Their job was to study something around Earth, called the Van Allen radiation"
-    ],
-    [
-     "belts."
+     "Their job was to study something around Earth, called the Van Allen radiation belts."
     ],
     [
      "These are special places in space with lots of radiation (輻射)."
@@ -194,10 +186,7 @@
      "Why?"
     ],
     [
-     "That radiation can affect satellites, astronauts, and even technology on"
-    ],
-    [
-     "Earth!"
+     "That radiation can affect satellites, astronauts, and even technology on Earth!"
     ],
     [
      "NASA has sent many space probes to explore space."
@@ -206,16 +195,10 @@
      "For example, the famous Voyager 1 and Voyager 2 launched in 1977."
     ],
     [
-     "They traveled past the giant planets and are now flying far outside our solar"
+     "They traveled past the giant planets and are now flying far outside our solar system!"
     ],
     [
-     "system!"
-    ],
-    [
-     "Another spacecraft, the Parker Solar Probe, flies very close to the Sun to"
-    ],
-    [
-     "study its heat and energy."
+     "Another spacecraft, the Parker Solar Probe, flies very close to the Sun to study its heat and energy."
     ],
     [
      "NASA also sent the New Horizons probe to visit Pluto in 2015."
@@ -280,10 +263,7 @@
      "Scientists are still studying the data from their mission."
     ],
     [
-     "So even after many years, these space probes are still helping us learn about"
-    ],
-    [
-     "space!"
+     "So even after many years, these space probes are still helping us learn about space!"
     ]
    ],
    "zh": ""
@@ -379,6 +359,5 @@
  "quiz": [],
  "zhSum": "台裔WNBA球員陳紫柔返台舉辦訓練營／NASA衛星墜落地球",
  "k": 2,
- "show": "nb",
- "rssTitle": "Kaitlyn Chen & NASA Probe"
+ "show": "nb"
 }

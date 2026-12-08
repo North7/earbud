@@ -1,10 +1,12 @@
 {
  "date": "2025-10-09",
- "title": "Matsu Goes to a Baseball Game",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109368832/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-8%2F8d379dee-8417-c180-23d5-a17d9ecbdacc.mp3",
  "dur": 318,
  "zh": "在棒球比賽當天，有一位重量級人物出現了！猜猜他是誰？",
  "en": "Everyone was excited about game day in Taoyuan! A VERY important guest came. She had her own seat. Who do you think she was?",
+ "rssTitle": "Matsu Goes to a Baseball Game",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251008NK.mp3",
+ "title": "Matsu Goes to a Baseball Game",
  "story": [
   {
    "paras": [
@@ -32,10 +34,7 @@
    "paras": [
     [
      "A Matsu temple in Taoyuan is two hundred years old this year.",
-     "The temple's"
-    ],
-    [
-     "people wanted young people to meet Matsu.",
+     "The temple's people wanted young people to meet Matsu.",
      "So Matsu went to a baseball game!"
     ],
     [
@@ -63,10 +62,7 @@
     [
      "Matsu was carried into the station.",
      "Many people came to see her there!",
-     "Then"
-    ],
-    [
-     "she rode the MRT.",
+     "Then she rode the MRT.",
      "She sat on her chair on the train!"
     ]
    ],
@@ -85,10 +81,7 @@
    "paras": [
     [
      "Later, cheerleaders and baseball fans came to her.",
-     "They asked for their team"
-    ],
-    [
-     "to win!",
+     "They asked for their team to win!",
      "The cheerleaders went under Matsu's chair for good luck."
     ]
    ],
@@ -218,6 +211,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Matsu Goes to a Baseball Game",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251008NK.mp3"
+ "show": "nfk"
 }

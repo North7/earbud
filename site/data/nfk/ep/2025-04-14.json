@@ -1,25 +1,21 @@
 {
  "date": "2025-04-14",
- "title": "Black Soldier Fly Babies Help the Earth",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101156411/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-11%2F7e953d01-fde3-0703-ac0c-e9b8ede512b3.mp3",
  "dur": 325,
  "zh": "蒼蠅的小寶寶叫做蛆，牠們沒有腳或翅膀，有一種蛆叫黑水虻，牠們可以做厲害的事情!",
  "en": "Baby flies are called larvae. They have no legs or wings. They are very small. One kind of larvae is black soldier fly larvae. These larvae can make something good!",
+ "rssTitle": "Black Soldier Fly Babies Help the Earth",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250411NK.mp3",
+ "title": "Black Soldier Fly Babies Help the Earth",
  "story": [
   {
    "paras": [
     [
      "Baby flies are called larvae.",
      "They have no legs or wings.",
-     "They are very"
-    ],
-    [
-     "small.",
+     "They are very small.",
      "One kind of larvae is black soldier fly larvae.",
-     "These larvae can make"
-    ],
-    [
-     "something good!"
+     "These larvae can make something good!"
     ]
    ],
    "zh": "蒼蠅的小寶寶叫做蛆，牠們沒有腳或翅膀，有一種蛆叫黑水虻，牠們可以做厲害的事情!"
@@ -29,15 +25,9 @@
     [
      "Black soldier fly larvae eat and eat.",
      "They can eat lots of food waste.",
-     "That's"
-    ],
-    [
-     "the food we don't eat.",
+     "That's the food we don't eat.",
      "Eating it is good for the Earth.",
-     "But that's not all"
-    ],
-    [
-     "they do."
+     "But that's not all they do."
     ]
    ],
    "zh": "黑水虻超級會吃，特別愛吃廚餘，這對地球很有幫助!不過，牠們可不只這樣!"
@@ -48,10 +38,7 @@
      "They poop!",
      "Their poop is called frass.",
      "These larvae make lots of frass!",
-     "And"
-    ],
-    [
-     "that's good for the Earth too.",
+     "And that's good for the Earth too.",
      "Why?"
     ]
    ],
@@ -62,10 +49,7 @@
     [
      "Frass can make soil healthy.",
      "Healthy soil helps plants grow better.",
-     "Frass"
-    ],
-    [
-     "also helps soil hold water longer.",
+     "Frass also helps soil hold water longer.",
      "So frass can be great for farms!"
     ]
    ],
@@ -76,14 +60,8 @@
     [
      "Frass is also natural.",
      "Some farms use natural ways to grow food.",
-     "But in some"
-    ],
-    [
-     "countries, these farms cannot use frass.",
-     "The countries have not okayed the"
-    ],
-    [
-     "use of frass."
+     "But in some countries, these farms cannot use frass.",
+     "The countries have not okayed the use of frass."
     ]
    ],
    "zh": "蟲糞是天然肥料，所以很多農場用它施肥，但有一些國家目前是禁止使用的。"
@@ -92,10 +70,7 @@
    "paras": [
     [
      "So now, scientists and farmers are trying to change this.",
-     "They are teaching"
-    ],
-    [
-     "more people about frass."
+     "They are teaching more people about frass."
     ]
    ],
    "zh": "所以現在科學家和農夫們，努力向大家宣導蟲糞的好處!"
@@ -226,6 +201,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Black Soldier Fly Babies Help the Earth",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250411NK.mp3"
+ "show": "nfk"
 }

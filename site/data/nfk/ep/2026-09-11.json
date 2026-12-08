@@ -1,101 +1,60 @@
 {
  "date": "2026-09-11",
- "title": "Solar Eclipses Can Burn Your Eyes",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125516111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-10%2F493a9d2f-c1f3-d563-3a05-c825473373ca.mp3",
  "dur": 330,
  "zh": "",
  "en": "The sun is very big and very bright. We cannot look at it. Looking at it is bad for our eyes. The moon is small and bright. The sun makes it bright to us! We see the sun and the moon take turns in the sky almost every day.",
+ "rssTitle": "Solar Eclipses Can Burn Your Eyes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260910NK.mp3",
+ "title": "Solar Eclipses Can Burn Your Eyes",
  "story": [
   {
    "paras": [
     [
      "The sun is very big and very bright.",
      "We cannot look at it.",
-     "Looking at it is"
-    ],
-    [
-     "bad for our eyes.",
+     "Looking at it is bad for our eyes.",
      "The moon is small and bright.",
-     "The sun makes it bright to"
-    ],
-    [
-     "us!"
+     "The sun makes it bright to us!"
     ],
     [
      "We see the sun and the moon take turns in the sky almost every day.",
-     "The sun"
-    ],
-    [
-     "goes down.",
+     "The sun goes down.",
      "The moon comes up.",
      "The sun comes up.",
      "The moon goes down.",
-     "Nothing"
-    ],
-    [
-     "is between the sun and the earth.",
+     "Nothing is between the sun and the earth.",
      "Nothing is between the moon and the earth."
     ],
     [
      "But sometimes the moon comes up.",
      "And the sun is not down!",
-     "And sometimes the"
-    ],
-    [
-     "moon goes between the sun and the earth!",
+     "And sometimes the moon goes between the sun and the earth!",
      "The moon looks black then.",
-     "The sun"
-    ],
-    [
-     "does not make the moon bright to us.",
-     "The moon covers some - or all - of the"
-    ],
-    [
-     "sun from us!",
+     "The sun does not make the moon bright to us.",
+     "The moon covers some - or all - of the sun from us!",
      "This is a solar eclipse.",
-     "\"Solar\" means the eclipse is about the"
-    ],
-    [
-     "sun."
+     "\"Solar\" means the eclipse is about the sun."
     ],
     [
      "Last month, there was a solar eclipse.",
-     "For people in some parts of the world,"
-    ],
-    [
-     "the moon covered all of the sun.",
-     "For people in some other parts of the world,"
-    ],
-    [
-     "it covered part of the sun.",
-     "For people in most of the world, the moon did not"
-    ],
-    [
-     "cover the sun at all.",
+     "For people in some parts of the world, the moon covered all of the sun.",
+     "For people in some other parts of the world, it covered part of the sun.",
+     "For people in most of the world, the moon did not cover the sun at all.",
      "So we did not see the eclipse in Taiwan."
     ],
     [
      "The eclipse was about two minutes long.",
      "That is short!",
-     "But the people looking"
-    ],
-    [
-     "at it needed to be careful.",
-     "The sun is covered, but there is some sunlight."
-    ],
-    [
+     "But the people looking at it needed to be careful.",
+     "The sun is covered, but there is some sunlight.",
      "We cannot look at it!",
-     "It can burn our eyes!We need to wear solar eclipse"
-    ],
-    [
-     "glasses.",
+     "It can burn our eyes!We need to wear solar eclipse glasses.",
      "They keep our eyes safe."
     ],
     [
      "Solar eclipses are very cool.",
-     "Maybe next time, Taiwan can see the eclipse."
-    ],
-    [
+     "Maybe next time, Taiwan can see the eclipse.",
      "But remember that you cannot look at it.",
      "Stay safe!",
      "Wear eclipse glasses!"
@@ -206,6 +165,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Solar Eclipses Can Burn Your Eyes",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260910NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-09-16",
- "title": "Lucky Pitbull & Birthday Bash",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/108356752/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-16%2F5c19f36c-ab04-e784-aa37-00c07fe1ea90.mp3",
  "dur": 482,
  "zh": "",
  "en": "Hey there! It's time for today's episode of News Bites. In today's news: A lucky pitbull gets a second chance, and a teenage girl gets a second birthday bash. And in this episode's News Flash, a word often in the news, with many meanings.",
+ "rssTitle": "Lucky Pitbull & Birthday Bash",
+ "title": "Lucky Pitbull & Birthday Bash",
  "story": [
   {
    "paras": [
@@ -19,16 +20,10 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's news: A lucky pitbull gets a second chance, and a teenage girl"
+     "In today's news: A lucky pitbull gets a second chance, and a teenage girl gets a second birthday bash."
     ],
     [
-     "gets a second birthday bash."
-    ],
-    [
-     "And in this episode's News Flash, a word often in the news, with many"
-    ],
-    [
-     "meanings."
+     "And in this episode's News Flash, a word often in the news, with many meanings."
     ]
    ],
    "zh": ""
@@ -155,10 +150,7 @@
      "It's a step into adulthood (成年期)."
     ],
     [
-     "There's usually fancy dresses, music, dancing, and sometimes hundreds of"
-    ],
-    [
-     "guests (客人)."
+     "There's usually fancy dresses, music, dancing, and sometimes hundreds of guests (客人)."
     ],
     [
      "Many families save money (存錢) for years, to hold these big parties."
@@ -246,10 +238,7 @@
      "But she also remembered what was important to her."
     ],
     [
-     "Instead of birthday gifts, she asked people to donate (捐贈) toys for"
-    ],
-    [
-     "children in need."
+     "Instead of birthday gifts, she asked people to donate (捐贈) toys for children in need."
     ],
     [
      "But that night, Isela still got a life-changing gift."
@@ -313,10 +302,7 @@
      "Isela's quinceanera changed her life."
     ],
     [
-     "Not many people came for her first party, and Isela's dad posted about"
-    ],
-    [
-     "leftover food online."
+     "Not many people came for her first party, and Isela's dad posted about leftover food online."
     ],
     [
      "Everyone started to help, donating money, providing music, and more."
@@ -331,16 +317,10 @@
      "But she also remembered what was important to her."
     ],
     [
-     "Instead of birthday gifts, she asked people to donate toys for children in"
+     "Instead of birthday gifts, she asked people to donate toys for children in need."
     ],
     [
-     "need."
-    ],
-    [
-     "She also got a piece of land in her hometown, and a scholarship to keep going"
-    ],
-    [
-     "to school."
+     "She also got a piece of land in her hometown, and a scholarship to keep going to school."
     ]
    ],
    "zh": ""
@@ -349,28 +329,16 @@
    "paras": [
     [
      "It's a word that's in the news a lot.",
-     "But it can mean so many different"
+     "But it can mean so many different things."
     ],
     [
-     "things."
+     "\"Crash\" can mean two things hitting each other, or it can mean something falling, like a car crash, or a plane crash."
     ],
     [
-     "\"Crash\" can mean two things hitting each other, or it can mean something"
+     "But it can also mean something loses a lot of value fast, like a stock market crash."
     ],
     [
-     "falling, like a car crash, or a plane crash."
-    ],
-    [
-     "But it can also mean something loses a lot of value fast, like a stock market"
-    ],
-    [
-     "crash."
-    ],
-    [
-     "Or if you're using it as slang, it can mean to sleep, like \"I'm so tired, I"
-    ],
-    [
-     "gotta crash.\""
+     "Or if you're using it as slang, it can mean to sleep, like \"I'm so tired, I gotta crash.\""
     ],
     [
      "And now you know!"
@@ -386,13 +354,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -409,6 +371,5 @@
  "quiz": [],
  "zhSum": "墨西哥少女意外盛大的生日趴",
  "k": 3,
- "show": "nb",
- "rssTitle": "Lucky Pitbull & Birthday Bash"
+ "show": "nb"
 }

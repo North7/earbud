@@ -1,19 +1,18 @@
 {
  "date": "2026-05-22",
- "title": "Fire at a Geopark",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120321392/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-21%2F0aaa56e6-d15a-6cb4-55dd-351ef122cdb8.mp3",
  "dur": 327,
  "zh": "公園很適合學習有關大自然的一切，台灣有很多有趣的公園。",
  "en": "Parks are great places to learn about nature. Taiwan has many interesting parks.",
+ "rssTitle": "Fire at a Geopark",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260521NK.mp3",
+ "title": "Fire at a Geopark",
  "story": [
   {
    "paras": [
     [
      "Parks are great places to learn about nature.",
-     "Taiwan has many interesting"
-    ],
-    [
-     "parks."
+     "Taiwan has many interesting parks."
     ]
    ],
    "zh": "公園很適合學習有關大自然的一切，台灣有很多有趣的公園。"
@@ -22,16 +21,10 @@
    "paras": [
     [
      "In some of these parks, the land is very interesting.",
-     "A few of these parks"
-    ],
-    [
-     "are called geoparks.",
+     "A few of these parks are called geoparks.",
      "Some have cool rocks.",
      "Some have volcanoes.",
-     "In Pingtung,"
-    ],
-    [
-     "one has fire!"
+     "In Pingtung, one has fire!"
     ]
    ],
    "zh": "有些公園的地形很特別，因此被叫做地質公園。有的地質公園有很酷的岩石，有的有火山。屏東有一個地質公園裡有火！"
@@ -41,15 +34,9 @@
     [
      "At Hengchun Chuhuo Geopark, you can see little fires!",
      "They are gas fires.",
-     "But"
-    ],
-    [
-     "there are no gas pipes.",
+     "But there are no gas pipes.",
      "The gas comes out of the ground.",
-     "Then it catches on"
-    ],
-    [
-     "fire!"
+     "Then it catches on fire!"
     ]
    ],
    "zh": "恆春的出火公園可以看到小小的天然瓦斯火焰！瓦斯從地下溢出來，就開始燃燒！"
@@ -58,15 +45,9 @@
    "paras": [
     [
      "The fires are inside a big circle.",
-     "The fire circle is in a bigger circle of"
-    ],
-    [
-     "water.",
+     "The fire circle is in a bigger circle of water.",
      "At night, the fires look like they are in the water!",
-     "And water looks"
-    ],
-    [
-     "like it is in the fires!",
+     "And water looks like it is in the fires!",
      "Wow!"
     ]
    ],
@@ -77,10 +58,7 @@
     [
      "The geopark has more.",
      "It has places to look at the stars.",
-     "It has forests and"
-    ],
-    [
-     "walking paths.",
+     "It has forests and walking paths.",
      "It has art in the visitor center too!"
     ]
    ],
@@ -91,16 +69,10 @@
     [
      "The geopark has been there for a long time.",
      "But now it is much better.",
-     "The"
-    ],
-    [
-     "paths are safer.",
+     "The paths are safer.",
      "They keep you and the land safe.",
      "But be careful!",
-     "Follow the"
-    ],
-    [
-     "rules!"
+     "Follow the rules!"
     ]
    ],
    "zh": "這個地質公園已經有悠久歷史，不過現在公園的步道更進步，可以保護遊客跟土地。大家遊玩的時候，還是要遵守規定！"
@@ -220,6 +192,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Fire at a Geopark",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260521NK.mp3"
+ "show": "nfk"
 }

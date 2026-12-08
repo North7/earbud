@@ -1,10 +1,12 @@
 {
  "date": "2025-10-28",
- "title": "Man Travels Around the World-Again!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110268526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-27%2F118be342-3027-1c28-0150-65cc02c82b4b.mp3",
  "dur": 324,
  "zh": "旅行的方式有很多種，每一種都很有趣！有一名男子已經環遊世界兩次了！",
  "en": "Traveling is fun. You can travel by plane. You can travel by train or boat. And you can travel around the world! One man travels a lot. He traveled around the world two times!",
+ "rssTitle": "Man Travels Around the World-Again!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251027NK.mp3",
+ "title": "Man Travels Around the World-Again!",
  "story": [
   {
    "paras": [
@@ -16,10 +18,7 @@
     [
      "And you can travel around the world!",
      "One man travels a lot.",
-     "He traveled"
-    ],
-    [
-     "around the world two times!"
+     "He traveled around the world two times!"
     ]
    ],
    "zh": "旅行的方式有很多種，每一種都很有趣！有一名男子已經環遊世界兩次了！"
@@ -28,10 +27,7 @@
    "paras": [
     [
      "The first time, the man rode a bicycle for eight months!",
-     "He rode 29,000"
-    ],
-    [
-     "kilometers.",
+     "He rode 29,000 kilometers.",
      "Wow!"
     ]
    ],
@@ -41,10 +37,7 @@
    "paras": [
     [
      "The second time, he flew a very, very small plane for six months!",
-     "He flew 122"
-    ],
-    [
-     "flights!",
+     "He flew 122 flights!",
      "Whoa!"
     ]
    ],
@@ -54,10 +47,7 @@
    "paras": [
     [
      "Now the man is traveling around the world again.",
-     "He is sailing a small boat"
-    ],
-    [
-     "for nine months!",
+     "He is sailing a small boat for nine months!",
      "He is sailing 50,000 kilometers!",
      "Whew!"
     ]
@@ -68,14 +58,8 @@
    "paras": [
     [
      "On his bicycle, and in his plane, the man had no free time.",
-     "On his boat, he"
-    ],
-    [
-     "has lots of free time.",
-     "So he has video calls with many schools around the"
-    ],
-    [
-     "world.",
+     "On his boat, he has lots of free time.",
+     "So he has video calls with many schools around the world.",
      "He talks about traveling!"
     ]
    ],
@@ -86,10 +70,7 @@
     [
      "Oh!",
      "If he finishes traveling around the world on his boat, guess what?",
-     "He"
-    ],
-    [
-     "will be the first person to travel around the world by land, air, and sea!"
+     "He will be the first person to travel around the world by land, air, and sea!"
     ],
     [
      "Woah!"
@@ -222,6 +203,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Man Travels Around the World-Again!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251027NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2024-10-18",
- "title": "Man Saves License Plates After Typhoon",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93157617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-17%2Fcd422f75-64cf-47bd-8d8f-9b83a339de9e.mp3",
  "dur": 317,
  "zh": "穿著黃色雨衣的男人，下了機車，提著一袋塑膠袋走進警察局。他在做甚麼呢?",
  "en": "Man Saves License Plates After Typhoon A man in a yellow raincoat got off his scooter. He was holding a plastic bag. He walked into a police station. What was he doing there?",
+ "rssTitle": "Man Saves License Plates After Typhoon",
+ "title": "Man Saves License Plates After Typhoon",
  "story": [
   {
    "paras": [
@@ -23,15 +24,9 @@
    "paras": [
     [
      "This happened after a typhoon hit Taiwan.",
-     "The typhoon was one of the"
-    ],
-    [
-     "strongest in a long time.",
+     "The typhoon was one of the strongest in a long time.",
      "Kaohsiung was hit with floods!",
-     "The flood water was"
-    ],
-    [
-     "high.",
+     "The flood water was high.",
      "It wrecked cars, scooters, and other vehicles."
     ]
    ],
@@ -41,10 +36,7 @@
    "paras": [
     [
      "License plates are on the front and back of vehicles.",
-     "They have numbers and"
-    ],
-    [
-     "letters on them.",
+     "They have numbers and letters on them.",
      "The flood made hundreds of license plates come off!"
     ]
    ],
@@ -54,10 +46,7 @@
    "paras": [
     [
      "After the typhoon, the man was riding home from work.",
-     "He saw license plates"
-    ],
-    [
-     "everywhere!",
+     "He saw license plates everywhere!",
      "He was worried.",
      "Someone could use them to do bad things!"
     ]
@@ -69,10 +58,7 @@
     [
      "So the man stopped.",
      "He got off his scooter.",
-     "He picked up every license plate"
-    ],
-    [
-     "he saw.",
+     "He picked up every license plate he saw.",
      "On the first day, he found seven.",
      "After that, he found more.",
      "He saved"
@@ -100,10 +86,7 @@
    "paras": [
     [
      "The man didn't pick up license plates for rewards.",
-     "He did it because he's"
-    ],
-    [
-     "kind!"
+     "He did it because he's kind!"
     ]
    ],
    "zh": ""
@@ -215,6 +198,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Man Saves License Plates After Typhoon"
+ "show": "nfk"
 }

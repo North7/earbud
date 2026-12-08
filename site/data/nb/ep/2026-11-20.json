@@ -1,10 +1,11 @@
 {
  "date": "2026-11-20",
- "title": "Reading Boy & London Street",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/129735568/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F1306d71c-8ee6-c60a-1342-af434abff63b.mp3",
  "dur": 518,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites! In today's news: A reading boy joins a reading girl in Taipei, and a busy London street makes more space for people. And in today's News Flash, our word is: encourage.",
+ "rssTitle": "Reading Boy & London Street",
+ "title": "Reading Boy & London Street",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jacob Ingram."
     ],
     [
-     "In today's news: A reading boy joins a reading girl in Taipei, and a busy"
-    ],
-    [
-     "London street makes more space for people."
+     "In today's news: A reading boy joins a reading girl in Taipei, and a busy London street makes more space for people."
     ],
     [
      "And in today's News Flash, our word is: encourage."
@@ -35,10 +33,7 @@
   {
    "paras": [
     [
-     "A girl who has spent ten years reading outside in Taipei finally has some"
-    ],
-    [
-     "company."
+     "A girl who has spent ten years reading outside in Taipei finally has some company."
     ],
     [
      "A boy has joined her at the Sun Yat-sen Memorial Hall."
@@ -51,10 +46,7 @@
      "They're sculptures (雕像)!"
     ],
     [
-     "A new sculpture called \"Reading Boy\" has joined \"Reading Girl\" on the western"
-    ],
-    [
-     "side of the memorial hall's grounds."
+     "A new sculpture called \"Reading Boy\" has joined \"Reading Girl\" on the western side of the memorial hall's grounds."
     ],
     [
      "Artist Wang Hsiu-chi created both works."
@@ -71,19 +63,13 @@
    "paras": [
     [
      "The boy is made of bronze (青銅), a kind of metal.",
-     "He's about the size of a"
-    ],
-    [
-     "real person."
+     "He's about the size of a real person."
     ],
     [
      "A group from Taipei donated \"Reading Girl\" ten years ago."
     ],
     [
-     "This time, it worked with a group from Japan to give the boy a home beside"
-    ],
-    [
-     "her."
+     "This time, it worked with a group from Japan to give the boy a home beside her."
     ],
     [
      "To donate means to give something to help others."
@@ -109,16 +95,10 @@
      "Phones, computers, and television can keep us busy for hours."
     ],
     [
-     "The people behind the project hope these two readers will encourage young"
+     "The people behind the project hope these two readers will encourage young people to enjoy books, too."
     ],
     [
-     "people to enjoy books, too."
-    ],
-    [
-     "To encourage someone means to help them feel ready or willing to do"
-    ],
-    [
-     "something."
+     "To encourage someone means to help them feel ready or willing to do something."
     ],
     [
      "A friend might encourage you to enter a writing competition."
@@ -158,16 +138,10 @@
   {
    "paras": [
     [
-     "One of London's most famous shopping streets is making more room for people"
+     "One of London's most famous shopping streets is making more room for people on foot."
     ],
     [
-     "on foot."
-    ],
-    [
-     "A large section of Oxford Street is now closed to regular traffic, giving"
-    ],
-    [
-     "visitors more room to walk between shops."
+     "A large section of Oxford Street is now closed to regular traffic, giving visitors more room to walk between shops."
     ],
     [
      "The change began on October 26th and covers nearly one kilometer."
@@ -198,10 +172,7 @@
      "For example, a driver should stop to let pedestrians cross the road."
     ],
     [
-     "London officials want to make this busy shopping area more welcoming for"
-    ],
-    [
-     "pedestrians."
+     "London officials want to make this busy shopping area more welcoming for pedestrians."
     ],
     [
      "They hope people will enjoy visiting and spend more time there."
@@ -238,19 +209,13 @@
      "Officials say they will watch how the changes work."
     ],
     [
-     "They will also listen to people's experiences as they plan further"
-    ],
-    [
-     "improvements."
+     "They will also listen to people's experiences as they plan further improvements."
     ],
     [
      "The goal is to create a better place to visit."
     ],
     [
-     "The challenge is making the change work for people who live and travel"
-    ],
-    [
-     "nearby, too."
+     "The challenge is making the change work for people who live and travel nearby, too."
     ]
    ],
    "zh": ""
@@ -261,10 +226,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "A new bronze sculpture called \"Reading Boy\" has joined \"Reading Girl\" at"
-    ],
-    [
-     "Taipei's Sun Yat-sen Memorial Hall."
+     "A new bronze sculpture called \"Reading Boy\" has joined \"Reading Girl\" at Taipei's Sun Yat-sen Memorial Hall."
     ],
     [
      "The sculptures encourage people to enjoy reading."
@@ -356,6 +318,5 @@
  "quiz": [],
  "zhSum": "閱讀少年加入 一起享受閱讀的樂趣／倫敦牛津街讓行人當主角",
  "k": 2,
- "show": "nb",
- "rssTitle": "Reading Boy & London Street"
+ "show": "nb"
 }

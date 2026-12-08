@@ -1,23 +1,18 @@
 {
  "date": "2024-12-18",
- "title": "Saving Beans",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95933226/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-17%2Fd2f6e3c2-831a-0555-10a2-ba9d66b2f94e.mp3",
  "dur": 319,
  "zh": "種子對我們的食物很重要。挪威有個種子銀行，保存世界各地的種子。今年，台灣送了一百七十種小米種子到那裡。",
  "en": "Saving Beans The seeds for the food we grow are important. A seed bank in Norway keeps seeds safe for the world. This year, Taiwan sent one hundred and seventy kinds of millet seeds there!",
+ "rssTitle": "Saving Beans",
+ "title": "Saving Beans",
  "story": [
   {
    "paras": [
     [
      "The seeds for the food we grow are important.",
-     "A seed bank in Norway keeps"
-    ],
-    [
-     "seeds safe for the world.",
-     "This year, Taiwan sent one hundred and seventy"
-    ],
-    [
-     "kinds of millet seeds there!"
+     "A seed bank in Norway keeps seeds safe for the world.",
+     "This year, Taiwan sent one hundred and seventy kinds of millet seeds there!"
     ]
    ],
    "zh": "種子對我們的食物很重要。挪威有個種子銀行，保存世界各地的種子。今年，台灣送了一百七十種小米種子到那裡。"
@@ -27,14 +22,8 @@
     [
      "Taiwan has its own seed bank too.",
      "And people here also keep seeds safe.",
-     "In"
-    ],
-    [
-     "one village, the Bunun people work hard to keep their beans safe.",
-     "Beans are"
-    ],
-    [
-     "part of their culture."
+     "In one village, the Bunun people work hard to keep their beans safe.",
+     "Beans are part of their culture."
     ]
    ],
    "zh": "台灣也有自己的種子銀行。在一個布農族的聚落，人們努力保存豆子，因為那對他們的文化很重要。"
@@ -44,10 +33,7 @@
     [
      "The Bunun eat many kinds of beans.",
      "But some were almost lost before.",
-     "So they"
-    ],
-    [
-     "grow every kind every year now."
+     "So they grow every kind every year now."
     ]
    ],
    "zh": "布農族人吃各種各樣的豆子，不過有一些品種幾乎滅絕。因此，他們現在每年都會種植每一種豆類。"
@@ -56,16 +42,10 @@
    "paras": [
     [
      "Older Bunun farmers love to grow beans.",
-     "Before, farmers kept their family's"
-    ],
-    [
-     "beans safe.",
+     "Before, farmers kept their family's beans safe.",
      "But now, they have a bean club.",
      "They share their beans.",
-     "They"
-    ],
-    [
-     "teach everyone about them.",
+     "They teach everyone about them.",
      "There are 28 kinds!"
     ]
    ],
@@ -75,15 +55,9 @@
    "paras": [
     [
      "Now, younger Bunun people also help keep beans safe.",
-     "At a school, Bunun"
-    ],
-    [
-     "students learn about beans.",
+     "At a school, Bunun students learn about beans.",
      "They grow beans and eat them there.",
-     "They learn"
-    ],
-    [
-     "about their culture."
+     "They learn about their culture."
     ]
    ],
    "zh": "年輕的布農學生也學習豆子的知識，並練習種植，了解布農族的文化。"
@@ -92,14 +66,8 @@
    "paras": [
     [
      "The Bunun work together to keep their beans safe.",
-     "Their children and their"
-    ],
-    [
-     "children's children will enjoy many kinds of beans.",
-     "They will know about"
-    ],
-    [
-     "their culture!"
+     "Their children and their children's children will enjoy many kinds of beans.",
+     "They will know about their culture!"
     ]
    ],
    "zh": ""
@@ -207,6 +175,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Saving Beans"
+ "show": "nfk"
 }

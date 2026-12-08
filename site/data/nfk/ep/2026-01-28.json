@@ -1,25 +1,21 @@
 {
  "date": "2026-01-28",
- "title": "Teddy Bear Falls from Sky",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114619758/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-27%2F31b859be-31f8-668f-a004-35b54f48c0b2.mp3",
  "dur": 321,
  "zh": "你有看到一隻穿著學校制服的泰迪熊嗎? 上衣跟領帶是藍色跟白色，短褲是深藍色。這隻熊是從天上掉下來的。",
  "en": "Narrator: Have you seen this teddy bear? It is light brown. It is wearing a school uniform. Its shirt and tie are blue and white. Its shorts are dark blue. It fell from very high in the sky. What?",
+ "rssTitle": "Teddy Bear Falls from Sky",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260127NK.mp3",
+ "title": "Teddy Bear Falls from Sky",
  "story": [
   {
    "paras": [
     [
      "Narrator: Have you seen this teddy bear?",
      "It is light brown.",
-     "It is wearing a"
-    ],
-    [
-     "school uniform.",
+     "It is wearing a school uniform.",
      "Its shirt and tie are blue and white.",
-     "Its shorts are dark"
-    ],
-    [
-     "blue.",
+     "Its shorts are dark blue.",
      "It fell from very high in the sky.",
      "What?"
     ]
@@ -30,10 +26,7 @@
    "paras": [
     [
      "Kids at a school in England sent a weather balloon into the sky.",
-     "The school's"
-    ],
-    [
-     "teddy bear went for a ride on it."
+     "The school's teddy bear went for a ride on it."
     ]
    ],
    "zh": "英國一所小學的學生把氣象氣球送上天空，他們學校的泰迪熊也搭順風車一起去。"
@@ -42,10 +35,7 @@
    "paras": [
     [
      "The kids watched the teddy bear go up.",
-     "The balloon had a camera on it, so the"
-    ],
-    [
-     "kids watched the teddy bear go through the clouds.",
+     "The balloon had a camera on it, so the kids watched the teddy bear go through the clouds.",
      "It went up and up!"
     ]
    ],
@@ -55,15 +45,9 @@
    "paras": [
     [
      "Three hours later, the teddy bear was 27 kilometers above the Earth!",
-     "It is"
-    ],
-    [
-     "cold up there!",
+     "It is cold up there!",
      "The kids saw ice on the teddy bear's nose!",
-     "They saw the bear"
-    ],
-    [
-     "shake and shake.",
+     "They saw the bear shake and shake.",
      "And then … it fell!",
      "No!"
     ]
@@ -86,10 +70,7 @@
     ],
     [
      "Narrator: The teddy bear is famous now.",
-     "It has been on the news in the UK,"
-    ],
-    [
-     "Germany, Japan, Australia, the U.S.A., Canada, and now, Taiwan."
+     "It has been on the news in the UK, Germany, Japan, Australia, the U.S.A., Canada, and now, Taiwan."
     ]
    ],
    "zh": "英國，德國，日本，澳洲，加拿大，美國以及台灣的新聞都報導了這隻熊。"
@@ -213,6 +194,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Teddy Bear Falls from Sky",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260127NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2024-01-15",
- "title": "These Kids Take the School Boat",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679191/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655725-44100-2-a00d6dbe52eccad8.mp3",
  "dur": 305,
  "zh": "你每天怎麼上學?你是搭公車、機車還是汽車? 如果下大雨，你會穿雨衣、撐雨傘去上學，雨停了就沒事了。但是有一些地方的小朋友，生活受到大雨的影響。 去年十月蘇格蘭連續下了兩天大雨，造成一個小鎮的道路跟橋樑都受到破壞，小朋友必須一早搭船上學。 小朋友都在等路跟橋修好，才可以不用坐船去學校。 因為氣候變遷，蘇格蘭下了太多雨。天氣也變得很奇怪，暴風雨越來越強，夏天越來越熱、冬天越來越冷。 氣候變遷的影響無遠弗屆，連上學方式都可能要改變。 1. wait for 等待 Hey, are you waiting for the bus? 你在等公車嗎? Yeah, why else would I be standing here? 是，要不然我怎麼會站在這裡? 2. take 搭乘 But why are you taking a bus? 但是你為什麼要搭公車? Riding a bike is much faster. 騎腳踏車快多了。 No, it’s too cold now. 不要，現在太冷。 3. rain 下雨 Also, it could rain anytime. 而且隨時都可能下雨。 You may be right. 你可能講對了。 I want to get back home in time. 我要及時趕回家。 4. weather 天氣 Yeah, before the weather gets you. 對啊，在壞天氣追上你之前。 Oh, here’s your bus.你的公車來了。 I’ll see you tomorrow. 明天見。 Yeah, bye bye! 拜拜! 你已經記住今天的單字了嗎? wait for等待 take搭乘 rain下雨 weather天氣",
  "en": "These Kids Take the School Boat How do you go to school? Do you take the bus? Do you go by scooter or car? What happens when it rains very hard? Maybe you put on a raincoat. You open your umbrella. Then you go to school. When the rain stops, everything's fine. But some kids' lives are changed by rain. Last October, it rained very, very hard for two days in Scotland. In one town, roads and bridges broke. Going to school became very tough for the kids there. Now they ride a boat to school early in the morning! The kids are waiting for work on the roads and bridges to finish. Then they won't need to ride a boat to school! Scotland got too much rain because of climate change.* *Climate change makes the weather very strange. Storms get bigger. Hot times get hotter. Cold times get colder. The kids in the town know climate change is real. It's making a big change in their lives every day. Everybody needs to take care of the Earth. Then we can be safe and happy! ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1. Where did it rain very hard for two days in October? a. The USA b. Germany c. Scotland 2. What is making kids in the town ride a boat to school? a. Broken roads b. No umbrellas c. Tough school 3. What makes the weather very strange? a. The Earth b. Climate change c. Storms Answers: 1. c 2. a 3. b -- Hosting provided by SoundOn",
+ "rssTitle": "These Kids Take the School Boat",
+ "title": "These Kids Take the School Boat",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
     [
      "What happens when it rains very hard?",
      "Maybe you put on a raincoat.",
-     "You open"
-    ],
-    [
-     "your umbrella.",
+     "You open your umbrella.",
      "Then you go to school.",
      "When the rain stops, everything's fine."
     ],
@@ -38,14 +36,8 @@
    "paras": [
     [
      "Last October, it rained very, very hard for two days in Scotland.",
-     "In one"
-    ],
-    [
-     "town, roads and bridges broke.",
-     "Going to school became very tough for the kids"
-    ],
-    [
-     "there.",
+     "In one town, roads and bridges broke.",
+     "Going to school became very tough for the kids there.",
      "Now they ride a boat to school early in the morning!"
     ]
    ],
@@ -55,10 +47,7 @@
    "paras": [
     [
      "The kids are waiting for work on the roads and bridges to finish.",
-     "Then they"
-    ],
-    [
-     "won't need to ride a boat to school!"
+     "Then they won't need to ride a boat to school!"
     ]
    ],
    "zh": "小朋友都在等路跟橋修好，才可以不用坐船去學校。"
@@ -67,16 +56,10 @@
    "paras": [
     [
      "Scotland got too much rain because of climate change.",
-     "Climate change makes"
-    ],
-    [
-     "the weather very strange.",
+     "Climate change makes the weather very strange.",
      "Storms get bigger.",
      "Hot times get hotter.",
-     "Cold times"
-    ],
-    [
-     "get colder."
+     "Cold times get colder."
     ]
    ],
    "zh": "因為氣候變遷，蘇格蘭下了太多雨。天氣也變得很奇怪，暴風雨越來越強，夏天越來越熱、冬天越來越冷。"
@@ -85,15 +68,9 @@
    "paras": [
     [
      "The kids in the town know climate change is real.",
-     "It's making a big change in"
-    ],
-    [
-     "their lives every day.",
+     "It's making a big change in their lives every day.",
      "Everybody needs to take care of the Earth.",
-     "Then we can"
-    ],
-    [
-     "be safe and happy!"
+     "Then we can be safe and happy!"
     ]
    ],
    "zh": ""
@@ -225,6 +202,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "These Kids Take the School Boat"
+ "show": "nfk"
 }

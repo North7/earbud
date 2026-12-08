@@ -1,20 +1,19 @@
 {
  "date": "2026-04-08",
- "title": "Deer Cowboys to Help Kenting",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118087120/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-7%2F21cb9bee-c703-2726-1c2b-afb548187c31.mp3",
  "dur": 323,
  "zh": "台灣很幸運，擁有可愛的梅花鹿。但是最後一隻野生的梅花鹿，生活在六十年前。之後就沒有再看見了。",
  "en": "Formosan sika deer are cute. Taiwan is lucky to have them. The last wild one was seen about sixty years ago!",
+ "rssTitle": "Deer Cowboys to Help Kenting",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260407NK.mp3",
+ "title": "Deer Cowboys to Help Kenting",
  "story": [
   {
    "paras": [
     [
      "Formosan sika deer are cute.",
      "Taiwan is lucky to have them.",
-     "The last wild one"
-    ],
-    [
-     "was seen about sixty years ago!"
+     "The last wild one was seen about sixty years ago!"
     ]
    ],
    "zh": "台灣很幸運，擁有可愛的梅花鹿。但是最後一隻野生的梅花鹿，生活在六十年前。之後就沒有再看見了。"
@@ -22,10 +21,7 @@
   {
    "paras": [
     [
-     "About forty years ago, Kenting National Park got 22 Formosan sika deer from"
-    ],
-    [
-     "the Taipei Zoo.",
+     "About forty years ago, Kenting National Park got 22 Formosan sika deer from the Taipei Zoo.",
      "Now there are 3,600 deer in the park!"
     ]
    ],
@@ -41,10 +37,7 @@
     [
      "And wild dogs try to catch them.",
      "So the deer run to the road.",
-     "Sometimes cars"
-    ],
-    [
-     "hit them…"
+     "Sometimes cars hit them…"
     ]
    ],
    "zh": "但梅花鹿太多了，造成麻煩。鹿會啃樹皮、吃植物，被野狗追趕的時候會跑到馬路上，有時候還會被汽車撞到。"
@@ -53,10 +46,7 @@
    "paras": [
     [
      "Park workers want 50 deer to be taken to another park this year.",
-     "The other"
-    ],
-    [
-     "park has 20 deer!"
+     "The other park has 20 deer!"
     ]
    ],
    "zh": "公園的工作人員希望今年可以把50隻鹿送到另外一個公園，那裡現在只有20隻鹿。"
@@ -74,10 +64,7 @@
    "paras": [
     [
      "So park workers are teaching some people how to catch a deer safely.",
-     "These"
-    ],
-    [
-     "people will throw a rope around the deer's neck.",
+     "These people will throw a rope around the deer's neck.",
      "They will be deer cowboys!"
     ]
    ],
@@ -202,6 +189,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Deer Cowboys to Help Kenting",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260407NK.mp3"
+ "show": "nfk"
 }

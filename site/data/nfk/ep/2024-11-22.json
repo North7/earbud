@@ -1,10 +1,11 @@
 {
  "date": "2024-11-22",
- "title": "Scientists Studying Lobster Color",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94790441/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-22%2Fda92ad65-257b-7465-a292-05ac49328a81.mp3",
  "dur": 324,
  "zh": "龍蝦住在海底，牠們有長長的身體跟十隻腳，小心哦! 牠們的兩隻前腳有巨大的鉗子!",
  "en": "Lobsters live at the bottom of the ocean. They have long bodies and ten legs. Their big front legs have big claws! Watch out!",
+ "rssTitle": "Scientists Studying Lobster Color",
+ "title": "Scientists Studying Lobster Color",
  "story": [
   {
    "paras": [
@@ -31,14 +32,8 @@
   {
    "paras": [
     [
-     "There are orange lobsters, blue lobsters, white lobsters, and light blue"
-    ],
-    [
-     "lobsters.",
-     "Some lobsters have one color on their left side and one color on"
-    ],
-    [
-     "their right side!"
+     "There are orange lobsters, blue lobsters, white lobsters, and light blue lobsters.",
+     "Some lobsters have one color on their left side and one color on their right side!"
     ]
    ],
    "zh": "有橘色、藍色、白色還有淺藍色的龍蝦。有一些龍蝦身體的左邊跟右邊顏色不一樣!"
@@ -47,10 +42,7 @@
    "paras": [
     [
      "Fishermen say finding colored lobsters was difficult.",
-     "But now they are"
-    ],
-    [
-     "finding more!",
+     "But now they are finding more!",
      "They find colored lobsters in some parts of the U.S."
     ]
    ],
@@ -60,15 +52,9 @@
    "paras": [
     [
      "The food that lobsters eat can decide their color.",
-     "The DNA of lobsters also"
-    ],
-    [
-     "decides their color.",
+     "The DNA of lobsters also decides their color.",
      "Scientists want to test the colored lobsters' DNA.",
-     "They"
-    ],
-    [
-     "want to know why lobsters are different colors.",
+     "They want to know why lobsters are different colors.",
      "Now they are making tests."
     ],
     [
@@ -81,14 +67,8 @@
    "paras": [
     [
      "Lots of people like to eat cooked lobster.",
-     "Cooked lobsters - orange, blue,"
-    ],
-    [
-     "two-colored, or brown - all become red.",
-     "People say all these lobsters taste"
-    ],
-    [
-     "the same.",
+     "Cooked lobsters - orange, blue, two-colored, or brown - all become red.",
+     "People say all these lobsters taste the same.",
      "But some people don't want to eat colored lobsters!",
      "No thank you!"
     ]
@@ -219,6 +199,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Scientists Studying Lobster Color"
+ "show": "nfk"
 }

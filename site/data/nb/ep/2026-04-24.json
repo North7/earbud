@@ -1,10 +1,11 @@
 {
  "date": "2026-04-24",
- "title": "Train Reading & Magawa Statue",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/118919669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-23%2F7c5c6a45-c7a0-bfcc-9fd9-deea356c2f00.mp3",
  "dur": 516,
  "zh": "",
  "en": "Hi, and welcome back to another episode of News Bites. Coming up today a train car gets a new lease on life, and a hero rat gets a world-first statue! And for News Flash, a word for what happened in the past.",
+ "rssTitle": "Train Reading & Magawa Statue",
+ "title": "Train Reading & Magawa Statue",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "Coming up today a train car gets a new lease on life, and a hero rat gets a"
-    ],
-    [
-     "world-first statue!"
+     "Coming up today a train car gets a new lease on life, and a hero rat gets a world-first statue!"
     ],
     [
      "And for News Flash, a word for what happened in the past."
@@ -140,10 +138,7 @@
      "This old train car traveled up a big mountain for many years."
     ],
     [
-     "Now it sits in a school garden... full of books... full of stories... and"
-    ],
-    [
-     "full of children."
+     "Now it sits in a school garden... full of books... full of stories... and full of children."
     ]
    ],
    "zh": ""
@@ -154,10 +149,7 @@
      "Many sayings about rats are...not that nice."
     ],
     [
-     "For example, \"the rat race\" is a very competitive and not so relaxing way of"
-    ],
-    [
-     "life."
+     "For example, \"the rat race\" is a very competitive and not so relaxing way of life."
     ],
     [
      "But if you listen to our show, you know that rats can be heroes!"
@@ -227,10 +219,7 @@
      "Hidden in the ground."
     ],
     [
-     "Even today, more than one million people in Cambodia live and work on land"
-    ],
-    [
-     "that has landmines under it."
+     "Even today, more than one million people in Cambodia live and work on land that has landmines under it."
     ],
     [
      "That is very, very dangerous."
@@ -245,10 +234,7 @@
      "Magawa was trained by a charity called Apopo, from Belgium."
     ],
     [
-     "They taught Magawa to use his amazing nose to SMELL the landmines"
-    ],
-    [
-     "underground."
+     "They taught Magawa to use his amazing nose to SMELL the landmines underground."
     ],
     [
      "Rats have a much, much better sense of smell than humans."
@@ -276,10 +262,7 @@
   {
    "paras": [
     [
-     "In his five years of work, Magawa found more than 100 landmines and other"
-    ],
-    [
-     "explosives."
+     "In his five years of work, Magawa found more than 100 landmines and other explosives."
     ],
     [
      "In 2020, Magawa got a very special prize."
@@ -309,10 +292,7 @@
      "But the story doesn't end there!"
     ],
     [
-     "Last Friday, in Siem Reap, Cambodia, people unveiled something wonderful - a"
-    ],
-    [
-     "statue of Magawa!"
+     "Last Friday, in Siem Reap, Cambodia, people unveiled something wonderful - a statue of Magawa!"
     ],
     [
      "Carved from local stone by artists!"
@@ -371,10 +351,7 @@
      "It is the first statue in the world made for a landmine-detecting rat."
     ],
     [
-     "In his five years of work, Magawa found more than 100 landmines and other"
-    ],
-    [
-     "explosives."
+     "In his five years of work, Magawa found more than 100 landmines and other explosives."
     ],
     [
      "Cambodia wants to be completely free of landmines by 2030."
@@ -414,13 +391,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or an interesting news story you'd like to"
-    ],
-    [
-     "share with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or an interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -437,6 +408,5 @@
  "quiz": [],
  "zhSum": "退役火車客車廂搖身變成閱讀空間／世界首座「排雷鼠雕像」",
  "k": 2,
- "show": "nb",
- "rssTitle": "Train Reading & Magawa Statue"
+ "show": "nb"
 }

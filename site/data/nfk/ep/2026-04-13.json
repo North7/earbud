@@ -1,19 +1,18 @@
 {
  "date": "2026-04-13",
- "title": "The Last Elephant in the Forest",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118243476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-10%2F7505e01b-5f9b-b363-3c8b-946f99a7d4b9.mp3",
  "dur": 324,
  "zh": "在南非的森林裡住著一頭大象。很久以前，森林裡有很多大象，但如今只剩下她。",
  "en": "In South Africa, an elephant lives in a forest. Long ago, the forest was full of elephants. Now she is the last elephant there.",
+ "rssTitle": "The Last Elephant in the Forest",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260410NK.mp3",
+ "title": "The Last Elephant in the Forest",
  "story": [
   {
    "paras": [
     [
      "In South Africa, an elephant lives in a forest.",
-     "Long ago, the forest was full"
-    ],
-    [
-     "of elephants.",
+     "Long ago, the forest was full of elephants.",
      "Now she is the last elephant there."
     ]
    ],
@@ -45,15 +44,9 @@
     [
      "A group had a plan.",
      "They planned to bring three elephants to the forest.",
-     "The"
-    ],
-    [
-     "cost was more than nine million Taiwan dollars.",
+     "The cost was more than nine million Taiwan dollars.",
      "The group had this money.",
-     "The"
-    ],
-    [
-     "three elephants were ready!"
+     "The three elephants were ready!"
     ]
    ],
    "zh": "一個愛動物組織想幫忙，他們計畫帶三頭大象到這片森林陪伴孤單的大象，總費用超過九百萬台幣！錢和大象都準備就緒。"
@@ -63,15 +56,9 @@
     [
      "South Africa checked the plan.",
      "It took a long time.",
-     "The group waited and"
-    ],
-    [
-     "waited.",
+     "The group waited and waited.",
      "But the three elephants could not wait.",
-     "There was another forest for"
-    ],
-    [
-     "them.",
+     "There was another forest for them.",
      "So the group stopped the plan."
     ]
    ],
@@ -81,14 +68,8 @@
    "paras": [
     [
      "The last elephant in this forest keeps walking alone every day.",
-     "But many"
-    ],
-    [
-     "people care about her.",
-     "They hope other elephants will come to be with her one"
-    ],
-    [
-     "day."
+     "But many people care about her.",
+     "They hope other elephants will come to be with her one day."
     ]
    ],
    "zh": "人們好希望有一天會有其他的大象來陪她。"
@@ -220,6 +201,5 @@
    "a": 2
   }
  ],
- "rssTitle": "The Last Elephant in the Forest",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260410NK.mp3"
+ "show": "nfk"
 }

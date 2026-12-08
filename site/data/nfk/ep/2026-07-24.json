@@ -1,10 +1,12 @@
 {
  "date": "2026-07-24",
- "title": "U.S. Baseball Teams Have Taiwan Days",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/123208680/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2F80abcd69-1fe3-cbe0-8772-455a6d0f20f9.mp3",
  "dur": 325,
  "zh": "台灣人跟美國人都愛棒球，有些美國棒球隊會有「台灣日」！",
  "en": "Taiwan loves baseball! The U.S. loves baseball! We’re friends. So some U.S. baseball teams have Taiwan Days!",
+ "rssTitle": "US Baseball Teams Have Taiwan Days",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260723NK.mp3",
+ "title": "U.S. Baseball Teams Have Taiwan Days",
  "story": [
   {
    "paras": [
@@ -43,10 +45,7 @@
     [
      "Kjell Lindgren will help throw the first ball.",
      "He is an astronaut.",
-     "He went to"
-    ],
-    [
-     "space!",
+     "He went to space!",
      "He was born in Taipei.",
      "His mom is from Taiwan!"
     ]
@@ -80,16 +79,10 @@
     [
      "Many fans will look for player number seven.",
      "That's Corbin Carroll.",
-     "His mom"
-    ],
-    [
-     "is from Taiwan!",
+     "His mom is from Taiwan!",
      "Corbin is very fast!",
      "He's great at stealing bases!",
-     "And he"
-    ],
-    [
-     "hits a lot of home runs!"
+     "And he hits a lot of home runs!"
     ]
    ],
    "zh": "很多粉絲也會尋找背號是七號的外野手卡洛爾，他的母親是台灣人，他很會盜壘，也打出過好多次全壘打!"
@@ -192,6 +185,5 @@
    "a": 1
   }
  ],
- "rssTitle": "US Baseball Teams Have Taiwan Days",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260723NK.mp3"
+ "show": "nfk"
 }

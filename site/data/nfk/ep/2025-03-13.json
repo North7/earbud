@@ -1,20 +1,19 @@
 {
  "date": "2025-03-13",
- "title": "A Train Turned Into a Bakery!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99741902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-12%2F59450642-64eb-ae71-faee-71b6419b055c.mp3",
  "dur": 315,
  "zh": "在高雄，有一位麵包師傅在網路上賣麵包，很受歡迎，但她想試試新的東西，現在，她在老火車上開了自己的麵包店！",
  "en": "In Kaohsiung, a baker sold bread online. Many people liked her bread. But she wanted to try something new. Now, she has a bakery and cafe on an old train!",
+ "rssTitle": "A Train Turned Into a Bakery!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250312NK.mp3",
+ "title": "A Train Turned Into a Bakery!",
  "story": [
   {
    "paras": [
     [
      "In Kaohsiung, a baker sold bread online.",
      "Many people liked her bread.",
-     "But she"
-    ],
-    [
-     "wanted to try something new.",
+     "But she wanted to try something new.",
      "Now, she has a bakery and cafe on an old train!"
     ]
    ],
@@ -24,15 +23,9 @@
    "paras": [
     [
      "This train is in Hamasen Railway Cultural Park.",
-     "The park has many cool old"
-    ],
-    [
-     "trains.",
+     "The park has many cool old trains.",
      "Lots of people go there to see the trains.",
-     "Now they can eat delicious"
-    ],
-    [
-     "bread in the bakery too!"
+     "Now they can eat delicious bread in the bakery too!"
     ]
    ],
    "zh": "這節火車在高雄的哈瑪星鐵道園區，那裡有很多很酷的火車，吸引很多遊客，現在遊客還能享用好吃的麵包！"
@@ -42,10 +35,7 @@
     [
      "The bakery is very long.",
      "One part is for selling bread.",
-     "One part is for"
-    ],
-    [
-     "people who buy bread.",
+     "One part is for people who buy bread.",
      "It has tables and chairs.",
      "People can sit down and eat."
     ]
@@ -57,15 +47,9 @@
     [
      "The train is from the Lingang Line.",
      "It carried supplies a long time ago.",
-     "Now"
-    ],
-    [
-     "it is a place for snacks and relaxing!",
+     "Now it is a place for snacks and relaxing!",
      "Everyone loves the new bakery.",
-     "It's"
-    ],
-    [
-     "fun and different!"
+     "It's fun and different!"
     ]
    ],
    "zh": "火車很久以前在臨港線行駛，用來載貨物，現在則成為享用麵包和放鬆的地方，大家都很喜歡！"
@@ -86,10 +70,7 @@
    "paras": [
     [
      "If you visit Kaohsiung, you can go to this bakery train.",
-     "You can also enjoy"
-    ],
-    [
-     "the park and learn about trains.",
+     "You can also enjoy the park and learn about trains.",
      "It's a fun place to visit!"
     ]
    ],
@@ -210,6 +191,5 @@
    "a": 2
   }
  ],
- "rssTitle": "A Train Turned Into a Bakery!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250312NK.mp3"
+ "show": "nfk"
 }

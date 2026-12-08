@@ -1,10 +1,12 @@
 {
  "date": "2026-04-10",
- "title": "A Man and His Umbrella",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118181575/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-9%2F2ec29ddc-707f-73aa-570b-cd630abd4e74.mp3",
  "dur": 309,
  "zh": "一名男子撐著傘走過宜蘭的街道。",
  "en": "A man walked down a street in Yilan. He was holding an umbrella over his head.",
+ "rssTitle": "A Man and His Umbrella",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260409NK.mp3",
+ "title": "A Man and His Umbrella",
  "story": [
   {
    "paras": [
@@ -20,10 +22,7 @@
     [
      "Was it starting to rain?",
      "No, there were no clouds in the sky.",
-     "Was the"
-    ],
-    [
-     "umbrella a sun umbrella?",
+     "Was the umbrella a sun umbrella?",
      "Well, it was a sunny day…"
     ]
    ],
@@ -34,10 +33,7 @@
     [
      "People looked at the umbrella.",
      "Then they looked again!",
-     "There was something"
-    ],
-    [
-     "different about this umbrella.",
+     "There was something different about this umbrella.",
      "It had a handle.",
      "It had a pole.",
      "It had ribs."
@@ -53,10 +49,7 @@
    "paras": [
     [
      "The man was carrying an umbrella on his arm too.",
-     "That umbrella had cloth on"
-    ],
-    [
-     "it.",
+     "That umbrella had cloth on it.",
      "But he did not use it.",
      "He kept holding up the umbrella with no cloth."
     ]
@@ -67,10 +60,7 @@
    "paras": [
     [
      "One person said this umbrella was cool.",
-     "Another person said maybe the man was"
-    ],
-    [
-     "holding up air."
+     "Another person said maybe the man was holding up air."
     ]
    ],
    "zh": "有人覺得他的傘很酷，也有人說他撐著空氣。"
@@ -84,10 +74,7 @@
     [
      "They did not laugh.",
      "They did not point a finger at him.",
-     "They let him be"
-    ],
-    [
-     "himself."
+     "They let him be himself."
     ]
    ],
    "zh": "大家都不懂他為什麼要用那把傘，但是沒有嘲笑他，只是默默的看著他走過去。"
@@ -220,6 +207,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A Man and His Umbrella",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260409NK.mp3"
+ "show": "nfk"
 }

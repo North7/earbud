@@ -1,10 +1,11 @@
 {
  "date": "2026-05-20",
- "title": "TaoyuanWildlife, HotelHummingbird",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/120220594/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F1c4aa9fc-764b-9f47-840f-1a58b2267438.mp3",
  "dur": 514,
  "zh": "",
  "en": "Hello and welcome back to another episode of News Bites! In this episode of News Bites: a new wildlife center in Taoyuan, and a five-star stay for a tiny bird. And in this episode's News Flash, a word for something that's still going.",
+ "rssTitle": "TaoyuanWildlife, HotelHummingbird",
+ "title": "TaoyuanWildlife, HotelHummingbird",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In this episode of News Bites: a new wildlife center in Taoyuan, and a"
-    ],
-    [
-     "five-star stay for a tiny bird."
+     "In this episode of News Bites: a new wildlife center in Taoyuan, and a five-star stay for a tiny bird."
     ],
     [
      "And in this episode's News Flash, a word for something that's still going."
@@ -80,10 +78,7 @@
      "Or they can rest and recover (恢復)."
     ],
     [
-     "And there's even a special room for birds to practice flying before they go"
-    ],
-    [
-     "back to the wild."
+     "And there's even a special room for birds to practice flying before they go back to the wild."
     ],
     [
      "A flight training room for birds!"
@@ -92,10 +87,7 @@
      "The center is run by a group called the Wild Bird Society of Taoyuan."
     ],
     [
-     "Many people are part of the group, including teachers, students, and"
-    ],
-    [
-     "volunteers."
+     "Many people are part of the group, including teachers, students, and volunteers."
     ],
     [
      "They give their time to help animals."
@@ -185,10 +177,7 @@
   {
    "paras": [
     [
-     "Today, Duncan from Ming-li Elementary School in Hualien talks about a"
-    ],
-    [
-     "favorite holiday for students."
+     "Today, Duncan from Ming-li Elementary School in Hualien talks about a favorite holiday for students."
     ],
     [
      "***BITE-SIZED BREAK***"
@@ -340,10 +329,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "The Taoyuan Wildlife Rescue and Rehabilitation Center recently just opened"
-    ],
-    [
-     "its doors."
+     "The Taoyuan Wildlife Rescue and Rehabilitation Center recently just opened its doors."
     ],
     [
      "It's a hospital for wild animals."
@@ -421,6 +407,5 @@
  "quiz": [],
  "zhSum": "桃園市野生動物救傷收容中心揭牌／此門不通，小小蜂鳥入住五星級飯店門把",
  "k": 3,
- "show": "nb",
- "rssTitle": "TaoyuanWildlife, HotelHummingbird"
+ "show": "nb"
 }

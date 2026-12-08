@@ -1,23 +1,19 @@
 {
  "date": "2025-06-12",
- "title": "Elementary School Kids Think About Jobs",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103968530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-11%2F1c926bb2-e3e0-b117-1986-d023cd5c0c48.mp3",
  "dur": 305,
  "zh": "你長大想做什麼? 廚師、警察、藝術家嗎?或是老師、音樂家跟醫生呢?",
  "en": "What do you want to be when you grow up? Do you want to be a chef, a police officer, or an artist? Or do you want to be a teacher, a musician, or a doctor?",
+ "rssTitle": "Elementary School Kids Think About Jobs",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250611NK.mp3",
+ "title": "Elementary School Kids Think About Jobs",
  "story": [
   {
    "paras": [
     [
      "What do you want to be when you grow up?",
-     "Do you want to be a chef, a police"
-    ],
-    [
-     "officer, or an artist?",
-     "Or do you want to be a teacher, a musician, or a"
-    ],
-    [
-     "doctor?"
+     "Do you want to be a chef, a police officer, or an artist?",
+     "Or do you want to be a teacher, a musician, or a doctor?"
     ]
    ],
    "zh": "你長大想做什麼? 廚師、警察、藝術家嗎?或是老師、音樂家跟醫生呢?"
@@ -25,20 +21,11 @@
   {
    "paras": [
     [
-     "This year, almost three thousand elementary school kids in Taiwan said what"
-    ],
-    [
-     "job they want when they grow up.",
+     "This year, almost three thousand elementary school kids in Taiwan said what job they want when they grow up.",
      "Number one is an athlete!",
-     "Number two is an"
-    ],
-    [
-     "eSports athlete.",
+     "Number two is an eSports athlete.",
      "Number three is a pastry chef.",
-     "Did you choose any of these"
-    ],
-    [
-     "three jobs?"
+     "Did you choose any of these three jobs?"
     ]
    ],
    "zh": "今年，快 3000 個小學生說他們的夢想工作是運動員! 再來是電競選手跟甜點烘焙師!"
@@ -47,14 +34,8 @@
    "paras": [
     [
      "These kids also said what was important to them about a job.",
-     "It has to be"
-    ],
-    [
-     "about something they are interested in.",
-     "What they do in the job has to be"
-    ],
-    [
-     "interesting too.",
+     "It has to be about something they are interested in.",
+     "What they do in the job has to be interesting too.",
      "And they want the pay to be high!"
     ]
    ],
@@ -64,18 +45,9 @@
    "paras": [
     [
      "The kids said they don't want to be farmers, fishers, or forest workers.",
-     "But"
-    ],
-    [
-     "those jobs can be interesting too!",
-     "Farmers and fishers help Taiwan's people"
-    ],
-    [
-     "have healthy food.",
-     "Forest workers keep Taiwan's land healthy for people to"
-    ],
-    [
-     "enjoy."
+     "But those jobs can be interesting too!",
+     "Farmers and fishers help Taiwan's people have healthy food.",
+     "Forest workers keep Taiwan's land healthy for people to enjoy."
     ]
    ],
    "zh": "他們不想當農夫、漁夫或在森林工作，不過這些工作對台灣很有貢獻，其實也很有趣!"
@@ -84,10 +56,7 @@
    "paras": [
     [
      "It's fun to think about what you want to be.",
-     "You can choose from many, many"
-    ],
-    [
-     "jobs!"
+     "You can choose from many, many jobs!"
     ]
    ],
    "zh": ""
@@ -211,6 +180,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Elementary School Kids Think About Jobs",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250611NK.mp3"
+ "show": "nfk"
 }

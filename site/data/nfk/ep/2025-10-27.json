@@ -1,19 +1,18 @@
 {
  "date": "2025-10-27",
- "title": "A Cool New Aquarium Opens in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110139438/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-24%2F825250ec-f290-7d05-a644-9bccad72c955.mp3",
  "dur": 311,
  "zh": "台中現在有一座新的水族館！",
  "en": "Do you like to see fish and other ocean animals? Well, there's a great new aquarium in Taichung!",
+ "rssTitle": "A Cool New Aquarium Opens in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251024NK.mp3",
+ "title": "A Cool New Aquarium Opens in Taiwan",
  "story": [
   {
    "paras": [
     [
      "Do you like to see fish and other ocean animals?",
-     "Well, there's a great new"
-    ],
-    [
-     "aquarium in Taichung!"
+     "Well, there's a great new aquarium in Taichung!"
     ]
    ],
    "zh": "台中現在有一座新的水族館！"
@@ -23,10 +22,7 @@
     [
      "At Taichung Aquarium, you can get close to the animals.",
      "You can see them!",
-     "You"
-    ],
-    [
-     "can hear them!",
+     "You can hear them!",
      "You can smell them!",
      "You can touch some!"
     ],
@@ -87,10 +83,7 @@
    "paras": [
     [
      "Taichung Aquarium's ocean animals are waiting for you!",
-     "Come and see, hear,"
-    ],
-    [
-     "smell, and touch them!"
+     "Come and see, hear, smell, and touch them!"
     ]
    ],
    "zh": ""
@@ -210,6 +203,5 @@
    "a": 0
   }
  ],
- "rssTitle": "A Cool New Aquarium Opens in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251024NK.mp3"
+ "show": "nfk"
 }

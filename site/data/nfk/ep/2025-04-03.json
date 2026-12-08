@@ -1,20 +1,19 @@
 {
  "date": "2025-04-03",
- "title": "Taiwan's Hotels Cut Plastic Use",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100728869/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-2%2F4073f99f-4773-16cb-ec98-32235d1faa8b.mp3",
  "dur": 316,
  "zh": "四月最適合旅行，趕快打包行李吧！",
  "en": "April is a great time to travel in Taiwan. You can stay at a hotel. Put some clothes in a bag and you're ready!",
+ "rssTitle": "Taiwan's Hotels Cut Plastic Use",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250402NK.mp3",
+ "title": "Taiwan's Hotels Cut Plastic Use",
  "story": [
   {
    "paras": [
     [
      "April is a great time to travel in Taiwan.",
      "You can stay at a hotel.",
-     "Put some"
-    ],
-    [
-     "clothes in a bag and you're ready!"
+     "Put some clothes in a bag and you're ready!"
     ]
    ],
    "zh": "四月最適合旅行，趕快打包行李吧！"
@@ -24,15 +23,9 @@
     [
      "But wait!",
      "There's a new law!",
-     "Hotels in Taiwan used to give you some free"
-    ],
-    [
-     "things.",
+     "Hotels in Taiwan used to give you some free things.",
      "But now, they can't.",
-     "Those are the things you throw away after using"
-    ],
-    [
-     "them one time."
+     "Those are the things you throw away after using them one time."
     ]
    ],
    "zh": "咦...等等！新法規上路，台灣的飯店不再提供用過就扔的物品。"
@@ -41,20 +34,11 @@
    "paras": [
     [
      "This law started on January 1st.",
-     "Hotels can't give you toothbrushes, combs,"
-    ],
-    [
-     "or shower caps.",
+     "Hotels can't give you toothbrushes, combs, or shower caps.",
      "Bring your own!",
-     "And now hotels are using big bottles for"
-    ],
-    [
-     "shampoo and soap.",
+     "And now hotels are using big bottles for shampoo and soap.",
      "They fill the bottles again and again.",
-     "Goodbye, cute mini"
-    ],
-    [
-     "bottles!"
+     "Goodbye, cute mini bottles!"
     ],
     [
      "從 1 月 1"
@@ -66,10 +50,7 @@
    "paras": [
     [
      "This law means 460 million plastic bottles won't be needed every year.",
-     "That"
-    ],
-    [
-     "cuts Taiwan's plastic use by 30 percent!"
+     "That cuts Taiwan's plastic use by 30 percent!"
     ]
    ],
    "zh": "這樣每年能省下 4.6 億個塑膠瓶，降低台灣 30 %的塑膠使用量！"
@@ -78,14 +59,8 @@
    "paras": [
     [
      "Most people didn't want this law a few years ago.",
-     "But now, people see these"
-    ],
-    [
-     "small changes to their hotel stays aren't so bad.",
-     "They see these small"
-    ],
-    [
-     "changes make a big change for Taiwan's environment."
+     "But now, people see these small changes to their hotel stays aren't so bad.",
+     "They see these small changes make a big change for Taiwan's environment."
     ]
    ],
    "zh": "之前有許多旅客抗議，但旅客開始接受這些小改變，看見它們對環境巨大的影響力。"
@@ -95,10 +70,7 @@
     [
      "Let's all help cut plastic waste.",
      "Be ready for your hotel stay!",
-     "Remember to"
-    ],
-    [
-     "bring everything you need!"
+     "Remember to bring everything you need!"
     ]
    ],
    "zh": ""
@@ -226,6 +198,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Taiwan's Hotels Cut Plastic Use",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250402NK.mp3"
+ "show": "nfk"
 }

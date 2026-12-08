@@ -1,10 +1,11 @@
 {
  "date": "2025-02-12",
- "title": "Snake Man & The Coins of Trevi Fountain",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/98331931/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-11%2Fee7042a2-3dfe-cde5-ef6a-ba0b27477d7b.mp3",
  "dur": 513,
  "zh": "",
  "en": "Happy Lunar New Year and welcome to an exciting new episode of News Bites! Coming up next in today's news: A man who loved snakes, since it's the Year of the Snake, and what happens to the coins people toss in Trevi Fountain. And in today's Tasty Tidbit: How the snow globe was invented!",
+ "rssTitle": "Snake Man & The Coins of Trevi Fountain",
+ "title": "Snake Man & The Coins of Trevi Fountain",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jacob Ingram."
     ],
     [
-     "Coming up next in today's news: A man who loved snakes, since it's the Year"
-    ],
-    [
-     "of the Snake, and what happens to the coins people toss in Trevi Fountain."
+     "Coming up next in today's news: A man who loved snakes, since it's the Year of the Snake, and what happens to the coins people toss in Trevi Fountain."
     ],
     [
      "And in today's Tasty Tidbit: How the snow globe was invented!"
@@ -108,10 +106,7 @@
      "Maybe that was Hans!"
     ],
     [
-     "Hans loved snakes so much that he and a friend made a website (網站) about"
-    ],
-    [
-     "the snakes of Taiwan."
+     "Hans loved snakes so much that he and a friend made a website (網站) about the snakes of Taiwan."
     ],
     [
      "It's very cool."
@@ -135,10 +130,7 @@
      "Sadly, Hans died last December."
     ],
     [
-     "But he had a life with many adventures because he loved nature and many other"
-    ],
-    [
-     "things."
+     "But he had a life with many adventures because he loved nature and many other things."
     ]
    ],
    "zh": "",
@@ -151,10 +143,7 @@
   {
    "paras": [
     [
-     "Do you remember last semester when we talked about the reopening of Italy's"
-    ],
-    [
-     "beautiful Trevi Fountain (特萊維噴泉)?"
+     "Do you remember last semester when we talked about the reopening of Italy's beautiful Trevi Fountain (特萊維噴泉)?"
     ],
     [
      "So you know lots of people throw coins (硬幣) into the fountain."
@@ -169,22 +158,13 @@
      "That's a lot of coins!"
     ],
     [
-     "But how do all those coins go from the fountain to the charity and what"
-    ],
-    [
-     "happens"
-    ],
-    [
-     "then?"
+     "But how do all those coins go from the fountain to the charity and what happens then?"
     ],
     [
      "Here's a behind-the-scenes look (幕後花絮)."
     ],
     [
-     "Workers from the water and electricity company (水電公司) collect the coins"
-    ],
-    [
-     "twice a week."
+     "Workers from the water and electricity company (水電公司) collect the coins twice a week."
     ],
     [
      "They stand on the edge (邊緣) of the fountain and work as fast as they can."
@@ -193,10 +173,7 @@
      "They push the coins into a long line with long brooms (掃把)."
     ],
     [
-     "Then they use a swimming pool vacuum cleaner (游泳池吸塵器) to pick up the"
-    ],
-    [
-     "coins."
+     "Then they use a swimming pool vacuum cleaner (游泳池吸塵器) to pick up the coins."
     ],
     [
      "Next, they weigh (稱重量) the coins... as the police watch!"
@@ -214,10 +191,7 @@
      "Then they take out the things that are not coins!"
     ],
     [
-     "They have found train tokens (火車票代幣), medals (獎章), keys, marbles"
-    ],
-    [
-     "(彈珠), seashells (貝殼), dentures (假牙), and... umbilical cords (臍帶)!"
+     "They have found train tokens (火車票代幣), medals (獎章), keys, marbles (彈珠), seashells (貝殼), dentures (假牙), and... umbilical cords (臍帶)!"
     ],
     [
      "Eeeek!"
@@ -242,10 +216,7 @@
      "They also use a hairdryer (吹風機)!"
     ],
     [
-     "The coins that are the best for the charity are European Union's euros"
-    ],
-    [
-     "(歐盟的歐元)."
+     "The coins that are the best for the charity are European Union's euros (歐盟的歐元)."
     ],
     [
      "But people throw coins from many countries."
@@ -330,10 +301,7 @@
      "How were snow globes invented (發明)?"
     ],
     [
-     "Well, one hundred twenty-five years ago, electric (電的) lights were not"
-    ],
-    [
-     "bright."
+     "Well, one hundred twenty-five years ago, electric (電的) lights were not bright."
     ],
     [
      "But doctors needed to see better in operating rooms (手術室)!"
@@ -405,16 +373,7 @@
      "And that's it for today's episode of News Bites!"
     ],
     [
-     "If you have a fun fact (about snakes, nature, or anything else), a joke, or"
-    ],
-    [
-     "interesting news (about coins, fountains, or anything else!) that you'd like"
-    ],
-    [
-     "to share with us, record your message and send your Tasty Tidbit to us at"
-    ],
-    [
-     "newsbites@icrt.com.tw."
+     "If you have a fun fact (about snakes, nature, or anything else), a joke, or interesting news (about coins, fountains, or anything else!) that you'd like to share with us, record your message and send your Tasty Tidbit to us at newsbites@icrt.com.tw."
     ],
     [
      "You might hear it at the end of an episode!"
@@ -434,6 +393,5 @@
  "quiz": [],
  "zhSum": "台灣蛇人／特萊維噴泉硬幣的幕後花絮",
  "k": 2,
- "show": "nb",
- "rssTitle": "Snake Man & The Coins of Trevi Fountain"
+ "show": "nb"
 }

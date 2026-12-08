@@ -1,10 +1,12 @@
 {
  "date": "2026-08-31",
- "title": "Taiwanese Pilot Flies Around the World",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/124856827/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-28%2F55bf3cee-a413-01e4-cc23-abe0c90292c9.mp3",
  "dur": 342,
  "zh": "有一位台灣飛行員，夢想駕駛小飛機環遊世界，讓世界知道台灣人很勇敢。",
  "en": "A pilot from Taiwan had a big dream. He wanted to be the first pilot from Taiwan to fly around the world in a small plane. Why? He wanted the world to know that people from Taiwan are brave.",
+ "rssTitle": "Taiwanese Pilot Flies Around the World",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260828NK.mp3",
+ "title": "Taiwanese Pilot Flies Around the World",
  "story": [
   {
    "paras": [
@@ -15,10 +17,7 @@
     [
      "Taiwan to fly around the world in a small plane.",
      "Why?",
-     "He wanted the world to"
-    ],
-    [
-     "know that people from Taiwan are brave."
+     "He wanted the world to know that people from Taiwan are brave."
     ]
    ],
    "zh": "有一位台灣飛行員，夢想駕駛小飛機環遊世界，讓世界知道台灣人很勇敢。"
@@ -27,16 +26,10 @@
    "paras": [
     [
      "The pilot's dream needed a lot of planning and help.",
-     "He planned for five"
-    ],
-    [
-     "years!",
+     "He planned for five years!",
      "He needed money.",
      "He needed gas.",
-     "He needed countries and airports to"
-    ],
-    [
-     "let him go there.",
+     "He needed countries and airports to let him go there.",
      "He got help from many people."
     ]
    ],
@@ -46,26 +39,14 @@
    "paras": [
     [
      "His small plane is not very comfortable.",
-     "Small planes shake more than big"
-    ],
-    [
-     "planes.",
+     "Small planes shake more than big planes.",
      "In bad weather, small planes shake a lot!",
-     "And the pilot cannot leave"
-    ],
-    [
-     "his seat.",
+     "And the pilot cannot leave his seat.",
      "So he carefully planned what to eat.",
      "He ate nuts and dried fish.",
-     "He"
-    ],
-    [
-     "drank very, very little.",
+     "He drank very, very little.",
      "He did not want to need a toilet.",
-     "The plane has no"
-    ],
-    [
-     "toilet!"
+     "The plane has no toilet!"
     ]
    ],
    "zh": "小飛機顛簸得很厲害，並且沒有馬桶，所以他只吃堅果和魚乾，喝一點點水！"
@@ -74,16 +55,10 @@
    "paras": [
     [
      "Every thirty minutes, the pilot checked the engine.",
-     "Yes, the plane has one"
-    ],
-    [
-     "engine!",
+     "Yes, the plane has one engine!",
      "He checked the weather.",
      "He checked the gas.",
-     "His plane could fly for"
-    ],
-    [
-     "ten hours.",
+     "His plane could fly for ten hours.",
      "Then it needed more gas.",
      "So the pilot stopped in many countries."
     ]
@@ -221,6 +196,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Taiwanese Pilot Flies Around the World",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260828NK.mp3"
+ "show": "nfk"
 }

@@ -1,19 +1,18 @@
 {
  "date": "2026-03-03",
- "title": "Taiwan Lantern Festival is Here",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116265942/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-2%2F8d85a794-9483-d0e8-7882-33229e4674c1.mp3",
  "dur": 313,
  "zh": "今天是農曆新年的最後一天，這也代表嘉義的台灣燈會正式開始了！",
  "en": "Today is the last day of the Lunar New Year holiday. That means it is the first day of the Taiwan Lantern Festival in Chiayi!",
+ "rssTitle": "Taiwan Lantern Festival is Here",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260302NK.mp3",
+ "title": "Taiwan Lantern Festival is Here",
  "story": [
   {
    "paras": [
     [
      "Today is the last day of the Lunar New Year holiday.",
-     "That means it is the"
-    ],
-    [
-     "first day of the Taiwan Lantern Festival in Chiayi!"
+     "That means it is the first day of the Taiwan Lantern Festival in Chiayi!"
     ]
    ],
    "zh": "今天是農曆新年的最後一天，這也代表嘉義的台灣燈會正式開始了！"
@@ -24,20 +23,11 @@
      "There is someone new at the festival.",
      "He is famous!",
      "He is short!",
-     "He has blue"
-    ],
-    [
-     "eyes and brown hair!",
+     "He has blue eyes and brown hair!",
      "He has a big mustache under his big nose!",
-     "He wears blue"
-    ],
-    [
-     "overalls and a red cap.",
+     "He wears blue overalls and a red cap.",
      "The letter \"M\" is on his cap.",
-     "Oh, and he is from a"
-    ],
-    [
-     "video game.",
+     "Oh, and he is from a video game.",
      "Who is he?"
     ]
    ],
@@ -47,10 +37,7 @@
    "paras": [
     [
      "This famous guy is in one part of the festival.",
-     "But the festival has sixteen"
-    ],
-    [
-     "parts!",
+     "But the festival has sixteen parts!",
      "They all have amazing lanterns."
     ]
    ],
@@ -60,10 +47,7 @@
    "paras": [
     [
      "Some lanterns show cool stories of the Tsou people.",
-     "Some show the delicious"
-    ],
-    [
-     "food Chiayi grows.",
+     "Some show the delicious food Chiayi grows.",
      "Some show new things made by its young people."
     ]
    ],
@@ -73,10 +57,7 @@
    "paras": [
     [
      "Other lanterns show how Chiayi is changing.",
-     "And some show how Chiayi cares"
-    ],
-    [
-     "about the Earth."
+     "And some show how Chiayi cares about the Earth."
     ]
    ],
    "zh": "從燈籠中，能看見嘉義的發展與轉變，一些環境保護相關的花燈也展現出嘉義人的生態關懷。"
@@ -93,10 +74,7 @@
    "paras": [
     [
      "You can see all this until March fifteenth.",
-     "Someone wearing blue overalls and"
-    ],
-    [
-     "a red cap is waiting for you there!",
+     "Someone wearing blue overalls and a red cap is waiting for you there!",
      "Happy Lantern Festival!"
     ]
    ],
@@ -217,6 +195,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Taiwan Lantern Festival is Here",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260302NK.mp3"
+ "show": "nfk"
 }

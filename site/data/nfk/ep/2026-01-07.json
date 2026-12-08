@@ -1,20 +1,19 @@
 {
  "date": "2026-01-07",
- "title": "Power Bank Fire Safety from Experts",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113576717/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-6%2Ff78d19e4-738a-0353-fb17-c0dcb7283874.mp3",
  "dur": 325,
  "zh": "很多人一整天都在滑手機，所以他們的手機需要時常充電！",
  "en": "Many people use their phones a lot. They use them all day. Sometimes their phones need more power.",
+ "rssTitle": "Power Bank Fire Safety from Experts",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260106NK.mp3",
+ "title": "Power Bank Fire Safety from Experts",
  "story": [
   {
    "paras": [
     [
      "Many people use their phones a lot.",
      "They use them all day.",
-     "Sometimes their"
-    ],
-    [
-     "phones need more power."
+     "Sometimes their phones need more power."
     ]
    ],
    "zh": "很多人一整天都在滑手機，所以他們的手機需要時常充電！"
@@ -24,10 +23,7 @@
     [
      "So some people use power banks.",
      "Power banks give their phones power.",
-     "But"
-    ],
-    [
-     "sometimes power banks catch on fire!"
+     "But sometimes power banks catch on fire!"
     ]
    ],
    "zh": "有一些人會用行動電源幫手機充電。但行動電源有時候會起火，造成危險。"
@@ -36,16 +32,10 @@
    "paras": [
     [
      "Be careful when a power bank is very hot.",
-     "Be very careful when it has smoke"
-    ],
-    [
-     "or a burning smell.",
+     "Be very careful when it has smoke or a burning smell.",
      "Do not touch the power bank!",
      "Find a grownup fast!",
-     "Your"
-    ],
-    [
-     "mom, your dad, or a teacher!"
+     "Your mom, your dad, or a teacher!"
     ]
    ],
    "zh": "行動電源假如變得很燙，就要提高警覺。要是有冒煙或燒焦的氣味，就更要小心喔！這個時候千萬不要去碰行動電源！應該要馬上告訴大人，像是爸爸、媽媽或老師。"
@@ -67,15 +57,9 @@
    "paras": [
     [
      "Experts say to take a smoking or burning power bank outside fast!",
-     "Then put it"
-    ],
-    [
-     "into water.",
+     "Then put it into water.",
      "The water will bubble.",
-     "Experts say to keep the power bank in the"
-    ],
-    [
-     "water for a week.",
+     "Experts say to keep the power bank in the water for a week.",
      "Wait for no more bubbles."
     ]
    ],
@@ -85,10 +69,7 @@
    "paras": [
     [
      "Then experts say to give the burned power bank to a sanitation worker.",
-     "The"
-    ],
-    [
-     "worker can safely throw it away."
+     "The worker can safely throw it away."
     ]
    ],
    "zh": "最後，要把燒壞的行動電源交給清潔隊，讓他們安全的處理掉！"
@@ -97,10 +78,7 @@
    "paras": [
     [
      "Power banks are helpful.",
-     "But when a power bank has smoke or a burning smell,"
-    ],
-    [
-     "tell a grownup fast!"
+     "But when a power bank has smoke or a burning smell, tell a grownup fast!"
     ]
    ],
    "zh": ""
@@ -220,6 +198,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Power Bank Fire Safety from Experts",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260106NK.mp3"
+ "show": "nfk"
 }

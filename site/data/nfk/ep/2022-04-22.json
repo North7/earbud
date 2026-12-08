@@ -1,10 +1,11 @@
 {
  "date": "2022-04-22",
- "title": "Purple Tomatoes are the New Designer Fruit",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655651-44100-1-a9f52935830b17de.mp3",
  "dur": 328,
  "zh": "葡萄、茄子、還有某一些胡蘿蔔都是紫色的，但你看過紫色的番茄嗎？ 大概沒有吧？ 美國有個聰明的農夫發明了紫色番茄！ 它們吃起來跟普通番茄一樣。 但紫色番茄的保鮮時間是普通紅番茄的兩倍。 未來我們也許買得到這些紫色番茄。 我想要做一道紫色番茄義大利麵！ 紫色番茄是新發明，想吃還吃不到呢。 1. invent 發明 What new food would you like to invent? 你會想發明什麼新的食物？ Crabs that are easy to eat. 容易入口的螃蟹。 You must love crabs a lot. 你一定很愛吃螃蟹。 2. purple 紫色的 I don't eat eggplants. 我不吃茄子。 Because you don't like the taste? 因為你不喜歡它的味道嗎？ No, because they're purple. 不，是因為它是紫色的。 3. delicious 美味的 How about grapes? 那葡萄呢？ They're purple but delicious. 它是紫色不過很好吃。 Grapes are fine. 葡萄可以。 4. buy 購買 Where can I buy carrots? 我在哪裡可以買胡蘿蔔？ At any supermarket. 任何超市都可以。 invent 發明 purple 紫色的 delicious 美味的 buy 購買",
  "en": "Name some fruits and vegetables that are the color purple! Well, there are grapes, eggplants… And I've also seen some purple carrots… But have you ever seen a purple tomato? Probably not. That's because there is no such thing as a purple tomato, right? Well, you're wrong! A very smart farmer in the U.S. invented a purple tomato. This farmer did something special during the process of growing tomatoes, and ended up inventing a new kind of tomato! A purple tomato! Don't worry, purple tomatoes don't taste any different. They taste just as delicious as regular red tomatoes. The other thing that makes this purple tomato special is that it seems to stay fresh twice as long as regular red tomatoes. That's great! That means it won't go bad as easily as regular tomatoes. What's also really cool is that this special kind of purple tomato might be sold in the future. Which means you might be able to buy a purple tomato and eat it! I hope I will be able to buy these purple tomatoes in the future! I would like to make tomato sauce for pasta with it. Just think about it, purple pasta sauce! That would be fun to eat! ________________________________ Vocabulary So would you like to taste purple tomatoes? Let's read today's vocabulary. ________________________________ Quiz 1. What is the new kind of vegetable mentioned in this story? A: Grapes B: Eggplants C: Tomatoes 2. What color is the new vegetable? A: Purple B: Yellow C: Pink 3. What else is special about this vegetable? A: It stays fresh longer B: It does not stay fresh as long C: There's nothing else special about it Answers 1. C 2. A 3. A -- Hosting provided by SoundOn",
+ "rssTitle": "Purple Tomatoes are the New Designer Fruit",
+ "title": "Purple Tomatoes are the New Designer Fruit",
  "story": [
   {
    "paras": [
@@ -13,9 +14,7 @@
     ],
     [
      "Well, there are grapes, eggplants…",
-     "And I've also seen some purple carrots…"
-    ],
-    [
+     "And I've also seen some purple carrots…",
      "But have you ever seen a purple tomato?"
     ]
    ],
@@ -33,20 +32,11 @@
    "paras": [
     [
      "That's because there is no such thing as a purple tomato, right?",
-     "Well, you're"
-    ],
-    [
-     "wrong!"
+     "Well, you're wrong!"
     ],
     [
      "A very smart farmer in the U.S. invented a purple tomato.",
-     "This farmer did"
-    ],
-    [
-     "something special during the process of growing tomatoes, and ended up"
-    ],
-    [
-     "inventing a new kind of tomato!",
+     "This farmer did something special during the process of growing tomatoes, and ended up inventing a new kind of tomato!",
      "A purple tomato!"
     ]
    ],
@@ -56,10 +46,7 @@
    "paras": [
     [
      "Don't worry, purple tomatoes don't taste any different.",
-     "They taste just as"
-    ],
-    [
-     "delicious as regular red tomatoes."
+     "They taste just as delicious as regular red tomatoes."
     ]
    ],
    "zh": "它們吃起來跟普通番茄一樣。"
@@ -67,10 +54,7 @@
   {
    "paras": [
     [
-     "The other thing that makes this purple tomato special is that it seems to"
-    ],
-    [
-     "stay fresh twice as long as regular red tomatoes."
+     "The other thing that makes this purple tomato special is that it seems to stay fresh twice as long as regular red tomatoes."
     ]
    ],
    "zh": "但紫色番茄的保鮮時間是普通紅番茄的兩倍。"
@@ -82,14 +66,8 @@
      "That means it won't go bad as easily as regular tomatoes."
     ],
     [
-     "What's also really cool is that this special kind of purple tomato might be"
-    ],
-    [
-     "sold in the future.",
-     "Which means you might be able to buy a purple tomato and"
-    ],
-    [
-     "eat it!"
+     "What's also really cool is that this special kind of purple tomato might be sold in the future.",
+     "Which means you might be able to buy a purple tomato and eat it!"
     ]
    ],
    "zh": "未來我們也許買得到這些紫色番茄。"
@@ -98,10 +76,7 @@
    "paras": [
     [
      "I hope I will be able to buy these purple tomatoes in the future!",
-     "I would"
-    ],
-    [
-     "like to make tomato sauce for pasta with it."
+     "I would like to make tomato sauce for pasta with it."
     ]
    ],
    "zh": "我想要做一道紫色番茄義大利麵！"
@@ -226,6 +201,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Purple Tomatoes are the New Designer Fruit"
+ "show": "nfk"
 }

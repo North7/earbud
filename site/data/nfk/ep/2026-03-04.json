@@ -1,19 +1,18 @@
 {
  "date": "2026-03-04",
- "title": "A Pole to Poke with Snack Sticks",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116321078/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-3%2F853fa929-6239-348b-0325-4041fb472ad9.mp3",
  "dur": 321,
  "zh": "在雲林的東南夜市裡，很多攤販會賣插在竹籤上的美味小吃。",
  "en": "The Dongnan Night Market is in Yunlin. Many food stalls there sell delicious snacks on bamboo sticks.",
+ "rssTitle": "A Pole to Poke with Snack Sticks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260303NK.mp3",
+ "title": "A Pole to Poke with Snack Sticks",
  "story": [
   {
    "paras": [
     [
      "The Dongnan Night Market is in Yunlin.",
-     "Many food stalls there sell delicious"
-    ],
-    [
-     "snacks on bamboo sticks."
+     "Many food stalls there sell delicious snacks on bamboo sticks."
     ]
    ],
    "zh": "在雲林的東南夜市裡，很多攤販會賣插在竹籤上的美味小吃。"
@@ -23,10 +22,7 @@
     [
      "Some food stalls sell corn on sticks.",
      "Some sell meat on sticks.",
-     "Others sell"
-    ],
-    [
-     "sweet potato balls on sticks."
+     "Others sell sweet potato balls on sticks."
     ]
    ],
    "zh": "賣烤玉米的，烤肉串的，或是地瓜球的攤販，都會用到竹籤！"
@@ -39,10 +35,7 @@
     [
      "Bamboo sticks are sharp.",
      "Other people step on them.",
-     "The sticks can hurt their"
-    ],
-    [
-     "feet!"
+     "The sticks can hurt their feet!"
     ]
    ],
    "zh": "很多人吃完東西後，就把竹籤隨手丟在地上。在人來人往的夜市中，地上尖尖的竹籤可能會刺傷人！"
@@ -51,16 +44,10 @@
    "paras": [
     [
      "One man saw people getting hurt.",
-     "His food stall does not sell snacks on"
-    ],
-    [
-     "sticks.",
+     "His food stall does not sell snacks on sticks.",
      "But he wanted to keep people safe.",
      "He had a smart idea.",
-     "He built a"
-    ],
-    [
-     "tall pole with straw and wood."
+     "He built a tall pole with straw and wood."
     ]
    ],
    "zh": "一名攤販發現有人因為竹籤受傷，想到了一個聰明的解決辦法。他豎起一根用稻草跟木頭做的柱子！"
@@ -69,10 +56,7 @@
    "paras": [
     [
      "When people finish eating, they poke their sticks into the pole.",
-     "Now fewer"
-    ],
-    [
-     "sticks are on the ground.",
+     "Now fewer sticks are on the ground.",
      "The night market is cleaner.",
      "Walking is safer."
     ]
@@ -88,10 +72,7 @@
     ],
     [
      "Others say it could be made into a straw man!",
-     "The man says he will think"
-    ],
-    [
-     "about it."
+     "The man says he will think about it."
     ]
    ],
    "zh": "大家很喜歡這個簡單、有趣的柱子，還有人提議要把柱子做成稻草人的形狀！"
@@ -99,10 +80,7 @@
   {
    "paras": [
     [
-     "One man's simple idea is making the night market safer and cleaner for"
-    ],
-    [
-     "everyone!",
+     "One man's simple idea is making the night market safer and cleaner for everyone!",
      "Now go and poke the pole!"
     ]
    ],
@@ -219,6 +197,5 @@
    "a": 2
   }
  ],
- "rssTitle": "A Pole to Poke with Snack Sticks",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260303NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-03-05",
- "title": "Kinmen Otters & \"Cake Bandit\" Opposum",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/99348017/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-4%2Fa4a5d584-552f-a98b-4020-0d38995f21fd.mp3",
  "dur": 484,
  "zh": "",
  "en": "Hello and welcome back to a brand new episode of News Bites. In today's news, keeping otters in the dark, and keeping cake away from opossums.",
+ "rssTitle": "Kinmen Otters & \"Cake Bandit\" Opposum",
+ "title": "Kinmen Otters & \"Cake Bandit\" Opposum",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "In today's news, keeping otters in the dark, and keeping cake away from"
-    ],
-    [
-     "opossums."
+     "In today's news, keeping otters in the dark, and keeping cake away from opossums."
     ],
     [
      "Stay tuned to hear all about it!"
@@ -65,10 +63,7 @@
      "But lately, these playful animals have run into some trouble."
     ],
     [
-     "Groups that work to protect otters, say people have been shining bright"
-    ],
-    [
-     "lights on the animals at night."
+     "Groups that work to protect otters, say people have been shining bright lights on the animals at night."
     ],
     [
      "This is against the law (犯法), and could mean fines (罰款)."
@@ -123,10 +118,7 @@
      "And remember, wild animals are not pets!"
     ],
     [
-     "The experts say these animals could get so stressed out (過度緊張) that they"
-    ],
-    [
-     "stop eating."
+     "The experts say these animals could get so stressed out (過度緊張) that they stop eating."
     ],
     [
      "Or they might attack, or spread disease."
@@ -182,10 +174,7 @@
      "Here's what happened..."
     ],
     [
-     "A woman in the state of Nebraska (內布拉斯加州) left a chocolate cake out on"
-    ],
-    [
-     "her back porch (後門廊)."
+     "A woman in the state of Nebraska (內布拉斯加州) left a chocolate cake out on her back porch (後門廊)."
     ],
     [
      "When she went to get it a bit later, the whole cake was gone!"
@@ -225,10 +214,7 @@
      "She called experts (專家)."
     ],
     [
-     "The little cake bandit was taken to a wildlife rescue center"
-    ],
-    [
-     "(野生動物救援中心)."
+     "The little cake bandit was taken to a wildlife rescue center (野生動物救援中心)."
     ],
     [
      "The vets checked her, and said she would be okay."
@@ -269,16 +255,10 @@
      "So, in today's News Bites:"
     ],
     [
-     "Animal protection groups say people have been shining bright lights on otters"
+     "Animal protection groups say people have been shining bright lights on otters in Kinmen at night."
     ],
     [
-     "in Kinmen at night."
-    ],
-    [
-     "Maybe the people want to see the otters better, but this is against the law"
-    ],
-    [
-     "and scares the otters."
+     "Maybe the people want to see the otters better, but this is against the law and scares the otters."
     ],
     [
      "Experts say if you go otter-watching in Kinmen..."
@@ -305,10 +285,7 @@
      "The woman tried to shoo the animal away, but it was too full to move!"
     ],
     [
-     "The little cake bandit was taken to a wildlife rescue center, and she will go"
-    ],
-    [
-     "back to the wild soon."
+     "The little cake bandit was taken to a wildlife rescue center, and she will go back to the wild soon."
     ]
    ],
    "zh": ""
@@ -349,13 +326,7 @@
      "And that's all for today's episode."
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -372,6 +343,5 @@
  "quiz": [],
  "zhSum": "暗眠摸保護金門水獺／\"蛋糕大盜\"貪心負鼠意外爆紅",
  "k": 2,
- "show": "nb",
- "rssTitle": "Kinmen Otters & \"Cake Bandit\" Opposum"
+ "show": "nb"
 }

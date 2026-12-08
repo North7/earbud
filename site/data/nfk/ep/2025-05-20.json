@@ -1,20 +1,19 @@
 {
  "date": "2025-05-20",
- "title": "Slovenia Keeps Its Bees Buzzing",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102870913/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-19%2F827a343b-4acf-25f8-76a5-e23de8acfb95.mp3",
  "dur": 323,
  "zh": "蜜蜂每天飛來飛去散播花粉，可是很辛苦的! 大家趁著今天是蜜蜂日，和牠們說辛苦囉!",
  "en": "Bees are yellow and black. They fly from flower to flower. This helps make food for us. But bees need help, so today is World Bee Day.",
+ "rssTitle": "Slovenia Keeps Its Bees Buzzing",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250519NK.mp3",
+ "title": "Slovenia Keeps Its Bees Buzzing",
  "story": [
   {
    "paras": [
     [
      "Bees are yellow and black.",
      "They fly from flower to flower.",
-     "This helps make"
-    ],
-    [
-     "food for us.",
+     "This helps make food for us.",
      "But bees need help, so today is World Bee Day."
     ]
    ],
@@ -25,10 +24,7 @@
     [
      "This day is Slovenia's idea.",
      "This small country has two million people.",
-     "But"
-    ],
-    [
-     "it's buzzing with bees.",
+     "But it's buzzing with bees.",
      "It has more than eleven thousand beekeepers!"
     ]
    ],
@@ -38,19 +34,13 @@
    "paras": [
     [
      "Slovenia works hard to keep its bees healthy.",
-     "Many bees around the world have"
-    ],
-    [
-     "been getting sick and dying.",
+     "Many bees around the world have been getting sick and dying.",
      "Lots of things are making this happen.",
      "But"
     ],
     [
      "Slovenia found one big bad thing.",
-     "An insect killer for farms and gardens"
-    ],
-    [
-     "kills bees.",
+     "An insect killer for farms and gardens kills bees.",
      "Now it cannot be used there."
     ]
    ],
@@ -65,10 +55,7 @@
     ],
     [
      "Slovenia can't keep bees healthy alone.",
-     "It shows other countries how to help"
-    ],
-    [
-     "bees.",
+     "It shows other countries how to help bees.",
      "It wants more countries to help bees.",
      "Why?"
     ]
@@ -79,10 +66,7 @@
    "paras": [
     [
      "Bees help give us broccoli, apples, almonds, and much, much more!",
-     "They give"
-    ],
-    [
-     "us honey!",
+     "They give us honey!",
      "With no bees, everyone will be hungry."
     ]
    ],
@@ -92,10 +76,7 @@
    "paras": [
     [
      "On World Bee Day, let's think about what we can do for bees.",
-     "Let's plant"
-    ],
-    [
-     "flowers and make Taiwan a healthy country for bees!"
+     "Let's plant flowers and make Taiwan a healthy country for bees!"
     ]
    ],
    "zh": ""
@@ -211,6 +192,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Slovenia Keeps Its Bees Buzzing",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250519NK.mp3"
+ "show": "nfk"
 }

@@ -1,19 +1,17 @@
 {
  "date": "2024-12-13",
- "title": "What's Printing? A Hotel!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95733023/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-12%2Fe1de7764-d1a2-d795-8e1a-dcd3895fc756.mp3",
  "dur": 314,
  "zh": "3D 列印大部分用來做小東西，像是塑膠鑰匙圈或是哨子，但其實也可以列印出巨大的東西!",
  "en": "3D printers can make small plastic things. They can print key rings, whistles, and many other things. But some 3D printers can print big things!",
+ "rssTitle": "What’s Printing? A Hotel!",
+ "title": "What's Printing? A Hotel!",
  "story": [
   {
    "paras": [
     [
      "3D printers can make small plastic things.",
-     "They can print key rings,"
-    ],
-    [
-     "whistles, and many other things.",
+     "They can print key rings, whistles, and many other things.",
      "But some 3D printers can print big things!"
     ],
     [
@@ -27,15 +25,9 @@
     [
      "In the U.S., there is a very big 3D printer.",
      "It's five meters tall!",
-     "It's"
-    ],
-    [
-     "fourteen meters wide!",
+     "It's fourteen meters wide!",
      "It weighs four thousand five hundred kilograms!",
-     "That's"
-    ],
-    [
-     "about 140 kids in 5th and 6th grade!"
+     "That's about 140 kids in 5th and 6th grade!"
     ]
    ],
    "zh": "在美國，有一台非常大的 3D 印表機，它 5 公尺高，14 公尺寬，重達4500 公斤，是140 個五六年級學生加起來的重量!"
@@ -45,15 +37,9 @@
     [
      "Why is it so big?",
      "Well, that printer is printing a hotel!",
-     "It is the first 3D"
-    ],
-    [
-     "printed hotel in the world.",
+     "It is the first 3D printed hotel in the world.",
      "But it isn't made of plastic.",
-     "It's made of"
-    ],
-    [
-     "cement."
+     "It's made of cement."
     ]
    ],
    "zh": "為什麼這台印表機這麼大呢? 因為需要用它來列印一座飯店!這是世界第一間用3D印表機列印出來的飯店，而且是用水泥做的。"
@@ -63,10 +49,7 @@
     [
      "Cement for 3D printers is very strong.",
      "The hotel buildings are round.",
-     "They"
-    ],
-    [
-     "have domes and arches."
+     "They have domes and arches."
     ]
    ],
    "zh": "從3D 印表機出來的是水泥，飯店建築是圓形的，還有圓頂和拱形結構。"
@@ -80,10 +63,7 @@
     [
      "Each room is a small building!",
      "There is one printer.",
-     "That's a lot of printing"
-    ],
-    [
-     "to do!"
+     "That's a lot of printing to do!"
     ]
    ],
    "zh": "這座飯店有 43 個房間，每個房間都是獨立一棟建築，全部的工作都靠一台印表機列印!"
@@ -212,6 +192,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "What’s Printing? A Hotel!"
+ "show": "nfk"
 }

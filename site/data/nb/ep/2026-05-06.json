@@ -1,10 +1,11 @@
 {
  "date": "2026-05-06",
- "title": "TrafficNext, GorillaBday",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/119508616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-5%2Fd5b759d1-c82d-83f7-6991-d591f8de9102.mp3",
  "dur": 525,
  "zh": "",
  "en": "Hi there, it's time for an all new episode of News Bites! In today's episode, a warm cozy traffic light, and a birthday with no cake. And for News Flash, a word for a meal turned up to the max!",
+ "rssTitle": "TrafficNext, GorillaBday",
+ "title": "TrafficNext, GorillaBday",
  "story": [
   {
    "paras": [
@@ -174,10 +175,7 @@
    "paras": [
     [
      "Someone's ready to introduce themselves to our listeners today.",
-     "It's Tim from"
-    ],
-    [
-     "Chenggong Elementary School in Changhua."
+     "It's Tim from Chenggong Elementary School in Changhua."
     ],
     [
      "***BITE-SIZED BREAK***"
@@ -299,10 +297,7 @@
      "She has a little bit of arthritis..."
     ],
     [
-     "That means her joints (關節) hurt sometimes, like what happens with some"
-    ],
-    [
-     "older people."
+     "That means her joints (關節) hurt sometimes, like what happens with some older people."
     ],
     [
      "And her hearing is not so good anymore."
@@ -375,10 +370,7 @@
      "Recently, Fatou turned 69 years old and celebrated her birthday!"
     ],
     [
-     "Fatou got a very special birthday feast, with cherry tomatoes, lettuce,"
-    ],
-    [
-     "leeks, and beets!"
+     "Fatou got a very special birthday feast, with cherry tomatoes, lettuce, leeks, and beets!"
     ]
    ],
    "zh": ""
@@ -390,10 +382,7 @@
     ],
     [
      "A \"feast\" usually means, a lot of delicious food.",
-     "It could be for a special"
-    ],
-    [
-     "occasion, like a holiday, a wedding, or a celebration."
+     "It could be for a special occasion, like a holiday, a wedding, or a celebration."
     ],
     [
      "And often, a feast is everyone eating together and having a great time."
@@ -410,13 +399,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an episode."
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites."
@@ -433,6 +416,5 @@
  "quiz": [],
  "zhSum": "紅綠燈成八哥鳥「育嬰室」／最長壽圈養大猩猩歡慶69歲生日",
  "k": 3,
- "show": "nb",
- "rssTitle": "TrafficNext, GorillaBday"
+ "show": "nb"
 }

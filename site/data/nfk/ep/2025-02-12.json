@@ -1,10 +1,12 @@
 {
  "date": "2025-02-12",
- "title": "Saving Ring with Diamonds Given by Grandmothers",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98331994/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-11%2F163af8ae-cb24-ea10-3dfb-65fe72f15682.mp3",
  "dur": 318,
  "zh": "一位男士拿出鑽石戒指，向女朋友求婚，他們非常快樂地到花園裡拍照，紀念珍貴的一刻。",
  "en": "A man asked a woman to marry him. She said \"yes!\" He gave her a diamond ring. They were a very happy couple. The couple went to a beautiful garden. They wanted to take pictures. They were ready! They smiled.",
+ "rssTitle": "Saving Ring with Diamonds Given by Grandmothers",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250211NK.mp3",
+ "title": "Saving Ring with Diamonds Given by Grandmothers",
  "story": [
   {
    "paras": [
@@ -16,10 +18,7 @@
     [
      "They were a very happy couple.",
      "The couple went to a beautiful garden.",
-     "They"
-    ],
-    [
-     "wanted to take pictures.",
+     "They wanted to take pictures.",
      "They were ready!",
      "They smiled."
     ]
@@ -31,10 +30,7 @@
     [
      "Oh!",
      "But there was something on the man's pants.",
-     "The woman quickly brushed it"
-    ],
-    [
-     "off.",
+     "The woman quickly brushed it off.",
      "But her ring came off too!"
     ]
    ],
@@ -50,10 +46,7 @@
     [
      "Would it take away the woman's ring too?",
      "The couple was sad.",
-     "The ring has"
-    ],
-    [
-     "diamonds from their grandmothers' rings.",
+     "The ring has diamonds from their grandmothers' rings.",
      "No other ring is the same."
     ]
    ],
@@ -64,16 +57,10 @@
     [
      "They called for help.",
      "Firefighters came quickly!",
-     "The firefighters looked down"
-    ],
-    [
-     "into the drain.",
+     "The firefighters looked down into the drain.",
      "They saw the ring!",
      "They carefully pulled it up.",
-     "The woman"
-    ],
-    [
-     "didn't watch.",
+     "The woman didn't watch.",
      "What if the ring went down the drain again?"
     ]
    ],
@@ -84,10 +71,7 @@
     [
      "Five minutes later, the ring was safe!",
      "And the couple was surprised.",
-     "The ring"
-    ],
-    [
-     "was shinier!",
+     "The ring was shinier!",
      "Maybe some rainwater in the drain washed it…"
     ]
    ],
@@ -217,6 +201,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Saving Ring with Diamonds Given by Grandmothers",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250211NK.mp3"
+ "show": "nfk"
 }

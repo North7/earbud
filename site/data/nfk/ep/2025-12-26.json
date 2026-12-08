@@ -1,10 +1,12 @@
 {
  "date": "2025-12-26",
- "title": "Kids Make Windows Safe for Birds",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113102583/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-25%2F3ef3e80a-f974-c516-eaeb-ed326f3668a3.mp3",
  "dur": 329,
  "zh": "糟糕！那隻漂亮的鳥撞上窗戶後受傷了！小鳥飛得很快，一定非常痛。",
  "en": "Oh, no! That beautiful bird is hurt! It flew into a shiny window. And it was flying fast! Ouch!",
+ "rssTitle": "Kids Make Windows Safe for Birds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251225NK.mp3",
+ "title": "Kids Make Windows Safe for Birds",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "Oh, no!",
      "That beautiful bird is hurt!",
      "It flew into a shiny window.",
-     "And it was"
-    ],
-    [
-     "flying fast!",
+     "And it was flying fast!",
      "Ouch!"
     ]
    ],
@@ -25,10 +24,7 @@
    "paras": [
     [
      "In Nan'ao in Yilan, many birds were getting hurt in a park.",
-     "They flew into"
-    ],
-    [
-     "the shiny windows on a building there.",
+     "They flew into the shiny windows on a building there.",
      "So the park had a day to help birds."
     ],
     [
@@ -55,10 +51,7 @@
    "paras": [
     [
      "First, the kids drew small circles.",
-     "There were about four centimeters between"
-    ],
-    [
-     "circles.",
+     "There were about four centimeters between circles.",
      "Next, the kids drew flowers, trees, and animals."
     ]
    ],
@@ -68,15 +61,9 @@
    "paras": [
     [
      "Now, birds see the circles and drawings on the windows.",
-     "They do not fly into"
-    ],
-    [
-     "the windows.",
+     "They do not fly into the windows.",
      "The kids made the windows safe for birds!",
-     "And they made the"
-    ],
-    [
-     "windows very cute!",
+     "And they made the windows very cute!",
      "The kids are artists.",
      "They are heroes for birds too!"
     ]
@@ -218,6 +205,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Kids Make Windows Safe for Birds",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251225NK.mp3"
+ "show": "nfk"
 }

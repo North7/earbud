@@ -1,25 +1,21 @@
 {
  "date": "2025-09-02",
- "title": "The Smartest Orangutan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/107631444/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-1%2Ff722164e-14e4-2726-1f35-51fd396c981e.mp3",
  "dur": 334,
  "zh": "紅毛猩猩是聰明的人猿。可惜牠們越來越少，因為居住的雨林越來越小。牠們住在東南亞國家印尼跟馬來西亞。",
  "en": "Orangutans are smart apes. Sadly, there aren't many of them. Their rainforest homes are getting too small. They live in Indonesia and Malaysia. These countries are south of Taiwan.",
+ "rssTitle": "The Smartest Orangutan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250901NK.mp3",
+ "title": "The Smartest Orangutan",
  "story": [
   {
    "paras": [
     [
      "Orangutans are smart apes.",
      "Sadly, there aren't many of them.",
-     "Their rainforest"
-    ],
-    [
-     "homes are getting too small.",
+     "Their rainforest homes are getting too small.",
      "They live in Indonesia and Malaysia.",
-     "These"
-    ],
-    [
-     "countries are south of Taiwan."
+     "These countries are south of Taiwan."
     ]
    ],
    "zh": "紅毛猩猩是聰明的人猿。可惜牠們越來越少，因為居住的雨林越來越小。牠們住在東南亞國家印尼跟馬來西亞。"
@@ -29,10 +25,7 @@
     [
      "Did you know orangutan means \"forest person\"?",
      "They live in trees.",
-     "Their long"
-    ],
-    [
-     "arms help them go from tree to tree!"
+     "Their long arms help them go from tree to tree!"
     ],
     [
      "orangutan"
@@ -81,10 +74,7 @@
    "paras": [
     [
      "The next day, the scientists saw him get new leaves.",
-     "He put juice and chewed"
-    ],
-    [
-     "leaves on his wound again.",
+     "He put juice and chewed leaves on his wound again.",
      "His wound got better!"
     ]
    ],
@@ -237,6 +227,5 @@
    "a": 0
   }
  ],
- "rssTitle": "The Smartest Orangutan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250901NK.mp3"
+ "show": "nfk"
 }

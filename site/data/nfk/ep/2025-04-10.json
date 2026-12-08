@@ -1,10 +1,12 @@
 {
  "date": "2025-04-10",
- "title": "Toilet Shows Where A King Lived",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101053588/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-9%2F7ff26c3f-c2f3-c028-9b71-96b0a65796db.mp3",
  "dur": 311,
  "zh": "考古學家做什麼呢? 他們到古老的地方探索，嘗試了解古時候的人如何生活！",
  "en": "What do archaeologists do? They find out about the lives of people long ago. They go to very old places.",
+ "rssTitle": "Toilet Shows Where A King Lived",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250409NK.mp3",
+ "title": "Toilet Shows Where A King Lived",
  "story": [
   {
    "paras": [
@@ -22,14 +24,8 @@
    "paras": [
     [
      "Many old things from these old places are in the ground.",
-     "Archaeologists"
-    ],
-    [
-     "carefully dig in the ground to find them.",
-     "They study the old things they"
-    ],
-    [
-     "find.",
+     "Archaeologists carefully dig in the ground to find them.",
+     "They study the old things they find.",
      "These things show how people lived a long time ago!"
     ]
    ],
@@ -44,10 +40,7 @@
     [
      "Maybe the person was a poor farmer.",
      "Maybe he was a strong soldier.",
-     "Maybe she"
-    ],
-    [
-     "was a rich queen!",
+     "Maybe she was a rich queen!",
      "Archaeologists try to find out!"
     ]
    ],
@@ -71,10 +64,7 @@
     [
      "Why do they think so?",
      "They found a toilet in a big home!",
-     "Toilets in homes"
-    ],
-    [
-     "were for rich people then.",
+     "Toilets in homes were for rich people then.",
      "And the king was rich!"
     ]
    ],
@@ -84,10 +74,7 @@
    "paras": [
     [
      "A 1,000-year-old toilet showed archaeologists about a king.",
-     "One thousand"
-    ],
-    [
-     "years from now, what will show archaeologists about us?"
+     "One thousand years from now, what will show archaeologists about us?"
     ]
    ],
    "zh": ""
@@ -207,6 +194,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Toilet Shows Where A King Lived",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250409NK.mp3"
+ "show": "nfk"
 }

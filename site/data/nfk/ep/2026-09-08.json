@@ -1,25 +1,21 @@
 {
  "date": "2026-09-08",
- "title": "Boy Saves Man in River",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125318879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-7%2F3a5bf0b3-7553-92d2-c00c-b865d2c6726f.mp3",
  "dur": 340,
  "zh": "一個生活在牧場的男孩，夢想成為照顧牛群的牛仔。",
  "en": "A boy in the U.S. lives on a ranch. A ranch is a big farm where animals are raised. The boy is fourteen years old. He wants to be a cowhand. Cowhands take care of cows.",
+ "rssTitle": "Boy Saves Man in River",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260907NK.mp3",
+ "title": "Boy Saves Man in River",
  "story": [
   {
    "paras": [
     [
      "A boy in the U.S. lives on a ranch.",
-     "A ranch is a big farm where animals are"
-    ],
-    [
-     "raised.",
+     "A ranch is a big farm where animals are raised.",
      "The boy is fourteen years old.",
      "He wants to be a cowhand.",
-     "Cowhands"
-    ],
-    [
-     "take care of cows."
+     "Cowhands take care of cows."
     ]
    ],
    "zh": "一個生活在牧場的男孩，夢想成為照顧牛群的牛仔。"
@@ -30,20 +26,11 @@
      "The boy loves roping.",
      "Cowhands do it.",
      "The boy practices every day.",
-     "Roping is"
-    ],
-    [
-     "catching things with a rope.",
+     "Roping is catching things with a rope.",
      "A cowhand throws a rope.",
-     "It has a big loop at"
-    ],
-    [
-     "one end.",
+     "It has a big loop at one end.",
      "The loop goes around a cow's neck.",
-     "Then the cowhand can pull the"
-    ],
-    [
-     "cow."
+     "Then the cowhand can pull the cow."
     ]
    ],
    "zh": "這個14歲的男孩每天都練習拋出繩索套住牛的脖子，就可以把牛拉著走。"
@@ -53,21 +40,12 @@
     [
      "The boy went to a river with his family.",
      "They like to go there.",
-     "He brought"
-    ],
-    [
-     "his rope for the first time.",
+     "He brought his rope for the first time.",
      "Then he heard someone shouting for help!",
-     "A man"
-    ],
-    [
-     "was in the water.",
+     "A man was in the water.",
      "He could not swim!",
      "He was in danger!",
-     "The river was moving"
-    ],
-    [
-     "fast!"
+     "The river was moving fast!"
     ]
    ],
    "zh": "有一天，男孩和家人聽到河邊有人呼叫求救！落水的男子不會游泳，而且河水流速很快！"
@@ -83,10 +61,7 @@
     [
      "The boy threw his rope!",
      "He threw it one time!",
-     "And... the loop went around the"
-    ],
-    [
-     "man!",
+     "And... the loop went around the man!",
      "Wow!"
     ]
    ],
@@ -97,10 +72,7 @@
     [
      "Other people at the river helped.",
      "The boy's father called the police.",
-     "And one"
-    ],
-    [
-     "person helped the boy pull the rope.",
+     "And one person helped the boy pull the rope.",
      "They pulled the man from the water!"
     ]
    ],
@@ -227,6 +199,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Boy Saves Man in River",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260907NK.mp3"
+ "show": "nfk"
 }

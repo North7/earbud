@@ -1,20 +1,19 @@
 {
  "date": "2025-09-05",
- "title": "Stretching Helps Your Body",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/107796675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-4%2F764f39ae-01af-130a-1b1d-10f5ed4a554b.mp3",
  "dur": 327,
  "zh": "呼! 運動很辛苦，但台灣的小孩需要做更多運動，這對健康非常重要。",
  "en": "\"Eight, nine, ten… phew!\" Exercise is hard work! But kids in Taiwan need more exercise. It's very important for good health.",
+ "rssTitle": "Stretching Helps Your Body",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250904NK.mp3",
+ "title": "Stretching Helps Your Body",
  "story": [
   {
    "paras": [
     [
      "\"Eight, nine, ten… phew!\"",
      "Exercise is hard work!",
-     "But kids in Taiwan need"
-    ],
-    [
-     "more exercise.",
+     "But kids in Taiwan need more exercise.",
      "It's very important for good health."
     ]
    ],
@@ -24,10 +23,7 @@
    "paras": [
     [
      "Do you know two important things to do when you exercise?",
-     "They are warming up"
-    ],
-    [
-     "and stretching!"
+     "They are warming up and stretching!"
     ]
    ],
    "zh": "當你做運動時有兩件很重要的事: 就是暖身和拉筋!"
@@ -37,10 +33,7 @@
     [
      "A researcher says to warm up first.",
      "You can walk, jog, or ride a bike.",
-     "Warm"
-    ],
-    [
-     "up for five to ten minutes.",
+     "Warm up for five to ten minutes.",
      "Then you are ready to move more!"
     ]
    ],
@@ -50,10 +43,7 @@
    "paras": [
     [
      "Stretching helps your body move more easily.",
-     "Some people say to stretch"
-    ],
-    [
-     "before exercising.",
+     "Some people say to stretch before exercising.",
      "Others say to do it after."
     ]
    ],
@@ -78,10 +68,7 @@
      "Here's one way to stretch.",
      "You stand up.",
      "Keep your legs straight.",
-     "Then reach"
-    ],
-    [
-     "for your toes.",
+     "Then reach for your toes.",
      "Don't move... for one minute!"
     ]
    ],
@@ -91,16 +78,10 @@
    "paras": [
     [
      "The researcher says to stretch one minute for each group of muscles.",
-     "That's"
-    ],
-    [
-     "not too long.",
+     "That's not too long.",
      "You won't get tired.",
      "And your body gets a good stretch!",
-     "You'll"
-    ],
-    [
-     "feel good!"
+     "You'll feel good!"
     ]
    ],
    "zh": "專家說每個肌肉群只要拉筋一分鐘，身體就能好好地得到延伸!"
@@ -109,10 +90,7 @@
    "paras": [
     [
      "Warming up, stretching, and exercising can help you be healthy!",
-     "Try a good"
-    ],
-    [
-     "stretch now!"
+     "Try a good stretch now!"
     ]
    ],
    "zh": ""
@@ -228,6 +206,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Stretching Helps Your Body",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250904NK.mp3"
+ "show": "nfk"
 }

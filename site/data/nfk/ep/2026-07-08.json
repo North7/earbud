@@ -1,19 +1,18 @@
 {
  "date": "2026-07-08",
- "title": "Taiwan has World’s Best Latte Art Maker",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122492158/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-7%2F2f239c57-bd85-85eb-7ca4-dcee805d6f8b.mp3",
  "dur": 343,
  "zh": "有些人可以在咖啡的表面，用很小的牛奶泡泡畫出各種圖案，這叫做咖啡拉花。",
  "en": "Some people can make pretty pictures... in coffee! They make them with very, very small milk bubbles. The pictures are called latte art.",
+ "rssTitle": "Taiwan has World’s Best Latte Art Maker",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260707NK.mp3",
+ "title": "Taiwan has World’s Best Latte Art Maker",
  "story": [
   {
    "paras": [
     [
      "Some people can make pretty pictures... in coffee!",
-     "They make them with very,"
-    ],
-    [
-     "very small milk bubbles.",
+     "They make them with very, very small milk bubbles.",
      "The pictures are called latte art."
     ]
    ],
@@ -23,10 +22,7 @@
    "paras": [
     [
      "A man from Taiwan started making latte art 12 years ago.",
-     "He started competing"
-    ],
-    [
-     "in latte art contests eight years ago."
+     "He started competing in latte art contests eight years ago."
     ]
    ],
    "zh": "一名臺灣男子學習咖啡拉花已經十二年。八年前，他開始參加比賽。"
@@ -35,14 +31,8 @@
    "paras": [
     [
      "This year, he wanted to compete in a big contest in the U.S.",
-     "Before the"
-    ],
-    [
-     "contest, he trained for four months.",
-     "Every day, he made 100 drinks with latte"
-    ],
-    [
-     "art!",
+     "Before the contest, he trained for four months.",
+     "Every day, he made 100 drinks with latte art!",
      "About 100 people helped him with money, training, and many other things!"
     ]
    ],
@@ -52,10 +42,7 @@
    "paras": [
     [
      "The man went to the contest.",
-     "Thirty-three people from around the world"
-    ],
-    [
-     "competed.",
+     "Thirty-three people from around the world competed.",
      "They made a lot of latte art very fast!"
     ]
    ],
@@ -65,10 +52,7 @@
    "paras": [
     [
      "At the end, the man made six drinks in 10 minutes!",
-     "He made pictures of a"
-    ],
-    [
-     "raccoon, a giraffe, and red pandas."
+     "He made pictures of a raccoon, a giraffe, and red pandas."
     ]
    ],
    "zh": "這名男子在十分鐘內完成了六杯咖啡拉花！他在飲料上畫出浣熊、長頸鹿跟小貓熊。"
@@ -77,10 +61,7 @@
    "paras": [
     [
      "And, the man won the contest!",
-     "Now Taiwan has the best maker of latte art in"
-    ],
-    [
-     "the world!"
+     "Now Taiwan has the best maker of latte art in the world!"
     ]
    ],
    "zh": "結果他贏了比賽！現在，臺灣擁有世界第一的咖啡拉花大師！"
@@ -89,10 +70,7 @@
    "paras": [
     [
      "This man says you should do what you love to do.",
-     "He says great things can"
-    ],
-    [
-     "happen when you do that!"
+     "He says great things can happen when you do that!"
     ]
    ],
    "zh": "他說只要全心投入自己熱愛的事，就有機會創造出偉大的成就！"
@@ -204,6 +182,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Taiwan has World’s Best Latte Art Maker",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260707NK.mp3"
+ "show": "nfk"
 }

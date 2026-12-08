@@ -1,10 +1,11 @@
 {
  "date": "2021-10-25",
- "title": "Unicorn Robot",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679147/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655684-44100-1-90e2044150866f79.mp3",
  "dur": 335,
  "zh": "I know, I know… unicorns aren't real. But one company in China wants to make robot unicorns! They want to make robot unicorns for kids to ride on! 中國有一家公司準備推出機器獨角獸讓小孩騎。 The company in China says their robot unicorn will have a supercomputer inside it, so it will be very smart. 這些機器獨角獸內建超級電腦，所以是非常聰明的獨角獸。 The robot unicorn will have cameras to help it 'see' what's around it… so, it won't fall over if it's walking up a hill. This robot will almost be like one of those fancy cars that don't need a driver. 獨角獸還有眼睛，走路或是爬山的時候，它不會跌倒。 And… they say the unicorn will be able to talk to you… so it can be … your friend! 而且它還能跟你講話！ The first robot unicorns will be very expensive… but after a few years, maybe they will be cheap enough for lots of kids to get one! 機器獨角獸剛開始會很貴，但是以後也許會降價，讓很多小孩都可以有。 Wow! Pretty cool! Can you imagine riding to school on a robot unicorn? 你能想像騎著獨角獸去上學嗎？ 聰明的機器獨角獸，可以跟小孩做朋友。 1. Robot 機器人。 I want a robot that can talk to me. 我要一台會跟我講話的機器人。 My robot has to know how to cook. 我的機器人一定要會做菜。 2. Talk 談話。 My father doesn't talk much. 我爸爸不大講話。 So what does he do? 那他都做什麼呢？ He watches TV and sleeps. 他看電視，睡覺。 My dad talks a lot! 我爸爸很愛講話。 3. Expensive 貴的。 A robot is expensive. 機器人很貴。 Like a million NT for one? 一台賣一百萬嗎？ I think it's more than that. 應該比那個還貴。 4. Cheap 便宜的。 That's too expensive! 那太貴了。 But you don't want cheap robots. 但是你不會想要便宜的機器人。 Cheap robots don't talk. 它們不會講話。 robot 機器人 talk 講話 expensive 貴的 cheap 便宜的",
  "en": "Would you like to ride on a unicorn? But… hey… what about me? I want to ride a robot unicorn to work! But… I'm not a kid… can they make a big one for adults? ________________________________ Vocabulary So do you plan to buy a robot? ________________________________ Quiz 1. Where is the company that wants to make robot unicorns? A: India B: Japan C: China 2. Why will the robot unicorn be \"smart\"? A: Because it went to school for a long time B: Because all unicorns are super smart! C: Because it has special computers and cameras inside 3. What else might the robot unicorn be able to do? A: Fly B: Swim C: Talk Answers 1: C 2: C 3: C -- Hosting provided by SoundOn",
+ "rssTitle": "Unicorn Robot",
+ "title": "Unicorn Robot",
  "story": [
   {
    "paras": [
@@ -13,10 +14,7 @@
     ],
     [
      "I know, I know... unicorns aren't real.",
-     "But one company in China wants to"
-    ],
-    [
-     "make robot unicorns!",
+     "But one company in China wants to make robot unicorns!",
      "They want to make robot unicorns for kids to ride on!"
     ]
    ],
@@ -25,10 +23,7 @@
   {
    "paras": [
     [
-     "The company in China says their robot unicorn will have a supercomputer"
-    ],
-    [
-     "inside it, so it will be very smart."
+     "The company in China says their robot unicorn will have a supercomputer inside it, so it will be very smart."
     ]
    ],
    "zh": "這些機器獨角獸內建超級電腦，所以是非常聰明的獨角獸。"
@@ -36,14 +31,8 @@
   {
    "paras": [
     [
-     "The robot unicorn will have cameras to help it 'see' what's around it… so,"
-    ],
-    [
-     "it won't fall over if it's walking up a hill.",
-     "This robot will almost be like"
-    ],
-    [
-     "one of those fancy cars that don't need a driver."
+     "The robot unicorn will have cameras to help it 'see' what's around it… so, it won't fall over if it's walking up a hill.",
+     "This robot will almost be like one of those fancy cars that don't need a driver."
     ]
    ],
    "zh": "獨角獸還有眼睛，走路或是爬山的時候，它不會跌倒。"
@@ -59,10 +48,7 @@
   {
    "paras": [
     [
-     "The first robot unicorns will be very expensive… but after a few years,"
-    ],
-    [
-     "maybe they will be cheap enough for lots of kids to get one!"
+     "The first robot unicorns will be very expensive… but after a few years, maybe they will be cheap enough for lots of kids to get one!"
     ]
    ],
    "zh": "機器獨角獸剛開始會很貴，但是以後也許會降價，讓很多小孩都可以有。"
@@ -82,9 +68,7 @@
     [
      "But… hey... what about me?",
      "I want to ride a robot unicorn to work!",
-     "But..."
-    ],
-    [
+     "But...",
      "I'm not a kid... can they make a big one for adults?"
     ]
    ],
@@ -205,6 +189,5 @@
    "a": -1
   }
  ],
- "show": "nfk",
- "rssTitle": "Unicorn Robot"
+ "show": "nfk"
 }

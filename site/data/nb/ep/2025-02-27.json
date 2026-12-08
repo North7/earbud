@@ -1,10 +1,11 @@
 {
  "date": "2025-02-27",
- "title": "Assembly Affairs Museum & Fatbergs",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/99052289/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-26%2Fe83ada29-f518-1b4f-bd91-e8367c1ca443.mp3",
  "dur": 484,
  "zh": "",
  "en": "Hi there, welcome back to another new episode of News Bites! In today's news, a walk through Taiwan's history, and a sweet-smelling surprise that starts out stinky.",
+ "rssTitle": "Assembly Affairs Museum & Fatbergs",
+ "title": "Assembly Affairs Museum & Fatbergs",
  "story": [
   {
    "paras": [
@@ -15,10 +16,7 @@
      "I'm Nancy Sun, and I'm Allie Highsmith."
     ],
     [
-     "In today's news, a walk through Taiwan's history, and a sweet-smelling"
-    ],
-    [
-     "surprise that starts out stinky."
+     "In today's news, a walk through Taiwan's history, and a sweet-smelling surprise that starts out stinky."
     ],
     [
      "Stay tuned for more on those stories, coming up next."
@@ -53,16 +51,10 @@
      "It showcases the history of the Legislative Yuan."
     ],
     [
-     "That's all the way from its founding (建立) in China in 1928 to its"
+     "That's all the way from its founding (建立) in China in 1928 to its relocation to Taiwan in 1950 and beyond."
     ],
     [
-     "relocation to Taiwan in 1950 and beyond."
-    ],
-    [
-     "It's full of exhibits that show how Taiwan's government started, and changed"
-    ],
-    [
-     "over time."
+     "It's full of exhibits that show how Taiwan's government started, and changed over time."
     ]
    ],
    "zh": "遊客可參觀主題展、看看歷史文物，了解民主進程。",
@@ -84,10 +76,7 @@
      "Another lets visitors see what happens inside Taiwan's government buildings."
     ],
     [
-     "And there's even a replica (複製品) of the Constitution of the Republic of"
-    ],
-    [
-     "China."
+     "And there's even a replica (複製品) of the Constitution of the Republic of China."
     ],
     [
      "Plus there's an iron seal."
@@ -99,10 +88,7 @@
      "The seal was used to stamp important documents (重要的文件)."
     ],
     [
-     "On the second floor, you can see exhibits on the National Assembly"
-    ],
-    [
-     "(國民大會), and learn about the Legislative Yuan (立法院)."
+     "On the second floor, you can see exhibits on the National Assembly (國民大會), and learn about the Legislative Yuan (立法院)."
     ],
     [
      "There's even a \"time capsule VIP room\"."
@@ -161,10 +147,7 @@
      "Yuck!"
     ],
     [
-     "A fatberg is made of fat from cooking oils, or other waste that people put"
-    ],
-    [
-     "down their drains (排水孔)"
+     "A fatberg is made of fat from cooking oils, or other waste that people put down their drains (排水孔)"
     ],
     [
      "They can be a big problem for cities."
@@ -224,10 +207,7 @@
      "And scientists are also doing many other amazing things with microbes."
     ],
     [
-     "They can use microbes to turn old plastic garbage into vanilla essence"
-    ],
-    [
-     "(香草精)."
+     "They can use microbes to turn old plastic garbage into vanilla essence (香草精)."
     ],
     [
      "And they can use microbes to get valuable metals out of old batteries."
@@ -256,10 +236,7 @@
      "It was closed, and went through three years of fixing and upgrading."
     ],
     [
-     "This special museum in Taichung is all about politics and how Taiwan's"
-    ],
-    [
-     "government grew over the years."
+     "This special museum in Taichung is all about politics and how Taiwan's government grew over the years."
     ],
     [
      "The museum is open most days of the week."
@@ -295,10 +272,7 @@
      "Then scientists steam the fatbergs to clean them."
     ],
     [
-     "They add a special microbe that eats the fat, and turns it into a"
-    ],
-    [
-     "nice-smelling chemical that can be used to make perfume."
+     "They add a special microbe that eats the fat, and turns it into a nice-smelling chemical that can be used to make perfume."
     ],
     [
      "It's taking waste and making it into something useful!"
@@ -342,13 +316,7 @@
      "That's all for today's episode!"
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time, for an exciting new episode of News Bites!"
@@ -369,6 +337,5 @@
  "quiz": [],
  "zhSum": "議政博物館更新落成啟用／下水道油脂塊化身香水",
  "k": 2,
- "show": "nb",
- "rssTitle": "Assembly Affairs Museum & Fatbergs"
+ "show": "nb"
 }

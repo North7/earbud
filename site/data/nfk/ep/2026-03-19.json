@@ -17,10 +17,7 @@
     [
      "Africa have African forest elephants.",
      "They eat fruit.",
-     "This helps new trees"
-    ],
-    [
-     "grow."
+     "This helps new trees grow."
     ]
    ],
    "zh": "雨林裡有很多動物，例如昆蟲、鳥、青蛙、猴子等等。有些非洲的雨林還住著大象。"
@@ -30,10 +27,7 @@
     [
      "But some people hunt these elephants.",
      "They use guns.",
-     "They sell the elephants'"
-    ],
-    [
-     "long ivory tusks."
+     "They sell the elephants' long ivory tusks."
     ]
    ],
    "zh": "但是有些人會用槍來獵殺這些大象，把象牙賣出去。"
@@ -42,10 +36,7 @@
    "paras": [
     [
      "Scientists want to keep these elephants safe.",
-     "They put many microphones in"
-    ],
-    [
-     "rainforests.",
+     "They put many microphones in rainforests.",
      "They listened for gunshots."
     ]
    ],
@@ -70,10 +61,7 @@
     [
      "A 17-year-old boy made an AI program.",
      "It uses the scientists' microphones.",
-     "It"
-    ],
-    [
-     "listens for gunshots."
+     "It listens for gunshots."
     ]
    ],
    "zh": "一名 17 歲的男孩做了一個 AI 程式，用那些麥克風收集到的資訊來分辨槍響。"

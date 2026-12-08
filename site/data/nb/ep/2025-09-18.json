@@ -1,10 +1,11 @@
 {
  "date": "2025-09-18",
- "title": "Message in Bottle & Robot Bees",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/108428026/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-17%2F1393dd7a-d510-9667-7678-8293be97711c.mp3",
  "dur": 513,
  "zh": "",
  "en": "Hey there! You're listening to a brand new episode of News Bites. Coming up in today's news: A message in a bottle could be linked to a missing Taiwanese ship…and China builds robot bees for secret missions. And in today's News Flash: What is a 'hoax'?",
+ "rssTitle": "Message in Bottle & Robot Bees",
+ "title": "Message in Bottle & Robot Bees",
  "story": [
   {
    "paras": [
@@ -24,10 +25,7 @@
      "Coming up in today's news:"
     ],
     [
-     "A message in a bottle could be linked to a missing Taiwanese ship…and China"
-    ],
-    [
-     "builds robot bees for secret missions."
+     "A message in a bottle could be linked to a missing Taiwanese ship…and China builds robot bees for secret missions."
     ],
     [
      "And in today's News Flash: what is a 'hoax'?"
@@ -41,10 +39,7 @@
   {
    "paras": [
     [
-     "A strange discovery on a beach in Ireland may be connected to a missing"
-    ],
-    [
-     "Taiwanese ship."
+     "A strange discovery on a beach in Ireland may be connected to a missing Taiwanese ship."
     ]
    ],
    "zh": "在愛爾蘭的一個海灘上，有人發現了一個奇怪的瓶子，可能和一艘失蹤的台灣漁船有關。",
@@ -57,10 +52,7 @@
   {
    "paras": [
     [
-     "In July, a man named Matthew Laming found a bottle on a small island near the"
-    ],
-    [
-     "west coast (海岸) of Ireland."
+     "In July, a man named Matthew Laming found a bottle on a small island near the west coast (海岸) of Ireland."
     ],
     [
      "Inside was a note, sealed with wax (蠟)."
@@ -71,41 +63,28 @@
     [
      "It said: \"Please send help!",
      "We are lost since 12/20.",
-     "There are 3 of us here."
-    ],
-    [
+     "There are 3 of us here.",
      "We don't know the name of this island.",
      "We are injured (受傷).",
      "HELP.",
-     "HELLO."
-    ],
-    [
+     "HELLO.",
      "SOS.\""
     ],
     [
-     "At the end, it included the Chinese character \"Li\" and the name \"Yong Yu Sing"
-    ],
-    [
-     "No 18\" (永裕興18號)."
+     "At the end, it included the Chinese character \"Li\" and the name \"Yong Yu Sing No 18\" (永裕興18號)."
     ],
     [
      "The Yong Yu Sing No 18 was a Taiwanese fishing boat (漁船)."
     ],
     [
-     "In 2021, the ship was found drifting (漂流) in the Pacific Ocean, but all ten"
-    ],
-    [
-     "crew members (船員) were missing."
+     "In 2021, the ship was found drifting (漂流) in the Pacific Ocean, but all ten crew members (船員) were missing."
     ],
     [
      "The captain, Mr.",
      "Li, and nine Indonesian fishermen were never found."
     ],
     [
-     "Investigators in Taiwan later said it was an accident, but no one knows what"
-    ],
-    [
-     "really happened."
+     "Investigators in Taiwan later said it was an accident, but no one knows what really happened."
     ]
    ],
    "zh": "台灣的調查人員後來判定這是一場意外，但真相仍然不清楚。"
@@ -113,28 +92,16 @@
   {
    "paras": [
     [
-     "When Laming posted about the bottle online, many netizens (網友) quickly"
-    ],
-    [
-     "linked it to the missing boat."
+     "When Laming posted about the bottle online, many netizens (網友) quickly linked it to the missing boat."
     ],
     [
      "Some believe the note is real, while others think it could be a hoax (騙局)."
     ],
     [
-     "The Irish police confirmed they received the bottle but did not share more"
+     "The Irish police confirmed they received the bottle but did not share more details."
     ],
     [
-     "details."
-    ],
-    [
-     "In Taiwan, the Su'Ao Fisherman's Association (蘇澳區漁會) said the government"
-    ],
-    [
-     "should investigate and even work with international groups if the message is"
-    ],
-    [
-     "true."
+     "In Taiwan, the Su'Ao Fisherman's Association (蘇澳區漁會) said the government should investigate and even work with international groups if the message is true."
     ],
     [
      "Families of the missing crew still hope for answers."
@@ -144,10 +111,7 @@
     ],
     [
      "Could this bottle carry the truth about a mystery at sea?",
-     "For now, no one"
-    ],
-    [
-     "knows."
+     "For now, no one knows."
     ]
    ],
    "zh": ""
@@ -161,10 +125,7 @@
      "A cyborg is part living thing and part machine (指的是一半是生物、一半是機械)."
     ],
     [
-     "At the Beijing Institute of Technology, researchers put a tiny backpack"
-    ],
-    [
-     "(小小的背包) on bees."
+     "At the Beijing Institute of Technology, researchers put a tiny backpack (小小的背包) on bees."
     ],
     [
      "The backpack has very small needles (細針) that touch the bee's brain."
@@ -198,16 +159,10 @@
     ],
     [
      "The scientists say they could be useful for the military (軍事).",
-     "These bees"
+     "These bees are small, quiet, and hard to see."
     ],
     [
-     "are small, quiet, and hard to see."
-    ],
-    [
-     "They might one day fly into dangerous places during wars, counter-terrorism,"
-    ],
-    [
-     "or even drug operations."
+     "They might one day fly into dangerous places during wars, counter-terrorism, or even drug operations."
     ]
    ],
    "zh": "有一天，它們也許能飛進危險的地方，在戰爭或打擊犯罪時發揮作用。"
@@ -215,26 +170,13 @@
   {
    "paras": [
     [
-     "But they could also be used in good ways, like search and rescue (救援)."
-    ],
-    [
-     "Bees could fly into small spaces after a natural disaster to look for"
-    ],
-    [
-     "survivors (倖存者)."
-    ],
-    [
+     "But they could also be used in good ways, like search and rescue (救援).",
+     "Bees could fly into small spaces after a natural disaster to look for survivors (倖存者).",
      "Other countries have tried similar projects.",
-     "Some scientists made robot"
+     "Some scientists made robot cockroaches (機器蟑螂) for desert missions."
     ],
     [
-     "cockroaches (機器蟑螂) for desert missions."
-    ],
-    [
-     "In Japan, another team even controlled cicadas (蟬) and made their sounds"
-    ],
-    [
-     "play music from the movie Top Gun (捍衛戰士)."
+     "In Japan, another team even controlled cicadas (蟬) and made their sounds play music from the movie Top Gun (捍衛戰士)."
     ],
     [
      "There are still problems to solve."
@@ -251,16 +193,8 @@
   {
    "paras": [
     [
-     "Scientists also want to make the bees more accurate (更精準) and easier to"
-    ],
-    [
-     "control."
-    ],
-    [
-     "The research team hopes that one day robot bees can help with spy missions"
-    ],
-    [
-     "(間諜任務) and rescue work (救援工作)."
+     "Scientists also want to make the bees more accurate (更精準) and easier to control.",
+     "The research team hopes that one day robot bees can help with spy missions (間諜任務) and rescue work (救援工作)."
     ],
     [
      "For now, the buzzing future is still under testing."
@@ -277,19 +211,13 @@
      "In Ireland, a man found a bottle with a note inside."
     ],
     [
-     "The note asked for help and had the name of a missing Taiwanese fishing boat,"
-    ],
-    [
-     "the Yong Yu Sing No 18."
+     "The note asked for help and had the name of a missing Taiwanese fishing boat, the Yong Yu Sing No 18."
     ],
     [
      "The ship was found in 2021, but all ten crew members disappeared."
     ],
     [
-     "People are not sure if the note is real or fake, but families still hope for"
-    ],
-    [
-     "answers."
+     "People are not sure if the note is real or fake, but families still hope for answers."
     ]
    ],
    "zh": "",
@@ -307,19 +235,13 @@
      "Scientists in China made robot bees by putting a small backpack on real bees."
     ],
     [
-     "The backpack can send signals to control the bees and make them fly in"
-    ],
-    [
-     "different directions."
+     "The backpack can send signals to control the bees and make them fly in different directions."
     ],
     [
      "The bees might be used in wars or to find people after disasters."
     ],
     [
-     "But for now, the robot bees are still in testing because batteries are too"
-    ],
-    [
-     "heavy."
+     "But for now, the robot bees are still in testing because batteries are too heavy."
     ]
    ],
    "zh": ""
@@ -327,30 +249,15 @@
   {
    "paras": [
     [
-     "NEWS FLASH: hoax (n.)"
-    ],
-    [
+     "NEWS FLASH: hoax (n.)",
      "In today's News Flash, our word of the day is the noun, 'hoax'!",
-     "That's"
-    ],
-    [
-     "H-O-A-X, hoax (騙局)."
-    ],
-    [
+     "That's H-O-A-X, hoax (騙局).",
      "A hoax is a trick or a false story made to fool people."
     ],
     [
-     "For example, in 1938 in the United States, a radio show said aliens were"
-    ],
-    [
-     "attacking Earth.",
-     "Many people believed it was true news and became very"
-    ],
-    [
-     "scared.",
-     "Later, they learned it was only a story, not real."
-    ],
-    [
+     "For example, in 1938 in the United States, a radio show said aliens were attacking Earth.",
+     "Many people believed it was true news and became very scared.",
+     "Later, they learned it was only a story, not real.",
      "Some hoaxes are made for jokes, but others cause panic or confusion."
     ],
     [
@@ -365,13 +272,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -388,6 +289,5 @@
  "quiz": [],
  "zhSum": "瓶中信連結海上謎團／中國科學家打造任務機器蜂",
  "k": 2,
- "show": "nb",
- "rssTitle": "Message in Bottle & Robot Bees"
+ "show": "nb"
 }

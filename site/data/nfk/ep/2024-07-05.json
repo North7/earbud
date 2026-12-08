@@ -1,10 +1,11 @@
 {
  "date": "2024-07-05",
- "title": "Cleaning the Earth's Air",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678730/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655257-44100-2-0d3c847fd41ea7c8.mp3",
  "dur": 314,
  "zh": "你會打掃家裡嗎？像是用吸塵器吸家裡地板。 那我們該怎麼打掃我們的家園地球呢？空氣裡有太多二氧化碳讓地球更熱。汽車、工廠甚至是我們都會產生二氧化碳。 我們不能不呼吸，那如果把它吸走呢？有一些公司把二氧化碳從空氣中吸走。 這種吸塵器很龐大，而且需要很高的成本製作跟使用。 最大的吸塵器在冰島，每天會吸一百噸的二氧化碳到地底下變成岩石。 但是吸走的二氧化碳還不夠，8000台車就可以產生一百噸的二氧化碳。 把空氣中的二氧化碳收集起來打進地底下，是不是很神奇? 1. too much 太多 Do you know that new bus terminal? 你知道那個新的公車總站嗎? Yes, what about it? 知道啊，它怎麼了? It’s pumping out too much CO2! 它製造太多二氧化碳! 2. breathe 呼吸 How do you know it’s too much? 你怎麼知道太多? Because I can hardly breathe every time I pass it. 因為我每次經過幾乎都不能呼吸。 3. air 空氣 That’s not good. 那不好。 That’s very bad! 那很糟糕! I want to tell the city government about the bad air.我要去告訴市政府空氣太壞。 4. everyone 每個人 Do you think the city will do something? 你覺得市政府會做什麼嗎? Yes, if everyone complains. 會，要是大家都抱怨的話。 Do you mean me? 你是說我嗎? Yes! 對! too much太多 breathe呼吸 air空氣 everyone每個人",
  "en": "Do you help clean your home? Maybe you vacuum dust from your floor. Hmmm… What can we do to help clean the Earth, everyone's home? The Earth's air has too much carbon dioxide. This is bad. Carbon dioxide makes the Earth warmer. It comes from cars, factories, and us! We breathe out carbon dioxide. Well, we can't stop breathing! How about vacuuming? Some companies are vacuuming carbon dioxide from the air! These vacuums are VERY big. They cost a lot to make and use. The biggest vacuum now is in Iceland. Every day, it vacuums one hundred tons of carbon dioxide. Then the carbon dioxide goes down, down, down into the Earth. It becomes rock there! And it's there forever! This is good! But… that's not very much carbon dioxide! Eight thousand cars make this much carbon dioxide. The air has a lot more carbon dioxide. Companies are building bigger vacuums! But we can't put vacuums everywhere! We have to make less carbon dioxide too! ---------------------------------------------------------------------------------------------------------------- Vocabulary Do you think there’s too much CO2 around? ---------------------------------------------------------------------------------------------------------------- Quiz 1. Why is too much carbon dioxide bad for the Earth? a. The Earth gets bigger. b. The Earth gets cooler. c. The Earth gets warmer. 2. Where is the biggest vacuum now? a. Ireland b. Iceland c. Greenland 3. What does the carbon dioxide go into? a. Space b. The ocean c. The Earth ** ** Answers: 1. c 2. b 3. c -- Hosting provided by SoundOn",
+ "rssTitle": "Cleaning the Earth’s Air",
+ "title": "Cleaning the Earth's Air",
  "story": [
   {
    "paras": [
@@ -20,15 +21,9 @@
     [
      "Hmmm...",
      "What can we do to help clean the Earth, everyone's home?",
-     "The Earth's"
-    ],
-    [
-     "air has too much carbon dioxide.",
+     "The Earth's air has too much carbon dioxide.",
      "This is bad.",
-     "Carbon dioxide makes the Earth"
-    ],
-    [
-     "warmer.",
+     "Carbon dioxide makes the Earth warmer.",
      "It comes from cars, factories, and us!",
      "We breathe out carbon dioxide."
     ]
@@ -40,10 +35,7 @@
     [
      "Well, we can't stop breathing!",
      "How about vacuuming?",
-     "Some companies are"
-    ],
-    [
-     "vacuuming carbon dioxide from the air!"
+     "Some companies are vacuuming carbon dioxide from the air!"
     ]
    ],
    "zh": "我們不能不呼吸，那如果把它吸走呢？有一些公司把二氧化碳從空氣中吸走。"
@@ -61,10 +53,7 @@
    "paras": [
     [
      "The biggest vacuum now is in Iceland.",
-     "Every day, it vacuums one hundred tons"
-    ],
-    [
-     "of carbon dioxide.",
+     "Every day, it vacuums one hundred tons of carbon dioxide.",
      "Then the carbon dioxide goes down, down, down into the"
     ],
     [
@@ -80,10 +69,7 @@
    "paras": [
     [
      "But... that's not very much carbon dioxide!",
-     "Eight thousand cars make this"
-    ],
-    [
-     "much carbon dioxide.",
+     "Eight thousand cars make this much carbon dioxide.",
      "The air has a lot more carbon dioxide."
     ]
    ],
@@ -236,6 +222,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Cleaning the Earth’s Air"
+ "show": "nfk"
 }

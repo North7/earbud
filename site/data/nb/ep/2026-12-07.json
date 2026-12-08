@@ -28,67 +28,18 @@
      "And in this episode’s News Flash, promote!"
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     14.93
-    ],
-    [
-     17.78
-    ],
-    [
-     19.2
-    ],
-    [
-     20.63
-    ],
-    [
-     25.25
-    ],
-    [
-     31.15
-    ]
-   ],
-   "e": [
-    [
-     17.78
-    ],
-    [
-     19.2
-    ],
-    [
-     20.63
-    ],
-    [
-     25.25
-    ],
-    [
-     31.0
-    ],
-    [
-     33.78
-    ]
-   ]
+   "zh": ""
   },
   {
    "paras": [
     [
-     "The Ministry of Transportation and Communications (交通部) says, a new bike"
+     "The Ministry of Transportation and Communications (交通部) says, a new bike route will open in Taiwan very, very soon!"
     ],
     [
-     "route will open in Taiwan very, very soon!"
+     "Some listeners may know that Taiwan is very famous for people who like to bike."
     ],
     [
-     "Some listeners may know that Taiwan is very famous for people who like to"
-    ],
-    [
-     "bike."
-    ],
-    [
-     "Taiwan has great biking infrastructure (基礎設施), meaning bike lanes and"
-    ],
-    [
-     "specific bike paths around the country."
+     "Taiwan has great biking infrastructure (基礎設施), meaning bike lanes and specific bike paths around the country."
     ],
     [
      "Many people come to Taiwan to bike a loop around the whole country (環島)."
@@ -103,55 +54,31 @@
      "It’s more than 1,019 kilometers long."
     ],
     [
-     "There’s already another path- Cycling Route Number 1- that is a little bit"
+     "There’s already another path- Cycling Route Number 1- that is a little bit shorter."
     ],
     [
-     "shorter."
+     "Transport Minister Chen Shi Kai says, the new route is better for people who want to go at their own pace."
     ],
     [
-     "Transport Minister Chen Shi Kai says, the new route is better for people who"
-    ],
-    [
-     "want to go at their own pace."
-    ],
-    [
-     "Cycling Route Number 2 goes on bike lanes, local highways, riverside roads,"
-    ],
-    [
-     "and even old railway lines (鐵道)."
+     "Cycling Route Number 2 goes on bike lanes, local highways, riverside roads, and even old railway lines (鐵道)."
     ],
     [
      "Plus, for safety, it has new road signs and guardrails (護欄)."
     ],
     [
-     "Chen says that the government also made the roads smoother (比較平的) and marked"
+     "Chen says that the government also made the roads smoother (比較平的) and marked places where people can stop for snacks and drinks."
     ],
     [
-     "places where people can stop for snacks and drinks."
-    ],
-    [
-     "He added that some bikers were worried about safety on other cycling routes;"
-    ],
-    [
-     "for example, on some parts of cycling routes around the country, maybe you"
-    ],
-    [
-     "have to ride next to cars."
+     "He added that some bikers were worried about safety on other cycling routes; for example, on some parts of cycling routes around the country, maybe you have to ride next to cars."
     ],
     [
      "This might be dangerous for bikers."
     ],
     [
-     "So, Chen says that this new route wants to make sure people feel safe while"
+     "So, Chen says that this new route wants to make sure people feel safe while biking."
     ],
     [
-     "biking."
-    ],
-    [
-     "Over one third of the new route is made up of just bike lanes, so that bikers"
-    ],
-    [
-     "can feel at ease while biking."
+     "Over one third of the new route is made up of just bike lanes, so that bikers can feel at ease while biking."
     ]
    ],
    "zh": "環島二號線的一個優點是，超過三分之一都是專門給脚踏車騎的路。",
@@ -159,181 +86,12 @@
     "en": "Taiwan to open new cycling route soon",
     "zh": "新的脚踏車道即將揭幕 環島騎車更快意",
     "news": 1
-   },
-   "t": [
-    [
-     45.45
-    ],
-    [
-     51.93
-    ],
-    [
-     55.89
-    ],
-    [
-     61.81
-    ],
-    [
-     62.05
-    ],
-    [
-     68.67
-    ],
-    [
-     71.59
-    ],
-    [
-     77.55
-    ],
-    [
-     82.25
-    ],
-    [
-     87.31
-    ],
-    [
-     92.23
-    ],
-    [
-     98.49
-    ],
-    [
-     100.43
-    ],
-    [
-     105.57
-    ],
-    [
-     108.53
-    ],
-    [
-     113.77
-    ],
-    [
-     116.93
-    ],
-    [
-     122.77
-    ],
-    [
-     128.11
-    ],
-    [
-     132.73
-    ],
-    [
-     138.71
-    ],
-    [
-     144.91
-    ],
-    [
-     147.73
-    ],
-    [
-     151.11
-    ],
-    [
-     156.77
-    ],
-    [
-     158.05
-    ],
-    [
-     162.99
-    ]
-   ],
-   "e": [
-    [
-     51.93
-    ],
-    [
-     55.54
-    ],
-    [
-     61.81
-    ],
-    [
-     62.31
-    ],
-    [
-     68.67
-    ],
-    [
-     71.34
-    ],
-    [
-     76.2
-    ],
-    [
-     82.25
-    ],
-    [
-     85.24
-    ],
-    [
-     91.98
-    ],
-    [
-     98.49
-    ],
-    [
-     99.38
-    ],
-    [
-     105.57
-    ],
-    [
-     107.86
-    ],
-    [
-     113.64
-    ],
-    [
-     116.0
-    ],
-    [
-     121.38
-    ],
-    [
-     128.11
-    ],
-    [
-     132.16
-    ],
-    [
-     138.48
-    ],
-    [
-     144.91
-    ],
-    [
-     147.14
-    ],
-    [
-     150.56
-    ],
-    [
-     156.77
-    ],
-    [
-     157.68
-    ],
-    [
-     162.99
-    ],
-    [
-     165.28
-    ]
-   ]
+   }
   },
   {
    "paras": [
     [
-     "Only just over one tenth of the new route has parts where bikers have to"
-    ],
-    [
-     "share the road with cars."
+     "Only just over one tenth of the new route has parts where bikers have to share the road with cars."
     ],
     [
      "And a lot of those road areas are places where there are fewer cars anyway."
@@ -342,82 +100,19 @@
      "So, Chen says, it’s a very cyclist-friendly route."
     ],
     [
-     "On Cycling Route 2, bikers can visit several railway stations, including"
-    ],
-    [
-     "Yilan’s Dongshan (冬山), Changhua’s Ershui (二水), Pingtung’s Chaozhou (潮州), and"
-    ],
-    [
-     "Taitung’s Chishang (池上)."
+     "On Cycling Route 2, bikers can visit several railway stations, including Yilan’s Dongshan (冬山), Changhua’s Ershui (二水), Pingtung’s Chaozhou (潮州), and Taitung’s Chishang (池上)."
     ],
     [
      "Sounds really nice!",
      "I can’t wait to go!"
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     172.85
-    ],
-    [
-     179.11
-    ],
-    [
-     181.77
-    ],
-    [
-     188.25
-    ],
-    [
-     192.21
-    ],
-    [
-     198.43
-    ],
-    [
-     201.54
-    ],
-    [
-     204.65,
-     206.69
-    ]
-   ],
-   "e": [
-    [
-     179.11
-    ],
-    [
-     181.22
-    ],
-    [
-     187.64
-    ],
-    [
-     192.21
-    ],
-    [
-     197.94
-    ],
-    [
-     201.54
-    ],
-    [
-     204.65
-    ],
-    [
-     206.56,
-     208.7
-    ]
-   ]
+   "zh": ""
   },
   {
    "paras": [
     [
-     "When you ask young people what job they want to do when they’re older, not"
-    ],
-    [
-     "very many of them would say they want to be farmers (農民)."
+     "When you ask young people what job they want to do when they’re older, not very many of them would say they want to be farmers (農民)."
     ],
     [
      "In fact, a lot of them say they want to be influencers (網紅)."
@@ -429,10 +124,7 @@
      "After all, how else can we eat?"
     ],
     [
-     "That’s why some farmers in Bhutan (不丹) decided to try to promote (推廣) farming"
-    ],
-    [
-     "through being influencers."
+     "That’s why some farmers in Bhutan (不丹) decided to try to promote (推廣) farming through being influencers."
     ],
     [
      "One of these so-called “farmfluencers (農業網紅)” is named Sonam Zam Pop."
@@ -441,10 +133,7 @@
      "She lives in Bhutan’s Paro Valley."
     ],
     [
-     "She posts videos of her life online, showing herself sowing seeds or digging"
-    ],
-    [
-     "up potatoes (播種，還有把馬鈴薯挖出來)."
+     "She posts videos of her life online, showing herself sowing seeds or digging up potatoes (播種，還有把馬鈴薯挖出來)."
     ],
     [
      "And Sonam is only 25."
@@ -459,10 +148,7 @@
      "So that’s why she wanted to start doing these videos."
     ],
     [
-     "But she said that after people started watching them, there were lots of"
-    ],
-    [
-     "people saying they felt encouraged (受到鼓勵)."
+     "But she said that after people started watching them, there were lots of people saying they felt encouraged (受到鼓勵)."
     ],
     [
      "So then Sonam wanted to post more."
@@ -474,61 +160,37 @@
      "Another farmer named Passang Om had a similar experience."
     ],
     [
-     "She says, at first she wanted to use social media to promote her family’s"
-    ],
-    [
-     "business."
+     "She says, at first she wanted to use social media to promote her family’s business."
     ],
     [
      "They run a guesthouse (民宿)."
     ],
     [
-     "But now, she uses social media to show other young people about why farming"
-    ],
-    [
-     "is important."
+     "But now, she uses social media to show other young people about why farming is important."
     ],
     [
      "These young people are showing other young people about farming in Bhutan."
     ],
     [
-     "That’s important, because many young people in Bhutan are moving away from"
+     "That’s important, because many young people in Bhutan are moving away from rural areas (鄉下地區) to look for work in big cities or even other countries."
     ],
     [
-     "rural areas (鄉下地區) to look for work in big cities or even other countries."
-    ],
-    [
-     "Bhutan makes about 15% of its money from farming, so it’s very important to"
-    ],
-    [
-     "the country’s economy."
+     "Bhutan makes about 15% of its money from farming, so it’s very important to the country’s economy."
     ],
     [
      "But not many young people want to stay in the countryside to work on a farm."
     ],
     [
-     "Passang, one of the influencers, says that no one her age stays in her"
+     "Passang, one of the influencers, says that no one her age stays in her village (村)."
     ],
     [
-     "village (村)."
+     "Last year, the government started to make better job options for young people to encourage them to stay in Bhutan."
     ],
     [
-     "Last year, the government started to make better job options for young people"
+     "Some people hope that they can get businesses from other countries to invest in (投資) new health food that will bring opportunities to the countryside."
     ],
     [
-     "to encourage them to stay in Bhutan."
-    ],
-    [
-     "Some people hope that they can get businesses from other countries to invest"
-    ],
-    [
-     "in (投資) new health food that will bring opportunities to the countryside."
-    ],
-    [
-     "The Prime Minister of Bhutan says that young people will not choose"
-    ],
-    [
-     "agriculture because the government says it’s important."
+     "The Prime Minister of Bhutan says that young people will not choose agriculture because the government says it’s important."
     ],
     [
      "Instead, they need to see that there are good opportunities in that field."
@@ -539,350 +201,27 @@
     "en": "Influencer or farmer? Bhutanese women say: why not both!",
     "zh": "農民還是網紅？不丹女生認爲，不用二選一！",
     "news": 1
-   },
-   "t": [
-    [
-     220.67
-    ],
-    [
-     225.25
-    ],
-    [
-     229.77
-    ],
-    [
-     235.53
-    ],
-    [
-     239.75
-    ],
-    [
-     242.81
-    ],
-    [
-     249.95
-    ],
-    [
-     252.27
-    ],
-    [
-     258.37
-    ],
-    [
-     261.87
-    ],
-    [
-     266.83
-    ],
-    [
-     271.59
-    ],
-    [
-     274.49
-    ],
-    [
-     278.59
-    ],
-    [
-     283.83
-    ],
-    [
-     288.35
-    ],
-    [
-     292.59
-    ],
-    [
-     296.37
-    ],
-    [
-     299.49
-    ],
-    [
-     304.79
-    ],
-    [
-     309.59
-    ],
-    [
-     315.79
-    ],
-    [
-     316.85
-    ],
-    [
-     319.39
-    ],
-    [
-     324.57
-    ],
-    [
-     326.99
-    ],
-    [
-     332.35
-    ],
-    [
-     337.29
-    ],
-    [
-     344.07
-    ],
-    [
-     350.53
-    ],
-    [
-     352.63
-    ],
-    [
-     358.73
-    ],
-    [
-     363.13
-    ],
-    [
-     365.41
-    ],
-    [
-     370.59
-    ],
-    [
-     374.03
-    ],
-    [
-     378.55
-    ],
-    [
-     384.45
-    ],
-    [
-     387.73
-    ],
-    [
-     391.27
-    ]
-   ],
-   "e": [
-    [
-     225.25
-    ],
-    [
-     228.5
-    ],
-    [
-     233.74
-    ],
-    [
-     239.42
-    ],
-    [
-     242.68
-    ],
-    [
-     249.95
-    ],
-    [
-     251.9
-    ],
-    [
-     258.37
-    ],
-    [
-     261.62
-    ],
-    [
-     266.83
-    ],
-    [
-     268.0
-    ],
-    [
-     274.2
-    ],
-    [
-     278.04
-    ],
-    [
-     283.62
-    ],
-    [
-     287.72
-    ],
-    [
-     292.59
-    ],
-    [
-     294.9
-    ],
-    [
-     299.26
-    ],
-    [
-     303.88
-    ],
-    [
-     309.46
-    ],
-    [
-     315.79
-    ],
-    [
-     316.62
-    ],
-    [
-     318.06
-    ],
-    [
-     324.57
-    ],
-    [
-     325.98
-    ],
-    [
-     332.35
-    ],
-    [
-     337.29
-    ],
-    [
-     343.68
-    ],
-    [
-     350.53
-    ],
-    [
-     352.12
-    ],
-    [
-     358.2
-    ],
-    [
-     363.13
-    ],
-    [
-     363.9
-    ],
-    [
-     370.59
-    ],
-    [
-     373.78
-    ],
-    [
-     378.55
-    ],
-    [
-     384.1
-    ],
-    [
-     387.73
-    ],
-    [
-     391.16
-    ],
-    [
-     395.56
-    ]
-   ]
+   }
   },
   {
    "paras": [
     [
-     "Experts say, farmfluencers may be one way to make young people learn more"
+     "Experts say, farmfluencers may be one way to make young people learn more about working in agriculture."
     ],
     [
-     "about working in agriculture."
+     "Both influencers, Sonam and Passang, say that they did not always want to be farmers."
     ],
     [
-     "Both influencers, Sonam and Passang, say that they did not always want to be"
+     "Sonam says that, at first, it was a responsibility because of the culture that daughters need to stay at home to farm and care for parents."
     ],
     [
-     "farmers."
+     "But then, she said that she realized that, if more young people don’t farm, who could grow the food?"
     ],
     [
-     "Sonam says that, at first, it was a responsibility because of the culture"
-    ],
-    [
-     "that daughters need to stay at home to farm and care for parents."
-    ],
-    [
-     "But then, she said that she realized that, if more young people don’t farm,"
-    ],
-    [
-     "who could grow the food?"
-    ],
-    [
-     "Sonam and Passang both say that farming offers opportunities to be creative"
-    ],
-    [
-     "(創新) and to work for yourself."
+     "Sonam and Passang both say that farming offers opportunities to be creative (創新) and to work for yourself."
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     406.55
-    ],
-    [
-     412.71
-    ],
-    [
-     415.51
-    ],
-    [
-     422.03
-    ],
-    [
-     422.51
-    ],
-    [
-     429.33
-    ],
-    [
-     434.69
-    ],
-    [
-     441.01
-    ],
-    [
-     442.97
-    ],
-    [
-     447.97
-    ]
-   ],
-   "e": [
-    [
-     412.71
-    ],
-    [
-     414.92
-    ],
-    [
-     422.03
-    ],
-    [
-     422.53
-    ],
-    [
-     429.33
-    ],
-    [
-     434.14
-    ],
-    [
-     440.84
-    ],
-    [
-     442.68
-    ],
-    [
-     447.97
-    ],
-    [
-     450.72
-    ]
-   ]
+   "zh": ""
   },
   {
    "paras": [
@@ -900,29 +239,7 @@
    "h": {
     "en": "Recap",
     "zh": "重點回顧"
-   },
-   "t": [
-    [
-     455.88
-    ],
-    [
-     457.62
-    ],
-    [
-     460.36
-    ]
-   ],
-   "e": [
-    [
-     457.62
-    ],
-    [
-     460.31
-    ],
-    [
-     464.51
-    ]
-   ]
+   }
   },
   {
    "paras": [
@@ -930,44 +247,13 @@
      "And…"
     ],
     [
-     "Farmers in Bhutan are working to show young people what it’s like to be a"
-    ],
-    [
-     "farmer."
+     "Farmers in Bhutan are working to show young people what it’s like to be a farmer."
     ],
     [
      "It’s very important because fewer and fewer people want to farm."
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     465.04
-    ],
-    [
-     465.3
-    ],
-    [
-     470.94
-    ],
-    [
-     471.54
-    ]
-   ],
-   "e": [
-    [
-     465.54
-    ],
-    [
-     470.94
-    ],
-    [
-     471.54
-    ],
-    [
-     476.66
-    ]
-   ]
+   "zh": ""
   }
  ],
  "vocab": {
@@ -997,8 +283,7 @@
       "en": "And now you know!",
       "zh": ""
      }
-    ],
-    "t": 476.66
+    ]
    }
   ],
   "label": "NEWS FLASH 今日單字"
@@ -1006,6 +291,5 @@
  "quiz": [],
  "zhSum": "新的脚踏車道即將揭幕 環島騎車更快意／農民還是網紅？不丹女生認爲，不用二選一！",
  "k": 2,
- "show": "nb",
- "aligned": 0.912
+ "show": "nb"
 }

@@ -136,11 +136,27 @@ def parse_story(lines):
             paras.extend([split_sentences(" ".join(cur))])
             cur = []
 
+    # ICRT 的字稿常常照版面折行：同一段裡的每一行之間也隔一個空行，真正換段時空得比較多。
+    # 先算每行前面空了幾行；空行數有多有少時，只有比最少的還多才算換段。
+    # 另外上一行沒有句尾標點、下一行小寫開頭，一定是同一句被折開，不換段。
+    items, blanks = [], 0
     for ln in lines:
         s = ln.strip()
         if not s:
-            flush_para()
+            blanks += 1
             continue
+        items.append((s, blanks))
+        blanks = 0
+    gaps = [b for i, (t, b) in enumerate(items) if i and not zh_line(t) and not zh_line(items[i - 1][0])]
+    base = min(gaps) if gaps else 0
+    varied = bool(gaps) and max(gaps) > base
+
+    for s, b in items:
+        brk = b > base if varied else b > 0
+        if brk and cur and not re.search(r"""[.!?…:;"”’)]\s*$""", cur[-1]) and s[:1].islower():
+            brk = False
+        if brk:
+            flush_para()
         if zh_line(s):
             flush_para()
             if paras:

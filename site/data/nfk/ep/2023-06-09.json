@@ -1,10 +1,11 @@
 {
  "date": "2023-06-09",
- "title": "Making Houses from Seaweed",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678926/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655459-44100-1-a57b9460b8d9ab6b.mp3",
  "dur": 312,
  "zh": "我喜歡海邊，我們去游泳吧！等一下，海灘上那個咖啡色的東西是甚麼？它聞起來好像臭掉的雞蛋。 原來是海帶。海帶生長在海裡，被海浪推到沙灘上。 有的海灘會有很多臭臭的海帶，讓人根本不想去。 這些海帶可以拿來做什麼呢？可以用來蓋房子！ 墨西哥的一個園丁用海帶來建造房屋。他的公司清理海灘上的海帶，然後把海帶混合其他的材料，製造成磚塊，用這些磚塊來蓋房子，賣掉這些房子可以賺一點錢。他也曾經把十四棟房子送給需要的人。 這些海帶磚安全嗎？研究人員說它們還可以維持一百二十年。 海帶可以用來當作房屋的建材，沒有想到吧？ 1. make 做 Let's have some sushi tonight. 我們今晚來吃壽司。 I'll make them myself. 我自己來做。 Good. Then I'll make seaweed pork rib soup. 好啊，那我做個海帶排骨湯。 2. smelly 有臭味 Why is sushi so delicious? 為什麼壽司這麼好吃？ Because I'm a good cook? 因為我是很棒的廚師？ Of course. But I sometimes find sushi a little smelly. 當然啦，不過我有時候覺得它有點臭。 3. egg 蛋 But it's just rice and some fish. 但它只是米飯加一點魚。 And some eggs. 還有一些蛋。 4. mix with 混合 You like eggs, right? 你喜歡蛋，對吧？ Yeah, especially when they're mixed with onions. 對，特別是它混搭洋蔥的時候。 請注意，來一起讀單字。 make 做 smelly 有臭味 egg 蛋 mix with 混和",
  "en": "I love the beach! Let's swim! Wait! What's all that brown stuff? It smells like bad eggs! That brown stuff is seaweed. Seaweed grows in the ocean. Ocean waves push it to the beach. Some beaches have a lot of smelly seaweed! People don't want to go to those beaches. What can we do with this seaweed? Well, we can make houses! A gardener in Mexico is making houses from seaweed. His company cleans the seaweed from the beach. He mixes the seaweed with other materials.He makes the blocks. He dries them under Mexico's hot sun. Then the gardener builds houses with the blocks. He makes a little money by selling some of the houses. He gave 14 houses to people in need. Are the seaweed blocks safe? Researchers say they are good for 120 years. Lots of seaweed on beaches is a problem. Making houses from this seaweed is a great idea! ________________________________ Vocabulary ________________________________ Quiz 1. Where does the gardener live? A: America B: Canada C: Mexico 2. What's bad about seaweed on the beach? A: It's clean B: It's smelly C: It looks good 3. How many years are the seaweed blocks good? A: 20 B: 120 C: 220 Answers 1. C 2. B 3. B -- Hosting provided by SoundOn",
+ "rssTitle": "Making Houses from Seaweed",
+ "title": "Making Houses from Seaweed",
  "story": [
   {
    "paras": [
@@ -13,10 +14,7 @@
      "Let's swim!",
      "Wait!",
      "What's all that brown stuff?",
-     "It smells"
-    ],
-    [
-     "like bad eggs!"
+     "It smells like bad eggs!"
     ]
    ],
    "zh": "我喜歡海邊，我們去游泳吧！等一下，海灘上那個咖啡色的東西是甚麼？它聞起來好像臭掉的雞蛋。"
@@ -26,10 +24,7 @@
     [
      "That brown stuff is seaweed.",
      "Seaweed grows in the ocean.",
-     "Ocean waves push it"
-    ],
-    [
-     "to the beach."
+     "Ocean waves push it to the beach."
     ]
    ],
    "zh": "原來是海帶。海帶生長在海裡，被海浪推到沙灘上。"
@@ -38,10 +33,7 @@
    "paras": [
     [
      "Some beaches have a lot of smelly seaweed!",
-     "People don't want to go to those"
-    ],
-    [
-     "beaches."
+     "People don't want to go to those beaches."
     ]
    ],
    "zh": "有的海灘會有很多臭臭的海帶，讓人根本不想去。"
@@ -59,23 +51,11 @@
    "paras": [
     [
      "A gardener in Mexico is making houses from seaweed.",
-     "His company cleans the"
-    ],
-    [
-     "seaweed from the beach.",
-     "He mixes the seaweed with other materials.He makes"
-    ],
-    [
-     "the blocks.",
+     "His company cleans the seaweed from the beach.",
+     "He mixes the seaweed with other materials.He makes the blocks.",
      "He dries them under Mexico's hot sun.",
-     "Then the gardener builds"
-    ],
-    [
-     "houses with the blocks.",
-     "He makes a little money by selling some of the"
-    ],
-    [
-     "houses.",
+     "Then the gardener builds houses with the blocks.",
+     "He makes a little money by selling some of the houses.",
      "He gave 14 houses to people in need."
     ]
    ],
@@ -94,10 +74,7 @@
    "paras": [
     [
      "Lots of seaweed on beaches is a problem.",
-     "Making houses from this seaweed is a"
-    ],
-    [
-     "great idea!"
+     "Making houses from this seaweed is a great idea!"
     ]
    ],
    "zh": ""
@@ -213,6 +190,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Making Houses from Seaweed"
+ "show": "nfk"
 }

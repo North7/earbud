@@ -1,10 +1,11 @@
 {
  "date": "2026-03-25",
- "title": "Dietary Guide & Possum Glider",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/117400188/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-24%2F242715d9-9238-fde9-9db3-4e69d4c830dc.mp3",
  "dur": 524,
  "zh": "",
  "en": "Hi there, it's time for another episode of News Bites! In this episode of News Bites, knowing what to eat, and finding a new species, again! And in this episode's News Flash, a word for keeping something safe.",
+ "rssTitle": "Dietary Guide & Possum Glider",
+ "title": "Dietary Guide & Possum Glider",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "In this episode of News Bites, knowing what to eat, and finding a new"
-    ],
-    [
-     "species, again!"
+     "In this episode of News Bites, knowing what to eat, and finding a new species, again!"
     ],
     [
      "And in this episode's News Flash, a word for keeping something safe."
@@ -197,10 +195,7 @@
      "The forests there are very big and very wild."
     ],
     [
-     "First, scientists found a small animal called the pygmy long-fingered possum"
-    ],
-    [
-     "(長趾侏儒負鼠)."
+     "First, scientists found a small animal called the pygmy long-fingered possum (長趾侏儒負鼠)."
     ],
     [
      "How small?"
@@ -269,10 +264,7 @@
      "Elders from local Indigenous groups (原住民) helped them a lot."
     ],
     [
-     "Scientists say finding the two animals would have been impossible without"
-    ],
-    [
-     "their help."
+     "Scientists say finding the two animals would have been impossible without their help."
     ]
    ],
    "zh": "島上的原住民長老幫助科學團隊尋找這些有袋動物。",
@@ -332,10 +324,7 @@
      "Scientists have found two animals that we thought were gone forever!"
     ],
     [
-     "Scientists found the pygmy long-fingered possum, and the ring-tailed glider"
-    ],
-    [
-     "on the island of New Guinea."
+     "Scientists found the pygmy long-fingered possum, and the ring-tailed glider on the island of New Guinea."
     ],
     [
      "They thought both animals disappeared about 6,000 years ago."
@@ -386,6 +375,5 @@
  "quiz": [],
  "zhSum": "台灣新版「每日飲食指南」／重新發現\"滅絕\"的有袋動物",
  "k": 2,
- "show": "nb",
- "rssTitle": "Dietary Guide & Possum Glider"
+ "show": "nb"
 }

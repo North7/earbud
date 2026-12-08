@@ -1,20 +1,19 @@
 {
  "date": "2025-10-15",
- "title": "Robots Use AI to Play Soccer",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109654660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-14%2Fd5a46018-dea4-afa0-7bb2-2dd0df4c83a0.mp3",
  "dur": 310,
  "zh": "足球場上有六個機器人，它們是足球選手！",
  "en": "This summer, six robots ran to a soccer field. They looked like people. They were soccer players!",
+ "rssTitle": "Robots Use AI to Play Soccer",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251014NK.mp3",
+ "title": "Robots Use AI to Play Soccer",
  "story": [
   {
    "paras": [
     [
      "This summer, six robots ran to a soccer field.",
      "They looked like people.",
-     "They"
-    ],
-    [
-     "were soccer players!"
+     "They were soccer players!"
     ]
    ],
    "zh": "足球場上有六個機器人，它們是足球選手！"
@@ -24,10 +23,7 @@
     [
      "Each team had three robots.",
      "One team wore red shirts.",
-     "The other team wore"
-    ],
-    [
-     "blue shirts."
+     "The other team wore blue shirts."
     ]
    ],
    "zh": "每一隊都有三個機器人，一隊穿著紅色球衣，另一隊穿藍色。"
@@ -38,10 +34,7 @@
      "The whistle blew!",
      "The robots started to play!",
      "They ran by themselves.",
-     "People"
-    ],
-    [
-     "did not help them.",
+     "People did not help them.",
      "The robots used AI to play.",
      "Each team had their own AI."
     ]
@@ -53,10 +46,7 @@
     [
      "One robot kicked the ball.",
      "One passed the ball to another robot.",
-     "One robot"
-    ],
-    [
-     "fell down!",
+     "One robot fell down!",
      "But it got up!"
     ]
    ],
@@ -67,10 +57,7 @@
     [
      "Another robot fell down.",
      "But it did not get up!",
-     "Two people put it on a"
-    ],
-    [
-     "stretcher.",
+     "Two people put it on a stretcher.",
      "Then they carried it away."
     ]
    ],
@@ -82,10 +69,7 @@
      "Then, one robot made a big kick.",
      "GOAL!",
      "The other team did not give up.",
-     "They"
-    ],
-    [
-     "played hard."
+     "They played hard."
     ]
    ],
    "zh": "機器人大力一踢，機器人進球了！它的對手沒有放棄，繼續努力比賽。"
@@ -95,18 +79,12 @@
     [
      "The blue team made a goal!",
      "The red team scored a goal!",
-     "The score went up and"
-    ],
-    [
-     "up!"
+     "The score went up and up!"
     ],
     [
      "In the end, the blue team had three points.",
      "The red team had five points.",
-     "The"
-    ],
-    [
-     "red team won!",
+     "The red team won!",
      "Everyone loved watching the game!"
     ]
    ],
@@ -116,10 +94,7 @@
    "paras": [
     [
      "Robots playing sports is new and fun.",
-     "Maybe one day robots can play sports"
-    ],
-    [
-     "with you!"
+     "Maybe one day robots can play sports with you!"
     ]
    ],
    "zh": ""
@@ -231,6 +206,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Robots Use AI to Play Soccer",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251014NK.mp3"
+ "show": "nfk"
 }

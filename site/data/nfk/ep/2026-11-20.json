@@ -13,43 +13,25 @@
     [
      "In Bolivia, a man found a cat.",
      "It was dark yellow with black spots.",
-     "It had"
-    ],
-    [
-     "small, round ears.",
+     "It had small, round ears.",
      "It looked like a leopard.",
      "But it was small.",
-     "Was it a pet"
-    ],
-    [
-     "cat?"
+     "Was it a pet cat?"
     ],
     [
      "The man took the cat home.",
      "He gave it noodles, rice, and eggs to eat.",
-     "But the"
-    ],
-    [
-     "cat did not act like a pet cat.",
+     "But the cat did not act like a pet cat.",
      "It was wild.",
-     "The man could not take care of a"
-    ],
-    [
-     "wild cat.",
+     "The man could not take care of a wild cat.",
      "So he took it to a place that takes care of wild animals."
     ],
     [
      "The people at the place looked at the cat.",
      "It was VERY small.",
-     "It weighed less"
-    ],
-    [
-     "than one and a half kilograms!",
+     "It weighed less than one and a half kilograms!",
      "It was smaller than a pet cat!",
-     "Was it a baby"
-    ],
-    [
-     "pet cat?",
+     "Was it a baby pet cat?",
      "Nope."
     ],
     [
@@ -57,241 +39,36 @@
      "Was it a leopard?",
      "No.",
      "Was it a tiger?",
-     "No."
-    ],
-    [
+     "No.",
      "Was it a tiger cat?",
      "Yes!",
      "But… it was different from other tiger cats!"
     ],
     [
      "Some people in Bolivia know about these tiger cats.",
-     "These people live near"
-    ],
-    [
-     "forests.",
+     "These people live near forests.",
      "The forests have clouds ON the trees!",
-     "The cats are from these cloud"
-    ],
-    [
-     "forests."
+     "The cats are from these cloud forests."
     ],
     [
      "The people call these cats “tilcayo.”",
-     "So scientists named them “tilcayo tiger"
-    ],
-    [
-     "cats.”",
+     "So scientists named them “tilcayo tiger cats.”",
      "\"Tilcayo\" means \"small foot\" in an Indigenous language."
     ],
     [
      "How many tilcayo tiger cats are there?",
      "No one knows.",
-     "One more tilcayo came to"
-    ],
-    [
-     "the place that takes care of wild animals.",
+     "One more tilcayo came to the place that takes care of wild animals.",
      "Scientists are looking for more."
     ],
     [
      "Tilcayo tiger cats have been on Earth for more than one MILLION years.",
-     "That"
-    ],
-    [
-     "is longer than people!",
+     "That is longer than people!",
      "But they are new to us!",
      "How cool!"
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     20.71,
-     24.29,
-     27.97
-    ],
-    [
-     28.43,
-     30.53,
-     33.81,
-     36.05
-    ],
-    [
-     37.01
-    ],
-    [
-     38.33,
-     41.03,
-     45.45
-    ],
-    [
-     46.33,
-     49.77,
-     51.67
-    ],
-    [
-     53.83,
-     55.33
-    ],
-    [
-     60.53,
-     65.21,
-     68.05
-    ],
-    [
-     69.11,
-     72.21,
-     75.39
-    ],
-    [
-     76.91,
-     78.95
-    ],
-    [
-     80.35,
-     83.75,
-     85.23,
-     86.29,
-     88.53
-    ],
-    [
-     89.15,
-     92.23,
-     93.15
-    ],
-    [
-     98.09,
-     103.73
-    ],
-    [
-     105.11,
-     106.63,
-     110.89
-    ],
-    [
-     113.53
-    ],
-    [
-     115.19,
-     118.53
-    ],
-    [
-     122.69,
-     124.27
-    ],
-    [
-     129.87,
-     133.83,
-     135.83
-    ],
-    [
-     137.79,
-     141.67
-    ],
-    [
-     144.87,
-     151.81
-    ],
-    [
-     152.15,
-     154.27,
-     157.45
-    ]
-   ],
-   "e": [
-    [
-     23.8,
-     27.52,
-     28.47
-    ],
-    [
-     30.53,
-     33.66,
-     35.7,
-     37.01
-    ],
-    [
-     37.76
-    ],
-    [
-     40.82,
-     45.18,
-     46.33
-    ],
-    [
-     49.6,
-     51.24,
-     53.83
-    ],
-    [
-     55.16,
-     60.53
-    ],
-    [
-     64.82,
-     67.54,
-     69.11
-    ],
-    [
-     71.6,
-     74.88,
-     76.91
-    ],
-    [
-     78.22,
-     79.74
-    ],
-    [
-     83.56,
-     85.04,
-     85.98,
-     87.78,
-     89.03
-    ],
-    [
-     91.72,
-     92.94,
-     97.52
-    ],
-    [
-     103.18,
-     105.11
-    ],
-    [
-     106.1,
-     110.36,
-     113.53
-    ],
-    [
-     114.64
-    ],
-    [
-     117.8,
-     122.69
-    ],
-    [
-     123.6,
-     129.06
-    ],
-    [
-     133.54,
-     135.34,
-     137.79
-    ],
-    [
-     141.16,
-     144.06
-    ],
-    [
-     151.48,
-     152.31
-    ],
-    [
-     153.94,
-     157.16,
-     158.58
-    ]
-   ]
+   "zh": ""
   }
  ],
  "vocab": {
@@ -309,8 +86,7 @@
       "en": "That’s not a common cat.",
       "zh": "那不是普通的貓。 It’s a leopard cat.牠是石虎。"
      }
-    ],
-    "t": 168.37
+    ]
    },
    {
     "word": "black",
@@ -328,8 +104,7 @@
       "en": "different from a house cat.",
       "zh": "跟家貓很不一樣。"
      }
-    ],
-    "t": 185.27
+    ]
    },
    {
     "word": "wild",
@@ -351,8 +126,7 @@
       "en": "No, tigers are much bigger.",
       "zh": "不是，老虎大得多了。"
      }
-    ],
-    "t": 203.23
+    ]
    },
    {
     "word": "tiger",
@@ -370,8 +144,7 @@
       "en": "",
       "zh": "你看過石虎嗎? 來複習單字。leopard花豹 black黑色的 wild野生的 tiger老虎"
      }
-    ],
-    "t": 219.63
+    ]
    }
   ]
  },
@@ -383,8 +156,7 @@
     "Bolivia",
     "Botswana"
    ],
-   "a": 1,
-   "t": 256.67
+   "a": 1
   },
   {
    "q": "What did the man give the cat to eat?",
@@ -393,8 +165,7 @@
     "Fish",
     "Bread"
    ],
-   "a": 0,
-   "t": 267.96
+   "a": 0
   },
   {
    "q": "Where are these cats from?",
@@ -403,10 +174,8 @@
     "A snow forest",
     "A cloud forest"
    ],
-   "a": 2,
-   "t": 278.48
+   "a": 2
   }
  ],
- "show": "nfk",
- "aligned": 0.928
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-12-10",
- "title": "Big Birds Make Students Run",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112363944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-9%2F39df81ba-061d-55bf-55a0-c8c223aca341.mp3",
  "dur": 323,
  "zh": "有些學生惹上大麻煩了！這個大麻煩不是考試或是作業，而是一些很大隻的鳥！",
  "en": "Student: Let's get out of here! Narrator: Uh oh! Some students are having trouble at school! The trouble is not about their homework or tests. It is about some big birds!",
+ "rssTitle": "Big Birds Make Students Run",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251209NK.mp3",
+ "title": "Big Birds Make Students Run",
  "story": [
   {
    "paras": [
@@ -14,10 +16,7 @@
     [
      "Narrator: Uh oh!",
      "Some students are having trouble at school!",
-     "The trouble is"
-    ],
-    [
-     "not about their homework or tests.",
+     "The trouble is not about their homework or tests.",
      "It is about some big birds!"
     ]
    ],
@@ -27,13 +26,9 @@
    "paras": [
     [
      "A university in Taiwan has a beautiful lake.",
-     "The lake has swans and geese."
-    ],
-    [
+     "The lake has swans and geese.",
      "They look very nice on the lake.",
-     "But sometimes these birds leave the lake."
-    ],
-    [
+     "But sometimes these birds leave the lake.",
      "They walk everywhere."
     ]
    ],
@@ -43,14 +38,9 @@
    "paras": [
     [
      "The birds are not afraid of people.",
-     "But some people are afraid of the birds!"
-    ],
-    [
+     "But some people are afraid of the birds!",
      "So the university tells new students about the birds.",
-     "It tells them to be"
-    ],
-    [
-     "careful."
+     "It tells them to be careful."
     ]
    ],
    "zh": "這些鳥不會怕人，但有一些人會害怕這些鳥！因此，學校提醒學生們要小心安全。"
@@ -60,16 +50,9 @@
     [
      "Why?",
      "Well, some people get too close to the birds.",
-     "Then the birds run after"
-    ],
-    [
-     "them!",
-     "The birds try to hit them!"
-    ],
-    [
-     "Student: Ahhh!"
-    ],
-    [
+     "Then the birds run after them!",
+     "The birds try to hit them!",
+     "Student: Ahhh!",
      "Narrator:"
     ]
    ],
@@ -79,10 +62,7 @@
    "paras": [
     [
      "These birds also take things from people.",
-     "One day, some swans ran after a"
-    ],
-    [
-     "student."
+     "One day, some swans ran after a student."
     ],
     [
      "Student: Go away, go away!"
@@ -98,10 +78,7 @@
     ],
     [
      "Narrator: Students go to university for four years to get this paper!",
-     "The"
-    ],
-    [
-     "swans tried to hit him again.",
+     "The swans tried to hit him again.",
      "But the student saved his paper."
     ]
    ],
@@ -231,6 +208,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Big Birds Make Students Run",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251209NK.mp3"
+ "show": "nfk"
 }

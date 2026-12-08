@@ -1,10 +1,12 @@
 {
  "date": "2024-12-25",
- "title": "Who Starts Christmas in September?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96248012/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-25%2F5dbf52d4-d9d3-8a68-8c6a-06458fd790de.mp3",
  "dur": 319,
  "zh": "大家都愛耶誕節，但菲律賓人絕對是耶誕節最大的粉絲!他們從九月就開始準備了!",
  "en": "Who Starts Christmas in September? Santa: Happy holidays! Ho, ho, ho! Narrator: You may love Christmas. But people in the Philippines love Christmas more! Filipinos start Christmas from … huh? … September!?",
+ "rssTitle": "Who Starts Christmas in September?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241224NK.mp3",
+ "title": "Who Starts Christmas in September?",
  "story": [
   {
    "paras": [
@@ -14,10 +16,7 @@
     ],
     [
      "Narrator: You may love Christmas.",
-     "But people in the Philippines love"
-    ],
-    [
-     "Christmas more!",
+     "But people in the Philippines love Christmas more!",
      "Filipinos start Christmas from … huh? …",
      "September!?"
     ]
@@ -27,10 +26,7 @@
   {
    "paras": [
     [
-     "On September first, you can see Christmas stars, trees, lights, and more"
-    ],
-    [
-     "everywhere!",
+     "On September first, you can see Christmas stars, trees, lights, and more everywhere!",
      "You can listen to Christmas music!"
     ]
    ],
@@ -41,10 +37,7 @@
     [
      "Filipinos also like Halloween.",
      "It is about one week long there!",
-     "You can see"
-    ],
-    [
-     "ghosts and witches with Santa Claus!"
+     "You can see ghosts and witches with Santa Claus!"
     ]
    ],
    "zh": "菲律賓人也熱愛萬聖節，十月的時候，可以同時看到耶誕樹和萬聖節的鬼怪出現在一起!"
@@ -53,10 +46,7 @@
    "paras": [
     [
      "No one knows when Filipinos began Christmas so early.",
-     "But some Filipinos"
-    ],
-    [
-     "think they know why it's early."
+     "But some Filipinos think they know why it's early."
     ]
    ],
    "zh": "沒有人知道菲律賓人什麼時候開始，從九月就慶祝耶誕節，不過有一些菲律賓人認為他們知道為什麼會這麼早。"
@@ -71,19 +61,10 @@
     ],
     [
      "Narrator: A 100-day countdown gets them ready for Christmas!",
-     "They can think"
-    ],
-    [
-     "about everything they need to do.",
+     "They can think about everything they need to do.",
      "They can use their time better!",
-     "So,"
-    ],
-    [
-     "Filipinos don't wait until December 24th to buy gifts.",
-     "They don't wait to"
-    ],
-    [
-     "shop for Christmas dinner."
+     "So, Filipinos don't wait until December 24th to buy gifts.",
+     "They don't wait to shop for Christmas dinner."
     ]
    ],
    "zh": "提前一百天倒數耶誕節，讓他們有很多時間可以準備跟採買禮物，才不會來不及!"
@@ -92,10 +73,7 @@
    "paras": [
     [
      "Does starting Christmas early help people get ready?",
-     "Most Filipinos aren't"
-    ],
-    [
-     "sure.",
+     "Most Filipinos aren't sure.",
      "But starting early makes a fun holiday a very, very long holiday!"
     ]
    ],
@@ -224,6 +202,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Who Starts Christmas in September?",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241224NK.mp3"
+ "show": "nfk"
 }

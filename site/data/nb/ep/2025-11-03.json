@@ -1,10 +1,11 @@
 {
  "date": "2025-11-03",
- "title": "Hamburg Names Bridge & Iceland First Mosquitoes",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/109920103/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-31%2Ff002eb6d-6303-1857-3d0a-81c28aa4ebcb.mp3",
  "dur": 482,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In this episode of News Bites, \"Kaohsiung\" appears in Germany, and mosquitoes appear in Iceland. Today's News Flash, a different kind of \"superpower\".",
+ "rssTitle": "Hamburg Names Bridge & Iceland First Mosquitoes",
+ "title": "Hamburg Names Bridge & Iceland First Mosquitoes",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In this episode of News Bites, \"Kaohsiung\" appears in Germany, and mosquitoes"
-    ],
-    [
-     "appear in Iceland."
+     "In this episode of News Bites, \"Kaohsiung\" appears in Germany, and mosquitoes appear in Iceland."
     ],
     [
      "Today's News Flash, a different kind of \"superpower\"."
@@ -95,10 +93,7 @@
      "But finally, the bridge got its new name on October 14th."
     ],
     [
-     "Fischer said both cities - Hamburg and Kaohsiung - are shaped by the ocean,"
-    ],
-    [
-     "trade, and creativity."
+     "Fischer said both cities - Hamburg and Kaohsiung - are shaped by the ocean, trade, and creativity."
     ],
     [
      "And he says they both care about democracy and friendship."
@@ -146,10 +141,7 @@
      "Scientists just found Iceland's first wild mosquitoes ever!"
     ],
     [
-     "It all started when a man saw a strange little fly one evening near his home"
-    ],
-    [
-     "in western Iceland."
+     "It all started when a man saw a strange little fly one evening near his home in western Iceland."
     ],
     [
      "He thought, \"Hmm… could that be a mosquito?\""
@@ -200,10 +192,7 @@
      "Maybe they came on a ship or inside a shipping container."
     ],
     [
-     "Scientists will check again in spring to see if they can survive the long,"
-    ],
-    [
-     "icy winter."
+     "Scientists will check again in spring to see if they can survive the long, icy winter."
     ],
     [
      "Now, you might wonder..."
@@ -224,10 +213,7 @@
      "But scientists say we can't be sure if that's why the mosquitoes are there."
     ],
     [
-     "One expert says mosquitoes already live pretty far north in places like"
-    ],
-    [
-     "Scandinavia."
+     "One expert says mosquitoes already live pretty far north in places like Scandinavia."
     ],
     [
      "So maybe Iceland has always been ready for them!"
@@ -292,10 +278,7 @@
      "No one knows exactly how they got to Iceland."
     ],
     [
-     "Scientists will check again in spring to see if they can survive the long,"
-    ],
-    [
-     "icy winter."
+     "Scientists will check again in spring to see if they can survive the long, icy winter."
     ],
     [
      "And they will keep watching to see if more mosquitoes move in."
@@ -339,6 +322,5 @@
  "quiz": [],
  "zhSum": "德國城市出現「高雄橋」／冰島首度發現蚊子",
  "k": 2,
- "show": "nb",
- "rssTitle": "Hamburg Names Bridge & Iceland First Mosquitoes"
+ "show": "nb"
 }

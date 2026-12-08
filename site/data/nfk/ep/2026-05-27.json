@@ -1,24 +1,20 @@
 {
  "date": "2026-05-27",
- "title": "The Lion-Dancing Police",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120557035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-26%2Fda0c9faf-f458-3ca0-9425-883d5c5cb25c.mp3",
  "dur": 328,
  "zh": "泰國一名男子從別人家裡偷走了東西，那些東西價值將近兩百萬台幣！",
  "en": "In Thailand, a man took some things from a house. It was not his house. And those things cost a lot of money! They cost almost two million Taiwan dollars!",
+ "rssTitle": "The Lion-Dancing Police",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260526NK.mp3",
+ "title": "The Lion-Dancing Police",
  "story": [
   {
    "paras": [
     [
      "In Thailand, a man took some things from a house.",
      "It was not his house.",
-     "And"
-    ],
-    [
-     "those things cost a lot of money!",
-     "They cost almost two million Taiwan"
-    ],
-    [
-     "dollars!"
+     "And those things cost a lot of money!",
+     "They cost almost two million Taiwan dollars!"
     ]
    ],
    "zh": "泰國一名男子從別人家裡偷走了東西，那些東西價值將近兩百萬台幣！"
@@ -28,10 +24,7 @@
     [
      "The police looked for the man.",
      "They looked everywhere.",
-     "But they did not find"
-    ],
-    [
-     "him."
+     "But they did not find him."
     ]
    ],
    "zh": "警察努力追緝這名竊賊 ，然而到處都找過了，卻沒有找到他。"
@@ -50,10 +43,7 @@
    "paras": [
     [
      "Some people danced in lion costumes at the festival.",
-     "The police wanted to"
-    ],
-    [
-     "dance in a lion costume too!",
+     "The police wanted to dance in a lion costume too!",
      "Then the man would not see them."
     ]
    ],
@@ -64,10 +54,7 @@
     [
      "Two police officers put on a big lion costume.",
      "They danced and danced.",
-     "They"
-    ],
-    [
-     "looked like the other lion dancers!"
+     "They looked like the other lion dancers!"
     ]
    ],
    "zh": "兩名警察穿上舞獅的服裝，溜進舞獅團隊，看起來和其他的表演者一模一樣！"
@@ -77,15 +64,9 @@
     [
      "Then the man came to the festival!",
      "The police saw him.",
-     "They danced closer and"
-    ],
-    [
-     "closer to him.",
+     "They danced closer and closer to him.",
      "Then they jumped out of the lion costume.",
-     "The man was"
-    ],
-    [
-     "surprised.",
+     "The man was surprised.",
      "They caught him!"
     ]
    ],
@@ -96,10 +77,7 @@
     [
      "The police were very smart.",
      "They wore a lion costume.",
-     "They danced to catch"
-    ],
-    [
-     "the man.",
+     "They danced to catch the man.",
      "That was like a movie!"
     ]
    ],
@@ -221,6 +199,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Lion-Dancing Police",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260526NK.mp3"
+ "show": "nfk"
 }

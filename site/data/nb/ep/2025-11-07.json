@@ -1,10 +1,11 @@
 {
  "date": "2025-11-07",
- "title": "Guangfu Clean Up & Ambulance Millionaire",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/110785967/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-6%2Fa67aeb94-48bb-0954-0bbd-8d0696b22f1c.mp3",
  "dur": 488,
  "zh": "",
  "en": "Hi everyone, welcome to a new episode of News Bites! Coming up next in today's news: foreign people helped Guangfu clean up after the flood, and a millionaire now saves people's lives. And in today's News Flash: patient!",
+ "rssTitle": "Guangfu Clean Up & Ambulance Millionaire",
+ "title": "Guangfu Clean Up & Ambulance Millionaire",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jacob Ingram."
     ],
     [
-     "Coming up next in today's news: foreign people helped Guangfu clean up after"
-    ],
-    [
-     "the flood, and a millionaire now saves people's lives."
+     "Coming up next in today's news: foreign people helped Guangfu clean up after the flood, and a millionaire now saves people's lives."
     ],
     [
      "And in today's News Flash: patient!"
@@ -35,19 +33,13 @@
   {
    "paras": [
     [
-     "Everyone in Taiwan knows that Super Typhoon Ragasa hit Guangfu Township"
-    ],
-    [
-     "(光復鄉) in Hualien very hard."
+     "Everyone in Taiwan knows that Super Typhoon Ragasa hit Guangfu Township (光復鄉) in Hualien very hard."
     ],
     [
      "Back in July, another typhoon made a barrier lake (堰塞湖)."
     ],
     [
-     "Typhoon Ragasa's heavy rains made about 60 million tonnes (公噸) of water"
-    ],
-    [
-     "burst out of the lake (從堰塞湖傾瀉而出)."
+     "Typhoon Ragasa's heavy rains made about 60 million tonnes (公噸) of water burst out of the lake (從堰塞湖傾瀉而出)."
     ],
     [
      "The water washed away (沖走了) a bridge and some cars."
@@ -56,10 +48,7 @@
      "Then all this water came to Guangfu and several other townships."
     ],
     [
-     "Streets and the first floor of buildings and homes had lots of mud and"
-    ],
-    [
-     "everything the mud carried, such as rocks and tree branches (樹枝)."
+     "Streets and the first floor of buildings and homes had lots of mud and everything the mud carried, such as rocks and tree branches (樹枝)."
     ],
     [
      "The mud also destroyed (破壞) many things in the buildings."
@@ -68,10 +57,7 @@
      "In some places, the mud was 5 meters high!"
     ],
     [
-     "Thousands of people came from all over Taiwan as volunteers (志工) to help"
-    ],
-    [
-     "Guangfu."
+     "Thousands of people came from all over Taiwan as volunteers (志工) to help Guangfu."
     ],
     [
      "So many people came that Taiwan Railway ran more trains."
@@ -81,26 +67,17 @@
      "That is not a surprise."
     ],
     [
-     "When there is a disaster (災難) in this country, people are quick to help"
-    ],
-    [
-     "others."
+     "When there is a disaster (災難) in this country, people are quick to help others."
     ],
     [
      "But not everyone was Taiwanese!",
      "Here are some we know about:"
     ],
     [
-     "About 30 Indonesian (印尼) and 10 Vietnamese (越南) people who work in Taiwan"
+     "About 30 Indonesian (印尼) and 10 Vietnamese (越南) people who work in Taiwan were volunteers in Guangfu."
     ],
     [
-     "were volunteers in Guangfu."
-    ],
-    [
-     "They met at Hualien Station at 5 o'clock in the morning… on their day off"
-    ],
-    [
-     "(休息日)!"
+     "They met at Hualien Station at 5 o'clock in the morning… on their day off (休息日)!"
     ],
     [
      "They had helmets (安全帽) and rainboots (雨靴) for safety."
@@ -139,16 +116,10 @@
      "They thought it was great that so many volunteers had come."
     ],
     [
-     "They found that so many had come that there were no more rainboots to buy in"
+     "They found that so many had come that there were no more rainboots to buy in Hualien."
     ],
     [
-     "Hualien."
-    ],
-    [
-     "A man from Japan who also lives in Taiwan didn't know if he should help at"
-    ],
-    [
-     "first."
+     "A man from Japan who also lives in Taiwan didn't know if he should help at first."
     ],
     [
      "He thought he might be in the way (礙手礙腳)."
@@ -157,10 +128,7 @@
      "But then he learned about all the shovel supermen and decided to go help."
     ],
     [
-     "And a South Korean cheerleader (韓國啦啦隊員) for a Taiwanese baseball team"
-    ],
-    [
-     "donated 300,000 NT."
+     "And a South Korean cheerleader (韓國啦啦隊員) for a Taiwanese baseball team donated 300,000 NT."
     ],
     [
      "Then she went to Guangfu and became a shovel superwoman!"
@@ -288,10 +256,7 @@
      "So in today's News Bites:"
     ],
     [
-     "The heavy rains from a big typhoon made a lake burst and flood Guangfu"
-    ],
-    [
-     "Township."
+     "The heavy rains from a big typhoon made a lake burst and flood Guangfu Township."
     ],
     [
      "Many volunteers came to help clean up the mud from the flood."
@@ -383,6 +348,5 @@
  "quiz": [],
  "zhSum": "外國人在光復鄉參與洪災清理工作／救護車上的百萬富翁",
  "k": 2,
- "show": "nb",
- "rssTitle": "Guangfu Clean Up & Ambulance Millionaire"
+ "show": "nb"
 }

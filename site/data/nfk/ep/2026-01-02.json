@@ -1,10 +1,12 @@
 {
  "date": "2026-01-02",
- "title": "ICRT NEWS FOR KIDS",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113327517/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-31%2F81451708-7c0f-fc37-d7fb-192d9b3ca32a.mp3",
  "dur": 330,
  "zh": "桃園有一間新的圖書館。這間圖書館有兩萬三千本書，而且還有機器人跟自動駕駛車！",
  "en": "Taoyuan has a new library. It has 23,000 books. And it has robots and self-driving vehicles!",
+ "rssTitle": "Taoyuan’s New Library Has Robots",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260101NK.mp3",
+ "title": "ICRT NEWS FOR KIDS",
  "story": [
   {
    "paras": [
@@ -14,10 +16,7 @@
     [
      "Taoyuan has a new library.",
      "It has 23,000 books.",
-     "And it has robots and"
-    ],
-    [
-     "self-driving vehicles!"
+     "And it has robots and self-driving vehicles!"
     ]
    ],
    "zh": "桃園有一間新的圖書館。這間圖書館有兩萬三千本書，而且還有機器人跟自動駕駛車！"
@@ -26,10 +25,7 @@
    "paras": [
     [
      "But the robots are not robots with a head, arms, and legs.",
-     "They are robot"
-    ],
-    [
-     "arms!"
+     "They are robot arms!"
     ]
    ],
    "zh": "不過，這些機器人不是完整的機器人，而是機械手臂！"
@@ -40,15 +36,9 @@
      "These robot arms move.",
      "And they see!",
      "They see with cameras.",
-     "The arms can find"
-    ],
-    [
-     "books on shelves.",
+     "The arms can find books on shelves.",
      "The arms work with the self-driving vehicles.",
-     "They work"
-    ],
-    [
-     "together using AI."
+     "They work together using AI."
     ]
    ],
    "zh": "這些機械手臂不但會動，還看得見。它們的眼睛是攝影機，可以找到書架上的書。機械手臂跟自駕車靠著人工智慧合作無間。"
@@ -57,19 +47,13 @@
    "paras": [
     [
      "At this library, people can choose books online.",
-     "The robot arms find the"
-    ],
-    [
-     "books.",
+     "The robot arms find the books.",
      "They pick up the books.",
      "They put them on the self-driving vehicles."
     ],
     [
      "Then the vehicles take the books to the book pickup place.",
-     "People get the"
-    ],
-    [
-     "books and take them home.",
+     "People get the books and take them home.",
      "This is so easy!"
     ]
    ],
@@ -78,10 +62,7 @@
   {
    "paras": [
     [
-     "The robot arms and self-driving vehicles also work to put books back on"
-    ],
-    [
-     "shelves.",
+     "The robot arms and self-driving vehicles also work to put books back on shelves.",
      "They do this at night.",
      "No one is in the library then."
     ]
@@ -92,14 +73,8 @@
    "paras": [
     [
      "Taoyuan wants robot arms and self-driving vehicles in more libraries.",
-     "Maybe"
-    ],
-    [
-     "more cities will get them too.",
-     "So maybe you will see them in your library one"
-    ],
-    [
-     "day!"
+     "Maybe more cities will get them too.",
+     "So maybe you will see them in your library one day!"
     ]
    ],
    "zh": ""
@@ -207,6 +182,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Taoyuan’s New Library Has Robots",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260101NK.mp3"
+ "show": "nfk"
 }

@@ -1,20 +1,18 @@
 {
  "date": "2024-06-07",
- "title": "Hey kids, the storyteller is here! It's story time!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678729/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655259-44100-2-82ef1d05132a9b75.mp3",
  "dur": 317,
  "zh": "巴基斯坦很多家境貧窮的小朋友不會認字，也不去學校。平常沒有事情可以做，有一些小朋友就會闖禍。 其中有一個城市，有一群人想要讓小朋友愛上閱讀。 這些人寫了有趣的繪本，還找了用來賣冰淇淋的腳踏車，這種車都有堅固的大箱子可以裝很多書，變成小型圖書館。 說書人騎著單車，到貧窮的區域，找個好地方，在地上鋪小地毯，周圍放橘色的三角錐，開始說故事。 每次都有很多小朋友過來坐在地毯上聽故事，說故事的人都會把書舉高，讓小朋友看到圖片。小朋友的眼神都閃閃發光，也笑得很開心。 巴基斯坦有一群人，想出辦法鼓勵小孩閱讀。 1. poor 貧窮的 Once upon a time, there was a poor boy… 從前有一個窮小子… Wait, are you telling me a story? 等一等，你在跟我講故事嗎? Yeah, this is a story I wrote. 是啊，這是我自己寫的故事。 2. listen to 聆聽 Do I have to listen to it? 我一定得聽嗎? Do you have anything better to do? 你有更好的事要做嗎? Well, not really.倒也沒有。 In that case, please let me go on. 既然那樣，拜託讓我繼續。 3. read 閱讀 But I prefer reading it myself. 但是我比較想要自己看。 It’s not done yet. 我還沒寫完。 4. word 字 How many words have you got? 你寫了幾個字了? About 20. 大概20個。 That’s just 3 or 4 sentences! 那才三四個句子。 Like I said, it’s not done. 我說了還沒寫完嘛。 請注意，讀單字時間。 poor貧窮的 listen to聆聽 read閱讀 word字",
  "en": "Hey kids, the storyteller is here! It's story time! In Pakistan, many poor kids can't read. Many don't go to school. There’s nothing to do. Some kids get into trouble… In one city, some people want these kids to love reading. These people wrote fun picture books.* *They also got some old ice cream bikes. These bikes have a big, strong box to hold ice cream. But now they hold lots of books. The bikes are cute, colorful little libraries! Storytellers ride the bikes. They go to poor parts of the city. They find a good place for reading. They put colorful little mats on the ground. They put orange safety cones around the mats. Every time, lots of kids come. They sit on the mats.The storyteller reads. He holds the book high. The kids listen to every word! They look at every picture! Their eyes shine! They smile and laugh! Some of these kids go to school now. They want to learn how to read. Storytelling can change lives! ---------------------------------------------------------------------------------------------------------------- Vocabulary ---------------------------------------------------------------------------------------------------------------- Quiz 1. What did the ice cream bikes become? a. Little libraries b. Small schools c. Strong boxes 2. What's in the big boxes now? a. Ice cream b. Books c. Storytellers 3. Why do some of these kids go to school now? a. To ride a bike b. To get orange cones c. To learn how to read ** ** Answers: 1. a 2. b 3. c -- Hosting provided by SoundOn",
+ "rssTitle": "Storytelling Can Change Lives",
+ "title": "Hey kids, the storyteller is here! It's story time!",
  "story": [
   {
    "paras": [
     [
      "In Pakistan, many poor kids can't read.",
      "Many don't go to school.",
-     "There's"
-    ],
-    [
-     "nothing to do.",
+     "There's nothing to do.",
      "Some kids get into trouble..."
     ]
    ],
@@ -36,10 +34,7 @@
     ],
     [
      "These bikes have a big, strong box to hold ice cream.",
-     "But now they hold lots"
-    ],
-    [
-     "of books.",
+     "But now they hold lots of books.",
      "The bikes are cute, colorful little libraries!"
     ]
    ],
@@ -50,15 +45,9 @@
     [
      "Storytellers ride the bikes.",
      "They go to poor parts of the city.",
-     "They find a"
-    ],
-    [
-     "good place for reading.",
+     "They find a good place for reading.",
      "They put colorful little mats on the ground.",
-     "They put"
-    ],
-    [
-     "orange safety cones around the mats."
+     "They put orange safety cones around the mats."
     ]
    ],
    "zh": "說書人騎著單車，到貧窮的區域，找個好地方，在地上鋪小地毯，周圍放橘色的三角錐，開始說故事。"
@@ -73,10 +62,7 @@
     [
      "He holds the book high.",
      "The kids listen to every word!",
-     "They look at every"
-    ],
-    [
-     "picture!",
+     "They look at every picture!",
      "Their eyes shine!",
      "They smile and laugh!"
     ]
@@ -226,6 +212,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Storytelling Can Change Lives"
+ "show": "nfk"
 }

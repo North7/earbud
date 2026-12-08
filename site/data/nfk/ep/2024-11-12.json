@@ -1,10 +1,11 @@
 {
  "date": "2024-11-12",
- "title": "Mushroom Mycelia Move Robots",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94296548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-12%2Fcc5f0210-a8cf-7e33-10db-229d0f8e56dc.mp3",
  "dur": 322,
  "zh": "機器人可以做很多事，科學家正在找出不用電池或電線就能移動的方法，這樣機器人就可以做更多事!",
  "en": "Mushroom Mycelia Move Robots Robots can do many things. But they need to moveto do those things. Scientists are looking for new ways to make robots move.With no batteries or wires, robots could do many more things.",
+ "rssTitle": "Mushroom Mycelia Move Robots",
+ "title": "Mushroom Mycelia Move Robots",
  "story": [
   {
    "paras": [
@@ -14,10 +15,7 @@
     ],
     [
      "Scientists are looking for new ways to make robots move.",
-     "With no batteries or"
-    ],
-    [
-     "wires, robots could do many more things."
+     "With no batteries or wires, robots could do many more things."
     ]
    ],
    "zh": "機器人可以做很多事，科學家正在找出不用電池或電線就能移動的方法，這樣機器人就可以做更多事!"
@@ -28,10 +26,7 @@
      "Can a mushroom move a robot?",
      "What???",
      "That sounds funny!",
-     "But mushrooms have"
-    ],
-    [
-     "mycelia."
+     "But mushrooms have mycelia."
     ]
    ],
    "zh": "也許蘑菇可以移動機器人哦! 雖然聽起來好笑，但蘑菇裡有 mycelia ，也就是菌絲體。"
@@ -40,10 +35,7 @@
    "paras": [
     [
      "Mycelia are thin white lines in mushroom roots.",
-     "Mycelia can send electric"
-    ],
-    [
-     "signals!"
+     "Mycelia can send electric signals!"
     ]
    ],
    "zh": "菌絲體是磨菇根部細細的白色絲狀物，它們可以傳送電訊！"
@@ -57,10 +49,7 @@
     ],
     [
      "They grew mycelia in the robots.",
-     "Then they used the mycelia's electric"
-    ],
-    [
-     "signals.",
+     "Then they used the mycelia's electric signals.",
      "The robots moved!"
     ]
    ],
@@ -71,10 +60,7 @@
     [
      "Mycelia are very strong.",
      "They can live in very cold places.",
-     "They can live in"
-    ],
-    [
-     "salt water.",
+     "They can live in salt water.",
      "They can live in some places that are too dangerous for people!"
     ],
     [
@@ -87,10 +73,7 @@
    "paras": [
     [
      "Moving robots with mycelia is great!",
-     "Living things and machines can work"
-    ],
-    [
-     "together!"
+     "Living things and machines can work together!"
     ]
    ],
    "zh": ""
@@ -218,6 +201,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Mushroom Mycelia Move Robots"
+ "show": "nfk"
 }

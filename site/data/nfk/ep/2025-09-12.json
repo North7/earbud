@@ -1,25 +1,21 @@
 {
  "date": "2025-09-12",
- "title": "Clothes Made of Human Hair Are Good for the Earth",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/108159596/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-11%2F369d6205-e841-ad9d-2814-1c413335ce40.mp3",
  "dur": 331,
  "zh": "我想買新的毛衣，但我不要棉花做的。棉花需要化學物質才能除蟲、長得快，可是化學物質對地球有害。",
  "en": "I want to buy a new sweater. But I don't want to buy a cotton one. Cotton needs chemicals to grow faster. It needs chemicals that kill bugs. These chemicals are bad for the Earth.",
+ "rssTitle": "Clothes Made of Human Hair Are Good for the Earth",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250911NK.mp3",
+ "title": "Clothes Made of Human Hair Are Good for the Earth",
  "story": [
   {
    "paras": [
     [
      "I want to buy a new sweater.",
      "But I don't want to buy a cotton one.",
-     "Cotton"
-    ],
-    [
-     "needs chemicals to grow faster.",
+     "Cotton needs chemicals to grow faster.",
      "It needs chemicals that kill bugs.",
-     "These"
-    ],
-    [
-     "chemicals are bad for the Earth."
+     "These chemicals are bad for the Earth."
     ]
    ],
    "zh": "我想買新的毛衣，但我不要棉花做的。棉花需要化學物質才能除蟲、長得快，可是化學物質對地球有害。"
@@ -29,10 +25,7 @@
     [
      "Should I buy one made from polyester?",
      "No, thanks!",
-     "Polyester makes"
-    ],
-    [
-     "microplastics.",
+     "Polyester makes microplastics.",
      "They're bad for the Earth… and us."
     ]
    ],
@@ -42,10 +35,7 @@
    "paras": [
     [
      "How about a sweater made of … human hair!?",
-     "It sounds gross, but I heard it"
-    ],
-    [
-     "feels very soft!"
+     "It sounds gross, but I heard it feels very soft!"
     ]
    ],
    "zh": "那用人類頭髮做的毛衣呢？感覺有一點噁心，但是聽說摸起來好柔軟。"
@@ -54,10 +44,7 @@
    "paras": [
     [
      "We take care of our hair every day.",
-     "Some of us spend lots of money on our"
-    ],
-    [
-     "hair.",
+     "Some of us spend lots of money on our hair.",
      "But when we get haircuts, we don't want the hair that's cut off."
     ],
     [
@@ -71,15 +58,9 @@
    "paras": [
     [
      "A Dutch woman's company makes cloth from human hair.",
-     "Her company gets hair"
-    ],
-    [
-     "from hair salons and washes it.",
+     "Her company gets hair from hair salons and washes it.",
      "The company makes yarn from the hair.",
-     "It can"
-    ],
-    [
-     "color the yarn almost any color.",
+     "It can color the yarn almost any color.",
      "It makes cloth from the yarn."
     ]
    ],
@@ -221,6 +202,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Clothes Made of Human Hair Are Good for the Earth",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250911NK.mp3"
+ "show": "nfk"
 }

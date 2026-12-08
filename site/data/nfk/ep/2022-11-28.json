@@ -1,18 +1,16 @@
 {
  "date": "2022-11-28",
- "title": "Company Turns Glass Into Sand",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679128/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655655-44100-1-a5cc74b2deef9e15.mp3",
  "dur": 309,
  "zh": "你知道，除了塑膠之外，玻璃也對環境不好嗎？ 為什麼玻璃可以變成沙子？因為玻璃就是用沙子做的！ 美國的路易斯安那州，有一間叫做 \"Glass Half Full\" 的公司，會把玻璃瓶磨碎變成沙子！ 在路易斯安那州，因為海邊的沙子一直被沖走，海岸線正在退後。 太多土地被沖走，動物跟人就沒有地方可以住了！ 這間公司打算用這些玻璃磨成的沙子，減緩海岸線退後的速度。 玻璃瓶碾碎之後，有很多用途。 1. bottle 瓶子 Let me keep these beer bottles. 讓我留著這些啤酒瓶。 What do you need them for? 你需要它們做什麼？ I'll send them to a special factory. 我會把它送到一家特殊的工廠。 2. glass 玻璃 They can turn glass bottles into sand there. 他們會把這些玻璃瓶碾成沙粒。 You'll use the sand in your yard? 你會把這些沙子用在院子裡嗎？ 3. sand 沙子 Yeah, it makes good pavement. 對，它是很好鋪地的材料。 Glass sand doesn't get washed away by the rain. 玻璃砂不會被雨水沖走。 4. recycle 回收 Good. That means I don't need to recycle the bottles. 真好，這表示我不需要回收瓶子。 But it doesn't mean you can drink more beer. 可是並不表示你可以喝更多啤酒。 今天學到哪些單字？ bottle 瓶子 glass 玻璃 sand 沙子 recycle 回收",
  "en": "Everyone always talks about how bad plastic garbage is for the environment, but did you know glass is bad for the environment too? Did you know that you can turn glass into sand? You can do this because… glass is made out of sand! A company in Louisiana, called \"Glass Half Full\", is trying to help. They take old, used glass bottles and they grind them up into sand! And Louisiana needs more sand. Louisiana is a state in the U.S. that has eroding coastlines. This means the sand by the ocean is slowly being washed away over a long, long time. This is bad because when too much sand is washed away, there is no more land. So the animals and people who were there before won't have any place to live. Glass Half Full is trying to recycle old bottles to make more sand. Then, they can use this sand to fix Louisiana's eroding coastlines. So the next time you are walking on a beach, look down and think of all the bottles that could make all that sand! And remember to recycle! ________________________________ Vocabulary ________________________________ Quiz 1. What problem is Louisiana facing? A: Eroding coastlines B: Disappearing trees C: Disappearing oceans 2. What does the company Glass Half Full do? A: Recycle glass bottles B: Recycle plastic bottles C: Recycle sand 3. How does the company recycle? A: By grinding glass bottles into sand B: By turning sand into plastic C: By turning sand into glass Answers 1. A 2. A 3. A -- Hosting provided by SoundOn",
+ "rssTitle": "Company Turns Glass Into Sand",
+ "title": "Company Turns Glass Into Sand",
  "story": [
   {
    "paras": [
     [
-     "Everyone always talks about how bad plastic garbage is for the environment,"
-    ],
-    [
-     "but did you know glass is bad for the environment too?"
+     "Everyone always talks about how bad plastic garbage is for the environment, but did you know glass is bad for the environment too?"
     ]
    ],
    "zh": "你知道，除了塑膠之外，玻璃也對環境不好嗎？"
@@ -33,10 +31,7 @@
    "paras": [
     [
      "A company in Louisiana, called \"Glass Half Full\", is trying to help.",
-     "They"
-    ],
-    [
-     "take old, used glass bottles and they grind them up into sand!"
+     "They take old, used glass bottles and they grind them up into sand!"
     ]
    ],
    "zh": "美國的路易斯安那州，有一間叫做 \"Glass Half Full\"的公司，會把玻璃瓶磨碎變成沙子！"
@@ -45,14 +40,8 @@
    "paras": [
     [
      "And Louisiana needs more sand.",
-     "Louisiana is a state in the U.S. that has"
-    ],
-    [
-     "eroding coastlines.",
-     "This means the sand by the ocean is slowly being washed"
-    ],
-    [
-     "away over a long, long time."
+     "Louisiana is a state in the U.S. that has eroding coastlines.",
+     "This means the sand by the ocean is slowly being washed away over a long, long time."
     ]
    ],
    "zh": "在路易斯安那州，因為海邊的沙子一直被沖走，海岸線正在退後。"
@@ -72,10 +61,7 @@
    "paras": [
     [
      "Glass Half Full is trying to recycle old bottles to make more sand.",
-     "Then,"
-    ],
-    [
-     "they can use this sand to fix Louisiana's eroding coastlines."
+     "Then, they can use this sand to fix Louisiana's eroding coastlines."
     ]
    ],
    "zh": "這間公司打算用這些玻璃磨成的沙子，減緩海岸線退後的速度。"
@@ -83,10 +69,7 @@
   {
    "paras": [
     [
-     "So the next time you are walking on a beach, look down and think of all the"
-    ],
-    [
-     "bottles that could make all that sand!",
+     "So the next time you are walking on a beach, look down and think of all the bottles that could make all that sand!",
      "And remember to recycle!"
     ]
    ],
@@ -199,6 +182,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Company Turns Glass Into Sand"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2022-06-01",
- "title": "Old Oil Wells Can Get Heat from the Earth",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679069/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655603-44100-1-a8d7af49cf4d2a6d.mp3",
  "dur": 332,
  "zh": "我們每天都會用到能源。 這些能源大多來自煤炭跟石油，造成很多污染。 你聽過太陽能跟風力發電，但你知道地熱嗎？ 地球內部溫度很高。你去泡溫泉的時候，感受到的就是地熱。 要使用地熱，就必須挖到地球深處，這樣很貴！ 美國一所大學找到便宜的方法，他們要用乾掉的油井取得地熱。 地熱取之不盡用之不竭，是優良的能源。 1) coal 煤 We use coal to produce power. 我們用煤發電。 But that's not a good idea, right? 那不是個好主意，對吧？ Coal brings pollution. 煤會帶來汙染。 2) hot spring 溫泉 Hey, there are fish in the hot spring! 溫泉裡有魚！ I can't believe it! 真不敢相信！ Yeah, how can they live in a hot spring? 對啊，牠們怎麼有辦法住在溫泉裡？ 3) inside 在裡面 Scientists say it's always hot inside the earth. 科學家說地球裡面一直很熱。 That's why we have volcanoes? 這是為什麼我們有火山嗎？ Maybe.也許吧。 4) oil well 油井 Think about that. An oil well in the backyard! 想想看，後院裡有一口油井！ You have an oil well in your backyard? 你家後院有油井？ No, I don't even have a backyard. 沒有，我連後院都沒有。 coal 煤 hot spring 溫泉 inside 在裡面 oil well 油井",
  "en": "We use energy every day. We use energy for cars and scooters and for machines. We get most of our energy from coal and oil. But coal and oil make a lot of pollution. Yuck! You guys know about solar energy and wind energy. But do you know about geothermal energy? Geothermal energy comes from the earth. The earth is really hot inside. When you go to a hot spring, you feel the earth's heat. People have to drill deep into the earth to get geothermal energy, which is expensive! But now a university in America is saving money by using old oil wells, which already go deep into the earth. There is no more oil in them, so Scientists can use them to bring up the heat from the earth. Wow! That's a great idea! That will make geothermal energy much cheaper. This is exciting! Why? Well, because geothermal energy is like solar and wind energy. It's clean. Plus, you can get geothermal energy even when the sun isn't shining and the wind isn't blowing. That's because the earth is always hot inside! ________________________________ Vocabulary Let's read today's vocabulary. ________________________________ Quiz 1. Where does most of our energy come from? A: Sun and wind energy B: Geothermal energy C: Coal and oil 2. Which is an example of geothermal energy? A: Heat from the earth B: Heat from the sun C: Energy from the wind 3. What is true about the dry oil wells? A: They are not deep in the earth B: They don't have oil in them C: They are still making oil Answers 1. C 2. A 3. B -- Hosting provided by SoundOn",
+ "rssTitle": "Old Oil Wells Can Get Heat from the Earth",
+ "title": "Old Oil Wells Can Get Heat from the Earth",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
    "paras": [
     [
      "We get most of our energy from coal and oil.",
-     "But coal and oil make a lot of"
-    ],
-    [
-     "pollution.",
+     "But coal and oil make a lot of pollution.",
      "Yuck!"
     ]
    ],
@@ -32,10 +30,7 @@
    "paras": [
     [
      "You guys know about solar energy and wind energy.",
-     "But do you know about"
-    ],
-    [
-     "geothermal energy?"
+     "But do you know about geothermal energy?"
     ]
    ],
    "zh": "你聽過太陽能跟風力發電，但你知道地熱嗎？"
@@ -45,10 +40,7 @@
     [
      "Geothermal energy comes from the earth.",
      "The earth is really hot inside.",
-     "When"
-    ],
-    [
-     "you go to a hot spring, you feel the earth's heat."
+     "When you go to a hot spring, you feel the earth's heat."
     ]
    ],
    "zh": "地球內部溫度很高。你去泡溫泉的時候，感受到的就是地熱。"
@@ -56,10 +48,7 @@
   {
    "paras": [
     [
-     "People have to drill deep into the earth to get geothermal energy, which is"
-    ],
-    [
-     "expensive!"
+     "People have to drill deep into the earth to get geothermal energy, which is expensive!"
     ]
    ],
    "zh": "要使用地熱，就必須挖到地球深處，這樣很貴！"
@@ -67,14 +56,8 @@
   {
    "paras": [
     [
-     "But now a university in America is saving money by using old oil wells, which"
-    ],
-    [
-     "already go deep into the earth.",
-     "There is no more oil in them, so Scientists"
-    ],
-    [
-     "can use them to bring up the heat from the earth."
+     "But now a university in America is saving money by using old oil wells, which already go deep into the earth.",
+     "There is no more oil in them, so Scientists can use them to bring up the heat from the earth."
     ]
    ],
    "zh": "美國一所大學找到便宜的方法，他們要用乾掉的油井取得地熱。"
@@ -89,15 +72,9 @@
     [
      "This is exciting!",
      "Why?",
-     "Well, because geothermal energy is like solar and wind"
-    ],
-    [
-     "energy.",
+     "Well, because geothermal energy is like solar and wind energy.",
      "It's clean.",
-     "Plus, you can get geothermal energy even when the sun"
-    ],
-    [
-     "isn't shining and the wind isn't blowing."
+     "Plus, you can get geothermal energy even when the sun isn't shining and the wind isn't blowing."
     ],
     [
      "That's because the earth is always hot inside!"
@@ -220,6 +197,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Old Oil Wells Can Get Heat from the Earth"
+ "show": "nfk"
 }

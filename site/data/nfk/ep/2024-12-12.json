@@ -1,24 +1,19 @@
 {
  "date": "2024-12-12",
- "title": "All Aboard Taiwan's New Trains",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95714666/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-12%2Ff82948fe-85d9-9a5b-5150-9d4c1cdeac34.mp3",
  "dur": 318,
  "zh": "台灣新的火車出現囉! 橘色跟黑色相間的 E500，在基隆七堵站正式啟程。它是十年來的第四種新火車。",
  "en": "Taiwan has a new kind of train. It's the orange and black E500! It made its first trip from Qidu Station in Keelung. It's the fourth kind of new train in ten years.",
+ "rssTitle": "All Aboard Taiwan’s New Trains",
+ "title": "All Aboard Taiwan's New Trains",
  "story": [
   {
    "paras": [
     [
      "Taiwan has a new kind of train.",
      "It's the orange and black E500!",
-     "It made its"
-    ],
-    [
-     "first trip from Qidu Station in Keelung.",
-     "It's the fourth kind of new train in"
-    ],
-    [
-     "ten years."
+     "It made its first trip from Qidu Station in Keelung.",
+     "It's the fourth kind of new train in ten years."
     ]
    ],
    "zh": "台灣新的火車出現囉! 橘色跟黑色相間的E500，在基隆七堵站正式啟程。它是十年來的第四種新火車。"
@@ -28,10 +23,7 @@
     [
      "Ten years ago, many trains were old.",
      "Some were more than 40 years old!",
-     "They"
-    ],
-    [
-     "were hard to take care of."
+     "They were hard to take care of."
     ]
    ],
    "zh": "十年前，好多火車都超過了 40 歲，很老舊又好難照顧。"
@@ -40,19 +32,10 @@
    "paras": [
     [
      "The train company has been working hard.",
-     "They are making their train service"
-    ],
-    [
-     "better and better.",
+     "They are making their train service better and better.",
      "Now there are 1,000 new train cars!",
-     "Three hundred more"
-    ],
-    [
-     "train cars will come soon.",
-     "All of these new train cars cost more than one"
-    ],
-    [
-     "hundred billion Taiwan dollars!"
+     "Three hundred more train cars will come soon.",
+     "All of these new train cars cost more than one hundred billion Taiwan dollars!"
     ]
    ],
    "zh": "火車公司很努力地改善，現在他們有 1000 台新火車，未來還會有其他 300台，這些火車總共花了超過 1000 億台幣!天啊!"
@@ -61,10 +44,7 @@
    "paras": [
     [
      "The newest trains have a strong electric engine.",
-     "They go fast and slow down"
-    ],
-    [
-     "fast.",
+     "They go fast and slow down fast.",
      "This makes train travel faster.",
      "It also helps trains to be on time."
     ],
@@ -79,15 +59,9 @@
     [
      "The train company had an event for the E500.",
      "It was at Qidu Station.",
-     "Many"
-    ],
-    [
-     "people came!",
+     "Many people came!",
      "They took many pictures!",
-     "A shop there had train cards, model"
-    ],
-    [
-     "trains, train key rings, and more!"
+     "A shop there had train cards, model trains, train key rings, and more!"
     ]
    ],
    "zh": "火車公司在七堵辦了一個慶祝 E500啟程的活動，吸引很多鐵道迷來拍照，現場還有很多火車相關的紀念品!"
@@ -207,6 +181,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "All Aboard Taiwan’s New Trains"
+ "show": "nfk"
 }

@@ -1,24 +1,20 @@
 {
  "date": "2026-03-11",
- "title": "Big Lazy Susan Makes Friends",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116685944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2F76fddaf9-ccf3-a356-7ad2-19967bfa6271.mp3",
  "dur": 322,
  "zh": "美國一個小鎮的火車站旁，有一間餐廳。這間餐廳有四張圓形的大桌子。",
  "en": "In a small town in the U.S., there is a restaurant near a train station. The restaurant has four tables. But it is not small. The tables are big and round.",
+ "rssTitle": "Big Lazy Susan Makes Friends",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260310NK.mp3",
+ "title": "Big Lazy Susan Makes Friends",
  "story": [
   {
    "paras": [
     [
      "In a small town in the U.S., there is a restaurant near a train station.",
-     "The"
-    ],
-    [
-     "restaurant has four tables.",
+     "The restaurant has four tables.",
      "But it is not small.",
-     "The tables are big and"
-    ],
-    [
-     "round."
+     "The tables are big and round."
     ]
    ],
    "zh": "美國一個小鎮的火車站旁，有一間餐廳。這間餐廳有四張圓形的大桌子。"
@@ -27,15 +23,9 @@
    "paras": [
     [
      "Fifteen people can sit at each table.",
-     "And, some people do not know each"
-    ],
-    [
-     "other!",
+     "And, some people do not know each other!",
      "Visitors from other places sit with people from the town.",
-     "Workers sit"
-    ],
-    [
-     "with families.",
+     "Workers sit with families.",
      "Everyone meets new people."
     ]
    ],
@@ -45,10 +35,7 @@
    "paras": [
     [
      "The waiters put food on the big Lazy Susan on each table.",
-     "People spin it to"
-    ],
-    [
-     "get food.",
+     "People spin it to get food.",
      "Some homes and restaurants in Taiwan have tables with Lazy Susans!"
     ]
    ],
@@ -72,15 +59,9 @@
   {
    "paras": [
     [
-     "Long ago, restaurants near train stations started putting many people at one"
-    ],
-    [
-     "table.",
+     "Long ago, restaurants near train stations started putting many people at one table.",
      "Lazy Susans let the restaurants feed people fast.",
-     "Not many restaurants"
-    ],
-    [
-     "do this now."
+     "Not many restaurants do this now."
     ]
    ],
    "zh": "從前火車站附近的餐廳經常用這種餐桌，這樣可以讓很多人更快吃飯。但是，現在這樣的餐廳現在已經不多了。"
@@ -88,10 +69,7 @@
   {
    "paras": [
     [
-     "But at this restaurant, the big tables with Lazy Susans and good food keep"
-    ],
-    [
-     "doing one big thing.",
+     "But at this restaurant, the big tables with Lazy Susans and good food keep doing one big thing.",
      "They bring people together!"
     ]
    ],
@@ -212,6 +190,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Big Lazy Susan Makes Friends",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260310NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2026-06-24",
- "title": "Hero Rat Gets Statue",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121871690/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-23%2Fc45c0f5a-f7b2-2105-70fe-05235be5e3ed.mp3",
  "dur": 345,
  "zh": "有些國家在打完仗之後需要重建，但是到處都埋著地雷，讓重建變得非常困難。",
  "en": "Some countries have wars. Afterwards, people try to build their lives again. But in a few countries, many cannot. Landmines are everywhere.",
+ "rssTitle": "Hero Rat Gets Statue",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260623NK.mp3",
+ "title": "Hero Rat Gets Statue",
  "story": [
   {
    "paras": [
@@ -23,16 +25,10 @@
    "paras": [
     [
      "Many landmines are about fifteen centimeters down in the ground.",
-     "No one can"
-    ],
-    [
-     "see them.",
+     "No one can see them.",
      "People walk on them.",
      "That makes the landmines explode.",
-     "They hurt or"
-    ],
-    [
-     "kill people every year."
+     "They hurt or kill people every year."
     ]
    ],
    "zh": "多數的地雷被埋在底下十五公分深。走在路面上的人看不到這些地雷，如果不幸踩上去就會爆炸！每年都有人因為誤踩地雷而傷亡。"
@@ -42,10 +38,7 @@
     [
      "Experts try to find the landmines.",
      "It takes a lot of time.",
-     "They are very"
-    ],
-    [
-     "careful.",
+     "They are very careful.",
      "They do not want to get hurt or killed!",
      "It is very dangerous work."
     ]
@@ -59,10 +52,7 @@
      "What?",
      "Rats?",
      "How?",
-     "Rats can learn how to find"
-    ],
-    [
-     "landmines!",
+     "Rats can learn how to find landmines!",
      "They use their noses.",
      "They smell landmines!"
     ]
@@ -74,10 +64,7 @@
     [
      "Rats are small and light.",
      "They can walk on landmines.",
-     "The landmines do not"
-    ],
-    [
-     "explode.",
+     "The landmines do not explode.",
      "After the rats find a landmine, experts carefully dig it up."
     ]
    ],
@@ -88,10 +75,7 @@
     [
      "In one country, a rat found 71 landmines!",
      "It made a lot of land safe.",
-     "So the"
-    ],
-    [
-     "country made a big statue of the rat!"
+     "So the country made a big statue of the rat!"
     ]
    ],
    "zh": "在某個國家，有一隻老鼠找到了71個地雷！為了感謝牠讓大家更安全，人們還為牠豎立了一座雕像！"
@@ -101,10 +85,7 @@
     [
      "This rat is a hero.",
      "All rats that find landmines are heroes too.",
-     "Now many"
-    ],
-    [
-     "more people can build their lives again!"
+     "Now many more people can build their lives again!"
     ]
    ],
    "zh": ""
@@ -204,6 +185,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Hero Rat Gets Statue",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260623NK.mp3"
+ "show": "nfk"
 }

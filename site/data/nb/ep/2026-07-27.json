@@ -1,10 +1,11 @@
 {
  "date": "2026-07-27",
- "title": "Tracking Strays & Cow Tools",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/123258059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-24%2F52a1c853-09e7-2c09-999d-ac5ff900ba12.mp3",
  "dur": 480,
  "zh": "",
  "en": "Hi there! Welcome back to a brand new episode of News Bites. Coming up today: Tracking stray dogs and a cow that uses tools! And in today’s News Flash: verification.",
+ "rssTitle": "Tracking Strays & Cow Tools",
+ "title": "Tracking Strays & Cow Tools",
  "story": [
   {
    "paras": [
@@ -166,10 +167,7 @@
      "Researchers in Vienna studied her behavior (行為)."
     ],
     [
-     "They say this is the first time tool use has been clearly recorded in cattle"
-    ],
-    [
-     "(牛)."
+     "They say this is the first time tool use has been clearly recorded in cattle (牛)."
     ],
     [
      "Veronika does not use the tool in only one way."
@@ -186,19 +184,13 @@
      "That surprised the scientists."
     ],
     [
-     "For a hard-to-reach place (比較難搆到的地方), like her back, she uses the bristle end"
-    ],
-    [
-     "of a broom (有刷毛的一端)."
+     "For a hard-to-reach place (比較難搆到的地方), like her back, she uses the bristle end of a broom (有刷毛的一端)."
     ],
     [
      "The bristles give a stronger scratch."
     ],
     [
-     "But for a softer place, like her belly (肚子), she uses the smooth handle end"
-    ],
-    [
-     "(用掃把比較光滑的把手部分)."
+     "But for a softer place, like her belly (肚子), she uses the smooth handle end (用掃把比較光滑的把手部分)."
     ],
     [
      "It is gentler (比較溫和) and safer."
@@ -213,10 +205,7 @@
      "Chimpanzees use sticks to get insects and stones to crack nuts (敲開堅果)."
     ],
     [
-     "The research team says this may mean cows are smarter than people think"
-    ],
-    [
-     "(比人們想像中更聰明)."
+     "The research team says this may mean cows are smarter than people think (比人們想像中更聰明)."
     ],
     [
      "They believe other cows might learn similar skills, if they get the chance."
@@ -236,22 +225,13 @@
      "So, in today's News Bites:"
     ],
     [
-     "The Ministry of Agriculture launched a new app called the \"Dog Tracking Map\""
+     "The Ministry of Agriculture launched a new app called the \"Dog Tracking Map\" to help track stray dogs."
     ],
     [
-     "to help track stray dogs."
+     "People can take a photo, mark the location on a map, and add simple details like the number of dogs and whether they wear collars."
     ],
     [
-     "People can take a photo, mark the location on a map, and add simple details"
-    ],
-    [
-     "like the number of dogs and whether they wear collars."
-    ],
-    [
-     "The government plans to use this data to find hotspots and focus resources"
-    ],
-    [
-     "where stray dog risks are higher."
+     "The government plans to use this data to find hotspots and focus resources where stray dog risks are higher."
     ]
    ],
    "zh": "",
@@ -266,16 +246,10 @@
      "And,"
     ],
     [
-     "Scientists in Austria studied a cow named Veronika after she was seen using"
+     "Scientists in Austria studied a cow named Veronika after she was seen using tools to scratch herself."
     ],
     [
-     "tools to scratch herself."
-    ],
-    [
-     "She uses objects like sticks and brooms, and she can use different ends of"
-    ],
-    [
-     "the same tool for different body parts."
+     "She uses objects like sticks and brooms, and she can use different ends of the same tool for different body parts."
     ],
     [
      "The discovery suggests cows may be smarter than people thought."
@@ -351,6 +325,5 @@
  "quiz": [],
  "zhSum": "用手機定位流浪狗／會用工具替自己瘙癢的牛",
  "k": 2,
- "show": "nb",
- "rssTitle": "Tracking Strays & Cow Tools"
+ "show": "nb"
 }

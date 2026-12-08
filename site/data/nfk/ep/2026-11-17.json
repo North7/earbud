@@ -1,64 +1,26 @@
 {
  "date": "2026-11-17",
- "title": "Contest Shows What Robots Can Do",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129522631/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-16%2Fb9c1bbdc-e383-f627-22b9-2b856be5cd91.mp3",
  "dur": 333,
  "zh": "機器人的種類五花八門，也有各種比賽。這場機器人大賽有 2000 多個機器人參加。它們各有厲害的專長。",
  "en": "Robots have many shapes. Some are shaped like people. Most of these robots have a head, a body, two arms, and two legs. More than 2,000 of these robots were in a big robot contest. There were different kinds of robots.",
+ "rssTitle": "Contest Shows What Robots Can Do",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261116NK.mp3",
+ "title": "Contest Shows What Robots Can Do",
  "story": [
   {
    "paras": [
     [
      "Robots have many shapes.",
      "Some are shaped like people.",
-     "Most of these robots"
-    ],
-    [
-     "have a head, a body, two arms, and two legs."
+     "Most of these robots have a head, a body, two arms, and two legs."
     ],
     [
      "More than 2,000 of these robots were in a big robot contest.",
-     "There were"
-    ],
-    [
-     "different kinds of robots."
+     "There were different kinds of robots."
     ]
    ],
-   "zh": "機器人的種類五花八門，也有各種比賽。這場機器人大賽有 2000 多個機器人參加。它們各有厲害的專長。",
-   "t": [
-    [
-     21.23,
-     23.77,
-     26.19
-    ],
-    [
-     27.43
-    ],
-    [
-     31.95,
-     39.05
-    ],
-    [
-     39.33
-    ]
-   ],
-   "e": [
-    [
-     23.2,
-     25.8,
-     27.43
-    ],
-    [
-     31.95
-    ],
-    [
-     38.7,
-     39.55
-    ],
-    [
-     41.44
-    ]
-   ]
+   "zh": "機器人的種類五花八門，也有各種比賽。這場機器人大賽有 2000 多個機器人參加。它們各有厲害的專長。"
   },
   {
    "paras": [
@@ -74,183 +36,40 @@
      "It crashed!",
      "Other robots also could not stop.",
      "Some broke into pieces!",
-     "Some"
-    ],
-    [
-     "caught fire!"
+     "Some caught fire!"
     ],
     [
      "Robots for homes had races in people's homes!",
-     "Some robots folded clothes and"
-    ],
-    [
-     "put them away.",
+     "Some robots folded clothes and put them away.",
      "That was easy!",
      "Some put clothes on hangers.",
      "That was hard!",
-     "The"
-    ],
-    [
-     "clothes kept falling off!"
+     "The clothes kept falling off!"
     ]
    ],
-   "zh": "賽跑機器人打破了人類短跑紀錄，卻因為跑太快而撞壞了。有的起火燃燒，也有居家機器人能幫忙做家事，卻沒辦法把衣服掛好。",
-   "t": [
-    [
-     52.27,
-     59.25
-    ],
-    [
-     60.61,
-     66.79
-    ],
-    [
-     69.59,
-     71.97,
-     74.89,
-     77.69
-    ],
-    [
-     78.17
-    ],
-    [
-     80.85,
-     85.37
-    ],
-    [
-     87.85,
-     88.81,
-     91.61,
-     95.19,
-     96.99
-    ],
-    [
-     97.23
-    ]
-   ],
-   "e": [
-    [
-     58.78,
-     60.61
-    ],
-    [
-     66.74,
-     69.52
-    ],
-    [
-     70.86,
-     74.62,
-     76.94,
-     78.19
-    ],
-    [
-     79.74
-    ],
-    [
-     85.12,
-     87.85
-    ],
-    [
-     88.81,
-     91.24,
-     94.82,
-     96.82,
-     97.49
-    ],
-    [
-     99.58
-    ]
-   ]
+   "zh": "賽跑機器人打破了人類短跑紀錄，卻因為跑太快而撞壞了。有的起火燃燒，也有居家機器人能幫忙做家事，卻沒辦法把衣服掛好。"
   },
   {
    "paras": [
     [
      "Robot teams for fighting fires had races at a fire station.",
-     "They had to find"
-    ],
-    [
-     "a fire and put it out.",
+     "They had to find a fire and put it out.",
      "Twenty-three teams tried.",
      "But it was very hard!",
-     "Three"
-    ],
-    [
-     "finished!"
+     "Three finished!"
     ]
    ],
-   "zh": "滅火對機器人來說也很困難。這場大賽讓人們知道機器人的能力。也許有一天機器人會隨處可見，跟人類一起生活！",
-   "t": [
-    [
-     106.17,
-     122.67
-    ],
-    [
-     123.77,
-     126.75,
-     129.21,
-     132.09
-    ],
-    [
-     132.43
-    ]
-   ],
-   "e": [
-    [
-     122.24,
-     123.77
-    ],
-    [
-     126.68,
-     129.06,
-     132.06,
-     132.59
-    ],
-    [
-     133.56
-    ]
-   ]
+   "zh": "滅火對機器人來說也很困難。這場大賽讓人們知道機器人的能力。也許有一天機器人會隨處可見，跟人類一起生活！"
   },
   {
    "paras": [
     [
      "This contest showed what these robots can and cannot do in real life.",
-     "Robot"
-    ],
-    [
-     "makers are working hard to make them better.",
-     "One day, maybe these robots will"
-    ],
-    [
-     "be everywhere, playing sports or helping us!"
+     "Robot makers are working hard to make them better.",
+     "One day, maybe these robots will be everywhere, playing sports or helping us!"
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     147.23,
-     156.31
-    ],
-    [
-     157.05,
-     160.83
-    ],
-    [
-     164.05
-    ]
-   ],
-   "e": [
-    [
-     156.31,
-     157.05
-    ],
-    [
-     160.6,
-     164.05
-    ],
-    [
-     169.14
-    ]
-   ]
+   "zh": ""
   }
  ],
  "vocab": {
@@ -268,8 +87,7 @@
       "en": "Me too! And I want it in the shape of a stick bug.",
       "zh": "我也是，而且我要它的形狀是竹節蟲!"
      }
-    ],
-    "t": 175.69
+    ]
    },
    {
     "word": "arm",
@@ -283,8 +101,7 @@
       "en": "Right, just a thin body with several arms and legs.",
       "zh": "對，有瘦長的身體，好幾條手臂跟腿。"
      }
-    ],
-    "t": 197.09
+    ]
    },
    {
     "word": "different",
@@ -298,8 +115,7 @@
       "en": "Different things, like running to the market",
       "zh": "。不同的事，比如說去菜場。"
      }
-    ],
-    "t": 209.03
+    ]
    },
    {
     "word": "sports",
@@ -325,8 +141,7 @@
       "en": "",
       "zh": "我們來一起複習單字。shape形狀 arm 手臂, leg腿 different不同的 sports運動"
      }
-    ],
-    "t": 221.23
+    ]
    }
   ]
  },
@@ -338,8 +153,7 @@
     "200",
     "2,000"
    ],
-   "a": 2,
-   "t": 261.91
+   "a": 2
   },
   {
    "q": "What happened to the fastest robot?",
@@ -348,8 +162,7 @@
     "It broke into pieces.",
     "It caught fire."
    ],
-   "a": 0,
-   "t": 272.21
+   "a": 0
   },
   {
    "q": "What was one hard thing robots tried to do?",
@@ -358,11 +171,8 @@
     "Put out a fire",
     "Make better robots"
    ],
-   "a": 1,
-   "t": 283.95
+   "a": 1
   }
  ],
- "rssTitle": "Contest Shows What Robots Can Do",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261116NK.mp3",
- "aligned": 0.956
+ "show": "nfk"
 }

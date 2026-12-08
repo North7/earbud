@@ -1,10 +1,11 @@
 {
  "date": "2026-06-08",
- "title": "Taipei Heat Record & BW Snack Bags",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/121043601/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-5%2F3e0dea9a-2c00-8409-4f2a-9d5646249289.mp3",
  "dur": 489,
  "zh": "",
  "en": "Hello and welcome back to News Bites! Coming up today: Taipei just broke a heat record, and a war far away changed the colors on snack bags. And in today's News Flash: the word is \"supply chain.\"",
+ "rssTitle": "Taipei Heat Record & BW Snack Bags",
+ "title": "Taipei Heat Record & BW Snack Bags",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
      "Coming up today:"
     ],
     [
-     "Taipei just broke a heat record, and a war far away changed the colors on"
-    ],
-    [
-     "snack bags."
+     "Taipei just broke a heat record, and a war far away changed the colors on snack bags."
     ],
     [
      "And in today's News Flash: the word is \"supply chain.\""
@@ -44,10 +42,7 @@
      "But this year, the heat came early and broke records."
     ],
     [
-     "On Wednesday, May 28th, the Taipei weather station recorded 38.3 degrees"
-    ],
-    [
-     "Celsius."
+     "On Wednesday, May 28th, the Taipei weather station recorded 38.3 degrees Celsius."
     ]
    ],
    "zh": "5月28日，台北氣象站記錄到攝氏38.3度。",
@@ -117,10 +112,7 @@
   {
    "paras": [
     [
-     "Experts say hot nights can be dangerous because your body cannot cool down"
-    ],
-    [
-     "while you sleep."
+     "Experts say hot nights can be dangerous because your body cannot cool down while you sleep."
     ],
     [
      "This is especially risky for older people and people without air conditioning."
@@ -207,10 +199,7 @@
      "Starting May 25th, 14 of its products switched to black and white packaging."
     ],
     [
-     "The company says the design change helps them keep making products and"
-    ],
-    [
-     "getting them to stores."
+     "The company says the design change helps them keep making products and getting them to stores."
     ],
     [
      "Calbee is not alone."
@@ -225,10 +214,7 @@
      "Car companies like Toyota are seeing lower profits (利潤)."
     ],
     [
-     "And in the United Kingdom, a clothing company raised its prices by up to 8"
-    ],
-    [
-     "percent."
+     "And in the United Kingdom, a clothing company raised its prices by up to 8 percent."
     ],
     [
      "Even though the war is far away, it’s still affecting our everyday lives."
@@ -263,22 +249,13 @@
      "And,"
     ],
     [
-     "A war in the Middle East is disrupting the supply of materials used to make"
+     "A war in the Middle East is disrupting the supply of materials used to make ink and plastic."
     ],
     [
-     "ink and plastic."
+     "Japan's Calbee snack company is now using black and white packaging on 14 of its products."
     ],
     [
-     "Japan's Calbee snack company is now using black and white packaging on 14 of"
-    ],
-    [
-     "its products."
-    ],
-    [
-     "The conflict is also affecting airlines, car companies, and clothing brands"
-    ],
-    [
-     "around the world."
+     "The conflict is also affecting airlines, car companies, and clothing brands around the world."
     ]
    ],
    "zh": ""
@@ -339,6 +316,5 @@
  "quiz": [],
  "zhSum": "台北五月高溫破紀錄／戰爭讓零食包裝變成黑白色",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taipei Heat Record & BW Snack Bags"
+ "show": "nb"
 }

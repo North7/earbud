@@ -1,20 +1,18 @@
 {
  "date": "2024-03-01",
- "title": "A Red Panda for Taipei Zoo",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678800/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655313-44100-2-4aa846ee52865201.mp3",
  "dur": 308,
  "zh": "台北市動物園迎接日本來的新動物。牠很可愛還有蓬鬆的火紅色的毛。 牠的名字叫未來，是一隻4歲的小熊貓。小熊貓的壽命大約10到12歲。牠還很年輕，來台灣當小熊貓爸爸。 從四月開始未來就會公開亮相，你可能會看到牠爬樹或吃點心。別忘囉! 拍照不要有閃光燈喔! 全世界的小熊貓每年越來越少，現在已經不到1萬隻了。牠們棲息的樹被砍掉，家園也越來越熱。 你可以做環保幫助地球。記得去看未來的時候，要對牠好一點喔! 台北動物園的小熊貓，四月就可以去拜訪了。 1. small 小的 Look at that poor thing! 你看那個可憐的小東西! Oh my, it’s so small. 天哪，牠好小。 Of course it’s small. It’s a baby bird. 當然小，牠是一隻鳥寶寶。 2. adult 成鳥 I wonder where the adults are. 不知道成鳥在哪裡。 You mean its parents? 你是說牠的爸媽? I think they’re out looking for food.我想出去找食物了。 3. bring 帶來 I do hope they bring back enough food. 我希望牠們帶足夠的食物回來。 That shouldn’t be too hard. 那應該不會太難。 4. something 一些東西 Birds can always find something to eat. 鳥兒總會找到東西吃。 Let’s come back and visit that baby bird again. 我們再回來看那隻小鳥吧。 Yeah, maybe we can see it grow up and fly. 好啊，也許能看到牠長大飛翔。 今天單字很簡短又好用。 small小的 adult成鳥 bring帶來 something一些東西",
  "en": "A Red Panda for Taipei Zoo Taipei Zoo has a new animal from Japan! He's small. He's a fire-colored ball of fur. He's very cute and fluffy! His name is Mirai. He's a red panda! Mirai is four years old. A four-year-old human is a child, but Mirai is not a child. Red pandas live about ten to twelve years. Mirai is a young adult. He’s here to be a dad! Mirai is full of energy. He's excited to meet you! Fan meetings with Mirai start in April. Bring your camera… but no flash, please! Maybe you can see Mirai do something cute! Or maybe you can see him climbing or having a snack. Every year, Mirai has fewer red panda friends in the world. There are less than ten thousand! Their tree homes are cut down. The places they live are getting hotter. And hotter weather is bad for them. You can help by doing good things for the Earth. And when you visit Mirai, be nice to him! Mirai, Taiwan's new red panda, is waiting for you at the Taipei Zoo! ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1. Where is Mirai from? a. China b. India c. Japan 2. How old is Mirai? a. Four b. Ten c. Twelve 3. Which zoo is Mirai at? a. Hsinchu Zoo b. Taipei Zoo c. Shousan Zoo Answers: 1. c 2. a 3. b -- Hosting provided by SoundOn",
+ "rssTitle": "A Red Panda for Taipei Zoo",
+ "title": "A Red Panda for Taipei Zoo",
  "story": [
   {
    "paras": [
     [
      "Taipei Zoo has a new animal from Japan!",
      "He's small.",
-     "He's a fire-colored ball"
-    ],
-    [
-     "of fur.",
+     "He's a fire-colored ball of fur.",
      "He's very cute and fluffy!"
     ]
    ],
@@ -26,14 +24,8 @@
      "His name is Mirai.",
      "He's a red panda!",
      "Mirai is four years old.",
-     "A four-year-old"
-    ],
-    [
-     "human is a child, but Mirai is not a child.",
-     "Red pandas live about ten to"
-    ],
-    [
-     "twelve years.",
+     "A four-year-old human is a child, but Mirai is not a child.",
+     "Red pandas live about ten to twelve years.",
      "Mirai is a young adult.",
      "He's here to be a dad!"
     ]
@@ -45,10 +37,7 @@
     [
      "Mirai is full of energy.",
      "He's excited to meet you!",
-     "Fan meetings with Mirai"
-    ],
-    [
-     "start in April.",
+     "Fan meetings with Mirai start in April.",
      "Bring your camera... but no flash, please!",
      "Maybe you can see"
     ],
@@ -63,15 +52,9 @@
    "paras": [
     [
      "Every year, Mirai has fewer red panda friends in the world.",
-     "There are less"
-    ],
-    [
-     "than ten thousand!",
+     "There are less than ten thousand!",
      "Their tree homes are cut down.",
-     "The places they live are"
-    ],
-    [
-     "getting hotter.",
+     "The places they live are getting hotter.",
      "And hotter weather is bad for them."
     ]
    ],
@@ -81,10 +64,7 @@
    "paras": [
     [
      "You can help by doing good things for the Earth.",
-     "And when you visit Mirai, be"
-    ],
-    [
-     "nice to him!"
+     "And when you visit Mirai, be nice to him!"
     ]
    ],
    "zh": "你可以做環保幫助地球。記得去看未來的時候，要對牠好一點喔!"
@@ -220,6 +200,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "A Red Panda for Taipei Zoo"
+ "show": "nfk"
 }

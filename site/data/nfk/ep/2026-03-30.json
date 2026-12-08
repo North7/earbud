@@ -1,10 +1,12 @@
 {
  "date": "2026-03-30",
- "title": "Man Carries Dogs in His Backpack to Help Them",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117550219/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-27%2F2d3a3db2-fef6-6672-6d97-aa6f68c2b88b.mp3",
  "dur": 315,
  "zh": "狗是很棒的寵物，很多人喜歡帶狗出門散步！美國有一名男子帶狗散步的理由很特別。",
  "en": "Dogs are great pets. Many people have dogs. They take their dogs for walks. But a man in the U.S. also does something else with dogs.",
+ "rssTitle": "Man Carries Dogs in His Backpack to Help Them",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260327NK.mp3",
+ "title": "Man Carries Dogs in His Backpack to Help Them",
  "story": [
   {
    "paras": [
@@ -23,17 +25,11 @@
    "paras": [
     [
      "Every week, this man carries a dog in his backpack.",
-     "There is a new dog every"
-    ],
-    [
-     "time!",
+     "There is a new dog every time!",
      "The man walks.",
      "The dog looks around.",
      "They take the train.",
-     "They go to a"
-    ],
-    [
-     "park.",
+     "They go to a park.",
      "They go to a toy store!"
     ]
    ],
@@ -44,10 +40,7 @@
     [
      "The man does all of this to help the dog.",
      "The dog is not his.",
-     "It lives in a"
-    ],
-    [
-     "place for animals with no homes."
+     "It lives in a place for animals with no homes."
     ]
    ],
    "zh": "他這樣做是為了幫助這些狗。這些狗不是他的，而是住在收容所裡無家可歸的狗。"
@@ -69,10 +62,7 @@
    "paras": [
     [
      "Maybe people will think the dog is funny and nice.",
-     "Maybe someone will give it"
-    ],
-    [
-     "a new home!",
+     "Maybe someone will give it a new home!",
      "The label on the backpack says \"Adopt me.\""
     ]
    ],
@@ -83,10 +73,7 @@
     [
      "The man makes a video of the dog's fun day.",
      "He puts it online.",
-     "Millions of"
-    ],
-    [
-     "people see it.",
+     "Millions of people see it.",
      "And someone adopts the dog!"
     ]
    ],
@@ -211,6 +198,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Man Carries Dogs in His Backpack to Help Them",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260327NK.mp3"
+ "show": "nfk"
 }

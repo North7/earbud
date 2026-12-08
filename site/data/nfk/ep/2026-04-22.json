@@ -1,19 +1,18 @@
 {
  "date": "2026-04-22",
- "title": "Bear Lives Under House",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118793475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-21%2Fa42e8538-9488-d86b-4995-ae125dfdf340.mp3",
  "dur": 334,
  "zh": "美國有很多黑熊住在森林裡。但有一頭熊竟然住在一棟房子的底下！",
  "en": "In the U.S., many black bears live in forests. But one bear lived under a house!",
+ "rssTitle": "Bear Lives Under House",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260421NK.mp3",
+ "title": "Bear Lives Under House",
  "story": [
   {
    "paras": [
     [
      "In the U.S., many black bears live in forests.",
-     "But one bear lived under a"
-    ],
-    [
-     "house!"
+     "But one bear lived under a house!"
     ]
    ],
    "zh": "美國有很多黑熊住在森林裡。但有一頭熊竟然住在一棟房子的底下！"
@@ -27,10 +26,7 @@
     [
      "It found a man's house.",
      "Under the house, it was dark.",
-     "So the bear stayed"
-    ],
-    [
-     "there for more than one month!"
+     "So the bear stayed there for more than one month!"
     ]
    ],
    "zh": "一場森林大火把這頭熊原本的棲息地燒掉了，牠無處可去，最後找到這名男子的房屋。房屋底下的空間很暗，熊熊就在那裏住了一個多月！"
@@ -43,10 +39,7 @@
     ],
     [
      "This bear was about two hundred thirty kilograms.",
-     "When it moved around, it"
-    ],
-    [
-     "broke many things!"
+     "When it moved around, it broke many things!"
     ]
    ],
    "zh": "房子的主人不想要熊住在那裡，牠有230公斤重，在房屋下面活動的時弄壞東西，對房屋或者是主人造成危害。"
@@ -57,10 +50,7 @@
      "The man called for help.",
      "Some people came.",
      "They try to catch bears.",
-     "They"
-    ],
-    [
-     "tried to make the bear come out.",
+     "They tried to make the bear come out.",
      "But the bear stayed under the house."
     ]
    ],
@@ -72,10 +62,7 @@
      "Other people came.",
      "They try to help bears.",
      "One man went under the house!",
-     "He"
-    ],
-    [
-     "went behind the bear!",
+     "He went behind the bear!",
      "And the bear came out!"
     ]
    ],
@@ -227,6 +214,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Bear Lives Under House",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260421NK.mp3"
+ "show": "nfk"
 }

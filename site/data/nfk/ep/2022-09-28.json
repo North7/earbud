@@ -1,10 +1,11 @@
 {
  "date": "2022-09-28",
- "title": "Hawk Keeps People Safe from Pigeon Poo",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655625-44100-1-73f29226171a1e1e.mp3",
  "dur": 332,
  "zh": "這是什麼動物呢？ 你們猜到的是鴿子嗎？猜對了！ 很噁心！鴿子邊飛邊大便，有時候會掉在人的頭上。 在舊金山，有一個人每一個禮拜有三天，會帶他的老鷹去地鐵站。 鴿子怕老鷹，就會飛走！ 這隻老鷹叫 Pac-Man，牠的主人給牠很多食物，所以牠不會吃鴿子。 放出老鷹來嚇走鴿子，這究竟是不是個好主意？ 1. scare away 嚇走 Look, a hawk is coming this way. 你看，一隻老鷹飛過來了。 Uh oh, it's going to scare away the pigeons! 糟糕，牠會把鴿子嚇走！ I'm scared of hawks, too. 我也怕老鷹呢。 2. afraid of 害怕 Why are you so afraid of hawks? 你為什麼這麼怕老鷹？ Are you kidding? Hawks are hunters. 開什麼玩笑，老鷹會打獵。 3. fly away 飛走 Don't worry. It's flying away now. 別擔心，牠飛走了。 So are all the pigeons. 鴿子也都飛走了。 I hope they fly back. 我希望牠們再飛回來。 4. on the ground 在地上 I don't like so much pigeon poop on the ground. 我不喜歡這麼多鴿糞在地上。 Me either. 我也不喜歡。 scare away 嚇走 afraid of 害怕 fly away 飛走 on the ground 在地上",
  "en": "Hey students, do you know what animal this is? Did you guess a pigeon? You see them a lot in parks. Some people like to feed them. Pigeons are okay on the ground. But the trouble with pigeons is that they fly. And when they fly… That's right, they poo! And sometimes that poo lands on people's heads. Yuck! In San Francisco, pigeons poo a lot on people. That's why, in San Francisco, they decided to do something about it. They got a man to bring his hawk! The man and his hawk go to a subway station in San Francisco three days a week. Pigeons are afraid of hawks. They think hawks will eat them. So, when they see a hawk, they get scared and fly away! The hawk's name is Pac-Man. His owner gives Pac-Man lots of food and treats, so Pac-Man doesn't eat the pigeons, he just scares them away. Because of that, he isn't hungry, so he doesn't need to eat the pigeons. But he still scares them away. Which is much better! Nobody likes to get pigeon poo on their head! ________________________________ Vocabulary These are useful phrases. ________________________________ Quiz 1. Why did the subway system hire the man with a hawk? A: To keep people safe from pigeon poo B: To make people laugh C: To get more people to ride the subway 2. What does the hawk do? A: It eats pigeons B: It scares pigeons C: It eats food so pigeons can't get it 3. Why does the man feed the hawk lots of food and treats? A: So it works harder B: So it doesn't bite the man C: So it doesn't eat pigeons Answers 1. A 2. B 3. C -- Hosting provided by SoundOn",
+ "rssTitle": "Hawk Keeps People Safe from Pigeon Poo",
+ "title": "Hawk Keeps People Safe from Pigeon Poo",
  "story": [
   {
    "paras": [
@@ -27,20 +28,11 @@
     [
      "You see them a lot in parks.",
      "Some people like to feed them.",
-     "Pigeons are okay"
-    ],
-    [
-     "on the ground.",
+     "Pigeons are okay on the ground.",
      "But the trouble with pigeons is that they fly.",
-     "And when they"
-    ],
-    [
-     "fly...",
+     "And when they fly...",
      "That's right, they poo!",
-     "And sometimes that poo lands on people's"
-    ],
-    [
-     "heads.",
+     "And sometimes that poo lands on people's heads.",
      "Yuck!"
     ]
    ],
@@ -50,17 +42,11 @@
    "paras": [
     [
      "In San Francisco, pigeons poo a lot on people.",
-     "That's why, in San Francisco,"
-    ],
-    [
-     "they decided to do something about it."
+     "That's why, in San Francisco, they decided to do something about it."
     ],
     [
      "They got a man to bring his hawk!",
-     "The man and his hawk go to a subway station"
-    ],
-    [
-     "in San Francisco three days a week."
+     "The man and his hawk go to a subway station in San Francisco three days a week."
     ]
    ],
    "zh": "在舊金山，有一個人每一個禮拜有三天，會帶他的老鷹去地鐵站。"
@@ -70,10 +56,7 @@
     [
      "Pigeons are afraid of hawks.",
      "They think hawks will eat them.",
-     "So, when they"
-    ],
-    [
-     "see a hawk, they get scared and fly away!"
+     "So, when they see a hawk, they get scared and fly away!"
     ]
    ],
    "zh": "鴿子怕老鷹，就會飛走！"
@@ -82,10 +65,7 @@
    "paras": [
     [
      "The hawk's name is Pac-Man.",
-     "His owner gives Pac-Man lots of food and treats,"
-    ],
-    [
-     "so Pac-Man doesn't eat the pigeons, he just scares them away."
+     "His owner gives Pac-Man lots of food and treats, so Pac-Man doesn't eat the pigeons, he just scares them away."
     ]
    ],
    "zh": "這隻老鷹叫 Pac-Man，牠的主人給牠很多食物，所以牠不會吃鴿子。"
@@ -94,15 +74,9 @@
    "paras": [
     [
      "Because of that, he isn't hungry, so he doesn't need to eat the pigeons.",
-     "But"
-    ],
-    [
-     "he still scares them away.",
+     "But he still scares them away.",
      "Which is much better!",
-     "Nobody likes to get pigeon"
-    ],
-    [
-     "poo on their head!"
+     "Nobody likes to get pigeon poo on their head!"
     ]
    ],
    "zh": ""
@@ -214,6 +188,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Hawk Keeps People Safe from Pigeon Poo"
+ "show": "nfk"
 }

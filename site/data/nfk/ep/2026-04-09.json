@@ -1,19 +1,18 @@
 {
  "date": "2026-04-09",
- "title": "Surprise in Space",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118139474/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-8%2F59adcb72-ec37-0fce-d9d3-5c0b0a8928ee.mp3",
  "dur": 325,
  "zh": "有七位太空人住在距離地球大約四百公里的國際太空站。",
  "en": "Seven astronauts were living on the International Space Station. It is four hundred kilometers above Earth!",
+ "rssTitle": "Surprise in Space",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260408NK.mp3",
+ "title": "Surprise in Space",
  "story": [
   {
    "paras": [
     [
      "Seven astronauts were living on the International Space Station.",
-     "It is four"
-    ],
-    [
-     "hundred kilometers above Earth!"
+     "It is four hundred kilometers above Earth!"
     ]
    ],
    "zh": "有七位太空人住在距離地球大約四百公里的國際太空站。"
@@ -22,10 +21,7 @@
    "paras": [
     [
      "One day, two astronauts got ready to go on a spacewalk.",
-     "On spacewalks,"
-    ],
-    [
-     "astronauts go outside the station.",
+     "On spacewalks, astronauts go outside the station.",
      "They fix things or try new things."
     ]
    ],
@@ -36,10 +32,7 @@
     [
      "But they had a bad surprise.",
      "One astronaut felt very sick!",
-     "They did not go on"
-    ],
-    [
-     "the spacewalk."
+     "They did not go on the spacewalk."
     ]
    ],
    "zh": "但是突然發生意外! 其中一人覺得身體很不舒服，所以他們沒有進行太空漫步。"
@@ -49,10 +42,7 @@
     [
      "The astronauts had trained a lot on Earth.",
      "They were calm.",
-     "They worked"
-    ],
-    [
-     "together.",
+     "They worked together.",
      "They knew what to do."
     ]
    ],
@@ -63,14 +53,8 @@
     [
      "They used a machine.",
      "It looked inside the astronaut's body.",
-     "They talked to"
-    ],
-    [
-     "doctors on Earth.",
-     "The doctors wanted the astronaut to come back to Earth"
-    ],
-    [
-     "soon."
+     "They talked to doctors on Earth.",
+     "The doctors wanted the astronaut to come back to Earth soon."
     ]
    ],
    "zh": "他們用機器檢查那位太空人的身體後，跟在地球的醫生聯絡。醫生說，越快回到地球越好。"
@@ -113,10 +97,7 @@
     [
      "Astronauts train a lot.",
      "They are ready for surprises.",
-     "They can help each"
-    ],
-    [
-     "other in space!"
+     "They can help each other in space!"
     ]
    ],
    "zh": ""
@@ -236,6 +217,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Surprise in Space",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260408NK.mp3"
+ "show": "nfk"
 }

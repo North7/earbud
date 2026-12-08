@@ -1,10 +1,12 @@
 {
  "date": "2025-04-22",
- "title": "The Money-Saving Dam Builders",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101563374/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-21%2Fbfffac10-e195-a603-fbca-9ef762ada6c8.mp3",
  "dur": 335,
  "zh": "人們建築水壩來控制河流的水位。水壩就像一道牆，把河水擋住。有時候水壩的功能是讓雨水不要進入河流。",
  "en": "To keep water in a river, people build walls. These walls are called dams. Dams can also keep water out of rivers.",
+ "rssTitle": "The Money-Saving Dam Builders",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250421NK.mp3",
+ "title": "The Money-Saving Dam Builders",
  "story": [
   {
    "paras": [
@@ -23,19 +25,10 @@
     [
      "A river needed a dam.",
      "Dirty water was going into the river.",
-     "And the land near"
-    ],
-    [
-     "the river was too dry.",
+     "And the land near the river was too dry.",
      "People planned to build dams in the river.",
-     "And they"
-    ],
-    [
-     "planned to make the dry land wet all the time.",
-     "That kind of land is called"
-    ],
-    [
-     "wetlands.",
+     "And they planned to make the dry land wet all the time.",
+     "That kind of land is called wetlands.",
      "Lots of animals live in wetlands."
     ]
    ],
@@ -59,10 +52,7 @@
     [
      "But one day, they were surprised!",
      "They saw dams!",
-     "The dams are where the"
-    ],
-    [
-     "people wanted to build!",
+     "The dams are where the people wanted to build!",
      "They keep the dirty water out!",
      "They make wetlands!"
     ],
@@ -81,10 +71,7 @@
     ],
     [
      "They built the dams in a few days.",
-     "And... they saved the people lots of"
-    ],
-    [
-     "money!"
+     "And... they saved the people lots of money!"
     ]
    ],
    "zh": "河狸就是神祕的水壩工人! 牠們用石頭、泥土和木頭蓋出水壩，最棒的是不用錢!"
@@ -94,10 +81,7 @@
     [
      "The people are happy.",
      "The river is cleaner.",
-     "Many animals live in the"
-    ],
-    [
-     "wetlands.",
+     "Many animals live in the wetlands.",
      "Great job, beavers!"
     ]
    ],
@@ -222,6 +206,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Money-Saving Dam Builders",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250421NK.mp3"
+ "show": "nfk"
 }

@@ -1,101 +1,63 @@
 {
  "date": "2026-09-18",
- "title": "Taiwan’s New Train Line",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125860675/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-17%2Fd0e1e40b-5dba-26ed-4841-70fe914ff144.mp3",
  "dur": 334,
  "zh": "",
  "en": "Taiwan has a lot of train lines. Some go under the ground. Some go very fast. Some go through forests. Some go over rivers. And now, one line goes to places with lots of art! The Sanying Line is in New Taipei. The trains go to Sanxia. Hakka people have lived in Sanxia for a long time.",
+ "rssTitle": "Taiwan's New Train Line",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260917NK.mp3",
+ "title": "Taiwan’s New Train Line",
  "story": [
   {
    "paras": [
     [
      "Taiwan has a lot of train lines.",
      "Some go under the ground.",
-     "Some go very fast."
-    ],
-    [
+     "Some go very fast.",
      "Some go through forests.",
      "Some go over rivers.",
-     "And now, one line goes to"
-    ],
-    [
-     "places with lots of art!"
+     "And now, one line goes to places with lots of art!"
     ],
     [
      "The Sanying Line is in New Taipei.",
      "The trains go to Sanxia.",
-     "Hakka people have"
-    ],
-    [
-     "lived in Sanxia for a long time.",
+     "Hakka people have lived in Sanxia for a long time.",
      "They are famous for dyeing cloth.",
-     "Hey, don't"
-    ],
-    [
-     "worry!",
+     "Hey, don't worry!",
      "Here, \"dye\" means to change the color of something.",
-     "The Hakka dye"
-    ],
-    [
-     "cloth blue.",
+     "The Hakka dye cloth blue.",
      "The color is beautiful!",
-     "Sanxia also has a Hakka museum with Hakka"
-    ],
-    [
-     "art."
+     "Sanxia also has a Hakka museum with Hakka art."
     ],
     [
      "The trains also go to Yingge.",
      "It is famous for ceramics.",
-     "Ceramics are made of"
-    ],
-    [
-     "clay.",
+     "Ceramics are made of clay.",
      "They go into a VERY hot oven!",
-     "There are ceramic bowls, dishes, flower"
-    ],
-    [
-     "vases, art, and more.",
+     "There are ceramic bowls, dishes, flower vases, art, and more.",
      "Yingge also has an art museum."
     ],
     [
      "The Sanying Line has lots of art around it!",
-     "So the new trains have art inside"
-    ],
-    [
-     "them.",
+     "So the new trains have art inside them.",
      "The trains are art museums on wheels!"
     ],
     [
      "One train is all about Hakka.",
-     "It has Hakka flowers, a Hakka river, and other"
-    ],
-    [
-     "important Hakka things.",
+     "It has Hakka flowers, a Hakka river, and other important Hakka things.",
      "Another train is all about Yingge's art.",
-     "It has blue"
-    ],
-    [
-     "for the art museum.",
-     "It has orange for Yingge."
-    ],
-    [
+     "It has blue for the art museum.",
+     "It has orange for Yingge.",
      "It also has yellow for New Taipei!"
     ],
     [
-     "If you take the Sanying Line, maybe you will see the Hakka art or the Yingge"
-    ],
-    [
-     "art.",
+     "If you take the Sanying Line, maybe you will see the Hakka art or the Yingge art.",
      "You will know why the train has art.",
      "You will know about the art."
     ],
     [
      "You can tell your parents what you know.",
-     "They will think you are very smart"
-    ],
-    [
-     "about art!"
+     "They will think you are very smart about art!"
     ]
    ],
    "zh": ""
@@ -211,6 +173,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Taiwan's New Train Line",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260917NK.mp3"
+ "show": "nfk"
 }

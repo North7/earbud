@@ -1,20 +1,19 @@
 {
  "date": "2025-01-14",
- "title": "Exercise is Good for the Brain",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96982719/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-13%2F8ebc2afc-61b0-2c52-51aa-5a6020281374.mp3",
  "dur": 312,
  "zh": "我們都知道運動對身體很好，讓我們更強壯健康，但是你知道運動也會讓腦袋長大嗎？",
  "en": "Exercise is good for our bodies. It helps make us healthy. It helps us fight sickness. It makes our bodies stronger! And it makes our brains bigger too! What?",
+ "rssTitle": "Exercise is Good for the Brain",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250113NK.mp3",
+ "title": "Exercise is Good for the Brain",
  "story": [
   {
    "paras": [
     [
      "Exercise is good for our bodies.",
      "It helps make us healthy.",
-     "It helps us fight"
-    ],
-    [
-     "sickness.",
+     "It helps us fight sickness.",
      "It makes our bodies stronger!",
      "And it makes our brains bigger too!"
     ],
@@ -29,15 +28,9 @@
     [
      "Scientists studied ten thousand people.",
      "The youngest was 18 years old.",
-     "The"
-    ],
-    [
-     "oldest was 97.",
+     "The oldest was 97.",
      "The scientists asked them about exercise.",
-     "How many times a"
-    ],
-    [
-     "week did they exercise?",
+     "How many times a week did they exercise?",
      "How hard did they exercise?"
     ]
    ],
@@ -59,15 +52,9 @@
    "paras": [
     [
      "They also found a little exercise can make brains bigger.",
-     "Exercising two or"
-    ],
-    [
-     "three times a week is good!",
+     "Exercising two or three times a week is good!",
      "People can walk fast or move more.",
-     "They don't"
-    ],
-    [
-     "have to run or exercise hard."
+     "They don't have to run or exercise hard."
     ]
    ],
    "zh": "而且不用很激烈的健身，只要一個星期運動兩三次，像是快走或是多動動，就能幫助腦袋長大。"
@@ -77,10 +64,7 @@
     [
      "Many bigger brains are healthier.",
      "And bigger brains work better!",
-     "This makes"
-    ],
-    [
-     "exercise very important."
+     "This makes exercise very important."
     ]
    ],
    "zh": "比較大的腦袋，反應更快也更健康，所以運動真的很重要！"
@@ -90,14 +74,8 @@
     [
      "So try to exercise, if you can.",
      "It's good for your body and brain.",
-     "Tell your"
-    ],
-    [
-     "parents and grandparents to exercise more, if they can.",
-     "Everybody wants a"
-    ],
-    [
-     "better brain, right?"
+     "Tell your parents and grandparents to exercise more, if they can.",
+     "Everybody wants a better brain, right?"
     ]
    ],
    "zh": ""
@@ -213,6 +191,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Exercise is Good for the Brain",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250113NK.mp3"
+ "show": "nfk"
 }

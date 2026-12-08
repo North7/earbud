@@ -1,23 +1,19 @@
 {
  "date": "2025-11-19",
- "title": "Keelung's Old Shelters Become Happy Places",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111350612/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-18%2F4a90cf94-4cf9-3b8e-beab-8e7301d8aa50.mp3",
  "dur": 321,
  "zh": "以前打仗的時候，基隆需要可以讓人暫時避難的地方。",
  "en": "Narrator: Long ago, Keelung needed shelters for its people. Shelters keep people safe when there is danger. When there is no more danger, people go home.",
+ "rssTitle": "Keelung's Old Shelters Become Happy Places",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251118NK.mp3",
+ "title": "Keelung's Old Shelters Become Happy Places",
  "story": [
   {
    "paras": [
     [
      "Narrator: Long ago, Keelung needed shelters for its people.",
-     "Shelters keep"
-    ],
-    [
-     "people safe when there is danger.",
-     "When there is no more danger, people go"
-    ],
-    [
-     "home."
+     "Shelters keep people safe when there is danger.",
+     "When there is no more danger, people go home."
     ]
    ],
    "zh": "以前打仗的時候，基隆需要可以讓人暫時避難的地方。"
@@ -27,16 +23,10 @@
     [
      "Hmmmm…",
      "What was a good place for these shelters?",
-     "Well, Keelung has many"
-    ],
-    [
-     "hills.",
+     "Well, Keelung has many hills.",
      "Workers made more than six hundred shelters in the hills.",
      "Whoa!",
-     "That's"
-    ],
-    [
-     "a lot!"
+     "That's a lot!"
     ]
    ],
    "zh": "基隆有很多山地！因此，工人在基隆的山區建造了六百多個防空洞，讓大家可以躲起來！"
@@ -46,10 +36,7 @@
     [
      "Some shelters are small.",
      "Three or four people can go in them.",
-     "Some shelters"
-    ],
-    [
-     "are big.",
+     "Some shelters are big.",
      "Many people can go in them."
     ]
    ],
@@ -68,10 +55,7 @@
      "Narrator: They are dark.",
      "Water drips slowly.",
      "There are snakes!",
-     "There are"
-    ],
-    [
-     "spiders!",
+     "There are spiders!",
      "And there are frogs!"
     ],
     [
@@ -88,10 +72,7 @@
     [
      "But people want to use the shelters now.",
      "Schools take kids there.",
-     "Kids learn"
-    ],
-    [
-     "about the shelters.",
+     "Kids learn about the shelters.",
      "One shelter shows art.",
      "One has a restaurant!"
     ]
@@ -102,10 +83,7 @@
    "paras": [
     [
      "At first, the restaurant owner worried.",
-     "Will snakes, spiders, and frogs scare"
-    ],
-    [
-     "people eating there?",
+     "Will snakes, spiders, and frogs scare people eating there?",
      "No!",
      "They laugh!",
      "They say \"Look!",
@@ -119,10 +97,7 @@
     [
      "Some of Keelung's old shelters are not scary now.",
      "They are for learning.",
-     "They"
-    ],
-    [
-     "are for enjoying art and food.",
+     "They are for enjoying art and food.",
      "These shelters are happy places now!"
     ]
    ],
@@ -243,6 +218,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Keelung's Old Shelters Become Happy Places",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251118NK.mp3"
+ "show": "nfk"
 }

@@ -1,25 +1,21 @@
 {
  "date": "2026-02-04",
- "title": "Cleaning Up the Ocean with AI",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114960447/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-3%2F97ed25d7-ce0a-6f10-a475-42a3201b63b8.mp3",
  "dur": 321,
  "zh": "太平洋是世界上最大的海域，垃圾也特別多。垃圾形成的大片漂流物，有四十四個台灣那麼大！",
  "en": "The Pacific Ocean is Earth's biggest ocean. But there is something big and bad there. It is the Great Pacific Garbage Patch. It has a lot of trash. It is as big as forty-four Taiwans!",
+ "rssTitle": "Cleaning Up the Ocean with AI",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260203NK.mp3",
+ "title": "Cleaning Up the Ocean with AI",
  "story": [
   {
    "paras": [
     [
      "The Pacific Ocean is Earth's biggest ocean.",
-     "But there is something big and"
-    ],
-    [
-     "bad there.",
+     "But there is something big and bad there.",
      "It is the Great Pacific Garbage Patch.",
      "It has a lot of trash.",
-     "It"
-    ],
-    [
-     "is as big as forty-four Taiwans!"
+     "It is as big as forty-four Taiwans!"
     ]
    ],
    "zh": "太平洋是世界上最大的海域，垃圾也特別多。垃圾形成的大片漂流物，有四十四個台灣那麼大！"
@@ -40,15 +36,9 @@
     [
      "Sunlight and ocean waves break the plastic.",
      "The plastic doesn't go away.",
-     "But"
-    ],
-    [
-     "the plastic pieces get smaller and smaller.",
+     "But the plastic pieces get smaller and smaller.",
      "Fish and birds eat them.",
-     "They"
-    ],
-    [
-     "think they are eating food."
+     "They think they are eating food."
     ]
    ],
    "zh": "塑膠被海浪分解後不會消失。塑膠會變成很小的微粒，然後被鳥跟魚當成食物吃下肚。"
@@ -72,20 +62,11 @@
     [
      "These people want to catch more trash.",
      "So, they are using AI now.",
-     "It looks at"
-    ],
-    [
-     "lots of information about the ocean.",
+     "It looks at lots of information about the ocean.",
      "It finds trash.",
-     "It tells the boats where"
-    ],
-    [
-     "the trash is.",
+     "It tells the boats where the trash is.",
      "Now the boats can clean up more trash.",
-     "They can make the ocean"
-    ],
-    [
-     "safer for animals."
+     "They can make the ocean safer for animals."
     ]
    ],
    "zh": "現在，他們開始用AI偵測垃圾在海中的位置。有了這個資訊，船隻可以更快的清理垃圾，確保海洋生物的安全！"
@@ -213,6 +194,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Cleaning Up the Ocean with AI",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260203NK.mp3"
+ "show": "nfk"
 }

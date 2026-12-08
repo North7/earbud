@@ -1,25 +1,21 @@
 {
  "date": "2026-09-21",
- "title": "Big Long Snakes on Trains",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125926152/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-18%2F0d0f50f2-6a12-24b9-5d89-ce0568169763.mp3",
  "dur": 352,
  "zh": "眼鏡王蛇是毒蛇，體長可以到3公尺以上，比台灣眼鏡蛇長兩倍，非常危險!",
  "en": "King cobras are big, long snakes. They are three or four meters long. That is longer than two Taiwan cobras! Like Taiwan cobras, they are dangerous! Their venom is very strong and fast. It can kill!",
+ "rssTitle": "Big Long Snakes on Trains",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260918NK.mp3",
+ "title": "Big Long Snakes on Trains",
  "story": [
   {
    "paras": [
     [
      "King cobras are big, long snakes.",
      "They are three or four meters long.",
-     "That is"
-    ],
-    [
-     "longer than two Taiwan cobras!",
+     "That is longer than two Taiwan cobras!",
      "Like Taiwan cobras, they are dangerous!",
-     "Their"
-    ],
-    [
-     "venom is very strong and fast.",
+     "Their venom is very strong and fast.",
      "It can kill!"
     ]
    ],
@@ -29,20 +25,11 @@
    "paras": [
     [
      "King cobras live in cool, wet forests.",
-     "But in India, people were finding some"
-    ],
-    [
-     "in dry places.",
+     "But in India, people were finding some in dry places.",
      "So scientists looked at old news about these snakes.",
-     "They made"
-    ],
-    [
-     "a map.",
+     "They made a map.",
      "It shows where people found the snakes.",
-     "Some king cobras were near"
-    ],
-    [
-     "train stations.",
+     "Some king cobras were near train stations.",
      "Some were IN trains!",
      "But why were they in these places?"
     ]
@@ -64,16 +51,10 @@
      "Rats come.",
      "They eat the food on the ground.",
      "Smaller snakes come.",
-     "They eat the"
-    ],
-    [
-     "rats.",
+     "They eat the rats.",
      "King cobras come.",
      "They eat the rats too.",
-     "They also eat the smaller"
-    ],
-    [
-     "snakes!"
+     "They also eat the smaller snakes!"
     ]
    ],
    "zh": "科學家發現這跟人類的食物有關。旅客在火車上吃東西，引來老鼠跟小型的蛇，這兩種眼鏡王蛇都愛吃。"
@@ -82,10 +63,7 @@
    "paras": [
     [
      "When trains stop, sometimes rats go inside to eat.",
-     "Sometimes king cobras go"
-    ],
-    [
-     "inside too...",
+     "Sometimes king cobras go inside too...",
      "Then the trains go.",
      "Oops!",
      "They go far from cool, wet forests."
@@ -100,14 +78,8 @@
    "paras": [
     [
      "What can help stop king cobras from going inside trains?",
-     "Well, when everyone"
-    ],
-    [
-     "stops leaving food, fewer rats will come!",
-     "And then more king cobras will stay"
-    ],
-    [
-     "in their cool, wet forests."
+     "Well, when everyone stops leaving food, fewer rats will come!",
+     "And then more king cobras will stay in their cool, wet forests."
     ]
    ],
    "zh": ""
@@ -215,6 +187,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Big Long Snakes on Trains",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260918NK.mp3"
+ "show": "nfk"
 }

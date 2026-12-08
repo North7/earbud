@@ -1,20 +1,19 @@
 {
  "date": "2025-10-30",
- "title": "Taiwan's High-Speed Rail Trains Get Quieter",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110373498/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-29%2Fd09c14dc-65b6-6e62-adbf-c66c654a1320.mp3",
  "dur": 318,
  "zh": "台灣高鐵變得更好、更安靜了！",
  "en": "Taiwan's high-speed rail trains are great. They are very fast. And now, these trains are better! Why? They are quieter.",
+ "rssTitle": "Taiwan's High-Speed Rail Trains Get Quieter",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251029NK.mp3",
+ "title": "Taiwan's High-Speed Rail Trains Get Quieter",
  "story": [
   {
    "paras": [
     [
      "Taiwan's high-speed rail trains are great.",
      "They are very fast.",
-     "And now, these"
-    ],
-    [
-     "trains are better!",
+     "And now, these trains are better!",
      "Why?",
      "They are quieter."
     ]
@@ -54,10 +53,7 @@
    "paras": [
     [
      "People can talk on their phones.",
-     "But now they have to talk near the train"
-    ],
-    [
-     "doors.",
+     "But now they have to talk near the train doors.",
      "Why?",
      "The doors are not near the seats."
     ]
@@ -68,10 +64,7 @@
    "paras": [
     [
      "Almost everyone on the train has to talk quietly.",
-     "But moms and dads do not"
-    ],
-    [
-     "have to worry.",
+     "But moms and dads do not have to worry.",
      "It is okay for babies and kids to talk and cry!"
     ]
    ],
@@ -81,10 +74,7 @@
    "paras": [
     [
      "People can see the new rules in high-speed rail stations.",
-     "They can see them"
-    ],
-    [
-     "on the trains.",
+     "They can see them on the trains.",
      "Workers show the rules to loud people too."
     ]
    ],
@@ -94,10 +84,7 @@
    "paras": [
     [
      "These rules are making Taiwan's high-speed rail trains quieter.",
-     "That's great"
-    ],
-    [
-     "for people who want to sleep!"
+     "That's great for people who want to sleep!"
     ]
    ],
    "zh": ""
@@ -217,6 +204,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Taiwan's High-Speed Rail Trains Get Quieter",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251029NK.mp3"
+ "show": "nfk"
 }

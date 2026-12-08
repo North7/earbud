@@ -1,10 +1,11 @@
 {
  "date": "2025-06-30",
- "title": "Taiwan Artist Sculpts Goldfish & Bear Buddies",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/104710748/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-27%2F1d3865d1-e4db-aa90-fa89-7907a6b8d4fb.mp3",
  "dur": 502,
  "zh": "",
  "en": "Hello and welcome back to another episode of News Bites! In today's news, a tiny goldfish made of gold, and a young bear cub learns from people dressed like bears.",
+ "rssTitle": "Taiwan Artist Sculpts Goldfish & Bear Buddies",
+ "title": "Taiwan Artist Sculpts Goldfish & Bear Buddies",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Paz Bueno."
     ],
     [
-     "In today's news, a tiny goldfish made of gold, and a young bear cub learns"
-    ],
-    [
-     "from people dressed like bears."
+     "In today's news, a tiny goldfish made of gold, and a young bear cub learns from people dressed like bears."
     ],
     [
      "Stay tuned for more on those stories, coming up next."
@@ -74,10 +72,7 @@
      "That's smaller than a grain of rice (一粒米)."
     ],
     [
-     "The fish looks like it is swimming in water that's coming from a golden"
-    ],
-    [
-     "faucet (水龍頭)."
+     "The fish looks like it is swimming in water that's coming from a golden faucet (水龍頭)."
     ],
     [
      "Forng-shean worked on this tiny fish for 30 days."
@@ -117,10 +112,7 @@
      "Forng-shean had to use special tools and a microscope."
     ],
     [
-     "He had to work very carefully to make the fish's tiny fins, big eyes, and"
-    ],
-    [
-     "open mouth."
+     "He had to work very carefully to make the fish's tiny fins, big eyes, and open mouth."
     ]
    ],
    "zh": "0.3公分的黃金小金魚有鰭、頭、2隻大眼睛、還有張開的嘴。"
@@ -139,10 +131,7 @@
   {
    "paras": [
     [
-     "You can see this amazing artwork at the Chen Forng-shean Miniature Art Museum"
-    ],
-    [
-     "in New Taipei."
+     "You can see this amazing artwork at the Chen Forng-shean Miniature Art Museum in New Taipei."
     ]
    ],
    "zh": ""
@@ -174,10 +163,7 @@
      "He was only two months old."
     ],
     [
-     "At this age, cubs are with their moms all day, and don't really leave their"
-    ],
-    [
-     "den (巢穴)."
+     "At this age, cubs are with their moms all day, and don't really leave their den (巢穴)."
     ],
     [
      "People looked for his mom for many days."
@@ -226,10 +212,7 @@
      "The baby bear sleeps with a giant teddy bear."
     ],
     [
-     "He also has trees to climb, bugs to eat, and places to hide, just like in the"
-    ],
-    [
-     "forest."
+     "He also has trees to climb, bugs to eat, and places to hide, just like in the forest."
     ]
    ],
    "zh": "照顧員穿上毛皮大衣、手套和熊面具，模仿熊媽媽的模樣，避免小熊對人類產生依賴，希望把小熊養大後野放。",
@@ -289,10 +272,7 @@
      "This goldfish is just 3 millimeters long."
     ],
     [
-     "You can see this amazing artwork at the Chen Forng-shean Miniature Art Museum"
-    ],
-    [
-     "in New Taipei."
+     "You can see this amazing artwork at the Chen Forng-shean Miniature Art Museum in New Taipei."
     ]
    ],
    "zh": "",
@@ -313,16 +293,10 @@
      "The San Diego Humane Society is taking care of the cub."
     ],
     [
-     "The caretakers wear gloves, a fur coat, and a bear mask, because they wanted"
+     "The caretakers wear gloves, a fur coat, and a bear mask, because they wanted the bear to stay wild."
     ],
     [
-     "the bear to stay wild."
-    ],
-    [
-     "They hope the cub will grow strong and live free in the forest when he grows"
-    ],
-    [
-     "up."
+     "They hope the cub will grow strong and live free in the forest when he grows up."
     ]
    ],
    "zh": ""
@@ -354,22 +328,10 @@
      "We hope you had a lot of fun listening in!"
     ],
     [
-     "A big thank you to all the students, teachers, and schools out there, and"
+     "A big thank you to all the students, teachers, and schools out there, and thank you to the K-12 Education Administration of the Ministry of Education, for supporting us and helping us make sure that learning English can be easy for everyone."
     ],
     [
-     "thank you to the K-12 Education Administration of the Ministry of Education,"
-    ],
-    [
-     "for supporting us and helping us make sure that learning English can be easy"
-    ],
-    [
-     "for everyone."
-    ],
-    [
-     "We hope to see you again in September, and in the meantime, have a great"
-    ],
-    [
-     "summer!"
+     "We hope to see you again in September, and in the meantime, have a great summer!"
     ]
    ],
    "zh": ""
@@ -383,6 +345,5 @@
  "quiz": [],
  "zhSum": "雕刻家陳逢顯刻出0.3公分黃金小金魚／照顧員穿「熊裝」照顧小黑熊",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan Artist Sculpts Goldfish & Bear Buddies"
+ "show": "nb"
 }

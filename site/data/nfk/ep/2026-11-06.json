@@ -1,33 +1,26 @@
 {
  "date": "2026-11-06",
- "title": "A Taipei Story with Elephants",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128827863/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F7503aa39-9724-edb1-4528-50e286e88419.mp3",
  "dur": 324,
  "zh": "",
  "en": "Taipei had big parades on two nights. People came from all over Taiwan and the world. Musicians played music. Dancers danced on the street. Three big elephants walked on the street with them! The elephants' heads slowly went up and down. Their big ears slowly moved. A rider sat on each elephant!",
+ "rssTitle": "A Taipei Story with Elephants",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261105NK.mp3",
+ "title": "A Taipei Story with Elephants",
  "story": [
   {
    "paras": [
     [
      "Taipei had big parades on two nights.",
-     "People came from all over Taiwan and"
-    ],
-    [
-     "the world.",
+     "People came from all over Taiwan and the world.",
      "Musicians played music.",
      "Dancers danced on the street."
     ],
     [
      "Three big elephants walked on the street with them!",
-     "The elephants' heads"
-    ],
-    [
-     "slowly went up and down.",
+     "The elephants' heads slowly went up and down.",
      "Their big ears slowly moved.",
-     "A rider sat on each elephant"
-    ],
-    [
-     "!",
+     "A rider sat on each elephant !",
      "18 years ago.",
      "The elephant puppets walked in 30 cities in 8 countries!",
      "Each time, the artists made the parade about the city.",
@@ -73,13 +66,7 @@
      "Lin Wang Answers"
     ],
     [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
+     "1. b 2. c 3. a"
     ]
    ],
    "zh": ""
@@ -90,6 +77,5 @@
   "items": []
  },
  "quiz": [],
- "rssTitle": "A Taipei Story with Elephants",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261105NK.mp3"
+ "show": "nfk"
 }

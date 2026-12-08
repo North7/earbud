@@ -1,10 +1,11 @@
 {
  "date": "2025-04-21",
- "title": "Missing Man Found and Antarctic Sea Creatures",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/101451720/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-18%2Fc25d57f5-1dbf-1eb3-a6cf-0c0f6dccb2c2.mp3",
  "dur": 510,
  "zh": "",
  "en": "In today's news: A missing man is found after more than 20 years, and strange sea creatures found under Antarctic Ice! And in today's Tasty Tidbit…an icy desert. If you have a fun fact, interesting news, or a joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode! We'll see you next time for an exciting new episode of News Bites!",
+ "rssTitle": "Missing Man Found and Antarctic Sea Creatures",
+ "title": "Missing Man Found and Antarctic Sea Creatures",
  "story": [
   {
    "paras": [
@@ -18,13 +19,7 @@
      "And I'm Nancy Sun."
     ],
     [
-     "In today's news:"
-    ],
-    [
-     "A missing man is found after more than 20 years, and strange sea creatures"
-    ],
-    [
-     "found under Antarctic Ice!"
+     "In today's news: A missing man is found after more than 20 years, and strange sea creatures found under Antarctic Ice!"
     ],
     [
      "And in today's Tasty Tidbit…an icy desert."
@@ -47,10 +42,7 @@
      "This can happen for many reasons."
     ],
     [
-     "Maybe they are lost, maybe they are scared, or maybe they don't want to be"
-    ],
-    [
-     "found."
+     "Maybe they are lost, maybe they are scared, or maybe they don't want to be found."
     ],
     [
      "Some missing people come back after a few days."
@@ -102,10 +94,7 @@
      "They talked to his wife and got more details."
     ],
     [
-     "Then, they asked the court to cancel the death certificate"
-    ],
-    [
-     "(法院取消了他的死亡證明)."
+     "Then, they asked the court to cancel the death certificate (法院取消了他的死亡證明)."
     ],
     [
      "The man told police he stayed in temples and did small repair jobs."
@@ -139,10 +128,7 @@
      "Some live deep in the ocean, in cold and dark places."
     ],
     [
-     "Others live in places that are hard to reach, like under ice or in deep"
-    ],
-    [
-     "forests."
+     "Others live in places that are hard to reach, like under ice or in deep forests."
     ],
     [
      "Scientists are still discovering new species (新的生物物種) every year."
@@ -164,10 +150,7 @@
   {
    "paras": [
     [
-     "When it moved away, it left behind a part of the ocean that no one had seen"
-    ],
-    [
-     "before (露出了一塊從來沒人看過的海底)."
+     "When it moved away, it left behind a part of the ocean that no one had seen before (露出了一塊從來沒人看過的海底)."
     ],
     [
      "Scientists were very excited to explore this new place."
@@ -197,10 +180,7 @@
      "Some of these animals may only live in Antarctica."
     ],
     [
-     "The sea has been cut off (被隔離) from the rest of the world for millions of"
-    ],
-    [
-     "years."
+     "The sea has been cut off (被隔離) from the rest of the world for millions of years."
     ],
     [
      "That makes it special."
@@ -226,10 +206,7 @@
   {
    "paras": [
     [
-     "They hope to learn more about how the Earth is changing, and how to protect"
-    ],
-    [
-     "these deep-sea creatures."
+     "They hope to learn more about how the Earth is changing, and how to protect these deep-sea creatures."
     ]
    ],
    "zh": ""
@@ -243,10 +220,7 @@
      "A man in Changhua ran away in 2001 because he had too much debt."
     ],
     [
-     "His family thought he was dead, and the court gave him a death certificate in"
-    ],
-    [
-     "2008."
+     "His family thought he was dead, and the court gave him a death certificate in 2008."
     ],
     [
      "Last year, police found him at a hospital in Tamsui."
@@ -267,10 +241,7 @@
      "And,"
     ],
     [
-     "A big iceberg broke off from Antarctica and showed part of the ocean no one"
-    ],
-    [
-     "had seen before."
+     "A big iceberg broke off from Antarctica and showed part of the ocean no one had seen before."
     ],
     [
      "Scientists used a robot to look under the ice and found many sea animals."
@@ -287,10 +258,7 @@
   {
    "paras": [
     [
-     "When you think of a desert, you probably think of a hot, sandy place like the"
-    ],
-    [
-     "Sahara."
+     "When you think of a desert, you probably think of a hot, sandy place like the Sahara."
     ],
     [
      "But did you know that Antarctica is also a desert?"
@@ -323,13 +291,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, interesting news, or a joke you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, interesting news, or a joke you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -346,6 +308,5 @@
  "quiz": [],
  "zhSum": "失蹤二十三年 男子被發現還活著／南極冰下發現奇特的海洋生物",
  "k": 2,
- "show": "nb",
- "rssTitle": "Missing Man Found and Antarctic Sea Creatures"
+ "show": "nb"
 }

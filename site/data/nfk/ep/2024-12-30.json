@@ -1,29 +1,22 @@
 {
  "date": "2024-12-30",
- "title": "Japanese Satellite Surprise",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96314774/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-27%2F7c5196cb-d642-702c-e692-feab8202459d.mp3",
  "dur": 319,
  "zh": "人造衛星繞著地球轉，它們有很多任務！像是拍攝太空跟地球的照片、把電話轉接到世界各地、幫助我們做天氣預報等等。",
  "en": "Japanese Satellite Surprise Manmade satellites go around the Earth. Some take pictures of things in space. Some take pictures of the Earth. Some help us know how to go somewhere. Some help us know about the weather. Some send phone calls to different places. Satellites are important!",
+ "rssTitle": "Japanese Satellite Surprise",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241227NK.mp3",
+ "title": "Japanese Satellite Surprise",
  "story": [
   {
    "paras": [
     [
      "Manmade satellites go around the Earth.",
-     "Some take pictures of things in"
-    ],
-    [
-     "space.",
+     "Some take pictures of things in space.",
      "Some take pictures of the Earth.",
-     "Some help us know how to go"
-    ],
-    [
-     "somewhere.",
+     "Some help us know how to go somewhere.",
      "Some help us know about the weather.",
-     "Some send phone calls to"
-    ],
-    [
-     "different places.",
+     "Some send phone calls to different places.",
      "Satellites are important!"
     ]
    ],
@@ -33,10 +26,7 @@
    "paras": [
     [
      "Satellites work in very hot sunlight and very cold darkness.",
-     "So they are made"
-    ],
-    [
-     "of metal and other strong things."
+     "So they are made of metal and other strong things."
     ]
    ],
    "zh": "因為衛星要在很強的太陽光裡，或是非常低的溫度中工作，所以它們通常是金屬或是其他比較堅固的東西做的。"
@@ -73,10 +63,7 @@
    "paras": [
     [
      "The scientists used a very strong wood.",
-     "This wood was also used to hold"
-    ],
-    [
-     "samurai swords!",
+     "This wood was also used to hold samurai swords!",
      "Two woodworkers made the wood parts."
     ]
    ],
@@ -86,10 +73,7 @@
    "paras": [
     [
      "Now this wooden satellite is going around the Earth for six months.",
-     "The"
-    ],
-    [
-     "scientists want to see what happens."
+     "The scientists want to see what happens."
     ]
    ],
    "zh": "現在這個衛星已經環繞地球六個月了，科學家們都很好奇之後會發生甚麼事。"
@@ -98,10 +82,7 @@
    "paras": [
     [
      "One day people will live on the moon.",
-     "The Japanese scientists wanted to grow"
-    ],
-    [
-     "trees there.",
+     "The Japanese scientists wanted to grow trees there.",
      "Maybe people will make wooden satellites there too!"
     ]
    ],
@@ -218,6 +199,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Japanese Satellite Surprise",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241227NK.mp3"
+ "show": "nfk"
 }

@@ -44,14 +44,8 @@
     [
      "A claw machine looks like a big glass box.",
      "There's always a prize in it!",
-     "The"
-    ],
-    [
-     "prize can be a toy, candy, or sometimes something expensive!",
-     "Players can win"
-    ],
-    [
-     "a cell phone from some claw machines!"
+     "The prize can be a toy, candy, or sometimes something expensive!",
+     "Players can win a cell phone from some claw machines!"
     ]
    ],
    "zh": "我要去玩夾娃娃機。它像個大玻璃櫃，獎品有玩具、糖果，還可能有很貴的東西，像是手機！"
@@ -60,10 +54,7 @@
    "paras": [
     [
      "To win a prize, a player picks it up with a claw.",
-     "The claw is a metal robot"
-    ],
-    [
-     "hand.",
+     "The claw is a metal robot hand.",
      "Picking up the prize sounds easy doesn't it?",
      "But it's very hard!"
     ]
@@ -76,10 +67,7 @@
      "A boy played a claw machine.",
      "But he didn't win.",
      "What did he do then?",
-     "He"
-    ],
-    [
-     "climbed inside it.",
+     "He climbed inside it.",
      "He wanted to take the prize!"
     ],
     [
@@ -103,10 +91,7 @@
      "Hmm …",
      "I want a prize too.",
      "But I won't climb inside!",
-     "I'll play the right"
-    ],
-    [
-     "way… wish me luck!"
+     "I'll play the right way… wish me luck!"
     ]
    ],
    "zh": ""

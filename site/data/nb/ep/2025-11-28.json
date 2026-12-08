@@ -1,10 +1,11 @@
 {
  "date": "2025-11-28",
- "title": "Big AI Brain & Surfboard Thief",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/111785813/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-27%2Fcade439d-839f-cbb6-bd57-c24f513c1dd6.mp3",
  "dur": 482,
  "zh": "",
  "en": "Hello there! Come and dig into this fresh new episode of News Bites! Coming up today: Google opens an AI engineering center in Taiwan, and surfing otters! And in today's News Flash: engineering! Stay tuned for more on those stories, coming up next.",
+ "rssTitle": "Big AI Brain & Surfboard Thief",
+ "title": "Big AI Brain & Surfboard Thief",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "Coming up today: Google opens an AI engineering center in Taiwan, and surfing"
-    ],
-    [
-     "otters!"
+     "Coming up today: Google opens an AI engineering center in Taiwan, and surfing otters!"
     ],
     [
      "And in today's News Flash: engineering!"
@@ -39,23 +37,16 @@
      "Google is one of the biggest tech companies (科技公司) in the world."
     ],
     [
-     "It started with a search engine (搜尋引擎), but now it does much more."
-    ],
-    [
+     "It started with a search engine (搜尋引擎), but now it does much more.",
      "Google makes Android phones, Chrome, Gmail, YouTube, Maps, and even AI tools."
     ],
     [
-     "Its offices and data centers (資料中心) are in many countries."
-    ],
-    [
+     "Its offices and data centers (資料中心) are in many countries.",
      "And one very important place for Google is…",
      "Taiwan."
     ],
     [
-     "On November 20th, Google opened a new AI hardware center (AI 硬體中心) in"
-    ],
-    [
-     "Taipei."
+     "On November 20th, Google opened a new AI hardware center (AI 硬體中心) in Taipei."
     ],
     [
      "It is Google's biggest center of this kind outside the United States."
@@ -71,51 +62,25 @@
   {
    "paras": [
     [
-     "In this center, engineers (工程師) in Taiwan design and test machines for AI."
+     "In this center, engineers (工程師) in Taiwan design and test machines for AI.",
+     "After that, Google sends these designs to data centers around the world.",
+     "These data centers help run (運作) Google search, maps, and many other services that billions of people use."
     ],
     [
-     "After that, Google sends these designs to data centers around the world."
-    ],
-    [
-     "These data centers help run (運作) Google search, maps, and many other"
-    ],
-    [
-     "services that billions of people use."
-    ],
-    [
-     "Google says Taiwan is a great place for this work."
-    ],
-    [
-     "Taiwan has strong engineers and good factories."
-    ],
-    [
-     "There is also a Google data center in Changhua, in central Taiwan."
-    ],
-    [
+     "Google says Taiwan is a great place for this work.",
+     "Taiwan has strong engineers and good factories.",
+     "There is also a Google data center in Changhua, in central Taiwan.",
      "This helps Google work faster and solve hard problems more quickly."
     ],
     [
-     "A Google manager said this new office is not just one building."
-    ],
-    [
-     "It is part of an \"ecosystem\" (生態系統) in Taiwan."
-    ],
-    [
+     "A Google manager said this new office is not just one building.",
+     "It is part of an \"ecosystem\" (生態系統) in Taiwan.",
      "That means many companies and workers are connected and help each other."
     ],
     [
-     "President Lai Ching-te joined the opening (開幕活動)."
-    ],
-    [
-     "He said this shows Google trusts Taiwan and wants to keep investing here"
-    ],
-    [
-     "(在台灣投資)."
-    ],
-    [
-     "He also said Taiwan is an important part of the world tech industry."
-    ],
-    [
+     "President Lai Ching-te joined the opening (開幕活動).",
+     "He said this shows Google trusts Taiwan and wants to keep investing here (在台灣投資).",
+     "He also said Taiwan is an important part of the world tech industry.",
      "It is also an important place for safe AI."
     ]
    ],
@@ -127,46 +92,26 @@
      "Otters (水獺) look cute and soft, but they are also very smart animals."
     ],
     [
-     "Sea otters (海獺) can use rocks as tools to open clams (蛤蜊)."
-    ],
-    [
+     "Sea otters (海獺) can use rocks as tools to open clams (蛤蜊).",
      "They can learn fast and remember things well."
     ],
     [
-     "Sometimes, their smart ideas are a little bit naughty (調皮)."
-    ],
-    [
+     "Sometimes, their smart ideas are a little bit naughty (調皮).",
      "They can play tricks to get food or get attention."
     ],
     [
-     "And in the U.S., one very clever (聰明的) otter has a new idea… it wants to"
+     "And in the U.S., one very clever (聰明的) otter has a new idea… it wants to surf (衝浪)!"
     ],
     [
-     "surf (衝浪)!"
+     "In October, surfers (衝浪客) in California had a big surprise.",
+     "At a famous surf spot (衝浪點) called Steamer Lane, a sea otter decided it wanted to surf too."
     ],
     [
-     "In October, surfers (衝浪客) in California had a big surprise."
-    ],
-    [
-     "At a famous surf spot (衝浪點) called Steamer Lane, a sea otter decided it"
-    ],
-    [
-     "wanted to surf too."
-    ],
-    [
-     "A 21-year-old surfer named Isabella was on her board (板子) when she felt a"
-    ],
-    [
-     "small bite on her foot."
-    ],
-    [
+     "A 21-year-old surfer named Isabella was on her board (板子) when she felt a small bite on her foot.",
      "She fell into the water."
     ],
     [
-     "When she looked up, the otter was sitting on her surfboard like it owned the"
-    ],
-    [
-     "place."
+     "When she looked up, the otter was sitting on her surfboard like it owned the place."
     ]
    ],
    "zh": "那隻海獺已經坐在她的衝浪板上，好像那塊板是牠的。",
@@ -179,43 +124,19 @@
   {
    "paras": [
     [
-     "The otter was big, round, and very fluffy (毛茸茸)."
+     "The otter was big, round, and very fluffy (毛茸茸).",
+     "Isabella was not badly hurt, but the otter did not want to leave.",
+     "A marine safety officer (海上救生人員) helped her swim back to shore and later got the board back from the otter."
     ],
     [
-     "Isabella was not badly hurt, but the otter did not want to leave."
-    ],
-    [
-     "A marine safety officer (海上救生人員) helped her swim back to shore and"
-    ],
-    [
-     "later got the board back from the otter."
-    ],
-    [
-     "People in the area say this is not the first time."
-    ],
-    [
-     "Some otters near California's coast have learned that humans are not very"
-    ],
-    [
-     "scary."
-    ],
-    [
+     "People in the area say this is not the first time.",
+     "Some otters near California's coast have learned that humans are not very scary.",
      "One famous otter, called 841, has stolen surfboards before."
     ],
     [
-     "Experts are worried."
-    ],
-    [
-     "When people get too close to sea otters, the animals become less wild"
-    ],
-    [
-     "(不那麼野生) and more tired."
-    ],
-    [
-     "They need a lot of energy (體力) for swimming and hunting, and they also need"
-    ],
-    [
-     "quiet places to rest and raise their babies."
+     "Experts are worried.",
+     "When people get too close to sea otters, the animals become less wild (不那麼野生) and more tired.",
+     "They need a lot of energy (體力) for swimming and hunting, and they also need quiet places to rest and raise their babies."
     ]
    ],
    "zh": ""
@@ -226,16 +147,10 @@
      "So, in today's News Bites:"
     ],
     [
-     "Google opened its biggest AI hardware center outside the U.S. in Taipei,"
+     "Google opened its biggest AI hardware center outside the U.S. in Taipei, showing that Taiwan is very important for world technology and safe AI."
     ],
     [
-     "showing that Taiwan is very important for world technology and safe AI."
-    ],
-    [
-     "Engineers in Taiwan will design and test AI machines that help run Google"
-    ],
-    [
-     "services used by billions of people."
+     "Engineers in Taiwan will design and test AI machines that help run Google services used by billions of people."
     ]
    ],
    "zh": "",
@@ -247,16 +162,10 @@
   {
    "paras": [
     [
-     "And, in California, a very bold sea otter jumped onto a surfer's board and"
+     "And, in California, a very bold sea otter jumped onto a surfer's board and would not give it back."
     ],
     [
-     "would not give it back."
-    ],
-    [
-     "Experts say sea otters are cute but wild animals, so people should stay far"
-    ],
-    [
-     "away and let them rest, hunt, and raise their babies in peace."
+     "Experts say sea otters are cute but wild animals, so people should stay far away and let them rest, hunt, and raise their babies in peace."
     ]
    ],
    "zh": ""
@@ -317,6 +226,5 @@
  "quiz": [],
  "zhSum": "Google 的 AI 大腦搬進台北／意想不到的衝浪板小偷",
  "k": 2,
- "show": "nb",
- "rssTitle": "Big AI Brain & Surfboard Thief"
+ "show": "nb"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-12-22",
- "title": "Cyberbullying & Banning Social Media",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/112867732/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-19%2F6e0c5471-d413-0e1d-5799-7d5e578ed43f.mp3",
  "dur": 516,
  "zh": "",
  "en": "Hello! Welcome back to another episode of News Bites. Coming up today: Almost 19% of students are cyberbullied in Taiwan, and Australia bans social media for young teens. And in today's News Flash: What does it mean to sue someone?",
+ "rssTitle": "Cyberbullying & Banning Social Media",
+ "title": "Cyberbullying & Banning Social Media",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Nancy Sun."
     ],
     [
-     "Coming up today: Almost 19% of students are cyberbullied in Taiwan, and"
-    ],
-    [
-     "Australia bans social media for young teens."
+     "Coming up today: Almost 19% of students are cyberbullied in Taiwan, and Australia bans social media for young teens."
     ],
     [
      "And in today's News Flash: What does it mean to sue someone?"
@@ -225,19 +223,13 @@
      "Many people do not agree with this law."
     ],
     [
-     "Some teens say social media helps them stay connected with friends"
-    ],
-    [
-     "(和朋友保持聯繫)."
+     "Some teens say social media helps them stay connected with friends (和朋友保持聯繫)."
     ],
     [
      "Others say it helps them find support (提供支持和陪伴)."
     ],
     [
-     "Some experts say teaching safe online use (安全使用網路) is better than"
-    ],
-    [
-     "banning accounts."
+     "Some experts say teaching safe online use (安全使用網路) is better than banning accounts."
     ],
     [
      "They worry kids will lie about their age (謊報年齡)."
@@ -289,10 +281,7 @@
      "Many students use social media every day, and bullying now happens online."
     ],
     [
-     "Girls are affected more often, and many students stay silent when they see"
-    ],
-    [
-     "bullying."
+     "Girls are affected more often, and many students stay silent when they see bullying."
     ],
     [
      "Parents who listen and show care can help reduce cyberbullying."
@@ -333,10 +322,7 @@
      "To sue means to take legal action against someone in court."
     ],
     [
-     "People sue when they believe their rights were broken or when they were"
-    ],
-    [
-     "treated unfairly."
+     "People sue when they believe their rights were broken or when they were treated unfairly."
     ],
     [
      "For example, a person may sue a company for unsafe products."
@@ -362,13 +348,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -385,6 +365,5 @@
  "quiz": [],
  "zhSum": "霸凌不會下線／澳洲禁止兒少使用社群媒體",
  "k": 2,
- "show": "nb",
- "rssTitle": "Cyberbullying & Banning Social Media"
+ "show": "nb"
 }

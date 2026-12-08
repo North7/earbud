@@ -1,10 +1,11 @@
 {
  "date": "2023-12-15",
- "title": "New York City's Flying Taxis",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679024/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655558-44100-2-610ae7b8ffc031ff.mp3",
  "dur": 314,
  "zh": "沒有人喜歡塞車。塞車的時候，車輛很緩慢地移動。這樣會製造很多噪音、廢氣。駕駛也容易生氣，一直按喇叭。 我們如何避免慢吞吞，臭烘烘，而且吵鬧的塞車呢? 好消息! 紐約有新的電動計程車，沒有廢氣，還不會塞車。為什麼呢?因為這些計程車會飛ㄟ! 空中計程車看起來像大型的無人機， 裡面有汽車座椅，還有六個螺旋槳。 空中計程車可以飛上下、左右、往前、還往後。 空中計程車可以搭載一名駕駛跟四位乘客。從機場到市中心只需要7分鐘，比汽車快得多。 空中計程車可能成為未來最受歡迎的交通工具。 1. fly 飛 I can’t wait for these taxis to come here! 我簡直等不及這些計程車來這裡了。 Yeah, imagine seeing them flying outside the office window. 對啊，想像一下它們就在辦公室外面飛。 2. electric 電力的 They look just like helicopters. 它們很像直升機。 But they’re electric, so very quiet. 不過是用電力，所以很安靜。 3. up and down 上上下下 There will be traffic jams in the air! 會發生空中塞車! No, because they can go up and down, left and right. 不會，因為它們可以上上下下，左左右右。 4. easier 比較容易的 You really like to take a flying taxi, don’t you? 你真的會很想搭空中計程車，對吧? I do. It will make my life so much easier! 對啊，會讓我的生活輕鬆得多。 Fly飛 electric 電力的 up and down上上下下 easier 比較容易的",
  "en": "New York City’s Flying Taxis Nobody likes sitting in traffic! Cars, buses, and trucks move very slowly. They make lots of bad smells, dirty air, and noise! People get angry. They honk their horns. How can we get away from all that slow, stinky, noisy traffic? There's great news! New taxis are coming to New York City. They’re electric, so they don’t make bad smells or dirty air. And they never sit in traffic… Why? Because these taxis can fly! Electric air taxis look like very big drones with car seats! They fly with six small propellers.* *These make flying easier. Electric air taxis can fly in all directions. They can go up and down,left and right,to the front and to the back! Electric air taxis can carry a pilot and four passengers. These air taxis are fast. They take seven minutes to fly from the airport to the middle of the city. That's much, much faster than driving! Do you want to fly an electric air taxi in New York City one day? It will be love at first flight! Vocabulary Do you like the idea of flying taxis? Quiz 1. What’s slow, stinky, and noisy? a. Traffic b. The new taxis c. Car seats 2. Why don’t these taxis sit in traffic? a. They drive fast. b. They fly. c. They go left and right. 3. How many passengers can these taxis carry? a. Four b. Five c. Seven Answers: 1. a 2. b 3. a -- Hosting provided by SoundOn",
+ "rssTitle": "New York City’s Flying Taxis",
+ "title": "New York City's Flying Taxis",
  "story": [
   {
    "paras": [
@@ -15,10 +16,7 @@
     [
      "They make lots of bad smells, dirty air, and noise!",
      "People get angry.",
-     "They"
-    ],
-    [
-     "honk their horns."
+     "They honk their horns."
     ]
    ],
    "zh": "沒有人喜歡塞車。塞車的時候，車輛很緩慢地移動。這樣會製造很多噪音、廢氣。駕駛也容易生氣，一直按喇叭。"
@@ -36,10 +34,7 @@
     [
      "There's great news!",
      "New taxis are coming to New York City.",
-     "They're electric,"
-    ],
-    [
-     "so they don't make bad smells or dirty air.",
+     "They're electric, so they don't make bad smells or dirty air.",
      "And they never sit in traffic…"
     ],
     [
@@ -53,10 +48,7 @@
    "paras": [
     [
      "Electric air taxis look like very big drones with car seats!",
-     "They fly with"
-    ],
-    [
-     "six small propellers.",
+     "They fly with six small propellers.",
      "These make flying easier."
     ]
    ],
@@ -66,10 +58,7 @@
    "paras": [
     [
      "Electric air taxis can fly in all directions.",
-     "They can go up and down, left"
-    ],
-    [
-     "and right, to the front and to the back!"
+     "They can go up and down, left and right, to the front and to the back!"
     ]
    ],
    "zh": "空中計程車可以飛上下、左右、往前、還往後。"
@@ -78,14 +67,8 @@
    "paras": [
     [
      "Electric air taxis can carry a pilot and four passengers.",
-     "These air taxis are"
-    ],
-    [
-     "fast.",
-     "They take seven minutes to fly from the airport to the middle of the"
-    ],
-    [
-     "city.",
+     "These air taxis are fast.",
+     "They take seven minutes to fly from the airport to the middle of the city.",
      "That's much, much faster than driving!"
     ]
    ],
@@ -95,10 +78,7 @@
    "paras": [
     [
      "Do you want to fly an electric air taxi in New York City one day?",
-     "It will be"
-    ],
-    [
-     "love at first flight!"
+     "It will be love at first flight!"
     ]
    ],
    "zh": ""
@@ -226,6 +206,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "New York City’s Flying Taxis"
+ "show": "nfk"
 }

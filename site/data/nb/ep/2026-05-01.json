@@ -1,10 +1,11 @@
 {
  "date": "2026-05-01",
- "title": "Taipei Zoo Bears and Teen Treasure Storage",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/119267910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-30%2F614439d4-efe4-d6af-5d2a-f09b2106dbc1.mp3",
  "dur": 517,
  "zh": "",
  "en": "In today's News Bites: Taiwan sends its last two Malayan sun bears to Japan and a 17-year-old boy finds treasures in abandoned stuff. And in today’s News Flash: abandon! If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Bite-sized Break to newsbites@icrt.com.tw, and you might hear it at the end of an episode! We'll see you next time for an exciting new episode of News Bites!",
+ "rssTitle": "Taipei Zoo Bears and Teen Treasure Storage",
+ "title": "Taipei Zoo Bears and Teen Treasure Storage",
  "story": [
   {
    "paras": [
@@ -17,17 +18,8 @@
     ],
     [
      "I'm Nancy Sun.",
-     "Coming"
-    ],
-    [
-     "up next in today's news: Taiwan sends its last two Malayan sun bears to Japan"
-    ],
-    [
-     "and a 17-year-old boy finds treasures in abandoned stuff.",
-     "And"
-    ],
-    [
-     "in today's News Flash: abandon"
+     "Coming up next in today's news: Taiwan sends its last two Malayan sun bears to Japan and a 17-year-old boy finds treasures in abandoned stuff.",
+     "And in today's News Flash: abandon"
     ],
     [
      "! you've visited Taipei Zoo, maybe you've seen their Malayan sun bears , siblings Missy Bear and Xiong Ba.",
@@ -68,13 +60,7 @@
      "The Japanese zoo will find mates for the two bears."
     ],
     [
-     "Maybe one day we'll hear about baby Malayan sun bears in Japan!"
-    ],
-    [
-     "____________________________________________________________ Seventeen-year-old"
-    ],
-    [
-     "boy finds treasures in abandoned stuff Stuff (stuff).",
+     "Maybe one day we'll hear about baby Malayan sun bears in Japan! ____________________________________________________________ Seventeen-year-old boy finds treasures in abandoned stuff Stuff (stuff).",
      "Do you have lots of stuff?",
      "Some of us have too much.",
      "But we have a hard time throwing it away.",
@@ -133,13 +119,7 @@
     ],
     [
      "IUCN says these bears are vulnerable.",
-     "By sending its bears to Japan, Taipei Zoo is helping to"
-    ],
-    [
-     "save Malayan sun"
-    ],
-    [
-     "bears.",
+     "By sending its bears to Japan, Taipei Zoo is helping to save Malayan sun bears.",
      "But he is learning there is more to life than money and stuff. ____________________________________________________________ News Flash In today's News Flash, our vocabulary word is \"abandon\"!",
      "\"Abandon\" means to leave something, somewhere, or someone, usually forever.",
      "For example: Renters abandon their stuff in storage facilities for many reasons .",
@@ -166,6 +146,5 @@
  "quiz": [],
  "zhSum": "",
  "k": 0,
- "show": "nb",
- "rssTitle": "Taipei Zoo Bears and Teen Treasure Storage"
+ "show": "nb"
 }

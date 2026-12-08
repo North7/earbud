@@ -1,10 +1,12 @@
 {
  "date": "2026-10-02",
- "title": "An Inside Night Market Open During the Day",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126619887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F9112a3af-49e6-34de-d719-c80e91d44257.mp3",
  "dur": 327,
  "zh": "",
  "en": "Do you like night markets? They are loud. They have a lot of people. But they also have a lot of tasty food. You can have popcorn chicken, egg cake, and much more! There is food everywhere you go at night markets!",
+ "rssTitle": "An Inside Night Market Open During the Day",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261001NK.mp3",
+ "title": "An Inside Night Market Open During the Day",
  "story": [
   {
    "paras": [
@@ -12,87 +14,48 @@
      "Do you like night markets?",
      "They are loud.",
      "They have a lot of people.",
-     "But they"
-    ],
-    [
-     "also have a lot of tasty food.",
-     "You can have popcorn chicken, egg cake, and"
-    ],
-    [
-     "much more!",
+     "But they also have a lot of tasty food.",
+     "You can have popcorn chicken, egg cake, and much more!",
      "There is food everywhere you go at night markets!"
     ],
     [
      "Taoyuan Airport is the biggest airport in Taiwan.",
      "It is loud too.",
-     "It also has"
-    ],
-    [
-     "a lot of people.",
-     "About seventy thousand people get on planes here every day!"
-    ],
-    [
+     "It also has a lot of people.",
+     "About seventy thousand people get on planes here every day!",
      "Many of them are from other countries.",
      "They love visiting Taiwan.",
-     "And they"
-    ],
-    [
-     "love Taiwan's night markets!"
+     "And they love Taiwan's night markets!"
     ],
     [
      "Now there is a night market inside this airport.",
-     "It is open during the day"
-    ],
-    [
-     "too.",
+     "It is open during the day too.",
      "People can go to it and then get on their plane!",
-     "It makes waiting at the"
-    ],
-    [
-     "airport fun!"
+     "It makes waiting at the airport fun!"
     ],
     [
      "But wait…how can a night market be inside an airport?",
-     "Night markets are"
-    ],
-    [
-     "outside.",
+     "Night markets are outside.",
      "And they are open at night.",
      "They are not open during the day!"
     ],
     [
      "Well, this night market is not a real one.",
-     "But people have a good time there!"
-    ],
-    [
-     "They take pictures with a very big chicken leg, grilled corn, or bubble tea."
-    ],
-    [
+     "But people have a good time there!",
+     "They take pictures with a very big chicken leg, grilled corn, or bubble tea.",
      "But they cannot eat or drink them.",
      "These are also not real!",
-     "But people CAN"
-    ],
-    [
-     "eat a real egg cake... for free!"
+     "But people CAN eat a real egg cake... for free!"
     ],
     [
      "This night market has games too.",
-     "One game has pictures of some night market"
-    ],
-    [
-     "foods.",
+     "One game has pictures of some night market foods.",
      "It shows people where they can buy these foods in the airport.",
-     "People"
-    ],
-    [
-     "can also make art about night markets... for free!"
+     "People can also make art about night markets... for free!"
     ],
     [
      "This fun night market ends on the eighteenth.",
-     "It is making people leave"
-    ],
-    [
-     "Taiwan with a big smile!"
+     "It is making people leave Taiwan with a big smile!"
     ]
    ],
    "zh": ""
@@ -200,6 +163,5 @@
    "a": 2
   }
  ],
- "rssTitle": "An Inside Night Market Open During the Day",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261001NK.mp3"
+ "show": "nfk"
 }

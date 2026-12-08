@@ -1,10 +1,11 @@
 {
  "date": "2025-10-21",
- "title": "K9 Rescue Team & Pedaling Up Paris",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/109916916/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-21%2F19f26671-0996-4eeb-23fe-93187d71ad48.mp3",
  "dur": 484,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites, a search dog team reaches a new milestone, and a cyclist rides up high in Paris. And in this episode's News Flash, a word for a big moment.",
+ "rssTitle": "K9 Rescue Team & Pedaling Up Paris",
+ "title": "K9 Rescue Team & Pedaling Up Paris",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "In this episode of News Bites, a search dog team reaches a new milestone, and"
-    ],
-    [
-     "a cyclist rides up high in Paris."
+     "In this episode of News Bites, a search dog team reaches a new milestone, and a cyclist rides up high in Paris."
     ],
     [
      "And in this episode's News Flash, a word for a big moment."
@@ -41,16 +39,10 @@
      "Have you ever met a super smart dog who can find people who are lost?"
     ],
     [
-     "Well, meet April, the search dog, and her human partner Lu Hung-en (盧弘恩)"
+     "Well, meet April, the search dog, and her human partner Lu Hung-en (盧弘恩) from the Taoyuan Fire Department."
     ],
     [
-     "from the Taoyuan Fire Department."
-    ],
-    [
-     "April and Hung-en just became the first team in Taiwan to get a special"
-    ],
-    [
-     "rescue dog certificate from Germany!",
+     "April and Hung-en just became the first team in Taiwan to get a special rescue dog certificate from Germany!",
      "Wow!"
     ],
     [
@@ -118,10 +110,7 @@
      "Search dogs like April are very important."
     ],
     [
-     "They help find people who are lost in the mountains or trapped after"
-    ],
-    [
-     "earthquakes."
+     "They help find people who are lost in the mountains or trapped after earthquakes."
     ],
     [
      "Thanks to dogs like her, more people can be saved!"
@@ -162,10 +151,7 @@
      "Yup, you heard that right!"
     ],
     [
-     "A French cyclist named Aurelien Fontenoy rode his bike all the way to the"
-    ],
-    [
-     "second floor of the Eiffel Tower."
+     "A French cyclist named Aurelien Fontenoy rode his bike all the way to the second floor of the Eiffel Tower."
     ],
     [
      "The second floor may not sound like a lot."
@@ -217,16 +203,10 @@
      "Aurelien trained for years to do this."
     ],
     [
-     "He worked out in the gym, practiced jumping with his bike, and waited a long"
+     "He worked out in the gym, practiced jumping with his bike, and waited a long time for the right moment."
     ],
     [
-     "time for the right moment."
-    ],
-    [
-     "There were delays because of COVID-19, the Olympics, and even painting work"
-    ],
-    [
-     "on the tower!"
+     "There were delays because of COVID-19, the Olympics, and even painting work on the tower!"
     ],
     [
      "He said it was very stressful."
@@ -244,10 +224,7 @@
      "He said, \"It was only 12 minutes, but 100 percent effort!\""
     ],
     [
-     "And his time was almost 7 minutes faster than the last record from 23 years"
-    ],
-    [
-     "ago!"
+     "And his time was almost 7 minutes faster than the last record from 23 years ago!"
     ],
     [
      "And guess what?"
@@ -259,10 +236,7 @@
      "His dream is to climb the biggest towers in the world."
     ],
     [
-     "His final goal is to ride up the Burj Khalifa, the tallest building in the"
-    ],
-    [
-     "world!"
+     "His final goal is to ride up the Burj Khalifa, the tallest building in the world!"
     ],
     [
      "Talk about reaching new heights!"
@@ -276,10 +250,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "April and Lu Hung-en just became the first team in Taiwan to get a special"
-    ],
-    [
-     "rescue dog certificate for \"advanced trailing\"."
+     "April and Lu Hung-en just became the first team in Taiwan to get a special rescue dog certificate for \"advanced trailing\"."
     ],
     [
      "The test was really hard!"
@@ -303,10 +274,7 @@
      "And,"
     ],
     [
-     "A French cyclist named Aurelien Fontenoy rode his bike all the way to the"
-    ],
-    [
-     "second floor of the Eiffel Tower."
+     "A French cyclist named Aurelien Fontenoy rode his bike all the way to the second floor of the Eiffel Tower."
     ],
     [
      "That's about the same as going up 80 floors!"
@@ -333,16 +301,11 @@
      "A milestone is a big step in your journey."
     ],
     [
-     "For example, learning to ride a bike or finishing your first year of school"
-    ],
-    [
-     "is a milestone!"
+     "For example, learning to ride a bike or finishing your first year of school is a milestone!"
     ],
     [
      "In ancient Rome, big stones were used next to roads.",
-     "Those are milestones."
-    ],
-    [
+     "Those are milestones.",
      "People looked at the stones to figure out how far they had gone."
     ],
     [
@@ -357,13 +320,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -380,6 +337,5 @@
  "quiz": [],
  "zhSum": "全台第一隻高級認證搜救犬April／單車手騎上巴黎鐵塔破世界紀錄",
  "k": 2,
- "show": "nb",
- "rssTitle": "K9 Rescue Team & Pedaling Up Paris"
+ "show": "nb"
 }

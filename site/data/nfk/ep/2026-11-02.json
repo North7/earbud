@@ -1,25 +1,21 @@
 {
  "date": "2026-11-02",
- "title": "Pulling to Win",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128419013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F9f35536c-76ee-8e32-fe75-1eeeb100605b.mp3",
  "dur": 347,
  "zh": "拔河是有趣的比賽，兩支隊伍握著繩子兩端，用力向後拉，把對方拉過中線就獲勝。",
  "en": "Have you played tug of war? Two teams hold a big rope. There is a line between the teams. Both teams pull and pull! The team that pulls the other team across the line wins!",
+ "rssTitle": "Pulling to Win",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261030NK.mp3",
+ "title": "Pulling to Win",
  "story": [
   {
    "paras": [
     [
      "Have you played tug of war?",
      "Two teams hold a big rope.",
-     "There is a line"
-    ],
-    [
-     "between the teams.",
+     "There is a line between the teams.",
      "Both teams pull and pull!",
-     "The team that pulls the other"
-    ],
-    [
-     "team across the line wins!"
+     "The team that pulls the other team across the line wins!"
     ]
    ],
    "zh": "拔河是有趣的比賽，兩支隊伍握著繩子兩端，用力向後拉，把對方拉過中線就獲勝。"
@@ -42,10 +38,7 @@
    "paras": [
     [
      "Taiwan's senior women's team played against Germany's team.",
-     "It was the big"
-    ],
-    [
-     "final match.",
+     "It was the big final match.",
      "The winner had to win two out of three pulls."
     ]
    ],
@@ -56,10 +49,7 @@
     [
      "At first, the ground was hard.",
      "Pulling was easy.",
-     "But then the ground got"
-    ],
-    [
-     "soft.",
+     "But then the ground got soft.",
      "The teams tried not to fall!",
      "Pulling got much harder."
     ]
@@ -70,16 +60,10 @@
    "paras": [
     [
      "Taiwan's team almost lost the first pull.",
-     "But the German team made three"
-    ],
-    [
-     "mistakes.",
+     "But the German team made three mistakes.",
      "That let Taiwan win the pull.",
      "The team was excited.",
-     "It pulled"
-    ],
-    [
-     "harder for the second pull.",
+     "It pulled harder for the second pull.",
      "It won the pull!",
      "And it won the match!"
     ]
@@ -90,10 +74,7 @@
    "paras": [
     [
      "Taiwan's senior women's team won a gold medal.",
-     "It was the team's fifth gold"
-    ],
-    [
-     "medal in five years!",
+     "It was the team's fifth gold medal in five years!",
      "Other teams from Taiwan won medals too.",
      "Taiwan and South"
     ],
@@ -218,6 +199,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Pulling to Win",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261030NK.mp3"
+ "show": "nfk"
 }

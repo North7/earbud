@@ -1,23 +1,18 @@
 {
  "date": "2023-06-07",
- "title": "Reading Books Is a Sport",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679229/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655771-44100-1-25ba4c1ca25a7975.mp3",
  "dur": 306,
  "zh": "有一些人喜歡自己去運動，像是慢跑或去健身房。有一些人喜歡團隊運動，像是棒球或籃球。但現在有一種新的團隊運動，就是閱讀！ 學生可以組隊，一起閱讀十本書。然後討論作者、書名、書的內容、角色等等。 校內比賽的贏家會跟其他的學校比賽，家人朋友都來看比賽！但是回答了 20 題，贏家還沒有出爐。 比賽隊伍又回答了 8 題，通通答對了，到底最後會獎落誰家？ 閱讀這種靜態活動，也可以當成團隊運動項目來比賽呢。 1. gym 健身房 Heading out for the gym? 去健身房嗎？ Right, I really need to work out. 對，我真的需要運動。 I've been lazy for two weeks. 我已經偷懶兩個星期。 2. jog 慢跑 Gym is boring. 健身房很無聊。 You can try some outdoor sports. 你可以試試看戶外運動。 Like jogging or biking? 像是跑步或是騎車嗎？ No, thank you. 不，謝了。 3. exercise 運動 I'd rather exercise indoors. 我寧願在室內運動。 It's no fun when you're alone.自己一個人不好玩。 4. talk about 說到 You can talk about things when you jog with someone. 你跟別人一起跑可以聊天。 No, I don't want to wait for others. 不，我不想等別人。 gym 健身房 jog 慢跑 exercise 運動 talk about 說到",
  "en": "Some people like to exercise on their own. Maybe they like jogging, or going to the gym. Some people like to play team sports, like baseball or basketball. They play with their friends on a team. There's a fun new team sport! It's reading! At some schools, students can make teams. The teams read 10 books to get ready for a game. They talk about the books. Who are the writers? What are the names of the books? What are the books about? Who are the people in the books? Students study the books. Then the teams are ready. The teams play against other teams at their school. The winners play against teams from other schools. One team played against another school's team. Their families, friends, and other students were watching. The teams answered 20 questions. But there was no winner yet! The teams answered eight more questions. They gave good answers again and again! Which team was going to win the game? Then… there was a winner! Reading on a team and playing against other teams is fun! Could reading be a sport in Taiwan? ________________________________ Vocabulary Let's read the vocabulary. ________________________________ Quiz 1. Which of these is not a team sport? A: Basketball B: Jogging C: Baseball 2. How do students get ready to read as a sport? A: Throw books B: Study books C: Kick books 3. How many books did the teams have to read? A: 8 B: 20 C: 10 Answers 1. B 2. B 3. C -- Hosting provided by SoundOn",
+ "rssTitle": "Reading Books Is a Sport",
+ "title": "Reading Books Is a Sport",
  "story": [
   {
    "paras": [
     [
      "Some people like to exercise on their own.",
-     "Maybe they like jogging, or going"
-    ],
-    [
-     "to the gym.",
-     "Some people like to play team sports, like baseball or"
-    ],
-    [
-     "basketball.",
+     "Maybe they like jogging, or going to the gym.",
+     "Some people like to play team sports, like baseball or basketball.",
      "They play with their friends on a team."
     ],
     [
@@ -31,21 +26,12 @@
    "paras": [
     [
      "At some schools, students can make teams.",
-     "The teams read 10 books to get"
-    ],
-    [
-     "ready for a game.",
+     "The teams read 10 books to get ready for a game.",
      "They talk about the books.",
      "Who are the writers?",
-     "What are"
-    ],
-    [
-     "the names of the books?",
+     "What are the names of the books?",
      "What are the books about?",
-     "Who are the people in the"
-    ],
-    [
-     "books?",
+     "Who are the people in the books?",
      "Students study the books.",
      "Then the teams are ready."
     ]
@@ -56,22 +42,13 @@
    "paras": [
     [
      "The teams play against other teams at their school.",
-     "The winners play against"
-    ],
-    [
-     "teams from other schools."
+     "The winners play against teams from other schools."
     ],
     [
      "One team played against another school's team.",
-     "Their families, friends, and"
-    ],
-    [
-     "other students were watching.",
+     "Their families, friends, and other students were watching.",
      "The teams answered 20 questions.",
-     "But there was"
-    ],
-    [
-     "no winner yet!"
+     "But there was no winner yet!"
     ]
    ],
    "zh": "校內比賽的贏家會跟其他的學校比賽，家人朋友都來看比賽！但是回答了 20題，贏家還沒有出爐。"
@@ -80,10 +57,7 @@
    "paras": [
     [
      "The teams answered eight more questions.",
-     "They gave good answers again and"
-    ],
-    [
-     "again!",
+     "They gave good answers again and again!",
      "Which team was going to win the game?"
     ]
    ],
@@ -96,10 +70,7 @@
     ],
     [
      "Reading on a team and playing against other teams is fun!",
-     "Could reading be a"
-    ],
-    [
-     "sport in Taiwan?"
+     "Could reading be a sport in Taiwan?"
     ]
    ],
    "zh": ""
@@ -215,6 +186,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Reading Books Is a Sport"
+ "show": "nfk"
 }

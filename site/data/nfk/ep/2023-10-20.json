@@ -1,10 +1,11 @@
 {
  "date": "2023-10-20",
- "title": "Scientists Want to Build Moon Homes",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678887/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655426-44100-2-807b326230d087aa.mp3",
  "dur": 307,
  "zh": "你想要住在月球嗎? 這跟在地球生活很不一樣喔。 地球的空氣很安全，但月球上有很多的灰塵。吸入這些灰塵很危險，可能會要了你的命。 這樣你還想住在月球上嗎? 美國科學家覺得17年後，也就是2040年我們就可以在月球生活。 科學家說我們可以用月亮的灰塵做月球住宅。月球的灰塵加水可以混和成月球水泥，再用3D列印機打造月球住宅。 這樣我們就不需要把笨重的水泥送到月球，還可以省下很多錢。 建造月球房屋可以就地取材，不必遠從地球運過去。 1. live 居住 Would you like to live in a moon house? 你想住進月球屋裡面嗎? You want to send me there? 你想把我送去? I can’t send you anywhere even if I want to. 就算我想也沒辦法把你送去任何地方。 2. dangerous 危險的 True. But living on the moon? 那是真的。不過住在月球上嗎? No, too dangerous. 不去，太危險了。 3. Mars 火星 I could be hit by meteors any time.我可能隨時會被流星打到。 But from there you can travel to Mars! 但是你從那兒可以去火星旅行。 4. breathe 呼吸 Nothing on Mars attracts me. 火星沒有吸引我的東西。 I can’t even breathe there. 我在那兒甚至不能呼吸。 你想住在月球嗎? live居住 dangerous危險的 Mars火星 breathe呼吸",
  "en": "Scientists Want to Build Moon Homes Do you want to live on the moon? It’s very different from here. Here, the air is safe to breathe. On the moon, there is lots of dust. Breathing moondust is very dangerous. It’s very sharp! It can kill you! Do you still want to live on the moon? Well, maybe you can! Some scientists in the USA think we can live there by 2040. That’s 17 years from now! These scientists say we can make moon homes from moondust. Moondust and water make moon cement! The moon cement goes into 3-D printers. Then these printers print moon homes! This is very smart. We don’t need to take heavy cement to the moon. That saves a lot of money. One kilogram of anything costs 32 million Taiwan dollars to take to the moon! Scientists say we can live on Mars next. It’s a long way there. But we can go to the moon first and then go to Mars! In 17 years, we can live in moon homes made of moondust! Let’s get ready to go! Vocabulary __________________________________________________________ Quiz 1. What on the moon is sharp? a. Moondust b. Moon cement c. Moon homes 2. When do scientists think we can live on the moon? a. 2020 b. 2030 c. 2040 3. After the moon, where do scientists say we can live? a. The air b. Mars c. The USA Answers: 1. a 2. c 3. b -- Hosting provided by SoundOn",
+ "rssTitle": "Scientists Want to Build Moon Homes",
+ "title": "Scientists Want to Build Moon Homes",
  "story": [
   {
    "paras": [
@@ -34,10 +35,7 @@
     [
      "Do you still want to live on the moon?",
      "Well, maybe you can!",
-     "Some scientists"
-    ],
-    [
-     "in the USA think we can live there by 2040.",
+     "Some scientists in the USA think we can live there by 2040.",
      "That's 17 years from now!"
     ]
    ],
@@ -47,15 +45,9 @@
    "paras": [
     [
      "These scientists say we can make moon homes from moondust.",
-     "Moondust and water"
-    ],
-    [
-     "make moon cement!",
+     "Moondust and water make moon cement!",
      "The moon cement goes into 3-D printers.",
-     "Then these printers"
-    ],
-    [
-     "print moon homes!"
+     "Then these printers print moon homes!"
     ]
    ],
    "zh": "科學家說我們可以用月亮的灰塵做月球住宅。月球的灰塵加水可以混和成月球水泥，再用3D列印機打造月球住宅。"
@@ -65,14 +57,8 @@
     [
      "This is very smart.",
      "We don't need to take heavy cement to the moon.",
-     "That"
-    ],
-    [
-     "saves a lot of money.",
-     "One kilogram of anything costs 32 million Taiwan"
-    ],
-    [
-     "dollars to take to the moon!"
+     "That saves a lot of money.",
+     "One kilogram of anything costs 32 million Taiwan dollars to take to the moon!"
     ]
    ],
    "zh": "這樣我們就不需要把笨重的水泥送到月球，還可以省下很多錢。"
@@ -82,14 +68,8 @@
     [
      "Scientists say we can live on Mars next.",
      "It's a long way there.",
-     "But we can go"
-    ],
-    [
-     "to the moon first and then go to Mars!",
-     "In 17 years, we can live in moon homes"
-    ],
-    [
-     "made of moondust!",
+     "But we can go to the moon first and then go to Mars!",
+     "In 17 years, we can live in moon homes made of moondust!",
      "Let's get ready to go!"
     ]
    ],
@@ -214,6 +194,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Scientists Want to Build Moon Homes"
+ "show": "nfk"
 }

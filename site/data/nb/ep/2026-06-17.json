@@ -1,10 +1,11 @@
 {
  "date": "2026-06-17",
- "title": "Bintang Zoo & Animals Banknotes",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/121548411/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-16%2F574f3164-963a-8a9f-d1fe-1898512f98eb.mp3",
  "dur": 526,
  "zh": "",
  "en": "Hi and welcome back to another episode of News Bites. In today’s episode, a new face at the Taipei Zoo, and new faces on UK banknotes! And in this episode’s News Flash, facing problems!",
+ "rssTitle": "Bintang Zoo & Animals Banknotes",
+ "title": "Bintang Zoo & Animals Banknotes",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I’m Hope Ngo."
     ],
     [
-     "In today’s episode, a new face at the Taipei Zoo, and new faces on UK"
-    ],
-    [
-     "banknotes!"
+     "In today’s episode, a new face at the Taipei Zoo, and new faces on UK banknotes!"
     ],
     [
      "And in this episode’s News Flash, facing problems!"
@@ -141,16 +139,10 @@
      "His name is a Malay word, and it means star."
     ],
     [
-     "The Taipei Zoo says it hopes Bintang will shine as brightly and energetically"
+     "The Taipei Zoo says it hopes Bintang will shine as brightly and energetically as his name."
     ],
     [
-     "as his name."
-    ],
-    [
-     "The Taipei Zoo and the Singapore Zoo are working together to help Malayan"
-    ],
-    [
-     "tapirs have more babies."
+     "The Taipei Zoo and the Singapore Zoo are working together to help Malayan tapirs have more babies."
     ],
     [
      "And this is not the first time the two zoos have worked together."
@@ -165,10 +157,7 @@
      "And together, they had a little tapir calf named Treeda."
     ],
     [
-     "This time around, Bintang came to Taiwan, and the Taipei Zoo sent one of its"
-    ],
-    [
-     "young male tapirs, Limu-lu, to Singapore."
+     "This time around, Bintang came to Taiwan, and the Taipei Zoo sent one of its young male tapirs, Limu-lu, to Singapore."
     ],
     [
      "They will both meet new friends."
@@ -295,16 +284,10 @@
      "His name is Bintang."
     ],
     [
-     "The Malayan tapir is endangered, meaning there aren't many of them left in"
+     "The Malayan tapir is endangered, meaning there aren't many of them left in the wild."
     ],
     [
-     "the wild."
-    ],
-    [
-     "The Taipei Zoo and the Singapore Zoo are working together to help Malayan"
-    ],
-    [
-     "tapirs have more babies."
+     "The Taipei Zoo and the Singapore Zoo are working together to help Malayan tapirs have more babies."
     ]
    ],
    "zh": "",
@@ -319,10 +302,7 @@
      "And,"
     ],
     [
-     "The United Kingdom is replacing the famous people on their banknotes... with"
-    ],
-    [
-     "animals!"
+     "The United Kingdom is replacing the famous people on their banknotes... with animals!"
     ],
     [
      "And the public gets to vote for which animals they want!"
@@ -377,6 +357,5 @@
  "quiz": [],
  "zhSum": "台北動物園迎接新的閃耀星星／英新版紙鈔動物取代歷史名人",
  "k": 2,
- "show": "nb",
- "rssTitle": "Bintang Zoo & Animals Banknotes"
+ "show": "nb"
 }

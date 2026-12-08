@@ -1,10 +1,11 @@
 {
  "date": "2026-07-21",
- "title": "AI Use & Sahara Mummies",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/123059535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-20%2Fc9db9730-7192-5671-32f7-18b37b0e4338.mp3",
  "dur": 505,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites. Coming up today: How does Taiwan rank in AI use globally? And mummies in the middle of nowhere. And in today’s News Flash: To preserve.",
+ "rssTitle": "AI Use & Sahara Mummies",
+ "title": "AI Use & Sahara Mummies",
  "story": [
   {
    "paras": [
@@ -86,10 +87,7 @@
      "Richer countries use AI more than poorer countries."
     ],
     [
-     "But small and medium economies (中小型經濟體) are often adopting its use faster at"
-    ],
-    [
-     "work."
+     "But small and medium economies (中小型經濟體) are often adopting its use faster at work."
     ],
     [
      "One country is far ahead."
@@ -164,10 +162,7 @@
      "And now, scientists have found a surprising one."
     ],
     [
-     "In the Sahara Desert in Libya (利比亞), scientists found two very old mummies"
-    ],
-    [
-     "(木乃伊)."
+     "In the Sahara Desert in Libya (利比亞), scientists found two very old mummies (木乃伊)."
     ],
     [
      "They are about 7,000 years old."
@@ -259,19 +254,13 @@
      "Taiwan ranks 20th in the world for AI use."
     ],
     [
-     "About 43% of people in Taiwan used AI last year, higher than the world"
-    ],
-    [
-     "average."
+     "About 43% of people in Taiwan used AI last year, higher than the world average."
     ],
     [
      "A survey shows richer countries use AI more than poorer countries."
     ],
     [
-     "The United Arab Emirates leads, with over 70 percent of its people using AI"
-    ],
-    [
-     "tools."
+     "The United Arab Emirates leads, with over 70 percent of its people using AI tools."
     ]
    ],
    "zh": "",
@@ -289,16 +278,10 @@
      "Scientists found two 7,000-year-old mummies in Libya’s Sahara Desert."
     ],
     [
-     "Their DNA shows they belonged to an unknown ancient human group, sometimes"
+     "Their DNA shows they belonged to an unknown ancient human group, sometimes called a “ghost population.”"
     ],
     [
-     "called a “ghost population.”"
-    ],
-    [
-     "Tools and animal bones show their community were herders who adopted new"
-    ],
-    [
-     "ideas over time."
+     "Tools and animal bones show their community were herders who adopted new ideas over time."
     ]
    ],
    "zh": ""
@@ -371,6 +354,5 @@
  "quiz": [],
  "zhSum": "台灣使用 AI 的全球排名／來自「綠色撒哈拉」的木乃伊",
  "k": 2,
- "show": "nb",
- "rssTitle": "AI Use & Sahara Mummies"
+ "show": "nb"
 }

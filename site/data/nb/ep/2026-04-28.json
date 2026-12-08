@@ -1,10 +1,11 @@
 {
  "date": "2026-04-28",
- "title": "BagReuse & CloneMouse",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/119108996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-28%2F04f2ebcf-a7e9-8861-06fb-76dc5095c88e.mp3",
  "dur": 486,
  "zh": "",
  "en": "Hello and welcome back to News Bites! Coming up today: A flower market in Taipei is trying something new to fight plastic waste, and scientists cloned a mouse…over and over and over again. It did not end well. And in today's News Flash: generation!",
+ "rssTitle": "BagReuse & CloneMouse",
+ "title": "BagReuse & CloneMouse",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
      "Coming up today:"
     ],
     [
-     "A flower market in Taipei is trying something new to fight plastic waste, and"
-    ],
-    [
-     "scientists cloned a mouse…over and over and over again.",
+     "A flower market in Taipei is trying something new to fight plastic waste, and scientists cloned a mouse…over and over and over again.",
      "It did not end well."
     ],
     [
@@ -51,10 +49,7 @@
      "Well, now there is a very good reason to bring it when you go shopping."
     ],
     [
-     "Taipei's Jianguo Holiday Flower Market (台北的建國花市) is trying something"
-    ],
-    [
-     "new."
+     "Taipei's Jianguo Holiday Flower Market (台北的建國花市) is trying something new."
     ],
     [
      "People go there to buy plants and flowers."
@@ -66,10 +61,7 @@
      "Now, the government wants to change that."
     ],
     [
-     "Starting in April, if you bring your own bag to the market, you can earn"
-    ],
-    [
-     "points (獲得點數)."
+     "Starting in April, if you bring your own bag to the market, you can earn points (獲得點數)."
     ],
     [
      "You use an app called Easy Wallet to collect (收集) those points."
@@ -84,10 +76,7 @@
      "The flower market started working on this last August."
     ],
     [
-     "Back then, only about one and a half percent of shoppers skipped the plastic"
-    ],
-    [
-     "bag."
+     "Back then, only about one and a half percent of shoppers skipped the plastic bag."
     ]
    ],
    "zh": "那時候，只有大約百分之一點五的顧客不用塑膠袋。",
@@ -107,10 +96,7 @@
      "The market also lets people borrow reusable bags (借用環保袋) for free."
     ],
     [
-     "And later in May, there will be a program to recycle old flower pots"
-    ],
-    [
-     "(回收舊花盆)."
+     "And later in May, there will be a program to recycle old flower pots (回收舊花盆)."
     ]
    ],
    "zh": ""
@@ -118,10 +104,7 @@
   {
    "paras": [
     [
-     "Today, Mimi from Catholic Bao-Ren Elementary School in Tainan puts us between"
-    ],
-    [
-     "a rock and a hard place!"
+     "Today, Mimi from Catholic Bao-Ren Elementary School in Tainan puts us between a rock and a hard place!"
     ],
     [
      "***BITE-SIZED BREAK***"
@@ -196,10 +179,7 @@
   {
    "paras": [
     [
-     "By the 58th generation, ALL of the baby mice died one day after they were"
-    ],
-    [
-     "born."
+     "By the 58th generation, ALL of the baby mice died one day after they were born."
     ]
    ],
    "zh": "到了第58個世代，所有的寶寶在出生一天後就死了"
@@ -216,10 +196,7 @@
      "Those small mistakes got bigger and bigger (越來越大) with each generation."
     ],
     [
-     "Scientists found that clones have three times more (三倍多的) DNA mistakes"
-    ],
-    [
-     "than normal baby mice."
+     "Scientists found that clones have three times more (三倍多的) DNA mistakes than normal baby mice."
     ],
     [
      "For mammals like mice -- and people -- we need two parents to mix our genes."
@@ -259,10 +236,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taipei's Jianguo Holiday Flower Market now rewards shoppers who bring their"
-    ],
-    [
-     "own bags."
+     "Taipei's Jianguo Holiday Flower Market now rewards shoppers who bring their own bags."
     ],
     [
      "You can earn points on the Easy Wallet app."
@@ -332,13 +306,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -355,6 +323,5 @@
  "quiz": [],
  "zhSum": "台北花市開始獎勵自備購物袋的民眾／科學家發現 把同一隻老鼠無限複製下去，最終會失敗",
  "k": 3,
- "show": "nb",
- "rssTitle": "BagReuse & CloneMouse"
+ "show": "nb"
 }

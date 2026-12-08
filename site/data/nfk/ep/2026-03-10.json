@@ -1,10 +1,12 @@
 {
  "date": "2026-03-10",
- "title": "Crabs Make Octopus Play Piano",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116662111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2Fdf16e565-805d-8a58-b1cd-721bf2f7b5a7.mp3",
  "dur": 335,
  "zh": "一位瑞典的音樂家買了一隻活章魚。他沒有把章魚拿去廚房，而是把牠帶到工作室，放進大水族箱裡。",
  "en": "A Swedish musician bought a live octopus. He did not take it to his kitchen. He took it to his music studio! He put it in a big fish tank.",
+ "rssTitle": "Crabs Make Octopus Play Piano",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260309NK.mp3",
+ "title": "Crabs Make Octopus Play Piano",
  "story": [
   {
    "paras": [
@@ -23,10 +25,7 @@
    "paras": [
     [
      "The musician wanted to teach the octopus how to play music!",
-     "He made a small"
-    ],
-    [
-     "piano.",
+     "He made a small piano.",
      "He put it in the tank.",
      "But the octopus did not play the piano."
     ]
@@ -38,15 +37,9 @@
     [
      "So the musician used bubbles.",
      "The octopus had to play a musical note.",
-     "Then"
-    ],
-    [
-     "bubbles came out of the piano!",
+     "Then bubbles came out of the piano!",
      "Oooo!",
-     "Soon, the octopus started to play one"
-    ],
-    [
-     "note.",
+     "Soon, the octopus started to play one note.",
      "Then it played two notes."
     ]
    ],
@@ -56,10 +49,7 @@
    "paras": [
     [
      "But the musician wanted the octopus to play more notes.",
-     "Now he uses small"
-    ],
-    [
-     "crabs.",
+     "Now he uses small crabs.",
      "The octopus loves to eat them!"
     ]
    ],
@@ -82,10 +72,7 @@
    "paras": [
     [
      "The musician taught the octopus for six months.",
-     "It can play a song with him"
-    ],
-    [
-     "now!"
+     "It can play a song with him now!"
     ]
    ],
    "zh": "章魚的鋼琴訓練持續了六個月。現在，章魚已經可以和音樂家合奏一首曲子了！"
@@ -95,10 +82,7 @@
     [
      "Does the octopus love to play the piano?",
      "Nobody knows.",
-     "But it loves to eat"
-    ],
-    [
-     "crabs!"
+     "But it loves to eat crabs!"
     ]
    ],
    "zh": "我們沒有辦法知道章魚到底喜不喜歡彈鋼琴，但可以確定的是，章魚真的很愛吃螃蟹！"
@@ -227,6 +211,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Crabs Make Octopus Play Piano",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260309NK.mp3"
+ "show": "nfk"
 }

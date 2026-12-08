@@ -1,10 +1,12 @@
 {
  "date": "2025-05-19",
- "title": "Be Careful Walking on Taiwan's Roads",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102755175/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-16%2Fb4ee0518-bdfe-82c9-9373-651fbb4f868b.mp3",
  "dur": 332,
  "zh": "我們都知道行人要注意安全，但有時候不小心的是汽車駕駛!",
  "en": "When you are walking to school or somewhere else, you have to be careful. Many drivers are not careful!",
+ "rssTitle": "Be Careful Walking on Taiwan's Roads",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250516NK.mp3",
+ "title": "Be Careful Walking on Taiwan's Roads",
  "story": [
   {
    "paras": [
@@ -22,10 +24,7 @@
     [
      "In Taoyuan, some kids wanted to cross the road.",
      "They used a crosswalk.",
-     "But"
-    ],
-    [
-     "eleven cars didn't stop for them.",
+     "But eleven cars didn't stop for them.",
      "The kids gave up!"
     ]
    ],
@@ -35,10 +34,7 @@
    "paras": [
     [
      "Those kids were not hurt.",
-     "But last year In Taiwan, 366 people walking on"
-    ],
-    [
-     "roads were killed.",
+     "But last year In Taiwan, 366 people walking on roads were killed.",
      "That's one person every day!",
      "Taichung, Taoyuan, and New"
     ],
@@ -54,15 +50,9 @@
     [
      "What can you do?",
      "Walk on sidewalks.",
-     "When there's no sidewalk, walk facing"
-    ],
-    [
-     "cars.",
+     "When there's no sidewalk, walk facing cars.",
      "Then you can see cars coming.",
-     "You can move to a safer place if a driver"
-    ],
-    [
-     "doesn't see you."
+     "You can move to a safer place if a driver doesn't see you."
     ]
    ],
    "zh": "小朋友該怎麼做才好呢?一定要好好走在人行道上，如果沒有人行道，那至少要面對車子走，確定你和司機都看得到對方。"
@@ -71,16 +61,10 @@
    "paras": [
     [
      "Cross streets at crosswalks.",
-     "Before you cross, look both ways: left, right,"
-    ],
-    [
-     "and left again.",
+     "Before you cross, look both ways: left, right, and left again.",
      "Listen for cars too.",
      "Some cars don't stop at red lights!",
-     "Wear"
-    ],
-    [
-     "bright colors.",
+     "Wear bright colors.",
      "That helps drivers see you."
     ]
    ],
@@ -90,10 +74,7 @@
    "paras": [
     [
      "And walking with friends is fun, but don't play or push each other!",
-     "Someone"
-    ],
-    [
-     "might fall on the road."
+     "Someone might fall on the road."
     ]
    ],
    "zh": "跟朋友一起走的時候，絕對不要在路上推來推去哦!要是跌到路中央就危險了!"
@@ -225,6 +206,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Be Careful Walking on Taiwan's Roads",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250516NK.mp3"
+ "show": "nfk"
 }

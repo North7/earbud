@@ -1,24 +1,20 @@
 {
  "date": "2025-05-07",
- "title": "Artist Brings Back Long-Ago Village Life",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102253619/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-6%2F89a09499-fae3-dcff-3e3d-8ec7724739b3.mp3",
  "dur": 319,
  "zh": "Sculpt是雕刻，就是在木頭或金屬刻出形狀，木頭韌性強又好雕刻，藝術家可以做出很真實的故事場景。",
  "en": "Carving wood to make art is called sculpting. Stone and metal can be sculpted too. But wood is strong and easier to sculpt! Artists can sculpt people and animals that look real. They can make scenes that tell stories.",
+ "rssTitle": "Artist Brings Back Long-Ago Village Life",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250506NK.mp3",
+ "title": "Artist Brings Back Long-Ago Village Life",
  "story": [
   {
    "paras": [
     [
      "Carving wood to make art is called sculpting.",
-     "Stone and metal can be sculpted"
-    ],
-    [
-     "too.",
+     "Stone and metal can be sculpted too.",
      "But wood is strong and easier to sculpt!",
-     "Artists can sculpt people and"
-    ],
-    [
-     "animals that look real.",
+     "Artists can sculpt people and animals that look real.",
      "They can make scenes that tell stories."
     ],
     [
@@ -42,15 +38,9 @@
    "paras": [
     [
      "There were no smartphones or video games then.",
-     "Kids played outside after"
-    ],
-    [
-     "school.",
+     "Kids played outside after school.",
      "They caught crickets!",
-     "They played with simple toys like marbles and"
-    ],
-    [
-     "spinning tops."
+     "They played with simple toys like marbles and spinning tops."
     ]
    ],
    "zh": "當時沒有手機或電玩，兒童放學會到外面玩，像是抓蟋蟀，或是玩彈珠、陀螺這些玩具。"
@@ -59,10 +49,7 @@
    "paras": [
     [
      "One of the artist's sculptures shows kids playing outside.",
-     "They're playing"
-    ],
-    [
-     "with spinning tops.",
+     "They're playing with spinning tops.",
      "They look like they're having fun!"
     ]
    ],
@@ -81,15 +68,9 @@
    "paras": [
     [
      "The artist learned how to carve wood when he was young.",
-     "He has sculpted for"
-    ],
-    [
-     "many years.",
+     "He has sculpted for many years.",
      "He uses one piece of wood for each sculpture.",
-     "Some of his"
-    ],
-    [
-     "sculptures have been shown at the Presidential Office!"
+     "Some of his sculptures have been shown at the Presidential Office!"
     ]
    ],
    "zh": "這名藝術家從小就學習這門手藝，每個作品都會用到一整塊木頭，他已經創作好多年，作品還曾經在總統府展示!"
@@ -97,10 +78,7 @@
   {
    "paras": [
     [
-     "The artist's sculptures make people think about how village life was long"
-    ],
-    [
-     "ago.",
+     "The artist's sculptures make people think about how village life was long ago.",
      "Everyone can enjoy them!"
     ]
    ],
@@ -221,6 +199,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Artist Brings Back Long-Ago Village Life",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250506NK.mp3"
+ "show": "nfk"
 }

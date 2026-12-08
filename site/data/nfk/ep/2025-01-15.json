@@ -1,10 +1,12 @@
 {
  "date": "2025-01-15",
- "title": "Looking for Gold in New Taipei",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/97033459/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-14%2F0816fb7d-a730-bb16-ff98-9a071500ae8c.mp3",
  "dur": 316,
  "zh": "吼！好多沙子，挖得我手好酸，這裡怎麼可能會有... 等等！這閃亮亮的石頭，該不會是黃金！",
  "en": "Ugh! There's so much sand! My hands are tired. And I'm so cold. Maybe there isn't any … Wait! I see a shiny rock. It looks like gold! Woohoo!!",
+ "rssTitle": "Looking for Gold in New Taipei",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250114NK.mp3",
+ "title": "Looking for Gold in New Taipei",
  "story": [
   {
    "paras": [
@@ -13,10 +15,7 @@
      "There's so much sand!",
      "My hands are tired.",
      "And I'm so cold.",
-     "Maybe there"
-    ],
-    [
-     "isn't any …",
+     "Maybe there isn't any …",
      "Wait!",
      "I see a shiny rock.",
      "It looks like gold!",
@@ -29,10 +28,7 @@
    "paras": [
     [
      "People are hurrying to a river in New Taipei.",
-     "Many people think there's gold"
-    ],
-    [
-     "there.",
+     "Many people think there's gold there.",
      "So they are trying to find it."
     ]
    ],
@@ -42,10 +38,7 @@
    "paras": [
     [
      "Why is there gold in the river?",
-     "Well, people say it came down from the"
-    ],
-    [
-     "mountains."
+     "Well, people say it came down from the mountains."
     ]
    ],
    "zh": "為什麼河流會有黃金呢？因為河流從山上流下來，山上可能有黃金。"
@@ -54,10 +47,7 @@
    "paras": [
     [
      "The price of gold is going up and up.",
-     "People at the river think they can find"
-    ],
-    [
-     "gold.",
+     "People at the river think they can find gold.",
      "Then they want to sell it.",
      "But it's not easy to find.",
      "Many shiny rocks"
@@ -70,10 +60,7 @@
     [
      "Looking for gold is a lot of work.",
      "People dig up sand.",
-     "They put the sand in a"
-    ],
-    [
-     "pan.",
+     "They put the sand in a pan.",
      "They shake it.",
      "Maybe there's a little gold.",
      "Maybe there isn't!"
@@ -86,15 +73,9 @@
     [
      "Looking for gold is also dangerous.",
      "The river is fast and strong.",
-     "The water"
-    ],
-    [
-     "is very cold.",
+     "The water is very cold.",
      "Lots of dirt and rocks can come down the mountains.",
-     "And floods"
-    ],
-    [
-     "can happen very fast."
+     "And floods can happen very fast."
     ]
    ],
    "zh": "找黃金其實也很危險，因為河水又快又急，可能會有洪水，很多石頭也會隨著河水滾下來。"
@@ -105,10 +86,7 @@
      "Do you want to find gold?",
      "Well, don't think about it!",
      "It's dangerous!",
-     "Do"
-    ],
-    [
-     "something safe!"
+     "Do something safe!"
     ]
    ],
    "zh": ""
@@ -228,6 +206,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Looking for Gold in New Taipei",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250114NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2024-01-02",
- "title": "What People Do for a Happy New Year",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678777/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655317-44100-2-5de5f9cbd54f4788.mp3",
  "dur": 302,
  "zh": "新年快樂! 新年有很多不同的習俗，像是放煙火或是在跨年的時候互相親吻。 歐洲有很多人會在跨年夜丟掉家具除舊布新，注意喔! 是直接丟出窗外。 有一些地方人們會打開門窗歡迎新年的到來。 西班牙有人會在跨年夜拿著空行李箱到處走，他們相信這樣也許會旅行到好玩的地方。 菲律賓人覺得跨年的時候跳得越高，可以長得越高。 過新年的習俗百百種，每個地方不同。 1. jump 跳 What are you doing, Jacob? 你在做什麼，傑可? Can't you see that I'm jumping? 你看不出來我在跳嗎? Yeah, but what for? 看得出，但是幹嘛要跳? 2. taller 比較高的 For helping me to grow taller. 可以幫我再長高一點兒。 You are too old to grow taller! 你太老，不會再長了。 Ouch, that hurts. 很傷人喔。 3. windy 颳風的 And it's windy outside. 而且外面風好大。 You should come into the house. 你應該進屋子裡來。 4. window 窗戶 It IS windy! 風真的很大! Let me close the windows. 讓我把窗子關起來。 There, much better. 好了，好多了。 Now I need to sit down. All that jumping is tiring! 現在我得坐下。那樣蹦蹦跳很累喔! Let's learn more English in 2024! 來讀單字吧。 jump跳 taller比較高的 windy颳風的 window窗戶",
  "en": "Happy New Year! There are many New Year's traditions. You know some of them. There's fireworks and kissing someone at midnight on New Year's Eve. There are many more. Some of them are surprising! In Europe, some people throw out sofas or other furniture at midnight on New Year's Eve. Watch out!! They throw the furniture out of their windows! Why do they do this? It's a way to throw away old things and welcome new things. In some places, people leave their doors and windows open. Again, this is to let old things out and welcome the New Year. Doing this can be cold, especially when it's windy! In Spain, some people walk around with an empty suitcase on New Year's Eve. They think it helps them travel more. Maybe they will go on trips to fun places! In the Philippines, people jump into the air at midnight on New Year's Eve. They think this helps them grow taller! There are many interesting New Year's traditions. Do you want to try some of these traditions? What are your traditions? ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1.    Why do people throw furniture out the window? a.    For friends b.    For good luck c.    For welcoming new things 2.    In Spain, what do some people walk around with? a.    A suitcase b.    A sofa c.    Old things 3.    Where do people jump in the air to grow taller? a.    Japan b.    The Philippines c.    Thailand Answers: 1.    c 2.    a 3.    b -- Hosting provided by SoundOn",
+ "rssTitle": "What People Do for a Happy New Year",
+ "title": "What People Do for a Happy New Year",
  "story": [
   {
    "paras": [
@@ -15,10 +16,7 @@
     ],
     [
      "There's fireworks and kissing someone at midnight on New Year's Eve.",
-     "There"
-    ],
-    [
-     "are many more.",
+     "There are many more.",
      "Some of them are surprising!"
     ]
    ],
@@ -33,10 +31,7 @@
      "Year's Eve.",
      "Watch out!!",
      "They throw the furniture out of their windows!",
-     "Why do"
-    ],
-    [
-     "they do this?",
+     "Why do they do this?",
      "It's a way to throw away old things and welcome new things."
     ]
    ],
@@ -46,14 +41,8 @@
    "paras": [
     [
      "In some places, people leave their doors and windows open.",
-     "Again, this is to"
-    ],
-    [
-     "let old things out and welcome the New Year.",
-     "Doing this can be cold,"
-    ],
-    [
-     "especially when it's windy!"
+     "Again, this is to let old things out and welcome the New Year.",
+     "Doing this can be cold, especially when it's windy!"
     ]
    ],
    "zh": "有一些地方人們會打開門窗歡迎新年的到來。"
@@ -65,10 +54,7 @@
     ],
     [
      "They think it helps them travel more.",
-     "Maybe they will go on trips to fun"
-    ],
-    [
-     "places!"
+     "Maybe they will go on trips to fun places!"
     ]
    ],
    "zh": "西班牙有人會在跨年夜拿著空行李箱到處走，他們相信這樣也許會旅行到好玩的地方。"
@@ -88,10 +74,7 @@
    "paras": [
     [
      "There are many interesting New Year's traditions.",
-     "Do you want to try some of"
-    ],
-    [
-     "these traditions?",
+     "Do you want to try some of these traditions?",
      "What are your traditions?"
     ]
    ],
@@ -228,6 +211,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "What People Do for a Happy New Year"
+ "show": "nfk"
 }

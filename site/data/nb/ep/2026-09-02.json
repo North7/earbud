@@ -1,10 +1,11 @@
 {
  "date": "2026-09-02",
- "title": "TaipeiMain & KenChanStatue",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/125034130/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-1%2F465f261d-1403-00c8-a46f-f66524e17a15.mp3",
  "dur": 522,
  "zh": "",
  "en": "Hi there! Welcome back to a brand new episode of News Bites. Coming up today, changes coming to Taipei Main Station, and a cat finally gets into a museum. And in today’s News Flash, a word for those big changes.",
+ "rssTitle": "TaipeiMain & KenChanStatue",
+ "title": "TaipeiMain & KenChanStatue",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I’m Kelly Kimura."
     ],
     [
-     "Coming up today, changes coming to Taipei Main Station, and a cat finally"
-    ],
-    [
-     "gets into a museum."
+     "Coming up today, changes coming to Taipei Main Station, and a cat finally gets into a museum."
     ],
     [
      "And in today’s News Flash, a word for those big changes."
@@ -208,10 +206,7 @@
      "A black cat tried to get inside."
     ],
     [
-     "And every single time, a kind man named Sadao Umayahara was at the door to"
-    ],
-    [
-     "stop him."
+     "And every single time, a kind man named Sadao Umayahara was at the door to stop him."
     ],
     [
      "And that funny little game made the whole world smile."
@@ -415,25 +410,16 @@
      "And,"
     ],
     [
-     "For seven years, a black cat named Ken-chan tried to get inside the Onomichi"
+     "For seven years, a black cat named Ken-chan tried to get inside the Onomichi City Museum of Art."
     ],
     [
-     "City Museum of Art."
-    ],
-    [
-     "And every single time, a kind man named Sadao Umayahara was at the door to"
-    ],
-    [
-     "stop him."
+     "And every single time, a kind man named Sadao Umayahara was at the door to stop him."
     ],
     [
      "Sadly, Ken-chan passed away."
     ],
     [
-     "The museum made statues of Ken-chan and his friend Gotchan, and then put them"
-    ],
-    [
-     "just inside the museum."
+     "The museum made statues of Ken-chan and his friend Gotchan, and then put them just inside the museum."
     ]
    ],
    "zh": ""
@@ -474,6 +460,5 @@
  "quiz": [],
  "zhSum": "台北車站大改造／貓咪攻破日本美術館",
  "k": 2,
- "show": "nb",
- "rssTitle": "TaipeiMain & KenChanStatue"
+ "show": "nb"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-07-24",
- "title": "AI Pets & Robot Record",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/123207290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-23%2Fc3e538c8-ae16-fde5-774b-fed544276739.mp3",
  "dur": 479,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites. Coming up today: Letting AI choose your pet and a robot sets a world record! And in today’s News Flash: platform.",
+ "rssTitle": "AI Pets & Robot Record",
+ "title": "AI Pets & Robot Record",
  "story": [
   {
    "paras": [
@@ -56,10 +57,7 @@
      "The system started in late December, and it is now open to the public."
     ],
     [
-     "It uses artificial intelligence (人工智慧), or AI, to help people choose the"
-    ],
-    [
-     "right pet."
+     "It uses artificial intelligence (人工智慧), or AI, to help people choose the right pet."
     ],
     [
      "The system looks at two things."
@@ -263,16 +261,10 @@
      "So, in today's News Bites:"
     ],
     [
-     "New Taipei City launched an AI platform to match pets with adopters by"
+     "New Taipei City launched an AI platform to match pets with adopters by comparing pet personalities and people’s lifestyles."
     ],
     [
-     "comparing pet personalities and people’s lifestyles."
-    ],
-    [
-     "The goal is to reduce impulse adoptions and lower the chance that pets are"
-    ],
-    [
-     "returned."
+     "The goal is to reduce impulse adoptions and lower the chance that pets are returned."
     ]
    ],
    "zh": "",
@@ -288,10 +280,7 @@
      "And,"
     ],
     [
-     "In China, a humanoid robot named A2 set a world record by walking more than"
-    ],
-    [
-     "100 kilometers in four days from Suzhou to Shanghai."
+     "In China, a humanoid robot named A2 set a world record by walking more than 100 kilometers in four days from Suzhou to Shanghai."
     ],
     [
      "The robot kept going day and night and did not shut down."
@@ -351,6 +340,5 @@
  "quiz": [],
  "zhSum": "愛在第一「滑」／機器人創新世界紀錄",
  "k": 3,
- "show": "nb",
- "rssTitle": "AI Pets & Robot Record"
+ "show": "nb"
 }

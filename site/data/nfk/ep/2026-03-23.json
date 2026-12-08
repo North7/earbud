@@ -1,25 +1,21 @@
 {
  "date": "2026-03-23",
- "title": "Flood Brings Clean Water to a Town",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117223389/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-20%2F3fcf5817-6b29-5dd0-b562-998f1406b3bc.mp3",
  "dur": 315,
  "zh": "在南蘇丹，有一個小鎮。那裡的人用黃色的大水罐裝水。水很重，把水弄回家是辛苦工作，而且回家的路又很漫長。",
  "en": "In South Sudan, there is a town. Getting water was very hard work. They filled big yellow cans with water. Water is heavy. It took a long time to walk home.",
+ "rssTitle": "Flood Brings Clean Water to a Town",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260320NK.mp3",
+ "title": "Flood Brings Clean Water to a Town",
  "story": [
   {
    "paras": [
     [
      "In South Sudan, there is a town.",
      "Getting water was very hard work.",
-     "They"
-    ],
-    [
-     "filled big yellow cans with water.",
+     "They filled big yellow cans with water.",
      "Water is heavy.",
-     "It took a long time to"
-    ],
-    [
-     "walk home."
+     "It took a long time to walk home."
     ]
    ],
    "zh": "在南蘇丹，有一個小鎮。那裡的人用黃色的大水罐裝水。水很重，把水弄回家是辛苦工作，而且回家的路又很漫長。"
@@ -29,16 +25,10 @@
     [
      "In 2020, there was a big flood.",
      "Dirty water came from the river.",
-     "It filled"
-    ],
-    [
-     "the streets.",
+     "It filled the streets.",
      "It went into homes.",
      "It made many people sick.",
-     "People were"
-    ],
-    [
-     "scared."
+     "People were scared."
     ],
     [
      "2020"
@@ -70,10 +60,7 @@
     ],
     [
      "People can drink for free.",
-     "They pay a little money for a big yellow can of"
-    ],
-    [
-     "clean water."
+     "They pay a little money for a big yellow can of clean water."
     ]
    ],
    "zh": "現在，小鎮有乾淨的水可以用了。鎮上設置了很多取水站，還有專門的人員管理！大家可以在取水站免費喝水，如果要裝滿一大桶水，也只需要付一點點錢。"
@@ -207,6 +194,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Flood Brings Clean Water to a Town",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260320NK.mp3"
+ "show": "nfk"
 }

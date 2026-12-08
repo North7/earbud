@@ -1,10 +1,11 @@
 {
  "date": "2026-12-01",
- "title": "New Train & Ship Reef",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/130361486/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2F59f66ba4-f058-883f-7509-ac1ba19fce5e.mp3",
  "dur": 534,
  "zh": "",
  "en": "Hi there, welcome back to a brand-new episode of News Bites! In today's news: a new train speeding into service, and a legendary ship sinking into a new adventure. And in today's News Flash, a phrase for sort of using your eyes… Keep on listening to find out more!",
+ "rssTitle": "New Train & Ship Reef",
+ "title": "New Train & Ship Reef",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "In today's news: a new train speeding into service, and a legendary ship"
-    ],
-    [
-     "sinking into a new adventure."
+     "In today's news: a new train speeding into service, and a legendary ship sinking into a new adventure."
     ],
     [
      "And in today's News Flash, a phrase for sort of using your eyes…"
@@ -353,19 +351,13 @@
      "Now, it is becoming an artificial reef!"
     ],
     [
-     "First workers cleaned the ship and took out anything that could be bad for"
-    ],
-    [
-     "the ocean."
+     "First workers cleaned the ship and took out anything that could be bad for the ocean."
     ],
     [
      "Then they sank the ship."
     ],
     [
-     "Soon, it will be like a big nursery, protecting young sea creatures in the"
-    ],
-    [
-     "ocean!"
+     "Soon, it will be like a big nursery, protecting young sea creatures in the ocean!"
     ]
    ],
    "zh": ""
@@ -418,6 +410,5 @@
  "quiz": [],
  "zhSum": "高鐵新車首度測試 時速飆170公里／傳奇郵輪美國號化身全球最大人工魚礁",
  "k": 2,
- "show": "nb",
- "rssTitle": "New Train & Ship Reef"
+ "show": "nb"
 }

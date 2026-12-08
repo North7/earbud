@@ -1,20 +1,19 @@
 {
  "date": "2026-09-23",
- "title": "Yum or Yuck for Cilantro?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126125398/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-22%2F202dc7da-a949-259a-6ec6-6bc9ebd8a6a1.mp3",
  "dur": 341,
  "zh": "香菜有綠色的嫩葉，一小把就可以增添食物的香氣。",
  "en": "What is small and green and has a strong smell? It is not soap. We do not wash with it. We can eat it. It is cilantro!",
+ "rssTitle": "Yum or Yuck for Cilantro?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260922NK.mp3",
+ "title": "Yum or Yuck for Cilantro?",
  "story": [
   {
    "paras": [
     [
      "What is small and green and has a strong smell?",
      "It is not soap.",
-     "We do not"
-    ],
-    [
-     "wash with it.",
+     "We do not wash with it.",
      "We can eat it.",
      "It is cilantro!"
     ]
@@ -25,16 +24,10 @@
    "paras": [
     [
      "Cilantro grows very well in Beidou, in Changhua.",
-     "About 70 percent of Taiwan's"
-    ],
-    [
-     "cilantro is from there.",
+     "About 70 percent of Taiwan's cilantro is from there.",
      "It grows fast.",
      "It is ready in 40 to 50 days.",
-     "Farmers"
-    ],
-    [
-     "can grow it all year!"
+     "Farmers can grow it all year!"
     ]
    ],
    "zh": "大約百分之七十的香菜都來自彰化北斗。它們長得很快，一年四季都可以種！"
@@ -48,10 +41,7 @@
     ],
     [
      "People have put it on many Taiwanese foods for a long, long time.",
-     "It is on"
-    ],
-    [
-     "meat dumplings, pig's blood rice cakes, noodle soups, and ice cream rolls!"
+     "It is on meat dumplings, pig's blood rice cakes, noodle soups, and ice cream rolls!"
     ],
     [
      "Yum!"
@@ -67,22 +57,13 @@
     ],
     [
      "Now cilantro is in egg tarts, chips, cakes, and chocolates.",
-     "It is in milk tea"
-    ],
-    [
-     "and coffee.",
+     "It is in milk tea and coffee.",
      "Do you want to eat or drink some of these?",
-     "Or are you running"
-    ],
-    [
-     "away?"
+     "Or are you running away?"
     ],
     [
      "Oh, and computers are getting cilantro too.",
-     "Do you want your computer to work"
-    ],
-    [
-     "well?",
+     "Do you want your computer to work well?",
      "You can get a famous snack... with cilantro it!"
     ]
    ],
@@ -212,6 +193,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Yum or Yuck for Cilantro?",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260922NK.mp3"
+ "show": "nfk"
 }

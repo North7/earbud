@@ -1,24 +1,19 @@
 {
  "date": "2024-11-28",
- "title": "Train Ticket Prices May Go Up",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95032925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-27%2F485d3a7a-1154-db6b-b89c-b00783a01247.mp3",
  "dur": 314,
  "zh": "在台灣，每天都有很多人搭車上班、上課，或是見朋友跟家人，搭火車很便宜又方便!",
  "en": "In Taiwan, many people use trains every day. They are easy and cheap. Trains are a great way to go to school or work. They are a fun way to go to see family and friends!",
+ "rssTitle": "Train Ticket Prices May Go Up",
+ "title": "Train Ticket Prices May Go Up",
  "story": [
   {
    "paras": [
     [
      "In Taiwan, many people use trains every day.",
      "They are easy and cheap.",
-     "Trains"
-    ],
-    [
-     "are a great way to go to school or work.",
-     "They are a fun way to go to see"
-    ],
-    [
-     "family and friends!"
+     "Trains are a great way to go to school or work.",
+     "They are a fun way to go to see family and friends!"
     ]
    ],
    "zh": "在台灣，每天都有很多人搭車上班、上課，或是見朋友跟家人，搭火車很便宜又方便!"
@@ -27,10 +22,7 @@
    "paras": [
     [
      "Train ticket prices did not go up for 29 years!",
-     "But the train company wants"
-    ],
-    [
-     "to raise ticket prices.",
+     "But the train company wants to raise ticket prices.",
      "People may have to pay more soon!"
     ]
    ],
@@ -40,10 +32,7 @@
    "paras": [
     [
      "A big group of train workers says ticket prices need to go up.",
-     "Then trains"
-    ],
-    [
-     "can run for many years."
+     "Then trains can run for many years."
     ]
    ],
    "zh": "很多鐵路員工說票價需要調漲，火車才能繼續運作。"
@@ -52,15 +41,9 @@
    "paras": [
     [
      "The government doesn't want ticket prices to go up too much.",
-     "They want people"
-    ],
-    [
-     "to use trains.",
+     "They want people to use trains.",
      "They don't want people to use cars.",
-     "The roads have too many"
-    ],
-    [
-     "cars!"
+     "The roads have too many cars!"
     ]
    ],
    "zh": "但是政府不希望價錢改變，因為他們希望大家多搭火車，不要開車塞在路上!"
@@ -70,10 +53,7 @@
     [
      "The train company has to think.",
      "What prices are good prices?",
-     "The prices need"
-    ],
-    [
-     "to be good for the company.",
+     "The prices need to be good for the company.",
      "But the prices need to be good for people too."
     ],
     [
@@ -87,10 +67,7 @@
     [
      "Then the company has new prices.",
      "It shows them to the government.",
-     "The"
-    ],
-    [
-     "government says the new prices are good … or not good!"
+     "The government says the new prices are good … or not good!"
     ]
    ],
    "zh": "之後公司會跟政府報告新的票價，政府再決定好或是不好。"
@@ -210,6 +187,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Train Ticket Prices May Go Up"
+ "show": "nfk"
 }

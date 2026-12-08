@@ -1,10 +1,12 @@
 {
  "date": "2025-05-22",
- "title": "Old Ship Gets a New Life in the Ocean",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102981201/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-21%2Fe104e88f-3b2a-95c5-9788-36f96a63bfa5.mp3",
  "dur": 323,
  "zh": "不再使用的舊船要如何處理? 可以變成旅館或博物館，或是被回收，也許還能幫助海洋動物!",
  "en": "What happens to old ships? Some become museums or hotels. Some are recycled. And some help ocean animals!",
+ "rssTitle": "Old Ship Gets a New Life in the Ocean",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250521NK.mp3",
+ "title": "Old Ship Gets a New Life in the Ocean",
  "story": [
   {
    "paras": [
@@ -27,10 +29,7 @@
     [
      "It was beautiful inside.",
      "Rich and famous people loved it.",
-     "Walt Disney made a"
-    ],
-    [
-     "movie on it!"
+     "Walt Disney made a movie on it!"
     ]
    ],
    "zh": "七十多年前，當時一艘巨大的郵輪以破紀錄的速度橫渡大西洋，有錢以及名人很愛它，迪士尼還把它拍成電影!"
@@ -39,10 +38,7 @@
    "paras": [
     [
      "But after many years, most people used planes.",
-     "The ship stopped crossing the"
-    ],
-    [
-     "ocean.",
+     "The ship stopped crossing the ocean.",
      "It stayed in one place.",
      "People didn't know what to do with it…"
     ]
@@ -54,16 +50,10 @@
     [
      "But an old ship can be a reef!",
      "Oceans need more reefs.",
-     "Reefs are homes for"
-    ],
-    [
-     "ocean animals.",
+     "Reefs are homes for ocean animals.",
      "Corals make reefs.",
      "But coral reefs grow slowly.",
-     "They die when"
-    ],
-    [
-     "the ocean is too warm."
+     "They die when the ocean is too warm."
     ]
    ],
    "zh": "舊的船可以成為人工礁石，變成海底動物的家。珊瑚長得很慢，還會因為海水暖化而死亡，船可沒有這個問題。"
@@ -73,10 +63,7 @@
     [
      "So this ship will be a reef!",
      "Workers will carefully clean it.",
-     "It will be safe"
-    ],
-    [
-     "for ocean animals and people!",
+     "It will be safe for ocean animals and people!",
      "Then workers will put it on the ocean floor."
     ]
    ],
@@ -87,10 +74,7 @@
     [
      "Corals will grow on the ship.",
      "Fish will swim in the rooms and halls.",
-     "People"
-    ],
-    [
-     "will dive to it and go inside."
+     "People will dive to it and go inside."
     ]
    ],
    "zh": "珊瑚會在船上生長，各種魚類在船裡游來游去，潛水玩家還可以進去探險!"
@@ -99,10 +83,7 @@
    "paras": [
     [
      "The ship won't cross the ocean again.",
-     "But it will have a new life helping"
-    ],
-    [
-     "ocean animals!"
+     "But it will have a new life helping ocean animals!"
     ]
    ],
    "zh": ""
@@ -210,6 +191,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Old Ship Gets a New Life in the Ocean",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250521NK.mp3"
+ "show": "nfk"
 }

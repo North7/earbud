@@ -1,10 +1,11 @@
 {
  "date": "2026-04-08",
- "title": "Red Panda & Possum Store",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/118087084/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-7%2F1c9f52e3-91f1-79bb-3a97-6023723bfbf2.mp3",
  "dur": 486,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites, a new furry friend at the Taipei Zoo, and a possum causes a double-take at an airport store. And in today's News Flash, a phrase for being the leader. All that and more coming up next!",
+ "rssTitle": "Red Panda & Possum Store",
+ "title": "Red Panda & Possum Store",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In this episode of News Bites, a new furry friend at the Taipei Zoo, and a"
-    ],
-    [
-     "possum causes a double-take at an airport store."
+     "In this episode of News Bites, a new furry friend at the Taipei Zoo, and a possum causes a double-take at an airport store."
     ],
     [
      "And in today's News Flash, a phrase for being the leader."
@@ -374,13 +372,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -397,6 +389,5 @@
  "quiz": [],
  "zhSum": "北市動物園迎接日本小貓熊茜茜／當玩具「活」起來：機場商店裡的負鼠奇遇",
  "k": 2,
- "show": "nb",
- "rssTitle": "Red Panda & Possum Store"
+ "show": "nb"
 }

@@ -1,23 +1,19 @@
 {
  "date": "2024-12-27",
- "title": "Taiwan Has the World's Biggest Swim Event",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96275380/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-26%2F1cf2290c-06f6-2f6b-9d04-dffd8ac12122.mp3",
  "dur": 325,
  "zh": "超過 2 萬個游泳者湧進日月潭，他們不只來自台灣各地，還有其他 38 個國家的選手!",
  "en": "Taiwan Has the World's Biggest Swim Event In Taiwan, more than twenty thousand swimmers went to Sun Moon Lake. Most swimmers were from Taiwan. There were swimmers from thirty eight other countries too!",
+ "rssTitle": "Taiwan Has the World's Biggest Swim Event",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241226NK.mp3",
+ "title": "Taiwan Has the World's Biggest Swim Event",
  "story": [
   {
    "paras": [
     [
      "In Taiwan, more than twenty thousand swimmers went to Sun Moon Lake.",
-     "Most"
-    ],
-    [
-     "swimmers were from Taiwan.",
-     "There were swimmers from thirty eight other"
-    ],
-    [
-     "countries too!"
+     "Most swimmers were from Taiwan.",
+     "There were swimmers from thirty eight other countries too!"
     ]
    ],
    "zh": "超過 2 萬個游泳者湧進日月潭，他們不只來自台灣各地，還有其他 38 個國家的選手!"
@@ -27,10 +23,7 @@
     [
      "They all got ready to swim.",
      "Everyone was excited!",
-     "They wanted to swim three"
-    ],
-    [
-     "kilometers across the lake."
+     "They wanted to swim three kilometers across the lake."
     ]
    ],
    "zh": "他們都很興奮地準備游泳，泳渡整個日月潭，總共要游 3 公里!"
@@ -40,10 +33,7 @@
     [
      "The countdown began: Three… two… one…!",
      "The whistle blew!",
-     "The swimmers"
-    ],
-    [
-     "jumped into the water!"
+     "The swimmers jumped into the water!"
     ]
    ],
    "zh": "游泳開始!選手們跳進水裡。"
@@ -53,10 +43,7 @@
     [
      "There were two swims at this event.",
      "Some people swam in the fast one.",
-     "Most"
-    ],
-    [
-     "people swam in the general one.",
+     "Most people swam in the general one.",
      "Some swam slowly to enjoy the beautiful day!"
     ]
    ],
@@ -66,10 +53,7 @@
    "paras": [
     [
      "In the general swim, swimmers were given a buoy.",
-     "Buoys help swimmers keep"
-    ],
-    [
-     "their head above the water.",
+     "Buoys help swimmers keep their head above the water.",
      "Tired swimmers can stay safe.",
      "It's a long swim!"
     ]
@@ -81,10 +65,7 @@
     [
      "Ma Ying-Jeou, one of Taiwan's former presidents, swam.",
      "He is 74 years old.",
-     "He"
-    ],
-    [
-     "has done this swim eleven times!",
+     "He has done this swim eleven times!",
      "He said he loves the event."
     ]
    ],
@@ -95,10 +76,7 @@
     [
      "This is the biggest swimming event in the world.",
      "It's not a race.",
-     "Swimmers"
-    ],
-    [
-     "aren't timed."
+     "Swimmers aren't timed."
     ]
    ],
    "zh": "這是世界上最大的游泳活動，不過它沒有計時，不是比賽，大家可以自在地享受游泳。"
@@ -108,10 +86,7 @@
     [
      "No one wins and no one loses.",
      "That's nice!",
-     "People have a fun day of swimming"
-    ],
-    [
-     "in beautiful Sun Moon Lake!"
+     "People have a fun day of swimming in beautiful Sun Moon Lake!"
     ]
    ],
    "zh": ""
@@ -223,6 +198,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Taiwan Has the World's Biggest Swim Event",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241226NK.mp3"
+ "show": "nfk"
 }

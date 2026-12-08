@@ -1,10 +1,12 @@
 {
  "date": "2025-11-27",
- "title": "Play Street Brings Kids Outside",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111731464/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-26%2F074d5836-161e-57c2-3244-c1366e2750bf.mp3",
  "dur": 322,
  "zh": "在大街上玩很危險，但是在英國，有一條街可以讓小朋友安全的玩耍！",
  "en": "Can you run and play on the street? Noooooo... It is too dangerous! But on one street in England, kids played on the street! And it was safe!",
+ "rssTitle": "Play Street Brings Kids Outside",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251126NK.mp3",
+ "title": "Play Street Brings Kids Outside",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "Can you run and play on the street?",
      "Noooooo...",
      "It is too dangerous!",
-     "But on"
-    ],
-    [
-     "one street in England, kids played on the street!",
+     "But on one street in England, kids played on the street!",
      "And it was safe!"
     ]
    ],
@@ -25,10 +24,7 @@
    "paras": [
     [
      "On one Saturday, no cars drove on this street for a few hours!",
-     "The street was"
-    ],
-    [
-     "a big playground!",
+     "The street was a big playground!",
      "People called it a play street!"
     ]
    ],
@@ -41,10 +37,7 @@
      "They ran!",
      "They danced!",
      "They talked loudly!",
-     "They"
-    ],
-    [
-     "laughed!",
+     "They laughed!",
      "The kids had lots of fun.",
      "They played games!",
      "They rode their bikes!"
@@ -59,16 +52,10 @@
    "paras": [
     [
      "Moms and dads loved the play street.",
-     "They did not have to worry about their"
-    ],
-    [
-     "kids.",
+     "They did not have to worry about their kids.",
      "Some people watched the kids.",
      "They kept the kids safe.",
-     "People with no"
-    ],
-    [
-     "kids had a good time too.",
+     "People with no kids had a good time too.",
      "They talked with other people on the street."
     ]
    ],
@@ -92,10 +79,7 @@
     [
      "This mom talked to her city.",
      "The city liked her idea.",
-     "It made the play street"
-    ],
-    [
-     "for the kids!"
+     "It made the play street for the kids!"
     ]
    ],
    "zh": "市政府聽了這個媽媽的提議後覺得非常好。因此，他們決定施行遊戲街這個計畫，讓小朋友盡情玩耍！"
@@ -220,6 +204,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Play Street Brings Kids Outside",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251126NK.mp3"
+ "show": "nfk"
 }

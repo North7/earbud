@@ -1,20 +1,19 @@
 {
  "date": "2024-12-31",
- "title": "More Electric Scooters Deliver Mail",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96399850/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-30%2F91ef57b5-c04d-ccf5-2b8c-4f5365f717b1.mp3",
  "dur": 321,
  "zh": "電動機車比一般燃油車好多了，它們不會發出很大的噪音。",
  "en": "More Electric Scooters Deliver Mail Electric scooters are great. They are better than gas scooters. Gas scooters are loud. Electric scooters are quiet. Ah, that sounds so nice!",
+ "rssTitle": "More Electric Scooters Deliver Mail",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241230NK.mp3",
+ "title": "More Electric Scooters Deliver Mail",
  "story": [
   {
    "paras": [
     [
      "Electric scooters are great.",
      "They are better than gas scooters.",
-     "Gas scooters"
-    ],
-    [
-     "are loud.",
+     "Gas scooters are loud.",
      "Electric scooters are quiet.",
      "Ah, that sounds so nice!"
     ]
@@ -25,9 +24,7 @@
    "paras": [
     [
      "Electric scooters are better for the air.",
-     "Gas scooters make the air dirty."
-    ],
-    [
+     "Gas scooters make the air dirty.",
      "Electric scooters don't.",
      "Using more electric scooters makes our air cleaner!"
     ]
@@ -38,10 +35,7 @@
    "paras": [
     [
      "In Taiwan, gas scooters and electric scooters bring us many things.",
-     "Companies"
-    ],
-    [
-     "bring us food orders.",
+     "Companies bring us food orders.",
      "And the post office brings us mail."
     ]
    ],
@@ -60,15 +54,9 @@
    "paras": [
     [
      "The post office has been buying electric scooters for seven years.",
-     "In this"
-    ],
-    [
-     "year, 2024, it bought 500.",
+     "In this year, 2024, it bought 500.",
      "It will buy more.",
-     "It wants to stop using gas"
-    ],
-    [
-     "scooters by 2039.",
+     "It wants to stop using gas scooters by 2039.",
      "All of its scooters will be electric then!"
     ]
    ],
@@ -215,6 +203,5 @@
    "a": 2
   }
  ],
- "rssTitle": "More Electric Scooters Deliver Mail",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241230NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-04-18",
- "title": "World Masters Games Coming to Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101407217/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-17%2Fa863ab01-0a02-5c29-9e4c-822c23151a84.mp3",
  "dur": 330,
  "zh": "世界壯年運動會規模很大，四年舉辦一次，今年第一次辦在亞洲，就在台灣!",
  "en": "Let the games begin! This year, the World Masters Games will be in Taiwan! It's the world's biggest event with many sports. It's every four years. And this is the first time it's in Asia!",
+ "rssTitle": "World Masters Games Coming to Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250417NK.mp3",
+ "title": "World Masters Games Coming to Taiwan",
  "story": [
   {
    "paras": [
@@ -15,10 +17,7 @@
     [
      "It's the world's biggest event with many sports.",
      "It's every four years.",
-     "And"
-    ],
-    [
-     "this is the first time it's in Asia!"
+     "And this is the first time it's in Asia!"
     ]
    ],
    "zh": "世界壯年運動會規模很大，四年舉辦一次，今年第一次辦在亞洲，就在台灣!"
@@ -27,18 +26,9 @@
    "paras": [
     [
      "This event has 35 sports.",
-     "Some are team sports, like baseball, basketball,"
-    ],
-    [
-     "soccer, and volleyball.",
-     "Some are for one or two athletes, like golf, judo,"
-    ],
-    [
-     "karate, sailing, surfing, and table tennis.",
-     "They will be played in six"
-    ],
-    [
-     "cities, in 69 places!"
+     "Some are team sports, like baseball, basketball, soccer, and volleyball.",
+     "Some are for one or two athletes, like golf, judo, karate, sailing, surfing, and table tennis.",
+     "They will be played in six cities, in 69 places!"
     ]
    ],
    "zh": "總共有 35種運動，有籃球、足球、排球等團體運動，也有高爾夫、柔道、空手道、帆船、衝浪和桌球等運動，總共在6 個城市 69 個場地進行!"
@@ -47,10 +37,7 @@
    "paras": [
     [
      "Almost 26,000 athletes will come.",
-     "More than 6,000 athletes will come from"
-    ],
-    [
-     "other countries."
+     "More than 6,000 athletes will come from other countries."
     ]
    ],
    "zh": "大概 2 萬 6 千個運動員報名，其中 6 千多個是國際運動員。"
@@ -59,10 +46,7 @@
    "paras": [
     [
      "Most athletes are 30 years old or older.",
-     "The oldest is a badminton player"
-    ],
-    [
-     "from Taiwan.",
+     "The oldest is a badminton player from Taiwan.",
      "He's 103 years old!",
      "He fits the motto for this year's games:"
     ],
@@ -77,10 +61,7 @@
     [
      "Athletes don't play for a country.",
      "They play for themselves.",
-     "They can make"
-    ],
-    [
-     "teams with athletes from other countries too."
+     "They can make teams with athletes from other countries too."
     ]
    ],
    "zh": "這些運動員不代表國家，而是以自己的名義參賽，他們也可以和各地的運動員組隊。"
@@ -90,10 +71,7 @@
     [
      "The World Masters Games is from May 17th to May 30th.",
      "It's coming soon!",
-     "And"
-    ],
-    [
-     "we can go watch the games for free!",
+     "And we can go watch the games for free!",
      "Let's cheer for the athletes!"
     ]
    ],
@@ -214,6 +192,5 @@
    "a": 1
   }
  ],
- "rssTitle": "World Masters Games Coming to Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250417NK.mp3"
+ "show": "nfk"
 }

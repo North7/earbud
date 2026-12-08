@@ -1,24 +1,19 @@
 {
  "date": "2024-11-18",
- "title": "Many People Want to Be Flight Attendants",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94468013/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-15%2F1a950ca3-dbcc-ec17-7cf3-86c675b63d2f.mp3",
  "dur": 312,
  "zh": "你長大之後想做什麼呢? 也許你想當消防員或警察幫助別人，或是當賽車手開快車!",
  "en": "Many People Want to Be Flight Attendants What do you want to be when you grow up? Maybe you want to be a firefighter or a police officer. You can help people. Maybe you want to be a race car driver. You can drive fast!",
+ "rssTitle": "Many People Want to Be Flight Attendants",
+ "title": "Many People Want to Be Flight Attendants",
  "story": [
   {
    "paras": [
     [
      "What do you want to be when you grow up?",
-     "Maybe you want to be a firefighter"
-    ],
-    [
-     "or a police officer.",
+     "Maybe you want to be a firefighter or a police officer.",
      "You can help people.",
-     "Maybe you want to be a race car"
-    ],
-    [
-     "driver.",
+     "Maybe you want to be a race car driver.",
      "You can drive fast!"
     ]
    ],
@@ -29,10 +24,7 @@
     [
      "How about a flight attendant?",
      "You can fly around the world!",
-     "Many people want"
-    ],
-    [
-     "to be flight attendants."
+     "Many people want to be flight attendants."
     ]
    ],
    "zh": "也有很多人想當空服員，飛來飛去環遊世界。你想當空服員嗎?"
@@ -41,20 +33,14 @@
    "paras": [
     [
      "An airline in Taiwan needs new flight attendants.",
-     "More than 1,300 people want"
-    ],
-    [
-     "the jobs!",
+     "More than 1,300 people want the jobs!",
      "How many new flight attendant jobs does the airline have?",
      "They have"
     ],
     [
      "12!",
      "Wow!",
-     "Most of those people won't become flight attendants with this"
-    ],
-    [
-     "airline."
+     "Most of those people won't become flight attendants with this airline."
     ]
    ],
    "zh": "台灣有一間航空公司在徵求空服員，超過 1300 個人申請!但是他們絕大部分會失望，因為公司只需要 12 個人。"
@@ -63,10 +49,7 @@
    "paras": [
     [
      "Why does the airline need 12 new flight attendants?",
-     "It bought some new"
-    ],
-    [
-     "planes.",
+     "It bought some new planes.",
      "And more people are flying now.",
      "They don't worry about COVID-19 now."
     ]
@@ -91,10 +74,7 @@
     [
      "It's not easy to get a good job.",
      "Companies want the best workers.",
-     "So study"
-    ],
-    [
-     "hard at school!",
+     "So study hard at school!",
      "Then you can get a good job when you grow up!"
     ]
    ],
@@ -215,6 +195,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Many People Want to Be Flight Attendants"
+ "show": "nfk"
 }

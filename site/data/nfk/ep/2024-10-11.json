@@ -1,10 +1,11 @@
 {
  "date": "2024-10-11",
- "title": "Stamps of a Taiwan Sports Star",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92827530/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-10%2F22575411-ca53-d7cb-4b47-1c83b5df62b0.mp3",
  "dur": 321,
  "zh": "",
  "en": "Stamps of a Taiwan Sports Star Taiwan's badminton champion featured on the country’s stamps. Learn about her journey to becoming a world champion and a role model for perseverance.",
+ "rssTitle": "Stamps of a Taiwan Sports Star",
+ "title": "Stamps of a Taiwan Sports Star",
  "story": [
   {
    "paras": [
@@ -20,15 +21,9 @@
     [
      "Stamps have pictures.",
      "Each picture shows what is important to Taiwan.",
-     "There"
-    ],
-    [
-     "are many kinds of pictures.",
+     "There are many kinds of pictures.",
      "There are animals and trains.",
-     "There are fruits"
-    ],
-    [
-     "and flowers.",
+     "There are fruits and flowers.",
      "And there are people!"
     ]
    ],
@@ -38,14 +33,8 @@
    "paras": [
     [
      "This year, a 30-year-old sports star is on Taiwan's stamps.",
-     "Tai Tzu-ying is a"
-    ],
-    [
-     "badminton player.",
-     "At 22 years old, she was the number one women's singles"
-    ],
-    [
-     "badminton player in the world!"
+     "Tai Tzu-ying is a badminton player.",
+     "At 22 years old, she was the number one women's singles badminton player in the world!"
     ]
    ],
    "zh": "今年， 30 歲的羽球明星戴資穎被印在郵票上。她在 22 歲那年榮獲女子單打世界冠軍!"
@@ -57,10 +46,7 @@
     ],
     [
      "Taiwan was hosting a big international sports event at the same time.",
-     "Tai"
-    ],
-    [
-     "wanted to welcome everyone to Taiwan!"
+     "Tai wanted to welcome everyone to Taiwan!"
     ]
    ],
    "zh": "之後一年，小戴沒有去英國的比賽，因為台灣當時正要舉辦世大運，她希望吸引更多人來台灣!"
@@ -80,10 +66,7 @@
      "She got her Ph.D.",
      "She became a doctor!",
      "Dr.",
-     "Tai said when you"
-    ],
-    [
-     "have a hard time, \"you can cry, you can be sad, but you must never give up.\""
+     "Tai said when you have a hard time, \"you can cry, you can be sad, but you must never give up.\""
     ]
    ],
    "zh": "她還是很忙碌，她拿到了博士學位! 戴博士說:遇到困難時可以難過，但絕對不能放棄!"
@@ -93,10 +76,7 @@
     [
      "Tai is important to Taiwan.",
      "Taiwan is important to Tai!",
-     "What a great person"
-    ],
-    [
-     "to put on Taiwan's stamps!"
+     "What a great person to put on Taiwan's stamps!"
     ]
    ],
    "zh": ""
@@ -224,6 +204,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Stamps of a Taiwan Sports Star"
+ "show": "nfk"
 }

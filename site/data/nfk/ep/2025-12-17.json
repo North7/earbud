@@ -1,19 +1,18 @@
 {
  "date": "2025-12-17",
- "title": "A Dog's Last Day at Work",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112701378/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-16%2F8f1b8781-9cb3-8107-8786-02a0f3556317.mp3",
  "dur": 320,
  "zh": "有一隻大黑狗在台北的醫院工作。牠是台灣第一隻在醫院工作的狗！",
  "en": "In Taipei, a big black dog worked in a hospital. He was the first dog to do this in Taiwan.",
+ "rssTitle": "A Dog’s Last Day at Work",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251216NK.mp3",
+ "title": "A Dog's Last Day at Work",
  "story": [
   {
    "paras": [
     [
      "In Taipei, a big black dog worked in a hospital.",
-     "He was the first dog to do"
-    ],
-    [
-     "this in Taiwan."
+     "He was the first dog to do this in Taiwan."
     ]
    ],
    "zh": "有一隻大黑狗在台北的醫院工作。牠是台灣第一隻在醫院工作的狗！"
@@ -22,15 +21,9 @@
    "paras": [
     [
      "The dog went almost everywhere in the hospital.",
-     "The hospital boss said it was"
-    ],
-    [
-     "okay!",
+     "The hospital boss said it was okay!",
      "He liked the dog.",
-     "He said the dog helped the hospital feel warm and"
-    ],
-    [
-     "calm."
+     "He said the dog helped the hospital feel warm and calm."
     ]
    ],
    "zh": "院長允許這隻狗在醫院裡到處走來走去。他很喜歡這隻狗，他說狗狗讓醫院變得更溫暖、更安詳。"
@@ -54,15 +47,9 @@
    "paras": [
     [
      "The big black dog worked at the hospital for six years.",
-     "Then he was ten years"
-    ],
-    [
-     "old.",
+     "Then he was ten years old.",
      "It was time for him to stop working.",
-     "The hospital had a big party for"
-    ],
-    [
-     "him.",
+     "The hospital had a big party for him.",
      "It was on his last day of work."
     ]
    ],
@@ -72,10 +59,7 @@
    "paras": [
     [
      "Many people came to the party.",
-     "More than forty people who had been sick came"
-    ],
-    [
-     "with their families.",
+     "More than forty people who had been sick came with their families.",
      "More than fifty hospital workers came too!"
     ]
    ],
@@ -86,10 +70,7 @@
     [
      "The hospital gave the dog a medal.",
      "Everyone clapped and cheered for him.",
-     "They"
-    ],
-    [
-     "thanked him."
+     "They thanked him."
     ]
    ],
    "zh": "醫院頒給這隻狗一面獎牌，所有人都為牠拍手叫好，感謝牠的努力！"
@@ -99,10 +80,7 @@
     [
      "The dog kept his hospital ID card.",
      "He will visit sometimes.",
-     "He will see his"
-    ],
-    [
-     "friends again!"
+     "He will see his friends again!"
     ]
    ],
    "zh": ""
@@ -218,6 +196,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A Dog’s Last Day at Work",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251216NK.mp3"
+ "show": "nfk"
 }

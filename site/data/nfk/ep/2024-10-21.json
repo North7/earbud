@@ -1,19 +1,17 @@
 {
  "date": "2024-10-21",
- "title": "Flying Robots to Clean Up Mount Everest",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93323725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-21%2F695f2c66-6f0b-7c4c-6942-4b75971bc8ed.mp3",
  "dur": 317,
  "zh": "聖母峰是世界最高峰，每年都有很多人去攀登，但是他們留下很多垃圾，讓聖母峰變得又髒又危險。",
  "en": "Flying Robots to Clean Up Mount Everest Mount Everest is the tallest mountain on Earth. Every year, many people climb it. But they leave a lot of trash. It makes the mountain dirty and dangerous.",
+ "rssTitle": "Flying Robots to Clean Up Mount Everest",
+ "title": "Flying Robots to Clean Up Mount Everest",
  "story": [
   {
    "paras": [
     [
      "Mount Everest is the tallest mountain on Earth.",
-     "Every year, many people climb"
-    ],
-    [
-     "it.",
+     "Every year, many people climb it.",
      "But they leave a lot of trash.",
      "It makes the mountain dirty and dangerous."
     ]
@@ -36,15 +34,9 @@
    "paras": [
     [
      "That's an avalanche!",
-     "This can make a lot of ice, dirt, and rocks go down the"
-    ],
-    [
-     "mountain very fast.",
+     "This can make a lot of ice, dirt, and rocks go down the mountain very fast.",
      "It can kill people!",
-     "Carrying trash down the mountain is"
-    ],
-    [
-     "very dangerous!"
+     "Carrying trash down the mountain is very dangerous!"
     ]
    ],
    "zh": "雪崩很可怕，如果崩塌，會帶著很多冰、泥沙跟石頭，快速往下衝，把人活埋，在這種時候帶著垃圾走下山非常危險!"
@@ -53,14 +45,8 @@
    "paras": [
     [
      "Now there's a safer way to clean up Mount Everest!",
-     "Flying robots called"
-    ],
-    [
-     "drones will take trash from the mountain.",
-     "Sherpas are learning how to use the"
-    ],
-    [
-     "drones."
+     "Flying robots called drones will take trash from the mountain.",
+     "Sherpas are learning how to use the drones."
     ]
    ],
    "zh": "現在有個更安全的方法，雪巴人正在學習用無人機，把垃圾帶下山。"
@@ -83,10 +69,7 @@
    "paras": [
     [
      "Now Mount Everest can stay beautiful and clean.",
-     "It will be safer for everyone"
-    ],
-    [
-     "who climbs it!"
+     "It will be safer for everyone who climbs it!"
     ]
    ],
    "zh": ""
@@ -210,6 +193,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Flying Robots to Clean Up Mount Everest"
+ "show": "nfk"
 }

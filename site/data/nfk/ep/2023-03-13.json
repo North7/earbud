@@ -1,10 +1,11 @@
 {
  "date": "2023-03-13",
- "title": "How Do Dogs Use Their Tails?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678958/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655497-44100-1-dbf7146f3f2b0072.mp3",
  "dur": 313,
  "zh": "這隻狗狗正在搖尾巴，牠看起來很開心。 但為什麼狗狗有尾巴呢？ 尾巴有什麼功能？ 德國科學家最近也在問這個問題。他們看到蜥蜴用尾巴來跳躍，貓用尾巴快速轉身。 換句話說，很多動物用它們的尾巴來幫助它們移動。 科學家們認為狗狗也是這樣。 然後，他們研究了許多狗狗的移動方式，用那些資訊做出狗狗的電腦模擬。 結果科學家發現他們的假設錯了！狗尾巴不是用來協助牠們動作。 可能是狗狗用來表達牠們的心情。 狗尾巴應該有多重用途，科學家正在研究。 1. question 問題 A student of mine asked me a question. 我一個學生問了我一個問題。 She said, \"What are jokes for?\" 她說，笑話是做什麼用的？ 2. come up with 提出，想出來 That's a very good question! 那是個很好的問題！ So what answer did you come up with? 所以你提出什麼答案呢？ 3. find out 尋找 Well, I said to her, \"Let's find out.\" 我跟她說，我們來找答案。 Then I told her a joke. 然後我講了一個笑話。 And she laughed so hard that in the end she needed to sit down. 她笑得太厲害最後必須坐下來。 4. happy 快樂的 Now she knows what jokes are for. 現在她知道笑話的功用了。 She does. She said it's for making people happy. 對，她說笑話是讓大家高興的。 Do you like jokes? 來讀單字。 question 問題 come up with 提出 find out 尋找 happy 快樂的",
  "en": "Who's a good boy? You're a good boy! This dog looks happy. He is wagging his tail. But I wonder… Why do dogs have a tail? What does the tail do? Recently, some scientists in Germany asked the same question. They wanted to know what a dog's tail is for. They saw how other animals use their tails. Lizards use their tails to jump. Cats use their tails to turn quickly. In other words, many animals use their tails to help them move. After that, the scientists came up with an idea. The scientists thought dogs may also use their tails this way. Next, they had to see if their idea was right. To do this, the scientists studied many dogs to see how they move. Then they used what they learned to make a computer model of a dog. They studied the computer model, and in the end they had an answer… Their idea was wrong! Dogs' tails do not help dogs move. So why do dogs have tails? Maybe dogs use their tails to show their feelings. The scientists are still not sure, but now they are closer to finding out! ________________________________ Vocabulary ________________________________ Quiz 1. Where were the scientists? A: Japan B: Taiwan C: Germany 2. What did the scientists do first? A: They asked a question B: They studied dogs C: They made a computer model 3. Was the scientists' idea right? A: Yes B: No C: Maybe Answers 1. C 2. A 3. B -- Hosting provided by SoundOn",
+ "rssTitle": "How Do Dogs Use Their Tails?",
+ "title": "How Do Dogs Use Their Tails?",
  "story": [
   {
    "paras": [
@@ -16,10 +17,7 @@
      "This dog looks happy.",
      "He is wagging his tail.",
      "But I wonder...",
-     "Why do dogs"
-    ],
-    [
-     "have a tail?",
+     "Why do dogs have a tail?",
      "What does the tail do?"
     ]
    ],
@@ -29,13 +27,8 @@
    "paras": [
     [
      "Recently, some scientists in Germany asked the same question.",
-     "They wanted to"
-    ],
-    [
-     "know what a dog's tail is for.",
-     "They saw how other animals use their tails."
-    ],
-    [
+     "They wanted to know what a dog's tail is for.",
+     "They saw how other animals use their tails.",
      "Lizards use their tails to jump.",
      "Cats use their tails to turn quickly."
     ]
@@ -54,10 +47,7 @@
    "paras": [
     [
      "After that, the scientists came up with an idea.",
-     "The scientists thought dogs"
-    ],
-    [
-     "may also use their tails this way."
+     "The scientists thought dogs may also use their tails this way."
     ]
    ],
    "zh": "科學家們認為狗狗也是這樣。"
@@ -66,14 +56,8 @@
    "paras": [
     [
      "Next, they had to see if their idea was right.",
-     "To do this, the scientists"
-    ],
-    [
-     "studied many dogs to see how they move.",
-     "Then they used what they learned to"
-    ],
-    [
-     "make a computer model of a dog."
+     "To do this, the scientists studied many dogs to see how they move.",
+     "Then they used what they learned to make a computer model of a dog."
     ]
    ],
    "zh": "然後，他們研究了許多狗狗的移動方式，用那些資訊做出狗狗的電腦模擬。"
@@ -82,10 +66,7 @@
    "paras": [
     [
      "They studied the computer model, and in the end they had an answer...",
-     "Their"
-    ],
-    [
-     "idea was wrong!",
+     "Their idea was wrong!",
      "Dogs' tails do not help dogs move."
     ]
    ],
@@ -215,6 +196,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "How Do Dogs Use Their Tails?"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-07-14",
- "title": "Bats Sheipa & Floating Home",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/122756647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-13%2Fb88674f6-5bef-a3ad-deb1-f3825d566230.mp3",
  "dur": 489,
  "zh": "",
  "en": "Hi there! You’re listening to a brand new episode of News Bites. Coming up today, bats rule the roost in this national park, and houses go with the flow in this European country. And in today’s News Flash: a word for following the rules hard.",
+ "rssTitle": "Bats Sheipa & Floating Home",
+ "title": "Bats Sheipa & Floating Home",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I’m Allie Highsmith."
     ],
     [
-     "Coming up today, bats rule the roost in this national park, and houses go"
-    ],
-    [
-     "with the flow in this European country."
+     "Coming up today, bats rule the roost in this national park, and houses go with the flow in this European country."
     ],
     [
      "And in today’s News Flash: a word for following the rules hard."
@@ -192,10 +190,7 @@
      "Because their homes float on water!"
     ],
     [
-     "One woman who lives there says they feel safer in a storm, because they are"
-    ],
-    [
-     "floating."
+     "One woman who lives there says they feel safer in a storm, because they are floating."
     ],
     [
      "As the water goes up, the homes go up."
@@ -269,10 +264,7 @@
      "They found 27 different bat species in the area."
     ],
     [
-     "Officials say this shows that the park is very important for mountain"
-    ],
-    [
-     "wildlife."
+     "Officials say this shows that the park is very important for mountain wildlife."
     ]
    ],
    "zh": "",
@@ -364,6 +356,5 @@
  "quiz": [],
  "zhSum": "雪霸國家公園蝙蝠物種創新紀錄／開箱荷蘭「漂浮屋」",
  "k": 2,
- "show": "nb",
- "rssTitle": "Bats Sheipa & Floating Home"
+ "show": "nb"
 }

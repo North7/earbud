@@ -1,10 +1,11 @@
 {
  "date": "2026-01-20",
- "title": "Smoke-Free Taipei & Longest Expressway",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/114218479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-19%2Fe6e4c4f6-6759-da0e-1b13-223634991e21.mp3",
  "dur": 522,
  "zh": "",
  "en": "Hi there! You’re listening to a brand new episode of News Bites. Coming up today: Taipei, a smoke free city? And a very long, long way under a mountain. And in today’s News Flash: policy.",
+ "rssTitle": "Smoke-Free Taipei & Longest Expressway",
+ "title": "Smoke-Free Taipei & Longest Expressway",
  "story": [
   {
    "paras": [
@@ -20,10 +21,7 @@
     ],
     [
      "Coming up today: Taipei, a smoke free city?",
-     "And a very long, long way under a"
-    ],
-    [
-     "mountain."
+     "And a very long, long way under a mountain."
     ],
     [
      "And in today’s News Flash: policy."
@@ -43,9 +41,7 @@
      "It hurts our lungs (肺) and our heart."
     ],
     [
-     "It can cause cancer and many other diseases (疾病)."
-    ],
-    [
+     "It can cause cancer and many other diseases (疾病).",
      "Even people who do not smoke can get sick from secondhand smoke (二手菸)."
     ],
     [
@@ -133,10 +129,7 @@
   {
    "paras": [
     [
-     "Today, we have two students from Le Chuyn Elementary School in Kaohsiung,"
-    ],
-    [
-     "with a fascinating fact, and a helpful reminder."
+     "Today, we have two students from Le Chuyn Elementary School in Kaohsiung, with a fascinating fact, and a helpful reminder."
     ],
     [
      "First here's 12-year-old Hans."
@@ -245,10 +238,7 @@
      "The tunnel opened to the public (開放通車) at the end of last year."
     ],
     [
-     "It is part of a larger expressway linking Urumqi and Yili"
-    ],
-    [
-     "(連接烏魯木齊和伊犁)."
+     "It is part of a larger expressway linking Urumqi and Yili (連接烏魯木齊和伊犁)."
     ],
     [
      "This project shows how modern engineering (現代工程) can change daily life."
@@ -265,10 +255,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taipei is planning a “smoke-free city” policy that could start later this"
-    ],
-    [
-     "year."
+     "Taipei is planning a “smoke-free city” policy that could start later this year."
     ],
     [
      "The goal is to keep smoke away from non-smokers and reduce cigarette litter."
@@ -286,16 +273,10 @@
      "And,"
     ],
     [
-     "China has opened the world’s longest expressway tunnel in Xinjiang,"
+     "China has opened the world’s longest expressway tunnel in Xinjiang, stretching more than 22 kilometers under the Tianshan Mountains."
     ],
     [
-     "stretching more than 22 kilometers under the Tianshan Mountains."
-    ],
-    [
-     "Building it was difficult because of high altitude, very cold winters, and"
-    ],
-    [
-     "earthquake risk."
+     "Building it was difficult because of high altitude, very cold winters, and earthquake risk."
     ]
    ],
    "zh": ""
@@ -324,10 +305,7 @@
      "They guide actions and help keep things fair and organized."
     ],
     [
-     "So, when you hear the word policy, think of an official rule or plan that"
-    ],
-    [
-     "people are expected to follow."
+     "So, when you hear the word policy, think of an official rule or plan that people are expected to follow."
     ]
    ],
    "zh": ""
@@ -335,13 +313,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you’d like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you’d like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We’ll see you next time for an exciting new episode of News Bites!"
@@ -358,6 +330,5 @@
  "quiz": [],
  "zhSum": "台北打造無菸未來／穿山越嶺的超長地下路",
  "k": 3,
- "show": "nb",
- "rssTitle": "Smoke-Free Taipei & Longest Expressway"
+ "show": "nb"
 }

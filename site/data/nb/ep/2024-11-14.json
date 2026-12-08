@@ -1,10 +1,11 @@
 {
  "date": "2024-11-14",
- "title": "Furry Flyers and Stylish Spacesuit",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/94393517/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-14%2F75539039-9d65-31f9-8bd7-cfa6bc84f36f.mp3",
  "dur": 486,
  "zh": "",
  "en": "In today’s news: Traveling abroad with your pet and traveling to the moon in style! And in today’s Tasty Tidbit: can a slug smell the world around it? If you have a fun fact or a joke you’d like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!",
+ "rssTitle": "Furry Flyers and Stylish Spacesuit",
+ "title": "Furry Flyers and Stylish Spacesuit",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I’m Allie Highsmith."
     ],
     [
-     "In today’s news:"
-    ],
-    [
-     "Traveling abroad with your pet and traveling to the moon in style!"
+     "In today’s news: Traveling abroad with your pet and traveling to the moon in style!"
     ],
     [
      "And in today’s Tasty Tidbit: can a slug smell the world around it?"
@@ -54,21 +52,15 @@
      "This means that pets don’t have to be separated (分開) from their owners on flights."
     ],
     [
-     "Recently (最近), three little dogs were seen at the airport with their owners."
-    ],
-    [
-     "They sat calmly on luggage carts (行李車) and followed their owners through the airport."
-    ],
-    [
+     "Recently (最近), three little dogs were seen at the airport with their owners.",
+     "They sat calmly on luggage carts (行李車) and followed their owners through the airport.",
      "Once on the plane, the dogs stayed quietly in their carriers, ready for takeoff (起飛)."
     ],
     [
      "Other passengers even turned to look at them because they were so cute!"
     ],
     [
-     "In the past, it was difficult to travel with pets because they had to stay in the cargo area (貨艙), away from their owners."
-    ],
-    [
+     "In the past, it was difficult to travel with pets because they had to stay in the cargo area (貨艙), away from their owners.",
      "But now, more people see their pets as family members (越來越多人把寵物視為家人), so they want to take them everywhere."
     ],
     [
@@ -94,33 +86,23 @@
      "Have you ever wondered what astronauts (太空人) wear in space?"
     ],
     [
-     "Their clothes and spacesuits (太空衣) are very special."
-    ],
-    [
+     "Their clothes and spacesuits (太空衣) are very special.",
      "They not only look cool but also keep astronauts safe and comfortable."
     ],
     [
-     "Spacesuits protect astronauts from the extreme heat (極端高溫), cold, and dust (塵土) in space."
-    ],
-    [
-     "Over the years, spacesuits have changed a lot, becoming more advanced (越來越先進) and easier to wear."
-    ],
-    [
+     "Spacesuits protect astronauts from the extreme heat (極端高溫), cold, and dust (塵土) in space.",
+     "Over the years, spacesuits have changed a lot, becoming more advanced (越來越先進) and easier to wear.",
      "And now...even more fashionable (更時髦)!"
     ],
     [
      "A company called Axiom Space worked with famous fashion brand (著名的時尚品牌) Prada."
     ],
     [
-     "They created a spacesuit for NASA’s Artemis III mission (美國太空總署的阿提米絲三號任務)."
-    ],
-    [
+     "They created a spacesuit for NASA’s Artemis III mission (美國太空總署的阿提米絲三號任務).",
      "This mission will send astronauts to explore the Moon's South Pole (月球的南極)."
     ],
     [
-     "The spacesuit has a white outer layer (外層) to protect astronauts from extreme heat and lunar dust."
-    ],
-    [
+     "The spacesuit has a white outer layer (外層) to protect astronauts from extreme heat and lunar dust.",
      "Prada used its knowledge of materials and sewing techniques to make the suit comfortable, strong, and stylish."
     ]
    ],
@@ -134,9 +116,7 @@
   {
    "paras": [
     [
-     "The suit allows astronauts to move easily, stay safe, and work on the Moon for long hours."
-    ],
-    [
+     "The suit allows astronauts to move easily, stay safe, and work on the Moon for long hours.",
      "It even has a system to keep astronauts cool and comfortable."
     ],
     [
@@ -151,24 +131,12 @@
      "Airports letting pets travel?"
     ],
     [
-     "My dogs and cat could fly with me."
-    ],
-    [
-     "I can see them walking in the airport, ready to go on a plane."
-    ],
-    [
-     "And Prada made a spacesuit for astronauts."
-    ],
-    [
-     "Maybe one day, pets can have spacesuits too!"
-    ],
-    [
-     "My dogs floating in space would look so funny."
-    ],
-    [
-     "Travel is changing for people and animals."
-    ],
-    [
+     "My dogs and cat could fly with me.",
+     "I can see them walking in the airport, ready to go on a plane.",
+     "And Prada made a spacesuit for astronauts.",
+     "Maybe one day, pets can have spacesuits too!",
+     "My dogs floating in space would look so funny.",
+     "Travel is changing for people and animals.",
      "So, in today's News Bites:"
     ],
     [
@@ -200,15 +168,11 @@
   {
    "paras": [
     [
-     "Did you know that slugs have four noses?"
-    ],
-    [
+     "Did you know that slugs have four noses?",
      "These \"noses\" are actually two pairs of tentacles on their heads."
     ],
     [
-     "The upper pair helps them see by sensing light and dark."
-    ],
-    [
+     "The upper pair helps them see by sensing light and dark.",
      "The lower pair is for smelling and tasting, helping them find food and stay safe."
     ],
     [
@@ -241,6 +205,5 @@
  "quiz": [],
  "zhSum": "毛茸茸的飛機乘客／時尚太空衣",
  "k": 2,
- "show": "nb",
- "rssTitle": "Furry Flyers and Stylish Spacesuit"
+ "show": "nb"
 }

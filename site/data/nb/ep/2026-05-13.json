@@ -1,10 +1,11 @@
 {
  "date": "2026-05-13",
- "title": "Zoo Elephants & Italy Pets",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/119870755/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-12%2F0d80a054-ad05-c292-074b-d1d6ae25c68f.mp3",
  "dur": 497,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today's episode, three elephants, two species, one big meeting! And taking time for sick pets. Plus, in today's News Flash, a word for making things better.",
+ "rssTitle": "Zoo Elephants & Italy Pets",
+ "title": "Zoo Elephants & Italy Pets",
  "story": [
   {
    "paras": [
@@ -99,10 +100,7 @@
      "On the big day..."
     ],
     [
-     "The zookeepers let You-Kai and You-Shin go outside for the very first time in"
-    ],
-    [
-     "their new home."
+     "The zookeepers let You-Kai and You-Shin go outside for the very first time in their new home."
     ],
     [
      "There was a new sand yard to explore."
@@ -173,10 +171,7 @@
   {
    "paras": [
     [
-     "Today, Monkey from New Taipei Municipal Tur Ya Kar Elementary & Junior High"
-    ],
-    [
-     "School faces a problem we can ALL relate to..."
+     "Today, Monkey from New Taipei Municipal Tur Ya Kar Elementary & Junior High School faces a problem we can ALL relate to..."
     ],
     [
      "***BITE-SIZED BREAK***"
@@ -273,10 +268,7 @@
      "Your pet must be officially registered, like having an ID chip."
     ],
     [
-     "You must get a note from the vet (獸醫), saying your pet is really sick and"
-    ],
-    [
-     "needs your help."
+     "You must get a note from the vet (獸醫), saying your pet is really sick and needs your help."
     ],
     [
      "And then you can take up to three paid days per year to care for them."
@@ -298,16 +290,10 @@
      "So in today's News Bites…"
     ],
     [
-     "The Taipei Zoo is fixing up the Tropical Rainforest Area where the Asian"
+     "The Taipei Zoo is fixing up the Tropical Rainforest Area where the Asian elephants lived, and making it better."
     ],
     [
-     "elephants lived, and making it better."
-    ],
-    [
-     "So the zoo moved their two Asian elephants, You-Shin and You-Kai to the"
-    ],
-    [
-     "African Animal Area..."
+     "So the zoo moved their two Asian elephants, You-Shin and You-Kai to the African Animal Area..."
     ],
     [
      "Right next to African elephant Chian-Hui!"
@@ -365,13 +351,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites."
@@ -388,6 +368,5 @@
  "quiz": [],
  "zhSum": "亞洲象非洲象成為鄰居／義大利毛孩生病 飼主可請有薪病假",
  "k": 3,
- "show": "nb",
- "rssTitle": "Zoo Elephants & Italy Pets"
+ "show": "nb"
 }

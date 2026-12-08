@@ -1,10 +1,12 @@
 {
  "date": "2025-10-23",
- "title": "Farmer Says Goodbye to Buffalo, Hello to Machines",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110047972/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-23%2F260975e8-6f31-4ae0-24fe-14cdb8ee1b94.mp3",
  "dur": 302,
  "zh": "有一個農夫在台東種植稻米，他種的米叫做「醜美人」。這種米不好看，但很好吃！",
  "en": "In sunny Taitung, a farmer is working. He loves to work on his farm! The farmer grows rice. It is called \"Ugly Beauty.\" Well, this kind of rice is not pretty! But he likes it a lot. It tastes good!",
+ "rssTitle": "Farmer Says Goodbye to Buffalo, Hello to Machines",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251022NK.mp3",
+ "title": "Farmer Says Goodbye to Buffalo, Hello to Machines",
  "story": [
   {
    "paras": [
@@ -15,10 +17,7 @@
     [
      "The farmer grows rice.",
      "It is called \"Ugly Beauty.\"",
-     "Well, this kind of rice is"
-    ],
-    [
-     "not pretty!",
+     "Well, this kind of rice is not pretty!",
      "But he likes it a lot.",
      "It tastes good!"
     ]
@@ -29,9 +28,7 @@
    "paras": [
     [
      "For many years, the farmer had water buffalo.",
-     "Water buffalo look like cows."
-    ],
-    [
+     "Water buffalo look like cows.",
      "They are big and strong."
     ]
    ],
@@ -42,10 +39,7 @@
     [
      "His water buffalo worked on the farm.",
      "They worked very hard.",
-     "They helped the"
-    ],
-    [
-     "farmer turn the soil.",
+     "They helped the farmer turn the soil.",
      "This helped the rice grow better!"
     ]
    ],
@@ -55,19 +49,13 @@
    "paras": [
     [
      "But the farmer was getting older.",
-     "Farming was getting harder and harder for"
-    ],
-    [
-     "him."
+     "Farming was getting harder and harder for him."
     ],
     [
      "Then he was eighty.",
      "He wanted to keep farming.",
      "But it was too hard.",
-     "The"
-    ],
-    [
-     "farmer said goodbye to his water buffalo.",
+     "The farmer said goodbye to his water buffalo.",
      "He was sad."
     ]
    ],
@@ -77,10 +65,7 @@
    "paras": [
     [
      "Then the farmer's children came to help!",
-     "They gave him machines for the farm"
-    ],
-    [
-     "too.",
+     "They gave him machines for the farm too.",
      "The machines made farming easier!"
     ]
    ],
@@ -100,10 +85,7 @@
     [
      "Now the Ugly Beauty rice farmer is 91 years old.",
      "He smiles every day.",
-     "He"
-    ],
-    [
-     "loves farming!"
+     "He loves farming!"
     ]
    ],
    "zh": ""
@@ -215,6 +197,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Farmer Says Goodbye to Buffalo, Hello to Machines",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251022NK.mp3"
+ "show": "nfk"
 }

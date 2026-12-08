@@ -1,10 +1,11 @@
 {
  "date": "2025-06-27",
- "title": "Lead Poisoning Chip & Dehorning Rhinos",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/104660059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-26%2F9df2d260-9f68-fd23-15a5-44e173c137a9.mp3",
  "dur": 508,
  "zh": "",
  "en": "Hello and welcome back to another new episode of News Bites! In today's news, preventing lead poisoning, and fighting rhino poaching.",
+ "rssTitle": "Lead Poisoning Chip & Dehorning Rhinos",
+ "title": "Lead Poisoning Chip & Dehorning Rhinos",
  "story": [
   {
    "paras": [
@@ -57,10 +58,7 @@
      "For example, some buildings in Taiwan are over 40 years old."
     ],
     [
-     "Many of these buildings used lead water pipes instead of stainless-steel"
-    ],
-    [
-     "(不鏽鋼) ones."
+     "Many of these buildings used lead water pipes instead of stainless-steel (不鏽鋼) ones."
     ],
     [
      "We also use to add lead to gasoline and paint."
@@ -87,13 +85,7 @@
      "But now, it takes only 10 minutes and a drop of blood."
     ],
     [
-     "Linkou Chang Gung Memorial Hospital (林口長庚醫院), National Taipei"
-    ],
-    [
-     "University of Technology and Chang Gung University worked together and"
-    ],
-    [
-     "produced a chip."
+     "Linkou Chang Gung Memorial Hospital (林口長庚醫院), National Taipei University of Technology and Chang Gung University worked together and produced a chip."
     ],
     [
      "This nano-membrane (奈米膜) chip is shaped like a bridge."
@@ -102,10 +94,7 @@
      "It can check lead levels in blood."
     ],
     [
-     "Yen Tzung-hai is the Director of Chang Gung Memorial Hospital Clinical Poison"
-    ],
-    [
-     "Center (臨床毒物中心)."
+     "Yen Tzung-hai is the Director of Chang Gung Memorial Hospital Clinical Poison Center (臨床毒物中心)."
     ],
     [
      "He said that the newly developed chip is low-cost and highly sensitive."
@@ -123,19 +112,13 @@
      "Yen says lead poisoning can cause a range of health problems."
     ],
     [
-     "It can cause anemia (貧血), abdominal cramps (腹部絞痛), cardiovascular"
-    ],
-    [
-     "disease, kidney problems and infertility (不孕)."
+     "It can cause anemia (貧血), abdominal cramps (腹部絞痛), cardiovascular disease, kidney problems and infertility (不孕)."
     ],
     [
      "It's very important that people who have lead poisoning get help quickly."
     ],
     [
-     "Scientists say eating food rich in calcium (鈣), iron, zinc (鋅) and vitamin"
-    ],
-    [
-     "C can also eliminate lead from our body."
+     "Scientists say eating food rich in calcium (鈣), iron, zinc (鋅) and vitamin C can also eliminate lead from our body."
     ]
    ],
    "zh": "專家建議不要購買來源不明的產品以防鉛中毒。"
@@ -159,19 +142,13 @@
      "One of the most commonly poached animals is the rhino."
     ],
     [
-     "The animal's horn is highly sought after (廣受歡迎) in countries like China"
-    ],
-    [
-     "and Vietnam."
+     "The animal's horn is highly sought after (廣受歡迎) in countries like China and Vietnam."
     ],
     [
      "More than 400 rhinos are killed every year in South Africa alone."
     ],
     [
-     "Officials and conservationists (保育人士) have tried many different ways to"
-    ],
-    [
-     "stop poaching."
+     "Officials and conservationists (保育人士) have tried many different ways to stop poaching."
     ],
     [
      "They've used tracking dogs and drones to track the poachers."
@@ -222,10 +199,7 @@
      "They say taking the horn changes the way the rhino behaves."
     ],
     [
-     "Some experts say that if it is effective, then it's a necessary evil"
-    ],
-    [
-     "(必要之惡)."
+     "Some experts say that if it is effective, then it's a necessary evil (必要之惡)."
     ],
     [
      "But dehorning also does not completely end poaching."
@@ -313,13 +287,7 @@
      "And that's today's episode of News Bites!"
     ],
     [
-     "If you have a fun fact, a joke, or an interesting news story that you'd like"
-    ],
-    [
-     "to share with us, record your message and send it to newsbites@icrt.com.tw,"
-    ],
-    [
-     "and you might hear it at the end of an episode!"
+     "If you have a fun fact, a joke, or an interesting news story that you'd like to share with us, record your message and send it to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "Catch you next time, for an all-new episode of News Bites."
@@ -336,6 +304,5 @@
  "quiz": [],
  "zhSum": "",
  "k": 0,
- "show": "nb",
- "rssTitle": "Lead Poisoning Chip & Dehorning Rhinos"
+ "show": "nb"
 }

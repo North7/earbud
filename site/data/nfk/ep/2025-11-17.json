@@ -1,10 +1,12 @@
 {
  "date": "2025-11-17",
- "title": "Taxi Driver Surprises Man",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111173019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-14%2Ffa4d753a-2273-1bc4-12fa-89eaf5d61743.mp3",
  "dur": 316,
  "zh": "你有在台灣搭過計程車嗎？很多計程車司機都會知道當地好吃的餐廳在哪裡！",
  "en": "TAXI! Have you taken a taxi in Taiwan? Many taxi drivers here know great places to eat!",
+ "rssTitle": "Taxi Driver Surprises Man",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251114NK.mp3",
+ "title": "Taxi Driver Surprises Man",
  "story": [
   {
    "paras": [
@@ -13,10 +15,7 @@
     ],
     [
      "Have you taken a taxi in Taiwan?",
-     "Many taxi drivers here know great places to"
-    ],
-    [
-     "eat!"
+     "Many taxi drivers here know great places to eat!"
     ]
    ],
    "zh": "你有在台灣搭過計程車嗎？很多計程車司機都會知道當地好吃的餐廳在哪裡！"
@@ -26,15 +25,9 @@
     [
      "One day, a man got in a taxi.",
      "The taxi driver and the man talked.",
-     "The man"
-    ],
-    [
-     "said he did not pay for long taxi rides.",
+     "The man said he did not pay for long taxi rides.",
      "Someone else paid for him.",
-     "This man"
-    ],
-    [
-     "also said he had lots of online money."
+     "This man also said he had lots of online money."
     ]
    ],
    "zh": "有天，有一位男子坐上計程車。他和司機說他坐長途計程車不用自己付錢，也有很多虛擬貨幣。"
@@ -43,15 +36,9 @@
    "paras": [
     [
      "The taxi driver thought the man was a scammer.",
-     "Scammers try to get money from"
-    ],
-    [
-     "people.",
+     "Scammers try to get money from people.",
      "Sometimes scammers tell people, \"Let's meet and be friends.\"",
-     "Then"
-    ],
-    [
-     "they ask for money."
+     "Then they ask for money."
     ]
    ],
    "zh": "司機懷疑這一位乘客是騙別人錢的詐欺犯。"
@@ -61,14 +48,8 @@
     [
      "The taxi driver quietly picked up his phone.",
      "He texted someone.",
-     "Then he"
-    ],
-    [
-     "talked more with the man.",
-     "The taxi driver said he knew about a good fish soup"
-    ],
-    [
-     "place."
+     "Then he talked more with the man.",
+     "The taxi driver said he knew about a good fish soup place."
     ]
    ],
    "zh": "司機偷偷傳簡訊給別人後，繼續跟那名可疑的乘客聊天，並向他推薦了一間魚湯店。"
@@ -77,10 +58,7 @@
    "paras": [
     [
      "The taxi driver and the man went to the fish soup place.",
-     "But someone else"
-    ],
-    [
-     "went too: a police officer!",
+     "But someone else went too: a police officer!",
      "The taxi driver had texted the police!"
     ]
    ],
@@ -90,17 +68,11 @@
    "paras": [
     [
      "The police wanted to ask the man questions.",
-     "They thought the man was a"
-    ],
-    [
-     "scammer too."
+     "They thought the man was a scammer too."
     ],
     [
      "The police are trying hard to find scammers.",
-     "This taxi driver tried to help"
-    ],
-    [
-     "them.",
+     "This taxi driver tried to help them.",
      "What a surprise!"
     ]
    ],
@@ -221,6 +193,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Taxi Driver Surprises Man",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251114NK.mp3"
+ "show": "nfk"
 }

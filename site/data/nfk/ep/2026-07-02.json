@@ -1,10 +1,12 @@
 {
  "date": "2026-07-02",
- "title": "A Long, Crazy Drive to South Africa",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122238762/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-1%2F9f8f0a2d-958f-89e7-d48a-d0b00939177d.mp3",
  "dur": 337,
  "zh": "你喜歡開車長途旅行嗎？有兩名男子有個瘋狂的想法。他們想從英國出發，一路開車到南非！",
  "en": "Do you like to go for long drives? How long is your longest drive? Two men wanted to go for a very long drive. They wanted to start in the U.K. They wanted to drive to South Africa! How crazy!",
+ "rssTitle": "A Long, Crazy Drive to South Africa",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260701NK.mp3",
+ "title": "A Long, Crazy Drive to South Africa",
  "story": [
   {
    "paras": [
@@ -14,9 +16,7 @@
     ],
     [
      "Two men wanted to go for a very long drive.",
-     "They wanted to start in the U.K."
-    ],
-    [
+     "They wanted to start in the U.K.",
      "They wanted to drive to South Africa!",
      "How crazy!"
     ]
@@ -29,10 +29,7 @@
      "The men got a small car.",
      "It has three wheels.",
      "One is in the front.",
-     "Two are in"
-    ],
-    [
-     "the back.",
+     "Two are in the back.",
      "The car is 25 years old!"
     ]
    ],
@@ -43,10 +40,7 @@
     [
      "This old car is not strong.",
      "But the men drove it in wet jungles.",
-     "They drove"
-    ],
-    [
-     "it in hot, dry deserts.",
+     "They drove it in hot, dry deserts.",
      "They drove it up and down mountains!",
      "That is crazy!"
     ]
@@ -58,10 +52,7 @@
     [
      "The car broke down many times.",
      "But people in Africa fixed it every time!",
-     "How"
-    ],
-    [
-     "lucky!"
+     "How lucky!"
     ]
    ],
    "zh": "這台車在路上故障了很多次。但幸運的是，總會有人能幫他們修好！"
@@ -71,9 +62,7 @@
     [
      "The men drove and drove.",
      "They drove in 22 countries!",
-     "They saw elephants!"
-    ],
-    [
+     "They saw elephants!",
      "Giraffes ran next to their car!"
     ]
    ],
@@ -84,10 +73,7 @@
     [
      "Sometimes there was danger.",
      "A bus almost hit them.",
-     "And in some countries,"
-    ],
-    [
-     "there were wars.",
+     "And in some countries, there were wars.",
      "Whoa, how scary…"
     ]
    ],
@@ -97,10 +83,7 @@
    "paras": [
     [
      "The men drove 22,000 kilometers!",
-     "That is the longest drive for a car with"
-    ],
-    [
-     "three wheels."
+     "That is the longest drive for a car with three wheels."
     ]
    ],
    "zh": "他們總共行駛了二萬二千公里，創下了三輪汽車最長行駛距離的新紀錄！"
@@ -217,6 +200,5 @@
    "a": -1
   }
  ],
- "rssTitle": "A Long, Crazy Drive to South Africa",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260701NK.mp3"
+ "show": "nfk"
 }

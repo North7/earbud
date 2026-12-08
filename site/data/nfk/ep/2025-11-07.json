@@ -1,10 +1,12 @@
 {
  "date": "2025-11-07",
- "title": "Pay for Food With Plastic Waste at This Cafe",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110786005/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-6%2F90ab098e-6dde-1148-7430-721aedb25cd2.mp3",
  "dur": 320,
  "zh": "咦? 這間咖啡館的顧客，手上都拿著舊塑膠袋跟寶特瓶欸！",
  "en": "Oh! This cafe looks good! But everyone here has old plastic bags. They have old plastic bottles too. Why?",
+ "rssTitle": "Pay for Food With Plastic Waste at This Cafe",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251106NK.mp3",
+ "title": "Pay for Food With Plastic Waste at This Cafe",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "Oh!",
      "This cafe looks good!",
      "But everyone here has old plastic bags.",
-     "They have"
-    ],
-    [
-     "old plastic bottles too.",
+     "They have old plastic bottles too.",
      "Why?"
     ]
    ],
@@ -26,14 +25,8 @@
     [
      "This cafe in India doesn't take money.",
      "It takes plastic waste!",
-     "One kilogram"
-    ],
-    [
-     "of plastic waste pays for one lunch or dinner.",
-     "People get rice, two kinds of"
-    ],
-    [
-     "curry, soup, bread, salad, and pickles!",
+     "One kilogram of plastic waste pays for one lunch or dinner.",
+     "People get rice, two kinds of curry, soup, bread, salad, and pickles!",
      "Doesn't that sound great?"
     ]
    ],
@@ -43,10 +36,7 @@
    "paras": [
     [
      "Half a kilogram of plastic waste pays for one breakfast.",
-     "People can get a"
-    ],
-    [
-     "potato burger.",
+     "People can get a potato burger.",
      "Or they can get a pastry with vegetables in it.",
      "Yum!"
     ]
@@ -58,10 +48,7 @@
     [
      "This cafe is helping hungry people.",
      "It's cleaning up the city too!",
-     "Every"
-    ],
-    [
-     "breakfast, lunch, and dinner means less plastic waste on the streets."
+     "Every breakfast, lunch, and dinner means less plastic waste on the streets."
     ]
    ],
    "zh": "這家咖啡館不但能餵飽飢餓的人，也能淨化環境、減少城市中的塑膠垃圾。"
@@ -70,10 +57,7 @@
    "paras": [
     [
      "The cafe has been open for six years.",
-     "People have given it 23 tons of"
-    ],
-    [
-     "plastic!",
+     "People have given it 23 tons of plastic!",
      "That's as heavy as 500 10-year-old kids in Taiwan!"
     ]
    ],
@@ -83,10 +67,7 @@
    "paras": [
     [
      "There are more and more cafes like this in India.",
-     "All of them take plastic"
-    ],
-    [
-     "waste.",
+     "All of them take plastic waste.",
      "Some give food.",
      "Some give rice or other things."
     ]
@@ -207,6 +188,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Pay for Food With Plastic Waste at This Cafe",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251106NK.mp3"
+ "show": "nfk"
 }

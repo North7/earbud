@@ -1,20 +1,19 @@
 {
  "date": "2026-04-20",
- "title": "Old Vehicle Carries New Rocket",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118600643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-17%2F005aa53c-280c-6b7b-31ee-becc00a9c552.mp3",
  "dur": 323,
  "zh": "火箭矗立在發射台上，準備發射升空。這枚火箭高達100公尺，是美國太空總署製造的。",
  "en": "A rocket stands on a launch pad. That is where rockets take off. The rocket is 100 meters tall. NASA made it. NASA is the U.S. space agency.",
+ "rssTitle": "Old Vehicle Carries New Rocket",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260417NK.mp3",
+ "title": "Old Vehicle Carries New Rocket",
  "story": [
   {
    "paras": [
     [
      "A rocket stands on a launch pad.",
      "That is where rockets take off.",
-     "The rocket"
-    ],
-    [
-     "is 100 meters tall.",
+     "The rocket is 100 meters tall.",
      "NASA made it.",
      "NASA is the U.S. space agency."
     ]
@@ -25,10 +24,7 @@
    "paras": [
     [
      "NASA made the rocket 7 kilometers from the launch pad.",
-     "So how did it get"
-    ],
-    [
-     "there?"
+     "So how did it get there?"
     ]
    ],
    "zh": "太空總署組裝火箭的地方，距離發射台有七公里，但它是怎麼運去發射台的呢？"
@@ -38,20 +34,11 @@
     [
      "A vehicle carried it.",
      "Vehicles carry people and things.",
-     "Cars, trucks and"
-    ],
-    [
-     "rockets are vehicles.",
+     "Cars, trucks and rockets are vehicles.",
      "The vehicle for the rocket is big.",
-     "It is bigger than a"
-    ],
-    [
-     "baseball infield!",
+     "It is bigger than a baseball infield!",
      "It weighs 3 million kilograms!",
-     "No other vehicle can carry"
-    ],
-    [
-     "the rocket.",
+     "No other vehicle can carry the rocket.",
      "And, it is 63 years old!"
     ]
    ],
@@ -62,10 +49,7 @@
     [
      "The new rocket stood on this old vehicle.",
      "The vehicle moved slowly.",
-     "Many"
-    ],
-    [
-     "people came to watch.",
+     "Many people came to watch.",
      "They took pictures."
     ]
    ],
@@ -75,10 +59,7 @@
    "paras": [
     [
      "The vehicle took 12 hours to go to the launch pad!",
-     "But it carried the rocket"
-    ],
-    [
-     "safely there.",
+     "But it carried the rocket safely there.",
      "And, on April 1st, the rocket took off to go around the moon!"
     ]
    ],
@@ -89,10 +70,7 @@
     [
      "Many people helped make the rocket.",
      "Many people helped it take off.",
-     "But the"
-    ],
-    [
-     "old vehicle was a big help too!"
+     "But the old vehicle was a big help too!"
     ]
    ],
    "zh": ""
@@ -212,6 +190,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Old Vehicle Carries New Rocket",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260417NK.mp3"
+ "show": "nfk"
 }

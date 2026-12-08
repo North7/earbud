@@ -1,20 +1,19 @@
 {
  "date": "2026-06-11",
- "title": "Octopuses Are Taking Over!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121278856/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-10%2F405c94e1-44d0-9def-5d51-9d87522a33c3.mp3",
  "dur": 330,
  "zh": "英國南部的海洋裡有什麼生物呢？牠們有大大的頭，還有八隻像手臂的腕足！原來，是章魚正在佔領這片海域！",
  "en": "What is in the ocean in the south of England? They have big heads! They have eight arms! Aaaahhh! Octopuses are taking over! There are too many!",
+ "rssTitle": "Octopuses Are Taking Over!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260610NK.mp3",
+ "title": "Octopuses Are Taking Over!",
  "story": [
   {
    "paras": [
     [
      "What is in the ocean in the south of England?",
      "They have big heads!",
-     "They have"
-    ],
-    [
-     "eight arms!",
+     "They have eight arms!",
      "Aaaahhh!",
      "Octopuses are taking over!",
      "There are too many!"
@@ -41,14 +40,8 @@
     [
      "Octopuses are changing ocean life there.",
      "They are eating everything!",
-     "They eat"
-    ],
-    [
-     "shrimp, crabs, and small fish!",
-     "Now birds, fish, and other ocean animals have"
-    ],
-    [
-     "less food."
+     "They eat shrimp, crabs, and small fish!",
+     "Now birds, fish, and other ocean animals have less food."
     ]
    ],
    "zh": "章魚也正在改變那裡的海洋生態。牠們吃掉海洋中的蝦子、螃蟹，還有小魚！章魚的胃口很好，但這樣導致鳥類、魚類跟其他的海洋生物能吃的食物正在減少。"
@@ -70,10 +63,7 @@
     ],
     [
      "Maybe people in England can eat it too!",
-     "Some restaurants are cooking octopus"
-    ],
-    [
-     "dishes now."
+     "Some restaurants are cooking octopus dishes now."
     ]
    ],
    "zh": "有一些人想到了一個聰明的解決辦法。西班牙跟義大利人很喜歡吃章魚料理，也許英國人也可以試試！現在，有些當地的餐廳已經開始推出章魚料理了。"
@@ -193,6 +183,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Octopuses Are Taking Over!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260610NK.mp3"
+ "show": "nfk"
 }

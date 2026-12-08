@@ -1,10 +1,11 @@
 {
  "date": "2024-11-13",
- "title": "Firefighters Shelter and Lost City",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/94297641/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-12%2F7c60b2aa-503a-df17-282f-fab13bec7c18.mp3",
  "dur": 495,
  "zh": "",
  "en": "In today's stories... Firefighters help furry friends, and a student scientist finds a lost city. Today's Tasty Tidbit is part two of last week's story about a New Zealand airport limiting hugging time. If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode.",
+ "rssTitle": "Firefighters Shelter and Lost City",
+ "title": "Firefighters Shelter and Lost City",
  "story": [
   {
    "paras": [
@@ -63,19 +64,13 @@
      "They worked with Taiwan firefighters to raise money for charity (慈善)."
     ],
     [
-     "While they were in Taiwan, the Australian firefighters visited a Pingtung"
-    ],
-    [
-     "County Animal Shelter."
+     "While they were in Taiwan, the Australian firefighters visited a Pingtung County Animal Shelter."
     ],
     [
      "They helped the shelter raise money for animals too."
     ],
     [
-     "And in the end, they put together a whopping $200,000 NT to help homeless"
-    ],
-    [
-     "animals!"
+     "And in the end, they put together a whopping $200,000 NT to help homeless animals!"
     ],
     [
      "At first, the firefighters planned to raise $100,000 NT."
@@ -150,10 +145,7 @@
      "He looked at data from a laser survey (地面雷射掃描)."
     ],
     [
-     "It's when a laser is fired from a plane thousands of times, and makes a map"
-    ],
-    [
-     "of the land below."
+     "It's when a laser is fired from a plane thousands of times, and makes a map of the land below."
     ]
    ],
    "zh": "這種激光雷達勘測，從飛機上發射數千個激光脈衝，利用信號返回的時間畫出下方物體的地圖。",
@@ -196,10 +188,7 @@
      "Valeriana also had pyramids, temples, and a sports field."
     ],
     [
-     "There were also roads connecting different parts of the city, like ancient"
-    ],
-    [
-     "highways."
+     "There were also roads connecting different parts of the city, like ancient highways."
     ],
     [
      "And the city had a reservoir (水壩) to store water."
@@ -214,16 +203,10 @@
      "Some scientists think maybe the city became overpopulated (人口過多)."
     ],
     [
-     "Others think climate change made it harder to live there, and people slowly"
+     "Others think climate change made it harder to live there, and people slowly moved away."
     ],
     [
-     "moved away."
-    ],
-    [
-     "In any case, scientists say finding Valeriana shows that there were many rich"
-    ],
-    [
-     "cultures in this part of the world."
+     "In any case, scientists say finding Valeriana shows that there were many rich cultures in this part of the world."
     ]
    ],
    "zh": ""
@@ -258,10 +241,7 @@
      "And there's also a rescue center for helping wild animals!"
     ],
     [
-     "Now the shelter can make life even better for the animals waiting to be"
-    ],
-    [
-     "adopted."
+     "Now the shelter can make life even better for the animals waiting to be adopted."
     ]
    ],
    "zh": "",
@@ -288,10 +268,7 @@
      "Some scientists think maybe the city became overpopulated."
     ],
     [
-     "Others think climate change made it harder to live there, and people slowly"
-    ],
-    [
-     "moved away."
+     "Others think climate change made it harder to live there, and people slowly moved away."
     ]
    ],
    "zh": ""
@@ -299,10 +276,7 @@
   {
    "paras": [
     [
-     "Today's Tasty Tidbit is part two of last week's story about a New Zealand"
-    ],
-    [
-     "airport limiting hugging time."
+     "Today's Tasty Tidbit is part two of last week's story about a New Zealand airport limiting hugging time."
     ],
     [
      "Here's what Nina Hsu from Yang Ming Junior High School thinks."
@@ -311,13 +285,7 @@
      "**********"
     ],
     [
-     "If you have a fun fact, a joke or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+     "If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -338,6 +306,5 @@
  "quiz": [],
  "zhSum": "澳洲消防員公益捐贈屏東動物之家20萬／藏在墨西哥叢林裡的瑪雅古城",
  "k": 2,
- "show": "nb",
- "rssTitle": "Firefighters Shelter and Lost City"
+ "show": "nb"
 }

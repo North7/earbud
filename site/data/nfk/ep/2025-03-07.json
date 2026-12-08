@@ -1,24 +1,20 @@
 {
  "date": "2025-03-07",
- "title": "A Cemetery's Secret About Women",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99454475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-6%2F02bab1a7-bb90-d5c3-de9b-707ce798a4bb.mp3",
  "dur": 328,
  "zh": "科學家在英國發現一座兩千年前的墓園，並且曾經有一群人使用這座墓園長達三百年！",
  "en": "Scientists found a cemetery in England. It was two thousand years old! A group of people had used it for three hundred years. The scientists studied their DNA.",
+ "rssTitle": "A Cemetery's Secret About Women",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250306NK.mp3",
+ "title": "A Cemetery's Secret About Women",
  "story": [
   {
    "paras": [
     [
      "Scientists found a cemetery in England.",
      "It was two thousand years old!",
-     "A"
-    ],
-    [
-     "group of people had used it for three hundred years.",
-     "The scientists studied"
-    ],
-    [
-     "their DNA."
+     "A group of people had used it for three hundred years.",
+     "The scientists studied their DNA."
     ]
    ],
    "zh": "科學家在英國發現一座兩千年前的墓園，並且曾經有一群人使用這座墓園長達三百年！"
@@ -27,10 +23,7 @@
    "paras": [
     [
      "The DNA showed many people were from one family.",
-     "There were grandparents,"
-    ],
-    [
-     "parents, daughters, sons, aunts, uncles, cousins, and more!"
+     "There were grandparents, parents, daughters, sons, aunts, uncles, cousins, and more!"
     ]
    ],
    "zh": "科學家檢驗這些人的DNA，了解大部分的人都是來自同一個家族，有祖父母、父母、子女、表兄弟姐妹等等。"
@@ -43,10 +36,7 @@
     ],
     [
      "They were from their mother's family!",
-     "It was the first time scientists found"
-    ],
-    [
-     "this kind of group."
+     "It was the first time scientists found this kind of group."
     ]
    ],
    "zh": "更特別的是，這些親戚是來自媽媽那邊，這是科學家第一次發現這樣的族群。"
@@ -55,15 +45,9 @@
    "paras": [
     [
      "The scientists think women were important to the group.",
-     "Women made the group"
-    ],
-    [
-     "strong.",
+     "Women made the group strong.",
      "They married men from other groups.",
-     "But they did not go to the other"
-    ],
-    [
-     "groups.",
+     "But they did not go to the other groups.",
      "The husbands came to live with them."
     ]
    ],
@@ -73,10 +57,7 @@
    "paras": [
     [
      "The women in the group were farmers.",
-     "The scientists think they gave their"
-    ],
-    [
-     "land and other things to their daughters.",
+     "The scientists think they gave their land and other things to their daughters.",
      "The women were good fighters too."
     ],
     [
@@ -89,10 +70,7 @@
    "paras": [
     [
      "Tomorrow, March 8th, is International Women's Day.",
-     "Like those women long ago,"
-    ],
-    [
-     "many women today make their families strong and safe.",
+     "Like those women long ago, many women today make their families strong and safe.",
      "Let's say \"thank you\""
     ],
     [
@@ -216,6 +194,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A Cemetery's Secret About Women",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250306NK.mp3"
+ "show": "nfk"
 }

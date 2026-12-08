@@ -1,25 +1,20 @@
 {
  "date": "2024-11-26",
- "title": "Boy Breaks Vase and Gets Lesson",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94925556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-25%2Ff7cf5874-292c-00ef-9baa-6579bba78212.mp3",
  "dur": 324,
  "zh": "一個四歲的小男孩跟他家人到博物館，他看到一個三千五百年前的古老瓶子。",
  "en": "One day, a family went to a museum. They looked at many old things. The family has a four-year-old boy. He saw a vase. It was three thousand five hundred years old!",
+ "rssTitle": "Boy Breaks Vase and Gets Lesson",
+ "title": "Boy Breaks Vase and Gets Lesson",
  "story": [
   {
    "paras": [
     [
      "One day, a family went to a museum.",
      "They looked at many old things.",
-     "The"
-    ],
-    [
-     "family has a four-year-old boy.",
+     "The family has a four-year-old boy.",
      "He saw a vase.",
-     "It was three thousand five"
-    ],
-    [
-     "hundred years old!"
+     "It was three thousand five hundred years old!"
     ]
    ],
    "zh": "一個四歲的小男孩跟他家人到博物館，他看到一個三千五百年前的古老瓶子。"
@@ -29,10 +24,7 @@
     [
      "The boy wanted to see the inside of the vase.",
      "The vase was tall.",
-     "The boy was"
-    ],
-    [
-     "small.",
+     "The boy was small.",
      "So he pulled it a little...",
      "Uh-oh!"
     ]
@@ -60,10 +52,7 @@
     [
      "But the museum workers were very kind.",
      "They knew it was a mistake.",
-     "And they"
-    ],
-    [
-     "wanted kids to feel welcome.",
+     "And they wanted kids to feel welcome.",
      "So they invited the family to come back."
     ]
    ],
@@ -74,10 +63,7 @@
     [
      "The family came back.",
      "The boy saw how the vase was fixed.",
-     "The museum workers"
-    ],
-    [
-     "showed him that mistakes are a part of learning."
+     "The museum workers showed him that mistakes are a part of learning."
     ]
    ],
    "zh": "男孩在博物館看到修補古老瓶子的過程，工作人員想讓男孩知道，犯錯是學習的一部份。"
@@ -86,15 +72,9 @@
    "paras": [
     [
      "The museum workers hope more kids will visit.",
-     "They want everyone to know it's"
-    ],
-    [
-     "okay to make mistakes.",
+     "They want everyone to know it's okay to make mistakes.",
      "Well, they don't want more broken things.",
-     "But they"
-    ],
-    [
-     "think broken things can be beautiful again!"
+     "But they think broken things can be beautiful again!"
     ]
    ],
    "zh": "博物館希望更多小朋友來參觀。他們想要小朋友知道，可以犯錯，破碎的東西也可以再次變得美麗！"
@@ -210,6 +190,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Boy Breaks Vase and Gets Lesson"
+ "show": "nfk"
 }

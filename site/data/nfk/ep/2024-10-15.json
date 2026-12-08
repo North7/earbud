@@ -1,19 +1,17 @@
 {
  "date": "2024-10-15",
- "title": "Going for Go",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93009246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-14%2Fda2d7ad1-42cb-a82e-b9d7-825420806159.mp3",
  "dur": 323,
  "zh": "",
  "en": "Discover the ancient game of Go, a strategic board game played for over 4,000 years. In this episode, we'll explore its history, how it's played, and how 22-year-old Taiwanese player Lai Jun-fu made history by winning a major tournament in South Korea. Click HERE to see the full episode transcript, including vocabulary and a quiz!",
+ "rssTitle": "Going for Go",
+ "title": "Going for Go",
  "story": [
   {
    "paras": [
     [
      "People have been playing Go for 4,000 years.",
-     "In one story, a Chinese emperor"
-    ],
-    [
-     "made the game for his son.",
+     "In one story, a Chinese emperor made the game for his son.",
      "He wanted him to become a good leader."
     ]
    ],
@@ -56,15 +54,9 @@
      "Go is played on a board.",
      "Lines go across the board.",
      "Lines go down it too.",
-     "The"
-    ],
-    [
-     "players take turns.",
+     "The players take turns.",
      "They put a stone where two lines touch.",
-     "The player who"
-    ],
-    [
-     "gets the biggest part of the board wins!"
+     "The player who gets the biggest part of the board wins!"
     ]
    ],
    "zh": "圍棋要在圍棋板上玩，板上有格子，玩家們在交叉的點上放自己的棋子。誰能佔領最大的區域，誰就贏得比賽。"
@@ -73,10 +65,7 @@
    "paras": [
     [
      "This year, a 22-year-old player from Taiwan surprised everyone.",
-     "Lai Jun-fu"
-    ],
-    [
-     "played in a big tournament in South Korea.",
+     "Lai Jun-fu played in a big tournament in South Korea.",
      "He was number 59 in the world."
     ]
    ],
@@ -219,6 +208,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Going for Go"
+ "show": "nfk"
 }

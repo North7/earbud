@@ -1,10 +1,11 @@
 {
  "date": "2025-12-30",
- "title": "TASA Rocket and Bondi Beach Hero",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/113232843/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-29%2Fbad8e069-1fa8-3f56-0de2-c7e6d9fe02e0.mp3",
  "dur": 502,
  "zh": "",
  "en": "Hello and welcome to a brand new episode of News Bites! Coming up today: Taiwan's space agency plans an MIT rocket and a hero at the beach. And in today's News Flash: to donate a donation.",
+ "rssTitle": "TASA Rocket and Bondi Beach Hero",
+ "title": "TASA Rocket and Bondi Beach Hero",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "Coming up today: Taiwan's space agency plans an MIT rocket and a hero at the"
-    ],
-    [
-     "beach."
+     "Coming up today: Taiwan's space agency plans an MIT rocket and a hero at the beach."
     ],
     [
      "And in today's News Flash: to donate a donation."
@@ -44,19 +42,13 @@
      "It wants to launch (發射) a Taiwan-made rocket into space by the year 2034."
     ],
     [
-     "That means Taiwan wants to build its own rocket, not buy one from another"
-    ],
-    [
-     "country."
+     "That means Taiwan wants to build its own rocket, not buy one from another country."
     ],
     [
      "This plan comes after a big success."
     ],
     [
-     "At the end of last month, Taiwan launched its first satellite (衛星),"
-    ],
-    [
-     "Formosat-8."
+     "At the end of last month, Taiwan launched its first satellite (衛星), Formosat-8."
     ],
     [
      "This satellite was made in Taiwan."
@@ -74,10 +66,7 @@
      "Data centers (資料中心) in space."
     ],
     [
-     "A data center is a place that stores and processes information"
-    ],
-    [
-     "(儲存和處理資訊)."
+     "A data center is a place that stores and processes information (儲存和處理資訊)."
     ],
     [
      "Right now, Taiwan is testing this idea in space."
@@ -132,10 +121,7 @@
      "Space work needs smart and skilled workers."
     ],
     [
-     "Officials want to keep these talents (人才) in Taiwan, and not lose them to"
-    ],
-    [
-     "other countries."
+     "Officials want to keep these talents (人才) in Taiwan, and not lose them to other countries."
     ],
     [
      "So, Taiwan's space story is just starting."
@@ -276,10 +262,7 @@
      "Messages thanked Ahmed for his courage and kindness."
     ],
     [
-     "He showed how humanity can shine (展現了人性的光芒), even in the darkest"
-    ],
-    [
-     "moments."
+     "He showed how humanity can shine (展現了人性的光芒), even in the darkest moments."
     ]
    ],
    "zh": ""
@@ -290,16 +273,10 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taiwan plans to launch its first Taiwan-made rocket into space by 2034, after"
+     "Taiwan plans to launch its first Taiwan-made rocket into space by 2034, after the recent success of the Formosat-8 satellite."
     ],
     [
-     "the recent success of the Formosat-8 satellite."
-    ],
-    [
-     "The space agency is working with local companies, testing new ideas like data"
-    ],
-    [
-     "centers in space, and trying to keep skilled workers in Taiwan."
+     "The space agency is working with local companies, testing new ideas like data centers in space, and trying to keep skilled workers in Taiwan."
     ]
    ],
    "zh": "",
@@ -314,19 +291,13 @@
      "And,"
     ],
     [
-     "In Australia, a man named Ahmed al Ahmed stopped a deadly attack at Sydney's"
-    ],
-    [
-     "Bondi Beach by taking a gun away from an attacker"
+     "In Australia, a man named Ahmed al Ahmed stopped a deadly attack at Sydney's Bondi Beach by taking a gun away from an attacker"
     ],
     [
      "He was shot several times, but survived."
     ],
     [
-     "His brave action saved many lives, and people around the world donated"
-    ],
-    [
-     "millions of dollars to support his recovery."
+     "His brave action saved many lives, and people around the world donated millions of dollars to support his recovery."
     ]
    ],
    "zh": ""
@@ -375,13 +346,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -398,6 +363,5 @@
  "quiz": [],
  "zhSum": "台灣自製火箭夢想／海灘上的英雄",
  "k": 2,
- "show": "nb",
- "rssTitle": "TASA Rocket and Bondi Beach Hero"
+ "show": "nb"
 }

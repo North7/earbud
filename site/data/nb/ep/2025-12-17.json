@@ -1,10 +1,11 @@
 {
  "date": "2025-12-17",
- "title": "Heating Plastic & Rage Bait",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/112701414/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-16%2Fc8389d67-68fd-c513-76e4-f1499ef76c8d.mp3",
  "dur": 516,
  "zh": "",
  "en": "Hi and welcome back to News Bites! In today's stories, the dangers of heating up plastic, and the way the internet makes us angry.",
+ "rssTitle": "Heating Plastic & Rage Bait",
+ "title": "Heating Plastic & Rage Bait",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's stories, the dangers of heating up plastic, and the way the"
-    ],
-    [
-     "internet makes us angry."
+     "In today's stories, the dangers of heating up plastic, and the way the internet makes us angry."
     ],
     [
      "And in today's News Flash, a word for when we want change."
@@ -172,10 +170,7 @@
      "This is called \"rage bait.\""
     ],
     [
-     "It means something made to make you mad, so you click, comment, and share"
-    ],
-    [
-     "more."
+     "It means something made to make you mad, so you click, comment, and share more."
     ],
     [
      "And guess what?"
@@ -193,10 +188,7 @@
      "This year, people used the word three times more than before."
     ],
     [
-     "More and more of us see silly or angry posts online that try to pull us into"
-    ],
-    [
-     "fights."
+     "More and more of us see silly or angry posts online that try to pull us into fights."
     ]
    ],
    "zh": "牛津大學出版社選出的 2025 年度代表字\"ragebait\"（憤怒誘餌），故意惹人生氣，用這股怒氣來換流量。",
@@ -239,10 +231,7 @@
      "Cambridge Dictionary chose \"parasocial\"."
     ],
     [
-     "That's when you feel like someone online is your friend…even if you don't"
-    ],
-    [
-     "really know them."
+     "That's when you feel like someone online is your friend…even if you don't really know them."
     ],
     [
      "Last year, Oxford picked \"Brain rot\"."
@@ -287,10 +276,7 @@
      "So what can we learn from Oxford's Word of the Year?"
     ],
     [
-     "If something online makes you SUPER mad…take a breath, count to five, and"
-    ],
-    [
-     "don't let rage bait catch you!"
+     "If something online makes you SUPER mad…take a breath, count to five, and don't let rage bait catch you!"
     ],
     [
      "Stay curious, stay kind, and stay smart online."
@@ -304,10 +290,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "Scientists in Taiwan found that when you heat plastic food boxes or cups,"
-    ],
-    [
-     "they can release millions of microplastics into the food."
+     "Scientists in Taiwan found that when you heat plastic food boxes or cups, they can release millions of microplastics into the food."
     ],
     [
      "They learned that the plastic pieces caused health problems."
@@ -337,10 +320,7 @@
      "This year, people used the word three times more than before."
     ],
     [
-     "Some people use rage bait to make people argue, and that's when things can"
-    ],
-    [
-     "get messy."
+     "Some people use rage bait to make people argue, and that's when things can get messy."
     ]
    ],
    "zh": ""
@@ -389,6 +369,5 @@
  "quiz": [],
  "zhSum": "塑膠容器加熱釋出百億塑膠微粒／牛津辭典年度代表字 \"Rage Bait\"",
  "k": 2,
- "show": "nb",
- "rssTitle": "Heating Plastic & Rage Bait"
+ "show": "nb"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2022-06-20",
- "title": "A Computer that Runs on Algae",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655788-44100-1-ffa07f96b45a7dca.mp3",
  "dur": 328,
  "zh": "你有聽說過藻類也可以發電嗎？ 你常常可以在湖面上或是海面上看到綠色的藻類。 藻類黏糊糊的，在裡面游泳很噁心。不過它們可以提供乾淨的能源！ 藻類是植物，會行光合作用。 植物經由光合作用產生能量，幫助生長。現在人們可以用這種能量來發電！ 科學家用藻類發電已經一年多了，電力足夠供應一台小電腦。 而且藻類到處都有！ 用藻類來發電，有點兒不可思議吧？ 1. energy 能源 I'm so tired today, no energy whatsoever. 我今天好累，完全沒有勁兒。 You need a little time to recharge. 你需要一點時間充電。 Let me get you some chocolate ice cream. 我去給你弄點巧克力冰淇淋。 2. use 使用 So we're using ice cream as energy? 所以我們現在用冰淇淋當作能源？ Why not? It's the best one we can use right now. 為什麼不？它是我們現在能用的最佳能源。 3. cost 花費 And it doesn't cost much. 而且它花不了多少錢。 No, it only costs 200 NT. 對，只花了兩百塊。 4. battery 電池 My cell phone's battery is dead. 我的手機電池完蛋了。 That's not fun. 那不好玩。 This store should have the battery you need. 這家店應該有你需要的電池。 這些單字常常用到，我們來讀一遍。 energy 能源 use 使用 cost 花費 battery 電池",
  "en": "Hi, everyone! I want to tell you about a really cool type of energy. You guys know about clean energy from the sun and wind, right? But do you know about energy from algae? Algae are those green things you see in water sometimes. You can find them in all kinds of water, like lakes and the ocean. It is kind of yucky if you swim in algae, it's so slimy! But, algae can also be used to make clean energy. Algae are plants. All plants use photosynthesis. Plants use photosynthesis to make energy, which helps them grow. Now people are using this energy to make electricity. Wow! It's like a battery that keeps making power! The scientists have used this algae battery for more than a year. And it's still making enough energy to power a small computer! This is so exciting! Why? Well, algae doesn't cost anything, you can get it almost everywhere! We use a lot of energy every day. This algae battery can help us a lot. It can help make the world a cleaner place! ________________________________ Vocabulary ________________________________ Quiz 1. Where can you find algae? A: Only in lakes B: Only in oceans C: In all kinds of water 2. What did scientists use algae to do? A: Build a small computer B: Give power to a small computer C: Clean the ocean 3. Why is energy from algae like energy from the wind and sun? A: They are all clean energy B: They are all easy to use C: They all use photosynthesis Answers 1. C 2. B 3. A -- Hosting provided by SoundOn",
+ "rssTitle": "A Computer that Runs on Algae",
+ "title": "A Computer that Runs on Algae",
  "story": [
   {
    "paras": [
@@ -14,10 +15,7 @@
     ],
     [
      "You guys know about clean energy from the sun and wind, right?",
-     "But do you"
-    ],
-    [
-     "know about energy from algae?"
+     "But do you know about energy from algae?"
     ]
    ],
    "zh": "你有聽說過藻類也可以發電嗎？"
@@ -26,10 +24,7 @@
    "paras": [
     [
      "Algae are those green things you see in water sometimes.",
-     "You can find them in"
-    ],
-    [
-     "all kinds of water, like lakes and the ocean."
+     "You can find them in all kinds of water, like lakes and the ocean."
     ]
    ],
    "zh": "你常常可以在湖面上或是海面上看到綠色的藻類。"
@@ -38,10 +33,7 @@
    "paras": [
     [
      "It is kind of yucky if you swim in algae, it's so slimy!",
-     "But, algae can also"
-    ],
-    [
-     "be used to make clean energy."
+     "But, algae can also be used to make clean energy."
     ]
    ],
    "zh": "藻類黏糊糊的，在裡面游泳很噁心。不過它們可以提供乾淨的能源！"
@@ -59,15 +51,9 @@
    "paras": [
     [
      "Plants use photosynthesis to make energy, which helps them grow.",
-     "Now people"
-    ],
-    [
-     "are using this energy to make electricity.",
+     "Now people are using this energy to make electricity.",
      "Wow!",
-     "It's like a battery that"
-    ],
-    [
-     "keeps making power!"
+     "It's like a battery that keeps making power!"
     ]
    ],
    "zh": "植物經由光合作用產生能量，幫助生長。現在人們可以用這種能量來發電！"
@@ -76,10 +62,7 @@
    "paras": [
     [
      "The scientists have used this algae battery for more than a year.",
-     "And it's"
-    ],
-    [
-     "still making enough energy to power a small computer!"
+     "And it's still making enough energy to power a small computer!"
     ]
    ],
    "zh": "科學家用藻類發電已經一年多了，電力足夠供應一台小電腦。"
@@ -89,10 +72,7 @@
     [
      "This is so exciting!",
      "Why?",
-     "Well, algae doesn't cost anything, you can get it"
-    ],
-    [
-     "almost everywhere!"
+     "Well, algae doesn't cost anything, you can get it almost everywhere!"
     ]
    ],
    "zh": "而且藻類到處都有！"
@@ -102,10 +82,7 @@
     [
      "We use a lot of energy every day.",
      "This algae battery can help us a lot.",
-     "It"
-    ],
-    [
-     "can help make the world a cleaner place!"
+     "It can help make the world a cleaner place!"
     ]
    ],
    "zh": ""
@@ -221,6 +198,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "A Computer that Runs on Algae"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-07-13",
- "title": "Beach Cleanup and Oldest Climber",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/122641716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-10%2F9de05d85-8be7-d1d5-8c93-fb9ea483a774.mp3",
  "dur": 488,
  "zh": "",
  "en": "In today's News Bites: A man and a mountain, and two students and a beach. And in this episode's News Flash, a word in the middle of itall when things are shaken up. If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Bite-sized Break to newsbites@icrt.com.tw, and you might hear it at the end of an episode! We'll see you next time for an exciting new episode of News Bites!",
+ "rssTitle": "Beach Cleanup and Oldest Climber",
+ "title": "Beach Cleanup and Oldest Climber",
  "story": [
   {
    "paras": [
@@ -22,10 +23,7 @@
      "In today's news: a man and a mountain, and two students and a beach."
     ],
     [
-     "And in this episode's News Flash, a word in the middle of it all when things"
-    ],
-    [
-     "are shaken up."
+     "And in this episode's News Flash, a word in the middle of it all when things are shaken up."
     ]
    ],
    "zh": ""
@@ -109,10 +107,7 @@
      "Like turning an old plastic bottle into new plastic."
     ],
     [
-     "Upcycle (升級再造) means you take trash and turn it into something better or more"
-    ],
-    [
-     "useful, without breaking it all the way down."
+     "Upcycle (升級再造) means you take trash and turn it into something better or more useful, without breaking it all the way down."
     ],
     [
      "If you take an old T-shirt and cut it into a cool bag, that's upcycling!"
@@ -139,10 +134,7 @@
      "And they say the best part is not only keeping the beach clean..."
     ],
     [
-     "It's also teaching people to love the ocean and enjoy it in a sustainable"
-    ],
-    [
-     "(可持續的) way."
+     "It's also teaching people to love the ocean and enjoy it in a sustainable (可持續的) way."
     ],
     [
      "Gina and Nicole won a Silver Award for their idea."
@@ -193,10 +185,7 @@
      "It wasn't easy for Akuzawa."
     ],
     [
-     "He climbed with his 70-year-old daughter, his granddaughter, her husband, and"
-    ],
-    [
-     "some friends."
+     "He climbed with his 70-year-old daughter, his granddaughter, her husband, and some friends."
     ],
     [
      "He says that halfway up the mountain, he almost wanted to stop."
@@ -214,10 +203,7 @@
      "This is not Akuzawa's first time."
     ],
     [
-     "When he was 96, he set the record for being the oldest person to climb Mount"
-    ],
-    [
-     "Fuji."
+     "When he was 96, he set the record for being the oldest person to climb Mount Fuji."
     ]
    ],
    "zh": "其實阿久澤96歲那年就打破世界紀錄，第一次成為登頂富士山最年長的人。"
@@ -272,19 +258,13 @@
      "So, in today's News Bites:"
     ],
     [
-     "Two students from Taiwan Gina and Nicole wanted to make beaches in Taiwan"
-    ],
-    [
-     "clean and fun."
+     "Two students from Taiwan Gina and Nicole wanted to make beaches in Taiwan clean and fun."
     ],
     [
      "They designed an app that tells you which beaches need cleaning."
     ],
     [
-     "You go and pick up plastic trash, then bring the plastic to a special smart"
-    ],
-    [
-     "machine."
+     "You go and pick up plastic trash, then bring the plastic to a special smart machine."
     ],
     [
      "And the machine uses the plastic to make something new."
@@ -314,10 +294,7 @@
      "It wasn't easy for Akuzawa."
     ],
     [
-     "He climbed with his 70-year-old daughter, his granddaughter, her husband, and"
-    ],
-    [
-     "some friends."
+     "He climbed with his 70-year-old daughter, his granddaughter, her husband, and some friends."
     ],
     [
      "He says he loves it because it's easy to make friends on the mountain."
@@ -365,6 +342,5 @@
  "quiz": [],
  "zhSum": "升級再造搶救海洋／日本102歲人瑞登富士山",
  "k": 2,
- "show": "nb",
- "rssTitle": "Beach Cleanup and Oldest Climber"
+ "show": "nb"
 }

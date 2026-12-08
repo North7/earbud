@@ -1,20 +1,18 @@
 {
  "date": "2024-12-06",
- "title": "A Man Builds Homes for People Who Need One",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95401895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-5%2F9d19d435-451e-ae09-d4e1-219566c538ce.mp3",
  "dur": 312,
  "zh": "世界上有各式各樣的家，像是豪宅或是小公寓，有一些人甚至住在船上!",
  "en": "Some people live in big houses. Other people live in small apartments. Some people live on boats! There are many kinds of homes!",
+ "rssTitle": "A Man Builds Homes for People Who Need One",
+ "title": "A Man Builds Homes for People Who Need One",
  "story": [
   {
    "paras": [
     [
      "Some people live in big houses.",
      "Other people live in small apartments.",
-     "Some"
-    ],
-    [
-     "people live on boats!",
+     "Some people live on boats!",
      "There are many kinds of homes!"
     ]
    ],
@@ -25,16 +23,10 @@
     [
      "But some people don't have a home.",
      "They are homeless.",
-     "They sleep on the"
-    ],
-    [
-     "street.",
+     "They sleep on the street.",
      "Or they sleep in tents in parks.",
      "They are cold in the winter.",
-     "They"
-    ],
-    [
-     "get wet when it rains.",
+     "They get wet when it rains.",
      "They have a hard life."
     ]
    ],
@@ -44,16 +36,10 @@
    "paras": [
     [
      "Canada's winters are very cold and wet.",
-     "A man there is helping people who are"
-    ],
-    [
-     "homeless.",
+     "A man there is helping people who are homeless.",
      "He's building homes for them.",
      "The homes are very small.",
-     "They are"
-    ],
-    [
-     "easy to move with a bicycle!"
+     "They are easy to move with a bicycle!"
     ]
    ],
    "zh": "加拿大的冬天非常冷，所以有個人正在為這些人製造房子。這些房子很小很輕，可以用腳踏車搬運。"
@@ -63,10 +49,7 @@
     [
      "These homes are made of strong plastic.",
      "They are warm in the winter.",
-     "Rain"
-    ],
-    [
-     "can't come in.",
+     "Rain can't come in.",
      "They're cool in the summer.",
      "There's a fan!"
     ]
@@ -78,10 +61,7 @@
     [
      "The homes have lights!",
      "There's a comfortable bed and a desk.",
-     "There's a sink"
-    ],
-    [
-     "and a small toilet!",
+     "There's a sink and a small toilet!",
      "And they're safe.",
      "The door has a lock!"
     ]
@@ -102,10 +82,7 @@
     [
      "These small homes are safe and comfortable.",
      "Everyone needs a home.",
-     "No one"
-    ],
-    [
-     "wants to be homeless!"
+     "No one wants to be homeless!"
     ]
    ],
    "zh": ""
@@ -225,6 +202,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "A Man Builds Homes for People Who Need One"
+ "show": "nfk"
 }

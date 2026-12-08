@@ -1,10 +1,12 @@
 {
  "date": "2025-01-07",
- "title": "Drones Kill Fire Ants in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96664714/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-6%2Fe0a03241-ec26-b199-c120-cadd0d560077.mp3",
  "dur": 314,
  "zh": "你住的地方附近有紅火蟻嗎? 這種可怕的螞蟻會叮咬人三到七次，非常痛!",
  "en": "Do you live near fire ants? Be careful! These ants are worse than other ants. They bite! Then they sting! Three to seven times! OUCH! That hurts a lot!",
+ "rssTitle": "Drones Kill Fire Ants in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250106NK.mp3",
+ "title": "Drones Kill Fire Ants in Taiwan",
  "story": [
   {
    "paras": [
@@ -28,15 +30,9 @@
     [
      "Farmers don't like fire ants.",
      "These ants eat everything.",
-     "They eat fruit and"
-    ],
-    [
-     "vegetables.",
+     "They eat fruit and vegetables.",
      "They eat insects and small animals.",
-     "And fire ants are hard to"
-    ],
-    [
-     "kill."
+     "And fire ants are hard to kill."
     ]
    ],
    "zh": "農夫很討厭紅火蟻，因為牠們會把蔬菜水果類的農作物都吃掉，還會吃其他的昆蟲跟小動物，而且很難消滅。"
@@ -45,10 +41,7 @@
    "paras": [
     [
      "These ants came to Taiwan about twenty years ago.",
-     "Maybe they were in the mud"
-    ],
-    [
-     "on the bottom of planes.",
+     "Maybe they were in the mud on the bottom of planes.",
      "Now there are many fire ants here."
     ]
    ],
@@ -59,14 +52,8 @@
     [
      "But Taiwan is fighting fire ants.",
      "It uses ant food.",
-     "It puts something that"
-    ],
-    [
-     "kills ants in the food.",
-     "Many times, people or trucks put this ant food on the"
-    ],
-    [
-     "ground.",
+     "It puts something that kills ants in the food.",
+     "Many times, people or trucks put this ant food on the ground.",
      "But in some places, it's hard to do this."
     ]
    ],
@@ -76,10 +63,7 @@
    "paras": [
     [
      "So Taiwan is using drones to kill fire ants.",
-     "They put the same ant food on"
-    ],
-    [
-     "the ground!"
+     "They put the same ant food on the ground!"
     ]
    ],
    "zh": "所以現在政府改用無人機來消滅紅火蟻，無人機可以很快把下毒的食物鋪滿地上。"
@@ -209,6 +193,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Drones Kill Fire Ants in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250106NK.mp3"
+ "show": "nfk"
 }

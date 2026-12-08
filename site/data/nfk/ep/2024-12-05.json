@@ -1,19 +1,17 @@
 {
  "date": "2024-12-05",
- "title": "Turkeys and Little Green Men Make Crossing Streets Safer",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95345918/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-4%2F33acd8cc-fa73-dbee-6b8d-554bc81a9120.mp3",
  "dur": 313,
  "zh": "過馬路時，我們都會看交通號誌，它會告訴我們甚麼時候可以安全過馬路。",
  "en": "When you walk across the street, you look at the traffic light, right? It tells you when it's safe to cross.",
+ "rssTitle": "Turkeys and Little Green Men Make Crossing Streets Safer",
+ "title": "Turkeys and Little Green Men Make Crossing Streets Safer",
  "story": [
   {
    "paras": [
     [
      "When you walk across the street, you look at the traffic light, right?",
-     "It"
-    ],
-    [
-     "tells you when it's safe to cross."
+     "It tells you when it's safe to cross."
     ]
    ],
    "zh": "過馬路時，我們都會看交通號誌，它會告訴我們甚麼時候可以安全過馬路。"
@@ -36,14 +34,8 @@
     [
      "In Chiayi, there are fun traffic lights!",
      "They're in five places.",
-     "When the"
-    ],
-    [
-     "light is red, you see... a turkey!",
-     "When the light is green, you see a bowl of"
-    ],
-    [
-     "turkey rice.",
+     "When the light is red, you see... a turkey!",
+     "When the light is green, you see a bowl of turkey rice.",
      "That's a Chaiyi dish."
     ]
    ],
@@ -53,10 +45,7 @@
    "paras": [
     [
      "Taiwan has other places with fun traffic lights!",
-     "In Taipei, a little green"
-    ],
-    [
-     "man runs faster and faster."
+     "In Taipei, a little green man runs faster and faster."
     ]
    ],
    "zh": "很多地方都有特色的交通號誌。像是台北的小綠人就跑的超級快。"
@@ -68,10 +57,7 @@
     ],
     [
      "When the light turns red, he asks his girlfriend to marry him.",
-     "Some lights"
-    ],
-    [
-     "show the little green man with a family."
+     "Some lights show the little green man with a family."
     ]
    ],
    "zh": "在屏東，小綠人和女朋友一起走，紅燈時，他會跪下來向女朋友求婚。有一些地方的號誌則是小綠綠全家人。"
@@ -81,14 +67,8 @@
     [
      "The traffic lights are fun.",
      "But they have an important job.",
-     "They help stop"
-    ],
-    [
-     "people from looking at their phones.",
-     "They make people want to look at the"
-    ],
-    [
-     "lights!"
+     "They help stop people from looking at their phones.",
+     "They make people want to look at the lights!"
     ]
    ],
    "zh": "這些好玩的交通號誌有個任務，就是讓人不要只盯著手機，而是注意看號誌。"
@@ -207,6 +187,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Turkeys and Little Green Men Make Crossing Streets Safer"
+ "show": "nfk"
 }

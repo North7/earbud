@@ -1,10 +1,11 @@
 {
  "date": "2026-03-09",
- "title": "Fire Dancer & UK First Cat",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/116488771/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-6%2F6e448329-aaad-9293-d835-ee6bf4ea10b4.mp3",
  "dur": 525,
  "zh": "",
  "en": "Hi there, it's time for another episode of News Bites! In this episode of News Bites, a woman dances with fire, and a cat has the \"purrr-fect\" job. And in this episode's News Flash, a move that makes you dizzy.",
+ "rssTitle": "Fire Dancer & UK First Cat",
+ "title": "Fire Dancer & UK First Cat",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "In this episode of News Bites, a woman dances with fire, and a cat has the"
-    ],
-    [
-     "\"purrr-fect\" job."
+     "In this episode of News Bites, a woman dances with fire, and a cat has the \"purrr-fect\" job."
     ],
     [
      "And in this episode's News Flash, a move that makes you dizzy."
@@ -233,10 +231,7 @@
      "An animal rescue center took him in."
     ],
     [
-     "Then in 2011, Larry was adopted by David Cameron, who was UK prime minister"
-    ],
-    [
-     "at the time."
+     "Then in 2011, Larry was adopted by David Cameron, who was UK prime minister at the time."
     ],
     [
      "Since then, Larry has lived at Downing Street."
@@ -260,10 +255,7 @@
      "Sometimes these famous people have to make way for Larry!"
     ],
     [
-     "Larry really liked Barack Obama, who was president of the United States at"
-    ],
-    [
-     "that time."
+     "Larry really liked Barack Obama, who was president of the United States at that time."
     ],
     [
      "He got a smile from Ukrainian President Volodymyr Zelenskyy."
@@ -390,6 +382,5 @@
  "quiz": [],
  "zhSum": "台灣火舞表演者征服英國達人秀",
  "k": 1,
- "show": "nb",
- "rssTitle": "Fire Dancer & UK First Cat"
+ "show": "nb"
 }

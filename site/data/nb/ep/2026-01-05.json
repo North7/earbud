@@ -1,10 +1,11 @@
 {
  "date": "2026-01-05",
- "title": "Bear Loves Honey & Dog's Long Tongue",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/113391862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-2%2F5f9db574-764e-866a-a5fb-5a48bedf3a6d.mp3",
  "dur": 486,
  "zh": "",
  "en": "Hi there, it's time for an all-new episode of News Bites. In today's stories, the sweet taste of bear-certified honey, and the dog with the longest tongue, also certified.",
+ "rssTitle": "Bear Loves Honey & Dog's Long Tongue",
+ "title": "Bear Loves Honey & Dog's Long Tongue",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's stories, the sweet taste of bear-certified honey, and the dog with"
-    ],
-    [
-     "the longest tongue, also certified."
+     "In today's stories, the sweet taste of bear-certified honey, and the dog with the longest tongue, also certified."
     ],
     [
      "And in this episode's News Flash, a word for someone who saves the day."
@@ -115,10 +113,7 @@
      "And thankfully, no one was hurt."
     ],
     [
-     "Later he told the Forestry and Nature Conservation Agency (林業保育署) about"
-    ],
-    [
-     "the bear."
+     "Later he told the Forestry and Nature Conservation Agency (林業保育署) about the bear."
     ],
     [
      "The agency thanked him for staying calm."
@@ -152,10 +147,7 @@
      "In other bear news..."
     ],
     [
-     "A camera near a mountain trail in Alishan caught a bear tapping the camera"
-    ],
-    [
-     "with its paw."
+     "A camera near a mountain trail in Alishan caught a bear tapping the camera with its paw."
     ],
     [
      "Tap tap tap!"
@@ -214,10 +206,7 @@
      "He is a Guinness World Record holder for the longest tongue for a living dog."
     ],
     [
-     "Ozzy is a mix of two big dog breeds (品種), a French mastiff and a"
-    ],
-    [
-     "Bullmastiff."
+     "Ozzy is a mix of two big dog breeds (品種), a French mastiff and a Bullmastiff."
     ],
     [
      "And his tongue is 19.89 centimeters long!"
@@ -278,10 +267,7 @@
      "Instead (反而), Ozzy likes to get close and rub noses to show his love."
     ],
     [
-     "Angela says Ozzy also loves car rides, eating his dog food, and spending time"
-    ],
-    [
-     "with his family."
+     "Angela says Ozzy also loves car rides, eating his dog food, and spending time with his family."
     ],
     [
      "She says people smile when they see him."
@@ -315,10 +301,7 @@
      "Chih stayed calm, and didn't shout or run."
     ],
     [
-     "The Forestry and Nature Conservation Agency helped him make a special honey"
-    ],
-    [
-     "gift box."
+     "The Forestry and Nature Conservation Agency helped him make a special honey gift box."
     ],
     [
      "The box says \"Certified by the Formosan Black Bear\"."
@@ -342,10 +325,7 @@
      "Ozzy is a big, friendly dog from the U.S."
     ],
     [
-     "And he is a Guinness World Record holder for the longest tongue for a living"
-    ],
-    [
-     "dog."
+     "And he is a Guinness World Record holder for the longest tongue for a living dog."
     ],
     [
      "His tongue is 19.89 centimeters long!"
@@ -386,10 +366,7 @@
      "A kid who stands up for a friend is a hero too!"
     ],
     [
-     "In the news, we've seen this word for people who help protect others in"
-    ],
-    [
-     "danger."
+     "In the news, we've seen this word for people who help protect others in danger."
     ],
     [
      "You don't need superpowers to be a hero."
@@ -403,13 +380,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in a future episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in a future episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -426,6 +397,5 @@
  "quiz": [],
  "zhSum": "黑熊也想偷吃的蜂蜜／世界最\"長舌\"的狗狗",
  "k": 2,
- "show": "nb",
- "rssTitle": "Bear Loves Honey & Dog's Long Tongue"
+ "show": "nb"
 }

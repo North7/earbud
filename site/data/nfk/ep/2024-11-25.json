@@ -1,20 +1,18 @@
 {
  "date": "2024-11-25",
- "title": "Scientists Think Mars Has Lots of Water",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94796891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-22%2F46cb3098-b3ca-f9c5-fee2-bbb265f16b0b.mp3",
  "dur": 325,
  "zh": "水非常重要，沒有水就沒有生命，在火星上也是。",
  "en": "Water is important for life. On Earth, there is no life with no water. That is the same for other planets too, like Mars.",
+ "rssTitle": "Scientists Think Mars Has Lots of Water",
+ "title": "Scientists Think Mars Has Lots of Water",
  "story": [
   {
    "paras": [
     [
      "Water is important for life.",
      "On Earth, there is no life with no water.",
-     "That"
-    ],
-    [
-     "is the same for other planets too, like Mars."
+     "That is the same for other planets too, like Mars."
     ]
    ],
    "zh": "水非常重要，沒有水就沒有生命，在火星上也是。"
@@ -23,10 +21,7 @@
    "paras": [
     [
      "Scientists think Mars had lots of water billions of years ago.",
-     "Then all the"
-    ],
-    [
-     "water on Mars went away.",
+     "Then all the water on Mars went away.",
      "Where did it go?",
      "Maybe some water went into space."
     ],
@@ -42,10 +37,7 @@
     [
      "But now scientists think there is lots of water there.",
      "What?",
-     "Mars is very"
-    ],
-    [
-     "dry!",
+     "Mars is very dry!",
      "It has cracks!",
      "Where is the water?"
     ]
@@ -56,10 +48,7 @@
    "paras": [
     [
      "Scientists think the water went down into the cracks.",
-     "They think the water is"
-    ],
-    [
-     "deep in Mars now.",
+     "They think the water is deep in Mars now.",
      "They think it is 10 or 20 kilometers deep!"
     ]
    ],
@@ -70,10 +59,7 @@
     [
      "Scientists think there is lots of water.",
      "It can make an ocean.",
-     "It can cover"
-    ],
-    [
-     "all of Mars.",
+     "It can cover all of Mars.",
      "It can be one or two kilometers deep.",
      "But it's deep in Mars."
     ]
@@ -218,6 +204,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Scientists Think Mars Has Lots of Water"
+ "show": "nfk"
 }

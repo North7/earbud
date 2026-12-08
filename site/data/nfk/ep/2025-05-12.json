@@ -1,10 +1,12 @@
 {
  "date": "2025-05-12",
- "title": "Small Stuff Makes Big Bear Itch",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102408388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-9%2F6772d843-d6cb-0a8c-8432-7e2c546c9589.mp3",
  "dur": 326,
  "zh": "動物園住著一頭大白熊，許多人很喜歡去拜訪牠。",
  "en": "Small Stuff Makes Big Bear Itch A big white bear lives in a zoo. People love seeing him. He's fun to watch.",
+ "rssTitle": "Small Stuff Makes Big Bear Itch",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250509NK.mp3",
+ "title": "Small Stuff Makes Big Bear Itch",
  "story": [
   {
    "paras": [
@@ -31,16 +33,10 @@
      "Everyone was worried.",
      "What was wrong?",
      "No one knew.",
-     "So the zoo's doctor came"
-    ],
-    [
-     "to help.",
+     "So the zoo's doctor came to help.",
      "She gave the bear a test.",
      "And, the bear has allergies!",
-     "His body"
-    ],
-    [
-     "doesn't like some things.",
+     "His body doesn't like some things.",
      "The things aren't bad, but they make him itch."
     ]
    ],
@@ -50,19 +46,10 @@
    "paras": [
     [
      "The bear has some allergies that many people have.",
-     "He has an allergy to a"
-    ],
-    [
-     "very small bug's poop!",
+     "He has an allergy to a very small bug's poop!",
      "He has an allergy to flower pollen!",
-     "Pollen makes"
-    ],
-    [
-     "people sneeze in the spring.",
-     "And he has an allergy to very small pieces of"
-    ],
-    [
-     "people's skin!"
+     "Pollen makes people sneeze in the spring.",
+     "And he has an allergy to very small pieces of people's skin!"
     ]
    ],
    "zh": "大白熊跟很多人類一樣，對小蟲大便、花粉，還有人類皮膚的小小粉屑過敏！"
@@ -72,19 +59,10 @@
     [
      "Why do zoo animals get allergies?",
      "Well, they live in clean places.",
-     "There"
-    ],
-    [
-     "aren't many bugs.",
+     "There aren't many bugs.",
      "And these animals don't get dirty!",
-     "So their bodies don't"
-    ],
-    [
-     "learn what's safe and what's not safe for them.",
-     "Their bodies think safe"
-    ],
-    [
-     "things are bad."
+     "So their bodies don't learn what's safe and what's not safe for them.",
+     "Their bodies think safe things are bad."
     ]
    ],
    "zh": "動物竟然會過敏！那是因為動物園內太乾淨、一塵不染，所以身體誤以為那些小東西有危險，才會開始發癢。"
@@ -225,6 +203,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Small Stuff Makes Big Bear Itch",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250509NK.mp3"
+ "show": "nfk"
 }

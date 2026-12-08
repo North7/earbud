@@ -1,19 +1,18 @@
 {
  "date": "2026-04-28",
- "title": "Scientists Find New Way Some Dogs Learn Toy Names",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119109035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-27%2F6ac3f37f-87ef-ccf4-0cb9-5a8e4756a7f2.mp3",
  "dur": 327,
  "zh": "大多數的狗可以學會一些簡單的指令，聽得懂[坐下]、[別動] 或[撿回來]。但是要學會玩具的名字就困難了。",
  "en": "Most dogs can learn some words like \"sit,\" \"stay,\" or \"fetch.\" But for most dogs, learning the names of toys is hard.",
+ "rssTitle": "Scientists Find New Way Some Dogs Learn Toy Names",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260427NK.mp3",
+ "title": "Scientists Find New Way Some Dogs Learn Toy Names",
  "story": [
   {
    "paras": [
     [
      "Most dogs can learn some words like \"sit,\" \"stay,\" or \"fetch.\"",
-     "But for most"
-    ],
-    [
-     "dogs, learning the names of toys is hard."
+     "But for most dogs, learning the names of toys is hard."
     ]
    ],
    "zh": "大多數的狗可以學會一些簡單的指令，聽得懂[坐下]、[別動]或[撿回來]。但是要學會玩具的名字就困難了。"
@@ -22,14 +21,8 @@
    "paras": [
     [
      "Some dogs learn when they are playing with the toys.",
-     "Some learn when they are"
-    ],
-    [
-     "learning how to do something.",
-     "Dogs may learn the name \"ball\" when they are"
-    ],
-    [
-     "learning to fetch a ball."
+     "Some learn when they are learning how to do something.",
+     "Dogs may learn the name \"ball\" when they are learning to fetch a ball."
     ]
    ],
    "zh": "有一些狗在遊戲過程中能學會玩具的名稱，有些是在訓練過程中學會的。比如說學習怎麼撿球的時候，就可能記住「球」這個玩具。"
@@ -38,10 +31,7 @@
    "paras": [
     [
      "Some dogs can learn many names.",
-     "Scientists found that some of these dogs can"
-    ],
-    [
-     "learn names another way too!"
+     "Scientists found that some of these dogs can learn names another way too!"
     ]
    ],
    "zh": "但是也有例外。科學家發現，有些狗用別的辦法學會很多名字。"
@@ -50,10 +40,7 @@
    "paras": [
     [
      "The dog owners held a new toy.",
-     "They talked about it with someone in their"
-    ],
-    [
-     "family.",
+     "They talked about it with someone in their family.",
      "They said the name of the toy a few times."
     ]
    ],
@@ -63,15 +50,9 @@
    "paras": [
     [
      "The dogs saw the toy and heard the people talk.",
-     "But the owners were not"
-    ],
-    [
-     "teaching the dogs the name.",
+     "But the owners were not teaching the dogs the name.",
      "They did not look at the dogs.",
-     "They did not talk"
-    ],
-    [
-     "to the dogs!",
+     "They did not talk to the dogs!",
      "The dogs listened and learned!"
     ]
    ],
@@ -90,10 +71,7 @@
    "paras": [
     [
      "Scientists want to know why these dogs are very good learners.",
-     "But these dogs"
-    ],
-    [
-     "are hard to find."
+     "But these dogs are hard to find."
     ]
    ],
    "zh": "科學家好奇這些狗為什麼學習能力那麼強，但其實這些狗很稀有。"
@@ -225,6 +203,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Scientists Find New Way Some Dogs Learn Toy Names",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260427NK.mp3"
+ "show": "nfk"
 }

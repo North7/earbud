@@ -1,24 +1,20 @@
 {
  "date": "2026-09-16",
- "title": "Kids Are Hunting for Rocks in Parks",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125757521/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-15%2Faa5946ec-1d8f-afa0-913f-8b024382f5eb.mp3",
  "dur": 342,
  "zh": "最近，很多兒童在公園裡到處尋找，樹底下草裡面都找了。他們究竟在找什麼？",
  "en": "In Taiwan's parks, kids are looking everywhere. They are looking under plants and trees. They are looking under benches where people sit. What are they looking for?",
+ "rssTitle": "Kids Are Hunting for Rocks in Parks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260915NK.mp3",
+ "title": "Kids Are Hunting for Rocks in Parks",
  "story": [
   {
    "paras": [
     [
      "In Taiwan's parks, kids are looking everywhere.",
-     "They are looking under plants"
-    ],
-    [
-     "and trees.",
+     "They are looking under plants and trees.",
      "They are looking under benches where people sit.",
-     "What are they"
-    ],
-    [
-     "looking for?"
+     "What are they looking for?"
     ]
    ],
    "zh": "最近，很多兒童在公園裡到處尋找，樹底下草裡面都找了。他們究竟在找什麼？"
@@ -28,20 +24,11 @@
     [
      "The kids are not looking for a lost toy.",
      "They are not looking for money.",
-     "And"
-    ],
-    [
-     "they are not looking for trash!",
+     "And they are not looking for trash!",
      "They are playing a game.",
-     "They are hunting for"
-    ],
-    [
-     "rocks!",
+     "They are hunting for rocks!",
      "But they are not looking for any kind of rock.",
-     "They are looking for"
-    ],
-    [
-     "painted rocks!"
+     "They are looking for painted rocks!"
     ]
    ],
    "zh": "不是玩具，也不是錢，更不是垃圾！他們在找彩繪的石頭！"
@@ -55,10 +42,7 @@
     [
      "Some pictures are cute and some are cool.",
      "All of them make kids happy.",
-     "Some"
-    ],
-    [
-     "people write nice messages on their rocks too."
+     "Some people write nice messages on their rocks too."
     ]
    ],
    "zh": "石頭上畫了可愛的圖案，也有人寫了留言。"
@@ -67,19 +51,13 @@
    "paras": [
     [
      "The game has some rules.",
-     "They keep the game safe and good for people and"
-    ],
-    [
-     "parks.",
+     "They keep the game safe and good for people and parks.",
      "One rule is to buy rocks to paint.",
      "Do not take them from the ground."
     ],
     [
      "Another rule is to use eco-friendly, water-based paint.",
-     "One more rule is to"
-    ],
-    [
-     "hide the painted rocks in safe places.",
+     "One more rule is to hide the painted rocks in safe places.",
      "Do not hide rocks on roads!"
     ]
    ],
@@ -90,10 +68,7 @@
     [
      "People hide their rocks in parks.",
      "Then they go online.",
-     "They tell everyone"
-    ],
-    [
-     "about the rocks.",
+     "They tell everyone about the rocks.",
      "Kids start hunting!",
      "When they find a rock, they can keep it."
     ],
@@ -107,10 +82,7 @@
    "paras": [
     [
      "More and more kids are hunting for painted rocks in parks.",
-     "Do you want to"
-    ],
-    [
-     "look for some too?"
+     "Do you want to look for some too?"
     ]
    ],
    "zh": ""
@@ -218,6 +190,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Kids Are Hunting for Rocks in Parks",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260915NK.mp3"
+ "show": "nfk"
 }

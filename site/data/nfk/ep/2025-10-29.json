@@ -1,18 +1,17 @@
 {
  "date": "2025-10-29",
- "title": "Boy Makes People Happy",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110324766/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-28%2F3ad6f458-d8de-c705-8941-9dcb16f7cf1e.mp3",
  "dur": 311,
  "zh": "每個人受到稱讚時，心情都會變好！",
  "en": "Narrator: When we hear \"You did a great job\" or \"You look nice,\" that feels good! It can make us smile all day!",
+ "rssTitle": "Boy Makes People Happy",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251028NK.mp3",
+ "title": "Boy Makes People Happy",
  "story": [
   {
    "paras": [
     [
-     "Narrator: When we hear \"You did a great job\" or \"You look nice,\" that feels"
-    ],
-    [
-     "good!",
+     "Narrator: When we hear \"You did a great job\" or \"You look nice,\" that feels good!",
      "It can make us smile all day!"
     ]
    ],
@@ -22,10 +21,7 @@
    "paras": [
     [
      "A nine-year-old boy in the U.S. likes to talk to people.",
-     "He likes to make"
-    ],
-    [
-     "them happy.",
+     "He likes to make them happy.",
      "He tells people nice things about them!"
     ]
    ],
@@ -35,10 +31,7 @@
    "paras": [
     [
      "The boy put a small table in front of his house.",
-     "He wrote a sign for the"
-    ],
-    [
-     "table.",
+     "He wrote a sign for the table.",
      "It says he will tell people nice things about them for free!"
     ],
     [
@@ -59,9 +52,7 @@
     ],
     [
      "Narrator: He doesn't want people to pay to be happy.",
-     "He says that is silly."
-    ],
-    [
+     "He says that is silly.",
      "And he is right!"
     ]
    ],
@@ -71,17 +62,9 @@
    "paras": [
     [
      "When people go to his table, he asks about their day.",
-     "He thinks a lot about"
-    ],
-    [
-     "what they say.",
+     "He thinks a lot about what they say.",
      "Then he says something nice about them.",
-     "Maybe he says \"Your"
-    ],
-    [
-     "shoes are cool!\", \"You are very smart.\", or \"Oh, you have a very nice smile!"
-    ],
-    [
+     "Maybe he says \"Your shoes are cool!\", \"You are very smart.\", or \"Oh, you have a very nice smile!",
      "It makes me very happy!\""
     ]
    ],
@@ -91,10 +74,7 @@
    "paras": [
     [
      "The boy has made more than sixty people smile!",
-     "Some come back again and"
-    ],
-    [
-     "again.",
+     "Some come back again and again.",
      "One person came back four times!"
     ]
    ],
@@ -104,10 +84,7 @@
    "paras": [
     [
      "Saying nice things to someone makes them feel good.",
-     "It can make YOU feel good"
-    ],
-    [
-     "too!",
+     "It can make YOU feel good too!",
      "So try to say something nice to someone today!"
     ]
    ],
@@ -220,6 +197,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Boy Makes People Happy",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251028NK.mp3"
+ "show": "nfk"
 }

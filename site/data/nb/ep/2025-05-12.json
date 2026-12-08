@@ -1,10 +1,11 @@
 {
  "date": "2025-05-12",
- "title": "Student Photographer and Gladiator Lions",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/102408411/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-9%2Fd51c956d-94d2-b37e-5e5a-7cd469909f02.mp3",
  "dur": 483,
  "zh": "",
  "en": "In today's news, a students' look through the lens, and a bite tells a story. If you have a fun fact, a joke or an interesting news story you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode.",
+ "rssTitle": "Student Photographer and Gladiator Lions",
+ "title": "Student Photographer and Gladiator Lions",
  "story": [
   {
    "paras": [
@@ -41,10 +42,7 @@
      "And he just won a huge photography prize!"
     ],
     [
-     "He is the \"Youth Photographer of the Year\", for the 2025 Sony World"
-    ],
-    [
-     "Photography Awards."
+     "He is the \"Youth Photographer of the Year\", for the 2025 Sony World Photography Awards."
     ]
    ],
    "zh": "台灣學生吳典積獲得2025年索尼世界攝影大獎的「年度青年攝影師獎」。",
@@ -187,10 +185,7 @@
      "Scientists say he was between 26 and 35 years old."
     ],
     [
-     "And he was probably a Bestiarius - a gladiator that was sent in to fight"
-    ],
-    [
-     "beasts (猛獸)."
+     "And he was probably a Bestiarius - a gladiator that was sent in to fight beasts (猛獸)."
     ],
     [
      "His bones show that he had a short and hard life."
@@ -235,16 +230,10 @@
      "16-year-old student Daniel Wu won a huge photography prize!"
     ],
     [
-     "He is the \"Youth Photographer of the Year\", for the 2025 Sony World"
+     "He is the \"Youth Photographer of the Year\", for the 2025 Sony World Photography Awards."
     ],
     [
-     "Photography Awards."
-    ],
-    [
-     "Daniel took a picture of skateboarder at sunset, on Venice Beach in Los"
-    ],
-    [
-     "Angeles."
+     "Daniel took a picture of skateboarder at sunset, on Venice Beach in Los Angeles."
     ],
     [
      "The judges really liked the rich colors and feelings in Daniel's photo."
@@ -277,10 +266,7 @@
      "Experts think this is proof that gladiators fought big cats in Roman times."
     ],
     [
-     "Scientists say this man was probably a Bestiarius - a gladiator that was sent"
-    ],
-    [
-     "in to fight beasts."
+     "Scientists say this man was probably a Bestiarius - a gladiator that was sent in to fight beasts."
     ],
     [
      "His bones show that he had a short and hard life."
@@ -321,13 +307,7 @@
      "No, a cow says mooooo!"
     ],
     [
-     "If you have a fun fact, a joke or an interesting news story you'd like to"
-    ],
-    [
-     "share with us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+     "If you have a fun fact, a joke or an interesting news story you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -348,6 +328,5 @@
  "quiz": [],
  "zhSum": "台灣學生勇奪索尼世界攝影大獎／古羅馬角鬥士也和動物搏命",
  "k": 2,
- "show": "nb",
- "rssTitle": "Student Photographer and Gladiator Lions"
+ "show": "nb"
 }

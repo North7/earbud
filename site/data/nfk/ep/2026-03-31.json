@@ -1,19 +1,18 @@
 {
  "date": "2026-03-31",
- "title": "Watch and Do in Miaoli",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/117674644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-30%2Ff60cd4c3-c926-26ca-228c-6d659d829697.mp3",
  "dur": 324,
  "zh": "你去過苗栗的明德水庫嗎？那裡以後會有很多好玩的新活動喔！",
  "en": "Have you been to Mingde Reservoir in Miaoli? It has fun things to watch and do.",
+ "rssTitle": "Watch and Do in Miaoli",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260330NK.mp3",
+ "title": "Watch and Do in Miaoli",
  "story": [
   {
    "paras": [
     [
      "Have you been to Mingde Reservoir in Miaoli?",
-     "It has fun things to watch and"
-    ],
-    [
-     "do."
+     "It has fun things to watch and do."
     ]
    ],
    "zh": "你去過苗栗的明德水庫嗎？那裡以後會有很多好玩的新活動喔！"
@@ -22,10 +21,7 @@
    "paras": [
     [
      "You can watch people ziplining high in the air!",
-     "They are eighteen years old"
-    ],
-    [
-     "or older.",
+     "They are eighteen years old or older.",
      "Hey!",
      "Your mom and dad can do this!"
     ]
@@ -38,10 +34,7 @@
      "Ziplining is fun to watch.",
      "People start six stories up!",
      "Don't worry!",
-     "The"
-    ],
-    [
-     "zipline is safe!",
+     "The zipline is safe!",
      "People zip three hundred fifty meters to a small island!"
     ]
    ],
@@ -64,16 +57,10 @@
    "paras": [
     [
      "You can also watch people riding a bike… in the air!",
-     "They are also eighteen"
-    ],
-    [
-     "years old or older.",
+     "They are also eighteen years old or older.",
      "Your mom and dad can do this too!",
      "Don't worry!",
-     "The bike"
-    ],
-    [
-     "is safe.",
+     "The bike is safe.",
      "Lines at the top and bottom hold it."
     ]
    ],
@@ -84,10 +71,7 @@
     [
      "There are things you can do.",
      "You can ride a boat across the reservoir.",
-     "And"
-    ],
-    [
-     "soon, you can ride a bike on a bike path.",
+     "And soon, you can ride a bike on a bike path.",
      "It goes around the reservoir!"
     ]
    ],
@@ -212,6 +196,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Watch and Do in Miaoli",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260330NK.mp3"
+ "show": "nfk"
 }

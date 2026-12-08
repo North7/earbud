@@ -1,25 +1,21 @@
 {
  "date": "2025-05-08",
- "title": "The World's Most Dangerous Birds",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102306267/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-7%2F7ac3daab-66d4-b6a6-66e8-b9324a52ce49.mp3",
  "dur": 328,
  "zh": "有些動物相當危險，讓人害怕。你能想到哪些動物呢? 比如說熊跟獅子，但是鳥類呢?",
  "en": "Can you think of any animals that might be dangerous? Bears and lions can be dangerous. There are many more. Did you guess birds? Well, one kind of bird is dangerous and scary! It looks like a dinosaur!",
+ "rssTitle": "The World's Most Dangerous Birds",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250507NK.mp3",
+ "title": "The World's Most Dangerous Birds",
  "story": [
   {
    "paras": [
     [
      "Can you think of any animals that might be dangerous?",
-     "Bears and lions can be"
-    ],
-    [
-     "dangerous.",
+     "Bears and lions can be dangerous.",
      "There are many more.",
      "Did you guess birds?",
-     "Well, one kind of bird"
-    ],
-    [
-     "is dangerous and scary!",
+     "Well, one kind of bird is dangerous and scary!",
      "It looks like a dinosaur!"
     ]
    ],
@@ -29,10 +25,7 @@
    "paras": [
     [
      "Cassowaries live in Australia.",
-     "They're called the world's most dangerous"
-    ],
-    [
-     "birds.",
+     "They're called the world's most dangerous birds.",
      "They're big.",
      "They have very sharp claws."
     ]
@@ -44,10 +37,7 @@
     [
      "Each foot has one claw about twelve centimeters long.",
      "It's like a knife!",
-     "A"
-    ],
-    [
-     "cassowary's kick can hurt or kill."
+     "A cassowary's kick can hurt or kill."
     ]
    ],
    "zh": "牠的兩隻腳各有十二公分長的腳爪，跟刀子一樣銳利，被牠踢一腳非死即傷。"
@@ -58,21 +48,12 @@
      "Cassowaries can't fly.",
      "Good!",
      "That would be scary too!",
-     "But they can run as"
-    ],
-    [
-     "fast as we can!",
+     "But they can run as fast as we can!",
      "And they can jump high!",
      "Watch out!",
-     "If you see a cassowary"
-    ],
-    [
-     "near you, do these things.",
+     "If you see a cassowary near you, do these things.",
      "Keep calm and be boring.",
-     "Keep your hands behind"
-    ],
-    [
-     "your back.",
+     "Keep your hands behind your back.",
      "Don't run away!",
      "And don't give them any food!"
     ]
@@ -83,17 +64,11 @@
    "paras": [
     [
      "Cassowaries can be dangerous, but they are also helpful.",
-     "They help our"
-    ],
-    [
-     "environment.",
+     "They help our environment.",
      "How?",
      "They love to eat fruit.",
      "They eat a lot of it!",
-     "They walk and"
-    ],
-    [
-     "walk, and they poop fruit seeds.",
+     "They walk and walk, and they poop fruit seeds.",
      "The seeds can grow in new places."
     ]
    ],
@@ -215,6 +190,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The World's Most Dangerous Birds",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250507NK.mp3"
+ "show": "nfk"
 }

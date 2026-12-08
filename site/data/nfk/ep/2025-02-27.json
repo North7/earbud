@@ -1,10 +1,12 @@
 {
  "date": "2025-02-27",
- "title": "A New Bridge for New Taipei",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99052174/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-26%2Fdd0ba3b1-d9ce-edc8-3ff5-86fd4414b9c7.mp3",
  "dur": 325,
  "zh": "新北市建築工人正在蓋新橋，叫做淡江大橋，它橫跨淡水河，而且就蓋在河流跟大海交會的河口！",
  "en": "In New Taipei, workers are building a bridge. The Tamkang Bridge is over the Tamsui River. The bridge is where the river meets the sea!",
+ "rssTitle": "A New Bridge for New Taipei",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250226NK.mp3",
+ "title": "A New Bridge for New Taipei",
  "story": [
   {
    "paras": [
@@ -23,10 +25,7 @@
    "paras": [
     [
      "The city wants a beautiful bridge for this beautiful place.",
-     "It wants many"
-    ],
-    [
-     "people to visit it.",
+     "It wants many people to visit it.",
      "So the city asked a famous architect to plan the bridge."
     ]
    ],
@@ -37,15 +36,9 @@
     [
      "The bridge will be 450 meters long.",
      "It will have a tall tower.",
-     "The tower will"
-    ],
-    [
-     "be 200 meters high!",
+     "The tower will be 200 meters high!",
      "The bridge will also be very strong.",
-     "It can last 120"
-    ],
-    [
-     "years!"
+     "It can last 120 years!"
     ]
    ],
    "zh": "這座橋長 450 公尺，橋塔高達 200 公尺，橋的本身也非常堅固，預計可以使用 120年！"
@@ -54,10 +47,7 @@
    "paras": [
     [
      "Next year, cars, trains, bicycles, and people can use the bridge!",
-     "People who"
-    ],
-    [
-     "walk or ride bicycles can stop on the bridge.",
+     "People who walk or ride bicycles can stop on the bridge.",
      "They can watch the sun go down!"
     ]
    ],
@@ -68,14 +58,8 @@
     [
      "Tamkang Bridge will be a famous place to visit.",
      "How exciting!",
-     "People will"
-    ],
-    [
-     "come from all over Taiwan and the world!",
-     "They will be able to buy souvenirs"
-    ],
-    [
-     "at the bridge's visitor center.",
+     "People will come from all over Taiwan and the world!",
+     "They will be able to buy souvenirs at the bridge's visitor center.",
      "There may be New Years' Eve fireworks too!"
     ]
    ],
@@ -212,6 +196,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A New Bridge for New Taipei",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250226NK.mp3"
+ "show": "nfk"
 }

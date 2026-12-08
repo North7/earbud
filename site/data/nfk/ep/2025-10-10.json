@@ -1,10 +1,12 @@
 {
  "date": "2025-10-10",
- "title": "The Gardeners of the Ocean",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109432546/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-9%2Fe676a1af-e249-1715-81b8-525cd944516d.mp3",
  "dur": 323,
  "zh": "鯨魚每年都會從冷的地方游到溫暖海域。",
  "en": "Big whales swim very far. Every year, they go from cold places to warm places.",
+ "rssTitle": "The Gardeners of the Ocean",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251009NK.mp3",
+ "title": "The Gardeners of the Ocean",
  "story": [
   {
    "paras": [
@@ -19,10 +21,7 @@
    "paras": [
     [
      "Some scientists say whales are the gardeners of the ocean.",
-     "Gardeners grow"
-    ],
-    [
-     "flowers or food.",
+     "Gardeners grow flowers or food.",
      "But how can whales be gardeners?"
     ]
    ],
@@ -32,9 +31,7 @@
    "paras": [
     [
      "Cold places have lots of very small fish.",
-     "Whales eat and eat and eat them."
-    ],
-    [
+     "Whales eat and eat and eat them.",
      "Then the whales can swim very far.",
      "They swim to warm places."
     ]
@@ -45,16 +42,10 @@
    "paras": [
     [
      "The warm places don't have lots of small fish.",
-     "There's not a lot of food for"
-    ],
-    [
-     "the fish.",
+     "There's not a lot of food for the fish.",
      "But that's okay for the whales.",
      "They don't eat there.",
-     "They are busy"
-    ],
-    [
-     "with their babies."
+     "They are busy with their babies."
     ]
    ],
    "zh": "溫暖的海水沒有小魚吃。不過沒關係，因為鯨魚會在那裏繁殖！"
@@ -69,10 +60,7 @@
     [
      "There's great food in the water now.",
      "Whales make lots of it.",
-     "Scientists say"
-    ],
-    [
-     "whales make about four million kilograms of this food every year!"
+     "Scientists say whales make about four million kilograms of this food every year!"
     ]
    ],
    "zh": "鯨魚底下的水變得黃黃的！那是鯨魚的排泄物，也是一種食物。鯨魚每年會製造四百萬公斤這種食物！"
@@ -82,10 +70,7 @@
     [
      "What happens to this food?",
      "Plankton use it!",
-     "They are very, very small plants"
-    ],
-    [
-     "and animals.",
+     "They are very, very small plants and animals.",
      "And plankton are very important food for small fish and whales!"
     ]
    ],
@@ -95,10 +80,7 @@
    "paras": [
     [
      "Whales help the ocean stay full of life.",
-     "That's why they're called the"
-    ],
-    [
-     "gardeners of the ocean!"
+     "That's why they're called the gardeners of the ocean!"
     ]
    ],
    "zh": ""
@@ -218,6 +200,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Gardeners of the Ocean",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251009NK.mp3"
+ "show": "nfk"
 }

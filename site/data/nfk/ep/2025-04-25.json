@@ -1,10 +1,12 @@
 {
  "date": "2025-04-25",
- "title": "Monkeys Like Grandma's Oden Shop",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101709225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-24%2Ff70115ce-ddd8-d9ac-1e61-567620bf6215.mp3",
  "dur": 316,
  "zh": "猴子來襲!牠們來搶我們的食物了!",
  "en": "Oh no! The monkeys are here! Gah! They're taking our food!",
+ "rssTitle": "Monkeys Like Grandma's Oden Shop",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250424NK.mp3",
+ "title": "Monkeys Like Grandma's Oden Shop",
  "story": [
   {
    "paras": [
@@ -21,16 +23,10 @@
    "paras": [
     [
      "On a mountain In Kaohsiung, a grandma sells oden.",
-     "Oden is many delicious"
-    ],
-    [
-     "things in a big pot of soup.",
+     "Oden is many delicious things in a big pot of soup.",
      "Yum!",
      "She's had her oden shop for 30 years.",
-     "Every"
-    ],
-    [
-     "day, she brings out tofu, fishcakes, radish, and a BB gun!"
+     "Every day, she brings out tofu, fishcakes, radish, and a BB gun!"
     ]
    ],
    "zh": "高雄的山裡有一個阿嬤在賣關東煮，賣了 30年，每天她會準備豆腐、魚餃、白蘿蔔，還有一把 BB 槍!"
@@ -39,10 +35,7 @@
    "paras": [
     [
      "Many monkeys live on the mountain.",
-     "And they like places where there's lots of"
-    ],
-    [
-     "food!",
+     "And they like places where there's lots of food!",
      "So they visit grandma's shop!"
     ]
    ],
@@ -56,10 +49,7 @@
     ],
     [
      "This seventy-one-year-old grandma is busy!",
-     "And when she's not looking,"
-    ],
-    [
-     "monkeys come in!",
+     "And when she's not looking, monkeys come in!",
      "They take food!",
      "Having a shop that monkeys like is hard."
     ]
@@ -72,10 +62,7 @@
      "Grandma gets her BB gun.",
      "She poses like a gunfighter.",
      "People watch.",
-     "She looks"
-    ],
-    [
-     "like she's making a movie!"
+     "She looks like she's making a movie!"
     ]
    ],
    "zh": "阿嬤會拿出 BB 槍，擺出像動作片明星的架式，大家都圍過來看!"
@@ -85,10 +72,7 @@
     [
      "Grandma wants to scare the monkeys!",
      "She shoots!",
-     "But she does not shoot the"
-    ],
-    [
-     "monkeys…"
+     "But she does not shoot the monkeys…"
     ]
    ],
    "zh": "阿嬤開槍! 但不是射向猴子，她只想把猴子們嚇走，不會傷害牠們。"
@@ -226,6 +210,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Monkeys Like Grandma's Oden Shop",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250424NK.mp3"
+ "show": "nfk"
 }

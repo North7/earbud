@@ -1,10 +1,11 @@
 {
  "date": "2024-11-05",
- "title": "Guardian of the Gas Station",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93987808/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-5%2F0012f0c6-015f-206e-fd9d-f829c92eb5ea.mp3",
  "dur": 307,
  "zh": "祕魯的一個加油站裡，有一隻勇敢的狗狗英雄!",
  "en": "Guardian of the Gas Station Narrator: There's a brave dog in Peru. He is a hero at a gas station!",
+ "rssTitle": "Guardian of the Gas Station",
+ "title": "Guardian of the Gas Station",
  "story": [
   {
    "paras": [
@@ -20,10 +21,7 @@
     [
      "The dog was a stray dog.",
      "He didn't have a home.",
-     "He was thin, and he was"
-    ],
-    [
-     "hungry all the time."
+     "He was thin, and he was hungry all the time."
     ]
    ],
    "zh": "牠本來是一隻無家可歸的流浪狗，而且一直挨餓。"
@@ -32,10 +30,7 @@
    "paras": [
     [
      "Some kind workers at a gas station started giving him food.",
-     "So the dog loves"
-    ],
-    [
-     "to go there."
+     "So the dog loves to go there."
     ]
    ],
    "zh": "有一些加油站員工會餵給牠食物，所以牠很愛跑去加油站。"
@@ -44,10 +39,7 @@
    "paras": [
     [
      "One day, something very scary happened!",
-     "Two bad people tried to take things"
-    ],
-    [
-     "from the gas station."
+     "Two bad people tried to take things from the gas station."
     ],
     [
      "Robber 1: Put the money in the bag!"
@@ -72,9 +64,7 @@
      "Narrator: …",
      "But he was brave!",
      "He barked loudly.",
-     "He chased the robbers away!"
-    ],
-    [
+     "He chased the robbers away!",
      "The workers were very thankful for the dog!"
     ]
    ],
@@ -84,15 +74,9 @@
    "paras": [
     [
      "Now the dog is a guard at the gas station!",
-     "He wears a red shirt with yellow"
-    ],
-    [
-     "sleeves.",
+     "He wears a red shirt with yellow sleeves.",
      "The workers wear a red shirt with yellow sleeves too!",
-     "He wears an ID"
-    ],
-    [
-     "card with his picture."
+     "He wears an ID card with his picture."
     ]
    ],
    "zh": "現在這隻狗是加油站的警衛!牠和其他員工一樣穿著制服，還有貼著牠的照片的員工證。"
@@ -101,10 +85,7 @@
    "paras": [
     [
      "He has a nice doghouse.",
-     "And now he gets breakfast, lunch, and dinner every"
-    ],
-    [
-     "day!"
+     "And now he gets breakfast, lunch, and dinner every day!"
     ]
    ],
    "zh": "牠現在有家可以住，三餐也都吃得飽飽的!"
@@ -113,10 +94,7 @@
    "paras": [
     [
      "This brave dog is an important worker at the gas station.",
-     "He keeps everyone"
-    ],
-    [
-     "there safe!"
+     "He keeps everyone there safe!"
     ]
    ],
    "zh": ""
@@ -228,6 +206,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Guardian of the Gas Station"
+ "show": "nfk"
 }

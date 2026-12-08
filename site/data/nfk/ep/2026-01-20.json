@@ -1,19 +1,18 @@
 {
  "date": "2026-01-20",
- "title": "Mosquitoes Found in Iceland",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114218511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-19%2F05fc5f57-717c-e57c-c13e-c622cfeedbc6.mp3",
  "dur": 332,
  "zh": "蚊子喜歡住在溫暖潮濕的地方，但全球大部分的地區都有蚊子，有些種類的蚊子甚至可以住在寒帶地區！",
  "en": "Narrator: Mosquitoes like to live in warm and wet places. But most places in the world have mosquitoes. Some kinds of mosquitoes can live in cold places.",
+ "rssTitle": "Mosquitoes Found in Iceland",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260119NK.mp3",
+ "title": "Mosquitoes Found in Iceland",
  "story": [
   {
    "paras": [
     [
      "Narrator: Mosquitoes like to live in warm and wet places.",
-     "But most places in"
-    ],
-    [
-     "the world have mosquitoes.",
+     "But most places in the world have mosquitoes.",
      "Some kinds of mosquitoes can live in cold places."
     ]
    ],
@@ -24,16 +23,10 @@
     [
      "Only two places in the world had no mosquitoes.",
      "One is Antarctica.",
-     "It is very"
-    ],
-    [
-     "cold there.",
+     "It is very cold there.",
      "The other was Iceland.",
      "It is very cold too.",
-     "But someone found"
-    ],
-    [
-     "mosquitoes there!"
+     "But someone found mosquitoes there!"
     ]
    ],
    "zh": "以前，世界上只有南極和冰島沒有蚊子。那兩個地方非常寒冷，蚊子無法存活。但現在，冰島出現了蚊子。"
@@ -43,16 +36,10 @@
     [
      "A man in Iceland was in his garden.",
      "He likes bugs to come to his garden.",
-     "He"
-    ],
-    [
-     "saw a fly.",
+     "He saw a fly.",
      "It was the first time he saw this kind of fly.",
      "He caught it.",
-     "Then"
-    ],
-    [
-     "he found two more!",
+     "Then he found two more!",
      "Hmmmmm …",
      "Were they mosquitoes?!"
     ]
@@ -85,10 +72,7 @@
     [
      "But Iceland is getting warmer quickly.",
      "It was very warm last year.",
-     "The warmer"
-    ],
-    [
-     "weather may help mosquitoes live there.",
+     "The warmer weather may help mosquitoes live there.",
      "Before, Iceland had no mosquitoes."
     ],
     [
@@ -225,6 +209,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Mosquitoes Found in Iceland",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260119NK.mp3"
+ "show": "nfk"
 }

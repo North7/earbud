@@ -1,10 +1,11 @@
 {
  "date": "2025-12-19",
- "title": "Museum Library & Checkmate Before Kindergarten",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/112816569/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-18%2F1ad59b57-2f59-0f53-dd8f-65f9abf95f08.mp3",
  "dur": 529,
  "zh": "",
  "en": "Hey there! Welcome back to a brand new episode. Coming up today: A museum, a library...a museumbrary! And, the youngest chess player in the world. And in today's News Flash: official.",
+ "rssTitle": "Museum Library & Checkmate Before Kindergarten",
+ "title": "Museum Library & Checkmate Before Kindergarten",
  "story": [
   {
    "paras": [
@@ -81,13 +82,8 @@
      "The city helped pay for it, with support from private donors (捐助)."
     ],
     [
-     "The goal is to help young people read more."
-    ],
-    [
-     "In Taiwan, youth reading (青少年的閱讀量) has dropped by about 15 percent in"
-    ],
-    [
-     "the past ten years."
+     "The goal is to help young people read more.",
+     "In Taiwan, youth reading (青少年的閱讀量) has dropped by about 15 percent in the past ten years."
     ],
     [
      "City officials hope this new space can change that."
@@ -235,10 +231,7 @@
      "He did that, even though they were much older than him."
     ],
     [
-     "Sarwagya started playing chess when he was about two and a half years old"
-    ],
-    [
-     "(大約兩歲半)."
+     "Sarwagya started playing chess when he was about two and a half years old (大約兩歲半)."
     ],
     [
      "His father said his son learns very fast."
@@ -259,10 +252,7 @@
      "India is becoming very strong in chess."
     ],
     [
-     "In June this year, a 19-year-old Indian player beat a world-famous champion"
-    ],
-    [
-     "(世界知名的冠軍)."
+     "In June this year, a 19-year-old Indian player beat a world-famous champion (世界知名的冠軍)."
     ],
     [
      "That moment showed how strong India is in chess today."
@@ -282,22 +272,13 @@
      "So, in today's News Bites:"
     ],
     [
-     "Taichung has opened a new space called the Museumbrary, which is both a"
+     "Taichung has opened a new space called the Museumbrary, which is both a library and a museum."
     ],
     [
-     "library and a museum."
+     "It hopes to help young people read more at a time when youth reading in Taiwan is falling."
     ],
     [
-     "It hopes to help young people read more at a time when youth reading in"
-    ],
-    [
-     "Taiwan is falling."
-    ],
-    [
-     "The Museumbrary offers books, activities, and interactive spaces to make"
-    ],
-    [
-     "learning fun and open to everyone."
+     "The Museumbrary offers books, activities, and interactive spaces to make learning fun and open to everyone."
     ]
    ],
    "zh": "",
@@ -312,19 +293,13 @@
      "And,"
     ],
     [
-     "A three-year-old boy from India has become the youngest chess player to earn"
-    ],
-    [
-     "an official rating."
+     "A three-year-old boy from India has become the youngest chess player to earn an official rating."
     ],
     [
      "He started playing chess at a very young age and now beats much older players."
     ],
     [
-     "His success shows how chess can help train the mind and how strong India is"
-    ],
-    [
-     "becoming in the sport."
+     "His success shows how chess can help train the mind and how strong India is becoming in the sport."
     ]
    ],
    "zh": ""
@@ -335,9 +310,7 @@
      "In today's News Flash, our word of the day is \"official\"!"
     ],
     [
-     "Official can be a noun or an adjective."
-    ],
-    [
+     "Official can be a noun or an adjective.",
      "As a noun, an official is a person with an important job or duty."
     ],
     [
@@ -367,13 +340,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -390,6 +357,5 @@
  "quiz": [],
  "zhSum": "像博物館的圖書館／還沒上幼兒園就將軍",
  "k": 2,
- "show": "nb",
- "rssTitle": "Museum Library & Checkmate Before Kindergarten"
+ "show": "nb"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2026-06-26",
- "title": "The Smart Kumquat Farm",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121968470/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-25%2F5a5e8530-9281-27b2-b919-629bd62e4e66.mp3",
  "dur": 340,
  "zh": "你知道金棗嗎？金棗是一種酸酸甜甜的柑橘類水果。 有兩位在宜蘭的果農用很聰明的方式種植金棗！",
  "en": "Do you know what kumquats are? They are a small orange fruit. They are sweet and sour. Two farmers in Yilan grow kumquats. They grow them in very smart ways!",
+ "rssTitle": "The Smart Kumquat Farm",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260625NK.mp3",
+ "title": "The Smart Kumquat Farm",
  "story": [
   {
    "paras": [
     [
      "Do you know what kumquats are?",
      "They are a small orange fruit.",
-     "They are sweet"
-    ],
-    [
-     "and sour."
+     "They are sweet and sour."
     ]
    ],
    "zh": "你知道金棗嗎？金棗是一種酸酸甜甜的柑橘類水果。"
@@ -33,15 +32,9 @@
     [
      "The farmers built a greenhouse.",
      "That is a big glass house.",
-     "Yilan is very"
-    ],
-    [
-     "rainy.",
+     "Yilan is very rainy.",
      "Too much rain is bad for kumquats.",
-     "The greenhouse keeps the kumquats"
-    ],
-    [
-     "safe from the rain."
+     "The greenhouse keeps the kumquats safe from the rain."
     ]
    ],
    "zh": "宜蘭經常下雨，但太多雨水會影響到金棗的生長。果農於是蓋了一間溫室來遮雨。"
@@ -50,10 +43,7 @@
    "paras": [
     [
      "The farmers also use AI.",
-     "AI watches the water, the air, and the food for the"
-    ],
-    [
-     "kumquat trees.",
+     "AI watches the water, the air, and the food for the kumquat trees.",
      "It helps the kumquats grow well."
     ]
    ],
@@ -69,10 +59,7 @@
     [
      "They eat the kumquats!",
      "So the chickens walk around the trees.",
-     "They eat the"
-    ],
-    [
-     "insects.",
+     "They eat the insects.",
      "They help keep the kumquats clean and safe"
     ]
    ],
@@ -83,16 +70,10 @@
     [
      "Before, the farmers did everything.",
      "But it was too much work!",
-     "Now the"
-    ],
-    [
-     "greenhouse helps them.",
+     "Now the greenhouse helps them.",
      "AI helps them.",
      "The chickens help them.",
-     "Farming is much"
-    ],
-    [
-     "easier!"
+     "Farming is much easier!"
     ]
    ],
    "zh": "以前，果農必須親自做所有的工作。現在，溫室、人工智慧跟雞群都可以幫他們分擔壓力，讓工作更輕鬆！"
@@ -102,10 +83,7 @@
     [
      "Now people visit the farm.",
      "They pick kumquats.",
-     "They make kumquat tea or"
-    ],
-    [
-     "candied kumquats.",
+     "They make kumquat tea or candied kumquats.",
      "They have fun!"
     ]
    ],
@@ -222,6 +200,5 @@
    "a": 2
   }
  ],
- "rssTitle": "The Smart Kumquat Farm",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260625NK.mp3"
+ "show": "nfk"
 }

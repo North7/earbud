@@ -1,10 +1,11 @@
 {
  "date": "2024-11-01",
- "title": "Clean Energy and Space Junk",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/93826329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-1%2F640c1d8d-a85f-17fa-18ee-f7c8ae383bb7.mp3",
  "dur": 503,
  "zh": "",
  "en": "In today’s episode: Taiwan looks abroad for clean energy solutions, and space junk! And for today’s Tasty Tidbit: The largest storm in the Solar System. If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode.",
+ "rssTitle": "Clean Energy and Space Junk",
+ "title": "Clean Energy and Space Junk",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Paz Bueno."
     ],
     [
-     "In today's episode: Taiwan looks abroad for clean energy solutions, and space"
-    ],
-    [
-     "junk!"
+     "In today's episode: Taiwan looks abroad for clean energy solutions, and space junk!"
     ],
     [
      "And for today's Tasty Tidbit: The largest storm in the Solar System."
@@ -36,16 +34,10 @@
   {
    "paras": [
     [
-     "Taiwan is thinking about building green power plants (綠能發電廠) in other"
+     "Taiwan is thinking about building green power plants (綠能發電廠) in other countries."
     ],
     [
-     "countries."
-    ],
-    [
-     "Green power plants produce electricity from renewable energy sources"
-    ],
-    [
-     "(再生能源)."
+     "Green power plants produce electricity from renewable energy sources (再生能源)."
     ],
     [
      "That includes solar, wind, hydro, geothermal, and biomass."
@@ -81,10 +73,7 @@
   {
    "paras": [
     [
-     "Maanshan Nuclear Power Plant is the last remaining operational nuclear power"
-    ],
-    [
-     "plant in Taiwan."
+     "Maanshan Nuclear Power Plant is the last remaining operational nuclear power plant in Taiwan."
     ]
    ],
    "zh": "馬鞍山核電廠是台灣最後一座運作中的核電廠。"
@@ -98,22 +87,13 @@
      "The trouble is Taiwan still needs electricity to keep everything going."
     ],
     [
-     "It's especially important for air conditioners (冷氣) in the summertime when"
-    ],
-    [
-     "it's so hot that you can't get out of bed."
+     "It's especially important for air conditioners (冷氣) in the summertime when it's so hot that you can't get out of bed."
     ],
     [
      "Any excuse to be sleeping in, eh?"
     ],
     [
-     "The government is willing to help local companies find places in other"
-    ],
-    [
-     "countries, like the Philippines and Japan, to build green energy power"
-    ],
-    [
-     "plants."
+     "The government is willing to help local companies find places in other countries, like the Philippines and Japan, to build green energy power plants."
     ],
     [
      "They are even working with the United States to explore these options."
@@ -128,16 +108,10 @@
      "Another is by shipping it in cargo vessels (透過船運)."
     ],
     [
-     "The companies could partner with the government to build new power plants"
+     "The companies could partner with the government to build new power plants using solar, wind, or geothermal energy."
     ],
     [
-     "using solar, wind, or geothermal energy."
-    ],
-    [
-     "Taiwan hopes it can reduce carbon emissions, and make its businesses more"
-    ],
-    [
-     "competitive in the global market."
+     "Taiwan hopes it can reduce carbon emissions, and make its businesses more competitive in the global market."
     ]
    ],
    "zh": ""
@@ -176,10 +150,7 @@
   {
    "paras": [
     [
-     "Scientists say there are around 37,000 pieces of space junk larger than 10"
-    ],
-    [
-     "centimeters in orbit around the Earth."
+     "Scientists say there are around 37,000 pieces of space junk larger than 10 centimeters in orbit around the Earth."
     ]
    ],
    "zh": "科學家表示，在地球軌道上有大約三萬七千塊超過十公分的大型太空垃圾。"
@@ -193,19 +164,13 @@
      "These small debris are hard to track (很難追蹤)."
     ],
     [
-     "So with all this junk in orbit, it's hard for satellites to avoid hitting"
-    ],
-    [
-     "them."
+     "So with all this junk in orbit, it's hard for satellites to avoid hitting them."
     ],
     [
      "That leads us to a theory called Kessler Syndrome (凱斯勒現象)."
     ],
     [
-     "Basically, the more satellites are launched, the higher the chance of"
-    ],
-    [
-     "collision."
+     "Basically, the more satellites are launched, the higher the chance of collision."
     ]
    ],
    "zh": "隨著更多衛星發射，它們相撞的機率隨之增加。"
@@ -213,10 +178,7 @@
   {
    "paras": [
     [
-     "When satellites crash into each other, they create more debris, which can"
-    ],
-    [
-     "cause more collisions."
+     "When satellites crash into each other, they create more debris, which can cause more collisions."
     ]
    ],
    "zh": "當衛星相撞時，會產生更多碎片，這些碎片又可能引發更多的碰撞。"
@@ -235,10 +197,7 @@
      "So what's being done about this?"
     ],
     [
-     "Japanese space-sustainability company Astroscale is planning to remove old,"
-    ],
-    [
-     "inactive satellites from orbit."
+     "Japanese space-sustainability company Astroscale is planning to remove old, inactive satellites from orbit."
     ],
     [
      "It plans to launch a special spacecraft by at least 2027."
@@ -247,31 +206,19 @@
      "This special spacecraft will use a robotic arm (機械手臂) to remove debris."
     ],
     [
-     "Experts also think that satellites and systems should be standardized"
+     "Experts also think that satellites and systems should be standardized (標準化)."
     ],
     [
-     "(標準化)."
+     "This basically means that satellites made by different companies will use similar parts and have similar software (軟體)."
     ],
     [
-     "This basically means that satellites made by different companies will use"
-    ],
-    [
-     "similar parts and have similar software (軟體)."
-    ],
-    [
-     "This would help satellites 'talk' to each other, making it easier to avoid"
-    ],
-    [
-     "crashes."
+     "This would help satellites 'talk' to each other, making it easier to avoid crashes."
     ],
     [
      "Experts say we need to act quickly to keep space sustainable."
     ],
     [
-     "With better planning, technology, and cooperation, future generations can"
-    ],
-    [
-     "continue to use space safely."
+     "With better planning, technology, and cooperation, future generations can continue to use space safely."
     ]
    ],
    "zh": ""
@@ -285,22 +232,13 @@
      "Taiwan needs more clean energy but lacks space for renewable projects."
     ],
     [
-     "So the government is encouraging companies to build green power plants"
+     "So the government is encouraging companies to build green power plants overseas."
     ],
     [
-     "overseas."
+     "Electricity generated overseas could be brought back to Taiwan through undersea cables or shipping."
     ],
     [
-     "Electricity generated overseas could be brought back to Taiwan through"
-    ],
-    [
-     "undersea cables or shipping."
-    ],
-    [
-     "This strategy aims to reduce carbon emissions and boost Taiwan's energy"
-    ],
-    [
-     "security."
+     "This strategy aims to reduce carbon emissions and boost Taiwan's energy security."
     ]
    ],
    "zh": "",
@@ -312,28 +250,16 @@
   {
    "paras": [
     [
-     "And humans have launched thousands of satellites into space, but space junk"
+     "And humans have launched thousands of satellites into space, but space junk is also increasing."
     ],
     [
-     "is also increasing."
+     "Space junk can cause satellite collisions, creating more debris and forming a vicious cycle."
     ],
     [
-     "Space junk can cause satellite collisions, creating more debris and forming a"
+     "Scientists worry that space junk could make Earth's orbit too dangerous to use."
     ],
     [
-     "vicious cycle."
-    ],
-    [
-     "Scientists worry that space junk could make Earth's orbit too dangerous to"
-    ],
-    [
-     "use."
-    ],
-    [
-     "Companies are developing technology to clean up space junk, but more needs to"
-    ],
-    [
-     "be done."
+     "Companies are developing technology to clean up space junk, but more needs to be done."
     ]
    ],
    "zh": ""
@@ -344,10 +270,7 @@
      "And in today's Tasty Tidbit:"
     ],
     [
-     "The largest storm in the solar system just happens to be on Planet Jupiter"
-    ],
-    [
-     "(木星)."
+     "The largest storm in the solar system just happens to be on Planet Jupiter (木星)."
     ],
     [
      "It's called the Great Red Spot."
@@ -360,10 +283,7 @@
     ],
     [
      "So let me get this straight.",
-     "You're saying there's a storm so big that it can"
-    ],
-    [
-     "fit Earth inside it three times?"
+     "You're saying there's a storm so big that it can fit Earth inside it three times?"
     ],
     [
      "Yeah.",
@@ -382,13 +302,7 @@
      "That's it for today's episode of News Bites!"
     ],
     [
-     "If you have a fun fact, a joke or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+     "If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -405,6 +319,5 @@
  "quiz": [],
  "zhSum": "台灣向海外尋求乾淨的能源／太空垃圾正在失控地增加",
  "k": 2,
- "show": "nb",
- "rssTitle": "Clean Energy and Space Junk"
+ "show": "nb"
 }

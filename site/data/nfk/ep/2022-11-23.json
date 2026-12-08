@@ -1,23 +1,18 @@
 {
  "date": "2022-11-23",
- "title": "Sneakers for Horses",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655488-44100-1-fa84070d6611181c.mp3",
  "dur": 312,
  "zh": "馬也會穿鞋子，只是跟我們的不太一樣。我們的鞋子是用皮革跟橡膠做的，又輕又軟，馬的鞋子是用金屬做的，很硬又很重！ 我們用鞋帶固定鞋子，馬卻是用鐵釘！ 聽起來很痛，但是馬不會痛，因為牠們有很厚很硬的馬蹄。 現在，有一個藝術家幫馬做了超酷的球鞋，長得跟人的鞋一模一樣！ 但是這種球鞋超貴，大概要四萬新台幣，而且一隻馬有四個蹄，這樣要花十六萬！ 馬蹄鐵做得像人類穿的鞋子，這很有趣。 1. light 輕的 Your boots look so cool! 你的靴子好酷！ Are they real leather? 是真皮的嗎？ Yeah, soft and light lambskin. 是又輕又軟的羊皮。 2. heavy 重的 I prefer hard and heavy boots. 我比較喜歡又硬又重的靴子。 So you can wear them on rainy days? 那樣你就可以雨天穿？ So I can wear them any day. 就可以天天穿。 3. rubber 橡膠 Do you have rubber bands? 你有橡皮筋嗎？ Here you are. 這兒有。 Good, I need them to tie my hair. 真好，我需要用它綁頭髮。 4. cost 花費 Rubber bands are useful. 橡皮筋真有用。 Yeah, and they cost so little! 對啊，並且花不了什麼錢。 今天你學到哪些單字？一起來讀一讀。 light 輕的 heavy 重的 rubber 橡膠 cost 花費",
  "en": "Did you know that horses wear shoes? They're not shoes like the ones you and I wear. Our shoes are soft and light, and are made of things like leather or rubber. A horse's shoes are hard and heavy. They're made of metal! We keep shoes on our feet by tying them with shoelaces. But we keep shoes on a horse with metal nails! That sounds really painful, right? Don't worry, they don't hurt! Horses don't have feet like we do. They have hooves. Hooves are very thick and hard. Hooves need to be kept safe, just like our feet. Which is why horses wear shoes. Now there's an artist who's helping horses wear the coolest shoes! He's made special sneakers just for horses! They look exactly like human sneakers! These sneakers are very expensive: one costs about $40,000 NT, and horses have four hooves! That's almost $160,000 NT! But good news! All the money will go to charity. And who knows, maybe soon horses will have cooler shoes than people! ________________________________ Vocabulary ________________________________ Quiz 1. What are horse's shoes made from? A: Metal B: Rubber C: Leather 2. What do horses have instead of feet? A: Hands B: Wheels C: Hooves 3. How much does one horse sneaker cost? A: $40,000 NT B: $160,000 NT C: $60,000 NT Answers 1. A 2. C 3. A -- Hosting provided by SoundOn",
+ "rssTitle": "Sneakers for Horses",
+ "title": "Sneakers for Horses",
  "story": [
   {
    "paras": [
     [
      "Did you know that horses wear shoes?",
-     "They're not shoes like the ones you and"
-    ],
-    [
-     "I wear.",
-     "Our shoes are soft and light, and are made of things like leather or"
-    ],
-    [
-     "rubber.",
+     "They're not shoes like the ones you and I wear.",
+     "Our shoes are soft and light, and are made of things like leather or rubber.",
      "A horse's shoes are hard and heavy.",
      "They're made of metal!"
     ]
@@ -28,10 +23,7 @@
    "paras": [
     [
      "We keep shoes on our feet by tying them with shoelaces.",
-     "But we keep shoes on"
-    ],
-    [
-     "a horse with metal nails!"
+     "But we keep shoes on a horse with metal nails!"
     ]
    ],
    "zh": "我們用鞋帶固定鞋子，馬卻是用鐵釘！"
@@ -41,10 +33,7 @@
     [
      "That sounds really painful, right?",
      "Don't worry, they don't hurt!",
-     "Horses don't"
-    ],
-    [
-     "have feet like we do.",
+     "Horses don't have feet like we do.",
      "They have hooves.",
      "Hooves are very thick and hard."
     ]
@@ -55,17 +44,11 @@
    "paras": [
     [
      "Hooves need to be kept safe, just like our feet.",
-     "Which is why horses wear"
-    ],
-    [
-     "shoes."
+     "Which is why horses wear shoes."
     ],
     [
      "Now there's an artist who's helping horses wear the coolest shoes!",
-     "He's made"
-    ],
-    [
-     "special sneakers just for horses!",
+     "He's made special sneakers just for horses!",
      "They look exactly like human sneakers!"
     ]
    ],
@@ -74,10 +57,7 @@
   {
    "paras": [
     [
-     "These sneakers are very expensive: one costs about $40,000 NT, and horses"
-    ],
-    [
-     "have four hooves!",
+     "These sneakers are very expensive: one costs about $40,000 NT, and horses have four hooves!",
      "That's almost $160,000 NT!"
     ]
    ],
@@ -88,10 +68,7 @@
     [
      "But good news!",
      "All the money will go to charity.",
-     "And who knows, maybe soon"
-    ],
-    [
-     "horses will have cooler shoes than people!"
+     "And who knows, maybe soon horses will have cooler shoes than people!"
     ]
    ],
    "zh": ""
@@ -207,6 +184,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Sneakers for Horses"
+ "show": "nfk"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2025-01-16",
- "title": "Stand on Both Sides of Escalator Steps",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/97127806/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-16%2F174db72a-a349-325a-cdf3-6dcb90e03256.mp3",
  "dur": 328,
  "zh": "你知道地底下有另外一種世界嗎？地底下有很多大大小小的洞穴，很多人喜歡去探險。",
  "en": "Did you know there are worlds underground? They are in caves. Caves are spaces in the Earth. Some are very big. Some are small. And some people love to go into them.",
+ "rssTitle": "New Worlds in the Earth",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250115NK.mp3",
+ "title": "Stand on Both Sides of Escalator Steps",
  "story": [
   {
    "paras": [
     [
      "Escalators are moving steps.",
      "They help people go up or down easily.",
-     "They are"
-    ],
-    [
-     "in busy places.",
+     "They are in busy places.",
      "On most escalators, two people can stand or walk on one step."
     ]
    ],
@@ -24,10 +23,7 @@
    "paras": [
     [
      "But in Taiwan, most people stand on the right side.",
-     "People who are in a hurry"
-    ],
-    [
-     "walk up the left side."
+     "People who are in a hurry walk up the left side."
     ]
    ],
    "zh": "但是台灣人習慣站在右側，左側會留給趕時間的人走。"
@@ -36,15 +32,9 @@
    "paras": [
     [
      "The MRT in Taipei wants two people to stand on each step.",
-     "More people can use"
-    ],
-    [
-     "the escalator this way.",
+     "More people can use the escalator this way.",
      "Everyone will move faster!",
-     "When everyone stands on"
-    ],
-    [
-     "the right, everyone moves more slowly."
+     "When everyone stands on the right, everyone moves more slowly."
     ]
    ],
    "zh": "台北捷運希望大家能站在左右兩邊，這樣更多人能同時用手扶梯，也會更快抵達！"
@@ -53,10 +43,7 @@
    "paras": [
     [
      "But most people in Taipei keep standing on the right side.",
-     "People say it's"
-    ],
-    [
-     "hard to change.",
+     "People say it's hard to change.",
      "Some people want to walk up the escalators."
     ]
    ],
@@ -66,19 +53,10 @@
    "paras": [
     [
      "Many people use big MRT stations.",
-     "The escalators have signs about standing"
-    ],
-    [
-     "safely.",
+     "The escalators have signs about standing safely.",
      "But there are no signs about standing on both sides.",
-     "When there's a"
-    ],
-    [
-     "big event, MRT workers hold up signs about this.",
-     "There may be signs by"
-    ],
-    [
-     "escalators soon."
+     "When there's a big event, MRT workers hold up signs about this.",
+     "There may be signs by escalators soon."
     ]
    ],
    "zh": "在比較多人使用的捷運站，以後會有告示牌，建議大家站在左右兩側。"
@@ -87,10 +65,7 @@
    "paras": [
     [
      "Standing on both sides helps people move faster.",
-     "There are no long lines at"
-    ],
-    [
-     "busy times."
+     "There are no long lines at busy times."
     ]
    ],
    "zh": "大家站在兩側，就不需要大排長龍等手扶梯，你下次會想試試站在左側嗎？"
@@ -211,6 +186,5 @@
    "a": 2
   }
  ],
- "rssTitle": "New Worlds in the Earth",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250115NK.mp3"
+ "show": "nfk"
 }

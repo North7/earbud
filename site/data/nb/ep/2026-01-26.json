@@ -1,10 +1,11 @@
 {
  "date": "2026-01-26",
- "title": "JayTennis & JapanBathroom",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/114436158/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-23%2Fd9feb9b6-654e-a902-fc51-6994bce70f83.mp3",
  "dur": 485,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites. Coming up, sometimes it's not about winning, and sometimes, it's about what's fair. And in today's News Flash: a word for doing it bigger and better.",
+ "rssTitle": "JayTennis & JapanBathroom",
+ "title": "JayTennis & JapanBathroom",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jeffrey Mo."
     ],
     [
-     "Coming up, sometimes it's not about winning, and sometimes, it's about what's"
-    ],
-    [
-     "fair."
+     "Coming up, sometimes it's not about winning, and sometimes, it's about what's fair."
     ],
     [
      "And in today's News Flash: a word for doing it bigger and better."
@@ -35,10 +33,7 @@
   {
    "paras": [
     [
-     "You know how some people are really good at something, like singing, drawing,"
-    ],
-    [
-     "or cooking?"
+     "You know how some people are really good at something, like singing, drawing, or cooking?"
     ],
     [
      "But what happens when they try something totally new?"
@@ -97,10 +92,7 @@
      "The game also includes amateur players (業餘球員), and famous guests."
     ],
     [
-     "Jay Chou played against Petar Jovic, a 24-year-old amateur champion from"
-    ],
-    [
-     "Australia."
+     "Jay Chou played against Petar Jovic, a 24-year-old amateur champion from Australia."
     ]
    ],
    "zh": "周杰倫對上24歲的澳洲業餘球員Petar Jovic。"
@@ -108,10 +100,7 @@
   {
    "paras": [
     [
-     "Before the game, they played rock-paper-scissors to choose who would serve"
-    ],
-    [
-     "first."
+     "Before the game, they played rock-paper-scissors to choose who would serve first."
     ]
    ],
    "zh": "兩位選手先用「剪刀石頭布」決定哪方發球。"
@@ -137,10 +126,7 @@
      "And rock-paper-scissors too!"
     ],
     [
-     "Before the match, Jay also joked that he might lose before even touching the"
-    ],
-    [
-     "ball."
+     "Before the match, Jay also joked that he might lose before even touching the ball."
     ],
     [
      "And guess what?"
@@ -152,10 +138,7 @@
      "Even so, fans loved his humor (幽默感)."
     ],
     [
-     "Jay shows that sometimes being brave and trying something new is more"
-    ],
-    [
-     "important than being perfect!"
+     "Jay shows that sometimes being brave and trying something new is more important than being perfect!"
     ]
    ],
    "zh": ""
@@ -206,10 +189,7 @@
      "Sometimes this happens before big meetings start."
     ],
     [
-     "One woman even said she sometimes does not go at all, because there is no"
-    ],
-    [
-     "time."
+     "One woman even said she sometimes does not go at all, because there is no time."
     ],
     [
      "Near the main meeting room, there is only one women's bathroom."
@@ -242,10 +222,7 @@
      "The leader of Japan agrees."
     ],
     [
-     "Prime Minister Sanae Takaichi became Japan's first female leader in October"
-    ],
-    [
-     "last year."
+     "Prime Minister Sanae Takaichi became Japan's first female leader in October last year."
     ],
     [
      "She says there should be more bathrooms for women in the building."
@@ -276,10 +253,7 @@
      "So, in today's News Bites:"
     ],
     [
-     "Musician Jay Chou joined a special tennis game called \"One Point Slam\" at the"
-    ],
-    [
-     "Australian Open."
+     "Musician Jay Chou joined a special tennis game called \"One Point Slam\" at the Australian Open."
     ],
     [
      "In this game, players play for just one point."
@@ -330,10 +304,7 @@
      "So, it was not made for many women leaders."
     ],
     [
-     "Prime Minister Sanae Takaichi says there should be more bathrooms for women"
-    ],
-    [
-     "in the building."
+     "Prime Minister Sanae Takaichi says there should be more bathrooms for women in the building."
     ],
     [
      "She says the country should help women feel comfortable and safe at work."
@@ -379,13 +350,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -402,6 +367,5 @@
  "quiz": [],
  "zhSum": "周杰倫參加澳網／日本國會女議員連署要求增加女性洗手間",
  "k": 2,
- "show": "nb",
- "rssTitle": "JayTennis & JapanBathroom"
+ "show": "nb"
 }

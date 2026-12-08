@@ -13,10 +13,7 @@
     [
      "Scientists in the U.S. made a very small robot.",
      "How small is it?",
-     "Well, it's"
-    ],
-    [
-     "hard to see!"
+     "Well, it's hard to see!"
     ]
    ],
    "zh": "美國的科學家發明了一種微小的機器人，小到連肉眼都很難看見！"
@@ -26,10 +23,7 @@
     [
      "This robot gets power from the sun.",
      "It has a motor inside.",
-     "But the motor is"
-    ],
-    [
-     "very, very small.",
+     "But the motor is very, very small.",
      "It cannot push the robot in water."
     ]
    ],
@@ -40,10 +34,7 @@
     [
      "But the robot can swim!",
      "It makes electricity.",
-     "It sends the electricity into"
-    ],
-    [
-     "the water.",
+     "It sends the electricity into the water.",
      "That makes the water move.",
      "The moving water pushes the robot!"
     ]
@@ -55,10 +46,7 @@
     [
      "The robot can do many things.",
      "It has a computer inside!",
-     "It can move by"
-    ],
-    [
-     "itself.",
+     "It can move by itself.",
      "It does not need anyone to make it move."
     ]
    ],
@@ -69,10 +57,7 @@
     [
      "The robot can find how hot or cold water is.",
      "It can tell people.",
-     "But the"
-    ],
-    [
-     "robot does not say words.",
+     "But the robot does not say words.",
      "It does not write words.",
      "It dances in the water!"
     ]
@@ -83,10 +68,7 @@
    "paras": [
     [
      "The scientists watch the robot dance.",
-     "The dance tells them how hot or cold"
-    ],
-    [
-     "the water is.",
+     "The dance tells them how hot or cold the water is.",
      "Other dances tell them other things."
     ]
    ],

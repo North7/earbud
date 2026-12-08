@@ -1,10 +1,11 @@
 {
  "date": "2026-02-02",
- "title": "Sheipa Bat Species & Ride the Waves",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/114778250/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-30%2F7b121158-33a9-40ed-68f9-69d3a9083b65.mp3",
  "dur": 489,
  "zh": "",
  "en": "Hi there! You're listening to a brand new episode of News Bites. Coming up today, bats rule the roost in this national park, and houses go with the flow in this European country. And in today's News Flash: a word for following the rules hard.",
+ "rssTitle": "Sheipa Bat Species & Ride the Waves",
+ "title": "Sheipa Bat Species & Ride the Waves",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "Coming up today, bats rule the roost in this national park, and houses go"
-    ],
-    [
-     "with the flow in this European country."
+     "Coming up today, bats rule the roost in this national park, and houses go with the flow in this European country."
     ],
     [
      "And in today's News Flash: a word for following the rules hard."
@@ -192,10 +190,7 @@
      "Because their homes float on water!"
     ],
     [
-     "One woman who lives there says they feel safer in a storm, because they are"
-    ],
-    [
-     "floating."
+     "One woman who lives there says they feel safer in a storm, because they are floating."
     ],
     [
      "As the water goes up, the homes go up."
@@ -269,10 +264,7 @@
      "They found 27 different bat species in the area."
     ],
     [
-     "Officials say this shows that the park is very important for mountain"
-    ],
-    [
-     "wildlife."
+     "Officials say this shows that the park is very important for mountain wildlife."
     ]
    ],
    "zh": "",
@@ -322,16 +314,10 @@
      "Sometimes it's to stop people from doing bad or dangerous things."
     ],
     [
-     "For example, if many cars are running red lights and not stopping, the city"
+     "For example, if many cars are running red lights and not stopping, the city may have a crackdown."
     ],
     [
-     "may have a crackdown."
-    ],
-    [
-     "Police might start stopping more cars, and drivers who break the rules get in"
-    ],
-    [
-     "trouble."
+     "Police might start stopping more cars, and drivers who break the rules get in trouble."
     ],
     [
      "But you might also see the word in world news."
@@ -351,13 +337,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -374,6 +354,5 @@
  "quiz": [],
  "zhSum": "雪霸國家公園蝙蝠物種創新紀錄／開箱荷蘭「漂浮屋」",
  "k": 2,
- "show": "nb",
- "rssTitle": "Sheipa Bat Species & Ride the Waves"
+ "show": "nb"
 }

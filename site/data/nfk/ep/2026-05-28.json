@@ -1,19 +1,18 @@
 {
  "date": "2026-05-28",
- "title": "The Dolphin of Venice",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120605409/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-27%2F7c12aca2-afc8-c1d0-1682-6bdc44e43106.mp3",
  "dur": 332,
  "zh": "去年夏天，一隻年輕的海豚來到了義大利的威尼斯。牠的鼻子跟嘴巴長長的，看起來就像瓶子，所以也叫做「瓶鼻海豚」。",
  "en": "Last summer, a young dolphin came to Venice,Italy. It is a bottlenose dolphin. Its nose looks like a bottle!",
+ "rssTitle": "The Dolphin of Venice",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260527NK.mp3",
+ "title": "The Dolphin of Venice",
  "story": [
   {
    "paras": [
     [
      "Last summer, a young dolphin came to Venice, Italy.",
-     "It is a bottlenose"
-    ],
-    [
-     "dolphin.",
+     "It is a bottlenose dolphin.",
      "Its nose looks like a bottle!"
     ]
    ],
@@ -25,10 +24,7 @@
      "Most dolphins swim in groups.",
      "But this one swims alone.",
      "That is okay.",
-     "Some"
-    ],
-    [
-     "dolphins do this."
+     "Some dolphins do this."
     ]
    ],
    "zh": "大部分的海豚都會成群結隊的游泳，但這隻海豚沒有跟大家一起！但別擔心，有些海豚本來就喜歡單獨活動。"
@@ -37,18 +33,12 @@
    "paras": [
     [
      "The dolphin swims near a famous place in Venice.",
-     "Many people from around the"
-    ],
-    [
-     "world go there."
+     "Many people from around the world go there."
     ],
     [
      "Venice is a city on water.",
      "It has many boats.",
-     "Sometimes the dolphin swims"
-    ],
-    [
-     "near the boats."
+     "Sometimes the dolphin swims near the boats."
     ]
    ],
    "zh": "這隻海豚經常在威尼斯的著名景點附近游泳。威尼斯是一座有很多船的水上城市，有時候海豚也會游到船旁邊。"
@@ -59,9 +49,7 @@
      "The dolphin is famous too.",
      "It jumps!",
      "It flips in the air!",
-     "How wonderful!"
-    ],
-    [
+     "How wonderful!",
      "People love to watch it!"
     ]
    ],
@@ -71,9 +59,7 @@
    "paras": [
     [
      "Scientists watch the dolphin every week.",
-     "They want to know if it is safe."
-    ],
-    [
+     "They want to know if it is safe.",
      "They say it looks healthy.",
      "It catches fish to eat."
     ]
@@ -89,9 +75,7 @@
     [
      "People on the boats feed it.",
      "Some try to touch it.",
-     "Some try to play with it."
-    ],
-    [
+     "Some try to play with it.",
      "Some boats go too fast near it.",
      "All of these can hurt the dolphin."
     ]
@@ -103,10 +87,7 @@
     [
      "The dolphin is wonderful to watch.",
      "People must be kind to it.",
-     "They must not"
-    ],
-    [
-     "get close.",
+     "They must not get close.",
      "Then the dolphin can stay safe."
     ]
    ],
@@ -219,6 +200,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Dolphin of Venice",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260527NK.mp3"
+ "show": "nfk"
 }

@@ -1,18 +1,16 @@
 {
  "date": "2024-12-16",
- "title": "The Lucky $120,000 Sea Snail",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95778825/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-13%2F3f1ea724-13d1-508e-42cb-ccb1aaf6d69d.mp3",
  "dur": 322,
  "zh": "你願意花 12 萬元買個東西，然後馬上放棄它嗎?",
  "en": "The Lucky $120,000 Sea Snail Do you want to pay $120,000 Taiwan dollars for something... and then let it go?",
+ "rssTitle": "The Lucky $120,000 Sea Snail",
+ "title": "The Lucky $120,000 Sea Snail",
  "story": [
   {
    "paras": [
     [
-     "Do you want to pay $120,000 Taiwan dollars for something... and then let it"
-    ],
-    [
-     "go?"
+     "Do you want to pay $120,000 Taiwan dollars for something... and then let it go?"
     ]
    ],
    "zh": "你願意花 12 萬元買個東西，然後馬上放棄它嗎?"
@@ -22,15 +20,9 @@
     [
      "That's what a man in Taiwan did.",
      "He bought a very big sea snail.",
-     "This sea"
-    ],
-    [
-     "snail lives deep in the sea.",
+     "This sea snail lives deep in the sea.",
      "It is very rare.",
-     "Its shell is orange, red, and"
-    ],
-    [
-     "green.",
+     "Its shell is orange, red, and green.",
      "Some people want this big, beautiful shell."
     ]
    ],
@@ -41,10 +33,7 @@
     [
      "A fisherman caught this sea snail near Turtle Island.",
      "He took it home.",
-     "He put"
-    ],
-    [
-     "it in cold water.",
+     "He put it in cold water.",
      "He told people he was selling it."
     ]
    ],
@@ -54,10 +43,7 @@
    "paras": [
     [
      "One person wanted to give him $160,000 Taiwan dollars.",
-     "Did the fisherman take"
-    ],
-    [
-     "it?",
+     "Did the fisherman take it?",
      "Nope.",
      "He sold it for less money!",
      "The fisherman sold it to a man for"
@@ -65,10 +51,7 @@
     [
      "$120,000 Taiwan dollars.",
      "Why?",
-     "Well, the man wanted the sea snail to live in"
-    ],
-    [
-     "the sea again."
+     "Well, the man wanted the sea snail to live in the sea again."
     ]
    ],
    "zh": "有人最高出價到 16 萬台幣，但最後漁夫寧願賣給出價 12萬元的男子，因為那名男子說，他買的原因是想把龍宮貝放回海裡!"
@@ -77,10 +60,7 @@
    "paras": [
     [
      "So the fisherman took the sea snail out on his boat.",
-     "The fisherman took"
-    ],
-    [
-     "pictures for the man.",
+     "The fisherman took pictures for the man.",
      "The sea snail went back into the sea!"
     ]
    ],
@@ -210,6 +190,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "The Lucky $120,000 Sea Snail"
+ "show": "nfk"
 }

@@ -1,23 +1,19 @@
 {
  "date": "2025-04-07",
- "title": "Golden Bricks You Can Eat",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100729075/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-2%2Fa25485db-f0e6-1863-3d02-eb446b65ab2a.mp3",
  "dur": 314,
  "zh": "有些食物的靈感，從意想不到的地方得來，像是月餅造型從滿月而來，薑餅屋的由來則是從一篇老故事！",
  "en": "Many things give people ideas for new foods. The full moon gave someone the idea for mooncakes. An old story gave someone the idea for cute Christmas gingerbread houses.",
+ "rssTitle": "Golden Bricks You Can Eat",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250404NK.mp3",
+ "title": "Golden Bricks You Can Eat",
  "story": [
   {
    "paras": [
     [
      "Many things give people ideas for new foods.",
-     "The full moon gave someone the"
-    ],
-    [
-     "idea for mooncakes.",
-     "An old story gave someone the idea for cute Christmas"
-    ],
-    [
-     "gingerbread houses."
+     "The full moon gave someone the idea for mooncakes.",
+     "An old story gave someone the idea for cute Christmas gingerbread houses."
     ]
    ],
    "zh": "有些食物的靈感，從意想不到的地方得來，像是月餅造型從滿月而來，薑餅屋的由來則是從一篇老故事！"
@@ -25,14 +21,8 @@
   {
    "paras": [
     [
-     "In Puli Township in Nantou, strong old brick houses gave people the idea for"
-    ],
-    [
-     "a new bread.",
-     "After a big earthquake many years ago, these brick houses kept"
-    ],
-    [
-     "standing!"
+     "In Puli Township in Nantou, strong old brick houses gave people the idea for a new bread.",
+     "After a big earthquake many years ago, these brick houses kept standing!"
     ]
    ],
    "zh": "南投埔里的老磚頭屋也成了一種麵包的靈感。這些屋子在地震後，竟然還是站得好好的！"
@@ -42,18 +32,12 @@
     [
      "Making the bread is a lot of work.",
      "It has wild rice stems in it.",
-     "They are"
-    ],
-    [
-     "grown in Puli.",
+     "They are grown in Puli.",
      "The bakers cut the wild rice stems into long, thin pieces."
     ],
     [
      "They fry the pieces to dry them.",
-     "Then they put walnuts and the fried wild"
-    ],
-    [
-     "rice stems in bread dough."
+     "Then they put walnuts and the fried wild rice stems in bread dough."
     ]
    ],
    "zh": "做這種麵包可不簡單！它需要特別的食材菰草，是在埔里種的！麵包師傅會把菰草切成長長的細條，炸成乾，再與核桃一起加進麵糰裡。"
@@ -62,15 +46,9 @@
    "paras": [
     [
      "The bakers bake the bread for six hours.",
-     "When it is ready, they cut it into"
-    ],
-    [
-     "big pieces.",
+     "When it is ready, they cut it into big pieces.",
      "The wild rice stems look like straws.",
-     "The walnuts look like small"
-    ],
-    [
-     "stones.",
+     "The walnuts look like small stones.",
      "The bread looks like a brick from Puli's strong brick houses!"
     ]
    ],
@@ -196,6 +174,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Golden Bricks You Can Eat",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250404NK.mp3"
+ "show": "nfk"
 }

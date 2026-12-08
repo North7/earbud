@@ -1,10 +1,11 @@
 {
  "date": "2025-12-12",
- "title": "101 Fireworks & Gramma Tortoise",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/112480837/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-11%2F89eaf670-762a-951a-3697-988b52af7b2b.mp3",
  "dur": 524,
  "zh": "",
  "en": "Hi and welcome back to News Bites! In today's stories, Taipei lights up the night longer, and a long-lived tortoise has seen it all. And in today's News Flash, a phrase that starts it all.",
+ "rssTitle": "101 Fireworks & Gramma Tortoise",
+ "title": "101 Fireworks & Gramma Tortoise",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "In today's stories, Taipei lights up the night longer, and a long-lived"
-    ],
-    [
-     "tortoise has seen it all."
+     "In today's stories, Taipei lights up the night longer, and a long-lived tortoise has seen it all."
     ],
     [
      "And in today's News Flash, a phrase that starts it all."
@@ -69,10 +67,7 @@
      "They'll be shining bright on the building each night"
     ],
     [
-     "And the big fireworks show will still be six minutes long, just like last"
-    ],
-    [
-     "year."
+     "And the big fireworks show will still be six minutes long, just like last year."
     ],
     [
      "But something is still different about them this year."
@@ -132,16 +127,10 @@
      "The show is called \"Taiwan's Invisible Heroes\"."
     ],
     [
-     "It's a way to say \"thank you\" to everyday workers who help keep things"
+     "It's a way to say \"thank you\" to everyday workers who help keep things running."
     ],
     [
-     "running."
-    ],
-    [
-     "So get ready for lights, music, fireworks, and lots of New Year fun at Taipei"
-    ],
-    [
-     "101!"
+     "So get ready for lights, music, fireworks, and lots of New Year fun at Taipei 101!"
     ]
    ],
    "zh": ""
@@ -279,10 +268,7 @@
      "There will be special lights on the tall skyscraper."
     ],
     [
-     "And the big fireworks show will still be six minutes long, just like last"
-    ],
-    [
-     "year."
+     "And the big fireworks show will still be six minutes long, just like last year."
     ],
     [
      "So hopefully, the sky will stay clear and beautiful!"
@@ -365,6 +351,5 @@
  "quiz": [],
  "zhSum": "台北101跨年提早開跑／美國動物園141歲「象龜奶奶」離世",
  "k": 2,
- "show": "nb",
- "rssTitle": "101 Fireworks & Gramma Tortoise"
+ "show": "nb"
 }

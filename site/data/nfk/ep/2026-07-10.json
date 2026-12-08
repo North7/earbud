@@ -1,19 +1,18 @@
 {
  "date": "2026-07-10",
- "title": "Do These Chimps Want New Jobs?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122592690/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-9%2F4b4e200c-0184-a20f-7c45-55f0163b8ec2.mp3",
  "dur": 326,
  "zh": "有一天，高雄的某一座動物園裡有黑猩猩在讀報紙和書！",
  "en": "One day at a zoo in Kaohsiung, chimpanzees had newspapers and books! The chimps put them close to their faces. They looked and looked at them.",
+ "rssTitle": "Do These Chimps Want New Jobs?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260709NK.mp3",
+ "title": "Do These Chimps Want New Jobs?",
  "story": [
   {
    "paras": [
     [
      "One day at a zoo in Kaohsiung, chimpanzees had newspapers and books!",
-     "The"
-    ],
-    [
-     "chimps put them close to their faces.",
+     "The chimps put them close to their faces.",
      "They looked and looked at them."
     ]
    ],
@@ -24,10 +23,7 @@
     [
      "One chimp had a picture book.",
      "One took a newspaper from another chimp.",
-     "And"
-    ],
-    [
-     "one looked at job ads in a newspaper!"
+     "And one looked at job ads in a newspaper!"
     ]
    ],
    "zh": "一隻黑猩猩手上拿著故事書，有兩隻猩猩在搶報紙，還有一隻在看報紙上的求職廣告！"
@@ -37,14 +33,8 @@
     [
      "Kids were visiting the zoo.",
      "They laughed at this chimp's newspaper.",
-     "Job ads"
-    ],
-    [
-     "tell people where to find work.",
-     "Maybe the chimp did not want to be at the"
-    ],
-    [
-     "zoo.",
+     "Job ads tell people where to find work.",
+     "Maybe the chimp did not want to be at the zoo.",
      "Maybe it wanted a new job!"
     ]
    ],
@@ -56,10 +46,7 @@
      "Were the chimps reading?",
      "No!",
      "Chimps cannot read!",
-     "If they could read, maybe"
-    ],
-    [
-     "all of the zoo's chimps would find new jobs!"
+     "If they could read, maybe all of the zoo's chimps would find new jobs!"
     ]
    ],
    "zh": "當然，黑猩猩不識字，也不會真的看報紙！"
@@ -68,15 +55,9 @@
    "paras": [
     [
      "The zookeepers gave the chimps these newspapers and books.",
-     "They made them"
-    ],
-    [
-     "with cardboard and newspapers.",
+     "They made them with cardboard and newspapers.",
      "They cut small holes in the cardboard.",
-     "Then"
-    ],
-    [
-     "they put sunflower seeds in the holes!",
+     "Then they put sunflower seeds in the holes!",
      "Ooohh!"
     ]
    ],
@@ -87,10 +68,7 @@
     [
      "It was a good day at the zoo.",
      "The chimps ate tasty sunflower seeds.",
-     "The kids"
-    ],
-    [
-     "and zookeepers laughed a lot.",
+     "The kids and zookeepers laughed a lot.",
      "They went home happy!"
     ]
    ],
@@ -212,6 +190,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Do These Chimps Want New Jobs?",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260709NK.mp3"
+ "show": "nfk"
 }

@@ -1,19 +1,17 @@
 {
  "date": "2024-03-11",
- "title": "Check-Ins at the Seahorse Hotel",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655316-44100-2-1e475c221a80666e.mp3",
  "dur": 312,
  "zh": "住在海裡的海馬，頭都看起來像馬，但比馬小非常多。 海馬住在石頭底下或珊瑚礁中。但有時候船隻會撞到牠們的家，暴風雨也會把家吹走，其他飢餓的海洋動物就很容易找到牠們。 澳洲有一間水族館跟一群科學家照顧海馬寶寶，再把牠們放回大海。科學家利用舊漁網跟籠子讓珊瑚跟海生植物生長，打造了海馬旅館。 這些旅館不會被船或暴風雨破壞，也防止海馬被其他的動物吃掉，讓海馬可以生存繁衍後代。 科學家做了海底旅館給海馬住。 1.    aquarium 水族館 I love zoos, but I love aquariums more. 我喜歡動物園，不過更喜歡水族館。 Because they are more colorful? 因為顏色比較繽紛? Because I don't need to walk a lot in an aquarium. 因為水族館裡不需要走很多路。 2.    animal 動物 That's true. And ocean animals are so cute! 那是真的。而且海洋動物好可愛! Yeah, all those tropical fish, oysters, shrimp…對啊，那些熱帶魚，牡蠣，蝦子… 3.    take 帶領 I'm sure there are no oysters in an aquarium. 我確定水族館裡沒有牡蠣。 There are. Let me take you to Keelung tomorrow. 有的，我明天帶你去基隆看。 4.    hungry 飢餓的 The truth is I'm hungry for seafood. 其實我是很想吃海鮮。 Me too! 我也是! 請跟我一起讀單字。 aquarium水族館 animal動物 take帶領 hungry飢餓的",
  "en": "Check-Ins at the Seahorse Hotel A special fish called a seahorse lives in the ocean. Its head looks like a horse's head. But it's much smaller than a horse! Seahorses live under rocks and inside corals. But sometimes boats bump into their homes. Sometimes big storms blow their homes away! Then hungry ocean animals can find them. An aquarium is a zoo for fish. In Australia, an aquarium and a group of scientists both take care of baby seahorses. Later, they take them to the ocean. The scientists make seahorse hotels. These hotels are old nets and cages. Corals and ocean plants grow on them. These hotels are safe from boats and storms. They keep those hungry ocean animals out! And they help more seahorses live and have babies in the ocean. People swimming near these hotels can see these fish now! Aquariums, scientists, and seahorse hotels are helping these special fish have a new start in Australia! Go, fish! ------------------------------------------------------------------------------------------------------------ Vocabulary ------------------------------------------------------------------------------------------------------------ Quiz 1.    Where do seahorses live? a.    On top of corals b.    Inside corals c.    Outside corals 2.    What are seahorse hotels made from? a.    Nets b.    Plastic c.    Rocks 3.    What is true about seahorses? a.    They're fish. b.    They're big. c.    They're horses. Answers: 1.    b 2.    a 3.    a -- Hosting provided by SoundOn",
+ "rssTitle": "Check-Ins at the Seahorse Hotel",
+ "title": "Check-Ins at the Seahorse Hotel",
  "story": [
   {
    "paras": [
     [
      "A special fish called a seahorse lives in the ocean.",
-     "Its head looks like a"
-    ],
-    [
-     "horse's head.",
+     "Its head looks like a horse's head.",
      "But it's much smaller than a horse!"
     ]
    ],
@@ -23,15 +21,9 @@
    "paras": [
     [
      "Seahorses live under rocks and inside corals.",
-     "But sometimes boats bump into"
-    ],
-    [
-     "their homes.",
+     "But sometimes boats bump into their homes.",
      "Sometimes big storms blow their homes away!",
-     "Then hungry ocean"
-    ],
-    [
-     "animals can find them."
+     "Then hungry ocean animals can find them."
     ]
    ],
    "zh": "海馬住在石頭底下或珊瑚礁中。但有時候船隻會撞到牠們的家，暴風雨也會把家吹走，其他飢餓的海洋動物就很容易找到牠們。"
@@ -40,19 +32,10 @@
    "paras": [
     [
      "An aquarium is a zoo for fish.",
-     "In Australia, an aquarium and a group of"
-    ],
-    [
-     "scientists both take care of baby seahorses.",
-     "Later, they take them to the"
-    ],
-    [
-     "ocean.",
+     "In Australia, an aquarium and a group of scientists both take care of baby seahorses.",
+     "Later, they take them to the ocean.",
      "The scientists make seahorse hotels.",
-     "These hotels are old nets and"
-    ],
-    [
-     "cages.",
+     "These hotels are old nets and cages.",
      "Corals and ocean plants grow on them."
     ]
    ],
@@ -62,10 +45,7 @@
    "paras": [
     [
      "These hotels are safe from boats and storms.",
-     "They keep those hungry ocean"
-    ],
-    [
-     "animals out!",
+     "They keep those hungry ocean animals out!",
      "And they help more seahorses live and have babies in the ocean."
     ],
     [
@@ -77,10 +57,7 @@
   {
    "paras": [
     [
-     "Aquariums, scientists, and seahorse hotels are helping these special fish"
-    ],
-    [
-     "have a new start in Australia!",
+     "Aquariums, scientists, and seahorse hotels are helping these special fish have a new start in Australia!",
      "Go, fish!"
     ]
    ],
@@ -189,6 +166,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Check-Ins at the Seahorse Hotel"
+ "show": "nfk"
 }

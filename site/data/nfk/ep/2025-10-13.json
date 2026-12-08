@@ -1,10 +1,12 @@
 {
  "date": "2025-10-13",
- "title": "Firemen Find a Smelly Surprise",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109476931/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-10%2F75ab9c9d-457d-359e-f4e8-0cee92e661ab.mp3",
  "dur": 323,
  "zh": "某一天晚上，一群台中居民從睡夢中驚醒。他們聞到一股奇怪的臭味！",
  "en": "It was late at night. Somewhere in Taichung, people were sleeping. P.U.!! There was a new, strong, bad smell. People woke up! They smelled it in their houses. They smelled it out on the street. The smell was everywhere!",
+ "rssTitle": "Firemen Find a Smelly Surprise",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251010NK.mp3",
+ "title": "Firemen Find a Smelly Surprise",
  "story": [
   {
    "paras": [
@@ -16,10 +18,7 @@
     [
      "There was a new, strong, bad smell.",
      "People woke up!",
-     "They smelled it in their"
-    ],
-    [
-     "houses.",
+     "They smelled it in their houses.",
      "They smelled it out on the street.",
      "The smell was everywhere!"
     ]
@@ -31,10 +30,7 @@
     [
      "People thought the smell was cooking gas.",
      "It's dangerous!",
-     "So they called the"
-    ],
-    [
-     "firemen!"
+     "So they called the firemen!"
     ]
    ],
    "zh": "他們以為是瓦斯外洩，所以立刻打電話給消防隊！"
@@ -44,10 +40,7 @@
     [
      "Fire trucks zoomed down the street.",
      "Their sirens went \"woop woop!\"",
-     "Their"
-    ],
-    [
-     "lights flashed!",
+     "Their lights flashed!",
      "Eight firemen jumped out."
     ]
    ],
@@ -58,16 +51,10 @@
     [
      "Where was the smell coming from?",
      "The firemen needed to find out.",
-     "They knocked"
-    ],
-    [
-     "on doors.",
+     "They knocked on doors.",
      "They sniffed.",
      "They used a machine that looks for gas.",
-     "But they did"
-    ],
-    [
-     "not find any gas."
+     "But they did not find any gas."
     ]
    ],
    "zh": "消防員到處尋找臭味的來源。但即使用了瓦斯偵測器，也沒找到瓦斯味從哪裡來。"
@@ -76,10 +63,7 @@
    "paras": [
     [
      "The firemen sniffed and sniffed.",
-     "Finally, they found where the smell was"
-    ],
-    [
-     "coming from.",
+     "Finally, they found where the smell was coming from.",
      "It was coming from something on a scooter!"
     ]
    ],
@@ -99,10 +83,7 @@
     [
      "The durian is called the king of fruits.",
      "It is delicious!",
-     "But it is very"
-    ],
-    [
-     "smelly!",
+     "But it is very smelly!",
      "It smells like cooking gas!"
     ]
    ],
@@ -114,9 +95,7 @@
      "Everyone saw the durian.",
      "What a surprise!",
      "They laughed.",
-     "It was not dangerous."
-    ],
-    [
+     "It was not dangerous.",
      "It was a smelly, smelly durian!"
     ]
    ],
@@ -233,6 +212,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Firemen Find a Smelly Surprise",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251010NK.mp3"
+ "show": "nfk"
 }

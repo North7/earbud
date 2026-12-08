@@ -1,10 +1,11 @@
 {
  "date": "2025-02-17",
- "title": "Alishan Top Travel Destination & Dinosaur Highway",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/98489905/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-14%2Fbe0233b3-5936-cf1c-95e0-ee0fa4fdb044.mp3",
  "dur": 500,
  "zh": "",
  "en": "Hi there! Welcome to an all new episode of News Bites. In today's news, a magical trip into the mountains, and a slow walk on a dinosaur highway. And today's Tasty Tidbit is all about good times at school.",
+ "rssTitle": "Alishan Top Travel Destination & Dinosaur Highway",
+ "title": "Alishan Top Travel Destination & Dinosaur Highway",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's news, a magical trip into the mountains, and a slow walk on a"
-    ],
-    [
-     "dinosaur highway."
+     "In today's news, a magical trip into the mountains, and a slow walk on a dinosaur highway."
     ],
     [
      "And today's Tasty Tidbit is all about good times at school."
@@ -39,10 +37,7 @@
      "There's a magical place in Taiwan..."
     ],
     [
-     "With gigantic trees, fluffy clouds, and even a train that goes through the"
-    ],
-    [
-     "mountains."
+     "With gigantic trees, fluffy clouds, and even a train that goes through the mountains."
     ],
     [
      "It's like something from a fairytale (童話故事)!"
@@ -54,10 +49,7 @@
      "And Alishan just got picked as one of the best places to visit in 2025."
     ],
     [
-     "A famous newspaper called \"The New York Times\" listed 52 amazing places in"
-    ],
-    [
-     "the world to visit."
+     "A famous newspaper called \"The New York Times\" listed 52 amazing places in the world to visit."
     ],
     [
      "And it put Alishan as the 19th."
@@ -73,10 +65,7 @@
   {
    "paras": [
     [
-     "The newspaper said Alishan is a \"must-visit\" spot for people who are looking"
-    ],
-    [
-     "for natural beauty and cultural heritage."
+     "The newspaper said Alishan is a \"must-visit\" spot for people who are looking for natural beauty and cultural heritage."
     ],
     [
      "Alishan is famous for its beautiful forests."
@@ -123,10 +112,7 @@
      "They've won prizes for it!"
     ],
     [
-     "So, whether it's hiking in the forest, riding the train, or sipping on"
-    ],
-    [
-     "award-winning tea..."
+     "So, whether it's hiking in the forest, riding the train, or sipping on award-winning tea..."
     ],
     [
      "There's something for everyone to enjoy!"
@@ -186,10 +172,7 @@
      "That's longer than a soccer field."
     ],
     [
-     "Most of the footprints here were made by giant, long-necked dinosaurs called"
-    ],
-    [
-     "sauropods."
+     "Most of the footprints here were made by giant, long-necked dinosaurs called sauropods."
     ],
     [
      "Scientists say these four-legged dinosaurs are kind of like elephants."
@@ -198,10 +181,7 @@
      "They were huge, and they eat plants."
     ],
     [
-     "These giants were as long as two buses, and left footprints almost as big as"
-    ],
-    [
-     "car tires."
+     "These giants were as long as two buses, and left footprints almost as big as car tires."
     ],
     [
      "Another path had different prints, from a Megalosaurus."
@@ -225,10 +205,7 @@
      "How were these footprints saved for so long?"
     ],
     [
-     "Well, millions of years ago, the ground on the dinosaur highway was soft and"
-    ],
-    [
-     "wet."
+     "Well, millions of years ago, the ground on the dinosaur highway was soft and wet."
     ],
     [
      "The footprints stayed in the mud until a big storm covered them up."
@@ -262,19 +239,13 @@
   {
    "paras": [
     [
-     "A famous newspaper called The New York Times listed 52 amazing places in the"
-    ],
-    [
-     "world to visit."
+     "A famous newspaper called The New York Times listed 52 amazing places in the world to visit."
     ],
     [
      "And it put Alishan as the 19th."
     ],
     [
-     "The newspaper said Alishan is a \"must-visit\" spot for people who are looking"
-    ],
-    [
-     "for natural beauty and cultural heritage."
+     "The newspaper said Alishan is a \"must-visit\" spot for people who are looking for natural beauty and cultural heritage."
     ],
     [
      "Alishan is also home to the Alishan Forest Railway."
@@ -346,13 +317,7 @@
      "And that does it for today's News Bites!"
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -373,6 +338,5 @@
  "quiz": [],
  "zhSum": "台灣阿里山登2025年全球最值得去的地方／科學家發現恐龍高速公路",
  "k": 3,
- "show": "nb",
- "rssTitle": "Alishan Top Travel Destination & Dinosaur Highway"
+ "show": "nb"
 }

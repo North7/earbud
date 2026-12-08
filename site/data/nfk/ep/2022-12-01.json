@@ -1,19 +1,17 @@
 {
  "date": "2022-12-01",
- "title": "Taiwan's Tallest Tree",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92679274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655817-44100-2-1eaabfd7dd8519df.mp3",
  "dur": 314,
  "zh": "森林裡可以看到甚麼？有花、草、鳥兒、動物，還有很多很多樹。 科學家最近發現了全台灣最高的樹！ 科學家們在新竹附近發現了一棵超高的樹，它叫「桃山神木」。 他們決定爬樹，爬著爬著，穿過了綠葉和霧氣，終於登上了樹頂。 測量的結果，這棵樹幾乎有80公尺高，它不只是全台灣最高的樹，而且是全東亞最高的！ 並且還在繼續長高！ 這棵樹會被科學家砍下來嗎？不會！ 科學家會保護還要研究這棵樹，他們也認為台灣的森林裡面可能還有更高的樹。 全台最高的樹，位置在新竹的森林中。 1. tall 高的 Look at all these tall trees! 你看這些好高的樹！ It's amazing! I can't even see the top. 真驚人，我甚至看不到樹頂。 I wonder how many years it took them to grow this tall. 真不知道要幾年才長這麼高。 2. top 頂端 Would you like to try climbing this tree? 你想不想爬這棵樹？ No way! I could never reach the top. 不想，我根本爬不到最上面。 3. animal 動物 And there could be some animals up there. 而且上面可能有動物。 Like monkeys? 比如說猴子嗎？ Yeah, and bats and hawks. 對，還有蝙蝠跟老鷹。 4. tallest 最高的 Okay, then I'll do it myself. 那我自己爬。 I want to see if it's the tallest tree around. 我要看看它是不是這一帶最高的樹。 你記住這些單字了嗎？ tall 高的 top 頂端 animal 動物 tallest 最高的",
  "en": "What can you see in the forest? The forest has flowers and grass, birds and animals, and lots and lots of… trees. Some trees are short, some are tall, and some are just enormous. In fact, scientists have just found the tallest tree in Taiwan. That's right! How did they find it? A team of tree hunters was looking for tall trees. They found one in a forest near Hsinchu. People call it the \"Taoshan Sacred Tree\". Right away, the tree hunters knew this tree was special. They decided to climb the tree. They climbed for hours and hours. Finally, the climbers reached the top. From the top, they could measure the tree. It was nearly 80 meters tall. That means it is not only the tallest tree in Taiwan, but also the tallest tree in all of East Asia! What's more, the tree is still growing taller every year. Will the tree hunters cut it down? No way! They want to protect the tree and study it. In fact, they think there are even taller trees hidden in Taiwan's forests. Who knows what they will find? ________________________________ Vocabulary ________________________________ Quiz 1. Where did scientists find the tallest tree? A: Near Hsinchu B: Near Hualien C: Near Alishan 2. About how tall was the tree? A: 30 meters B: 50 meters C: 80 meters 3. What will they do with the tree? A: Study it B: Cut it down C: Build a tree house Answers 1. A 2. C 3. A -- Hosting provided by SoundOn",
+ "rssTitle": "Taiwan's Tallest Tree",
+ "title": "Taiwan's Tallest Tree",
  "story": [
   {
    "paras": [
     [
      "What can you see in the forest?",
-     "The forest has flowers and grass, birds and"
-    ],
-    [
-     "animals, and lots and lots of.... trees."
+     "The forest has flowers and grass, birds and animals, and lots and lots of.... trees."
     ]
    ],
    "zh": "森林裡可以看到甚麼？有花、草、鳥兒、動物，還有很多很多樹。"
@@ -22,10 +20,7 @@
    "paras": [
     [
      "Some trees are short, some are tall, and some are just enormous.",
-     "In fact,"
-    ],
-    [
-     "scientists have just found the tallest tree in Taiwan."
+     "In fact, scientists have just found the tallest tree in Taiwan."
     ]
    ],
    "zh": "科學家最近發現了全台灣最高的樹！"
@@ -35,15 +30,9 @@
     [
      "That's right!",
      "How did they find it?",
-     "A team of tree hunters was looking for"
-    ],
-    [
-     "tall trees.",
+     "A team of tree hunters was looking for tall trees.",
      "They found one in a forest near Hsinchu.",
-     "People call it the"
-    ],
-    [
-     "\"Taoshan Sacred Tree\"."
+     "People call it the \"Taoshan Sacred Tree\"."
     ],
     [
      "Right away, the tree hunters knew this tree was special."
@@ -56,10 +45,7 @@
     [
      "They decided to climb the tree.",
      "They climbed for hours and hours.",
-     "Finally,"
-    ],
-    [
-     "the climbers reached the top."
+     "Finally, the climbers reached the top."
     ]
    ],
    "zh": "他們決定爬樹，爬著爬著，穿過了綠葉和霧氣，終於登上了樹頂。"
@@ -69,13 +55,7 @@
     [
      "From the top, they could measure the tree.",
      "It was nearly 80 meters tall.",
-     "That"
-    ],
-    [
-     "means it is not only the tallest tree in Taiwan, but also the tallest tree in"
-    ],
-    [
-     "all of East Asia!"
+     "That means it is not only the tallest tree in Taiwan, but also the tallest tree in all of East Asia!"
     ]
    ],
    "zh": "測量的結果，這棵樹幾乎有80公尺高，它不只是全台灣最高的樹，而且是全東亞最高的！"
@@ -96,10 +76,7 @@
    "paras": [
     [
      "They want to protect the tree and study it.",
-     "In fact, they think there are"
-    ],
-    [
-     "even taller trees hidden in Taiwan's forests."
+     "In fact, they think there are even taller trees hidden in Taiwan's forests."
     ]
    ],
    "zh": "科學家會保護還要研究這棵樹，他們也認為台灣的森林裡面可能還有更高的樹。"
@@ -227,6 +204,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "Taiwan's Tallest Tree"
+ "show": "nfk"
 }

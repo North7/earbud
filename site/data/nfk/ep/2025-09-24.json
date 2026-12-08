@@ -1,10 +1,12 @@
 {
  "date": "2025-09-24",
- "title": "From Wild Goats to Pet Goats?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/108689552/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-23%2F440b4689-b407-9878-179e-0b99b8dc2440.mp3",
  "dur": 320,
  "zh": "義大利的一座小島有差不多100位居民跟600多隻的野生山羊。",
  "en": "A small Italian island has about 100 people. It also has about 600 wild goats!",
+ "rssTitle": "From Wild Goats to Pet Goats?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250923NK.mp3",
+ "title": "From Wild Goats to Pet Goats?",
  "story": [
   {
    "paras": [
@@ -20,15 +22,9 @@
     [
      "That's too many wild goats!",
      "They are a 'biiiig' problem.",
-     "There isn't enough"
-    ],
-    [
-     "food for them!",
+     "There isn't enough food for them!",
      "Now they go into people's gardens.",
-     "They eat breakfast, lunch,"
-    ],
-    [
-     "and dinner there!",
+     "They eat breakfast, lunch, and dinner there!",
      "Goodbye, beautiful flowers, fruits, and vegetables…"
     ]
    ],
@@ -38,10 +34,7 @@
    "paras": [
     [
      "The mayor is asking for help!",
-     "He wants people to take 500 goats from the"
-    ],
-    [
-     "island.",
+     "He wants people to take 500 goats from the island.",
      "Maybe these wild goats can become their pet goats!"
     ]
    ],
@@ -67,16 +60,10 @@
      "Wait a minute...",
      "The island is one tall mountain.",
      "It has no roads!",
-     "It has no"
-    ],
-    [
-     "cars!",
+     "It has no cars!",
      "It has many, MANY steps.",
      "Donkeys carry things up and down.",
-     "And... goats"
-    ],
-    [
-     "are VERY good at running up and down mountains."
+     "And... goats are VERY good at running up and down mountains."
     ]
    ],
    "zh": "等等，這座島是一座高山，山上沒有路也沒有車，只有很多的階梯。驢子可以載物品上下樓梯，山羊也很會爬山。"
@@ -87,10 +74,7 @@
      "The mayor gives people fifteen days to catch a wild goat.",
      "Why?",
      "Hmmm...",
-     "Maybe"
-    ],
-    [
-     "getting a pet goat here isn't easy!"
+     "Maybe getting a pet goat here isn't easy!"
     ]
    ],
    "zh": ""
@@ -218,6 +202,5 @@
    "a": 2
   }
  ],
- "rssTitle": "From Wild Goats to Pet Goats?",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250923NK.mp3"
+ "show": "nfk"
 }

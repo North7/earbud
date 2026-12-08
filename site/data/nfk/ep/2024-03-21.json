@@ -1,10 +1,11 @@
 {
  "date": "2024-03-21",
- "title": "The Tail of a Whale Tells All",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678791/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655325-44100-2-97235aed02c6a593.mp3",
  "dur": 311,
  "zh": "鯨魚是龐大又美麗的動物，有一些鯨魚跟三輛公車一樣長。 很多人會坐船賞鯨，但是沒有人知道在哪裡或是什麼時候能見到鯨魚。很多時候只能看到尾巴或一小部分。 我們都希望拍到鯨魚照片，讓我們覺得我們離鯨魚更近。還有什麼其他的方法呢? 科學家找到一個聰明的方法，他們用人工智慧AI在新發明的應用軟體上，這個軟體記錄了7萬頭鯨魚的尾巴，每個尾巴都不同。 上傳鯨魚尾巴的照片，系統就會幫你找到是哪一隻鯨魚。 應用軟體還會告訴你鯨魚的名字，在哪裡看過牠。如果牠沒有名字，我們可以幫牠取名。 用AI來尋找特定的鯨魚，賞鯨不再是大海撈針。 1.    take pictures 拍照 This is so nice! To be out here on the sea! 出來在大海上真好! It's very nice, but I'm here to take pictures of whales. 確實很棒，但是我還是希望拍到鯨魚。 2.    feel 感覺 They will come. You'll see. 牠們會來，你會看到的。 I can feel them close by. 我感覺牠們就在附近。 You can FEEL they're close? 你可以感覺到牠們在附近? 3.    when 什麼時候 Nobody knows when a whale will show up! 沒有人知道鯨魚什麼時候會出現。 Oh but I do.我就可以。 4.    know 知道 There they are! 就在那裏。 More than one! 不只一頭! I told you.我就跟你說啊。 How did you know? 你是怎麼知道的? I have no idea. I just did. 我也不知，我就是知道。 take pictures拍照 feel感覺 when什麼時候 know知道",
  "en": "The Tail of a Whale Tells All Whales are big, beautiful animals. Some of them are as long as three buses! Many people want to see whales. Some of us go on boats to watch them. But nobody knows where and when we can see them. And many times, we see the tail or a very small part. We try to take pictures. But whales don't stop moving! It's hard to take pictures! But they let us feel a little closer to the whales we see. What's another way to feel closer? Some scientists found a smart way. They use Artificial Intelligence, or AI, in an app. It knows the tails of 70,000 whales! Every tail is different. We upload a picture of our whale's tail. The app finds whose tail it is. The app shows the whale's name if it has one. We can see where people saw it. When it has no name, we can name it! AI helps us learn more about the whales we see. It uses our pictures of their tails. Now we can feel closer to these big, beautiful animals! ------------------------------------------------------------------------------------------------------------ Vocabulary Try to use these words. ------------------------------------------------------------------------------------------------------------ Quiz 1.    How many whales' tails does the app know? a.    7,000 b.    17,000 c.    70,000 2.    What do we upload to the app? a.    Movies b.    Pictures c.    Sounds 3.    What can we do when a whale doesn't have a name? a.    Name it b.    Take pictures c.    Go on a boat Answers: 1.    c 2.    b 3.    a -- Hosting provided by SoundOn",
+ "rssTitle": "The Tail of a Whale Tells All",
+ "title": "The Tail of a Whale Tells All",
  "story": [
   {
    "paras": [
@@ -20,14 +21,8 @@
     [
      "Many people want to see whales.",
      "Some of us go on boats to watch them.",
-     "But"
-    ],
-    [
-     "nobody knows where and when we can see them.",
-     "And many times, we see the tail"
-    ],
-    [
-     "or a very small part."
+     "But nobody knows where and when we can see them.",
+     "And many times, we see the tail or a very small part."
     ]
    ],
    "zh": "很多人會坐船賞鯨，但是沒有人知道在哪裡或是什麼時候能見到鯨魚。很多時候只能看到尾巴或一小部分。"
@@ -37,15 +32,9 @@
     [
      "We try to take pictures.",
      "But whales don't stop moving!",
-     "It's hard to take"
-    ],
-    [
-     "pictures!",
+     "It's hard to take pictures!",
      "But they let us feel a little closer to the whales we see.",
-     "What's"
-    ],
-    [
-     "another way to feel closer?"
+     "What's another way to feel closer?"
     ]
    ],
    "zh": "我們都希望拍到鯨魚照片，讓我們覺得我們離鯨魚更近。還有什麼其他的方法呢?"
@@ -54,10 +43,7 @@
    "paras": [
     [
      "Some scientists found a smart way.",
-     "They use Artificial Intelligence, or AI,"
-    ],
-    [
-     "in an app.",
+     "They use Artificial Intelligence, or AI, in an app.",
      "It knows the tails of 70,000 whales!",
      "Every tail is different."
     ]
@@ -89,10 +75,7 @@
    "paras": [
     [
      "AI helps us learn more about the whales we see.",
-     "It uses our pictures of their"
-    ],
-    [
-     "tails.",
+     "It uses our pictures of their tails.",
      "Now we can feel closer to these big, beautiful animals!"
     ]
    ],
@@ -229,6 +212,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "The Tail of a Whale Tells All"
+ "show": "nfk"
 }

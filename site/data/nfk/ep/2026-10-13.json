@@ -1,24 +1,20 @@
 {
  "date": "2026-10-13",
- "title": "Lost Dog Goes to the Police",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127329052/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-12%2F16868c4c-6fb1-b5fa-91bd-a7699c7c3c02.mp3",
  "dur": 345,
  "zh": "高雄有位女子養了一隻小狗。因為怕小狗走丟，平時都讓牠待在家裡。",
  "en": "A woman in Kaohsiung has a small dog. The woman and her family often told him not to go outside. They worried that he would get lost. So the dog stayed inside.",
+ "rssTitle": "Lost Dog Goes to the Police",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261012NK.mp3",
+ "title": "Lost Dog Goes to the Police",
  "story": [
   {
    "paras": [
     [
      "A woman in Kaohsiung has a small dog.",
-     "The woman and her family often told him"
-    ],
-    [
-     "not to go outside.",
+     "The woman and her family often told him not to go outside.",
      "They worried that he would get lost.",
-     "So the dog stayed"
-    ],
-    [
-     "inside."
+     "So the dog stayed inside."
     ]
    ],
    "zh": "高雄有位女子養了一隻小狗。因為怕小狗走丟，平時都讓牠待在家裡。"
@@ -28,10 +24,7 @@
     [
      "But one day, the dog saw an open door.",
      "He ran outside!",
-     "And very soon, he was"
-    ],
-    [
-     "lost!",
+     "And very soon, he was lost!",
      "Where was his home?",
      "He walked and walked.",
      "He got more and more lost."
@@ -47,19 +40,13 @@
     [
      "The dog went to a police station!",
      "He slowly looked inside.",
-     "The police"
-    ],
-    [
-     "officers looked down.",
+     "The police officers looked down.",
      "They saw a small dog.",
      "The dog looked lost."
     ],
     [
      "The police officers let the dog stay at the police station.",
-     "He was safe"
-    ],
-    [
-     "there.",
+     "He was safe there.",
      "The police and the dog waited.",
      "Maybe someone would come and get him."
     ]
@@ -71,10 +58,7 @@
     [
      "Back at home, the woman could not find her dog.",
      "She looked everywhere!",
-     "He was"
-    ],
-    [
-     "missing!",
+     "He was missing!",
      "She was very worried."
     ]
    ],
@@ -85,10 +69,7 @@
     [
      "Then she thought of a place to look.",
      "It was the police station!",
-     "She ran"
-    ],
-    [
-     "there.",
+     "She ran there.",
      "And... she saw her dog!",
      "He was sitting and waiting for her!"
     ]
@@ -101,15 +82,9 @@
      "The woman hugged her dog.",
      "She was very happy.",
      "She cried happy tears.",
-     "Her dog"
-    ],
-    [
-     "was happy too!",
+     "Her dog was happy too!",
      "The woman was also surprised.",
-     "How did her dog know to go to"
-    ],
-    [
-     "the police station?"
+     "How did her dog know to go to the police station?"
     ]
    ],
    "zh": "她用力擁抱小狗，喜極而泣，同時也覺得非常驚訝，小狗怎麼會知道要來警察局呢？"
@@ -225,6 +200,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Lost Dog Goes to the Police",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261012NK.mp3"
+ "show": "nfk"
 }

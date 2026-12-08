@@ -1,26 +1,22 @@
 {
  "date": "2025-06-27",
- "title": "The Tall Swing Festival",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104660025/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-26%2F3b36e44f-d36e-7e7c-ae3d-38c9bf5ec846.mp3",
  "dur": 317,
  "zh": "你應該玩過學校的鞦韆，手抓緊鍊子，坐在椅子上，雙腳往前伸，然後往後彎，就可以飛好高！",
  "en": "Maybe your school has swings. Two long chains hold a seat. You hold the chains. The seat is behind you. You move back a little. Then you sit and put your feet out! Whee!",
+ "rssTitle": "The Tall Swing Festival",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250626NK.mp3",
+ "title": "The Tall Swing Festival",
  "story": [
   {
    "paras": [
     [
      "Maybe your school has swings.",
      "Two long chains hold a seat.",
-     "You hold the"
-    ],
-    [
-     "chains.",
+     "You hold the chains.",
      "The seat is behind you.",
      "You move back a little.",
-     "Then you sit and put"
-    ],
-    [
-     "your feet out!",
+     "Then you sit and put your feet out!",
      "Whee!"
     ]
    ],
@@ -30,16 +26,10 @@
    "paras": [
     [
      "The Chiayi festival swing is different from a school swing.",
-     "The swing is made"
-    ],
-    [
-     "with bamboo and vines.",
+     "The swing is made with bamboo and vines.",
      "There are no nails.",
      "There are no chains.",
-     "But the swing"
-    ],
-    [
-     "is strong!"
+     "But the swing is strong!"
     ]
    ],
    "zh": "嘉義市鞦韆節很特別，鞦韆是用竹子跟藤蔓做的，沒有釘子或鐵鍊，卻很堅固！"
@@ -50,20 +40,11 @@
      "And, the swing is 12 meters tall!",
      "Whoa!",
      "It is not easy to swing.",
-     "The seat is"
-    ],
-    [
-     "two meters up!",
+     "The seat is two meters up!",
      "People climb up to the seat.",
      "One or two people get on it.",
-     "They"
-    ],
-    [
-     "hold the bamboo on both sides of the seat.",
-     "They squat down and stand up,"
-    ],
-    [
-     "squat down and stand up.",
+     "They hold the bamboo on both sides of the seat.",
+     "They squat down and stand up, squat down and stand up.",
      "They can swing 10 meters high!",
      "Yaaa-hoooo!"
     ]
@@ -74,15 +55,9 @@
    "paras": [
     [
      "Chiayi's festival started about two hundred years ago.",
-     "Last year, women"
-    ],
-    [
-     "swung!",
+     "Last year, women swung!",
      "It was their first time.",
-     "This year, many men and women swung on the"
-    ],
-    [
-     "swing!"
+     "This year, many men and women swung on the swing!"
     ]
    ],
    "zh": "嘉義鞦韆節已經有兩百年歷史，去年第一次有女性玩家嘗試，今年男女都很踴躍參加！"
@@ -223,6 +198,5 @@
    "a": 2
   }
  ],
- "rssTitle": "The Tall Swing Festival",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250626NK.mp3"
+ "show": "nfk"
 }

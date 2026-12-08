@@ -1,19 +1,18 @@
 {
  "date": "2025-01-13",
- "title": "Making Clothes Colors Better for the Earth",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96855118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-10%2F0aa2dd16-7b51-2cfe-bb77-d86adfd27374.mp3",
  "dur": 322,
  "zh": "我們的衣服五顏六色，但是把衣服染色其實對地球很不好。",
  "en": "Our clothes are many colors: blue pants, red dresses, yellow shirts. They look great! But giving clothes color is bad for the Earth.",
+ "rssTitle": "Making Clothes Colors Better for the Earth",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250110NK.mp3",
+ "title": "Making Clothes Colors Better for the Earth",
  "story": [
   {
    "paras": [
     [
      "Our clothes are many colors: blue pants, red dresses, yellow shirts.",
-     "They"
-    ],
-    [
-     "look great!",
+     "They look great!",
      "But giving clothes color is bad for the Earth."
     ]
    ],
@@ -25,10 +24,7 @@
      "Most clothes are made of cloth.",
      "Dye gives cloth a color.",
      "How?",
-     "Dye goes into a"
-    ],
-    [
-     "lot of water.",
+     "Dye goes into a lot of water.",
      "Then cloth goes into the colored water."
     ]
    ],
@@ -38,10 +34,7 @@
    "paras": [
     [
      "But dye makes the water dirty.",
-     "Every year, dye makes five trillion liters of"
-    ],
-    [
-     "water dirty.",
+     "Every year, dye makes five trillion liters of water dirty.",
      "That's how much water all the people in Taiwan use in two years!"
     ]
    ],
@@ -51,15 +44,9 @@
    "paras": [
     [
      "It's hard to clean dye from water.",
-     "The dirty water goes into lakes, rivers,"
-    ],
-    [
-     "and the sea.",
+     "The dirty water goes into lakes, rivers, and the sea.",
      "Plants need sunlight to grow.",
-     "Dye in the water stops sunlight"
-    ],
-    [
-     "from getting to plants."
+     "Dye in the water stops sunlight from getting to plants."
     ]
    ],
    "zh": "把染劑從水裡清乾淨超困難，髒水會流到河流或大海，也會讓植物照不到它們需要的陽光。"
@@ -69,16 +56,10 @@
     [
      "Are there good ways to give cloth color?",
      "Well, one company made a machine.",
-     "It"
-    ],
-    [
-     "gives color to cloth with very little water.",
+     "It gives color to cloth with very little water.",
      "How?",
      "Dye goes onto cloth.",
-     "The"
-    ],
-    [
-     "machine is like a big printer!"
+     "The machine is like a big printer!"
     ]
    ],
    "zh": "有沒有辦法用環保的方式染衣服呢？有！有一間公司做了很像印表機的機器，只要很少的水，就可以將染料直接印在衣服上。"
@@ -99,10 +80,7 @@
    "paras": [
     [
      "Maybe one day many companies will use this machine.",
-     "Then a lot of water won't"
-    ],
-    [
-     "become dirty!"
+     "Then a lot of water won't become dirty!"
     ]
    ],
    "zh": ""
@@ -218,6 +196,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Making Clothes Colors Better for the Earth",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250110NK.mp3"
+ "show": "nfk"
 }

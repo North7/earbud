@@ -1,20 +1,19 @@
 {
  "date": "2026-06-29",
- "title": "The Possum at the Airport",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122018338/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-26%2F4c15551a-1fe2-20a6-1922-6076f063942d.mp3",
  "dur": 342,
  "zh": "很多機場都有禮品店。澳洲一座機場的禮品店內可以買到可愛的絨毛娃娃！",
  "en": "Many airports have gift shops. An airport in Australia has a gift shop. It sells cute stuffed animals and many other things.",
+ "rssTitle": "The Possum at the Airport",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260626NK.mp3",
+ "title": "The Possum at the Airport",
  "story": [
   {
    "paras": [
     [
      "Many airports have gift shops.",
      "An airport in Australia has a gift shop.",
-     "It"
-    ],
-    [
-     "sells cute stuffed animals and many other things."
+     "It sells cute stuffed animals and many other things."
     ]
    ],
    "zh": "很多機場都有禮品店。澳洲一座機場的禮品店內可以買到可愛的絨毛娃娃！"
@@ -23,10 +22,7 @@
    "paras": [
     [
      "Someone went to the gift shop.",
-     "The person looked at the toys: stuffed"
-    ],
-    [
-     "kangaroos, stuffed koalas, stuffed … huh?!"
+     "The person looked at the toys: stuffed kangaroos, stuffed koalas, stuffed … huh?!"
     ]
    ],
    "zh": "有人在逛禮品店的時候看到袋鼠娃娃，無尾熊娃娃，還有——！"
@@ -37,17 +33,11 @@
      "The person stopped.",
      "There was a stuffed possum.",
      "It had big brown eyes.",
-     "But,"
-    ],
-    [
-     "its eyes were moving!",
+     "But, its eyes were moving!",
      "Hey!",
      "It was not a stuffed possum!",
      "It was not a toy!",
-     "It"
-    ],
-    [
-     "was a real possum!"
+     "It was a real possum!"
     ]
    ],
    "zh": "一隻負鼠娃娃，有大大的棕色眼睛，但是牠的眼睛竟然在動！ 這隻負鼠不是玩具，而是真的動物！"
@@ -57,10 +47,7 @@
     [
      "The possum sat with the stuffed animals.",
      "Its body did not move.",
-     "It looked"
-    ],
-    [
-     "like a stuffed animal!"
+     "It looked like a stuffed animal!"
     ]
    ],
    "zh": "這隻負鼠跟其他的動物玩偶站在一起，一動也不動，看起來就像個娃娃！"
@@ -69,15 +56,9 @@
    "paras": [
     [
      "The person told a shop worker about the possum.",
-     "The worker was very"
-    ],
-    [
-     "surprised!",
+     "The worker was very surprised!",
      "Some airport workers came to look at it.",
-     "But it did not like"
-    ],
-    [
-     "people looking at it.",
+     "But it did not like people looking at it.",
      "It ran away!"
     ]
    ],
@@ -230,6 +211,5 @@
    "a": 2
   }
  ],
- "rssTitle": "The Possum at the Airport",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260626NK.mp3"
+ "show": "nfk"
 }

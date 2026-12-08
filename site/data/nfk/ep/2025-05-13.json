@@ -1,10 +1,12 @@
 {
  "date": "2025-05-13",
- "title": "Pigeon Whistle Racing",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102533879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-12%2F4b3b85f8-1343-3511-8784-9e4b493e073f.mp3",
  "dur": 322,
  "zh": "比賽種類繁多，有賽車，賽馬，還有賽鴿。不過我們這裡講的賽鴿，很不一樣。",
  "en": "There are many kinds of races. There's car racing. There's horse racing. And there's pigeon racing!",
+ "rssTitle": "Pigeon Whistle Racing",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250512NK.mp3",
+ "title": "Pigeon Whistle Racing",
  "story": [
   {
    "paras": [
@@ -12,10 +14,7 @@
      "There are many kinds of races.",
      "There's car racing.",
      "There's horse racing.",
-     "And"
-    ],
-    [
-     "there's pigeon racing!"
+     "And there's pigeon racing!"
     ]
    ],
    "zh": "比賽種類繁多，有賽車，賽馬，還有賽鴿。不過我們這裡講的賽鴿，很不一樣。"
@@ -25,10 +24,7 @@
     [
      "In Southern Taiwan, it's pigeon whistle racing.",
      "Why?",
-     "It's because the pigeons"
-    ],
-    [
-     "fly with a whistle."
+     "It's because the pigeons fly with a whistle."
     ]
    ],
    "zh": "台灣南部有很傳統的放鴿笭比賽，鴿笭會發出像吹哨子一樣的聲音。"
@@ -37,16 +33,10 @@
    "paras": [
     [
      "Pigeon whistles are not like the little whistles we use.",
-     "They are big wooden"
-    ],
-    [
-     "whistles.",
+     "They are big wooden whistles.",
      "They have two wooden circles.",
      "They go on the pigeons' backs.",
-     "When"
-    ],
-    [
-     "the pigeons fly, air goes through the whistles.",
+     "When the pigeons fly, air goes through the whistles.",
      "The whistles make a sound!"
     ]
    ],
@@ -56,10 +46,7 @@
    "paras": [
     [
      "The race takes four hours.",
-     "One hundred pigeons fly from one village to"
-    ],
-    [
-     "another village.",
+     "One hundred pigeons fly from one village to another village.",
      "Then they fly back home.",
      "They fly about one kilometer."
     ]
@@ -70,15 +57,9 @@
    "paras": [
     [
      "People in the villages try to catch the pigeons.",
-     "Then they take the whistles"
-    ],
-    [
-     "off of the pigeons.",
+     "Then they take the whistles off of the pigeons.",
      "They are careful with the whistles.",
-     "These whistles are"
-    ],
-    [
-     "made by hand.",
+     "These whistles are made by hand.",
      "Only one man in Tainan makes them."
     ]
    ],
@@ -90,10 +71,7 @@
      "Who wins?",
      "The village that gets the most whistles wins!",
      "What does it win?",
-     "It"
-    ],
-    [
-     "wins a big dinner!",
+     "It wins a big dinner!",
      "The village that loses the race pays for the dinner."
     ]
    ],
@@ -222,6 +200,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Pigeon Whistle Racing",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250512NK.mp3"
+ "show": "nfk"
 }

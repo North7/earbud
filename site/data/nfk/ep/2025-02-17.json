@@ -1,10 +1,12 @@
 {
  "date": "2025-02-17",
- "title": "A Spicy, Sour Soup Is a Country's Living Heritage",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98489962/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-14%2F5d9086ea-2116-3d55-b0ee-7a680327d3ce.mp3",
  "dur": 316,
  "zh": "冬蔭功是泰國有名的湯料理，因為有加萊姆汁和紅辣椒，所以它又酸又辣，裡面還有放蝦子和其他好吃的食材。",
  "en": "Tomyum Kung is a soup from Thailand. There's lime juice in it, so it's sour. There are hot chili peppers in it, so it's spicy! The \"Kung\" in \"Tomyum Kung\" means shrimp, so there's shrimp in it. There are other delicious things in it too.",
+ "rssTitle": "A Spicy, Sour Soup Is a Country's Living Heritage",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250214NK.mp3",
+ "title": "A Spicy, Sour Soup Is a Country's Living Heritage",
  "story": [
   {
    "paras": [
@@ -18,10 +20,7 @@
     ],
     [
      "means shrimp, so there's shrimp in it.",
-     "There are other delicious things in it"
-    ],
-    [
-     "too."
+     "There are other delicious things in it too."
     ]
    ],
    "zh": "冬蔭功是泰國有名的湯料理，因為有加萊姆汁和紅辣椒，所以它又酸又辣，裡面還有放蝦子和其他好吃的食材。"
@@ -31,10 +30,7 @@
     [
      "People say this soup is good for you.",
      "They say it gives you energy!",
-     "Is it"
-    ],
-    [
-     "rainy and windy outside?",
+     "Is it rainy and windy outside?",
      "They say Tomyum Kung is very good for you then!"
     ]
    ],
@@ -45,10 +41,7 @@
     [
      "Thai people love Tomyum Kung.",
      "Some eat it with Thai rice.",
-     "They eat it at"
-    ],
-    [
-     "home.",
+     "They eat it at home.",
      "They eat it in restaurants.",
      "They eat it outside!"
     ]
@@ -59,18 +52,9 @@
    "paras": [
     [
      "Things that a country has or does for a very long time are its heritage.",
-     "Thai"
-    ],
-    [
-     "people have made Tomyum Kung for many, many years.",
-     "It's part of their"
-    ],
-    [
-     "heritage.",
-     "Now the United Nations calls Tomyum Kung Thailand's living"
-    ],
-    [
-     "heritage!"
+     "Thai people have made Tomyum Kung for many, many years.",
+     "It's part of their heritage.",
+     "Now the United Nations calls Tomyum Kung Thailand's living heritage!"
     ]
    ],
    "zh": "一個國家長久以來流傳的事物，叫做文化遺產，泰國的冬蔭功有很長的歷史，因此聯合國將它列為泰國的活文化遺產!"
@@ -80,10 +64,7 @@
     [
      "Thailand is excited!",
      "It wants to share Tomyum Kung with the world.",
-     "It wants"
-    ],
-    [
-     "everyone to come to Thailand and try it."
+     "It wants everyone to come to Thailand and try it."
     ]
    ],
    "zh": "泰國很興奮，他們希望能將冬蔭功發揚光大，讓世界各地的人來泰國品嘗。"
@@ -93,10 +74,7 @@
     [
      "There is Thai food in Taiwan.",
      "Maybe you can try Tomyum Kung here!",
-     "Maybe"
-    ],
-    [
-     "you'll love it too!"
+     "Maybe you'll love it too!"
     ]
    ],
    "zh": ""
@@ -224,6 +202,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A Spicy, Sour Soup Is a Country's Living Heritage",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250214NK.mp3"
+ "show": "nfk"
 }

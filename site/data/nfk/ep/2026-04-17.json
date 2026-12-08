@@ -1,20 +1,19 @@
 {
  "date": "2026-04-17",
- "title": "The Green Museumbrary Is Open",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118548912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-16%2Fa9e1b090-a79f-52de-2011-71bc614cf115.mp3",
  "dur": 325,
  "zh": "你喜歡參觀美術館或是圖書館嗎? 假如兩個合併在一起呢?",
  "en": "Narrator: Do you like going to museums? How about libraries? Well, how about a museumbrary? Hm? What?!",
+ "rssTitle": "The Green Museumbrary Is Open",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260416NK.mp3",
+ "title": "The Green Museumbrary Is Open",
  "story": [
   {
    "paras": [
     [
      "Narrator: Do you like going to museums?",
      "How about libraries?",
-     "Well, how about"
-    ],
-    [
-     "a museumbrary?",
+     "Well, how about a museumbrary?",
      "Hm?",
      "What?!"
     ]
@@ -25,10 +24,7 @@
    "paras": [
     [
      "The Taichung Green Museumbrary is an exciting new place.",
-     "It is in a big green"
-    ],
-    [
-     "park.",
+     "It is in a big green park.",
      "It is part museum!",
      "It is part library!"
     ]
@@ -39,14 +35,8 @@
    "paras": [
     [
      "The number of kids who read books is going down.",
-     "Screens on phones, tablets,"
-    ],
-    [
-     "and TVs can take up a lot of time!",
-     "The Green Museumbrary can help you learn"
-    ],
-    [
-     "with no screens.",
+     "Screens on phones, tablets, and TVs can take up a lot of time!",
+     "The Green Museumbrary can help you learn with no screens.",
      "You can learn about the world!",
      "You can read cool books!"
     ]
@@ -58,15 +48,9 @@
     [
      "The Green Museumbrary is big.",
      "It has eight buildings.",
-     "They have lots of"
-    ],
-    [
-     "places to see.",
+     "They have lots of places to see.",
      "Find the place for kids and the place for teens.",
-     "Walk on the"
-    ],
-    [
-     "sky bridge!",
+     "Walk on the sky bridge!",
      "Go up to the roof garden!"
     ]
    ],
@@ -87,10 +71,7 @@
     ],
     [
      "Narrator: Find someone wearing a Museumbrary uniform.",
-     "That person will help"
-    ],
-    [
-     "you."
+     "That person will help you."
     ]
    ],
    "zh": "萬一迷路了，別著急，可以隨時詢問穿著綠美圖制服的工作人員。"
@@ -99,10 +80,7 @@
    "paras": [
     [
      "The museum and the library open and close at different times.",
-     "Check the"
-    ],
-    [
-     "website before you go!"
+     "Check the website before you go!"
     ]
    ],
    "zh": "圖書館跟美術館部分每天開放跟關閉的時間不同，記得先查一下綠美圖網站。"
@@ -235,6 +213,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Green Museumbrary Is Open",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260416NK.mp3"
+ "show": "nfk"
 }

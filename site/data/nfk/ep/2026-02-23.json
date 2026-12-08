@@ -14,10 +14,7 @@
      "AI is amazing!",
      "It can do so much.",
      "It can make music.",
-     "It can find answers"
-    ],
-    [
-     "fast.",
+     "It can find answers fast.",
      "It can make good food!"
     ]
    ],
@@ -27,15 +24,9 @@
    "paras": [
     [
      "In Taichung, a university had a cooking contest.",
-     "A chef and an AI cooking"
-    ],
-    [
-     "machine were in the contest.",
+     "A chef and an AI cooking machine were in the contest.",
      "They made Hakka stir-fry.",
-     "It has pork, squid,"
-    ],
-    [
-     "and celery."
+     "It has pork, squid, and celery."
     ]
    ],
    "zh": "一所台中的大學舉辦了一場廚師競賽。一位真人廚師還有一台會燒菜的 AI機器比賽做客家小炒，裡面有豬肉、魷魚跟芹菜。"
@@ -44,15 +35,9 @@
    "paras": [
     [
      "The chef made the dish in six minutes.",
-     "Some people took care of the AI"
-    ],
-    [
-     "machine.",
+     "Some people took care of the AI machine.",
      "It told them when to put the pork, squid, and celery in it.",
-     "The"
-    ],
-    [
-     "machine made the dish in four minutes!"
+     "The machine made the dish in four minutes!"
     ]
    ],
    "zh": "廚師花了六分鐘做好客家小炒。AI機器由幾個人操作，機器會告訴他們什麼時候放豬肉、魷魚跟芹菜。結果機器只花了四分鐘就完成這道菜了！"
@@ -61,14 +46,8 @@
    "paras": [
     [
      "Thirteen students tasted the dishes.",
-     "They did not know which dish the chef"
-    ],
-    [
-     "made or which dish the AI machine made.",
-     "Six people liked the chef's dish"
-    ],
-    [
-     "more.",
+     "They did not know which dish the chef made or which dish the AI machine made.",
+     "Six people liked the chef's dish more.",
      "But seven people liked the AI machine's dish more.",
      "The machine won!"
     ]
@@ -79,15 +58,9 @@
    "paras": [
     [
      "In Taiwan, many restaurants need more workers.",
-     "Some restaurants may get AI"
-    ],
-    [
-     "machines to help with cooking.",
+     "Some restaurants may get AI machines to help with cooking.",
      "The machines cook fast.",
-     "They do not need to"
-    ],
-    [
-     "rest.",
+     "They do not need to rest.",
      "And the food they make tastes good."
     ]
    ],
@@ -97,10 +70,7 @@
    "paras": [
     [
      "Maybe you will eat food made by an AI machine soon!",
-     "Will you know a machine"
-    ],
-    [
-     "made it?"
+     "Will you know a machine made it?"
     ]
    ],
    "zh": ""

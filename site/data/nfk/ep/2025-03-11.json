@@ -1,10 +1,12 @@
 {
  "date": "2025-03-11",
- "title": "Sleep Helps You Learn Languages",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99633418/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-10%2Ff2f9aa63-ce7c-e2b5-91fd-572f70409eee.mp3",
  "dur": 325,
  "zh": "學語言很難，但是睡眠對學習語言有幫助哦！",
  "en": "Learning a new language can be hard. But getting lots of sleep can help!",
+ "rssTitle": "Sleep Helps You Learn Languages",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250310NK.mp3",
+ "title": "Sleep Helps You Learn Languages",
  "story": [
   {
    "paras": [
@@ -19,15 +21,9 @@
    "paras": [
     [
      "Scientists asked two groups of English speakers to learn Mandarin.",
-     "Well, they"
-    ],
-    [
-     "learned easy Mandarin.",
+     "Well, they learned easy Mandarin.",
      "The scientists made this language!",
-     "It helps them study"
-    ],
-    [
-     "how people learn languages."
+     "It helps them study how people learn languages."
     ]
    ],
    "zh": "科學家用一個實驗來研究人怎麼學新的語言，他們設計一種簡單版的中文，然後找了兩組以英語為母語的人來學。"
@@ -36,10 +32,7 @@
    "paras": [
     [
      "One group learned this easy Mandarin in the morning.",
-     "The scientists tested"
-    ],
-    [
-     "the people in the evening.",
+     "The scientists tested the people in the evening.",
      "How much did the people remember?"
     ]
    ],
@@ -49,14 +42,8 @@
    "paras": [
     [
      "The other group learned the same easy Mandarin at night.",
-     "Then the people went"
-    ],
-    [
-     "to sleep in the scientists' lab.",
-     "The scientists studied what their brains"
-    ],
-    [
-     "did.",
+     "Then the people went to sleep in the scientists' lab.",
+     "The scientists studied what their brains did.",
      "Then the scientists tested the group in the morning."
     ]
    ],
@@ -70,10 +57,7 @@
     ],
     [
      "People in the group remembered much more.",
-     "So sleep helps people learn new"
-    ],
-    [
-     "languages better!"
+     "So sleep helps people learn new languages better!"
     ]
    ],
    "zh": "哪一組人學得更好呢？答案是，在實驗室睡覺的人記得更多！所以睡覺對學習有幫助哦！"
@@ -83,10 +67,7 @@
     [
      "Everyone knows sleep is very important.",
      "It makes us healthier.",
-     "It makes us"
-    ],
-    [
-     "feel better.",
+     "It makes us feel better.",
      "And now we know it helps us learn new languages!"
     ]
    ],
@@ -96,10 +77,7 @@
    "paras": [
     [
      "Try sleeping eight hours every night.",
-     "Maybe you'll remember much more of the"
-    ],
-    [
-     "languages you study!"
+     "Maybe you'll remember much more of the languages you study!"
     ]
    ],
    "zh": ""
@@ -223,6 +201,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Sleep Helps You Learn Languages",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250310NK.mp3"
+ "show": "nfk"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2025-12-24",
- "title": "Island Helps Lobsters",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113028020/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-23%2F0606fb3c-9c59-747c-8e7c-0b40760b104e.mp3",
  "dur": 328,
  "zh": "在海中有一座小島。這座島與世隔絕，離它最近的島也有兩千四百公里！",
  "en": "There is a small island in an ocean. It is far away from everything. The next island with people is two thousand four hundred kilometers away!",
+ "rssTitle": "Island Helps Lobsters",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251223NK.mp3",
+ "title": "Island Helps Lobsters",
  "story": [
   {
    "paras": [
     [
      "There is a small island in an ocean.",
      "It is far away from everything.",
-     "The next"
-    ],
-    [
-     "island with people is two thousand four hundred kilometers away!"
+     "The next island with people is two thousand four hundred kilometers away!"
     ]
    ],
    "zh": "在海中有一座小島。這座島與世隔絕，離它最近的島也有兩千四百公里！"
@@ -24,10 +23,7 @@
     [
      "Two hundred twenty-nine people live there.",
      "Why?",
-     "They live there because of"
-    ],
-    [
-     "lobsters!"
+     "They live there because of lobsters!"
     ]
    ],
    "zh": "因為龍蝦的緣故，還是有229個人住在這個小島上。"
@@ -36,10 +32,7 @@
    "paras": [
     [
      "Early in the morning, boats leave the island.",
-     "Fishers catch lobsters with"
-    ],
-    [
-     "cages and nets.",
+     "Fishers catch lobsters with cages and nets.",
      "The fishers sell these tasty lobsters for lots of money."
     ]
    ],
@@ -49,10 +42,7 @@
    "paras": [
     [
      "Long ago, many lobsters lived in the ocean there.",
-     "People at a beach could"
-    ],
-    [
-     "catch one!"
+     "People at a beach could catch one!"
     ]
    ],
    "zh": "很久以前，這邊的海裡有很多龍蝦。到海邊玩的人都能隨手抓到一隻龍蝦！"
@@ -62,15 +52,9 @@
     [
      "But there were too many boats.",
      "They caught too many lobsters.",
-     "Every year, the"
-    ],
-    [
-     "ocean had fewer lobsters.",
+     "Every year, the ocean had fewer lobsters.",
      "People on the island were worried.",
-     "They had nothing"
-    ],
-    [
-     "else to sell.",
+     "They had nothing else to sell.",
      "So they made some rules.",
      "The rules help lobsters."
     ]
@@ -81,15 +65,9 @@
    "paras": [
     [
      "Now, fishers are told how many lobsters they can catch.",
-     "They cannot catch too"
-    ],
-    [
-     "many.",
+     "They cannot catch too many.",
      "They must put small lobsters back into the ocean too.",
-     "Each year, people"
-    ],
-    [
-     "check how many lobsters there are."
+     "Each year, people check how many lobsters there are."
     ]
    ],
    "zh": "現在漁夫抓龍蝦有數量限制，還要把還沒長大的龍蝦放生回海裡。"
@@ -98,10 +76,7 @@
    "paras": [
     [
      "People learned they cannot catch too many lobsters.",
-     "Now they are helping"
-    ],
-    [
-     "lobsters!"
+     "Now they are helping lobsters!"
     ]
    ],
    "zh": ""
@@ -217,6 +192,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Island Helps Lobsters",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251223NK.mp3"
+ "show": "nfk"
 }

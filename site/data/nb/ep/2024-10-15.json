@@ -1,10 +1,11 @@
 {
  "date": "2024-10-15",
- "title": "Herbarium Exhibit and Grandma Skydiver",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/93009193/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-14%2Ffdd6ee45-4659-6c49-6cc5-e73632e5154a.mp3",
  "dur": 489,
  "zh": "",
  "en": "Today's news stories are all about celebrating 100-year birthdays, one with a special exhibit, and one with a trip off a plane! If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode! We'll see you next time for an exciting new episode of News Bites!",
+ "rssTitle": "Herbarium Exhibit and Grandma Skydiver",
+ "title": "Herbarium Exhibit and Grandma Skydiver",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "Today's news stories are all about celebrating 100-year birthdays, one with a"
-    ],
-    [
-     "special exhibit, and one with a trip off a plane!"
+     "Today's news stories are all about celebrating 100-year birthdays, one with a special exhibit, and one with a trip off a plane!"
     ],
     [
      "Stay tuned to hear more!"
@@ -58,10 +56,7 @@
      "Plants are collected, preserved (保存), and kept there for science."
     ],
     [
-     "And at the herbarium in the Taipei Botanical Garden, they've been collecting"
-    ],
-    [
-     "plants for a whole century."
+     "And at the herbarium in the Taipei Botanical Garden, they've been collecting plants for a whole century."
     ],
     [
      "That's right..."
@@ -86,19 +81,13 @@
      "The herbarium started in 1924."
     ],
     [
-     "At that time, it had about 30,000 plant specimens, from almost 6,000"
-    ],
-    [
-     "different plants."
+     "At that time, it had about 30,000 plant specimens, from almost 6,000 different plants."
     ],
     [
      "Many scientists worked hard to build the collection (收藏)."
     ],
     [
-     "Now, most of the specimens have been moved to a bigger research facility"
-    ],
-    [
-     "(研究機構)."
+     "Now, most of the specimens have been moved to a bigger research facility (研究機構)."
     ],
     [
      "But the specimens have also been digitized (數位化)."
@@ -107,10 +96,7 @@
      "So you can also see them online!"
     ],
     [
-     "That's right, you can dive into Taiwan's rich plant history...with just a"
-    ],
-    [
-     "click."
+     "That's right, you can dive into Taiwan's rich plant history...with just a click."
     ],
     [
      "These specimens tell us a lot about the environment where they were found."
@@ -131,10 +117,7 @@
      "The special exhibit runs until the end of the year."
     ],
     [
-     "And it includes all kinds of cool maps and other information from the past"
-    ],
-    [
-     "too."
+     "And it includes all kinds of cool maps and other information from the past too."
     ],
     [
      "So head over to the Taipei Botanical Garden and let your knowledge blossom!"
@@ -190,10 +173,7 @@
      "The club was started at the end of World War I."
     ],
     [
-     "The second charity helps people with a disease that hurts their brain and"
-    ],
-    [
-     "nerves."
+     "The second charity helps people with a disease that hurts their brain and nerves."
     ],
     [
      "And the third is an air ambulance (救護飛機，救護直升機) service."
@@ -293,10 +273,7 @@
      "And,"
     ],
     [
-     "102-year-old Manette Baillie celebrated her birthday by jumping out of a"
-    ],
-    [
-     "plane!"
+     "102-year-old Manette Baillie celebrated her birthday by jumping out of a plane!"
     ],
     [
      "She is now Britain's oldest skydiver!"
@@ -343,13 +320,7 @@
      "And that does it for today's episode of News Bites."
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -370,6 +341,5 @@
  "quiz": [],
  "zhSum": "台北植物園腊葉館慶百歲／英國老奶奶高空跳傘歡慶102歲生日",
  "k": 2,
- "show": "nb",
- "rssTitle": "Herbarium Exhibit and Grandma Skydiver"
+ "show": "nb"
 }

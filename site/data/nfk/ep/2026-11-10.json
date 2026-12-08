@@ -1,26 +1,22 @@
 {
  "date": "2026-11-10",
- "title": "These Kind Heroes Put Out Fires Too",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/129094183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2F80984758-35d8-67ab-971e-2ffbe17ba4a5.mp3",
  "dur": 329,
  "zh": "",
  "en": "We call firefighters to put out fires and help with other emergencies. In Taiwan, we call 119! ...",
+ "rssTitle": "These Kind Heroes Put Out Fires Too",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261109NK.mp3",
+ "title": "These Kind Heroes Put Out Fires Too",
  "story": [
   {
    "paras": [
     [
      "We call firefighters to put out fires and help with other emergencies.",
-     "In"
-    ],
-    [
-     "Taiwan, we call 119!"
+     "In Taiwan, we call 119!"
     ],
     [
      "In the U.S., a man was cutting the grass in front of his house.",
-     "But he got"
-    ],
-    [
-     "very sick.",
+     "But he got very sick.",
      "Firefighters came and helped him.",
      "The man went to the hospital."
     ]
@@ -31,25 +27,16 @@
    "paras": [
     [
      "The firefighters were ready to leave the man's house.",
-     "But then they looked at"
-    ],
-    [
-     "the grass.",
+     "But then they looked at the grass.",
      "Half was not cut!",
      "It did not look nice.",
-     "So the firefighters"
-    ],
-    [
-     "helped!",
+     "So the firefighters helped!",
      "They cut the rest of the grass!"
     ],
     [
      "The firefighters put a video online.",
      "It showed them cutting the grass.",
-     "Many"
-    ],
-    [
-     "people saw it.",
+     "Many people saw it.",
      "Some shared stories about other kind firefighters!"
     ]
    ],
@@ -60,19 +47,13 @@
     [
      "One time, a man was clearing snow.",
      "But he got sick.",
-     "Firefighters came and"
-    ],
-    [
-     "helped him.",
+     "Firefighters came and helped him.",
      "Then they cleared the rest of the snow!"
     ],
     [
      "Another time, a woman was cooking.",
      "But she got burned.",
-     "Firefighters came and"
-    ],
-    [
-     "helped her.",
+     "Firefighters came and helped her.",
      "Then they did the rest of the cooking!"
     ]
    ],
@@ -83,10 +64,7 @@
     [
      "Firefighters help in emergencies.",
      "And sometimes they help in other ways.",
-     "They"
-    ],
-    [
-     "are kind heroes!"
+     "They are kind heroes!"
     ]
    ],
    "zh": ""
@@ -198,6 +176,5 @@
    "a": 1
   }
  ],
- "rssTitle": "These Kind Heroes Put Out Fires Too",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261109NK.mp3"
+ "show": "nfk"
 }

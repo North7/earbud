@@ -1,10 +1,11 @@
 {
  "date": "2024-05-31",
- "title": "Saving Bananas",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678745/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655275-44100-2-09621f9ff26e6a06.mp3",
  "dur": 325,
  "zh": "全世界每年會吃多少根香蕉呢?十億?不對喔，是1000億! 農夫都會種不同品種的香蕉，但通常只出口一種香蕉到別的國家。這些香蕉又好看又好吃。 有一種疾病會讓香蕉死亡，這讓農夫很擔心，他們努力保護他們的香蕉，但如果香蕉感染疾病，他們也無法阻止。 科學家用各種方法保護香蕉。澳洲的科學家改變香蕉一部份的基因，種出的新品種可以抵抗疾病。 澳洲蕉農還沒開始種新品種的香蕉，他們還在看香蕉會不會又感染。 台灣很久以前就流行過這種疾病。台灣科學家找到可以抵抗的香蕉品種，發現它們的基因不太一樣，這些科學家幫助台灣跟外國的農夫種植。 台灣出產很多香蕉，對香蕉的疾病也有深入研究。 1.    different 不同的 A banana plantation here! 這裡有個香蕉園! What a surprise! 真讓人驚訝! This is a different kind of banana. 這是不同品種的香蕉。 2.    farmer 農夫 They are Japanese bananas. 它們是芭蕉。 How can you tell? 你怎麼看出來的? Oh, my father was a farmer. 我爸爸曾經是農夫。 3.    grow 種植 He grew bananas? 他種香蕉? All kinds of fruit.各種水果。 Bananas, tomatoes, mangoes, papayas, and more. 香蕉番茄芒果木瓜，還有別的。 4.    work 工作 Did you learn how to grow them? 你有沒有學會怎麼種? Yeah, I worked for my father during my vacations. 有，我放假時都替我爸爸做事。 Do you like bananas? 來一起讀單字。 different不同的 farmer農夫 grow種植 work工作",
  "en": "Saving Bananas How many bananas are eaten around the world every year? One billion? No. How about one hundred billion? Yes! Farmers grow many kinds of bananas. But they mostly send one kind to other countries. These bananas look good and taste good when they arrive. Banana farmers are worried. A disease can kill these bananas. Farmers work hard to protect their bananas. But if the disease comes, they can't stop it! Scientists are trying different ways to save these bananas. In Australia, scientists looked at the DNA of these bananas. DNA tells plants and animals how to grow. The scientists changed one part of the DNA. This made a new kind of banana. The disease can't kill it! Australian farmers aren't growing this new banana now. They're waiting to see if the disease comes… In Taiwan, the disease came long ago. Taiwanese scientists look for bananas the disease doesn't kill. Their DNA is a little different. These scientists help farmers grow these bananas here and in other countries. ---------------------------------------------------------------------------------------------------------------- Vocabulary ---------------------------------------------------------------------------------------------------------------- Quiz 1.    How many bananas are eaten every year? a.    100,000 b.    100,000,000 c.    100,000,000,000 2.    What is worrying banana farmers? a.    A banana disease b.    Banana DNA c.    New bananas 3.    What did Australian scientists do? a.    Found bananas the disease didn't kill b.    Made a new banana c.    Helped farmers in other countries Answers: 1.    c 2.    a 3.    b -- Hosting provided by SoundOn",
+ "rssTitle": "Saving Bananas",
+ "title": "Saving Bananas",
  "story": [
   {
    "paras": [
@@ -12,10 +13,7 @@
      "How many bananas are eaten around the world every year?",
      "One billion?",
      "No.",
-     "How"
-    ],
-    [
-     "about one hundred billion?",
+     "How about one hundred billion?",
      "Yes!"
     ]
    ],
@@ -25,10 +23,7 @@
    "paras": [
     [
      "Farmers grow many kinds of bananas.",
-     "But they mostly send one kind to other"
-    ],
-    [
-     "countries.",
+     "But they mostly send one kind to other countries.",
      "These bananas look good and taste good when they arrive."
     ]
    ],
@@ -39,10 +34,7 @@
     [
      "Banana farmers are worried.",
      "A disease can kill these bananas.",
-     "Farmers work"
-    ],
-    [
-     "hard to protect their bananas.",
+     "Farmers work hard to protect their bananas.",
      "But if the disease comes, they can't stop it!"
     ]
    ],
@@ -52,19 +44,10 @@
    "paras": [
     [
      "Scientists are trying different ways to save these bananas.",
-     "In Australia,"
-    ],
-    [
-     "scientists looked at the DNA of these bananas.",
-     "DNA tells plants and animals"
-    ],
-    [
-     "how to grow.",
+     "In Australia, scientists looked at the DNA of these bananas.",
+     "DNA tells plants and animals how to grow.",
      "The scientists changed one part of the DNA.",
-     "This made a new kind"
-    ],
-    [
-     "of banana.",
+     "This made a new kind of banana.",
      "The disease can't kill it!"
     ]
    ],
@@ -74,10 +57,7 @@
    "paras": [
     [
      "Australian farmers aren't growing this new banana now.",
-     "They're waiting to see"
-    ],
-    [
-     "if the disease comes…"
+     "They're waiting to see if the disease comes…"
     ]
    ],
    "zh": "澳洲蕉農還沒開始種新品種的香蕉，他們還在看香蕉會不會又感染。"
@@ -86,15 +66,9 @@
    "paras": [
     [
      "In Taiwan, the disease came long ago.",
-     "Taiwanese scientists look for bananas"
-    ],
-    [
-     "the disease doesn't kill.",
+     "Taiwanese scientists look for bananas the disease doesn't kill.",
      "Their DNA is a little different.",
-     "These scientists"
-    ],
-    [
-     "help farmers grow these bananas here and in other countries."
+     "These scientists help farmers grow these bananas here and in other countries."
     ]
    ],
    "zh": "台灣很久以前就流行過這種疾病。台灣科學家找到可以抵抗的香蕉品種，發現它們的基因不太一樣，這些科學家幫助台灣跟外國的農夫種植。"
@@ -222,6 +196,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Saving Bananas"
+ "show": "nfk"
 }

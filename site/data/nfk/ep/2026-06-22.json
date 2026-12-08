@@ -1,25 +1,21 @@
 {
  "date": "2026-06-22",
- "title": "Pet Walks in Socks",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121695965/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-19%2F684a0b4d-03de-b937-83a7-2f007a24620b.mp3",
  "dur": 334,
  "zh": "高雄一位女子正在過馬路。她推著一台小推車，還帶著她的寵物，一隻穿襪子的陸龜！",
  "en": "One day in Kaohsiung, a car stopped at a red light. A woman was crossing the street. She was pushing a cart. She was walking with her pet. It was a big tortoise! And, it was wearing socks! Huh?!",
+ "rssTitle": "Pet Walks in Socks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260619NK.mp3",
+ "title": "Pet Walks in Socks",
  "story": [
   {
    "paras": [
     [
      "One day in Kaohsiung, a car stopped at a red light.",
-     "A woman was crossing the"
-    ],
-    [
-     "street.",
+     "A woman was crossing the street.",
      "She was pushing a cart.",
      "She was walking with her pet.",
-     "It was a big"
-    ],
-    [
-     "tortoise!",
+     "It was a big tortoise!",
      "And, it was wearing socks!",
      "Huh?!"
     ]
@@ -31,15 +27,9 @@
     [
      "Tortoises live on land.",
      "Some live more than fifty years!",
-     "This tortoise is"
-    ],
-    [
-     "eight years old.",
+     "This tortoise is eight years old.",
      "Four years ago, it was four kilograms.",
-     "Now it is forty"
-    ],
-    [
-     "kilograms!"
+     "Now it is forty kilograms!"
     ]
    ],
    "zh": "陸龜住在陸地上，有些壽命超過五十年。這名女子的陸龜八歲，四年前牠重四公斤，現在已經四十公斤了！"
@@ -49,15 +39,9 @@
     [
      "The tortoise walks a lot.",
      "It walks outside.",
-     "Sometimes it crosses the street"
-    ],
-    [
-     "too slowly.",
+     "Sometimes it crosses the street too slowly.",
      "Then the woman puts it on her cart.",
-     "She gives it a fast ride to"
-    ],
-    [
-     "the other side!"
+     "She gives it a fast ride to the other side!"
     ]
    ],
    "zh": "這隻陸龜常常在戶外散步，有時候牠過馬路的速度實在太慢，主人會把牠抱到推車上，快速推牠過馬路！"
@@ -67,10 +51,7 @@
     [
      "The woman is kind.",
      "She walks for three or four hours with the tortoise.",
-     "They"
-    ],
-    [
-     "do this every day.",
+     "They do this every day.",
      "When the walk is too short, the tortoise cries!"
     ]
    ],
@@ -81,15 +62,9 @@
     [
      "So why does the tortoise wear socks?",
      "Its feet get hurt sometimes.",
-     "Sidewalks"
-    ],
-    [
-     "and streets are hard!",
+     "Sidewalks and streets are hard!",
      "The woman bought many pairs of short socks.",
-     "She puts"
-    ],
-    [
-     "them on the tortoise's feet.",
+     "She puts them on the tortoise's feet.",
      "They keep its feet safe."
     ]
    ],
@@ -100,10 +75,7 @@
     [
      "People love seeing the tortoise.",
      "They stop and take pictures.",
-     "This tortoise"
-    ],
-    [
-     "is a Kaohsiung star!"
+     "This tortoise is a Kaohsiung star!"
     ]
    ],
    "zh": ""
@@ -211,6 +183,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Pet Walks in Socks",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260619NK.mp3"
+ "show": "nfk"
 }

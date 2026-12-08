@@ -1,20 +1,19 @@
 {
  "date": "2025-04-21",
- "title": "Being Bored Can Be Good for You",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101451798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-18%2F0873e052-b371-54a4-a635-5e4e1a8e39da.mp3",
  "dur": 305,
  "zh": "你常感覺無聊嗎? 大部分人不喜歡這種找不到有趣事情的感覺。",
  "en": "Being Bored Can Be Good for You Sometimes you want to do something exciting. But nothing looks fun. That's being bored. People don't like being bored. It doesn't feel good.",
+ "rssTitle": "Being Bored Can Be Good for You",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250418NK.mp3",
+ "title": "Being Bored Can Be Good for You",
  "story": [
   {
    "paras": [
     [
      "Sometimes you want to do something exciting.",
      "But nothing looks fun.",
-     "That's"
-    ],
-    [
-     "being bored.",
+     "That's being bored.",
      "People don't like being bored.",
      "It doesn't feel good."
     ]
@@ -25,10 +24,7 @@
    "paras": [
     [
      "But scientists say being bored can be good for you!",
-     "Your brain looks for"
-    ],
-    [
-     "something to do.",
+     "Your brain looks for something to do.",
      "Maybe you get new ideas!",
      "Maybe you find fun things to do!"
     ]
@@ -40,10 +36,7 @@
     [
      "Do you get bored when something is too easy?",
      "You can make it a game!",
-     "Do it"
-    ],
-    [
-     "faster!",
+     "Do it faster!",
      "Give yourself a little prize when you finish!"
     ]
    ],
@@ -53,10 +46,7 @@
    "paras": [
     [
      "How about when something is too hard?",
-     "You can look for small parts you can"
-    ],
-    [
-     "do.",
+     "You can look for small parts you can do.",
      "Take a break.",
      "Try again.",
      "Ask for help when you need it."
@@ -68,19 +58,10 @@
    "paras": [
     [
      "And do you get bored when you don't know why you are doing something?",
-     "For"
-    ],
-    [
-     "example, at school, maybe you get bored when you don't know why you are"
-    ],
-    [
-     "learning something.",
+     "For example, at school, maybe you get bored when you don't know why you are learning something.",
      "What can you do?",
      "Find out how the lesson helps you.",
-     "This"
-    ],
-    [
-     "can make school more fun!"
+     "This can make school more fun!"
     ]
    ],
    "zh": "要是覺得上學沒有意義所以無聊，你可以去了解課程對自己有什麼幫助，就會覺得有趣了!"
@@ -213,6 +194,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Being Bored Can Be Good for You",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250418NK.mp3"
+ "show": "nfk"
 }

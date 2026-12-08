@@ -1,25 +1,21 @@
 {
  "date": "2025-03-25",
- "title": "These Very Old, Strong, Healthy Fish May Die Out",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100295352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-24%2F15f4aba2-e766-8955-64a6-77b3a6e4cd35.mp3",
  "dur": 338,
  "zh": "你知道有一些魚可以活超過百歲嗎?小鯉牛胭脂魚很巨大，有的有 120 公分長，有的可以重達 36 公斤! 牠們非常長壽。",
  "en": "Did you know some kinds of fish can live for more than 100 years? One is the bigmouth buffalo. They're very big. Some are 120 centimeters long. Some weigh 36 kilograms!",
+ "rssTitle": "These Very Old, Strong, Healthy Fish May Die Out",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250324NK.mp3",
+ "title": "These Very Old, Strong, Healthy Fish May Die Out",
  "story": [
   {
    "paras": [
     [
      "Did you know some kinds of fish can live for more than 100 years?",
-     "One is the"
-    ],
-    [
-     "bigmouth buffalo.",
+     "One is the bigmouth buffalo.",
      "They're very big.",
      "Some are 120 centimeters long.",
-     "Some weigh"
-    ],
-    [
-     "36 kilograms!"
+     "Some weigh 36 kilograms!"
     ]
    ],
    "zh": "你知道有一些魚可以活超過百歲嗎?小鯉牛胭脂魚很巨大，有的有 120公分長，有的可以重達 36 公斤! 牠們非常長壽。"
@@ -28,10 +24,7 @@
    "paras": [
     [
      "These fish live in lakes and rivers in North America.",
-     "And as they get older,"
-    ],
-    [
-     "they get stronger and healthier?!"
+     "And as they get older, they get stronger and healthier?!"
     ]
    ],
    "zh": "這種魚住在北美洲的湖泊跟河流裡，牠們的身體越老越強壯，甚至還會更健康!"
@@ -40,10 +33,7 @@
    "paras": [
     [
      "The ear bone of many kinds of fish shows how old they are.",
-     "It grows a ring"
-    ],
-    [
-     "every year.",
+     "It grows a ring every year.",
      "It's like a tree!",
      "One bigmouth buffalo was 127 years old!"
     ]
@@ -57,16 +47,10 @@
     ],
     [
      "Scientists looked at many bigmouth buffalo.",
-     "But they didn't find the young"
-    ],
-    [
-     "ones.",
+     "But they didn't find the young ones.",
      "Most were 80 years old or older!",
      "Every year, old fish lay eggs.",
-     "Baby"
-    ],
-    [
-     "fish come out.",
+     "Baby fish come out.",
      "But they don't grow up.",
      "Other fish eat them!"
     ]
@@ -86,10 +70,7 @@
    "paras": [
     [
      "Scientists are worried.",
-     "After the old fish die, maybe there won't be any"
-    ],
-    [
-     "bigmouth buffalo!"
+     "After the old fish die, maybe there won't be any bigmouth buffalo!"
     ]
    ],
    "zh": "科學家們擔心這些老魚死掉之後，就再也沒有新的胭脂魚了!我們需要幫助牠們。"
@@ -99,10 +80,7 @@
     [
      "But bigmouth buffalo are important!",
      "We need to save them!",
-     "Maybe they can show"
-    ],
-    [
-     "us how to grow old and stay strong and healthy!"
+     "Maybe they can show us how to grow old and stay strong and healthy!"
     ]
    ],
    "zh": ""
@@ -226,6 +204,5 @@
    "a": 2
   }
  ],
- "rssTitle": "These Very Old, Strong, Healthy Fish May Die Out",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250324NK.mp3"
+ "show": "nfk"
 }

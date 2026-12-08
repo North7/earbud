@@ -1,10 +1,12 @@
 {
  "date": "2025-04-08",
- "title": "Turning Driftwood into Useful Things",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100949681/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-7%2Fd10b71f6-f536-0a73-b6b9-5f5f608b357a.mp3",
  "dur": 321,
  "zh": "去年四月到現在，花蓮很多的樹，都因為大地震跟颱風倒下，被雨水或是風帶到海裡，成了漂流木!",
  "en": "Hualien has been hit by some big earthquakes and typhoons since last April. They made trees fall down! They also made trees break into smaller pieces of wood. The wind pushed the wood into the ocean. There, it became driftwood!",
+ "rssTitle": "Turning Driftwood into Useful Things",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250407NK.mp3",
+ "title": "Turning Driftwood into Useful Things",
  "story": [
   {
    "paras": [
@@ -13,10 +15,7 @@
     ],
     [
      "They made trees fall down!",
-     "They also made trees break into smaller pieces of"
-    ],
-    [
-     "wood.",
+     "They also made trees break into smaller pieces of wood.",
      "The wind pushed the wood into the ocean.",
      "There, it became driftwood!"
     ]
@@ -27,10 +26,7 @@
    "paras": [
     [
      "Now there is too much driftwood on Hualien's beaches.",
-     "One typhoon left 13,000"
-    ],
-    [
-     "tons of it!",
+     "One typhoon left 13,000 tons of it!",
      "People go to the beaches to take pictures of it!"
     ]
    ],
@@ -40,10 +36,7 @@
    "paras": [
     [
      "But so much driftwood is not good for the beaches.",
-     "People can take big pieces"
-    ],
-    [
-     "to make furniture or art.",
+     "People can take big pieces to make furniture or art.",
      "But what about all the small driftwood?"
     ]
    ],
@@ -66,15 +59,9 @@
     [
      "When this happens, the wood becomes hard, black, and gray.",
      "It's charcoal!",
-     "It"
-    ],
-    [
-     "can help plants grow.",
+     "It can help plants grow.",
      "Farmers are using it on their land.",
-     "It can also be used"
-    ],
-    [
-     "to make homes for fish and other ocean animals!"
+     "It can also be used to make homes for fish and other ocean animals!"
     ]
    ],
    "zh": "木頭燃燒會成為灰黑色的木炭，農夫可以撒在土地上，幫助植物生長!還可以當成海底生物和小魚的家!"
@@ -82,10 +69,7 @@
   {
    "paras": [
     [
-     "Scientists are making useful things for the land and the ocean from"
-    ],
-    [
-     "driftwood!",
+     "Scientists are making useful things for the land and the ocean from driftwood!",
      "One day Hualien's beaches will be clean and beautiful again!"
     ]
    ],
@@ -202,6 +186,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Turning Driftwood into Useful Things",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250407NK.mp3"
+ "show": "nfk"
 }

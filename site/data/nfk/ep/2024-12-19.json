@@ -1,25 +1,21 @@
 {
  "date": "2024-12-19",
- "title": "What Will Be the Toys of the Year?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95988098/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-18%2F55be4153-5a0e-db26-e711-3b38a19899fb.mp3",
  "dur": 311,
  "zh": "發明新的玩具聽起來很有趣，但其實不簡單。發明家要思考玩具會不會太難?小朋友會喜歡嗎?",
  "en": "What Will Be the Toys of the Year? Making a new toy sounds fun. But it's hard to do. Inventors think about the toy. They think about the kids who will play with it. Is the toy too easy or too hard for the kids?",
+ "rssTitle": "What Will Be the Toys of the Year?",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241218NK.mp3",
+ "title": "What Will Be the Toys of the Year?",
  "story": [
   {
    "paras": [
     [
      "Making a new toy sounds fun.",
      "But it's hard to do.",
-     "Inventors think about the"
-    ],
-    [
-     "toy.",
+     "Inventors think about the toy.",
      "They think about the kids who will play with it.",
-     "Is the toy too easy or"
-    ],
-    [
-     "too hard for the kids?"
+     "Is the toy too easy or too hard for the kids?"
     ]
    ],
    "zh": "發明新的玩具聽起來很有趣，但其實不簡單。發明家要思考玩具會不會太難?小朋友會喜歡嗎?"
@@ -28,10 +24,7 @@
    "paras": [
     [
      "Inventors make one sample of their toy.",
-     "They take the sample to kids to play"
-    ],
-    [
-     "with.",
+     "They take the sample to kids to play with.",
      "Do kids like it?",
      "Then the inventor tests the toy.",
      "Does it break easily?"
@@ -46,15 +39,9 @@
    "paras": [
     [
      "When there are no more problems, a toy factory makes a lot of the toy.",
-     "Then"
-    ],
-    [
-     "the inventor needs to sell them!",
+     "Then the inventor needs to sell them!",
      "Phew!",
-     "It takes lots of work to make a new"
-    ],
-    [
-     "toy!",
+     "It takes lots of work to make a new toy!",
      "But... maybe kids around the world will play with it!"
     ]
    ],
@@ -64,10 +51,7 @@
    "paras": [
     [
      "Every year, toy inventors hope their toy gets a Toy Foundation award.",
-     "Toys"
-    ],
-    [
-     "that get the most votes win.",
+     "Toys that get the most votes win.",
      "Everyone can vote on the foundation's website."
     ]
    ],
@@ -77,13 +61,7 @@
    "paras": [
     [
      "You can vote for sixteen kinds of toys.",
-     "There are action figures, stuffed"
-    ],
-    [
-     "animals, toys that help you make things your own way, toys that teach, and"
-    ],
-    [
-     "more!"
+     "There are action figures, stuffed animals, toys that help you make things your own way, toys that teach, and more!"
     ]
    ],
    "zh": "你可以決定你最喜歡的可動公仔、絨毛玩具、帶你動手做東西的玩具等等，總共有 16個種類可以選!"
@@ -208,6 +186,5 @@
    "a": 0
   }
  ],
- "rssTitle": "What Will Be the Toys of the Year?",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241218NK.mp3"
+ "show": "nfk"
 }

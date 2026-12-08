@@ -1,10 +1,11 @@
 {
  "date": "2024-11-29",
- "title": "Electric YouBikes Are Here!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95080809/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-28%2Fb6592f4d-875a-1dad-5785-68274b4ac147.mp3",
  "dur": 313,
  "zh": "YouBike 是共享腳踏車，它們不只便宜又超方便，是大家的最愛!",
  "en": "YouBikes are shared bicycles. They are great! They are cheap and easy to use. They are easy to find!",
+ "rssTitle": "Electric YouBikes Are Here!",
+ "title": "Electric YouBikes Are Here!",
  "story": [
   {
    "paras": [
@@ -24,10 +25,7 @@
     [
      "YouBikes are better now.",
      "Some YouBikes are e-bikes.",
-     "E-bikes are electric"
-    ],
-    [
-     "bikes.",
+     "E-bikes are electric bikes.",
      "They have motors."
     ]
    ],
@@ -37,19 +35,13 @@
    "paras": [
     [
      "YouBike e-bikes are on the streets now.",
-     "They are in many cities, from Taipei"
-    ],
-    [
-     "to Pingtung!",
+     "They are in many cities, from Taipei to Pingtung!",
      "YouBikes with no motors are yellow.",
      "YouBike e-bikes are orange."
     ],
     [
      "They are heavier than the yellow bikes.",
-     "That's because they have a motor and"
-    ],
-    [
-     "a battery."
+     "That's because they have a motor and a battery."
     ]
    ],
    "zh": "E-bike 現在從台北到屏東都有! 它們是橘色的，因為它們有電池跟馬達，所以比一般YouBike 還要重。"
@@ -59,10 +51,7 @@
     [
      "The e-bikes need help.",
      "People have to push the pedals with their feet.",
-     "That's"
-    ],
-    [
-     "okay.",
+     "That's okay.",
      "Pedaling a bike is good exercise.",
      "But the e-bikes make pedaling easier."
     ],
@@ -77,10 +66,7 @@
    "paras": [
     [
      "The YouBike e-bikes can't go as fast as cars or scooters.",
-     "They can go up to"
-    ],
-    [
-     "twenty kilometers an hour.",
+     "They can go up to twenty kilometers an hour.",
      "But then the electric power stops!",
      "That's okay."
     ],
@@ -211,6 +197,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Electric YouBikes Are Here!"
+ "show": "nfk"
 }

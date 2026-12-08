@@ -1,10 +1,11 @@
 {
  "date": "2025-04-07",
- "title": "Taiwan's Tallest Tree & New Dinosaur in Mongolia",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/100729010/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-2%2F2e5003c1-e98a-6932-a314-2c0a802cef5d.mp3",
  "dur": 509,
  "zh": "",
  "en": "Hi there, it's time for another episode of News Bites. In today's news: Taiwan's tallest tree, and a new dinosaur with super long claws.",
+ "rssTitle": "Taiwan's Tallest Tree & New Dinosaur in Mongolia",
+ "title": "Taiwan's Tallest Tree & New Dinosaur in Mongolia",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Allie Highsmith."
     ],
     [
-     "In today's news: Taiwan's tallest tree, and a new dinosaur with super long"
-    ],
-    [
-     "claws."
+     "In today's news: Taiwan's tallest tree, and a new dinosaur with super long claws."
     ],
     [
      "Stay tuned for those stories."
@@ -147,10 +145,7 @@
      "Well, trees are super important!"
     ],
     [
-     "But some of Taiwan's tallest trees are disappearing, and we don't want that"
-    ],
-    [
-     "to happen!"
+     "But some of Taiwan's tallest trees are disappearing, and we don't want that to happen!"
     ],
     [
      "Next time you're outside, try to find the biggest tree near your home!"
@@ -212,10 +207,7 @@
      "One of them is about as long as a piece of A4 paper."
     ],
     [
-     "The Duonychus tsogtbaatari was part of a family of dinosaurs that included"
-    ],
-    [
-     "the T-Rex."
+     "The Duonychus tsogtbaatari was part of a family of dinosaurs that included the T-Rex."
     ],
     [
      "But this two-clawed dino wasn't a fierce predator (兇猛的掠食者)."
@@ -240,10 +232,7 @@
      "Experts think the dinosaur used its big claws to protect itself."
     ],
     [
-     "And the curved (彎曲的) claws also helped the dino grab tree branches and"
-    ],
-    [
-     "munch on plants."
+     "And the curved (彎曲的) claws also helped the dino grab tree branches and munch on plants."
     ],
     [
      "Scientists say they're a little like the claws of a sloth (樹懶)."
@@ -299,10 +288,7 @@
      "Scientists may have just found a new dinosaur."
     ],
     [
-     "Scientists found the bones of the Duonychus tsogtbaatari in the Gobi Desert,"
-    ],
-    [
-     "in Mongolia."
+     "Scientists found the bones of the Duonychus tsogtbaatari in the Gobi Desert, in Mongolia."
     ],
     [
      "This dinosaur was about 3 meters tall."
@@ -334,10 +320,7 @@
      "And....."
     ],
     [
-     "13- year-old Riyana from Kaohsiung's Gangshan Junior High School shares some"
-    ],
-    [
-     "cultural knowledge."
+     "13- year-old Riyana from Kaohsiung's Gangshan Junior High School shares some cultural knowledge."
     ],
     [
      "*******"
@@ -346,13 +329,7 @@
      "And that's all for today's episode."
     ],
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Tasty Tidbit to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -373,6 +350,5 @@
  "quiz": [],
  "zhSum": "台灣難波萬\"大安溪倚天劍\"／巨爪新恐龍在蒙古出土",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan's Tallest Tree & New Dinosaur in Mongolia"
+ "show": "nb"
 }

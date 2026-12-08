@@ -1,19 +1,17 @@
 {
  "date": "2024-11-06",
- "title": "Taiwan's Giant Trees Need Help",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93995040/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-5%2F4f8ee22f-4d1e-1571-5cb8-d77e7226b149.mp3",
  "dur": 318,
  "zh": "在台灣的山上，科學家正在攀爬一棵巨大的樹。這棵樹有 67 公尺高，就像 20 層樓那麼高!",
  "en": "Taiwan's Giant Trees Need Help On a mountain in Taiwan, a scientist climbs a giant tree. It is 67 meters tall. That's as tall as a 20-story building!",
+ "rssTitle": "Taiwan's Giant Trees Need Help",
+ "title": "Taiwan's Giant Trees Need Help",
  "story": [
   {
    "paras": [
     [
      "On a mountain in Taiwan, a scientist climbs a giant tree.",
-     "It is 67 meters"
-    ],
-    [
-     "tall.",
+     "It is 67 meters tall.",
      "That's as tall as a 20-story building!"
     ]
    ],
@@ -27,10 +25,7 @@
     ],
     [
      "Mountain forests were full of giant trees.",
-     "But for a long time, people cut"
-    ],
-    [
-     "them down for wood.",
+     "But for a long time, people cut them down for wood.",
      "Now they cannot cut them."
     ]
    ],
@@ -40,10 +35,7 @@
    "paras": [
     [
      "There are about one thousand giant trees now.",
-     "But some of these trees are"
-    ],
-    [
-     "dying!"
+     "But some of these trees are dying!"
     ]
    ],
    "zh": "台灣大概有 1000 棵巨大樹木，但有一些已經快死掉了!"
@@ -65,15 +57,9 @@
     [
      "Now scientists are studying the trees.",
      "They climb up the trees.",
-     "They see if"
-    ],
-    [
-     "the trees are growing bigger.",
+     "They see if the trees are growing bigger.",
      "But they don't climb all the giant trees!",
-     "They"
-    ],
-    [
-     "also use radar and drones."
+     "They also use radar and drones."
     ]
    ],
    "zh": "科學家會爬到樹上檢查樹木的狀況，但他們並不是爬上所有的大樹！他們還會使用雷達跟無人機來協助。"
@@ -82,10 +68,7 @@
    "paras": [
     [
      "Scientists think climate change is making some of these trees die.",
-     "Trees are"
-    ],
-    [
-     "strong.",
+     "Trees are strong.",
      "But climate change is happening too fast for them."
     ]
    ],
@@ -96,10 +79,7 @@
     [
      "These giant trees need our help.",
      "How can we help?",
-     "We need to slow down"
-    ],
-    [
-     "climate change.",
+     "We need to slow down climate change.",
      "Then these trees can keep growing for many more years!"
     ]
    ],
@@ -216,6 +196,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Taiwan's Giant Trees Need Help"
+ "show": "nfk"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2026-05-04",
- "title": "Woman Finds Surprise in Egg Tart",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119268308/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-30%2F30c6001a-d894-0c4f-778e-378b6d7616f2.mp3",
  "dur": 324,
  "zh": "蛋塔味道香甜，每年大家會吃掉好幾百萬個蛋塔！但是高雄一位女士卻沒有吃到。",
  "en": "Egg tarts are delicious. Millions and millions are eatenevery year! But a woman in Kaohsiung did not eat hers.",
+ "rssTitle": "Woman Finds Surprise in Egg Tart",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260501NK.mp3",
+ "title": "Woman Finds Surprise in Egg Tart",
  "story": [
   {
    "paras": [
     [
      "Egg tarts are delicious.",
      "Millions and millions are eaten every year!",
-     "But a"
-    ],
-    [
-     "woman in Kaohsiung did not eat hers."
+     "But a woman in Kaohsiung did not eat hers."
     ]
    ],
    "zh": "蛋塔味道香甜，每年大家會吃掉好幾百萬個蛋塔！但是高雄一位女士卻沒有吃到。"
@@ -24,17 +23,11 @@
     [
      "The woman bought some egg tarts from a restaurant.",
      "She took them home.",
-     "They"
-    ],
-    [
-     "were cold."
+     "They were cold."
     ],
     [
      "Her family told her to microwave them.",
-     "They taste better when they are hot,"
-    ],
-    [
-     "right?"
+     "They taste better when they are hot, right?"
     ]
    ],
    "zh": "女士在一家店買了蛋塔，帶回家後發現已經冷掉了。家人說她可以用微波爐加熱，熱熱的蛋塔比較好吃！"
@@ -48,10 +41,7 @@
     [
      "Then, she saw something black on it.",
      "She broke it into two pieces.",
-     "And she"
-    ],
-    [
-     "pulled out a battery!"
+     "And she pulled out a battery!"
     ]
    ],
    "zh": "但她實在太餓了，想馬上把蛋塔吃掉，竟然拉出整顆電池！"
@@ -60,9 +50,7 @@
    "paras": [
     [
      "Batteries can hurt our stomachs.",
-     "And they can start fires in microwave ovens."
-    ],
-    [
+     "And they can start fires in microwave ovens.",
      "Batteries can explode in them too!"
     ]
    ],
@@ -76,10 +64,7 @@
     [
      "A restaurant cook was making some egg tarts.",
      "The cook used a timer.",
-     "It fell"
-    ],
-    [
-     "on the tarts.",
+     "It fell on the tarts.",
      "The battery from the timer went into one!"
     ]
    ],
@@ -89,10 +74,7 @@
    "paras": [
     [
      "The restaurant's rules say to throw away food when something falls in it.",
-     "But"
-    ],
-    [
-     "the cook did not throw away the egg tarts."
+     "But the cook did not throw away the egg tarts."
     ]
    ],
    "zh": "店裡規定，有東西掉進食物裡就要丟掉。但那位廚師沒有把蛋塔丟掉！"
@@ -102,10 +84,7 @@
     [
      "The woman was lucky!",
      "She did not eat the egg tart.",
-     "And she did not microwave"
-    ],
-    [
-     "it!"
+     "And she did not microwave it!"
     ]
    ],
    "zh": ""
@@ -209,6 +188,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Woman Finds Surprise in Egg Tart",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260501NK.mp3"
+ "show": "nfk"
 }

@@ -1,26 +1,22 @@
 {
  "date": "2026-05-14",
- "title": "Small Town to Get University",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119926854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-13%2F4ba3256d-b1fb-b3b4-3258-b2fe5106d007.mp3",
  "dur": 318,
  "zh": "因紐特人是原住民，他們有自己的語言和生活方式。他們住在天寒地凍的地方，以捕魚跟打獵維生。",
  "en": "Inuit are Indigenous peoples. They have their own language. They have their own ways of doing things. They hunt. They fish. And they live in very, very cold places.",
+ "rssTitle": "Small Town to Get University",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260513NK.mp3",
+ "title": "Small Town to Get University",
  "story": [
   {
    "paras": [
     [
      "Inuit are Indigenous peoples.",
      "They have their own language.",
-     "They have their"
-    ],
-    [
-     "own ways of doing things.",
+     "They have their own ways of doing things.",
      "They hunt.",
      "They fish.",
-     "And they live in very, very"
-    ],
-    [
-     "cold places."
+     "And they live in very, very cold places."
     ]
    ],
    "zh": "因紐特人是原住民，他們有自己的語言和生活方式。他們住在天寒地凍的地方，以捕魚跟打獵維生。"
@@ -29,16 +25,10 @@
    "paras": [
     [
      "Many Inuit live in north Canada.",
-     "Inuit have lived there for thousands of"
-    ],
-    [
-     "years.",
+     "Inuit have lived there for thousands of years.",
      "The north is mostly ice and snow.",
      "Polar bears live there!",
-     "Winters are"
-    ],
-    [
-     "very long and dark."
+     "Winters are very long and dark."
     ]
    ],
    "zh": "因紐特人已經在加拿大的北方生活了好幾千年。那裡的冬天漫長而黑暗，四周都是冰雪，還有北極熊！"
@@ -48,14 +38,8 @@
     [
      "Students there leave home to go to university.",
      "They go south to a city.",
-     "But a"
-    ],
-    [
-     "new Inuit university will open in four years!",
-     "It will be in a small Inuit"
-    ],
-    [
-     "town in the north."
+     "But a new Inuit university will open in four years!",
+     "It will be in a small Inuit town in the north."
     ]
    ],
    "zh": "當地的學生如果要上大學，通常要離開家鄉，到南方的城市去。不過，四年後將會有一所新的因紐特大學！這所大學位於北方一個小小的因紐特鎮。"
@@ -64,10 +48,7 @@
    "paras": [
     [
      "One hundred students will study there.",
-     "They will learn about Inuit ways and"
-    ],
-    [
-     "language."
+     "They will learn about Inuit ways and language."
     ]
    ],
    "zh": "這所大學會有一百多名學生，在那裏學習因紐特的生活方式跟語言。"
@@ -77,10 +58,7 @@
     [
      "The small town is getting ready.",
      "It has to plan carefully.",
-     "There are no roads"
-    ],
-    [
-     "to the town!",
+     "There are no roads to the town!",
      "Everything comes by plane!"
     ]
    ],
@@ -91,14 +69,8 @@
     [
      "People in the town are excited.",
      "This university is very important.",
-     "Students"
-    ],
-    [
-     "from other places will learn about the Inuit.",
-     "And Inuit students will be able"
-    ],
-    [
-     "to study near their home!"
+     "Students from other places will learn about the Inuit.",
+     "And Inuit students will be able to study near their home!"
     ]
    ],
    "zh": ""
@@ -218,6 +190,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Small Town to Get University",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260513NK.mp3"
+ "show": "nfk"
 }

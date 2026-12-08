@@ -1,19 +1,18 @@
 {
  "date": "2025-06-04",
- "title": "Trees and Forests Move",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103597051/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-3%2F494d8b24-06e3-8534-6560-897b75508cd0.mp3",
  "dur": 334,
  "zh": "南美洲有一棵樹的樹根突出地面，像是章魚腳，甚至有人說它會走路!",
  "en": "In South America, a tree's roots grow above the ground. They look like octopus legs. Some people say the tree walks! Is that true?",
+ "rssTitle": "Trees and Forests Move",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250603NK.mp3",
+ "title": "Trees and Forests Move",
  "story": [
   {
    "paras": [
     [
      "In South America, a tree's roots grow above the ground.",
-     "They look like"
-    ],
-    [
-     "octopus legs.",
+     "They look like octopus legs.",
      "Some people say the tree walks!",
      "Is that true?"
     ]
@@ -25,10 +24,7 @@
     [
      "In movies, trees can run and dance.",
      "Sometimes they fight!",
-     "Real trees move,"
-    ],
-    [
-     "but not like that."
+     "Real trees move, but not like that."
     ]
    ],
    "zh": "電影裡的樹會跳舞、跑步，甚至打架，真正的樹做不到，但它們也會移動!"
@@ -65,14 +61,8 @@
      "Trees can't walk.",
      "No.",
      "But forests can move!",
-     "Wind, birds, and other animals"
-    ],
-    [
-     "carry tree seeds to new places.",
-     "After a long time, those seeds grow into new"
-    ],
-    [
-     "trees.",
+     "Wind, birds, and other animals carry tree seeds to new places.",
+     "After a long time, those seeds grow into new trees.",
      "Slowly, forests move."
     ]
    ],
@@ -82,15 +72,9 @@
    "paras": [
     [
      "Now the Earth is getting warmer.",
-     "Some trees can't live in the same place"
-    ],
-    [
-     "anymore.",
+     "Some trees can't live in the same place anymore.",
      "So people plant them in better places.",
-     "This helps the trees grow"
-    ],
-    [
-     "better.",
+     "This helps the trees grow better.",
      "Slowly, forests move."
     ]
    ],
@@ -101,10 +85,7 @@
     [
      "Trees don't walk.",
      "They don't run, dance, or fight like in the movies.",
-     "But"
-    ],
-    [
-     "they move.",
+     "But they move.",
      "Yes.",
      "Slowly, they move together as a forest!"
     ]
@@ -218,6 +199,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Trees and Forests Move",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250603NK.mp3"
+ "show": "nfk"
 }

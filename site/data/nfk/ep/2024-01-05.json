@@ -1,10 +1,11 @@
 {
  "date": "2024-01-05",
- "title": "NASA's Super-Quiet Supersonic Jet",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678790/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655327-44100-2-7e3d1259b0f63a6d.mp3",
  "dur": 318,
  "zh": "這是聲爆，當物體移動的速度比聲音快就會發生聲爆。 聲音在空氣中傳得很快，飛機也是這樣。最快的飛機是噴射機，超音速噴射機比聲音還要快。 最有名的超音速噴射機是協和號客機，協和號只需要花三個半小時就可以從倫敦飛到紐約，是普通噴射機的一半。 協和號其中的一個問題是聲爆太吵了，大家不喜歡。 美國太空總署正在製造新型的超音速噴射機，聲音很小，叫做 X-59。 太空總署說這款飛機從紐約到倫敦只需要一個半小時! 比協和號更快! 超音速噴射機的聲音太吵，美國太空總署正在改善。 1.    fast 快的 Wow, that was fast! 哇，飛得好快! Yeah, so cool! 對啊，好酷 ! What kind of fighter jets are they? 那是哪一種噴射戰機? I think they're F-16. 我想是F-16. 2.    airplane 飛機 They're so much faster than an airplane. 它們比飛機快多了。 It's because they're much smaller. 因為它小很多。 3.    supersonic 超音速 They can go supersonic as well.它們也可以超音速飛行。 I hope they do that now. 我希望它們現在就那樣飛。 I can't wait for the sonic boom. 我等不及要聽聲爆了。 4.    loud 大聲的 It'll be so loud that you have to cover your ears. 那聲音會大到你得遮住耳朵。 Really? How exciting! 真的嗎? 好興奮! 今天的單字很有趣。 fast快的 airplane飛機 supersonic超音速 loud大聲的",
  "en": "NASA's Super-Quiet Supersonic Jet Let's have a quick quiz! Listen: what's this? This sound is a sonic boom. It happens when something moves faster than the speed of sound! Sound moves very fast through the air. Airplanes do too. The fastest airplanes are jets. Some jets fly faster than sound! They're supersonic jets. One of the most famous supersonic jets was the Concorde. Most airplanes take seven hours to fly from London to New York. The Concorde did it in three and a half hours! One problem with the Concorde was the sonic boom. It was too loud! People didn't like it. NASA is the space agency of the USA. Now, NASA is making a new, very quiet supersonic jet! It's called the X-59. NASA says the X-59 can fly from New York to London in one and a half hours! That's much faster than the Concorde! And the sonic boom is now a little sonic thump. The X-59 is a new start for much faster, much quieter flights! ________________________________________ Vocabulary ________________________________________ Quiz 1.    What happens when something moves faster than sound? a.    Thunder b.    An explosion c.    A sonic boom 2.    What kind of airplane was the Concorde? a.    A super-quiet jet b.    A superhero jet c.    A supersonic jet 3.    In how many hours can the X-59 fly from New York to London? a.    Seven hours b.    Three and a half hours c.    One and a half hours Answers: 1.    c 2.    c 3.    c -- Hosting provided by SoundOn",
+ "rssTitle": "NASA's Super-Quiet Supersonic Jet",
+ "title": "NASA's Super-Quiet Supersonic Jet",
  "story": [
   {
    "paras": [
@@ -14,10 +15,7 @@
     ],
     [
      "This sound is a sonic boom.",
-     "It happens when something moves faster than the"
-    ],
-    [
-     "speed of sound!"
+     "It happens when something moves faster than the speed of sound!"
     ]
    ],
    "zh": "這是聲爆，當物體移動的速度比聲音快就會發生聲爆。"
@@ -27,10 +25,7 @@
     [
      "Sound moves very fast through the air.",
      "Airplanes do too.",
-     "The fastest"
-    ],
-    [
-     "airplanes are jets.",
+     "The fastest airplanes are jets.",
      "Some jets fly faster than sound!",
      "They're supersonic jets."
     ]
@@ -41,14 +36,8 @@
    "paras": [
     [
      "One of the most famous supersonic jets was the Concorde.",
-     "Most airplanes take"
-    ],
-    [
-     "seven hours to fly from London to New York.",
-     "The Concorde did it in three and"
-    ],
-    [
-     "a half hours!"
+     "Most airplanes take seven hours to fly from London to New York.",
+     "The Concorde did it in three and a half hours!"
     ]
    ],
    "zh": "最有名的超音速噴射機是協和號客機，協和號只需要花三個半小時就可以從倫敦飛到紐約，是普通噴射機的一半。"
@@ -58,10 +47,7 @@
     [
      "One problem with the Concorde was the sonic boom.",
      "It was too loud!",
-     "People"
-    ],
-    [
-     "didn't like it."
+     "People didn't like it."
     ]
    ],
    "zh": "協和號其中的一個問題是聲爆太吵了，大家不喜歡。"
@@ -70,10 +56,7 @@
    "paras": [
     [
      "NASA is the space agency of the USA.",
-     "Now, NASA is making a new, very quiet"
-    ],
-    [
-     "supersonic jet!",
+     "Now, NASA is making a new, very quiet supersonic jet!",
      "It's called the X-59."
     ]
    ],
@@ -82,14 +65,9 @@
   {
    "paras": [
     [
-     "NASA says the X-59 can fly from New York to London in one and a half hours!"
-    ],
-    [
+     "NASA says the X-59 can fly from New York to London in one and a half hours!",
      "That's much faster than the Concorde!",
-     "And the sonic boom is now a little"
-    ],
-    [
-     "sonic thump."
+     "And the sonic boom is now a little sonic thump."
     ]
    ],
    "zh": "太空總署說這款飛機從紐約到倫敦只需要一個半小時! 比協和號更快!"
@@ -225,6 +203,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "NASA's Super-Quiet Supersonic Jet"
+ "show": "nfk"
 }

@@ -1,292 +1,66 @@
 {
  "date": "2026-11-27",
- "title": "Scientist Helps Others With Trash",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130145500/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2Fc6f2961f-2762-6d4b-fc14-875bd16469a6.mp3",
  "dur": 331,
  "zh": "",
  "en": "We throw away A LOT of trash every day. After we throw it away, we do not like to see it. We do not like to smell it. Yuck! And most of us do not like to think about it. But we are lucky. Some people and companies think about trash! They want to turn it into good things. They do this to help the environment. But sometimes they need some help.",
+ "rssTitle": "Scientist Helps Others with Trash",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261126NK.mp3",
+ "title": "Scientist Helps Others With Trash",
  "story": [
   {
    "paras": [
     [
      "We throw away A LOT of trash every day.",
-     "After we throw it away, we do not"
-    ],
-    [
-     "like to see it.",
+     "After we throw it away, we do not like to see it.",
      "We do not like to smell it.",
      "Yuck!",
-     "And most of us do not like"
-    ],
-    [
-     "to think about it."
+     "And most of us do not like to think about it."
     ],
     [
      "But we are lucky.",
      "Some people and companies think about trash!",
-     "They want to"
-    ],
-    [
-     "turn it into good things.",
+     "They want to turn it into good things.",
      "They do this to help the environment.",
-     "But sometimes"
-    ],
-    [
-     "they need some help."
+     "But sometimes they need some help."
     ],
     [
      "A scientist knows a lot about trash.",
-     "She helps these people and companies."
-    ],
-    [
+     "She helps these people and companies.",
      "They have great ideas about trash.",
-     "But some need money to keep working on"
-    ],
-    [
-     "their ideas.",
-     "Some need one kind of trash."
-    ],
-    [
+     "But some need money to keep working on their ideas.",
+     "Some need one kind of trash.",
      "Some need other things.",
      "She finds the things they need."
     ],
     [
      "One man works with food trash.",
      "He does this at home after work.",
-     "He turns food"
-    ],
-    [
-     "trash into paper and wood!",
+     "He turns food trash into paper and wood!",
      "He says growing a tree takes 75 years.",
-     "But making"
-    ],
-    [
-     "his paper and wood takes one week."
-    ],
-    [
+     "But making his paper and wood takes one week.",
      "The scientist finds buyers for his paper and wood."
     ],
     [
      "The scientist also works with a trash company.",
-     "It recycles 70% of the trash"
-    ],
-    [
-     "it gets!",
+     "It recycles 70% of the trash it gets!",
      "It makes some good things from it.",
      "One is a kind of charcoal.",
-     "It is"
-    ],
-    [
-     "made from plant waste.",
+     "It is made from plant waste.",
      "It is used for farms and gardens.",
-     "It helps plants"
-    ],
-    [
-     "grow!"
+     "It helps plants grow!"
     ],
     [
      "The scientist also helps farmers and companies work with each other.",
-     "Then"
-    ],
-    [
-     "they can find more ways to turn trash into good things!"
+     "Then they can find more ways to turn trash into good things!"
     ],
     [
      "But... the scientist and the others cannot work with ALL of our trash.",
-     "We"
-    ],
-    [
-     "need to help too.",
+     "We need to help too.",
      "So let’s recycle more and make less trash!"
     ]
    ],
-   "zh": "",
-   "t": [
-    [
-     15.84,
-     28.99
-    ],
-    [
-     31.73,
-     32.97,
-     35.39,
-     37.81
-    ],
-    [
-     40.39
-    ],
-    [
-     42.57,
-     45.27,
-     49.05
-    ],
-    [
-     50.11,
-     52.95,
-     56.55
-    ],
-    [
-     57.61
-    ],
-    [
-     59.51,
-     64.07
-    ],
-    [
-     68.21,
-     71.87
-    ],
-    [
-     75.05,
-     76.59
-    ],
-    [
-     80.19,
-     82.97
-    ],
-    [
-     85.37,
-     89.65,
-     93.01
-    ],
-    [
-     94.29,
-     97.85,
-     103.57
-    ],
-    [
-     104.55
-    ],
-    [
-     108.87
-    ],
-    [
-     112.87,
-     118.61
-    ],
-    [
-     122.23,
-     123.77,
-     126.91,
-     130.01
-    ],
-    [
-     130.41,
-     132.97,
-     136.57
-    ],
-    [
-     137.73
-    ],
-    [
-     138.25,
-     145.03
-    ],
-    [
-     145.43
-    ],
-    [
-     151.93,
-     158.93
-    ],
-    [
-     159.27,
-     161.09
-    ]
-   ],
-   "e": [
-    [
-     28.72,
-     31.73
-    ],
-    [
-     32.97,
-     35.39,
-     37.81,
-     40.39
-    ],
-    [
-     42.0
-    ],
-    [
-     44.84,
-     48.72,
-     50.11
-    ],
-    [
-     52.76,
-     56.02,
-     57.61
-    ],
-    [
-     59.51
-    ],
-    [
-     63.6,
-     67.36
-    ],
-    [
-     71.52,
-     75.05
-    ],
-    [
-     76.22,
-     79.76
-    ],
-    [
-     82.5,
-     85.37
-    ],
-    [
-     89.24,
-     92.54,
-     94.29
-    ],
-    [
-     97.42,
-     103.04,
-     104.55
-    ],
-    [
-     108.54
-    ],
-    [
-     112.87
-    ],
-    [
-     118.12,
-     122.23
-    ],
-    [
-     123.5,
-     126.91,
-     129.62,
-     130.51
-    ],
-    [
-     132.66,
-     136.14,
-     137.73
-    ],
-    [
-     138.25
-    ],
-    [
-     144.8,
-     145.53
-    ],
-    [
-     151.6
-    ],
-    [
-     158.64,
-     159.43
-    ],
-    [
-     160.94,
-     166.64
-    ]
-   ]
+   "zh": ""
   }
  ],
  "vocab": {
@@ -308,8 +82,7 @@
       "en": "it into something useful.",
       "zh": "有科學家想把它變成有用的東西。"
      }
-    ],
-    "t": 173.09
+    ]
    },
    {
     "word": "paper",
@@ -323,8 +96,7 @@
       "en": "Not quite. But something like paper.",
       "zh": "不，比如說紙。"
      }
-    ],
-    "t": 194.25
+    ]
    },
    {
     "word": "way",
@@ -342,8 +114,7 @@
       "en": "things.",
       "zh": "可以，科學家經常用驚人的辦法做出新東西。"
      }
-    ],
-    "t": 206.65
+    ]
    },
    {
     "word": "do",
@@ -361,8 +132,7 @@
       "en": "",
       "zh": "我們來複習單字。turn into改變成 paper紙張 way方式 do做"
      }
-    ],
-    "t": 223.95
+    ]
    }
   ]
  },
@@ -374,8 +144,7 @@
     "They think trash smells bad.",
     "They need money."
    ],
-   "a": 0,
-   "t": 261.43
+   "a": 0
   },
   {
    "q": "What is the man making from trash?",
@@ -384,8 +153,7 @@
     "Paper",
     "Trees"
    ],
-   "a": 1,
-   "t": 271.84
+   "a": 1
   },
   {
    "q": "What does the company's charcoal do?",
@@ -394,11 +162,8 @@
     "Recycle food",
     "Help plants grow"
    ],
-   "a": 2,
-   "t": 282.2
+   "a": 2
   }
  ],
- "rssTitle": "Scientist Helps Others with Trash",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261126NK.mp3",
- "aligned": 0.921
+ "show": "nfk"
 }

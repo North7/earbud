@@ -1,10 +1,12 @@
 {
  "date": "2026-06-02",
- "title": "Sidewalk Art for Rainy Days",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120837393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-1%2Fc9011d8b-78ab-6de1-206e-ae159b2d4d3c.mp3",
  "dur": 338,
  "zh": "下雨會讓你有什麼感覺？有些人在雨天心情低落。",
  "en": "How does rain make you feel? Rain makes some people sad.",
+ "rssTitle": "Sidewalk Art for Rainy Days",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260601NK.mp3",
+ "title": "Sidewalk Art for Rainy Days",
  "story": [
   {
    "paras": [
@@ -19,10 +21,7 @@
    "paras": [
     [
      "An artist in the U.S. lives in a rainy city.",
-     "He wants art and rain to make"
-    ],
-    [
-     "people happier."
+     "He wants art and rain to make people happier."
     ]
    ],
    "zh": "美國一名藝術家住在一個多雨的城市。他希望藝術能讓大家開心一點。"
@@ -32,14 +31,8 @@
     [
      "The artist made a new paint.",
      "He cuts out words or pictures on cardboard.",
-     "Then"
-    ],
-    [
-     "he puts the cardboard on a sidewalk.",
-     "He sprays his paint on the cut-out"
-    ],
-    [
-     "parts.",
+     "Then he puts the cardboard on a sidewalk.",
+     "He sprays his paint on the cut-out parts.",
      "He takes off the cardboard.",
      "But, nothing is on the sidewalk!"
     ]
@@ -50,10 +43,7 @@
    "paras": [
     [
      "There is nothing because there is no rain.",
-     "When it rains, you can see the"
-    ],
-    [
-     "art!"
+     "When it rains, you can see the art!"
     ]
    ],
    "zh": "原來因為地是乾的，所以什麼都看不到。等到下雨的時候，地上的畫就會出現！"
@@ -63,14 +53,8 @@
     [
      "The artist's city asked him to make art.",
      "He makes art near bus stops.",
-     "Waiting"
-    ],
-    [
-     "in the rain makes some people sad.",
-     "But now they see art: beautiful waves, sea"
-    ],
-    [
-     "lions, and more!",
+     "Waiting in the rain makes some people sad.",
+     "But now they see art: beautiful waves, sea lions, and more!",
      "They feel happy!"
     ]
    ],
@@ -81,10 +65,7 @@
     [
      "The paint goes away after a few months.",
      "That is okay.",
-     "It does not hurt the"
-    ],
-    [
-     "earth.",
+     "It does not hurt the earth.",
      "Artists can make new art!"
     ]
    ],
@@ -222,6 +203,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Sidewalk Art for Rainy Days",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260601NK.mp3"
+ "show": "nfk"
 }

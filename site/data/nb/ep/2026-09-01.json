@@ -1,10 +1,11 @@
 {
  "date": "2026-09-01",
- "title": "Dog Fire & BTS Hearing",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/124974504/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-31%2F40e70fcd-4ec6-14da-5424-1cbbd3937b7b.mp3",
  "dur": 513,
  "zh": "",
  "en": "Hi there! Welcome back to a brand new episode of News Bites. Coming up today, Laifu saves a life, and V shares his struggles. And in today’s News Flash, a word for when things get hard.",
+ "rssTitle": "Dog Fire & BTS Hearing",
+ "title": "Dog Fire & BTS Hearing",
  "story": [
   {
    "paras": [
@@ -323,10 +324,7 @@
      "It has already visited cities in the United States."
     ],
     [
-     "And in the coming months, BTS will perform in Los Angeles, Buenos Aires,"
-    ],
-    [
-     "Bangkok, Sydney, Hong Kong and more!"
+     "And in the coming months, BTS will perform in Los Angeles, Buenos Aires, Bangkok, Sydney, Hong Kong and more!"
     ],
     [
      "For fans around the world, this tour is very special."
@@ -381,10 +379,7 @@
      "V says he is getting the help he needs."
     ],
     [
-     "He chose to share this so that other people who are going through something"
-    ],
-    [
-     "like this might feel less alone."
+     "He chose to share this so that other people who are going through something like this might feel less alone."
     ]
    ],
    "zh": ""
@@ -425,6 +420,5 @@
  "quiz": [],
  "zhSum": "忠心狗狗「來福」助主人大火中逃生／BTS V透露右耳聽力受損",
  "k": 2,
- "show": "nb",
- "rssTitle": "Dog Fire & BTS Hearing"
+ "show": "nb"
 }

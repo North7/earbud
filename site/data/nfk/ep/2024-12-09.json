@@ -1,20 +1,18 @@
 {
  "date": "2024-12-09",
- "title": "Artwork or Trash?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95451767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-6%2F4488c94a-a7bc-5524-c24e-b7290081aeb2.mp3",
  "dur": 313,
  "zh": "「 怎麼會有人把鋁罐留在電梯裡? 我把它們丟到垃圾桶吧!」",
  "en": "Someone left these empty cans in the elevator! Aargh! Who leaves their trash on the floor? Well, these cans are going into the trash can.",
+ "rssTitle": "Artwork or Trash?",
+ "title": "Artwork or Trash?",
  "story": [
   {
    "paras": [
     [
      "Worker: Someone left these empty cans in the elevator!",
      "Aargh!",
-     "Who leaves"
-    ],
-    [
-     "their trash on the floor?",
+     "Who leaves their trash on the floor?",
      "Well, these cans are going into the trash can."
     ]
    ],
@@ -24,10 +22,7 @@
    "paras": [
     [
      "Narrator: This happened at a museum in the Netherlands.",
-     "But the empty cans"
-    ],
-    [
-     "were not trash.",
+     "But the empty cans were not trash.",
      "They were artwork!"
     ]
    ],
@@ -38,10 +33,7 @@
     [
      "The artist worked hard on the artwork.",
      "He painted it for days and days.",
-     "It"
-    ],
-    [
-     "looks like two empty beer cans.",
+     "It looks like two empty beer cans.",
      "It's called \"All the Good Times We Spent"
     ],
     [
@@ -56,15 +48,9 @@
     [
      "The museum is about food and drinks.",
      "It likes to surprise visitors.",
-     "So the"
-    ],
-    [
-     "artwork was in a glass elevator.",
+     "So the artwork was in a glass elevator.",
      "It was on the floor.",
-     "A worker was fixing the"
-    ],
-    [
-     "elevator.",
+     "A worker was fixing the elevator.",
      "He was new at the museum.",
      "He thought the artwork was trash!"
     ]
@@ -76,15 +62,9 @@
     [
      "Other workers found the artwork in a trash can.",
      "Phew!",
-     "They cleaned it"
-    ],
-    [
-     "carefully.",
+     "They cleaned it carefully.",
      "They did not put it in the elevator again.",
-     "Now the artwork is"
-    ],
-    [
-     "showing in a safer place."
+     "Now the artwork is showing in a safer place."
     ]
    ],
    "zh": "好險其他工作人員在垃圾桶發現藝術品，把它們清洗乾淨後，移到更安全的地方展出。"
@@ -93,10 +73,7 @@
    "paras": [
     [
      "Do you throw away the empty cans you see too?",
-     "Well, it's good to pick up"
-    ],
-    [
-     "trash.",
+     "Well, it's good to pick up trash.",
      "But be careful!",
      "Maybe it's art!"
     ]
@@ -222,6 +199,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Artwork or Trash?"
+ "show": "nfk"
 }

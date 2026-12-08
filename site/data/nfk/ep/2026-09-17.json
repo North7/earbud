@@ -1,10 +1,12 @@
 {
  "date": "2026-09-17",
- "title": "Taipei Zoo Gets Cute Presents",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125807722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-16%2F5102ef3d-b412-6c7a-08fc-c8ed47f49eca.mp3",
  "dur": 349,
  "zh": "臺北市立動物園獲得兩件禮物，是來自上海動物園的小貓熊，樂樂跟甜甜。",
  "en": "Taipei Zoo got two presents. They are two animals from Shanghai Zoo in China. Can you guess what kind of animals they are? Are they apes? How about lions? No, they are red pandas. Their names are Lele and Tiantian. Lele is a 3-year-old boy. Tiantian is a 2-year-old girl.",
+ "rssTitle": "Taipei Zoo Gets Cute Presents",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260916NK.mp3",
+ "title": "Taipei Zoo Gets Cute Presents",
  "story": [
   {
    "paras": [
@@ -45,10 +47,7 @@
      "red.",
      "Giant pandas are black and white.",
      "Red pandas are not bears.",
-     "Giant pandas"
-    ],
-    [
-     "are bears.",
+     "Giant pandas are bears.",
      "But both are cute and love to eat bamboo."
     ]
    ],
@@ -59,15 +58,9 @@
     [
      "Zoos are careful about new animals.",
      "Maybe they are sick.",
-     "So Lele and Tiantian"
-    ],
-    [
-     "had to wait to meet the other red pandas.",
+     "So Lele and Tiantian had to wait to meet the other red pandas.",
      "They waited for one month.",
-     "This"
-    ],
-    [
-     "kept the other red pandas safe.",
+     "This kept the other red pandas safe.",
      "Happily, the new red pandas are very healthy."
     ]
    ],
@@ -77,20 +70,11 @@
    "paras": [
     [
      "Taipei Zoo will also give presents to Shanghai Zoo.",
-     "It will give some small"
-    ],
-    [
-     "apes.",
+     "It will give some small apes.",
      "Why are the zoos doing this?",
-     "Well, both kinds of animals are"
-    ],
-    [
-     "endangered.",
+     "Well, both kinds of animals are endangered.",
      "That means there are VERY few.",
-     "Giving red pandas and small apes"
-    ],
-    [
-     "to other zoos helps keep all red pandas and small apes safe and healthy."
+     "Giving red pandas and small apes to other zoos helps keep all red pandas and small apes safe and healthy."
     ]
    ],
    "zh": "台北動物園也會送幾隻白手長臂猿到上海，作為回禮。小貓熊跟長臂猿都是瀕危物種，交換可以維持健康的族群數量。"
@@ -207,6 +191,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Taipei Zoo Gets Cute Presents",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260916NK.mp3"
+ "show": "nfk"
 }

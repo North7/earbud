@@ -1,24 +1,19 @@
 {
  "date": "2024-11-01",
- "title": "Scientists Find Way to Make Tap Water Good",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93826371/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-1%2F4bd53b5b-6b54-c911-5ace-2d9327ce04f4.mp3",
  "dur": 305,
  "zh": "我們喝的水裡，有一些小到看不見的塑膠微粒，跑到身體裡對我們很不好喔！",
  "en": "Scientists Find Way to Make Tap Water Good Very small pieces of plastic are in our tap water. These pieces are called microplastics. They are so small we can’t see them. And they are in our bodies too. This is NOT good for us!",
+ "rssTitle": "Scientists Find Way to Make Tap Water Good",
+ "title": "Scientists Find Way to Make Tap Water Good",
  "story": [
   {
    "paras": [
     [
      "Very small pieces of plastic are in our tap water.",
-     "These pieces are called"
-    ],
-    [
-     "microplastics.",
+     "These pieces are called microplastics.",
      "They are so small we can't see them.",
-     "And they are in our"
-    ],
-    [
-     "bodies too.",
+     "And they are in our bodies too.",
      "This is NOT good for us!"
     ]
    ],
@@ -28,10 +23,7 @@
    "paras": [
     [
      "What can we do about microplastics in our tap water?",
-     "Some scientists have a"
-    ],
-    [
-     "good idea.",
+     "Some scientists have a good idea.",
      "Ask your parents to help with this!"
     ]
    ],
@@ -42,10 +34,7 @@
     [
      "The scientists say to boil the water first.",
      "Make water very hot.",
-     "Is it making"
-    ],
-    [
-     "big bubbles?",
+     "Is it making big bubbles?",
      "It's boiling!",
      "Boil it for five minutes."
     ]
@@ -56,15 +45,9 @@
    "paras": [
     [
      "How does this help us take microplastics from the water?",
-     "Well, water has"
-    ],
-    [
-     "minerals in it.",
+     "Well, water has minerals in it.",
      "After the water dries, sometimes we see something white.",
-     "We"
-    ],
-    [
-     "see minerals.",
+     "We see minerals.",
      "Microplastics stick to them."
     ]
    ],
@@ -75,10 +58,7 @@
     [
      "Is this water ready to drink?",
      "Nope.",
-     "The minerals and microplastics are still"
-    ],
-    [
-     "in it.",
+     "The minerals and microplastics are still in it.",
      "But now it's easy to take them out."
     ]
    ],
@@ -91,10 +71,7 @@
      "Pour the water into a coffee filter.",
      "Be careful!",
      "And …",
-     "25% to 90% of"
-    ],
-    [
-     "microplastics are gone!"
+     "25% to 90% of microplastics are gone!"
     ]
    ],
    "zh": "只要用咖啡濾紙小心地過濾自來水，就可以去除百分之 25 到 90 的塑膠微粒!"
@@ -219,6 +196,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Scientists Find Way to Make Tap Water Good"
+ "show": "nfk"
 }

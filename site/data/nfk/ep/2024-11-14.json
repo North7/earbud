@@ -1,19 +1,17 @@
 {
  "date": "2024-11-14",
- "title": "The Pasta'ay Festival Is About Something Serious",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/94393775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-14%2F4d194328-5f38-1840-5b10-a3bc836f6564.mp3",
  "dur": 314,
  "zh": "賽夏族是台灣的原住民族，原本人口很多的他們，現在只有大約 6 千人。",
  "en": "The Saisiyat are one of the Indigenous Taiwanese Peoples. Long ago, there were many Saisiyat people. Today, there are around six thousand Saisiyat in Taiwan.",
+ "rssTitle": "The Pasta'ay Festival Is About Something Serious",
+ "title": "The Pasta'ay Festival Is About Something Serious",
  "story": [
   {
    "paras": [
     [
      "The Saisiyat are one of the Indigenous Taiwanese Peoples.",
-     "Long ago, there"
-    ],
-    [
-     "were many Saisiyat people.",
+     "Long ago, there were many Saisiyat people.",
      "Today, there are around six thousand Saisiyat in"
     ],
     [
@@ -26,10 +24,7 @@
    "paras": [
     [
      "But the Saisiyat have saved their traditions.",
-     "One tradition is a very"
-    ],
-    [
-     "interesting festival!"
+     "One tradition is a very interesting festival!"
     ]
    ],
    "zh": "但是賽夏族保留了他們的傳統節慶，其中一個很有趣哦！"
@@ -38,10 +33,7 @@
    "paras": [
     [
      "People usually have happy festivals.",
-     "But the Saisiyat have a very different"
-    ],
-    [
-     "one.",
+     "But the Saisiyat have a very different one.",
      "It's not a sad festival.",
      "But it's also not a happy one.",
      "They have their"
@@ -56,20 +48,11 @@
    "paras": [
     [
      "The Saisiyat have a story.",
-     "A long time ago, there were some very short"
-    ],
-    [
-     "people.",
+     "A long time ago, there were some very short people.",
      "They were about one meter tall.",
-     "They taught the Saisiyat how to grow"
-    ],
-    [
-     "food.",
+     "They taught the Saisiyat how to grow food.",
      "But then the short people and the Saisiyat had a big fight.",
-     "The short"
-    ],
-    [
-     "people went away."
+     "The short people went away."
     ]
    ],
    "zh": "很久以前，矮人族教導賽夏族怎麼種植食物，但是之後他們有了紛爭，矮人族就生氣離開了！"
@@ -78,10 +61,7 @@
    "paras": [
     [
      "Now the Saisiyat have this festival every two years.",
-     "They dance and sing for"
-    ],
-    [
-     "a long time.",
+     "They dance and sing for a long time.",
      "In the dances and songs, they say \"sorry\" to the short people."
     ]
    ],
@@ -218,6 +198,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "The Pasta'ay Festival Is About Something Serious"
+ "show": "nfk"
 }

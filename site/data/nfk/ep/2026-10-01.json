@@ -1,10 +1,12 @@
 {
  "date": "2026-10-01",
- "title": "Goodbye to Taipei Main Station’s Famous Floor",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126543332/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-30%2Feab0f392-b5d2-e77e-0bc1-3306c9dc2ed4.mp3",
  "dur": 365,
  "zh": "台灣有好幾個繁忙的車站，其中又以台北車站進出的旅客最多。",
  "en": "Taiwan has some busy train stations. But the busiest one is Taipei Main Station. Every day, hundreds of thousands of people use it!",
+ "rssTitle": "Goodbye to Taipei Main Station’s Famous Floor",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260930NK.mp3",
+ "title": "Goodbye to Taipei Main Station’s Famous Floor",
  "story": [
   {
    "paras": [
@@ -24,10 +26,7 @@
     [
      "The station has a famous floor.",
      "Many people love it.",
-     "It has big black and"
-    ],
-    [
-     "white squares.",
+     "It has big black and white squares.",
      "It has ten big emojis!",
      "They show smiling and laughing faces."
     ],
@@ -39,10 +38,7 @@
      "People walk on this floor.",
      "They sit on it.",
      "They meet friends there.",
-     "They take"
-    ],
-    [
-     "photos on it!",
+     "They take photos on it!",
      "They take photos OF it!"
     ]
    ],
@@ -56,14 +52,8 @@
     ],
     [
      "There will be no more black and white squares or emojis.",
-     "Some people feel a"
-    ],
-    [
-     "little sad about this change.",
-     "Some are saying goodbye to the black and white"
-    ],
-    [
-     "floor."
+     "Some people feel a little sad about this change.",
+     "Some are saying goodbye to the black and white floor."
     ]
    ],
    "zh": "車站即將大改造，棋盤格子地板會被拆掉。有些人對這個改變感到很難過。"
@@ -72,14 +62,8 @@
    "paras": [
     [
      "The new floor may have smaller gray squares and light gray rectangles.",
-     "This"
-    ],
-    [
-     "is a big change, but people may like it.",
-     "The new floor can make the station"
-    ],
-    [
-     "look brighter!"
+     "This is a big change, but people may like it.",
+     "The new floor can make the station look brighter!"
     ]
    ],
    "zh": "新地板則由小的灰色方格和淺灰色長方形組成，希望能讓車站空間看起來更明亮！"
@@ -93,14 +77,8 @@
     [
      "Taiwan.",
      "It might show sports games with Taiwanese players too.",
-     "People can"
-    ],
-    [
-     "cheer for their favorite players!",
-     "And the station will get new elevators and"
-    ],
-    [
-     "a big clock."
+     "People can cheer for their favorite players!",
+     "And the station will get new elevators and a big clock."
     ]
    ],
    "zh": "車站還會新增一個超大的螢幕，讓人們可以一起看運動賽事，為台灣選手加油。另外，車站中央還要放個大時鐘，做為新的地標。"
@@ -109,10 +87,7 @@
    "paras": [
     [
      "The changes will be done in two years and eight months.",
-     "Taipei Main Station"
-    ],
-    [
-     "will be better for everyone!"
+     "Taipei Main Station will be better for everyone!"
     ]
    ],
    "zh": ""
@@ -220,6 +195,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Goodbye to Taipei Main Station’s Famous Floor",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260930NK.mp3"
+ "show": "nfk"
 }

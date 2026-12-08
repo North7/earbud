@@ -1,31 +1,24 @@
 {
  "date": "2026-09-15",
- "title": "The Cat at the Station",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125706175/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-14%2Fdee2b387-8aec-4260-649a-3f58685a122a.mp3",
  "dur": 344,
  "zh": "花蓮轉運站有一隻橘色的貓咪，牠是怎麼來的？之前一個晚上，車站員工聽見貓叫聲。",
  "en": "Have you been to Hualien Bus Station? A cute orange cat works there. But last year, he was a hungry kitten. A kitten is a baby cat! One night, station workers heard a cat meowing. Where was the cat? They looked and looked. But they did not find it.",
+ "rssTitle": "The Cat at the Station",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260914NK.mp3",
+ "title": "The Cat at the Station",
  "story": [
   {
    "paras": [
     [
      "Have you been to Hualien Bus Station?",
      "A cute orange cat works there.",
-     "But last"
-    ],
-    [
-     "year, he was a hungry kitten.",
+     "But last year, he was a hungry kitten.",
      "A kitten is a baby cat!",
-     "One night, station"
-    ],
-    [
-     "workers heard a cat meowing.",
+     "One night, station workers heard a cat meowing.",
      "Where was the cat?",
      "They looked and looked.",
-     "But"
-    ],
-    [
-     "they did not find it."
+     "But they did not find it."
     ]
    ],
    "zh": "花蓮轉運站有一隻橘色的貓咪，牠是怎麼來的？之前一個晚上，車站員工聽見貓叫聲。"
@@ -34,15 +27,9 @@
    "paras": [
     [
      "The next morning, some fish snack bags were opened.",
-     "People eat snacks on the"
-    ],
-    [
-     "bus, so the bus station sells snacks.",
+     "People eat snacks on the bus, so the bus station sells snacks.",
      "They sell bags of fish snacks.",
-     "The fish"
-    ],
-    [
-     "snacks were eaten!",
+     "The fish snacks were eaten!",
      "Who ate them?",
      "Was it the cat?"
     ]
@@ -53,19 +40,10 @@
    "paras": [
     [
      "The station workers looked and looked AGAIN.",
-     "They looked EVERYWHERE in the"
-    ],
-    [
-     "bus station.",
+     "They looked EVERYWHERE in the bus station.",
      "They looked in back of some lockers!",
-     "Lockers are where bus"
-    ],
-    [
-     "riders can keep their things safe.",
-     "The station workers found a small kitten"
-    ],
-    [
-     "there.",
+     "Lockers are where bus riders can keep their things safe.",
+     "The station workers found a small kitten there.",
      "He was alone."
     ]
    ],
@@ -76,20 +54,14 @@
     [
      "The station workers kept the kitten.",
      "They gave him a name.",
-     "It means Egg Tart"
-    ],
-    [
-     "in English.",
+     "It means Egg Tart in English.",
      "Egg Tart likes his job.",
      "He wears a yellow scarf around his neck."
     ],
     [
      "He meows to people.",
      "Egg Tart works four days a week.",
-     "He can stop working when"
-    ],
-    [
-     "he does not want to work.",
+     "He can stop working when he does not want to work.",
      "He gets lots of rest!"
     ]
    ],
@@ -99,10 +71,7 @@
    "paras": [
     [
      "Many people watch videos of Egg Tart online.",
-     "Some people go the bus station"
-    ],
-    [
-     "to meet him.",
+     "Some people go the bus station to meet him.",
      "Egg Tart is famous!"
     ]
    ],
@@ -112,10 +81,7 @@
    "paras": [
     [
      "Egg Tart is one small cat.",
-     "But he makes everyone at Hualien Bus Station"
-    ],
-    [
-     "happier!"
+     "But he makes everyone at Hualien Bus Station happier!"
     ]
    ],
    "zh": ""
@@ -227,6 +193,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Cat at the Station",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260914NK.mp3"
+ "show": "nfk"
 }

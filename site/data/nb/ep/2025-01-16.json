@@ -1,10 +1,11 @@
 {
  "date": "2025-01-16",
- "title": "Sloth Tumbles & Blind Mountain Climber",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/97082467/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-15%2F0f787861-4a3c-6310-e539-6736b5cd5177.mp3",
  "dur": 514,
  "zh": "",
  "en": "Hi everyone, welcome to an exciting new episode of News Bites! In today's episode, a slow surprise falling from the sky, and a climb to the top by feel.",
+ "rssTitle": "Sloth Tumbles & Blind Mountain Climber",
+ "title": "Sloth Tumbles & Blind Mountain Climber",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Kelly Kimura."
     ],
     [
-     "In today's episode, a slow surprise falling from the sky, and a climb to the"
-    ],
-    [
-     "top by feel."
+     "In today's episode, a slow surprise falling from the sky, and a climb to the top by feel."
     ],
     [
      "Stay tuned for more on those stories!"
@@ -53,10 +51,7 @@
      "\"Yezi\" is a two-toed sloth that lives at the zoo."
     ],
     [
-     "He lives at the zoo's Pangolin Dome (台北動物園 穿山甲館), with his two"
-    ],
-    [
-     "brothers."
+     "He lives at the zoo's Pangolin Dome (台北動物園 穿山甲館), with his two brothers."
     ],
     [
      "One day, Yezi was climbing a tree...doing sloth stuff...when...oops!"
@@ -136,10 +131,7 @@
      "Yezi and his sloth brothers hang out there a lot."
     ],
     [
-     "And this was the first time anything like this happened since the dome opened"
-    ],
-    [
-     "in 2019!"
+     "And this was the first time anything like this happened since the dome opened in 2019!"
     ],
     [
      "So the next time you visit the zoo, check out the Pangolin Dome."
@@ -304,10 +296,7 @@
      "Jesse Dutton is a climber, who is mostly blind."
     ],
     [
-     "With the help of his wife, who is also a climber, Jesse climbed all the way"
-    ],
-    [
-     "to the top of El Matador."
+     "With the help of his wife, who is also a climber, Jesse climbed all the way to the top of El Matador."
     ],
     [
      "It's a giant rock in the U.S. state of Wyoming that's over 150 meters tall."
@@ -324,10 +313,7 @@
      "And in today's Tasty Tidbit..."
     ],
     [
-     "More students share some of fun thoughts about their favorite season, and"
-    ],
-    [
-     "places they'd like to visit."
+     "More students share some of fun thoughts about their favorite season, and places they'd like to visit."
     ],
     [
      "First, here's 12-year-old Penny from Chong-He Elementary School."
@@ -345,10 +331,7 @@
      "And that's it for today's episode of News Bites!"
     ],
     [
-     "If you have a fun fact, a joke, or interesting news you'd like to share with"
-    ],
-    [
-     "us, record your message and send your Tasty Tidbit to newsbites@icrt.com.tw."
+     "If you have a fun fact, a joke, or interesting news you'd like to share with us, record your message and send your Tasty Tidbit to newsbites@icrt.com.tw."
     ],
     [
      "You might hear it at the end of an episode!"
@@ -372,6 +355,5 @@
  "quiz": [],
  "zhSum": "樹懶爬樹失足／盲人攀岩者登山",
  "k": 2,
- "show": "nb",
- "rssTitle": "Sloth Tumbles & Blind Mountain Climber"
+ "show": "nb"
 }

@@ -1,29 +1,22 @@
 {
  "date": "2025-06-02",
- "title": "More Moons For a Planet With Many Moons",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103372207/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-29%2F26033303-3efb-17ac-a459-ec285a319c55.mp3",
  "dur": 330,
  "zh": "地球只有一個月亮，但只要不斷繞著行星，又不是星星的物體就叫月亮，所以外太空裡有很多顆。",
  "en": "Everyone knows Earth has one moon. That's why it's called 'the moon'. It goes around our planet. People have gone to the moon in rockets. How do we know something is a moon? It goes around and around a planet or something that isn't a star.",
+ "rssTitle": "More Moons For a Planet With Many Moons",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250529NK.mp3",
+ "title": "More Moons For a Planet With Many Moons",
  "story": [
   {
    "paras": [
     [
      "Everyone knows Earth has one moon.",
      "That's why it's called 'the moon'.",
-     "It goes"
-    ],
-    [
-     "around our planet.",
+     "It goes around our planet.",
      "People have gone to the moon in rockets.",
-     "How do we know"
-    ],
-    [
-     "something is a moon?",
-     "It goes around and around a planet or something that"
-    ],
-    [
-     "isn't a star."
+     "How do we know something is a moon?",
+     "It goes around and around a planet or something that isn't a star."
     ]
    ],
    "zh": "地球只有一個月亮，但只要不斷繞著行星，又不是星星的物體就叫月亮，所以外太空裡有很多顆。"
@@ -33,10 +26,7 @@
     [
      "Some planets have many moons.",
      "Which has the most?",
-     "The biggest planet has 95"
-    ],
-    [
-     "moons.",
+     "The biggest planet has 95 moons.",
      "But Saturn has more."
     ]
    ],
@@ -53,10 +43,7 @@
     [
      "Scientists found it has 128 more moons!",
      "So Saturn has 274 moons.",
-     "And maybe"
-    ],
-    [
-     "there are more!"
+     "And maybe there are more!"
     ]
    ],
    "zh": "土星的土星環很有名，但你知道它有 274 顆月亮嗎? 科學家說可能還有更多!"
@@ -70,10 +57,7 @@
     [
      "3,474 kilometers wide.",
      "Saturn's moon is bigger!",
-     "It's bigger than the planet"
-    ],
-    [
-     "next to the Sun too!"
+     "It's bigger than the planet next to the Sun too!"
     ]
    ],
    "zh": "土星最大的月亮 5000 公里寬，比地球還要大顆，也比太陽旁邊的行星大!"
@@ -82,10 +66,7 @@
    "paras": [
     [
      "Saturn's biggest moon and one of its smaller moons have water!",
-     "The smaller"
-    ],
-    [
-     "moon shoots water into space!",
+     "The smaller moon shoots water into space!",
      "Scientists want to study these moons more."
     ]
    ],
@@ -215,6 +196,5 @@
    "a": 1
   }
  ],
- "rssTitle": "More Moons For a Planet With Many Moons",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250529NK.mp3"
+ "show": "nfk"
 }

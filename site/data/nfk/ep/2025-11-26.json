@@ -1,10 +1,12 @@
 {
  "date": "2025-11-26",
- "title": "Flying Frogs Need Muddy Water",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111674228/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-25%2Fad0fde1b-64c0-7387-3b64-1a3a2b9af074.mp3",
  "dur": 334,
  "zh": "在東南亞，有一種黃綠色的青蛙。牠們的後腿很長，有很大的手掌跟腳掌。牠們會從高高的樹上往下跳，然後滑翔！Click HERE to see the full episode transcript, vocabulary, and quiz.",
  "en": "Big green and yellow frogs live in Southeast Asia. They have long back legs. They have big hands and feet. They hop. They jump from tall trees. Then…whoosh! They fly!",
+ "rssTitle": "Flying Frogs Need Muddy Water",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251125NK.mp3",
+ "title": "Flying Frogs Need Muddy Water",
  "story": [
   {
    "paras": [
@@ -47,10 +49,7 @@
     ],
     [
      "They go down low in trees to lay eggs.",
-     "They need muddy water under their"
-    ],
-    [
-     "trees."
+     "They need muddy water under their trees."
     ],
     [
      "When their eggs hatch, tadpoles fall into the water!"
@@ -208,6 +207,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Flying Frogs Need Muddy Water",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251125NK.mp3"
+ "show": "nfk"
 }

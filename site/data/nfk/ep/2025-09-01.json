@@ -1,10 +1,12 @@
 {
  "date": "2025-09-01",
- "title": "Good Health for Back to School",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/107514154/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-7-29%2Fa34bb5c1-e94b-4c9b-b6f7-77abff672dc6.mp3",
  "dur": 328,
  "zh": "嘿!該是你們回學校上課的時候囉! 但是隨著開學，越來越多身邊的人咳嗽和打噴嚏，你們也更加容易感冒，不過，有很多保持健康的好方法哦。",
  "en": "Good Health for Back to School It's back to school for you! But! It's also back to catching colds... More sneezing and coughing are around you! But there are many ways to stay healthy.",
+ "rssTitle": "Good Health for Back to School",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250829NK.mp3",
+ "title": "Good Health for Back to School",
  "story": [
   {
    "paras": [
@@ -15,10 +17,7 @@
     ],
     [
      "More sneezing and coughing are around you!",
-     "But there are many ways to stay"
-    ],
-    [
-     "healthy."
+     "But there are many ways to stay healthy."
     ]
    ],
    "zh": "嘿!該是你們回學校上課的時候囉!但是隨著開學，越來越多身邊的人咳嗽和打噴嚏，你們也更加容易感冒，不過，有很多保持健康的好方法哦。"
@@ -35,18 +34,12 @@
     ],
     [
      "You can't see the germs and viruses on your hands.",
-     "But germs and viruses can"
-    ],
-    [
-     "make you sick."
+     "But germs and viruses can make you sick."
     ],
     [
      "Water doesn't kill them...",
      "Soap kills them!",
-     "When there's no soap and water,"
-    ],
-    [
-     "find some hand sanitizer."
+     "When there's no soap and water, find some hand sanitizer."
     ]
    ],
    "zh": "聽著，吃飯前該做的第一件事情是什麼呢? 就是用肥皂洗手!你看不到讓你生病的細菌和病毒，所以要用肥皂或是乾洗手消滅它們!"
@@ -55,10 +48,7 @@
    "paras": [
     [
      "Next, eat healthy foods!",
-     "Vegetables, fruits, and whole grains are good for"
-    ],
-    [
-     "you.",
+     "Vegetables, fruits, and whole grains are good for you.",
      "Don't be picky!"
     ],
     [
@@ -75,10 +65,7 @@
     ],
     [
      "Thirty minutes before bedtime, turn off your TV and your computer.",
-     "Put away"
-    ],
-    [
-     "your phone.",
+     "Put away your phone.",
      "That can help you sleep better."
     ],
     [
@@ -231,6 +218,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Good Health for Back to School",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250829NK.mp3"
+ "show": "nfk"
 }

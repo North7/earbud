@@ -1,10 +1,11 @@
 {
  "date": "2024-05-16",
- "title": "Pet Food on the Move",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678878/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655415-44100-2-b7775ebfb99167f2.mp3",
  "dur": 315,
  "zh": "你喜歡去超市買東西嗎？很多人可以很容易做到，然後回家煮飯。 但是有一些老人跟身障者需要幫助。他們不方便去購物，有一些沒那麼多錢或者沒辦法離開家，煮飯也有困難。 美國有個送餐計畫在很多地方為老人、身障者做飯，志工再帶去給他們。 這些人也有陪伴他們的寵物，讓他們不那麼寂寞。但是寵物飼料很花錢又很重。 在一個城市有些不同的計畫互相合作，除了食物，志工也會帶寵物飼料給老人家跟身障者，讓他們跟寵物都健康、開心。 送食物的計畫可以幫助許多人和寵物。 1.    shop 購買 Summer sales are next week.下星期有夏季大減價. I have to go shopping. 我得去買東西。 Shopping for what? 買什麼呢? Sundresses, swimsuits…夏天洋裝，游泳衣… 2.    older 比較老的 You can borrow my dresses.你可以跟我借夏天洋裝。 Thank you, but your dresses are…for older people. 謝謝，但是你的洋裝是給年紀比較大的人穿的。 3.    money 金錢 Ouch! 好痛喔! Don't get me wrong.別搞錯。 Your dresses look nice on you. 你的洋裝你穿很好看。 How much money do you need? 你需要多少錢? 4.    cost 花費 Well, my stuff won't cost a lot. 我的東西花不了多少錢。 How about 20,000? 兩萬塊如何? TWENTY THOUSAND! 兩萬! No, two thousand would be fine. 兩千就可以了。 shop購買 older比較老的 money金錢 cost花費",
  "en": "Pet Food on the Move Do you like to go grocery shopping? It's easy for many people to do this. Then they go home and cook. But some older people and people with disabilities need help. It's hard for them to shop. Some of them don't have much money. Some can't leave their homes. It's hard for them to cook, too. In many places in the U.S., a program makes food for them. Volunteers take the food to them. Some of these people also have cats or dogs. They love their pets very much. Their pets make them less lonely. But pet food costs a lot of money. Bags of pet food are heavy! In one city, some programs are working together. They're getting pet food for these people! Now volunteers take food AND pet food to them. This helps the people and their pets be healthy and happy. Thanks to these programs and volunteers, older people, people with disabilities, and their pets aren't hungry. Hello! Here's your food! And here's YOUR food! ---------------------------------------------------------------------------------------------------------------- Vocabulary Do you go shopping by yourself? --------------------------------------------------------------------------------------------------------------- Quiz 1. Who does the program help with food? a. Working people b. Older people c. Students 2. Who takes the food to people? a. Workers b. Grocery stores c. Volunteers 3. What did some people also need? a. Clothing b. Books c. Pet food Answers 1.    b 2.    c 3.    c -- Hosting provided by SoundOn",
+ "rssTitle": "Pet Food on the Move",
+ "title": "Pet Food on the Move",
  "story": [
   {
    "paras": [
@@ -22,15 +23,9 @@
    "paras": [
     [
      "But some older people and people with disabilities need help.",
-     "It's hard for"
-    ],
-    [
-     "them to shop.",
+     "It's hard for them to shop.",
      "Some of them don't have much money.",
-     "Some can't leave their"
-    ],
-    [
-     "homes.",
+     "Some can't leave their homes.",
      "It's hard for them to cook, too."
     ]
    ],
@@ -40,10 +35,7 @@
    "paras": [
     [
      "In many places in the U.S., a program makes food for them.",
-     "Volunteers take"
-    ],
-    [
-     "the food to them."
+     "Volunteers take the food to them."
     ]
    ],
    "zh": "美國有個送餐計畫在很多地方為老人、身障者做飯，志工再帶去給他們。"
@@ -57,10 +49,7 @@
     [
      "Their pets make them less lonely.",
      "But pet food costs a lot of money.",
-     "Bags of"
-    ],
-    [
-     "pet food are heavy!"
+     "Bags of pet food are heavy!"
     ]
    ],
    "zh": "這些人也有陪伴他們的寵物，讓他們不那麼寂寞。但是寵物飼料很花錢又很重。"
@@ -69,15 +58,9 @@
    "paras": [
     [
      "In one city, some programs are working together.",
-     "They're getting pet food for"
-    ],
-    [
-     "these people!",
+     "They're getting pet food for these people!",
      "Now volunteers take food AND pet food to them.",
-     "This helps the"
-    ],
-    [
-     "people and their pets be healthy and happy."
+     "This helps the people and their pets be healthy and happy."
     ]
    ],
    "zh": "在一個城市有些不同的計畫互相合作，除了食物，志工也會帶寵物飼料給老人家跟身障者，讓他們跟寵物都健康、開心。"
@@ -85,16 +68,10 @@
   {
    "paras": [
     [
-     "Thanks to these programs and volunteers, older people, people with"
-    ],
-    [
-     "disabilities, and their pets aren't hungry.",
+     "Thanks to these programs and volunteers, older people, people with disabilities, and their pets aren't hungry.",
      "Hello!",
      "Here's your food!",
-     "And"
-    ],
-    [
-     "here's YOUR food!"
+     "And here's YOUR food!"
     ]
    ],
    "zh": ""
@@ -238,6 +215,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Pet Food on the Move"
+ "show": "nfk"
 }

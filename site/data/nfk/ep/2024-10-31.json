@@ -1,10 +1,11 @@
 {
  "date": "2024-10-31",
- "title": "Trick or Treat in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93736295/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-30%2Fc3001e4e-1017-e391-29a9-9ffa0ce46805.mp3",
  "dur": 326,
  "zh": "大家期待的萬聖節就是今天!",
  "en": "Trick or Treat in Taiwan Today is an exciting day in Taiwan! Halloween is here!",
+ "rssTitle": "Trick or Treat in Taiwan",
+ "title": "Trick or Treat in Taiwan",
  "story": [
   {
    "paras": [
@@ -19,15 +20,9 @@
    "paras": [
     [
      "Halloween is big now.",
-     "But long ago, when your parents and teachers were kids,"
-    ],
-    [
-     "it wasn't big.",
+     "But long ago, when your parents and teachers were kids, it wasn't big.",
      "Halloween was something in books, movies, or TV shows.",
-     "There"
-    ],
-    [
-     "was nothing to go out and do."
+     "There was nothing to go out and do."
     ]
    ],
    "zh": "萬聖節現在很受歡迎，但是在你的爸媽跟老師的童年裡，萬聖節只出現在書本、電影跟電視中，大家不會到街上慶祝。"
@@ -36,10 +31,7 @@
    "paras": [
     [
      "Today, kids can wear costumes!",
-     "Kids can be anything they want: ghosts,"
-    ],
-    [
-     "witches, superheroes, princesses and more!"
+     "Kids can be anything they want: ghosts, witches, superheroes, princesses and more!"
     ]
    ],
    "zh": "如今小孩可以變裝，扮成鬼、巫婆、公主，或是超級英雄等等!"
@@ -54,16 +46,10 @@
      "Park.",
      "It has a very big Halloween pumpkin.",
      "It's 20 meters tall!",
-     "It's 22"
-    ],
-    [
-     "meters wide!",
+     "It's 22 meters wide!",
      "Light comes out of it!",
      "The park has a Halloween party.",
-     "It's"
-    ],
-    [
-     "until November 3rd."
+     "It's until November 3rd."
     ]
    ],
    "zh": "有一些家庭會到高雄的凹子底公園慶祝，那裡有個20公尺高、22公尺寬的巨大南瓜燈，還有萬聖節派對，會一直持續到 11 月 3 日。"
@@ -77,10 +63,7 @@
     [
      "Taiwan.",
      "But maybe you don't want to wear a costume.",
-     "Maybe you don't want to"
-    ],
-    [
-     "go to a party."
+     "Maybe you don't want to go to a party."
     ]
    ],
    "zh": "今天全台灣還有很多萬聖節活動，但是如果你不想參加派對呢?"
@@ -89,10 +72,7 @@
    "paras": [
     [
      "Maybe you want to eat Halloween treats!",
-     "You can buy cute treats at"
-    ],
-    [
-     "supermarkets, convenience stores, and donut shops!"
+     "You can buy cute treats at supermarkets, convenience stores, and donut shops!"
     ]
    ],
    "zh": "那麼...也許你會想去商店，買一些可愛的萬聖節甜點!"
@@ -233,6 +213,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Trick or Treat in Taiwan"
+ "show": "nfk"
 }

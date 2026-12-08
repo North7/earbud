@@ -1,25 +1,21 @@
 {
  "date": "2025-06-20",
- "title": "Why Hula Hoops Don't Fall, Until They Do!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104355550/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-19%2Fc82f4f00-1872-8f8c-7b14-735bdb4eda64.mp3",
  "dur": 321,
  "zh": "搖呼拉圈很好玩，你有好奇過為什麼只要前後搖擺，呼拉圈就會繞著腰旋轉嗎?",
  "en": "Playing with hula hoops is fun. You move your waist backward and forward fast. The hoop spins around and around your waist. It doesn't fall down! Do you know why?",
+ "rssTitle": "Why Hula Hoops Don't Fall, Until They Do!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250619NK.mp3",
+ "title": "Why Hula Hoops Don't Fall, Until They Do!",
  "story": [
   {
    "paras": [
     [
      "Playing with hula hoops is fun.",
-     "You move your waist backward and forward"
-    ],
-    [
-     "fast.",
+     "You move your waist backward and forward fast.",
      "The hoop spins around and around your waist.",
      "It doesn't fall down!",
-     "Do"
-    ],
-    [
-     "you know why?"
+     "Do you know why?"
     ]
    ],
    "zh": "搖呼拉圈很好玩，你有好奇過為什麼只要前後搖擺，呼拉圈就會繞著腰旋轉嗎?"
@@ -29,10 +25,7 @@
     [
      "Some scientists wanted to find out.",
      "They used robots.",
-     "The robots moved like"
-    ],
-    [
-     "people move to spin hoops."
+     "The robots moved like people move to spin hoops."
     ]
    ],
    "zh": "科學家想知道，所以他們讓機器人搖呼拉圈做實驗。"
@@ -42,14 +35,8 @@
     [
      "Some robots kept their hoops spinning.",
      "They had small waists.",
-     "The scientists"
-    ],
-    [
-     "found the small waists made the hoops go up when the hoops were spinning.",
-     "The"
-    ],
-    [
-     "hoops went around and around the small waists.",
+     "The scientists found the small waists made the hoops go up when the hoops were spinning.",
+     "The hoops went around and around the small waists.",
      "They didn't fall down!"
     ]
    ],
@@ -60,10 +47,7 @@
     [
      "Other robots didn't have small waists.",
      "One looked like a can.",
-     "One looked like"
-    ],
-    [
-     "an ice cream cone.",
+     "One looked like an ice cream cone.",
      "Their hoops fell down."
     ]
    ],
@@ -73,14 +57,8 @@
    "paras": [
     [
      "Small waists are helpful for hula-hooping.",
-     "But people can learn to hula-hoop"
-    ],
-    [
-     "with big waists or small waists.",
-     "Using a big hoop is very important for"
-    ],
-    [
-     "learners."
+     "But people can learn to hula-hoop with big waists or small waists.",
+     "Using a big hoop is very important for learners."
     ]
    ],
    "zh": "沒有細腰還是可以搖呼拉圈，新手最好選很~大的圈圈來練習。"
@@ -91,15 +69,9 @@
      "Here's how to hula-hoop.",
      "Start fast!",
      "Spin the hoop around your waist!",
-     "Move"
-    ],
-    [
-     "with it!",
+     "Move with it!",
      "When it touches your front, move your waist forward.",
-     "When it touches"
-    ],
-    [
-     "your back, move your waist backward."
+     "When it touches your back, move your waist backward."
     ]
    ],
    "zh": "呼拉圈有訣竅，開始時速度要快，之後順著呼拉圈搖，它碰到你的背部，就把腰往後搖，它碰到你的肚子，就往前搖!"
@@ -229,6 +201,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Why Hula Hoops Don't Fall, Until They Do!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250619NK.mp3"
+ "show": "nfk"
 }

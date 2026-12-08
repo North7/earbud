@@ -1,10 +1,11 @@
 {
  "date": "2026-11-10",
- "title": "Tree Inclinometer & Goats Station",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/129094125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-9%2Fbb341664-36ff-5cf4-cb20-4e6bb1c2ea22.mp3",
  "dur": 537,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today’s episode, protecting green tunnel trees, and getting rid of station weeds. And in this episode’s News Flash, a phrase for not giving up.",
+ "rssTitle": "Tree Inclinometer & Goats Station",
+ "title": "Tree Inclinometer & Goats Station",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I’m Hope Ngo."
     ],
     [
-     "In today’s episode, protecting green tunnel trees, and getting rid of station"
-    ],
-    [
-     "weeds."
+     "In today’s episode, protecting green tunnel trees, and getting rid of station weeds."
     ],
     [
      "And in this episode’s News Flash, a phrase for not giving up."
@@ -68,10 +66,7 @@
      "The two green tunnels have funny names!"
     ],
     [
-     "Totoro Tunnel is named after the fluffy, friendly forest spirit from the"
-    ],
-    [
-     "famous Japanese film!"
+     "Totoro Tunnel is named after the fluffy, friendly forest spirit from the famous Japanese film!"
     ],
     [
      "This tunnel is lined with Madagascar almond trees."
@@ -152,10 +147,7 @@
   {
    "paras": [
     [
-     "This time around, 11-year-old Ray from DaKeng Elementary School in Taoyuan"
-    ],
-    [
-     "City shares facts about an amazing sea creature!"
+     "This time around, 11-year-old Ray from DaKeng Elementary School in Taoyuan City shares facts about an amazing sea creature!"
     ],
     [
      "***Bite-Sized Break***"
@@ -192,10 +184,7 @@
      "So you might not expect to see a goat."
     ],
     [
-     "But if you walk outside Yotsuya Station in the middle of Tokyo... that is"
-    ],
-    [
-     "exactly what you will find!"
+     "But if you walk outside Yotsuya Station in the middle of Tokyo... that is exactly what you will find!"
     ],
     [
      "Two goats."
@@ -399,6 +388,5 @@
  "quiz": [],
  "zhSum": "高雄為樹木安裝傾斜儀／東京新上工的山羊除草隊",
  "k": 3,
- "show": "nb",
- "rssTitle": "Tree Inclinometer & Goats Station"
+ "show": "nb"
 }

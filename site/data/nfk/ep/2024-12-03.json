@@ -1,19 +1,17 @@
 {
  "date": "2024-12-03",
- "title": "Looking for the Golden Owl",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95237021/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-2%2Ff42371ea-2248-2dcc-31d8-200862a18125.mp3",
  "dur": 327,
  "zh": "尋找非常特別又稀有的東西，叫做尋寶!",
  "en": "Looking for something special is exciting! A very special thing can be a treasure. Looking for it is a treasure hunt.",
+ "rssTitle": "Looking for the Golden Owl",
+ "title": "Looking for the Golden Owl",
  "story": [
   {
    "paras": [
     [
      "Looking for something special is exciting!",
-     "A very special thing can be a"
-    ],
-    [
-     "treasure.",
+     "A very special thing can be a treasure.",
      "Looking for it is a treasure hunt."
     ]
    ],
@@ -37,10 +35,7 @@
     [
      "A treasure hunt started in 1993.",
      "The treasure is an owl.",
-     "It's made of gold,"
-    ],
-    [
-     "silver, and diamonds!",
+     "It's made of gold, silver, and diamonds!",
      "It was somewhere in France."
     ]
    ],
@@ -51,15 +46,9 @@
     [
      "A man made eleven puzzles.",
      "It took four hundred and fifty hours!",
-     "He put the"
-    ],
-    [
-     "puzzles in a book.",
+     "He put the puzzles in a book.",
      "Thousands of people read it.",
-     "They tried to find the"
-    ],
-    [
-     "answers.",
+     "They tried to find the answers.",
      "They wanted to find the golden owl!"
     ]
    ],
@@ -69,14 +58,8 @@
    "paras": [
     [
      "The man said finding the owl might take a few months.",
-     "Two years later, he"
-    ],
-    [
-     "said finding it might take two hours.",
-     "But everyone had to share their"
-    ],
-    [
-     "answers!"
+     "Two years later, he said finding it might take two hours.",
+     "But everyone had to share their answers!"
     ]
    ],
    "zh": "那個男人說找到貓頭鷹要花好幾個月，兩年後，他說大家要是互相分享自己的答案，只要兩個小時就可以找到了。"
@@ -86,16 +69,10 @@
     [
      "The man died in 2009.",
      "But people didn't stop looking.",
-     "They looked for 31"
-    ],
-    [
-     "years!",
+     "They looked for 31 years!",
      "Then someone found the owl!",
      "The treasure hunt is done!",
-     "Many people are"
-    ],
-    [
-     "happy!"
+     "Many people are happy!"
     ]
    ],
    "zh": "那個男人在 2009 年過世，但其他人沒有放棄寶藏，他們總共找了 31年，終於有人找到寶藏了!耶!!"
@@ -105,10 +82,7 @@
     [
      "The golden owl is worth about five million Taiwan dollars!",
      "Whoa!",
-     "What a"
-    ],
-    [
-     "treasure!"
+     "What a treasure!"
     ]
    ],
    "zh": ""
@@ -216,6 +190,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Looking for the Golden Owl"
+ "show": "nfk"
 }

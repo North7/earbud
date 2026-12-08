@@ -1,20 +1,19 @@
 {
  "date": "2026-10-20",
- "title": "Pulling a Castle",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127704512/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-19%2Ff4a0133b-3e9a-ab05-1e63-93bf27f1ccbf.mp3",
  "dur": 336,
  "zh": "在很久以前的日本，一座用木材和石材建造的城堡不只很重，還住了很多重要人物。",
  "en": "Long ago, some important people lived in a big castle. It is in Japan. It is made of wood and stone. It is VERY heavy.",
+ "rssTitle": "Pulling a Castle",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261019NK.mp3",
+ "title": "Pulling a Castle",
  "story": [
   {
    "paras": [
     [
      "Long ago, some important people lived in a big castle.",
      "It is in Japan.",
-     "It is"
-    ],
-    [
-     "made of wood and stone.",
+     "It is made of wood and stone.",
      "It is VERY heavy."
     ]
    ],
@@ -24,20 +23,11 @@
    "paras": [
     [
      "Some stones under the castle were broken.",
-     "So the castle was moved eleven"
-    ],
-    [
-     "years ago.",
+     "So the castle was moved eleven years ago.",
      "Workers fixed the stones.",
      "It took a looooong time.",
-     "This summer, it"
-    ],
-    [
-     "was time to move the castle back.",
-     "But how do you move something so big and"
-    ],
-    [
-     "heavy?"
+     "This summer, it was time to move the castle back.",
+     "But how do you move something so big and heavy?"
     ]
    ],
    "zh": "因為城堡底部受損，所以在十一年前被移到其他的地方修復。過了很久，工匠終於修復完成，但要怎麼將城堡移回原處呢？"
@@ -47,20 +37,14 @@
     [
      "People used a very old way.",
      "They used long ropes.",
-     "Eighty people held the"
-    ],
-    [
-     "ropes.",
+     "Eighty people held the ropes.",
      "And everyone pulled at the same time!"
     ],
     [
      "They shouted together!",
      "They pulled together!",
      "They were one big team.",
-     "And"
-    ],
-    [
-     "little by little, the old castle moved!"
+     "And little by little, the old castle moved!"
     ]
    ],
    "zh": "人們決定採用古老的方法，八十個人同時拉動長長的繩索，城堡真的一點一點移動了。"
@@ -70,15 +54,9 @@
     [
      "Four thousand people took turns pulling.",
      "One was 82!",
-     "Some people came from"
-    ],
-    [
-     "other countries to help pull.",
+     "Some people came from other countries to help pull.",
      "It was very hard.",
-     "It was like pulling a"
-    ],
-    [
-     "mountain!"
+     "It was like pulling a mountain!"
     ]
    ],
    "zh": "總共四千人輪流拉動城堡，也有其他國家的人參與。拉動城堡很困難，就像在拉整座山一樣，花了五天才前進五公尺，但人們依然覺得十分快樂。"
@@ -87,14 +65,8 @@
    "paras": [
     [
      "It took FIVE DAYS to pull the castle five METERS.",
-     "Machines will move it all"
-    ],
-    [
-     "the way back.",
-     "But people are happy they got to pull the castle in this old,"
-    ],
-    [
-     "old way."
+     "Machines will move it all the way back.",
+     "But people are happy they got to pull the castle in this old, old way."
     ]
    ],
    "zh": ""
@@ -194,6 +166,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Pulling a Castle",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261019NK.mp3"
+ "show": "nfk"
 }

@@ -1,19 +1,18 @@
 {
  "date": "2026-02-03",
- "title": "Learning How to Use a Phone",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114899366/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-2%2F4391c2eb-a129-40fc-21b3-31eb57418122.mp3",
  "dur": 304,
  "zh": "第一次有智慧型手機時，你做了什麼？有人教你嗎?",
  "en": "What did you do when you got your first smartphone? Did you read about how to use it? Did you ask someone for help?",
+ "rssTitle": "Learning How to Use a Phone",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260202NK.mp3",
+ "title": "Learning How to Use a Phone",
  "story": [
   {
    "paras": [
     [
      "What did you do when you got your first smartphone?",
-     "Did you read about how to"
-    ],
-    [
-     "use it?",
+     "Did you read about how to use it?",
      "Did you ask someone for help?"
     ]
    ],
@@ -23,10 +22,7 @@
    "paras": [
     [
      "Or, maybe you didn't need any help!",
-     "Maybe you saw your mom or dad use their"
-    ],
-    [
-     "phones and learned."
+     "Maybe you saw your mom or dad use their phones and learned."
     ]
    ],
    "zh": "還是你看爸媽怎麼用就學會了呢?"
@@ -35,10 +31,7 @@
    "paras": [
     [
      "But many older people don't know how to use smartphones.",
-     "They don't know"
-    ],
-    [
-     "about apps.",
+     "They don't know about apps.",
      "Their children and grandchildren can't text or video call them."
     ],
     [
@@ -61,10 +54,7 @@
     [
      "The oldest student is 105 years old.",
      "He started one year ago.",
-     "Before, he"
-    ],
-    [
-     "read the news in newspapers.",
+     "Before, he read the news in newspapers.",
      "And he could not video call his family."
     ]
    ],
@@ -205,6 +195,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Learning How to Use a Phone",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260202NK.mp3"
+ "show": "nfk"
 }

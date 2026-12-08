@@ -1,20 +1,19 @@
 {
  "date": "2026-01-06",
- "title": "Camping on Greenland's Ice",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113518339/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-5%2Fc186041c-bc2b-9fcb-cf66-e4e6d052c7df.mp3",
  "dur": 333,
  "zh": "陸地上的冰原是厚厚的大冰塊構成的！",
  "en": "Ice sheets are very big and thick ice. They are not in an ocean. They are on land.",
+ "rssTitle": "Camping on Greenland's Ice",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260105NK.mp3",
+ "title": "Camping on Greenland's Ice",
  "story": [
   {
    "paras": [
     [
      "Ice sheets are very big and thick ice.",
      "They are not in an ocean.",
-     "They are on"
-    ],
-    [
-     "land."
+     "They are on land."
     ]
    ],
    "zh": "陸地上的冰原是厚厚的大冰塊構成的！"
@@ -24,10 +23,7 @@
     [
      "The Earth has two ice sheets.",
      "The bigger one is in Antarctica.",
-     "The smaller"
-    ],
-    [
-     "one is in Greenland."
+     "The smaller one is in Greenland."
     ]
    ],
    "zh": "地球上有兩大冰原，最大的冰原在南極洲，另一個比較小的則在格陵蘭。"
@@ -36,10 +32,7 @@
    "paras": [
     [
      "Greenland's ice sheet is the size of 47 Taiwans!",
-     "It is three kilometers thick"
-    ],
-    [
-     "in some places!"
+     "It is three kilometers thick in some places!"
     ]
    ],
    "zh": "格陵蘭冰原有 47 個台灣那麼大。有些地方甚至有三公里那麼厚！"
@@ -48,15 +41,9 @@
    "paras": [
     [
      "A man went camping with some people on Greenland's ice sheet.",
-     "The ice has"
-    ],
-    [
-     "lots of big, deep cracks.",
+     "The ice has lots of big, deep cracks.",
      "No one wanted to fall into a crack!",
-     "Sometimes the"
-    ],
-    [
-     "group used a rope for safety.",
+     "Sometimes the group used a rope for safety.",
      "They walked together very carefully!"
     ]
    ],
@@ -66,10 +53,7 @@
    "paras": [
     [
      "The man also helped pull a very heavy sled.",
-     "Food, tents, and camping things"
-    ],
-    [
-     "were on it.",
+     "Food, tents, and camping things were on it.",
      "They fell off a lot!"
     ]
    ],
@@ -92,10 +76,7 @@
     ],
     [
      "150 million liters of its ice become water every minute!",
-     "They say it is"
-    ],
-    [
-     "because the Earth is getting warmer.",
+     "They say it is because the Earth is getting warmer.",
      "This water makes our oceans higher."
     ]
    ],
@@ -212,6 +193,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Camping on Greenland's Ice",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260105NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-10-02",
- "title": "Parent Leave & Roman City",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/126619807/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F7b2e0d7f-6218-b323-4768-c6749f6aab90.mp3",
  "dur": 507,
  "zh": "",
  "en": "Hello and welcome back to a brand-new episode of News Bites! Groups in Taiwan want more time off for both new parents, and dry fields reveal clues to an ancient Roman city. And in today's News Flash, our word is: leave.",
+ "rssTitle": "Parent Leave & Roman City",
+ "title": "Parent Leave & Roman City",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I’m Allie Highsmith."
     ],
     [
-     "Groups in Taiwan want more time off for both new parents, and dry fields"
-    ],
-    [
-     "reveal clues to an ancient Roman city."
+     "Groups in Taiwan want more time off for both new parents, and dry fields reveal clues to an ancient Roman city."
     ],
     [
      "And in today's News Flash, our word is: leave."
@@ -56,10 +54,7 @@
      "Under the proposal, this would increase from eight weeks to twelve weeks."
     ],
     [
-     "Leave for the mother's partner would also increase, from seven days to"
-    ],
-    [
-     "fourteen days."
+     "Leave for the mother's partner would also increase, from seven days to fourteen days."
     ],
     [
      "Lawmakers are discussing the changes."
@@ -68,16 +63,10 @@
      "Some want mothers to have fourteen weeks of leave."
     ],
     [
-     "But groups that support families and workers say there's something else to"
+     "But groups that support families and workers say there's something else to consider."
     ],
     [
-     "consider."
-    ],
-    [
-     "If mothers get extra weeks of leave, fathers should get the same number of"
-    ],
-    [
-     "extra days, too."
+     "If mothers get extra weeks of leave, fathers should get the same number of extra days, too."
     ],
     [
      "Why?"
@@ -86,10 +75,7 @@
      "Well, the groups are worried about discrimination at work."
     ],
     [
-     "Discrimination means treating someone unfairly because of something like"
-    ],
-    [
-     "their gender."
+     "Discrimination means treating someone unfairly because of something like their gender."
     ],
     [
      "Imagine two people applying for the same job."
@@ -98,10 +84,7 @@
      "Both have the skills to do it well."
     ],
     [
-     "But the boss thinks a woman might need more time away from work if she has a"
-    ],
-    [
-     "baby."
+     "But the boss thinks a woman might need more time away from work if she has a baby."
     ],
     [
      "The boss might choose the man for that reason."
@@ -110,19 +93,13 @@
      "That would be unfair."
     ],
     [
-     "The groups say longer leave should help families without making women's"
-    ],
-    [
-     "working lives harder."
+     "The groups say longer leave should help families without making women's working lives harder."
     ],
     [
      "They also want fathers to take a more active role in childcare."
     ],
     [
-     "Fathers can change diapers, comfort a crying baby, and learn the baby's daily"
-    ],
-    [
-     "routine."
+     "Fathers can change diapers, comfort a crying baby, and learn the baby's daily routine."
     ],
     [
      "Caring for a baby takes practice, and both parents need time to learn."
@@ -137,10 +114,7 @@
      "The proposed changes are still being discussed."
     ],
     [
-     "For these groups, the goal is clear: help parents share the care, while"
-    ],
-    [
-     "protecting fair opportunities at work."
+     "For these groups, the goal is clear: help parents share the care, while protecting fair opportunities at work."
     ]
    ],
    "zh": "",
@@ -153,19 +127,13 @@
   {
    "paras": [
     [
-     "In Switzerland, dry plants have helped researchers discover traces of"
-    ],
-    [
-     "buildings buried underground."
+     "In Switzerland, dry plants have helped researchers discover traces of buildings buried underground."
     ],
     [
      "The fields are near a town called Avenches."
     ],
     [
-     "About two thousand years ago, this area was home to a Roman city called"
-    ],
-    [
-     "Aventicum."
+     "About two thousand years ago, this area was home to a Roman city called Aventicum."
     ],
     [
      "People already knew about the ancient city."
@@ -180,10 +148,7 @@
      "A drought is a long period with very little rain."
     ],
     [
-     "During dry weather, plants above buried walls can grow differently from"
-    ],
-    [
-     "plants nearby."
+     "During dry weather, plants above buried walls can grow differently from plants nearby."
     ],
     [
      "Why does that happen?"
@@ -207,16 +172,10 @@
      "They can show where an old wall or road lies beneath the field!"
     ],
     [
-     "After someone interested in history noticed the marks, archaeologists began"
+     "After someone interested in history noticed the marks, archaeologists began studying them."
     ],
     [
-     "studying them."
-    ],
-    [
-     "Archaeologists study old objects and places to learn how people lived in the"
-    ],
-    [
-     "past."
+     "Archaeologists study old objects and places to learn how people lived in the past."
     ],
     [
      "The team used a drone to photograph the fields from above."
@@ -246,10 +205,7 @@
      "Drought can cause serious problems."
     ],
     [
-     "But in these fields, it also gave researchers a chance to see history hidden"
-    ],
-    [
-     "beneath their feet."
+     "But in these fields, it also gave researchers a chance to see history hidden beneath their feet."
     ]
    ],
    "zh": "",
@@ -271,10 +227,7 @@
      "They say parents should share childcare responsibilities."
     ],
     [
-     "Fathers can change diapers, comfort a crying baby, and learn the baby's daily"
-    ],
-    [
-     "routine."
+     "Fathers can change diapers, comfort a crying baby, and learn the baby's daily routine."
     ],
     [
      "Caring for a baby takes practice, and both parents need time to learn."
@@ -378,6 +331,5 @@
  "quiz": [],
  "zhSum": "",
  "k": 2,
- "show": "nb",
- "rssTitle": "Parent Leave & Roman City"
+ "show": "nb"
 }

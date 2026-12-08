@@ -1,10 +1,11 @@
 {
  "date": "2026-09-09",
- "title": "TAIDE AI & Pakistani Delivery Man",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/125384141/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-8%2F7fdd7d5f-af3b-d4ac-672c-3f67e92a4b5a.mp3",
  "dur": 532,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today’s episode, Taiwan uses AI to stop Chinese influence. And, a Pakistani man finds new work after losing both his legs. Plus, in this episode’s News Flash: accident.",
+ "rssTitle": "TAIDE AI & Pakistani Delivery Man",
+ "title": "TAIDE AI & Pakistani Delivery Man",
  "story": [
   {
    "paras": [
@@ -35,10 +36,7 @@
   {
    "paras": [
     [
-     "Quick question: When you ask an AI chatbot something in Chinese, whose"
-    ],
-    [
-     "Chinese do you think it answers in?"
+     "Quick question: When you ask an AI chatbot something in Chinese, whose Chinese do you think it answers in?"
     ],
     [
      "“Whose Chinese?”",
@@ -49,10 +47,7 @@
      "Not exactly- it’s more complicated (複雜的) than that."
     ],
     [
-     "Of course, we know that here in Taiwan we use traditional Chinese characters"
-    ],
-    [
-     "(繁體字)."
+     "Of course, we know that here in Taiwan we use traditional Chinese characters (繁體字)."
     ],
     [
      "In China, they use simplified ones (簡體字)."
@@ -77,10 +72,7 @@
      "Now, here’s the problem."
     ],
     [
-     "If you ask most AI chatbots a question in Chinese, it probably responds to"
-    ],
-    [
-     "you with Chinese that’s more… well, Chinese!"
+     "If you ask most AI chatbots a question in Chinese, it probably responds to you with Chinese that’s more… well, Chinese!"
     ],
     [
      "As in, from China."
@@ -89,19 +81,13 @@
      "That’s because most AI chatbots learn from things on the internet."
     ],
     [
-     "And the internet has more content (資料) from China than from Taiwan, because"
-    ],
-    [
-     "China has a lot more people than Taiwan does."
+     "And the internet has more content (資料) from China than from Taiwan, because China has a lot more people than Taiwan does."
     ],
     [
      "Now, we know many young people use AI chatbots a lot."
     ],
     [
-     "So how do you think it might affect them if so much of what they read uses"
-    ],
-    [
-     "different vocabulary?"
+     "So how do you think it might affect them if so much of what they read uses different vocabulary?"
     ],
     [
      "Slowly, they might start to use those words too."
@@ -112,31 +98,16 @@
   {
    "paras": [
     [
-     "But it’s not only about vocabulary- because AI chatbots read so much Chinese"
+     "But it’s not only about vocabulary- because AI chatbots read so much Chinese content, they might also reflect (反映) opinions of Chinese media."
     ],
     [
-     "content, they might also reflect (反映) opinions of Chinese media."
+     "That could mean that people who use AI chatbots might be getting information that is incorrect, especially (尤其是) information about Taiwan."
     ],
     [
-     "That could mean that people who use AI chatbots might be getting information"
+     "So then the young people that use these chatbots might not only start using different vocabulary; they might also adopt views on Taiwan that aren’t correct."
     ],
     [
-     "that is incorrect, especially (尤其是) information about Taiwan."
-    ],
-    [
-     "So then the young people that use these chatbots might not only start using"
-    ],
-    [
-     "different vocabulary; they might also adopt views on Taiwan that aren’t"
-    ],
-    [
-     "correct."
-    ],
-    [
-     "These chatbots might make people misunderstand (誤會) Taiwan’s language or"
-    ],
-    [
-     "culture."
+     "These chatbots might make people misunderstand (誤會) Taiwan’s language or culture."
     ],
     [
      "To fix this problem, Taiwan is building its own AI."
@@ -148,16 +119,10 @@
      "That stands for Trustworthy AI Dialogue Engine."
     ],
     [
-     "TAIDE uses Taiwan’s own data to train the chatbot- data like government"
+     "TAIDE uses Taiwan’s own data to train the chatbot- data like government information or Indigenous (原住民) languages."
     ],
     [
-     "information or Indigenous (原住民) languages."
-    ],
-    [
-     "One expert says that, if Taiwan does not have its own AI, it’s kind of like"
-    ],
-    [
-     "giving the brain of your society to an outsider."
+     "One expert says that, if Taiwan does not have its own AI, it’s kind of like giving the brain of your society to an outsider."
     ]
    ],
    "zh": "專家說如果台灣沒有發展出自己的人工智慧，就會有點像是把整個社會的腦袋給了外人。"
@@ -165,40 +130,22 @@
   {
    "paras": [
     [
-     "Another expert called TAIDE a wall (墻壁) to protect Taiwan’s language,"
-    ],
-    [
-     "history, and culture."
+     "Another expert called TAIDE a wall (墻壁) to protect Taiwan’s language, history, and culture."
     ],
     [
      "But wait, isn’t it really hard to build an AI from scratch (從零開始)?"
     ],
     [
-     "Yes, that’s why TAIDE didn’t start from zero- instead, the National Science"
+     "Yes, that’s why TAIDE didn’t start from zero- instead, the National Science and Technology Council (國科會) used a basic model from google, and then added their own data."
     ],
     [
-     "and Technology Council (國科會) used a basic model from google, and then added"
+     "This story shows us that AI is not neutral (中立的); it’s only as neutral as the data it takes in."
     ],
     [
-     "their own data."
+     "TAIDE’s first generation model was released back in 2024, but there are major improvements coming this month because of new AI chips (晶片) from NVIDIA."
     ],
     [
-     "This story shows us that AI is not neutral (中立的); it’s only as neutral as the"
-    ],
-    [
-     "data it takes in."
-    ],
-    [
-     "TAIDE’s first generation model was released back in 2024, but there are major"
-    ],
-    [
-     "improvements coming this month because of new AI chips (晶片) from NVIDIA."
-    ],
-    [
-     "TAIDE can run on local servers for government workers, hospitals, and"
-    ],
-    [
-     "companies."
+     "TAIDE can run on local servers for government workers, hospitals, and companies."
     ],
     [
      "It’s already being used to help make official documents."
@@ -228,10 +175,7 @@
      "But he still needed to work."
     ],
     [
-     "Now, Hamza works as a delivery driver (外送員), riding a motorbike to deliver"
-    ],
-    [
-     "the meals to customers."
+     "Now, Hamza works as a delivery driver (外送員), riding a motorbike to deliver the meals to customers."
     ],
     [
      "What?!",
@@ -251,10 +195,7 @@
     ],
     [
      "Yeah, I bet!",
-     "You have to learn how to do everything all over again; how do"
-    ],
-    [
-     "you shower?",
+     "You have to learn how to do everything all over again; how do you shower?",
      "Or cook?",
      "Or go to school?"
     ],
@@ -275,19 +216,13 @@
      "But he couldn’t get a job because of his disability (肢體障礙)."
     ],
     [
-     "But then, a friend told him he should go to Islamabad (伊斯蘭馬巴德) instead,"
-    ],
-    [
-     "because roads in the capital city (首都) are wider."
+     "But then, a friend told him he should go to Islamabad (伊斯蘭馬巴德) instead, because roads in the capital city (首都) are wider."
     ],
     [
      "That makes it easier for him to ride the wider motorbike."
     ],
     [
-     "So Hamza moved to Islamabad, fixed his motorbike, and applied to be a"
-    ],
-    [
-     "delivery driver."
+     "So Hamza moved to Islamabad, fixed his motorbike, and applied to be a delivery driver."
     ],
     [
      "The company just asked him if he was sure he could do the job."
@@ -299,22 +234,13 @@
      "Hamza’s coworkers say he is one of the best delivery workers."
     ],
     [
-     "In Pakistan, many people have disabilities, and they might have problems"
+     "In Pakistan, many people have disabilities, and they might have problems getting jobs, like Hamza did."
     ],
     [
-     "getting jobs, like Hamza did."
+     "But Hamza says, disabled people can earn their own money and take care of themselves."
     ],
     [
-     "But Hamza says, disabled people can earn their own money and take care of"
-    ],
-    [
-     "themselves."
-    ],
-    [
-     "He says his mom inspired him to keep trying, because she told him to focus on"
-    ],
-    [
-     "what was still possible after his accident."
+     "He says his mom inspired him to keep trying, because she told him to focus on what was still possible after his accident."
     ]
    ],
    "zh": "Hamza先生說，有身體障礙的人找工作常常遇到很大困難，但他們其實仍然可以賺錢、照顧自己。",
@@ -330,22 +256,13 @@
      "So in today’s News Bites…"
     ],
     [
-     "Taiwan is using its own chatbot to try to fight against Chinese influence"
+     "Taiwan is using its own chatbot to try to fight against Chinese influence through AI."
     ],
     [
-     "through AI."
+     "AI chatbots are trained on things on the internet, so they may be biased to use certain words instead of others."
     ],
     [
-     "AI chatbots are trained on things on the internet, so they may be biased to"
-    ],
-    [
-     "use certain words instead of others."
-    ],
-    [
-     "They could even reflect incorrect information that they learned from the"
-    ],
-    [
-     "internet."
+     "They could even reflect incorrect information that they learned from the internet."
     ]
    ],
    "zh": "",
@@ -363,10 +280,7 @@
      "A man in Pakistan lost both his legs in an accident, but he didn’t give up."
     ],
     [
-     "Hamza Ali fixed his motorbike, moved cities, and became a delivery driver-"
-    ],
-    [
-     "all without any legs!"
+     "Hamza Ali fixed his motorbike, moved cities, and became a delivery driver- all without any legs!"
     ],
     [
      "Hamza says, his mom inspired him to focus on what is possible."
@@ -410,6 +324,5 @@
  "quiz": [],
  "zhSum": "台灣用人工智慧 反制中國影響力／少了兩條腿很難找工作 但是巴基斯坦男子找到辦法！",
  "k": 2,
- "show": "nb",
- "rssTitle": "TAIDE AI & Pakistani Delivery Man"
+ "show": "nb"
 }

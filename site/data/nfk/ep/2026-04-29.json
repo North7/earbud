@@ -1,25 +1,21 @@
 {
  "date": "2026-04-29",
- "title": "Wasabi on the Alishan Mountains",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119160305/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-28%2Fec511273-dd98-ce9c-e785-c91ecac1c1f9.mp3",
  "dur": 334,
  "zh": "你吃過芥末嗎？芥末是一種綠色的、很嗆的調味醬，它是用山葵的根做出來的。山葵喜歡濕冷的環境，生長期長達兩年！",
  "en": "Have you tried wasabi? It is a spicy green paste. The paste comes from the root of wasabi plants. Wasabi plants grow in humid, cold places. They can take two years to grow!",
+ "rssTitle": "Wasabi on the Alishan Mountains",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260428NK.mp3",
+ "title": "Wasabi on the Alishan Mountains",
  "story": [
   {
    "paras": [
     [
      "Have you tried wasabi?",
      "It is a spicy green paste.",
-     "The paste comes from the"
-    ],
-    [
-     "root of wasabi plants.",
+     "The paste comes from the root of wasabi plants.",
      "Wasabi plants grow in humid, cold places.",
-     "They can"
-    ],
-    [
-     "take two years to grow!"
+     "They can take two years to grow!"
     ]
    ],
    "zh": "你吃過芥末嗎？芥末是一種綠色的、很嗆的調味醬，它是用山葵的根做出來的。山葵喜歡濕冷的環境，生長期長達兩年！"
@@ -41,10 +37,7 @@
    "paras": [
     [
      "Nine years ago, Taiwan stopped letting farmers grow wasabi there.",
-     "It wanted"
-    ],
-    [
-     "the forest and wild animals to come back.",
+     "It wanted the forest and wild animals to come back.",
      "Soon, young Tsou farmers left"
     ],
     [
@@ -58,21 +51,12 @@
    "paras": [
     [
      "But now some Tsou people are farming wasabi again!",
-     "The new farms are lower on"
-    ],
-    [
-     "the mountains.",
+     "The new farms are lower on the mountains.",
      "The air is not as cold.",
      "There are more insects.",
-     "The Tsou"
-    ],
-    [
-     "people work with scientists.",
+     "The Tsou people work with scientists.",
      "They found a new kind of wasabi plant.",
-     "The paste"
-    ],
-    [
-     "is sweet and spicy.",
+     "The paste is sweet and spicy.",
      "Chefs tried it.",
      "They liked it!"
     ]
@@ -83,10 +67,7 @@
    "paras": [
     [
      "Now the forest and wild animals are back.",
-     "The Tsou people are farming wasabi"
-    ],
-    [
-     "again.",
+     "The Tsou people are farming wasabi again.",
      "This is a win-win for Taiwan and the Tsou people!"
     ]
    ],
@@ -215,6 +196,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Wasabi on the Alishan Mountains",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260428NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2026-02-25",
- "title": "Taipei Zoo Horse & India Library",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/115962130/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-24%2F8e36b35a-d4fd-78ef-f9c7-1982e9556711.mp3",
  "dur": 516,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today's episode, giddyup for the Year of the Horse, and aman helps others hit the books! And in today's News Flash, a word that means exactly what itsays. All that and more ... coming up next!",
+ "rssTitle": "Taipei Zoo Horse & India Library",
+ "title": "Taipei Zoo Horse & India Library",
  "story": [
   {
    "paras": [
@@ -21,10 +22,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "In today's episode, giddyup for the Year of the Horse, and a man helps others"
-    ],
-    [
-     "hit the books!"
+     "In today's episode, giddyup for the Year of the Horse, and a man helps others hit the books!"
     ],
     [
      "And in today's News Flash, a word that means exactly what it says."
@@ -75,10 +73,7 @@
      "That means you could not find them in nature anymore."
     ],
     [
-     "But thanks to kind people and zoos, the horses were protected and brought"
-    ],
-    [
-     "back!"
+     "But thanks to kind people and zoos, the horses were protected and brought back!"
     ]
    ],
    "zh": "蒙古野馬在1960年代從野外消失，不過動物園保留族群，成功復育並讓它們重返中國與蒙古草原，目前約有850匹。"
@@ -92,16 +87,10 @@
      "Their keeper takes care of them every day."
     ],
     [
-     "He has worked with other endangered animals before, like white rhinos and"
+     "He has worked with other endangered animals before, like white rhinos and giraffes."
     ],
     [
-     "giraffes."
-    ],
-    [
-     "He says the happiest moment is when the horses walk right up to him when he"
-    ],
-    [
-     "arrives."
+     "He says the happiest moment is when the horses walk right up to him when he arrives."
     ],
     [
      "That means they trust him (信任他)."
@@ -113,18 +102,13 @@
      "People do not ride them."
     ],
     [
-     "Some visitors think they are the same horses used by Genghis Khan, but that"
-    ],
-    [
-     "is not true."
+     "Some visitors think they are the same horses used by Genghis Khan, but that is not true."
     ],
     [
      "They are a different kind of horse, and the zoo teaches visitors about them."
     ],
     [
-     "Today, about 850 of these horses live in the wild again."
-    ],
-    [
+     "Today, about 850 of these horses live in the wild again.",
      "Taipei Zoo works with other zoos around the world to help keep them safe."
     ],
     [
@@ -176,9 +160,7 @@
      "When Anke was a boy, he lived in a small village."
     ],
     [
-     "His family were farmers."
-    ],
-    [
+     "His family were farmers.",
      "Books were very rare (稀有) and very expensive."
     ],
     [
@@ -253,10 +235,7 @@
      "Anke and his family even live inside the library!"
     ],
     [
-     "Last year, the government gave him a big award to say, \"Thank you for helping"
-    ],
-    [
-     "people learn.\""
+     "Last year, the government gave him a big award to say, \"Thank you for helping people learn.\""
     ],
     [
      "Now Anke says he has done his best."
@@ -291,10 +270,7 @@
      "A long time ago, these horses disappeared from the wild."
     ],
     [
-     "But thanks to kind people and zoos, the horses were protected and brought"
-    ],
-    [
-     "back!"
+     "But thanks to kind people and zoos, the horses were protected and brought back!"
     ],
     [
      "Taipei Zoo has four of these special horses."
@@ -386,6 +362,5 @@
  "quiz": [],
  "zhSum": "北市動物園迎接馬年 認識馬科動物／印度退休工人建立圖書館",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taipei Zoo Horse & India Library"
+ "show": "nb"
 }

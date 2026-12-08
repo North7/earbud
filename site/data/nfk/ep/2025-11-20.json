@@ -1,10 +1,12 @@
 {
  "date": "2025-11-20",
- "title": "A New Cool Animal in Australia",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111403646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-19%2F302e5700-7561-5aec-361f-c2476835e6e6.mp3",
  "dur": 333,
  "zh": "澳洲有很多有趣的生物。現在，有人發現了新的物種！",
  "en": "Australia has many cool animals. One is new to us. It is very cool!",
+ "rssTitle": "A New Cool Animal in Australia",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251119NK.mp3",
+ "title": "A New Cool Animal in Australia",
  "story": [
   {
    "paras": [
@@ -34,15 +36,9 @@
     [
      "The people took pictures.",
      "They put the pictures online.",
-     "That is where"
-    ],
-    [
-     "scientists first saw this insect.",
+     "That is where scientists first saw this insect.",
      "They were excited!",
-     "Australia has giant"
-    ],
-    [
-     "stick insects.",
+     "Australia has giant stick insects.",
      "But this is a new kind!"
     ]
    ],
@@ -52,10 +48,7 @@
    "paras": [
     [
      "This giant stick insect is the heaviest insect in Australia.",
-     "It is forty-four"
-    ],
-    [
-     "grams.",
+     "It is forty-four grams.",
      "That is as heavy as a golf ball!",
      "Wow!"
     ]
@@ -66,10 +59,7 @@
    "paras": [
     [
      "This insect is also very long.",
-     "Look from your teacher's elbow to the end of"
-    ],
-    [
-     "your teacher's longest finger.",
+     "Look from your teacher's elbow to the end of your teacher's longest finger.",
      "That is as long as the insect!",
      "Whoa!"
     ]
@@ -81,15 +71,9 @@
     [
      "Scientists want to find out more about this insect.",
      "It is very big.",
-     "But it is"
-    ],
-    [
-     "very hard to find.",
+     "But it is very hard to find.",
      "It lives at the top of tall trees.",
-     "The trees are on"
-    ],
-    [
-     "mountains!"
+     "The trees are on mountains!"
     ]
    ],
    "zh": "科學家想深入研究這種大昆蟲，但這種竹節蟲很難找。他們住在山區的大樹上！"
@@ -98,10 +82,7 @@
    "paras": [
     [
      "Scientists also want to find more insects.",
-     "There are many, many kinds of"
-    ],
-    [
-     "insects we don't know about.",
+     "There are many, many kinds of insects we don't know about.",
      "They are hard to find too!"
     ]
    ],
@@ -222,6 +203,5 @@
    "a": 0
   }
  ],
- "rssTitle": "A New Cool Animal in Australia",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251119NK.mp3"
+ "show": "nfk"
 }

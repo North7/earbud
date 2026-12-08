@@ -1,25 +1,21 @@
 {
  "date": "2026-01-29",
- "title": "Singapore Has Too Much Trash Ash",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114704568/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-28%2F460f8d91-1f9a-eec2-023d-59299107ecbd.mp3",
  "dur": 328,
  "zh": "垃圾問題讓很多國家頭痛，新加坡也不例外。新加坡是個小國家，卻有六百萬人口，實在沒有地方放垃圾。",
  "en": "Every country has too much trash. Singapore does too. Singapore is very small. Fifty-two Singapores can go into Taiwan! And it has more than six million people. There is almost no space for trash!",
+ "rssTitle": "Singapore Has Too Much Trash",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260128NK.mp3",
+ "title": "Singapore Has Too Much Trash Ash",
  "story": [
   {
    "paras": [
     [
      "Every country has too much trash.",
      "Singapore does too.",
-     "Singapore is very"
-    ],
-    [
-     "small.",
+     "Singapore is very small.",
      "Fifty-two Singapores can go into Taiwan!",
-     "And it has more than six"
-    ],
-    [
-     "million people.",
+     "And it has more than six million people.",
      "There is almost no space for trash!"
     ]
    ],
@@ -29,15 +25,9 @@
    "paras": [
     [
      "Many countries burn trash to make electricity.",
-     "Singapore does this with four"
-    ],
-    [
-     "plants.",
+     "Singapore does this with four plants.",
      "It is number five in the world!",
-     "Four countries make more electricity"
-    ],
-    [
-     "with trash.",
+     "Four countries make more electricity with trash.",
      "But they do this with many more plants."
     ]
    ],
@@ -47,10 +37,7 @@
    "paras": [
     [
      "Burning makes trash smaller.",
-     "In Singapore, nineteen million kilograms of"
-    ],
-    [
-     "trash becomes two million kilograms of ash each day."
+     "In Singapore, nineteen million kilograms of trash becomes two million kilograms of ash each day."
     ]
    ],
    "zh": "焚化垃圾可以讓它的體積大為縮減，新加坡每天一千九百萬公斤的垃圾焚化之後，只剩下兩百萬公斤的灰。"
@@ -60,15 +47,9 @@
     [
      "Countries put trash and ash into landfills.",
      "Singapore has one landfill.",
-     "It is"
-    ],
-    [
-     "for ash.",
+     "It is for ash.",
      "But it will be full in nine years.",
-     "Now Singapore wants to find ways"
-    ],
-    [
-     "to use ash."
+     "Now Singapore wants to find ways to use ash."
     ]
    ],
    "zh": "也有的國家用掩埋法來處理垃圾跟灰燼，新加坡也這樣做，不過它只有一個掩埋場，再過九年就要滿了。它必須想別的辦法來處理垃圾焚化之後產生的灰。"
@@ -77,10 +58,7 @@
    "paras": [
     [
      "But Singapore has more and more trash every year.",
-     "Experts say its people and"
-    ],
-    [
-     "companies need to make less trash.",
+     "Experts say its people and companies need to make less trash.",
      "That can help a lot."
     ]
    ],
@@ -91,10 +69,7 @@
     [
      "Taiwan makes electricity from trash too.",
      "But we also make too much trash.",
-     "Our"
-    ],
-    [
-     "landfills are also getting full.",
+     "Our landfills are also getting full.",
      "Let's all make less trash!"
     ]
    ],
@@ -207,6 +182,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Singapore Has Too Much Trash",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260128NK.mp3"
+ "show": "nfk"
 }

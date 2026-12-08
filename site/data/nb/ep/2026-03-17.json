@@ -1,10 +1,11 @@
 {
  "date": "2026-03-17",
- "title": "Arctic Race & Friction Maxxing",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/116862089/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-16%2F420115949-44100-2-b77cdc6d231b7.m4a",
  "dur": 520,
  "zh": "",
  "en": "Hello and welcome back to a new episode of News Bites! In this episode of News Bites, it's all about doing what's hard, from running in the bitter cold, to benefiting your brain. And in today's News Flash, a word for going through it in your life.",
+ "rssTitle": "Arctic Race & Friction Maxxing",
+ "title": "Arctic Race & Friction Maxxing",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "In this episode of News Bites, it's all about doing what's hard, from running"
-    ],
-    [
-     "in the bitter cold, to benefitting your brain."
+     "In this episode of News Bites, it's all about doing what's hard, from running in the bitter cold, to benefitting your brain."
     ],
     [
      "And in today's News Flash, a word for going through it in your life."
@@ -47,10 +45,7 @@
      "Tommy Chen ran this race in the Arctic Circle."
     ],
     [
-     "The race is called the Lapland 185-kilometer Arctic Ultra"
-    ],
-    [
-     "(拉普蘭185公里不休息極地橫越賽)."
+     "The race is called the Lapland 185-kilometer Arctic Ultra (拉普蘭185公里不休息極地橫越賽)."
     ],
     [
      "Just like the name says, it's 185 kilometers long."
@@ -146,10 +141,7 @@
      "That takes a lot of courage."
     ],
     [
-     "Tommy showed that if you keep going, even when it's hard, you can do great"
-    ],
-    [
-     "things."
+     "Tommy showed that if you keep going, even when it's hard, you can do great things."
     ]
    ],
    "zh": ""
@@ -175,10 +167,7 @@
      "But some experts say… maybe it is too easy."
     ],
     [
-     "Some scientists say having everything so easy makes our attention span"
-    ],
-    [
-     "(專注力時長) shorter."
+     "Some scientists say having everything so easy makes our attention span (專注力時長) shorter."
     ],
     [
      "We want to focus (專注) on something."
@@ -187,10 +176,7 @@
      "But it's hard."
     ],
     [
-     "One scientist found that years ago, people could focus on a screen for about"
-    ],
-    [
-     "2.5 minutes."
+     "One scientist found that years ago, people could focus on a screen for about 2.5 minutes."
     ],
     [
      "Now?"
@@ -337,10 +323,7 @@
      "Today, technology makes everything fast and easy."
     ],
     [
-     "But some scientists say having everything so easy makes our attention span"
-    ],
-    [
-     "shorter."
+     "But some scientists say having everything so easy makes our attention span shorter."
     ],
     [
      "Some people think \"friction-maxxing\" can help our brains get stronger again."
@@ -363,17 +346,11 @@
      "For example, your first day at school is an experience."
     ],
     [
-     "And running a long race in the Arctic, like Tommy Chen did, is a big"
-    ],
-    [
-     "experience!"
+     "And running a long race in the Arctic, like Tommy Chen did, is a big experience!"
     ],
     [
      "\"Experience\" can also be used as a verb.",
-     "Then it means to feel or go through"
-    ],
-    [
-     "something."
+     "Then it means to feel or go through something."
     ],
     [
      "And now you know!"
@@ -384,13 +361,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -407,6 +378,5 @@
  "quiz": [],
  "zhSum": "陳彥博北極圈挑戰極限奪亞軍／拯救專注力靠生活中的\"摸擦\"?",
  "k": 2,
- "show": "nb",
- "rssTitle": "Arctic Race & Friction Maxxing"
+ "show": "nb"
 }

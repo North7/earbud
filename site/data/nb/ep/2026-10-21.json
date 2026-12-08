@@ -1,10 +1,11 @@
 {
  "date": "2026-10-21",
- "title": "Lalashan Dark & Kindness Mob",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/127765297/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-20%2F8aee7248-7615-cc19-8b47-8c3176e27ef6.mp3",
  "dur": 533,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today's episode, saving the night sky, and fighting monsters on the internet. And for News Flash, these things cause trouble in stories, and online!",
+ "rssTitle": "Lalashan Dark & Kindness Mob",
+ "title": "Lalashan Dark & Kindness Mob",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "In today's episode, saving the night sky, and fighting monsters on the"
-    ],
-    [
-     "internet."
+     "In today's episode, saving the night sky, and fighting monsters on the internet."
     ],
     [
      "And for News Flash, these things cause trouble in stories, and online!"
@@ -65,10 +63,7 @@
      "There is a place called Lalashan."
     ],
     [
-     "On Taiwan’s National Day, Lalashan received a very special award from an"
-    ],
-    [
-     "organisation called the International DarkSky Association."
+     "On Taiwan’s National Day, Lalashan received a very special award from an organisation called the International DarkSky Association."
     ],
     [
      "Lalashan is now the first \"Urban Night Sky Place\" in all of Taiwan!"
@@ -90,16 +85,10 @@
      "Now, what exactly IS an Urban Night Sky Place?"
     ],
     [
-     "It is a place that has worked very hard to protect the natural darkness of"
+     "It is a place that has worked very hard to protect the natural darkness of the night sky."
     ],
     [
-     "the night sky."
-    ],
-    [
-     "To get this award, the place must be within 50 kilometers of a town with at"
-    ],
-    [
-     "least 50,000 people."
+     "To get this award, the place must be within 50 kilometers of a town with at least 50,000 people."
     ],
     [
      "So it is near a city but still dark!"
@@ -108,10 +97,7 @@
      "It must be a free public space, open for everyone!"
     ],
     [
-     "And at least two thirds of all outdoor lights in the area meet special dark"
-    ],
-    [
-     "sky lighting standards!"
+     "And at least two thirds of all outdoor lights in the area meet special dark sky lighting standards!"
     ],
     [
      "How did Lalashan do it?"
@@ -170,10 +156,7 @@
      "An internet troll (嘲諷他人或引戰的酸民)."
     ],
     [
-     "They leaves mean, hurtful comments (惡意的、不友善的留言) on other people’s videos or"
-    ],
-    [
-     "posts."
+     "They leaves mean, hurtful comments (惡意的、不友善的留言) on other people’s videos or posts."
     ],
     [
      "It happens a lot online."
@@ -233,10 +216,7 @@
      "The woman had been visited by the Kindness Mob!"
     ],
     [
-     "The Kindness Mob is a TikTok channel run by a man named Tyler Brickley in the"
-    ],
-    [
-     "US."
+     "The Kindness Mob is a TikTok channel run by a man named Tyler Brickley in the US."
     ],
     [
      "Every day, Tyler picks one person who is being bullied or ignored online."
@@ -307,10 +287,7 @@
      "So in today's News Bites,"
     ],
     [
-     "Lalashan received a very special award from an organisation called the"
-    ],
-    [
-     "International DarkSky Association."
+     "Lalashan received a very special award from an organisation called the International DarkSky Association."
     ],
     [
      "Lalashan is now the first \"Urban Night Sky Place\" in all of Taiwan!"
@@ -331,10 +308,7 @@
      "And,"
     ],
     [
-     "The Kindness Mob is a TikTok channel run by a man named Tyler Brickley in the"
-    ],
-    [
-     "US."
+     "The Kindness Mob is a TikTok channel run by a man named Tyler Brickley in the US."
     ],
     [
      "Every day, Tyler picks one person who is being bullied or ignored online."
@@ -348,10 +322,7 @@
   {
    "paras": [
     [
-     "In today's News Flash, a word for something you don't want to run into,"
-    ],
-    [
-     "online or in real life."
+     "In today's News Flash, a word for something you don't want to run into, online or in real life."
     ],
     [
      "It's a troll!"
@@ -363,16 +334,10 @@
      "It's not friendly, and it's dangerous to humans."
     ],
     [
-     "But on the internet, a \"troll\" is someone who posts mean, rude, or annoying"
+     "But on the internet, a \"troll\" is someone who posts mean, rude, or annoying comments online, just to upset people or cause trouble!"
     ],
     [
-     "comments online, just to upset people or cause trouble!"
-    ],
-    [
-     "You know those comments you see online that seem designed to make people"
-    ],
-    [
-     "angry, sad, or start a fight?"
+     "You know those comments you see online that seem designed to make people angry, sad, or start a fight?"
     ],
     [
      "The person who wrote that is probably a troll."
@@ -386,13 +351,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke, or an interesting news story you'd like to"
-    ],
-    [
-     "share with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke, or an interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for another exciting episode of News Bites!"
@@ -409,6 +368,5 @@
  "quiz": [],
  "zhSum": "桃園拉拉山獲國際暗空勝地認證／友善網軍出動反酸民",
  "k": 2,
- "show": "nb",
- "rssTitle": "Lalashan Dark & Kindness Mob"
+ "show": "nb"
 }

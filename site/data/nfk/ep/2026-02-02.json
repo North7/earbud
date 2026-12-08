@@ -1,20 +1,19 @@
 {
  "date": "2026-02-02",
- "title": "Alex Climbs Taipei 101",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114778288/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-30%2Fce28a54c-39e1-90bb-9c6a-319242016ac5.mp3",
  "dur": 337,
  "zh": "Alex 很會攀岩。他可以不用繩索攀爬岩石跟牆面。這種攀爬方式叫做「徒手獨攀」。",
  "en": "Alex is very good at climbing. He climbs rocks and walls. He climbs with no ropes. This way is called free solo.",
+ "rssTitle": "Alex Climbs Taipei 101",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260130NK.mp3",
+ "title": "Alex Climbs Taipei 101",
  "story": [
   {
    "paras": [
     [
      "Alex is very good at climbing.",
      "He climbs rocks and walls.",
-     "He climbs with no"
-    ],
-    [
-     "ropes.",
+     "He climbs with no ropes.",
      "This way is called free solo."
     ]
    ],
@@ -55,10 +54,7 @@
     [
      "101.",
      "Some watched from the eighty ninth floor of the building!",
-     "And people"
-    ],
-    [
-     "around the world watched him on TV."
+     "And people around the world watched him on TV."
     ]
    ],
    "zh": "一月25號當天，很多人在附近街道上觀看Alex的壯舉，也有人在台北 101的八十九樓看他。世界各地的人也經由電視轉播看到這一幕。"
@@ -78,10 +74,7 @@
     [
      "The climb took about ninety minutes.",
      "Then, Alex stood at the top!",
-     "He said it"
-    ],
-    [
-     "was a beautiful way to see Taipei.",
+     "He said it was a beautiful way to see Taipei.",
      "And he said the climb was fun!"
     ]
    ],
@@ -91,10 +84,7 @@
    "paras": [
     [
      "Taiwan's president said \"congratulations!\"",
-     "He said the climb made everyone's"
-    ],
-    [
-     "heart go faster!"
+     "He said the climb made everyone's heart go faster!"
     ]
    ],
    "zh": "總統也恭喜他挑戰成功，並且說這場精彩活動讓大家緊張又興奮。"
@@ -218,6 +208,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Alex Climbs Taipei 101",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260130NK.mp3"
+ "show": "nfk"
 }

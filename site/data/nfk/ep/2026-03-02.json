@@ -1,10 +1,12 @@
 {
  "date": "2026-03-02",
- "title": "Do Not Stop Sea Turtle Fights",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116122088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-27%2Ffa044c87-abed-3ca0-d9a8-538d971f71ca.mp3",
  "dur": 327,
  "zh": "在小琉球的沙灘邊，幾名潛水客聽到很大的潑水聲。他們發現有兩個大東西正在互相推擠。牠們咬來咬去，攻擊對方，是怪物在打架嗎?",
  "en": "Do Not Stop Sea Turtle Fights Some divers were at a beach in Xiaoliuqiu. They heard loud splashes! They saw two big things push each other. The things bit each other. They hit each other. Were monsters fighting?!",
+ "rssTitle": "Do Not Stop Sea Turtle Fights",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260227NK.mp3",
+ "title": "Do Not Stop Sea Turtle Fights",
  "story": [
   {
    "paras": [
@@ -15,10 +17,7 @@
     [
      "They saw two big things push each other.",
      "The things bit each other.",
-     "They hit"
-    ],
-    [
-     "each other.",
+     "They hit each other.",
      "Were monsters fighting?!"
     ]
    ],
@@ -59,14 +58,8 @@
     [
      "Touching sea turtles can hurt them.",
      "Their skin has sticky stuff on it.",
-     "When"
-    ],
-    [
-     "people touch this stuff, sea turtles can get sick.",
-     "And they can get scared"
-    ],
-    [
-     "and swim into something dangerous."
+     "When people touch this stuff, sea turtles can get sick.",
+     "And they can get scared and swim into something dangerous."
     ]
    ],
    "zh": "台灣想保護為數不多的海龜。但是人類碰到海龜的皮膚，可能會導致海龜生病，或是驚嚇到牠，害牠亂了方向，撞上危險的東西。"
@@ -78,10 +71,7 @@
     ],
     [
      "For one turtle, the fine is three hundred thousand Taiwan dollars.",
-     "For two,"
-    ],
-    [
-     "it is six hundred thousand Taiwan dollars!"
+     "For two, it is six hundred thousand Taiwan dollars!"
     ],
     [
      "This means not touching sea turtles is very important!"
@@ -205,6 +195,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Do Not Stop Sea Turtle Fights",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260227NK.mp3"
+ "show": "nfk"
 }

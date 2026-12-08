@@ -1,20 +1,18 @@
 {
  "date": "2024-10-16",
- "title": "Too Hot for the Summer Olympics in 25 Years",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93075683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-15%2F2e783619-3843-1fa2-7db9-1d9ff78991d2.mp3",
  "dur": 317,
  "zh": "",
  "en": "Did you watch the Summer Olympics a few months ago? Paris was very hot. The hottest days were more than thirty-five degrees! That is hot for Paris!",
+ "rssTitle": "Too Hot for the Summer Olympics in 25 Years",
+ "title": "Too Hot for the Summer Olympics in 25 Years",
  "story": [
   {
    "paras": [
     [
      "Did you watch the Summer Olympics a few months ago?",
      "Paris was very hot.",
-     "The"
-    ],
-    [
-     "hottest days were more than thirty-five degrees!",
+     "The hottest days were more than thirty-five degrees!",
      "That is hot for Paris!"
     ]
    ],
@@ -24,14 +22,8 @@
    "paras": [
     [
      "The Summer Olympics has many outdoor sports.",
-     "The heat is hard for athletes"
-    ],
-    [
-     "playing outdoor sports.",
-     "The heat is hard for people watching these sports"
-    ],
-    [
-     "outdoors too."
+     "The heat is hard for athletes playing outdoor sports.",
+     "The heat is hard for people watching these sports outdoors too."
     ]
    ],
    "zh": "夏季奧運有很多戶外項目，炎熱的天氣讓運動員跟看比賽的觀眾都很辛苦。"
@@ -50,14 +42,8 @@
    "paras": [
     [
      "Scientists say climate change made Paris hotter this summer.",
-     "It is making"
-    ],
-    [
-     "cities around the world hotter too.",
-     "By the year 2050, many cities will be too"
-    ],
-    [
-     "hot for the Summer Olympics."
+     "It is making cities around the world hotter too.",
+     "By the year 2050, many cities will be too hot for the Summer Olympics."
     ]
    ],
    "zh": "科學家說氣候暖化讓世界各地越來越熱，到了 2050年的時候，很多城市溫度會太高，沒辦法舉辦夏季奧運。"
@@ -71,15 +57,9 @@
     [
      "London, UK, or Oslo, Norway.",
      "These are cooler cities in the north.",
-     "Maybe it"
-    ],
-    [
-     "will be in Santiago, Chile.",
+     "Maybe it will be in Santiago, Chile.",
      "It's in the south part of the world.",
-     "Our summer"
-    ],
-    [
-     "is the south's winter!"
+     "Our summer is the south's winter!"
     ]
    ],
    "zh": "也許夏季奧運會改到別的季節，或者在涼一點的城市舉辦，例如倫敦或是挪威的奧斯陸。又或者它可以移到南半球的智利聖地牙哥，因為我們的夏天是南半球的冬天!"
@@ -208,6 +188,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Too Hot for the Summer Olympics in 25 Years"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2025-10-28",
- "title": "Sugar Painting & Lira the Lion",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/110268376/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-27%2F39ca4965-d58c-b9de-edab-bb776c8d74bc.mp3",
  "dur": 504,
  "zh": "",
  "en": "Hi there. It's time for an all-new episode of News Bites. For today, we have sweet sugary skills shown in Singapore, and Lira the lion goes to the dentist! And in today's News Flash, a word for something worth a lot.",
+ "rssTitle": "Sugar Painting & Lira the Lion",
+ "title": "Sugar Painting & Lira the Lion",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
      "And I'm Hope Ngo."
     ],
     [
-     "For today, we have sweet sugary skills shown in Singapore, and Lira the lion"
-    ],
-    [
-     "goes to the dentist!"
+     "For today, we have sweet sugary skills shown in Singapore, and Lira the lion goes to the dentist!"
     ],
     [
      "And in today's News Flash, a word for something worth a lot."
@@ -42,10 +40,7 @@
      "Where something sweet and amazing happened."
     ],
     [
-     "At a big travel show called ITB Asia, people from all over the world came to"
-    ],
-    [
-     "learn about fun places to visit."
+     "At a big travel show called ITB Asia, people from all over the world came to learn about fun places to visit."
     ],
     [
      "Taiwan was at the show too."
@@ -112,10 +107,7 @@
   {
    "paras": [
     [
-     "The people running the Taiwan Pavilion said that showing art like sugar"
-    ],
-    [
-     "painting helps others learn about Taiwan."
+     "The people running the Taiwan Pavilion said that showing art like sugar painting helps others learn about Taiwan."
     ],
     [
      "It's sharing Taiwan's culture and creativity."
@@ -162,10 +154,7 @@
      "They are all from Ukraine."
     ],
     [
-     "When Lira arrived (到達), the people at the sanctuary noticed something was"
-    ],
-    [
-     "wrong with her mouth."
+     "When Lira arrived (到達), the people at the sanctuary noticed something was wrong with her mouth."
     ],
     [
      "She had a big sore (痠痛) tooth!"
@@ -223,10 +212,7 @@
      "When it was over, everyone cheered (歡呼)!"
     ],
     [
-     "Now that all the bad stuff is gone, Lira can finally eat, roar, and play"
-    ],
-    [
-     "without pain!"
+     "Now that all the bad stuff is gone, Lira can finally eat, roar, and play without pain!"
     ],
     [
      "She'll need a few days of rest."
@@ -243,10 +229,7 @@
      "So in today's News Bites,"
     ],
     [
-     "At a big travel show called ITB Asia, people from all over the world came to"
-    ],
-    [
-     "learn about fun places to visit."
+     "At a big travel show called ITB Asia, people from all over the world came to learn about fun places to visit."
     ],
     [
      "Taiwan was at the show too."
@@ -261,10 +244,7 @@
      "He drew beautiful sugar words and animals."
     ],
     [
-     "The people running the Taiwan Pavilion say showing art is sharing Taiwan's"
-    ],
-    [
-     "culture and creativity."
+     "The people running the Taiwan Pavilion say showing art is sharing Taiwan's culture and creativity."
     ]
    ],
    "zh": "",
@@ -311,19 +291,13 @@
      "If something is \"priceless\", does that mean it doesn't cost anything?"
     ],
     [
-     "Actually \"priceless\" means something is so special or valuable that you can't"
-    ],
-    [
-     "buy it with money."
+     "Actually \"priceless\" means something is so special or valuable that you can't buy it with money."
     ],
     [
      "For example, \"Your family's love is priceless - you can't put a price on it!\""
     ],
     [
-     "This word has come up a lot in news earlier this month about very old and"
-    ],
-    [
-     "valuable things taken from famous museums.",
+     "This word has come up a lot in news earlier this month about very old and valuable things taken from famous museums.",
      "Those artifacts are \"priceless\"."
     ],
     [
@@ -335,13 +309,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -358,6 +326,5 @@
  "quiz": [],
  "zhSum": "畫糖叔叔大秀台灣傳統技藝／烏克蘭母獅看牙醫",
  "k": 2,
- "show": "nb",
- "rssTitle": "Sugar Painting & Lira the Lion"
+ "show": "nb"
 }

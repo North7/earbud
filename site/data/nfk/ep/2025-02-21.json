@@ -1,19 +1,18 @@
 {
  "date": "2025-02-21",
- "title": "Scaring Monkeys with Toys",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98771711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-20%2F63c4f397-e9b4-b66d-c4a7-edf7a618992e.mp3",
  "dur": 331,
  "zh": "嘉義有很多猴子喜歡吃咖啡樹的果實，這讓種咖啡的農夫非常頭痛。",
  "en": "Some monkeys in Chiayi County like coffee berries. This is bad for coffee farmers.",
+ "rssTitle": "Scaring Monkeys with Toys",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250220NK.mp3",
+ "title": "Scaring Monkeys with Toys",
  "story": [
   {
    "paras": [
     [
      "Some monkeys in Chiayi County like coffee berries.",
-     "This is bad for coffee"
-    ],
-    [
-     "farmers."
+     "This is bad for coffee farmers."
     ]
    ],
    "zh": "嘉義有很多猴子喜歡吃咖啡樹的果實，這讓種咖啡的農夫非常頭痛。"
@@ -23,10 +22,7 @@
     [
      "The monkeys eat red coffee berries.",
      "They're soft and sweet … mmmm …",
-     "They"
-    ],
-    [
-     "eat green coffee berries too!",
+     "They eat green coffee berries too!",
      "They're hard."
     ]
    ],
@@ -49,10 +45,7 @@
     [
      "The monkeys go to other farms too.",
      "They eat fruit and vegetables there.",
-     "They"
-    ],
-    [
-     "like avocados, mangoes, and bamboo shoots."
+     "They like avocados, mangoes, and bamboo shoots."
     ]
    ],
    "zh": "這些猴子不只吃咖啡果，還會吃其他農場的蔬果，像是酪梨、芒果和青脆的竹筍。"
@@ -62,15 +55,9 @@
     [
      "Chiayi helps farmers.",
      "It finds safe ways to keep the monkeys away.",
-     "Farmers"
-    ],
-    [
-     "can use loud sounds.",
+     "Farmers can use loud sounds.",
      "They can use fences or nets.",
-     "But, sometimes, the monkeys"
-    ],
-    [
-     "come again."
+     "But, sometimes, the monkeys come again."
     ]
    ],
    "zh": "不過，嘉義政府教農夫一些趕走猴子的安全方法，像是用聲音嚇牠們，或是蓋柵欄，但有時候猴子們還是會回來。"
@@ -80,15 +67,9 @@
     [
      "One farmer had an idea.",
      "Now he puts toy monkeys in his coffee field.",
-     "But"
-    ],
-    [
-     "their heads are down and their feet are up!",
+     "But their heads are down and their feet are up!",
      "They are upside down!",
-     "They look"
-    ],
-    [
-     "like monkeys that were caught…"
+     "They look like monkeys that were caught…"
     ]
    ],
    "zh": "一個農夫想到好主意，他找到一些猴子玩偶，將這些娃娃頭下腳上吊掛在咖啡田中，看起來像是被農夫抓住。"
@@ -98,10 +79,7 @@
     [
      "The real monkeys see these upside-down toy monkeys.",
      "They get scared.",
-     "They"
-    ],
-    [
-     "stay away!"
+     "They stay away!"
     ]
    ],
    "zh": "猴子們看到這些娃娃都很害怕，牠們怕自己也會被農夫抓走，所以都離咖啡田遠遠的。"
@@ -111,10 +89,7 @@
     [
      "Can the toy monkeys keep scaring them?",
      "Or will the monkeys come again?",
-     "What"
-    ],
-    [
-     "do you think?"
+     "What do you think?"
     ]
    ],
    "zh": ""
@@ -230,6 +205,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Scaring Monkeys with Toys",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250220NK.mp3"
+ "show": "nfk"
 }

@@ -1,20 +1,18 @@
 {
  "date": "2024-10-29",
- "title": "A New Pasta Italians Are Mad About",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93629387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-28%2F3bb08dff-51e3-d341-e0f2-73486badd839.mp3",
  "dur": 314,
  "zh": "一家美國大公司推出了新款義大利麵，但是熱愛義大利麵的義大利人很生氣，這是為甚麼呢?",
  "en": "A New Pasta Italians Are Mad About A big U.S. company is selling new spaghetti. But guess what? Italians, who love pasta, are mad about this!",
+ "rssTitle": "A New Pasta Italians Are Mad About",
+ "title": "A New Pasta Italians Are Mad About",
  "story": [
   {
    "paras": [
     [
      "A big U.S. company is selling new spaghetti.",
      "But guess what?",
-     "Italians, who"
-    ],
-    [
-     "love pasta, are mad about this!"
+     "Italians, who love pasta, are mad about this!"
     ]
    ],
    "zh": "一家美國大公司推出了新款義大利麵，但是熱愛義大利麵的義大利人很生氣，這是為甚麼呢?"
@@ -54,10 +52,7 @@
     [
      "But this company uses other foods in its carbonara.",
      "It uses cream!",
-     "It uses"
-    ],
-    [
-     "pork belly!"
+     "It uses pork belly!"
     ]
    ],
    "zh": "但是這家公司加了其他的食材，它用了奶油還有五花肉!"
@@ -74,10 +69,7 @@
    "paras": [
     [
      "Many Italian chefs think this new carbonara is a bad, bad idea.",
-     "Italians care"
-    ],
-    [
-     "a lot about Italian dishes.",
+     "Italians care a lot about Italian dishes.",
      "And some don't like changes to them."
     ]
    ],
@@ -87,10 +79,7 @@
    "paras": [
     [
      "But some people say it's okay to try new things.",
-     "And carbonara in a can is"
-    ],
-    [
-     "fast and easy."
+     "And carbonara in a can is fast and easy."
     ]
    ],
    "zh": "不過也有些人說嘗試新點子是可以的，而且罐頭義大利麵方便又快速。"
@@ -211,6 +200,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "A New Pasta Italians Are Mad About"
+ "show": "nfk"
 }

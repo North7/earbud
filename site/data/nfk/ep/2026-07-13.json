@@ -1,26 +1,22 @@
 {
  "date": "2026-07-13",
- "title": "The Kites of India",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122641919/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-10%2Faa227b0e-672e-2d2c-f5ca-837b7546ec3f.mp3",
  "dur": 357,
  "zh": "印度人喜歡放風箏，這項活動已經有好幾百年的歷史。每到節慶的時候，就能看到成千上萬個彩色風箏在空中飛揚，非常美麗！",
  "en": "In India, people fly kites. They have been flying kites for hundreds of years. At festivals, thousands of colorful kitesfly. Some people fly them from the tops of buildings! Kites high in the sky are beautiful!",
+ "rssTitle": "The Kites of India",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260710NK.mp3",
+ "title": "The Kites of India",
  "story": [
   {
    "paras": [
     [
      "In India, people fly kites.",
-     "They have been flying kites for hundreds of"
-    ],
-    [
-     "years."
+     "They have been flying kites for hundreds of years."
     ],
     [
      "At festivals, thousands of colorful kites fly.",
-     "Some people fly them from the"
-    ],
-    [
-     "tops of buildings!",
+     "Some people fly them from the tops of buildings!",
      "Kites high in the sky are beautiful!"
     ]
    ],
@@ -41,9 +37,7 @@
     [
      "India is getting hotter.",
      "People like to stay inside.",
-     "They use their phones."
-    ],
-    [
+     "They use their phones.",
      "Kids play video games.",
      "They watch TV."
     ]
@@ -82,10 +76,7 @@
     [
      "The kite strings fall with the kites.",
      "They can cut people too.",
-     "Some people"
-    ],
-    [
-     "get bad cuts."
+     "Some people get bad cuts."
     ],
     [
      "And every year, these kite strings kill a few people…"
@@ -210,6 +201,5 @@
    "a": 2
   }
  ],
- "rssTitle": "The Kites of India",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260710NK.mp3"
+ "show": "nfk"
 }

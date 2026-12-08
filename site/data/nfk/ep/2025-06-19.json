@@ -1,19 +1,18 @@
 {
  "date": "2025-06-19",
- "title": "First World Bird Fair Coming to Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104302263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-18%2Fca0a346f-24e4-e9b3-9a32-e7e0488b3bb2.mp3",
  "dur": 322,
  "zh": "台灣是很適合賞鳥的國家，我們有七百種不同的鳥、鴨子、鵝、鴿子跟貓頭鷹！",
  "en": "Taiwan is a great country for birdwatchers. We have about seven hundred kinds of birds. We have ducks and geese! We have pigeons and doves! We have owls!",
+ "rssTitle": "First World Bird Fair Coming to Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250618NK.mp3",
+ "title": "First World Bird Fair Coming to Taiwan",
  "story": [
   {
    "paras": [
     [
      "Taiwan is a great country for birdwatchers.",
-     "We have about seven hundred kinds"
-    ],
-    [
-     "of birds.",
+     "We have about seven hundred kinds of birds.",
      "We have ducks and geese!",
      "We have pigeons and doves!",
      "We have owls!"
@@ -46,10 +45,7 @@
    "paras": [
     [
      "Oh yes, and we have Taiwan blue magpies.",
-     "They are also called \"long-tailed"
-    ],
-    [
-     "mountain ladies.\"",
+     "They are also called \"long-tailed mountain ladies.\"",
      "They are beautiful!"
     ]
    ],
@@ -59,20 +55,14 @@
    "paras": [
     [
      "Lots of people love birdwatching.",
-     "And soon, bird lovers from many countries"
-    ],
-    [
-     "will be flying to Taiwan.",
+     "And soon, bird lovers from many countries will be flying to Taiwan.",
      "They are excited!",
      "Taiwan is excited too!",
      "The first"
     ],
     [
      "World Bird Fair is coming!",
-     "It will be in Taichung, on September twentieth and"
-    ],
-    [
-     "twenty first."
+     "It will be in Taichung, on September twentieth and twenty first."
     ]
    ],
    "zh": "9月20跟21日，世界賞鳥博覽會將在台中舉辦，台灣跟世界賞鳥迷都會共襄盛舉！"
@@ -82,10 +72,7 @@
     [
      "One part of the fair is free.",
      "Everyone can go!",
-     "We can learn about"
-    ],
-    [
-     "birdwatching, protecting birds, and helping nature."
+     "We can learn about birdwatching, protecting birds, and helping nature."
     ]
    ],
    "zh": "一部分的博覽會是免費的，一起來了解賞鳥、鳥類保育的知識吧！"
@@ -95,10 +82,7 @@
     [
      "If you can't go, look at the birds where you live.",
      "What are they?",
-     "Now you're"
-    ],
-    [
-     "a birdwatcher too!"
+     "Now you're a birdwatcher too!"
     ]
    ],
    "zh": ""
@@ -222,6 +206,5 @@
    "a": 2
   }
  ],
- "rssTitle": "First World Bird Fair Coming to Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250618NK.mp3"
+ "show": "nfk"
 }

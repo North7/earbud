@@ -1,10 +1,12 @@
 {
  "date": "2026-01-19",
- "title": "People Borrow People at New Taipei's Human Library",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114078089/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F9b8dd0b5-0620-4658-a158-e879bc03c6a6.mp3",
  "dur": 325,
  "zh": "我們可以從圖書館借到各式各樣的書，但在新北市的「真人圖書館」，大家借的不是書，而是人！",
  "en": "We borrow books from the library. We can borrow all kinds of books! At New Taipei's Human Library, we can borrow \"human books\" … People are the human books!",
+ "rssTitle": "People Borrow People at New Taipei's Human Library",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260116NK.mp3",
+ "title": "People Borrow People at New Taipei's Human Library",
  "story": [
   {
    "paras": [
@@ -15,10 +17,7 @@
     ],
     [
      "Taipei's Human Library, we can borrow \"human books\" …",
-     "People are the human"
-    ],
-    [
-     "books!"
+     "People are the human books!"
     ]
    ],
    "zh": "我們可以從圖書館借到各式各樣的書，但在新北市的「真人圖書館」，大家借的不是書，而是人！"
@@ -27,14 +26,8 @@
    "paras": [
     [
      "Human Libraries started in Denmark.",
-     "They help us meet new people, share"
-    ],
-    [
-     "stories, and understand each other.",
-     "New Taipei's Human Library has 133 human"
-    ],
-    [
-     "books.",
+     "They help us meet new people, share stories, and understand each other.",
+     "New Taipei's Human Library has 133 human books.",
      "Last year, 207 people borrowed one!"
     ]
    ],
@@ -44,14 +37,8 @@
    "paras": [
     [
      "You can borrow a dinosaur bone expert, or a chess teacher.",
-     "You can borrow"
-    ],
-    [
-     "someone who loves to play games, or someone who cannot see.",
-     "People borrow one"
-    ],
-    [
-     "human book a lot.",
+     "You can borrow someone who loves to play games, or someone who cannot see.",
+     "People borrow one human book a lot.",
      "She helps people understand their feelings."
     ]
    ],
@@ -61,15 +48,9 @@
    "paras": [
     [
      "You can borrow a human book for thirty minutes.",
-     "If you are under twelve years"
-    ],
-    [
-     "old, your mom or dad go with you.",
+     "If you are under twelve years old, your mom or dad go with you.",
      "You sit down together.",
-     "You listen to the"
-    ],
-    [
-     "human book's story.",
+     "You listen to the human book's story.",
      "You can ask questions.",
      "You can share your story."
     ]
@@ -80,10 +61,7 @@
    "paras": [
     [
      "People's stories are real and exciting!",
-     "What kind of human book do you want"
-    ],
-    [
-     "to borrow?"
+     "What kind of human book do you want to borrow?"
     ]
    ],
    "zh": ""
@@ -191,6 +169,5 @@
    "a": 1
   }
  ],
- "rssTitle": "People Borrow People at New Taipei's Human Library",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260116NK.mp3"
+ "show": "nfk"
 }

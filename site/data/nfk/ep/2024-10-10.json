@@ -1,10 +1,11 @@
 {
  "date": "2024-10-10",
- "title": "Happy Double Ten Day",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92780397/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-9%2Fecf5e494-228b-4a8a-6d44-a900cee2b129.mp3",
  "dur": 318,
  "zh": "今天是雙十節! 全台灣的人都不用上班上課，一起慶祝國慶日 !",
  "en": "Happy Double Ten Day Today is Double Ten Day! Everyone has the day off! It’s a national holiday in Taiwan!",
+ "rssTitle": "Happy Double Ten Day",
+ "title": "Happy Double Ten Day",
  "story": [
   {
    "paras": [
@@ -44,10 +45,7 @@
     [
      "There's a new logo!",
      "Taiwan's flower is between two tens.",
-     "The tens are written"
-    ],
-    [
-     "in Chinese.",
+     "The tens are written in Chinese.",
      "The flower is a plum blossom!"
     ]
    ],
@@ -57,14 +55,8 @@
    "paras": [
     [
      "There are new souvenirs: baseball caps, towels, cups, and more!",
-     "The logo and"
-    ],
-    [
-     "the souvenirs are red, blue, and white.",
-     "These are the colors of Taiwan's"
-    ],
-    [
-     "flag!"
+     "The logo and the souvenirs are red, blue, and white.",
+     "These are the colors of Taiwan's flag!"
     ]
    ],
    "zh": "還有全新紀念品，像是棒球帽、毛巾、杯子，都是紅、藍、白三個顏色的，跟我們的國旗一樣!"
@@ -73,10 +65,7 @@
    "paras": [
     [
      "Last Saturday, a big party at Taipei Arena started the celebrations.",
-     "And"
-    ],
-    [
-     "now...",
+     "And now...",
      "Double Ten Day is here!"
     ]
    ],
@@ -87,10 +76,7 @@
     [
      "There's a lot to see and do.",
      "Watch the exciting parade!",
-     "It's in front of the"
-    ],
-    [
-     "president's office!",
+     "It's in front of the president's office!",
      "Look up at cool planes and helicopters!",
      "Wave at them!"
     ],
@@ -224,6 +210,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Happy Double Ten Day"
+ "show": "nfk"
 }

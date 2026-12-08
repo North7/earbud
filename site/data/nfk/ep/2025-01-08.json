@@ -1,10 +1,12 @@
 {
  "date": "2025-01-08",
- "title": "Student Finds Old City",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96714977/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-7%2F2bf96b27-2940-2f2d-720b-b5f1ba9e228c.mp3",
  "dur": 320,
  "zh": "哇！這裡有好多樹木！左看右看都是高大的樹，我們走在森林裡，對吧?",
  "en": "Wow! There are so many trees here! Look to your left! Trees! Look to your right! There are more trees! We are in a forest, right?",
+ "rssTitle": "Student Finds Old City",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250107NK.mp3",
+ "title": "Student Finds Old City",
  "story": [
   {
    "paras": [
@@ -13,10 +15,7 @@
      "There are so many trees here!",
      "Look to your left!",
      "Trees!",
-     "Look to your"
-    ],
-    [
-     "right!",
+     "Look to your right!",
      "There are more trees!",
      "We are in a forest, right?"
     ]
@@ -28,10 +27,7 @@
     [
      "Well, yes.",
      "But we are also in a very old city.",
-     "Many people lived in this city"
-    ],
-    [
-     "a thousand years ago."
+     "Many people lived in this city a thousand years ago."
     ]
    ],
    "zh": "其實這裡曾經是一座非常古老的城市，大約一千年前，還住了很多人。"
@@ -40,20 +36,11 @@
    "paras": [
     [
      "Scientists say the city needed more water.",
-     "So people went to live in other"
-    ],
-    [
-     "places.",
+     "So people went to live in other places.",
      "Then one day, there were no more people here.",
-     "More and more trees"
-    ],
-    [
-     "grew.",
+     "More and more trees grew.",
      "Leaves fell from the trees.",
-     "Many years later, the city was under a"
-    ],
-    [
-     "forest!",
+     "Many years later, the city was under a forest!",
      "Nobody could see it.",
      "Everybody forgot this city."
     ]
@@ -65,16 +52,10 @@
     [
      "Then a student found the city!",
      "No, he wasn't walking around.",
-     "He was sitting"
-    ],
-    [
-     "at his desk.",
+     "He was sitting at his desk.",
      "He saw some pictures of the forest.",
      "He studied them.",
-     "He found"
-    ],
-    [
-     "the city in the pictures!"
+     "He found the city in the pictures!"
     ]
    ],
    "zh": "直到最近，一個學生找到了這座老城市！他完全沒有出門，只是研究那座森林的照片，就發現裡面有一座城市！"
@@ -84,14 +65,8 @@
     [
      "This city is in Mexico.",
      "It's about half the size of Taipei.",
-     "It has almost"
-    ],
-    [
-     "seven thousand buildings.",
-     "There's a pool, a big place to play games with"
-    ],
-    [
-     "balls, and more!"
+     "It has almost seven thousand buildings.",
+     "There's a pool, a big place to play games with balls, and more!"
     ]
    ],
    "zh": "這座城市在墨西哥，大概是台北的一半大，裡面保存了 7000棟老建築，還有游泳池、古老球場等等，非常珍貴。"
@@ -100,10 +75,7 @@
    "paras": [
     [
      "There are many things in the world to find!",
-     "Maybe one day you will find"
-    ],
-    [
-     "something!"
+     "Maybe one day you will find something!"
     ]
    ],
    "zh": ""
@@ -211,6 +183,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Student Finds Old City",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250107NK.mp3"
+ "show": "nfk"
 }

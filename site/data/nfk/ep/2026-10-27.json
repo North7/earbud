@@ -1,25 +1,21 @@
 {
  "date": "2026-10-27",
- "title": "Money for Reading Books",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/128086594/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-26%2F426b3b58-a7fa-dcdb-a288-917d2383e3ef.mp3",
  "dur": 328,
  "zh": "新加坡希望人民少滑手機、多看書，於是推出了一個有趣的計畫。",
  "en": "Singapore wants its people to spend less time scrolling. It wants them to read more books. So now it has a fun new plan!",
+ "rssTitle": "Money for Reading Books",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261026NK.mp3",
+ "title": "Money for Reading Books",
  "story": [
   {
    "paras": [
     [
      "People spend A LOT of time scrolling on their phones.",
-     "They scroll up... and"
-    ],
-    [
-     "down.",
+     "They scroll up... and down.",
      "They look at pictures.",
      "They scroll left... and right.",
-     "T"
-    ],
-    [
-     "hey watch short videos.",
+     "T hey watch short videos.",
      "Scrolling can be fun."
     ],
     [
@@ -32,10 +28,7 @@
    "paras": [
     [
      "Singapore wants its people to spend less time scrolling.",
-     "It wants them to"
-    ],
-    [
-     "read more books.",
+     "It wants them to read more books.",
      "So now it has a fun new plan!"
     ]
    ],
@@ -46,10 +39,7 @@
     [
      "People read a book for fifteen minutes.",
      "Then they get points.",
-     "They can get"
-    ],
-    [
-     "points once a day."
+     "They can get points once a day."
     ],
     [
      "When they have many points, they can get a little money!"
@@ -62,10 +52,7 @@
     [
      "Reading for fifteen minutes is easy.",
      "People can read on the bus.",
-     "They can"
-    ],
-    [
-     "read before bed!"
+     "They can read before bed!"
     ],
     [
      "Poof!",
@@ -78,10 +65,7 @@
    "paras": [
     [
      "Reading a little every day can make it a habit.",
-     "A habit is something people"
-    ],
-    [
-     "do again and again."
+     "A habit is something people do again and again."
     ],
     [
      "They do it almost without thinking.",
@@ -97,10 +81,7 @@
     ],
     [
      "Maybe they will spend less time scrolling.",
-     "And maybe some people will feel"
-    ],
-    [
-     "happier!"
+     "And maybe some people will feel happier!"
     ]
    ],
    "zh": "或許會有更多新加坡人開始讀書，減少滑手機的時間。有些人也可能因此變得更快樂！"
@@ -217,6 +198,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Money for Reading Books",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261026NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2023-06-12",
- "title": "Boy Gets Stuck in Claw Machine",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678947/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655482-44100-1-9ae8453abc4d97ea.mp3",
  "dur": 307,
  "zh": "我人在遊樂場，這裡有好多賽車遊戲，但我會暈車。 還有槍戰遊戲，但我覺得有一點恐怖。 我要去玩夾娃娃機。它像個大玻璃櫃，獎品有玩具、糖果，還可能有很貴的東西，像是手機！ 你需要控制金屬爪子去夾獎品，聽起來很簡單，其實很不容易。 有一個男孩夾不到獎品，就爬進娃娃機裡面，結果卡在裡面出不來！ 後來大家把他安全救出來，但是他一整年不能再玩夾娃娃機了。 夾不到獎品的小男孩，乾脆爬進夾娃娃機的玻璃櫃裡。 1. prize 獎品 Wait, I want to play this one. 等一下，我要玩這個。 You're such a child, Paz. 你真是個小孩。 Look at all these prizes. 你看這些獎品。 They are so much fun! 都很好玩呢。 2. toy 玩具 They are just cheap toys. 它們都只是些便宜玩具。 You're not still playing with toys, are you? 你沒有在玩玩具了吧？ 3. pick up 撿起來 I am. And I like cheap toys. 我有，我喜歡便宜玩具。 Now I have to pick up this car. 現在我一定要夾這個汽車。 4. over there 在那裏 Oh no! Why is it so hard? 糟糕，怎麼這麼難？ Come on. Let me buy you ice cream at the store over there. 來吧，我請你到那邊店裡吃冰淇淋。 你喜歡玩夾娃娃機嗎？ prize 獎品 toy 玩具 pick up 撿起來 over there 在那裏",
  "en": "I'm at an arcade! They have lots of driving games! But they make me carsick. Look! Over there! They have fighting games! Ugh… they're too scary for me! I know! I'm going over there to the claw machines! Do you know what a claw machine is? Taiwan has lots! A claw machine looks like a big glass box. There's always a prize in it! The prize can be a toy, candy, or sometimes something expensive! Players can win a cell phone from some claw machines! To win a prize, a player picks it up with a claw. The claw is a metal robot hand. Picking up the prize sounds easy doesn't it? But it's very hard! A boy played a claw machine. But he didn't win. What did he do then? He climbed inside it. He wanted to take the prize! But then the boy got stuck in the claw machine! Some people got him out safely. But now he cannot play that claw machine for one whole year! Hmm… I want a prize too. But I won't climb inside! I'll play the right way… wish me luck! ________________________________ Vocabulary ________________________________ Quiz 1. What does a claw machine look like? A: A driving game B: Some candy C: A big glass box 2. What is always inside a claw machine? A: A boy B: A prize C: An arcade 3. When can the boy play the claw machine again? A: One week B: One month C: One year Answers 1. C 2. B 3. C -- Hosting provided by SoundOn",
+ "rssTitle": "Boy Gets Stuck in Claw Machine",
+ "title": "Boy Gets Stuck in Claw Machine",
  "story": [
   {
    "paras": [
@@ -42,14 +43,8 @@
     [
      "A claw machine looks like a big glass box.",
      "There's always a prize in it!",
-     "The"
-    ],
-    [
-     "prize can be a toy, candy, or sometimes something expensive!",
-     "Players can win"
-    ],
-    [
-     "a cell phone from some claw machines!"
+     "The prize can be a toy, candy, or sometimes something expensive!",
+     "Players can win a cell phone from some claw machines!"
     ]
    ],
    "zh": "我要去玩夾娃娃機。它像個大玻璃櫃，獎品有玩具、糖果，還可能有很貴的東西，像是手機！"
@@ -58,10 +53,7 @@
    "paras": [
     [
      "To win a prize, a player picks it up with a claw.",
-     "The claw is a metal robot"
-    ],
-    [
-     "hand.",
+     "The claw is a metal robot hand.",
      "Picking up the prize sounds easy doesn't it?",
      "But it's very hard!"
     ]
@@ -74,10 +66,7 @@
      "A boy played a claw machine.",
      "But he didn't win.",
      "What did he do then?",
-     "He"
-    ],
-    [
-     "climbed inside it.",
+     "He climbed inside it.",
      "He wanted to take the prize!"
     ],
     [
@@ -90,10 +79,7 @@
    "paras": [
     [
      "Some people got him out safely.",
-     "But now he cannot play that claw machine for"
-    ],
-    [
-     "one whole year!"
+     "But now he cannot play that claw machine for one whole year!"
     ]
    ],
    "zh": "後來大家把他安全救出來，但是他一整年不能再玩夾娃娃機了。"
@@ -104,10 +90,7 @@
      "Hmm…",
      "I want a prize too.",
      "But I won't climb inside!",
-     "I'll play the right way…"
-    ],
-    [
-     "wish me luck!"
+     "I'll play the right way… wish me luck!"
     ]
    ],
    "zh": ""
@@ -223,6 +206,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Boy Gets Stuck in Claw Machine"
+ "show": "nfk"
 }

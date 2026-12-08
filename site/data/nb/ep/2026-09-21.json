@@ -1,10 +1,11 @@
 {
  "date": "2026-09-21",
- "title": "Taiwanese Swimmer & AI Potholes",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/125926096/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-18%2F98091c5b-5332-ed0e-bb82-af1673232bdb.mp3",
  "dur": 536,
  "zh": "",
  "en": "Hi and welcome to a new episode of News Bites! In today’s episode, a swimmer makes a long journey. And, a teenager in India invents an AI tool! Plus, in this episode’s News Flash: innovate.",
+ "rssTitle": "Taiwanese Swimmer & AI Potholes",
+ "title": "Taiwanese Swimmer & AI Potholes",
  "story": [
   {
    "paras": [
@@ -45,10 +46,7 @@
      "Who’s that?"
     ],
     [
-     "She recently became the first Taiwanese person to swim the North Channel"
-    ],
-    [
-     "alone."
+     "She recently became the first Taiwanese person to swim the North Channel alone."
     ]
    ],
    "zh": "許汶而獨自游泳渡過北海海峽，成為第一位成功的台灣人。",
@@ -83,10 +81,7 @@
      "She says that the ocean was pretty calm during the first 8 hours of the swim."
     ],
     [
-     "But, she did get stung by lion’s mane jellyfish many times during the first"
-    ],
-    [
-     "few hours because it was too dark to see them!"
+     "But, she did get stung by lion’s mane jellyfish many times during the first few hours because it was too dark to see them!"
     ]
    ],
    "zh": "許汶而說，她好幾次被獅騣水母蟄到，因爲剛出發的時候外面還是太暗了，看不到水母！"
@@ -94,10 +89,7 @@
   {
    "paras": [
     [
-     "Thankfully (幸好的是), after the sun rose, Hsu was able to see the jellyfish and"
-    ],
-    [
-     "avoid them."
+     "Thankfully (幸好的是), after the sun rose, Hsu was able to see the jellyfish and avoid them."
     ],
     [
      "But later, the conditions (狀態) got worse!"
@@ -115,34 +107,19 @@
      "That’s when your body is too cold for too long- it can be really dangerous."
     ],
     [
-     "Plus, Hsu says that being stung (蟄到) by many jellyfish also had a big impact;"
+     "Plus, Hsu says that being stung (蟄到) by many jellyfish also had a big impact; their poison (毒) can stay in your body for up to 2 days after you get stung!"
     ],
     [
-     "their poison (毒) can stay in your body for up to 2 days after you get stung!"
+     "After she finished her swim, Hsu learned that she had developed a condition where there’s too much water in your lungs during swimming."
     ],
     [
-     "After she finished her swim, Hsu learned that she had developed a condition"
+     "That condition makes it so that it’s hard to get a full breath and you cough (咳嗽) a lot."
     ],
     [
-     "where there’s too much water in your lungs during swimming."
+     "Even after she stopped swimming, she had a hard time breathing for more than 40 minutes."
     ],
     [
-     "That condition makes it so that it’s hard to get a full breath and you cough"
-    ],
-    [
-     "(咳嗽) a lot."
-    ],
-    [
-     "Even after she stopped swimming, she had a hard time breathing for more than"
-    ],
-    [
-     "40 minutes."
-    ],
-    [
-     "Hsu says that the challenge showed her how small people are compared to the"
-    ],
-    [
-     "ocean."
+     "Hsu says that the challenge showed her how small people are compared to the ocean."
     ]
    ],
    "zh": "許汶而說，這次挑戰告訴她，大自然不管你累不累，還是會繼續攻擊！"
@@ -150,16 +127,10 @@
   {
    "paras": [
     [
-     "She actually tried this challenge last year, but she had to do it later"
+     "She actually tried this challenge last year, but she had to do it later because the ocean was bad for too long."
     ],
     [
-     "because the ocean was bad for too long."
-    ],
-    [
-     "So she went back to Northern Ireland this summer to train and get used to the"
-    ],
-    [
-     "cold water before trying again."
+     "So she went back to Northern Ireland this summer to train and get used to the cold water before trying again."
     ],
     [
      "So what’s next for Hsu?"
@@ -168,10 +139,7 @@
      "Next, she plans to do some big swims in Hawaii (夏威夷), New Zealand, and Japan."
     ],
     [
-     "And she says she wants to take a team of Taiwanese swimmers to do an English"
-    ],
-    [
-     "Channel relay next year!"
+     "And she says she wants to take a team of Taiwanese swimmers to do an English Channel relay next year!"
     ]
    ],
    "zh": ""
@@ -202,10 +170,7 @@
      "Scary how?"
     ],
     [
-     "Parth’s parents were riding home on a motorcycle (機車) at night, and they hit"
-    ],
-    [
-     "an unfinished part of the road."
+     "Parth’s parents were riding home on a motorcycle (機車) at night, and they hit an unfinished part of the road."
     ],
     [
      "They crashed."
@@ -228,16 +193,10 @@
      "Yes but it was really shocking (令人震驚) for Parth."
     ],
     [
-     "He found out that in India, around 20,000 people die every year in accidents"
+     "He found out that in India, around 20,000 people die every year in accidents linked to potholes."
     ],
     [
-     "linked to potholes."
-    ],
-    [
-     "And coincidentally (剛剛好), Parth was teaching himself how to code (編碼) at the"
-    ],
-    [
-     "time."
+     "And coincidentally (剛剛好), Parth was teaching himself how to code (編碼) at the time."
     ],
     [
      "So he decided to build something."
@@ -252,37 +211,22 @@
      "So what does it actually do?"
     ],
     [
-     "Users can take a photo of a pothole and upload (上傳) it to the AI tool that"
-    ],
-    [
-     "Parth made."
+     "Users can take a photo of a pothole and upload (上傳) it to the AI tool that Parth made."
     ],
     [
      "Then an AI checks the photo."
     ],
     [
-     "The AI wants to know if what’s really in the photo is a pothole- maybe it’s"
+     "The AI wants to know if what’s really in the photo is a pothole- maybe it’s someone joking around."
     ],
     [
-     "someone joking around."
+     "If it's real, the report is posted, and the system automatically (自動地) emails the government to get it fixed."
     ],
     [
-     "If it's real, the report is posted, and the system automatically (自動地) emails"
+     "But if the AI isn’t sure if the pothole is real or not, then a real human checks it."
     ],
     [
-     "the government to get it fixed."
-    ],
-    [
-     "But if the AI isn’t sure if the pothole is real or not, then a real human"
-    ],
-    [
-     "checks it."
-    ],
-    [
-     "Before Parth made his own platform (平臺), he tested the government's own app"
-    ],
-    [
-     "first."
+     "Before Parth made his own platform (平臺), he tested the government's own app first."
     ],
     [
      "It took 3 to 4 months just to get a reply."
@@ -293,16 +237,10 @@
     ],
     [
      "Exactly.",
-     "But Parth says that when the government was too slow, he didn’t just"
+     "But Parth says that when the government was too slow, he didn’t just wait."
     ],
     [
-     "wait."
-    ],
-    [
-     "Instead, he used grant money (贈款) to hire workers and fix several of the"
-    ],
-    [
-     "potholes himself."
+     "Instead, he used grant money (贈款) to hire workers and fix several of the potholes himself."
     ],
     [
      "He's out there fixing roads himself at 15?"
@@ -323,16 +261,10 @@
      "He’s planning a way to report potholes on WhatsApp to make it even easier."
     ],
     [
-     "Parth says, he thinks the reason India has such bad potholes is because of"
+     "Parth says, he thinks the reason India has such bad potholes is because of corruption(貪污)."
     ],
     [
-     "corruption(貪污)."
-    ],
-    [
-     "But he said something awesome: you don't need a government job or a company"
-    ],
-    [
-     "behind you."
+     "But he said something awesome: you don't need a government job or a company behind you."
     ],
     [
      "Sometimes you just have to write the first line of code."
@@ -349,10 +281,7 @@
      "So in today’s News Bites…"
     ],
     [
-     "Hsu Wen-Er became the first Taiwanese person to swim the Northern Channel"
-    ],
-    [
-     "alone."
+     "Hsu Wen-Er became the first Taiwanese person to swim the Northern Channel alone."
     ],
     [
      "She finished the swim, but she said it was really, really hard on her body."
@@ -373,16 +302,10 @@
      "And…"
     ],
     [
-     "A 15 year old boy in India named Parth invented his own AI platform to help"
+     "A 15 year old boy in India named Parth invented his own AI platform to help get roads fixed faster."
     ],
     [
-     "get roads fixed faster."
-    ],
-    [
-     "Parth’s story shows that you don’t need help from a government or a company"
-    ],
-    [
-     "to fix problems- just write the first line of code!"
+     "Parth’s story shows that you don’t need help from a government or a company to fix problems- just write the first line of code!"
     ]
    ],
    "zh": ""
@@ -427,6 +350,5 @@
  "quiz": [],
  "zhSum": "台灣第一人泳渡北海海峽／15歲的印度男子發明了AI小幫手 盼望推動路上安全",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwanese Swimmer & AI Potholes"
+ "show": "nb"
 }

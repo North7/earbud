@@ -1,10 +1,12 @@
 {
  "date": "2025-05-14",
- "title": "Making Music With Vegetables",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/102590178/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-13%2Fa3a51371-9a42-a450-973b-b531272cb534.mp3",
  "dur": 332,
  "zh": "買蔬菜的時間到囉! 這些蔬菜不是用來吃的，而是當作樂器演奏!",
  "en": "We need to buy vegetables! But it isn't time to eat. It's time to make music! Yes, vegetables can make music!",
+ "rssTitle": "Making Music With Vegetables",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250513NK.mp3",
+ "title": "Making Music With Vegetables",
  "story": [
   {
    "paras": [
@@ -48,10 +50,7 @@
    "paras": [
     [
      "What do the musicians play?",
-     "They play carrot recorders, cucumber saxophones,"
-    ],
-    [
-     "radish bass flutes, leek violins, and more."
+     "They play carrot recorders, cucumber saxophones, radish bass flutes, leek violins, and more."
     ]
    ],
    "zh": "他們用些什麼東西當樂器呢?胡蘿蔔，小黃瓜，白蘿蔔，韭菜都可以做成笛子，薩克斯風，或是小提琴等等。"
@@ -60,10 +59,7 @@
    "paras": [
     [
      "The musicians make new instruments for each show.",
-     "That means every show"
-    ],
-    [
-     "sounds different."
+     "That means every show sounds different."
     ]
    ],
    "zh": "這些音樂家為每一場表演從頭製作樂器，這也讓每一場表演都不一樣。"
@@ -81,14 +77,8 @@
    "paras": [
     [
      "For some people, the best part of the show is at the end.",
-     "That's when"
-    ],
-    [
-     "everyone can have vegetable soup!",
-     "Making the instruments makes lots of small"
-    ],
-    [
-     "vegetable pieces too.",
+     "That's when everyone can have vegetable soup!",
+     "Making the instruments makes lots of small vegetable pieces too.",
      "They go in the soup!"
     ]
    ],
@@ -217,6 +207,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Making Music With Vegetables",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250513NK.mp3"
+ "show": "nfk"
 }

@@ -1,20 +1,19 @@
 {
  "date": "2025-12-15",
- "title": "Woman Fights Alligator to Save Puppy",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112533336/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-12%2F522eb284-7212-fefa-3341-5ac8e6082bf0.mp3",
  "dur": 317,
  "zh": "美洲鱷魚很危險，牠強而有力的大嘴巴有很多牙齒，能夠獵食小動物。",
  "en": "Alligators are dangerous. They have long, strong jaws. Their jaws have many teeth. They can eat small animals like cats and dogs!",
+ "rssTitle": "Woman Fights Alligator to Save Puppy",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251212NK.mp3",
+ "title": "Woman Fights Alligator to Save Puppy",
  "story": [
   {
    "paras": [
     [
      "Alligators are dangerous.",
      "They have long, strong jaws.",
-     "Their jaws have many"
-    ],
-    [
-     "teeth.",
+     "Their jaws have many teeth.",
      "They can eat small animals like cats and dogs!"
     ]
    ],
@@ -33,16 +32,10 @@
    "paras": [
     [
      "One day, they walked by a small river.",
-     "Then an alligator jumped out of the"
-    ],
-    [
-     "water!",
+     "Then an alligator jumped out of the water!",
      "It bit the puppy's collar.",
      "Then it took the puppy under the water!",
-     "Oh"
-    ],
-    [
-     "no!"
+     "Oh no!"
     ]
    ],
    "zh": "有一天，這名女子在河邊遛狗。突然間，一隻鱷魚從水中一躍而出，咬住了狗狗的項圈，把狗拖下水！"
@@ -52,10 +45,7 @@
     [
      "The woman wanted to save her puppy.",
      "She hit the alligator many times.",
-     "She hit"
-    ],
-    [
-     "it in the eye.",
+     "She hit it in the eye.",
      "Bam!",
      "Bam!"
     ],
@@ -64,10 +54,7 @@
      "That hurt!",
      "The alligator let the puppy go.",
      "The puppy was safe!",
-     "But the"
-    ],
-    [
-     "alligator's teeth cut the woman's arm."
+     "But the alligator's teeth cut the woman's arm."
     ]
    ],
    "zh": "為了拯救她的小狗，女主人全力反擊。她揮拳痛打鱷魚，對著牠的眼睛一次一次打，終於讓鱷魚鬆口!小狗逃過一劫，但是女主人的手臂不幸被咬傷！"
@@ -76,16 +63,10 @@
    "paras": [
     [
      "The alligator was about one hundred fifty centimeters long.",
-     "But the woman was"
-    ],
-    [
-     "strong.",
+     "But the woman was strong.",
      "She put the alligator on its back.",
      "It could not move.",
-     "Then she ran to"
-    ],
-    [
-     "her house with her puppy!",
+     "Then she ran to her house with her puppy!",
      "They were safe!"
     ]
    ],
@@ -215,6 +196,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Woman Fights Alligator to Save Puppy",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251212NK.mp3"
+ "show": "nfk"
 }

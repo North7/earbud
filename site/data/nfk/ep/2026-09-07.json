@@ -1,31 +1,24 @@
 {
  "date": "2026-09-07",
- "title": "A Festival for a Spring",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125198529/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-4%2Fa1eee315-690a-241b-2ab7-6d6c49f5037e.mp3",
  "dur": 328,
  "zh": "印度有很多會冒出地面的泉水，但有些地方的水量每年都減少，有些甚至快要消失。",
  "en": "India has springs. A spring is where water comes up from the ground. It comes up by itself! Some springs have hot water. Some have cold water. Families and farmers use the water. But every year, many springs have less water. Some springs are gone…",
+ "rssTitle": "A Festival for a Spring",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260904NK.mp3",
+ "title": "A Festival for a Spring",
  "story": [
   {
    "paras": [
     [
      "India has springs.",
      "A spring is where water comes up from the ground.",
-     "It comes"
-    ],
-    [
-     "up by itself!",
+     "It comes up by itself!",
      "Some springs have hot water.",
      "Some have cold water.",
-     "Families and"
-    ],
-    [
-     "farmers use the water.",
+     "Families and farmers use the water.",
      "But every year, many springs have less water.",
-     "Some"
-    ],
-    [
-     "springs are gone…"
+     "Some springs are gone…"
     ]
    ],
    "zh": "印度有很多會冒出地面的泉水，但有些地方的水量每年都減少，有些甚至快要消失。"
@@ -34,22 +27,13 @@
    "paras": [
     [
      "A village in India has a spring.",
-     "There is a festival at the spring every"
-    ],
-    [
-     "year.",
+     "There is a festival at the spring every year.",
      "It is on a Sunday.",
      "There is no school!",
      "There is no work!",
-     "Everybody can"
-    ],
-    [
-     "go!",
+     "Everybody can go!",
      "Young people and older people go early in the morning.",
-     "They are from many"
-    ],
-    [
-     "villages."
+     "They are from many villages."
     ]
    ],
    "zh": "有個印度村莊每年有個節日，村民跟小孩不上班不上學都趕來參加。"
@@ -64,21 +48,12 @@
     ],
     [
      "Older people teach young people how to clean the spring.",
-     "They pull up plants"
-    ],
-    [
-     "that are bad for the spring.",
+     "They pull up plants that are bad for the spring.",
      "They pick up trash.",
-     "They take away dirt that"
-    ],
-    [
-     "stops the water.",
+     "They take away dirt that stops the water.",
      "They work hard.",
      "But they talk and sing too!",
-     "Then the spring"
-    ],
-    [
-     "is clean!",
+     "Then the spring is clean!",
      "People look for fish in it.",
      "They catch a lot.",
      "They cook the fish."
@@ -95,10 +70,7 @@
     [
      "The festival makes the spring clean.",
      "But it is one day in one year.",
-     "Keeping"
-    ],
-    [
-     "the spring clean all year is a lot of work!",
+     "Keeping the spring clean all year is a lot of work!",
      "The village takes care of it now."
     ],
     [
@@ -222,6 +194,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A Festival for a Spring",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260904NK.mp3"
+ "show": "nfk"
 }

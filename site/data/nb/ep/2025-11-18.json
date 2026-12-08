@@ -1,10 +1,11 @@
 {
  "date": "2025-11-18",
- "title": "Pedal Power & Giraffe Learns Inhaler",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/111293998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-17%2F0284ca59-0f6a-68f3-f9ab-bb33470e159f.mp3",
  "dur": 492,
  "zh": "",
  "en": "Hi there. It's time for an all-new episode of News Bites. In this episode, a bike trip for courage, and a deep breath for a giraffe. And today's News Flash, a word for something that changes the world.",
+ "rssTitle": "Pedal Power & Giraffe Learns Inhaler",
+ "title": "Pedal Power & Giraffe Learns Inhaler",
  "story": [
   {
    "paras": [
@@ -33,10 +34,7 @@
   {
    "paras": [
     [
-     "Today we're talking about some amazing people doing something really amazing"
-    ],
-    [
-     "on their bikes."
+     "Today we're talking about some amazing people doing something really amazing on their bikes."
     ],
     [
      "Fifty people in Taiwan went on a special trip."
@@ -81,10 +79,7 @@
      "Like the riders in this story!"
     ],
     [
-     "These amazing people and their family members took a 10-day bike trip around"
-    ],
-    [
-     "Taiwan."
+     "These amazing people and their family members took a 10-day bike trip around Taiwan."
     ],
     [
      "The trip was 1,100 kilometers long!"
@@ -99,19 +94,13 @@
      "They wanted to show everyone something important."
     ],
     [
-     "They wanted people to see that even after cancer, you can still live a happy"
-    ],
-    [
-     "and active life."
+     "They wanted people to see that even after cancer, you can still live a happy and active life."
     ],
     [
      "They say learning about cancer is important for everyone."
     ],
     [
-     "And after cancer treatment (治療), it's important to eat heatlhy food and"
-    ],
-    [
-     "exercise."
+     "And after cancer treatment (治療), it's important to eat heatlhy food and exercise."
     ],
     [
      "They say this helps the body and mind feel better."
@@ -139,10 +128,7 @@
      "More than 300 volunteers (志工) also joined the trip."
     ],
     [
-     "They joined the cyclists on different parts of their trip around Taiwan to"
-    ],
-    [
-     "cheer them on."
+     "They joined the cyclists on different parts of their trip around Taiwan to cheer them on."
     ],
     [
      "One rider, Mr.",
@@ -156,10 +142,7 @@
     ],
     [
      "Now, 16 years after his fight against cancer, Mr.",
-     "Wu says exercise helps make"
-    ],
-    [
-     "his body strong."
+     "Wu says exercise helps make his body strong."
     ],
     [
      "So, we can all remember to eat well, stay active, and keep on moving!"
@@ -261,10 +244,7 @@
      "Just kindness, patience (耐心), and teamwork."
     ],
     [
-     "The zoo says it's the first time ever in the UK that a giraffe has used an"
-    ],
-    [
-     "inhaler."
+     "The zoo says it's the first time ever in the UK that a giraffe has used an inhaler."
     ],
     [
      "Mahiri is one clever giraffe!"
@@ -278,10 +258,7 @@
      "So in today's News Bites,"
     ],
     [
-     "A group of people who survived cancer and their families went on a special"
-    ],
-    [
-     "trip."
+     "A group of people who survived cancer and their families went on a special trip."
     ],
     [
      "These amazing people took a 10-day bike trip around Taiwan."
@@ -290,10 +267,7 @@
      "The trip was 1,100 kilometers long!"
     ],
     [
-     "They wanted people to see that even after cancer, you can still live a happy"
-    ],
-    [
-     "and active life."
+     "They wanted people to see that even after cancer, you can still live a happy and active life."
     ]
    ],
    "zh": "",
@@ -320,10 +294,7 @@
      "It lets Mahiri gets her medicine while enjoying a tasty snack."
     ],
     [
-     "The zoo says it's the first time ever in the UK that a giraffe has used an"
-    ],
-    [
-     "inhaler."
+     "The zoo says it's the first time ever in the UK that a giraffe has used an inhaler."
     ],
     [
      "Mahiri is one clever giraffe!"
@@ -334,21 +305,12 @@
   {
    "paras": [
     [
-     "A \"landmark\" usually means something big and easy to see, that helps people"
-    ],
-    [
-     "know where they are.",
-     "But sometimes in the news, \"landmark\" is used in a"
-    ],
-    [
-     "different way."
+     "A \"landmark\" usually means something big and easy to see, that helps people know where they are.",
+     "But sometimes in the news, \"landmark\" is used in a different way."
     ],
     [
      "As an adjective, \"landmark\" means something very important or historic.",
-     "It"
-    ],
-    [
-     "changes things in a big way, or people will remember it for a long time."
+     "It changes things in a big way, or people will remember it for a long time."
     ],
     [
      "For example, \"The first moon landing was a landmark event\"."
@@ -367,13 +329,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -390,6 +346,5 @@
  "quiz": [],
  "zhSum": "不倒騎士單車環台／長頸鹿的深呼吸大作戰！",
  "k": 3,
- "show": "nb",
- "rssTitle": "Pedal Power & Giraffe Learns Inhaler"
+ "show": "nb"
 }

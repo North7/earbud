@@ -1,10 +1,12 @@
 {
  "date": "2025-06-25",
- "title": "Dogs Dig Garbage",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104567066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-24%2Fe1822e17-da8f-b51e-5a60-dd3ca39ed1ad.mp3",
  "dur": 311,
  "zh": "有的狗狗在機場工作，有的是警犬，因為牠們的鼻子靈敏，可以聞到我們聞不到的氣味。",
  "en": "Some dogs work at airports. Some dogs work for the police. Why? Dogs have good noses. They can smell things very well. They smell things much better than we can. They can smell things we cannot smell!",
+ "rssTitle": "Dogs Dig Garbage",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250624NK.mp3",
+ "title": "Dogs Dig Garbage",
  "story": [
   {
    "paras": [
@@ -12,15 +14,9 @@
      "Some dogs work at airports.",
      "Some dogs work for the police.",
      "Why?",
-     "Dogs have"
-    ],
-    [
-     "good noses.",
+     "Dogs have good noses.",
      "They can smell things very well.",
-     "They smell things much better"
-    ],
-    [
-     "than we can.",
+     "They smell things much better than we can.",
      "They can smell things we cannot smell!"
     ]
    ],
@@ -31,14 +27,8 @@
     [
      "Dogs also like smells that smell bad to us.",
      "Garbage smells bad to us.",
-     "There"
-    ],
-    [
-     "can be old meat, fruit, bread, and other food in it.",
-     "There can also be paper"
-    ],
-    [
-     "and plastic with old food on it.",
+     "There can be old meat, fruit, bread, and other food in it.",
+     "There can also be paper and plastic with old food on it.",
      "All of this smells good to dogs."
     ]
    ],
@@ -49,15 +39,9 @@
     [
      "A long time ago, dogs hunted for food.",
      "Today's dogs like to hunt too.",
-     "So they"
-    ],
-    [
-     "dig in the garbage.",
+     "So they dig in the garbage.",
      "They are hunting for the food they smell.",
-     "They pull"
-    ],
-    [
-     "things out of the garbage.",
+     "They pull things out of the garbage.",
      "They make a mess!",
      "But maybe they'll find the food!"
     ]
@@ -68,10 +52,7 @@
    "paras": [
     [
      "But garbage can have some dangerous things for dogs to eat.",
-     "They can get"
-    ],
-    [
-     "sick.",
+     "They can get sick.",
      "They can get hurt."
     ]
    ],
@@ -80,10 +61,7 @@
   {
    "paras": [
     [
-     "To keep your dog healthy and safe, make sure he cannot get into your kitchen"
-    ],
-    [
-     "garbage can."
+     "To keep your dog healthy and safe, make sure he cannot get into your kitchen garbage can."
     ]
    ],
    "zh": "所以為了你的狗狗好，不要讓牠進廚房翻垃圾哦！"
@@ -92,10 +70,7 @@
    "paras": [
     [
      "Dogs aren't trying to be bad when they dig in the garbage.",
-     "They are using"
-    ],
-    [
-     "their noses!"
+     "They are using their noses!"
     ]
    ],
    "zh": ""
@@ -211,6 +186,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Dogs Dig Garbage",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250624NK.mp3"
+ "show": "nfk"
 }

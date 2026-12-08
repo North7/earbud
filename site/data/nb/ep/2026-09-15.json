@@ -1,10 +1,11 @@
 {
  "date": "2026-09-15",
- "title": "Taiwan Markers & Beaver Flooding",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/125706125/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-14%2F71b9d6cc-40ec-74e4-c7fb-7681f5654dce.mp3",
  "dur": 521,
  "zh": "",
  "en": "Hi there! Welcome back to a brand new episode of News Bites. Coming up today, pens that smell like Taiwan, and beavers to the rescue. And in today’s News Flash, it's time to get started!",
+ "rssTitle": "Taiwan Markers & Beaver Flooding",
+ "title": "Taiwan Markers & Beaver Flooding",
  "story": [
   {
    "paras": [
@@ -117,16 +118,10 @@
      "Love it or hate it, there's coriander (香菜)!"
     ],
     [
-     "There's also basil (九層塔), the green herb that goes on top of fried chicken at"
+     "There's also basil (九層塔), the green herb that goes on top of fried chicken at the night market!"
     ],
     [
-     "the night market!"
-    ],
-    [
-     "Or how about sesame oil, like the smell of sesame oil chicken on a cold"
-    ],
-    [
-     "winter day."
+     "Or how about sesame oil, like the smell of sesame oil chicken on a cold winter day."
     ],
     [
      "And there's also garlic, black pepper, and ginger (蒜、黑胡椒、薑)!"
@@ -186,10 +181,7 @@
      "And Paradise Fields is... well... right in the middle of the city."
     ],
     [
-     "But a few years ago, this patch of land was transformed into a lush, green,"
-    ],
-    [
-     "watery wetland."
+     "But a few years ago, this patch of land was transformed into a lush, green, watery wetland."
     ],
     [
      "Who made this?"
@@ -201,10 +193,7 @@
      "For years, whenever there was heavy rain, Paradise Fields flooded."
     ],
     [
-     "To fix it, the city would have to use lots of heavy machines and concrete"
-    ],
-    [
-     "(水泥)."
+     "To fix it, the city would have to use lots of heavy machines and concrete (水泥)."
     ],
     [
      "That's expensive, and not very good for nature."
@@ -267,10 +256,7 @@
      "They turned a patch of land into a beautiful wetland."
     ],
     [
-     "By the beavers' second winter at Paradise Fields, there was no flooding in"
-    ],
-    [
-     "the area."
+     "By the beavers' second winter at Paradise Fields, there was no flooding in the area."
     ],
     [
      "For the first time in a decade!"
@@ -301,10 +287,7 @@
   {
    "paras": [
     [
-     "And the wetland they created is now home to birds, butterflies, bats, fish"
-    ],
-    [
-     "and shrimp."
+     "And the wetland they created is now home to birds, butterflies, bats, fish and shrimp."
     ],
     [
      "There are now eight beavers at Paradise Fields."
@@ -339,10 +322,7 @@
      "And of course there's milk tea, a Taiwanese classic."
     ],
     [
-     "The company says it wanted to use smells that every Taiwanese person knows"
-    ],
-    [
-     "and loves."
+     "The company says it wanted to use smells that every Taiwanese person knows and loves."
     ]
    ],
    "zh": "",
@@ -366,10 +346,7 @@
      "They built dams, created ponds, and dug canals."
     ],
     [
-     "By the beavers' second winter at Paradise Fields, there was no flooding in"
-    ],
-    [
-     "the area."
+     "By the beavers' second winter at Paradise Fields, there was no flooding in the area."
     ],
     [
      "For the first time in a decade!"
@@ -421,6 +398,5 @@
  "quiz": [],
  "zhSum": "打開筆蓋 聞到台灣的香氣／野生河狸成為英國治水秘密武器",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan Markers & Beaver Flooding"
+ "show": "nb"
 }

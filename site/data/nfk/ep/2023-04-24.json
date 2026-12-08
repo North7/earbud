@@ -1,10 +1,11 @@
 {
  "date": "2023-04-24",
- "title": "What Time Is It on the Moon?",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/92678898/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-7%2F387655406-44100-1-aeb225048ae10a33.mp3",
  "dur": 311,
  "zh": "你知道現在紐約幾點嗎？ 紐約比台灣慢 12 個小時，現在這裡是中午，所以紐約那裡是半夜。你吃午餐的時候，紐約的小孩在睡覺。 日本比台灣早一個小時，那裡現在是下午一點，日本的小孩已經吃完午餐了。 紐約、日本跟台灣都在不同的時區，全球有24個時區。但你知道月球上現在幾點嗎？ 不同國家的太空人要一起工作，但是他們需要一致的時間。 這是個大問題，因為月球上的重力跟地球不一樣，時鐘在月球上跑得比較快。 科學家想要創造一個月球時區，這樣大家就知道月球上現在幾點了。 月球時間要怎麼計算? 科學家正在研究。 1. midnight 半夜 You should go to bed. 你應該上床了。 It's already midnight. 已經半夜三更了。 Midnight is still early, you know. 半夜其實很早，你知道。 2. finish 結束 Yeah, for people across the Pacific. 是啊，對太平洋那一頭的人來說。 I mean it. 真的啊。 Some people are just starting their day, but I have finished my work. 有的人才剛開始一天，我卻已經結束工作了。 3. work 工作 I want more time to sleep and less time at work. 我要的是多一點時間睡覺，少一點工作。 Same here. 我也一樣。 4. hard 困難的 But what about more money for more work? 但是多工作就多賺錢如何？ That's a hard one. 這個問題有點難。 來讀讀單字。 midnight 半夜 finish 結束 work 工作 hard 困難的",
  "en": "What time is it in New York? I know that's a hard question. New York is 12 hours behind Taiwan. When it's noon here, it's midnight in New York. You're eating lunch. But kids in New York are sleeping. Japan is one hour ahead of Taiwan. It's noon here. But it's 1 PM there. Kids in Japan are finished with lunch. New York, Japan, and Taiwan are in different time zones. The world has 24 time zones. Here's a very hard question. What time is it on the moon? Well, no one knows. Different countries say different times! Astronauts from different countries want to work together. But they need to use the same time. There is a problem. The moon's gravity and the earth's gravity are different. Clocks are faster there. Scientists want to make a moon time zone. Then everyone will know what time it is on the moon. A moon time zone is a great idea! ________________________________ Vocabulary ________________________________ Quiz 1. It is 1:30 p.m. in Taiwan. What time is it in New York? A: 1:30 AM B: 1:30 PM C: 2:30 PM 2. What is the problem with time on the moon? A: Gravity B: Too many astronauts C: Slow clocks 3. What do scientists want to make? A: A moon time zone B: More gravity C: A new moon Answers 1. A 2. A 3. A -- Hosting provided by SoundOn",
+ "rssTitle": "What Time Is It on the Moon?",
+ "title": "What Time Is It on the Moon?",
  "story": [
   {
    "paras": [
@@ -35,10 +36,7 @@
      "Japan is one hour ahead of Taiwan.",
      "It's noon here.",
      "But it's 1 PM there.",
-     "Kids"
-    ],
-    [
-     "in Japan are finished with lunch."
+     "Kids in Japan are finished with lunch."
     ]
    ],
    "zh": "日本比台灣早一個小時，那裡現在是下午一點，日本的小孩已經吃完午餐了。"
@@ -47,10 +45,7 @@
    "paras": [
     [
      "New York, Japan, and Taiwan are in different time zones.",
-     "The world has 24"
-    ],
-    [
-     "time zones.",
+     "The world has 24 time zones.",
      "Here's a very hard question.",
      "What time is it on the moon?"
     ]
@@ -62,14 +57,8 @@
     [
      "Well, no one knows.",
      "Different countries say different times!",
-     "Astronauts from"
-    ],
-    [
-     "different countries want to work together.",
-     "But they need to use the same"
-    ],
-    [
-     "time."
+     "Astronauts from different countries want to work together.",
+     "But they need to use the same time."
     ]
    ],
    "zh": "不同國家的太空人要一起工作，但是他們需要一致的時間。"
@@ -90,10 +79,7 @@
    "paras": [
     [
      "Scientists want to make a moon time zone.",
-     "Then everyone will know what time"
-    ],
-    [
-     "it is on the moon."
+     "Then everyone will know what time it is on the moon."
     ]
    ],
    "zh": "科學家想要創造一個月球時區，這樣大家就知道月球上現在幾點了。"
@@ -221,6 +207,5 @@
    "a": 0
   }
  ],
- "show": "nfk",
- "rssTitle": "What Time Is It on the Moon?"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2024-11-04",
- "title": "Telling the Taroko People's Past",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/93830654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-1%2Fcce56720-fafe-81fa-1170-1f30e4802aa3.mp3",
  "dur": 308,
  "zh": "你去過花蓮的太魯閣峽谷嗎? 那裏很漂亮。",
  "en": "Telling the Taroko People's Past Have you been to Taroko Gorge? It's in Hualien. It's very beautiful.",
+ "rssTitle": "Telling the Taroko People's Past",
+ "title": "Telling the Taroko People's Past",
  "story": [
   {
    "paras": [
@@ -20,10 +21,7 @@
    "paras": [
     [
      "Taroko Gorge's name comes from the Taroko people.",
-     "The Taroko people are one"
-    ],
-    [
-     "of the Indigenous Taiwanese peoples.",
+     "The Taroko people are one of the Indigenous Taiwanese peoples.",
      "Most live in Hualien."
     ]
    ],
@@ -33,15 +31,9 @@
    "paras": [
     [
      "Some say the Taroko people first came to Taiwan's southwest coast.",
-     "Tainan is"
-    ],
-    [
-     "there now.",
+     "Tainan is there now.",
      "But Hualien is on the east coast of Taiwan.",
-     "How did they come so"
-    ],
-    [
-     "far?",
+     "How did they come so far?",
      "And why?"
     ]
    ],
@@ -51,10 +43,7 @@
    "paras": [
     [
      "Not much was known about the Taroko people's past.",
-     "Different people knew"
-    ],
-    [
-     "different parts of the Taroko people's past.",
+     "Different people knew different parts of the Taroko people's past.",
      "But no one knew all of it."
     ]
    ],
@@ -65,14 +54,8 @@
     [
      "A new book has changed this!",
      "It took more than ten years to write.",
-     "The writer"
-    ],
-    [
-     "went to many Taroko groups.",
-     "He talked with more than one hundred and eighty"
-    ],
-    [
-     "people!"
+     "The writer went to many Taroko groups.",
+     "He talked with more than one hundred and eighty people!"
     ]
    ],
    "zh": "但現在有一本關於他們歷史的書! 作者花了10 年以上，訪問了 180多個太魯閣族人才寫完。"
@@ -81,10 +64,7 @@
    "paras": [
     [
      "This book is important.",
-     "It tells how and why the Taroko people went from the"
-    ],
-    [
-     "southwest to the east of Taiwan."
+     "It tells how and why the Taroko people went from the southwest to the east of Taiwan."
     ]
    ],
    "zh": "這本書很重要，它告訴我們太魯閣族搬到花蓮的原因還有過程。"
@@ -93,10 +73,7 @@
    "paras": [
     [
      "The Taroko people have a great past.",
-     "Thanks to this book, they can share"
-    ],
-    [
-     "their story with the world!"
+     "Thanks to this book, they can share their story with the world!"
     ]
    ],
    "zh": ""
@@ -228,6 +205,5 @@
    "a": 1
   }
  ],
- "show": "nfk",
- "rssTitle": "Telling the Taroko People's Past"
+ "show": "nfk"
 }

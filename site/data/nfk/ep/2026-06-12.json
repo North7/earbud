@@ -1,25 +1,21 @@
 {
  "date": "2026-06-12",
- "title": "Making Butter Makes Running Better",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121330346/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-11%2F5734a9d5-d241-f027-cd29-15adb603d462.mp3",
  "dur": 330,
  "zh": "有一名女子跟她的朋友正在開心的跑步。她揹著一個後背包，包包裡的東西不停地晃來晃去。原來，背包裡面裝的是鮮奶油跟一點點鹽！",
  "en": "Narrator: A woman and her friend are running. They are having fun. Her backpack is shaking. Something inside is moving. It is cream and a little salt.",
+ "rssTitle": "Making Butter Makes Running Better",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260611NK.mp3",
+ "title": "Making Butter Makes Running Better",
  "story": [
   {
    "paras": [
     [
      "Narrator: A woman and her friend are running.",
      "They are having fun.",
-     "Her"
-    ],
-    [
-     "backpack is shaking.",
+     "Her backpack is shaking.",
      "Something inside is moving.",
-     "It is cream and a little"
-    ],
-    [
-     "salt."
+     "It is cream and a little salt."
     ]
    ],
    "zh": "有一名女子跟她的朋友正在開心的跑步。她揹著一個後背包，包包裡的東西不停地晃來晃去。原來，背包裡面裝的是鮮奶油跟一點點鹽！"
@@ -43,15 +39,9 @@
    "paras": [
     [
      "Cream has lots of fat.",
-     "When you shake the cream hard, the fat sticks"
-    ],
-    [
-     "together.",
+     "When you shake the cream hard, the fat sticks together.",
      "The cream gets thicker and thicker.",
-     "After some time, it becomes"
-    ],
-    [
-     "butter!"
+     "After some time, it becomes butter!"
     ]
    ],
    "zh": "鮮奶油裡有很多脂肪，當大力搖晃鮮奶油的時候，脂肪就會慢慢凝固在一起，讓鮮奶油變得濃稠。過了一段時間之後，鮮奶油就會變成奶油！"
@@ -61,10 +51,7 @@
     [
      "Running is a great way to make butter.",
      "Every step shakes the cream.",
-     "It goes"
-    ],
-    [
-     "up and down again and again.",
+     "It goes up and down again and again.",
      "Then it becomes butter!"
     ]
    ],
@@ -74,9 +61,7 @@
    "paras": [
     [
      "The woman puts lots of butter on some bread.",
-     "She shares it with her friend."
-    ],
-    [
+     "She shares it with her friend.",
      "They eat it.",
      "It is delicious!",
      "Mmmm-mm!"
@@ -88,14 +73,9 @@
    "paras": [
     [
      "The woman and her friend make a video about making butter.",
-     "They put it"
-    ],
-    [
-     "online.",
+     "They put it online.",
      "Millions of people watch it!",
-     "Now other runners are making butter too."
-    ],
-    [
+     "Now other runners are making butter too.",
      "Some runners are making ice cream!"
     ]
    ],
@@ -105,10 +85,7 @@
    "paras": [
     [
      "Making butter is easy.",
-     "You need these things: cream, salt, and your running"
-    ],
-    [
-     "shoes!",
+     "You need these things: cream, salt, and your running shoes!",
      "Making butter makes running better!"
     ]
    ],
@@ -225,6 +202,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Making Butter Makes Running Better",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260611NK.mp3"
+ "show": "nfk"
 }

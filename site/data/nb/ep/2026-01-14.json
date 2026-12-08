@@ -1,10 +1,11 @@
 {
  "date": "2026-01-14",
- "title": "Taiwan AI Use & Green Sahara Mummies",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/113922646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-13%2Fdfd75744-a2ec-9c38-3767-2789237d170e.mp3",
  "dur": 498,
  "zh": "",
  "en": "Hello and welcome to another episode of News Bites. Coming up today: How does Taiwan rank in AI use globally? And mummies in the middle of nowhere. And in today's News Flash: To preserve.",
+ "rssTitle": "Taiwan AI Use & Green Sahara Mummies",
+ "title": "Taiwan AI Use & Green Sahara Mummies",
  "story": [
   {
    "paras": [
@@ -19,10 +20,7 @@
     ],
     [
      "Coming up today: How does Taiwan rank in AI use globally?",
-     "And mummies in the"
-    ],
-    [
-     "middle of nowhere."
+     "And mummies in the middle of nowhere."
     ],
     [
      "And in today's News Flash: To preserve."
@@ -57,10 +55,7 @@
      "Let's take a look."
     ],
     [
-     "A new survey (調查) from Microsoft looks at how people use AI around the"
-    ],
-    [
-     "world."
+     "A new survey (調查) from Microsoft looks at how people use AI around the world."
     ],
     [
      "The survey shows that AI use is growing fast."
@@ -90,10 +85,7 @@
      "Richer countries use AI more than poorer countries."
     ],
     [
-     "But small and medium economies (中小型經濟體) are often adopting its use"
-    ],
-    [
-     "faster at work."
+     "But small and medium economies (中小型經濟體) are often adopting its use faster at work."
     ],
     [
      "One country is far ahead."
@@ -153,10 +145,7 @@
      "It is one of the driest places on Earth."
     ],
     [
-     "But thousands of years ago, the Sahara was very different"
-    ],
-    [
-     "(幾千年前的撒哈拉跟現在大不同)."
+     "But thousands of years ago, the Sahara was very different (幾千年前的撒哈拉跟現在大不同)."
     ],
     [
      "It had rivers, grass, and animals."
@@ -171,10 +160,7 @@
      "And now, scientists have found a surprising one."
     ],
     [
-     "In the Sahara Desert in Libya (利比亞), scientists found two very old mummies"
-    ],
-    [
-     "(木乃伊)."
+     "In the Sahara Desert in Libya (利比亞), scientists found two very old mummies (木乃伊)."
     ],
     [
      "They are about 7,000 years old."
@@ -222,10 +208,7 @@
      "Scientists call this a \"ghost population\" (幽靈族群)."
     ],
     [
-     "The DNA also showed a very small amount of Neanderthal genes"
-    ],
-    [
-     "(尼安德塔人的基因)."
+     "The DNA also showed a very small amount of Neanderthal genes (尼安德塔人的基因)."
     ],
     [
      "It was more than in most Africans, but much less than in Europeans."
@@ -246,10 +229,7 @@
      "Their DNA shows no mixing with farmers from Europe or the Middle East."
     ],
     [
-     "This means they learned herding from ideas (他們自己想到游牧的方式), not new"
-    ],
-    [
-     "people."
+     "This means they learned herding from ideas (他們自己想到游牧的方式), not new people."
     ],
     [
      "Experts say this shows slow change over time."
@@ -272,19 +252,13 @@
      "Taiwan ranks 23rd in the world for AI use."
     ],
     [
-     "About 28% of people in Taiwan used AI last year, higher than the world"
-    ],
-    [
-     "average."
+     "About 28% of people in Taiwan used AI last year, higher than the world average."
     ],
     [
      "A survey shows richer countries use AI more than poorer countries."
     ],
     [
-     "The United Arab Emirates leads, with more than half of its people using AI"
-    ],
-    [
-     "tools."
+     "The United Arab Emirates leads, with more than half of its people using AI tools."
     ]
    ],
    "zh": "",
@@ -302,16 +276,10 @@
      "Scientists found two 7,000-year-old mummies in Libya's Sahara Desert."
     ],
     [
-     "Their DNA shows they belonged to an unknown ancient human group, sometimes"
+     "Their DNA shows they belonged to an unknown ancient human group, sometimes called a \"ghost population.\""
     ],
     [
-     "called a \"ghost population.\""
-    ],
-    [
-     "Tools and animal bones show their community were herders who adopted new"
-    ],
-    [
-     "ideas over time."
+     "Tools and animal bones show their community were herders who adopted new ideas over time."
     ]
    ],
    "zh": ""
@@ -363,13 +331,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact or a joke you'd like to share with us, record your"
-    ],
-    [
-     "message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you"
-    ],
-    [
-     "might hear it in an upcoming episode!"
+     "If you have a fun fact or a joke you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an upcoming episode!"
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -386,6 +348,5 @@
  "quiz": [],
  "zhSum": "台灣使用 AI 的全球排名／來自「綠色撒哈拉」的木乃伊",
  "k": 2,
- "show": "nb",
- "rssTitle": "Taiwan AI Use & Green Sahara Mummies"
+ "show": "nb"
 }

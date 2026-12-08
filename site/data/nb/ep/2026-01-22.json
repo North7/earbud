@@ -1,10 +1,11 @@
 {
  "date": "2026-01-22",
- "title": "Minimum Wage & More Reading",
  "audio": "https://anchor.fm/s/fb3f6028/podcast/play/114323855/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F6f805d9b-410f-d077-2278-258dddb894ec.mp3",
  "dur": 481,
  "zh": "",
  "en": "Hi, and welcome back to another episode of News Bites. Coming up today: President Lai plans to raise the minimum wage, and we’ll share simple ways to read more in 2026. And for News Flash, we have the word ‘Analysis’.",
+ "rssTitle": "Minimum Wage & More Reading",
+ "title": "Minimum Wage & More Reading",
  "story": [
   {
    "paras": [
@@ -18,10 +19,7 @@
      "And I'm Jeffrey Mo."
     ],
     [
-     "Coming up today: President Lai plans to raise the minimum wage, and we'll"
-    ],
-    [
-     "share simple ways to read more in 2026."
+     "Coming up today: President Lai plans to raise the minimum wage, and we'll share simple ways to read more in 2026."
     ],
     [
      "And for News Flash, we have the word 'Analysis'."
@@ -41,16 +39,10 @@
      "President Lai Ching-te says the minimum wage might go up to 30,000 NT a month."
     ],
     [
-     "He said this in a recent speech about Taiwan's economy (經濟) and its future"
+     "He said this in a recent speech about Taiwan's economy (經濟) and its future (未來)."
     ],
     [
-     "(未來)."
-    ],
-    [
-     "The speech was given at an event for the Junior Chamber International"
-    ],
-    [
-     "(國際青年商會)."
+     "The speech was given at an event for the Junior Chamber International (國際青年商會)."
     ],
     [
      "In fact, the minimum wage already went up this year."
@@ -62,10 +54,7 @@
      "This was the tenth year in a row (連續第十年) that the minimum wage increased."
     ],
     [
-     "President Lai also talked about helping small and medium-sized businesses"
-    ],
-    [
-     "(中小企業)."
+     "President Lai also talked about helping small and medium-sized businesses (中小企業)."
     ],
     [
      "The government plans to spend 93 billion NT to do this."
@@ -126,10 +115,7 @@
      "President Lai hopes Taiwan will become a world leader in AI."
     ],
     [
-     "He believes this will help Taiwan's businesses grow ... and create more jobs"
-    ],
-    [
-     "for young people."
+     "He believes this will help Taiwan's businesses grow ... and create more jobs for young people."
     ]
    ],
    "zh": ""
@@ -143,10 +129,7 @@
      "If your answer is 'not really', don't worry - you are not alone."
     ],
     [
-     "A recent analysis (分析) of a report shows that in the United States, only"
-    ],
-    [
-     "16% of people read for fun each day in 2023."
+     "A recent analysis (分析) of a report shows that in the United States, only 16% of people read for fun each day in 2023."
     ]
    ],
    "zh": "最近一份報告分析顯示，到 2023 年，美國每天只有 16% 的人會為了娛樂而閱讀。",
@@ -194,10 +177,7 @@
      "Reading can reduce stress (減少壓力), and increase creativity (加強創造力)."
     ],
     [
-     "It can also help us understand other people better, which is called empathy"
-    ],
-    [
-     "(同理心)."
+     "It can also help us understand other people better, which is called empathy (同理心)."
     ],
     [
      "So, how can you build a reading habit (閱讀習慣)?"
@@ -244,10 +224,7 @@
   {
    "paras": [
     [
-     "If you read a paper book, it's a good idea put your phone somewhere you can't"
-    ],
-    [
-     "see it."
+     "If you read a paper book, it's a good idea put your phone somewhere you can't see it."
     ],
     [
      "For example, inside a drawer (抽屜裡)."
@@ -298,10 +275,7 @@
      "That's online slang (網路俚語) for 'did not finish'."
     ],
     [
-     "There are so many great stories out there, so don't be afraid to move on to a"
-    ],
-    [
-     "better one!"
+     "There are so many great stories out there, so don't be afraid to move on to a better one!"
     ],
     [
      "Reading should not feel like a burden (負擔)."
@@ -361,10 +335,7 @@
      "Our News Flash word today is: Analysis."
     ],
     [
-     "An analysis is a careful study of information (資訊) to understand what it"
-    ],
-    [
-     "means."
+     "An analysis is a careful study of information (資訊) to understand what it means."
     ],
     [
      "In the news, experts give an analysis to explain reports, data, or events."
@@ -378,13 +349,7 @@
   {
    "paras": [
     [
-     "If you have a fun fact, a joke or interesting news story you'd like to share"
-    ],
-    [
-     "with us, record your message and send us your Bite-Sized Break to"
-    ],
-    [
-     "newsbites@icrt.com.tw, and you might hear it in an episode."
+     "If you have a fun fact, a joke or interesting news story you'd like to share with us, record your message and send us your Bite-Sized Break to newsbites@icrt.com.tw, and you might hear it in an episode."
     ],
     [
      "We'll see you next time for an exciting new episode of News Bites!"
@@ -401,6 +366,5 @@
  "quiz": [],
  "zhSum": "台灣最低工資可望調升至三萬元／少滑手機，多讀書",
  "k": 2,
- "show": "nb",
- "rssTitle": "Minimum Wage & More Reading"
+ "show": "nb"
 }
