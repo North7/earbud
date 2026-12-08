@@ -9,6 +9,11 @@
 <meta name="theme-color" content="#060607" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-512.png">
+<!-- 加到主畫面後像 App 一樣全螢幕打開，名字顯示 Earbud -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Earbud">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -291,6 +296,26 @@ body.playing .pp .i-pause{display:block}
 .toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translate(-50%,-20px);opacity:0;z-index:60;background:var(--fg);color:var(--bg);font-size:14px;font-weight:600;padding:10px 16px;border-radius:99px;transition:all .45s cubic-bezier(.3,1.5,.5,1);pointer-events:none;white-space:nowrap}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+/* 手機：今天這一集整張卡（含「開始聽」）要在第一屏看得到 */
+@media (max-width:759px){
+  .show{gap:12px;padding:8px 0 0}
+  .show .cover{width:60px;height:60px;border-radius:13px}
+  .show h1{font-size:21px}
+  .show .by{font-size:13px;margin-top:2px}
+  .show p{display:none}
+  .today{margin-top:14px;border-radius:24px}
+  .today .art{height:124px}
+  .today .tag{top:12px;left:12px}
+  .today .body{padding:14px 18px 16px}
+  .today h2{font-size:23px;margin-top:4px}
+  .today .zh{font-size:14.5px;line-height:1.6;margin-top:7px}
+  .stats{margin-top:12px}
+  .stats div{padding:8px 0 7px}
+  .stats b{font-size:23px}
+  .stats span{font-size:11.5px}
+  .cta{margin-top:12px}
+  .btn-main{height:52px}
+}
 @media (min-width:760px){
   .para{font-size:24px}
   .today .art{height:230px}
@@ -534,7 +559,7 @@ async function loadEp(d) {
 /* ---------- 今天這一集 ---------- */
 // 照卡片實際的長寬比畫，聲波中心才不會被裁到畫面外
 function todayArt(d) {
-  const box = $("#today"), w = box.clientWidth || 360, h = innerWidth >= 760 ? 230 : 190;
+  const box = $("#today"), w = box.clientWidth || 360, h = innerWidth >= 760 ? 230 : 124;
   return art(d, {w: Math.round(230 * w / h), h: 230});
 }
 let todayW = 0;
@@ -831,18 +856,23 @@ async function play(d, opt = {}) {
 function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play() : au.pause(); }
 au.playbackRate = st.rate;
 
+// 今天卡片還在畫面上、而且迷你條放的就是今天這集（還沒在播）時，迷你條先收起來，不重複也不蓋住卡片
+let todayVisible = false;
+new IntersectionObserver(es => { todayVisible = es[0].isIntersecting; updateMini(); }, {threshold: 0.15}).observe($("#today"));
 function updateMini() {
   if (!cur_d) return;
   const e = BY[cur_d];
-  $("#mini").classList.add("show");
+  const dup = todayVisible && EPS[0] && cur_d === EPS[0].d && au.paused;
+  $("#mini").classList.toggle("show", !dup);
+  if (dup) return;
   $("#mini-art").innerHTML = thumb(e.d);
   $("#mini-t").textContent = e.t;
   $("#mini-s").textContent = `${label(showOf(e.d))} · ${md(e.d)} ${wd(e.d)}`;
 }
 $("#mini").onclick = ev => { if (ev.target.closest("#mini-pp")) { ev.stopPropagation(); toggle(); return; } openSheet(cur_d); };
 
-au.addEventListener("play", () => { document.body.classList.add("playing"); refreshRow(cur_d); tick(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
-au.addEventListener("pause", () => { document.body.classList.remove("playing"); refreshRow(cur_d); persist(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
+au.addEventListener("play", () => { document.body.classList.add("playing"); refreshRow(cur_d); updateMini(); tick(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
+au.addEventListener("pause", () => { document.body.classList.remove("playing"); refreshRow(cur_d); updateMini(); persist(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
 au.addEventListener("ended", () => {
   const d = cur_d; const p = prog(d); p.done = 1; p.t = 0; save(true);
   refreshRow(d); if (d === EPS[0]?.d) renderToday();
