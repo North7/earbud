@@ -9,14 +9,17 @@ on:
     - cron: "40 0 * * 1-5"    # 台灣 08:40（文字稿晚貼、或上一次排程延遲時補上）
     - cron: "30 3 * * *"      # 台灣 11:30，每天：回補舊集數
     - cron: "30 9 * * *"      # 台灣 17:30，每天：回補舊集數
+    - cron: "30 13 * * *"     # 台灣 21:30，回補（舊集數補完後可以拿掉這三個）
+    - cron: "30 16 * * *"     # 台灣 00:30，回補
+    - cron: "30 19 * * *"     # 台灣 03:30，回補
   workflow_dispatch:
     inputs:
       max_new:
         description: "這次最多抓幾集文字稿"
-        default: "60"
+        default: "150"
       align_limit:
         description: "這次最多對幾集時間軸"
-        default: "15"
+        default: "45"
 
 permissions:
   contents: write
@@ -50,10 +53,20 @@ jobs:
           pip install -r tools/requirements.txt
 
       - name: 抓集數和文字稿
-        run: python tools/fetch.py --max-new "${{ inputs.max_new || '60' }}"
+        run: python tools/fetch.py --max-new "${{ inputs.max_new || '150' }}"
 
-      - name: 對時間軸（新的一集一定先做）
-        run: python tools/align.py --limit "${{ inputs.align_limit || '15' }}"
+      - name: 對時間軸（最近 7 天先做，舊集數國小先補）
+        # 早上兩次只多帶幾集，今天的新集數才能早點上線；其他時段一次補 45 集
+        run: |
+          LIMIT="${{ inputs.align_limit }}"
+          if [ -z "$LIMIT" ]; then
+            case "${{ github.event.schedule }}" in
+              "20 22 * * 0-4"|"40 0 * * 1-5") LIMIT=5 ;;
+              *) LIMIT=45 ;;
+            esac
+          fi
+          echo "這次對 $LIMIT 集"
+          python tools/align.py --limit "$LIMIT"
 
       - name: 重寫清單
         run: python tools/fetch.py --index-only

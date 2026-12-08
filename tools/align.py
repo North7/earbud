@@ -11,6 +11,7 @@
 用法：python3 tools/align.py [--show nfk] [--limit 15] [--model small.en] [--force] [日期 ...]
 """
 import argparse, difflib, json, re, sys, tempfile, urllib.request
+from datetime import datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -143,8 +144,11 @@ def main():
     for sh in SHOWS:
         if not args.show or sh["id"] == args.show:
             files += (SITE_DATA / sh["id"] / "ep").glob("*.json")
-    # 所有節目一起從新到舊：每天新的那幾集一定先做
+    # 順序：最近 7 天的新集數（所有節目）一定先做；舊集數回補照 shows.json 的節目順序（國小先），各自從新到舊
+    recent = (datetime.utcnow() + timedelta(hours=8) - timedelta(days=7)).strftime("%Y-%m-%d")
+    rank = {sh["id"]: i for i, sh in enumerate(SHOWS)}
     files = sorted(files, key=lambda f: f.stem, reverse=True)
+    files = sorted(files, key=lambda f: (f.stem < recent, rank.get(f.parent.parent.name, 99)))
     if args.dates:
         files = [f for f in files if f.stem in args.dates]
     done = 0
