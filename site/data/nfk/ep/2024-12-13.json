@@ -1,0 +1,217 @@
+{
+ "date": "2024-12-13",
+ "title": "What's Printing? A Hotel!",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95733023/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-12%2Fe1de7764-d1a2-d795-8e1a-dcd3895fc756.mp3",
+ "dur": 314,
+ "zh": "3D 列印大部分用來做小東西，像是塑膠鑰匙圈或是哨子，但其實也可以列印出巨大的東西!",
+ "en": "3D printers can make small plastic things. They can print key rings, whistles, and many other things. But some 3D printers can print big things!",
+ "story": [
+  {
+   "paras": [
+    [
+     "3D printers can make small plastic things.",
+     "They can print key rings,"
+    ],
+    [
+     "whistles, and many other things.",
+     "But some 3D printers can print big things!"
+    ],
+    [
+     "3D"
+    ]
+   ],
+   "zh": "列印大部分用來做小東西，像是塑膠鑰匙圈或是哨子，但其實也可以列印出巨大的東西!"
+  },
+  {
+   "paras": [
+    [
+     "In the U.S., there is a very big 3D printer.",
+     "It's five meters tall!",
+     "It's"
+    ],
+    [
+     "fourteen meters wide!",
+     "It weighs four thousand five hundred kilograms!",
+     "That's"
+    ],
+    [
+     "about 140 kids in 5th and 6th grade!"
+    ]
+   ],
+   "zh": "在美國，有一台非常大的 3D 印表機，它 5 公尺高，14 公尺寬，重達4500 公斤，是140 個五六年級學生加起來的重量!"
+  },
+  {
+   "paras": [
+    [
+     "Why is it so big?",
+     "Well, that printer is printing a hotel!",
+     "It is the first 3D"
+    ],
+    [
+     "printed hotel in the world.",
+     "But it isn't made of plastic.",
+     "It's made of"
+    ],
+    [
+     "cement."
+    ]
+   ],
+   "zh": "為什麼這台印表機這麼大呢? 因為需要用它來列印一座飯店!這是世界第一間用3D印表機列印出來的飯店，而且是用水泥做的。"
+  },
+  {
+   "paras": [
+    [
+     "Cement for 3D printers is very strong.",
+     "The hotel buildings are round.",
+     "They"
+    ],
+    [
+     "have domes and arches."
+    ]
+   ],
+   "zh": "從3D 印表機出來的是水泥，飯店建築是圓形的，還有圓頂和拱形結構。"
+  },
+  {
+   "paras": [
+    [
+     "The 3D printed hotel has 43 rooms.",
+     "But the rooms are not in one building."
+    ],
+    [
+     "Each room is a small building!",
+     "There is one printer.",
+     "That's a lot of printing"
+    ],
+    [
+     "to do!"
+    ]
+   ],
+   "zh": "這座飯店有 43 個房間，每個房間都是獨立一棟建築，全部的工作都靠一台印表機列印!"
+  },
+  {
+   "paras": [
+    [
+     "The hotel opens in 2026.",
+     "Do you want to go to this printed hotel?"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "3D印表機，已經進步到可以用來建造房屋。",
+  "items": [
+   {
+    "word": "print",
+    "zh": "印",
+    "ex": [
+     {
+      "en": "The things that 3D printers can print are amazing!",
+      "zh": ""
+     },
+     {
+      "en": "3D",
+      "zh": "印表機能列印的東西真驚人!"
+     },
+     {
+      "en": "Like what?",
+      "zh": "比如說哪些?"
+     },
+     {
+      "en": "A human heart or a liver.",
+      "zh": "人的心臟，或是肝臟。"
+     }
+    ]
+   },
+   {
+    "word": "thing",
+    "zh": "東西",
+    "ex": [
+     {
+      "en": "But are they any good?",
+      "zh": "但是那些好嗎?"
+     },
+     {
+      "en": "I don't think I'd use the things made by a printer!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我想我不會用印表機做出的東西!"
+     }
+    ]
+   },
+   {
+    "word": "make",
+    "zh": "製作或是製造",
+    "ex": [
+     {
+      "en": "I don't know if they're good.",
+      "zh": "我不知道它們好不好。"
+     },
+     {
+      "en": "But they can be made.",
+      "zh": "但是做得出來。"
+     }
+    ]
+   },
+   {
+    "word": "small",
+    "zh": "小的",
+    "ex": [
+     {
+      "en": "I think 3D printers should be used for small things only.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我覺得應該只用3D印表機做小東西。"
+     },
+     {
+      "en": "Like shoes or glasses.",
+      "zh": "比如說鞋子或是眼鏡。"
+     },
+     {
+      "en": "",
+      "zh": "你有看過3D印表機嗎?"
+     },
+     {
+      "en": "print",
+      "zh": "印 thing東西 make製作或是製造 small小的"
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How tall is the 3D printer?",
+   "opts": [
+    "5 meters",
+    "140 meters",
+    "4,500 meters"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the 3D printed hotel made of?",
+   "opts": [
+    "Wood",
+    "Cement",
+    "Plastic"
+   ],
+   "a": 1
+  },
+  {
+   "q": "When does the 3D printed hotel open?",
+   "opts": [
+    "2025",
+    "2026",
+    "2028"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "What’s Printing? A Hotel!"
+}
