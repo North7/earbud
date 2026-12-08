@@ -71,4 +71,5 @@ jobs:
             exit 0
           fi
           git commit -m "data: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M') 更新集數"
-          git push
+          # 跑的這段時間 main 可能多了程式的提交：先接上再推（資料和程式不會改到同一個檔）
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
