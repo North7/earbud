@@ -60,7 +60,7 @@ def parse_rss(xml_text):
         enc = it.find("enclosure")
         audio = enc.get("url") if enc is not None else ""
         dur = it.findtext("{http://www.itunes.com/dtds/podcast-1.0.dtd}duration") or ""
-        desc = strip_tags(it.findtext("description") or "")
+        desc = strip_tags(it.findtext("description") or "").replace("**", "")  # 國中 RSS 用 ** 標粗體
         paras = [p.strip() for p in desc.split("\n") if p.strip()]
         paras = [p for p in paras if not re.match(r"^click\s*here", p, re.I)
                  and "full transcript" not in p.lower()]
