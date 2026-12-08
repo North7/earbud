@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Earbud 小耳朵 · 給小朋友的英文新聞播放器</title>
-<meta name="description" content="用手機好好聽 ICRT News for Kids、News Bites 這類英文節目：今天那一集、逐句字稿、調速度、單字和小測驗。非官方播放器。">
+<title>Earbud 小耳朵 · 給小朋友每天聽的英文</title>
+<meta name="description" content="用手機好好聽給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites：每天自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
+<meta property="og:title" content="Earbud 小耳朵 · 給小朋友每天聽的英文">
+<meta property="og:description" content="用手機好好聽給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites：每天自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
+<meta property="og:image" content="https://earbud.aronlab.dev/icon-512.png">
+<meta property="og:url" content="https://earbud.aronlab.dev/">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#060607" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -1248,7 +1253,7 @@ function closeSheet(fromPop) {
   if (!sheetOpen) return;
   sheetOpen = false; view_d = null; showFollow(false);
   slideSheet(0);
-  document.title = "Earbud 小耳朵 · 給小朋友的英文新聞播放器";
+  document.title = "Earbud 小耳朵 · 給小朋友每天聽的英文";
   if (!fromPop && history.state?.sheet) history.back();
   if (cur_d) refreshRow(cur_d);
   if (cur_d === EPS[0]?.d) renderToday();
