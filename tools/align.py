@@ -130,6 +130,43 @@ def align(ep, words):
     return matched
 
 
+# 字稿本身會變的欄位：換字稿時整組換掉（時間軸 t／e 跟著舊的句子，一起丟掉）
+TRANSCRIPT_KEYS = ("title", "story", "vocab", "quiz", "zhSum", "k")
+
+
+def try_neighbours(show_id, ep, words, m):
+    """對上的字太少，多半是 ICRT 把別天的字稿貼到這天（差一兩天、兩天互換）。
+    到前後一週的頁面找真正對得上這集音檔的那份；明顯比較好才換。回傳新的比例，沒換就回 None。"""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import fetch
+    show = next(s for s in SHOWS if s["id"] == show_id)
+    d0 = datetime.fromisoformat(ep["date"])
+    best = None
+    for k in (1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6, 7, -7):
+        d = (d0 + timedelta(days=k)).strftime("%Y-%m-%d")
+        try:
+            t = fetch.fetch_transcript(show, d)
+        except Exception:
+            continue
+        if not t or not t["story"]:
+            continue
+        cand = json.loads(json.dumps({**ep, **t}))
+        cm = align(cand, words)
+        if not best or cm > best[0]:
+            best = (cm, d, t)
+        if cm >= 0.9:
+            break
+    if not best or best[0] < 0.75 or best[0] < m + 0.25:
+        return None
+    cm, d, t = best
+    for key in TRANSCRIPT_KEYS:
+        ep.pop(key, None)
+    ep.update(t)
+    ep["title"] = t.get("title") or ep.get("rssTitle") or ""
+    ep["srcDate"] = d  # 記下字稿實際是從哪天的頁面來的
+    return align(ep, words)
+
+
 def save(f, ep):
     # 先寫暫存檔再換名字：同時有別的程式在讀（重寫清單、提交）也不會讀到寫一半的檔案
     tmp = f.with_suffix(".json.tmp")
@@ -193,6 +230,11 @@ def main():
                                                cpu_threads=int(os.environ.get("ALIGN_THREADS", "0")))
                 words = transcribe(fb_model[0], path)
                 m = align(ep, words)
+            if m < 0.6 and not ep.get("srcDate"):
+                m2 = try_neighbours(f.parent.parent.name, ep, words, m)
+                if m2 is not None:
+                    print(f"  ↺ {ep['date']} 這天頁面上的字稿不是這集（只對上 {m:.0%}），改用 {ep['srcDate']} 頁面上的那份", flush=True)
+                    m = m2
         except Exception as e:
             print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
             ep["align_fail"] = ep.get("align_fail", 0) + 1

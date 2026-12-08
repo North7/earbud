@@ -376,6 +376,8 @@ def parse_bites(text):
             body = body[1:]
         if h and h["en"].lower() not in SPECIAL:
             h["news"] = 1
+        if h and h.get("news") and any(c.get("h", {}).get("en") == h["en"] for c in chunks):
+            break  # 少數集數 ICRT 把整份字稿貼了兩三次：同一則新聞標題再出現就是重複的開始，後面不要
         if h and h["en"].lower() == "news flash":
             # 今日單字：引號裡的第一個字／片語，後面括號裡的中文是意思；整段的句子都放進卡片
             raw = " ".join(l.strip() for l in body if l.strip())
@@ -402,15 +404,22 @@ def parse_bites(text):
             "zhSum": "／".join(h["zh"] for h in heads if h["zh"]), "k": len(heads)}
 
 
-def fetch_episode(show, ep):
+def fetch_transcript(show, date):
+    """某一天 Lunchbox 頁面上這個節目的字稿（解析好的 title／story／vocab／quiz…）；沒有就回 None。"""
     tr = show.get("transcript") or {}
     if tr.get("type") != "icrt-lunchbox":
         return None
-    page = get(show["link"].format(d=ep["date"]))
+    page = get(show["link"].format(d=date))
     block = lunchbox_block(page, tr["section"])
     if not block:
         return None
-    t = parse_bites(block) if tr.get("format") == "bites" else parse_transcript(block)
+    return parse_bites(block) if tr.get("format") == "bites" else parse_transcript(block)
+
+
+def fetch_episode(show, ep):
+    t = fetch_transcript(show, ep["date"])
+    if not t:
+        return None
     return {**ep, **t, "show": show["id"], "rssTitle": ep["title"], "title": t["title"] or ep["title"]}
 
 
