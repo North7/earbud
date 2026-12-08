@@ -1,0 +1,308 @@
+{
+ "date": "2023-04-28",
+ "title": "Chef Tour, Pyramid Passage, Google's AI",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/91903710/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-19%2F386621585-44100-1-f976a3b6e131bd68.mp3",
+ "dur": 445,
+ "zh": "台灣大廚 展開美食環遊世界之旅 臭豆腐、牛肉麵、滷肉飯… 三杯雞、湯包、鳳梨酥。 And in May, a group of talented chefs (廚師) is going on a six-month adventure to visit 20 countries around the world. 他們的使命是分享台灣美食，還有認識來自不同國家的朋友。 These chefs will visit 55 places and give 106 presentations (演講) about food. This exciting journey is called the International Tour of Taiwan Gourmet Cuisine (臺灣美食國際巡迴講座), and it has been happening every year since 2010. These chefs are experts (高手) in making yummy dishes from different parts of Taiwan. 他們會教大家做菜，跟餐館老闆聊天，還去參觀餐飲業。 這一趟美味之旅藉著美食這個共同語言，拉近彼此的距離！ 埃及大金字塔內 發現隱藏的通道 Scientists have found a hidden passage (隱藏的通道) in Egypt's Great Pyramid. 這個驚人的新發現，是長達七年的【掃描金字塔】國際研究計畫 ScanPyramids 的成果。 This project started in 2015 and is a collaboration (合作) between universities in France, Germany, Canada, and Japan, along with a group of Egyptian experts (埃及專家). 這個計畫由考古學家扎希·哈瓦斯（Zahi Hawass）主持，他曾經是埃及文物部部長。 The team uses advanced technology, like infrared thermography (熱像儀) to see hidden parts of the pyramid without digging it up. 它是古代世界七大奇蹟中唯一仍然存在的建築。 The pyramid was built about 4,500 years ago and has three known chambers (已經知道的密室). Like other pyramids in Egypt, it was made as a tomb for a pharaoh (作為法老的墳墓而建造的). Dr. Hawass believes the hidden tunnel might have been built to protect the burial chamber of King Khufu (為了保護胡夫法老王的墓室而建了隱藏的通道). 谷歌的新 AI 聊天機器人 Google has introduced (推出了) its own AI chatbot named Bard. 它可以像人類一樣回答問題，並且從網上獲取最新信息。 Bard is seen as a rival competitor (競爭對手) to ChatGPT, which launched last year. To use Bard, you need to be over 18 years old (年滿 18 歲) and have a Google account (帳戶). But Google warns that Bard has some limitations (局限) and might share wrong information. For now, only users (用戶) in the US and UK can try Bard. Bard有一個【谷歌一下】按鈕，讓用戶核對事實並且查看資料來源，例如維基百科。 Bard不像搜索引擎那樣提供網頁或連結，而是直接回答問題，甚至寫文章或詩歌！ A Google employee says Bard is an experiment (實驗) and he hopes people will use it as a launchpad for creativity (創意的起點).",
+ "en": "Hello everyone! It's time for another episode of News Bites! I'm Paz Bueno… And I'm Trevor Tortomasi. In today's news: Sharing Taiwanese food with the world, a hidden passage in Egypt, and ChatGPT's rival! Stay tuned for more on those stories, coming up next. ________________________________ Taiwanese Chef Squad Embarks on Tasty World Tour! Stinky tofu, beef noodle soup, braised pork rice… Three-cup chicken, soup dumplings, pineapple cake. Taiwan has so many yummy dishes! Their mission is to share delicious Taiwanese food and meet people from different countries. They'll be giving cooking demonstrations, chatting with restaurant owners, and visiting catering businesses. This tasty tour will bring everyone closer through the universal language of deliciousness! ________________________________ Hidden Corridor Discovered in Egypt's Great Pyramid It's 9 meters long and over 2 meters wide. This amazing discovery is part of a seven-year international research project called ScanPyramids. The project is supervised by archaeologist Zahi Hawass, Egypt's former antiquities minister. The Great Pyramid is the largest in Giza and stands 146 meters tall. It's the only remaining structure of the seven wonders of the ancient world. ________________________________ Google's New AI Chatbot It can answer questions like a human by getting up-to-date information from the internet. What makes Bard different from ChatGPT? Bard has a \"Google it\" button that lets users check facts and see the sources used, like Wikipedia. Instead of providing web pages or links like a search engine, Bard can give direct answers to questions and even write essays or poems! ________________________________ So, in today's News Bites: A group of Taiwanese chefs is going on a six-month adventure to visit 20 countries around the world. Their mission is to share delicious Taiwanese food and meet people from different countries. They'll be giving cooking demonstrations, chatting with restaurant owners, and visiting catering businesses. ________________________________ And, Scientists have found a hidden passage in Egypt's Great Pyramid. It's 9 meters long and over 2 meters wide. This amazing discovery is part of a seven-year international research project called ScanPyramids. ________________________________ And, Google has introduced its own AI chatbot named Bard. Bard is seen as a competitor to ChatGPT, which launched last year. It can answer questions like a human by getting up-to-date information from the internet. ________________________________ And that's today's episode of News Bites!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hello everyone!",
+     "It's time for another episode of News Bites!"
+    ],
+    [
+     "I'm Paz Bueno…"
+    ],
+    [
+     "And I'm Trevor Tortomasi."
+    ],
+    [
+     "In today's news:"
+    ],
+    [
+     "Sharing Taiwanese food with the world, a hidden passage in Egypt, and ChatGPT's rival!"
+    ],
+    [
+     "Stay tuned for more on those stories, coming up next."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Stinky tofu, beef noodle soup, braised pork rice…"
+    ]
+   ],
+   "zh": "臭豆腐、牛肉麵、滷肉飯…",
+   "h": {
+    "en": "Taiwanese Chef Squad Embarks on Tasty World Tour!",
+    "zh": "台灣大廚 展開美食環遊世界之旅",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "Three-cup chicken, soup dumplings, pineapple cake."
+    ]
+   ],
+   "zh": "三杯雞、湯包、鳳梨酥。"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan has so many yummy dishes!"
+    ],
+    [
+     "And in May, a group of talented chefs (廚師) is going on a six-month adventure to visit 20 countries around the world."
+    ],
+    [
+     "Their mission is to share delicious Taiwanese food and meet people from different countries."
+    ]
+   ],
+   "zh": "他們的使命是分享台灣美食，還有認識來自不同國家的朋友。"
+  },
+  {
+   "paras": [
+    [
+     "These chefs will visit 55 places and give 106 presentations (演講) about food."
+    ],
+    [
+     "This exciting journey is called the International Tour of Taiwan Gourmet Cuisine (臺灣美食國際巡迴講座), and it has been happening every year since 2010."
+    ],
+    [
+     "These chefs are experts (高手) in making yummy dishes from different parts of Taiwan."
+    ],
+    [
+     "They'll be giving cooking demonstrations, chatting with restaurant owners, and visiting catering businesses."
+    ]
+   ],
+   "zh": "他們會教大家做菜，跟餐館老闆聊天，還去參觀餐飲業。"
+  },
+  {
+   "paras": [
+    [
+     "This tasty tour will bring everyone closer through the universal language of deliciousness!"
+    ]
+   ],
+   "zh": "這一趟美味之旅藉著美食這個共同語言，拉近彼此的距離！"
+  },
+  {
+   "paras": [
+    [
+     "Scientists have found a hidden passage (隱藏的通道) in Egypt's Great Pyramid."
+    ],
+    [
+     "It's 9 meters long and over 2 meters wide."
+    ],
+    [
+     "This amazing discovery is part of a seven-year international research project called ScanPyramids."
+    ]
+   ],
+   "zh": "這個驚人的新發現，是長達七年的【掃描金字塔】國際研究計畫 ScanPyramids 的成果。",
+   "h": {
+    "en": "Hidden Corridor Discovered in Egypt's Great Pyramid",
+    "zh": "埃及大金字塔內 發現隱藏的通道",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "This project started in 2015 and is a collaboration (合作) between universities in France, Germany, Canada, and Japan, along with a group of Egyptian experts (埃及專家)."
+    ],
+    [
+     "The project is supervised by archaeologist Zahi Hawass, Egypt's former antiquities minister."
+    ]
+   ],
+   "zh": "這個計畫由考古學家扎希·哈瓦斯（Zahi Hawass）主持，他曾經是埃及文物部部長。"
+  },
+  {
+   "paras": [
+    [
+     "The team uses advanced technology, like infrared thermography (熱像儀) to see hidden parts of the pyramid without digging it up."
+    ],
+    [
+     "The Great Pyramid is the largest in Giza and stands 146 meters tall."
+    ],
+    [
+     "It's the only remaining structure of the seven wonders of the ancient world."
+    ]
+   ],
+   "zh": "它是古代世界七大奇蹟中唯一仍然存在的建築。"
+  },
+  {
+   "paras": [
+    [
+     "The pyramid was built about 4,500 years ago and has three known chambers (已經知道的密室)."
+    ],
+    [
+     "Like other pyramids in Egypt, it was made as a tomb for a pharaoh (作為法老的墳墓而建造的)."
+    ],
+    [
+     "Dr.",
+     "Hawass believes the hidden tunnel might have been built to protect the burial chamber of King Khufu (為了保護胡夫法老王的墓室而建了隱藏的通道)."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Google has introduced (推出了) its own AI chatbot named Bard."
+    ],
+    [
+     "It can answer questions like a human by getting up-to-date information from the internet."
+    ]
+   ],
+   "zh": "它可以像人類一樣回答問題，並且從網上獲取最新信息。",
+   "h": {
+    "en": "Google's New AI Chatbot",
+    "zh": "谷歌的新 AI 聊天機器人",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "Bard is seen as a rival competitor (競爭對手) to ChatGPT, which launched last year."
+    ],
+    [
+     "To use Bard, you need to be over 18 years old (年滿 18 歲) and have a Google account (帳戶)."
+    ],
+    [
+     "But Google warns that Bard has some limitations (局限) and might share wrong information."
+    ],
+    [
+     "For now, only users (用戶) in the US and UK can try Bard."
+    ],
+    [
+     "What makes Bard different from ChatGPT?"
+    ],
+    [
+     "Bard has a \"Google it\" button that lets users check facts and see the sources used, like Wikipedia."
+    ]
+   ],
+   "zh": "Bard有一個【谷歌一下】按鈕，讓用戶核對事實並且查看資料來源，例如維基百科。"
+  },
+  {
+   "paras": [
+    [
+     "Instead of providing web pages or links like a search engine, Bard can give direct answers to questions and even write essays or poems!"
+    ]
+   ],
+   "zh": "Bard不像搜索引擎那樣提供網頁或連結，而是直接回答問題，甚至寫文章或詩歌！"
+  },
+  {
+   "paras": [
+    [
+     "A Google employee says Bard is an experiment (實驗) and he hopes people will use it as a launchpad for creativity (創意的起點)."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites:"
+    ],
+    [
+     "A group of Taiwanese chefs is going on a six-month adventure to visit 20 countries around the world."
+    ],
+    [
+     "Their mission is to share delicious Taiwanese food and meet people from different countries."
+    ],
+    [
+     "They'll be giving cooking demonstrations, chatting with restaurant owners, and visiting catering businesses."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "Scientists have found a hidden passage in Egypt's Great Pyramid."
+    ],
+    [
+     "It's 9 meters long and over 2 meters wide."
+    ],
+    [
+     "This amazing discovery is part of a seven-year international research project called ScanPyramids."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "Google has introduced its own AI chatbot named Bard."
+    ],
+    [
+     "Bard is seen as a competitor to ChatGPT, which launched last year."
+    ],
+    [
+     "It can answer questions like a human by getting up-to-date information from the internet."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "And that's today's episode of News Bites!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "This week, we asked you to have your say about the weather!"
+    ],
+    [
+     "14-year-old Louis from Hong Jen Junior High School in Nantou County tells us about the weather in his area, and gives us a warning about climate change."
+    ],
+    [
+     "***"
+    ],
+    [
+     "And that's about it for this week's \"Have Your Say\"..."
+    ],
+    [
+     "Remember, if your answer was used in the show this month, we'll be sending you a gift in the mail."
+    ],
+    [
+     "Make sure to tune in again next week for an all-new question!"
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Have Your Say",
+    "zh": "主播每周一問"
+   }
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "台灣大廚 展開美食環遊世界之旅／埃及大金字塔內 發現隱藏的通道／谷歌的新 AI 聊天機器人",
+ "k": 3,
+ "show": "nb",
+ "rssTitle": "Chef Tour, Pyramid Passage, Google's AI"
+}

@@ -1,0 +1,330 @@
+{
+ "date": "2023-04-20",
+ "title": "Taiwan Beaches, Gold Nugget, Nature Time",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/91903727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-19%2F386621588-44100-1-5cd4929c2767c2eb.mp3",
+ "dur": 503,
+ "zh": "台灣海岸的垃圾量大幅減少 Maybe when you were there, you saw some trash (垃圾) on the coast (海岸). It's gross (噁心), and there is lots of it. 過去三年，台灣海岸的垃圾量減少了 60%。 The problem was studied by Taiwan's Environmental Protection Administration, or EPA (行政院環境保護署). The EPA looked at shores in different parts of Taiwan, and they measured (測量了) the amount of trash there. Three years ago, they found more than 2,200 tons of trash (兩千兩百多噸的垃圾) in these places. But last year, they found less than 1,000 tons of trash (少於一千噸的垃圾). Actually, most of it comes from fishing equipment (捕魚設備). That means fishing boats make most of the trash, which includes fishing lines (釣魚線) and fishing nets (漁網). We need to keep working to reduce (減少) the trash we put into the ocean. 澳洲男人發現巨大的金礦石頭 Where does gold (黃金) come from? Gold is expensive (昂貴的), and it can be used to make beautiful jewelry, like rings and necklaces (首飾，例如戒指和項鍊). But actually, gold comes from rocks in the ground (地下的岩石). The rock is worth more than 250,000 Australian dollars (價值大約二十五萬多元澳幣，相當於五百一十萬台幣). How did the man find such a valuable (珍貴的) rock? The man uses a metal detector (金屬探測器) to search the ground. 但是在他多年來的尋找過程中，還從來沒有發現過那麼大的一塊黃金礦石。 The man was able to dig it up with a shovel (鏟子). 醫生建議多花點時間 親近大自然 Sometimes the doctor will prescribe something (開處方) to help us. Usually, the doctor prescribes medicine (藥物) or rest (休息). 最近有些醫生也開處方，叫病人挪出時間跟大自然相處。 If people have a problem with stress (壓力) or anxiety (焦慮), the doctor might tell them to spend more time in green spaces (綠地) such as parks and gardens. According to new research, spending time in nature has real health benefits (對健康有益). It can help them control their blood pressure (控制血壓). 甚至可以幫助他們減輕焦慮或憂鬱。 What's more, time in nature can help to reduce loneliness (減少寂寞的感覺) and improve sleep.",
+ "en": "Hey y'all, this is News Bites, we're here, you're here, let's get into it! I'm Trevor Tortomasi… And I'm Brody Halverson. Today's stories: Taiwan's shores are getting cleaner, a man finds a gold rock, and doctors tell people to go outside. Let's check it out! ________________________________ Much Less Waste on Taiwan's Shores Have you ever gone to the ocean? But there is good news! Taiwan's coasts have less and less trash each year. The amount of trash on Taiwan's coasts has gone down by 60% over the past three years. How do we know there is less trash? That's still a lot of trash… but it's much less than there was a few years ago. So, where does all this trash come from? Even though there is now 60% less trash on Taiwan's shores, this is still a problem. Maybe one day, Taiwan's shores will be completely clean! ________________________________ Australian Man Finds Huge Gold Rock Everybody loves gold. Recently, one man in Australia found a huge gold rock. He says he has been searching for gold for his entire life. He searches for gold in places where people have found gold in the past. But in his many years of searching, he has never before found a gold rock as huge as this one. The rock was not very deep in the ground. As soon as he saw the gold nugget, he knew he was rich. But what is the man's name? He won't say! He doesn't want anyone to steal his gold rock. But lots of people have heard the news of his big find. Now there are many more people searching for gold in that place. ________________________________ Doctors Recommend Spending Time in Nature When we have a health problem, we see a doctor. But recently, some doctors are also prescribing time in nature. These doctors tell people with health problems to spend more time in nature. Or, they might tell the person to spend time near water, which means going to the beach or the riverside. The research says time in nature can help people get more exercise. And it can even help them feel less anxious or depressed. These are all great health benefits! If you feel stressed, lonely, or sad, spending more time in nature might help you. ________________________________ So, in today's News Bites… Taiwan's shores have much less trash than they did three years ago. The EPA says the amount of trash has gone down by 60%. Most of that trash comes from fishing equipment. ________________________________ And, An Australian man found a huge gold rock on the ground. He had been searching for gold his whole life. The gold in that rock is worth more than 250,000 dollars. ________________________________ And, Doctors are telling people to spend more time in nature. There are health benefits to spending time in green spaces or near the water. Being in nature can help people feel less stressed, less lonely, and less sad. ________________________________ And that's today's episode of News Bites!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hey y'all, this is News Bites, we're here, you're here, let's get into it!"
+    ],
+    [
+     "I'm Trevor Tortomasi..."
+    ],
+    [
+     "And I'm Brody Halverson."
+    ],
+    [
+     "Today's stories:"
+    ],
+    [
+     "Taiwan's shores are getting cleaner, a man finds a gold rock, and doctors tell people to go outside."
+    ],
+    [
+     "Let's check it out!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Have you ever gone to the ocean?"
+    ],
+    [
+     "Maybe when you were there, you saw some trash (垃圾) on the coast (海岸)."
+    ],
+    [
+     "It's gross (噁心), and there is lots of it."
+    ],
+    [
+     "But there is good news!"
+    ],
+    [
+     "Taiwan's coasts have less and less trash each year."
+    ],
+    [
+     "The amount of trash on Taiwan's coasts has gone down by 60% over the past three years."
+    ]
+   ],
+   "zh": "過去三年，台灣海岸的垃圾量減少了 60%。",
+   "h": {
+    "en": "Much Less Waste on Taiwan's Shores",
+    "zh": "台灣海岸的垃圾量大幅減少",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "How do we know there is less trash?"
+    ],
+    [
+     "The problem was studied by Taiwan's Environmental Protection Administration, or EPA (行政院環境保護署)."
+    ],
+    [
+     "The EPA looked at shores in different parts of Taiwan, and they measured (測量了) the amount of trash there."
+    ],
+    [
+     "Three years ago, they found more than 2,200 tons of trash (兩千兩百多噸的垃圾) in these places."
+    ],
+    [
+     "But last year, they found less than 1,000 tons of trash (少於一千噸的垃圾)."
+    ],
+    [
+     "That's still a lot of trash... but it's much less than there was a few years ago."
+    ],
+    [
+     "So, where does all this trash come from?"
+    ],
+    [
+     "Actually, most of it comes from fishing equipment (捕魚設備)."
+    ],
+    [
+     "That means fishing boats make most of the trash, which includes fishing lines (釣魚線) and fishing nets (漁網)."
+    ],
+    [
+     "Even though there is now 60% less trash on Taiwan's shores, this is still a problem."
+    ],
+    [
+     "We need to keep working to reduce (減少) the trash we put into the ocean."
+    ],
+    [
+     "Maybe one day, Taiwan's shores will be completely clean!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Where does gold (黃金) come from?"
+    ],
+    [
+     "Everybody loves gold."
+    ],
+    [
+     "Gold is expensive (昂貴的), and it can be used to make beautiful jewelry, like rings and necklaces (首飾，例如戒指和項鍊)."
+    ],
+    [
+     "But actually, gold comes from rocks in the ground (地下的岩石)."
+    ],
+    [
+     "Recently, one man in Australia found a huge gold rock."
+    ],
+    [
+     "The rock is worth more than 250,000 Australian dollars (價值大約二十五萬多元澳幣，相當於五百一十萬台幣)."
+    ],
+    [
+     "How did the man find such a valuable (珍貴的) rock?"
+    ],
+    [
+     "He says he has been searching for gold for his entire life."
+    ],
+    [
+     "The man uses a metal detector (金屬探測器) to search the ground."
+    ],
+    [
+     "He searches for gold in places where people have found gold in the past."
+    ],
+    [
+     "But in his many years of searching, he has never before found a gold rock as huge as this one."
+    ]
+   ],
+   "zh": "但是在他多年來的尋找過程中，還從來沒有發現過那麼大的一塊黃金礦石。",
+   "h": {
+    "en": "Australian Man Finds Huge Gold Rock",
+    "zh": "澳洲男人發現巨大的金礦石頭",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "The rock was not very deep in the ground."
+    ],
+    [
+     "The man was able to dig it up with a shovel (鏟子)."
+    ],
+    [
+     "As soon as he saw the gold nugget, he knew he was rich."
+    ],
+    [
+     "But what is the man's name?",
+     "He won't say!"
+    ],
+    [
+     "He doesn't want anyone to steal his gold rock."
+    ],
+    [
+     "But lots of people have heard the news of his big find."
+    ],
+    [
+     "Now there are many more people searching for gold in that place."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "When we have a health problem, we see a doctor."
+    ],
+    [
+     "Sometimes the doctor will prescribe something (開處方) to help us."
+    ],
+    [
+     "Usually, the doctor prescribes medicine (藥物) or rest (休息)."
+    ],
+    [
+     "But recently, some doctors are also prescribing time in nature."
+    ]
+   ],
+   "zh": "最近有些醫生也開處方，叫病人挪出時間跟大自然相處。",
+   "h": {
+    "en": "Doctors Recommend Spending Time in Nature",
+    "zh": "醫生建議多花點時間 親近大自然",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "These doctors tell people with health problems to spend more time in nature."
+    ],
+    [
+     "If people have a problem with stress (壓力) or anxiety (焦慮), the doctor might tell them to spend more time in green spaces (綠地) such as parks and gardens."
+    ],
+    [
+     "Or, they might tell the person to spend time near water, which means going to the beach or the riverside."
+    ],
+    [
+     "According to new research, spending time in nature has real health benefits (對健康有益)."
+    ],
+    [
+     "The research says time in nature can help people get more exercise."
+    ],
+    [
+     "It can help them control their blood pressure (控制血壓)."
+    ],
+    [
+     "And it can even help them feel less anxious or depressed."
+    ]
+   ],
+   "zh": "甚至可以幫助他們減輕焦慮或憂鬱。"
+  },
+  {
+   "paras": [
+    [
+     "What's more, time in nature can help to reduce loneliness (減少寂寞的感覺) and improve sleep."
+    ],
+    [
+     "These are all great health benefits!"
+    ],
+    [
+     "If you feel stressed, lonely, or sad, spending more time in nature might help you."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites..."
+    ],
+    [
+     "Taiwan's shores have much less trash than they did three years ago."
+    ],
+    [
+     "The EPA says the amount of trash has gone down by 60%."
+    ],
+    [
+     "Most of that trash comes from fishing equipment."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "An Australian man found a huge gold rock on the ground."
+    ],
+    [
+     "He had been searching for gold his whole life."
+    ],
+    [
+     "The gold in that rock is worth more than 250,000 dollars."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "Doctors are telling people to spend more time in nature."
+    ],
+    [
+     "There are health benefits to spending time in green spaces or near the water."
+    ],
+    [
+     "Being in nature can help people feel less stressed, less lonely, and less sad."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "And that's today's episode of News Bites!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "This week, we want you to have your say about the weather."
+    ],
+    [
+     "April is known for unpredictable weather.",
+     "Can you describe the weather in your area during this month?",
+     "How does it affect your daily activities?"
+    ],
+    [
+     "Record your message and send it to newsbites@icrt.com.tw with your name and age, and if you'd like, the name of your school."
+    ],
+    [
+     "Send us your recording by Thursday at noon, and you might hear your message on our show on Friday!"
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Have Your Say",
+    "zh": "主播每周一問"
+   }
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "台灣海岸的垃圾量大幅減少／澳洲男人發現巨大的金礦石頭／醫生建議多花點時間 親近大自然",
+ "k": 3,
+ "show": "nb",
+ "rssTitle": "Taiwan Beaches, Gold Nugget, Nature Time"
+}

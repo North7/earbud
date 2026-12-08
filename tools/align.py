@@ -144,6 +144,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--limit", type=int, default=0, help="這次最多對幾集（0＝不限，所有節目合計）")
     ap.add_argument("--show", help="只處理這個節目（預設全部）")
+    ap.add_argument("--shard", help="i/N：只做還沒對的集數裡第 i 份（GitHub 上同時開 N 台一起回補用）")
     ap.add_argument("dates", nargs="*")
     args = ap.parse_args()
     from faster_whisper import WhisperModel
@@ -163,6 +164,15 @@ def main():
     files = sorted(files, key=lambda f: (f.stem < recent, rank.get(f.parent.parent.name, 99)))
     if args.dates:
         files = [f for f in files if f.stem in args.dates]
+    if args.shard:
+        i, n = map(int, args.shard.split("/"))
+        todo = []
+        for f in files:
+            ep = json.loads(f.read_text("utf-8"))
+            if not ep.get("aligned") and ep.get("align_fail", 0) < 3:
+                todo.append(f)
+        files = todo[i::n]
+        print(f"第 {i}/{n} 份：{len(files)} 集", flush=True)
     done = 0
     for f in files:
         ep = json.loads(f.read_text("utf-8"))

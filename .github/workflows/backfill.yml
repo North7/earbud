@@ -1,0 +1,137 @@
+name: backfill
+
+# 一次補完所有還沒對時間軸的集數：把清單切成好幾份，同時開好幾台 GitHub 機器一起跑，
+# 最後一台把結果合起來、重寫清單、算搜尋向量、提交（之後 cloudflare.yml 會接著部署）。
+# 只手動觸發。跑的時候先把 daily-update 停掉，免得兩邊同時改同一批檔案。
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "切成幾份同時跑"
+        default: "20"
+      show:
+        description: "只做這個節目（nfk / nb；空白＝全部）"
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: backfill
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - id: p
+        run: echo "shards=$(python3 -c "import json; print(json.dumps(list(range(int('${{ inputs.shards }}')))))")" >> "$GITHUB_OUTPUT"
+
+  align:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 模型快取（whisper base.en／small.en）
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: models-whisper-base-small-v1
+
+      - name: 安裝（只要 faster-whisper）
+        run: pip install faster-whisper==1.2.1 av==15.1.0
+
+      - name: 對時間
+        run: |
+          SHOW="${{ inputs.show }}"
+          python tools/align.py --model base.en --fallback small.en \
+            --shard "${{ matrix.shard }}/${{ inputs.shards }}" ${SHOW:+--show "$SHOW"}
+
+      - name: 打包改到的集數
+        if: always()
+        run: |
+          git status --porcelain -- site/data | awk '{print $2}' > changed.txt
+          echo "改了 $(wc -l < changed.txt) 個檔"
+          if [ -s changed.txt ]; then tar czf shard.tgz -T changed.txt; else tar czf shard.tgz --files-from /dev/null; fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.shard }}
+          path: shard.tgz
+          retention-days: 3
+
+  merge:
+    needs: align
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+
+      - name: 合起來
+        run: |
+          for f in shards/*/shard.tgz; do tar xzf "$f"; done
+          git status --short -- site/data | wc -l
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: 模型快取（bge-m3）
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: models-base.en-small.en-bge-m3-v2
+
+      - name: 安裝
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r tools/requirements.txt
+
+      - name: 重寫清單、算搜尋向量
+        run: |
+          python tools/fetch.py --index-only
+          python tools/embed.py
+
+      - name: 提交
+        run: |
+          git config user.name "earbud-bot"
+          git config user.email "earbud-bot@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet; then echo "沒有變動"; exit 0; fi
+          git commit -m "data: 回補時間軸 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            if git pull --rebase -q origin main && git push; then exit 0; fi
+            sleep 5
+          done
+          echo "推了三次都失敗" >&2; exit 1
+
+      # GITHUB_TOKEN 推的提交不會觸發 push 事件，所以直接叫部署
+      - name: 部署
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cloudflare.yml --ref main

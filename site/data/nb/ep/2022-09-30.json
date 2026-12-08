@@ -1,0 +1,322 @@
+{
+ "date": "2022-09-30",
+ "title": "Taiwan Panda, ARTificial Intelligence, Japan Reopening",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/91903630/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-8-19%2F386621502-44100-1-9cf68c30e02e39ad.mp3",
+ "dur": 507,
+ "zh": "台北動物園熊貓 治療之後康復 世界上現在已經沒有很多熊貓了。 That's why we have to take care of (照顧) the pandas we have! Even Taiwan's Taipei Zoo (台北動物園) only has four pandas. The zoo has two older pandas, named Tuan Tuan (團團) and Yuan Yuan (圓圓). And they have two cubs (熊寶寶), named Yuan Zai (圓仔) and Yuan Bao (圓寶). Veterinarians (獸醫), also called \"vets\", did some tests (測試) to see what was wrong. 台北動物園的獸醫剛開始以為團團有癲癇，因為他在圍欄裡動作遲緩，胃口也很差。 But later, they found that there were some other small problems in the panda's brain (腦部有病變). 所以牠開始出現老化的現象，其實很正常。 But after getting treatment (治療) from vets, Tuan Tuan has almost fully recovered (幾乎完全康復). Vets say they are still conducting (執行) more tests on Tuan Tuan's brain. 獸醫說，做完檢驗之後，就會知道要怎麼樣繼續照顧團團。 人工智慧圖畫 藝術比賽獲勝 People can make it with pencils (鉛筆), paint (漆), and all kinds of objects (東西). And you'd probably call them artists (藝術家)! Recently, the world has seen many new machines (機器) that can speak, play games, and even make decisions by themselves (自己做決定). This kind of machine is called \"artificial intelligence\" (人工智慧), or A.I. In the U.S., a picture made by an A.I. has won $300 dollars in an art contest (藝術比賽). The picture is called \"Th??tre D'op?ra Spatial\", and people say it looks like a European painting from the 1800s (歐洲1800年代的一幅畫). First, the \"creator\" (製作者) of this picture had an AI generate hundreds of random images (輸出數百張隨機製造的圖畫). He then picked his favorite image, and used his own computer to make some edits (編輯). 這個問題還在： 日本重新開放邊界 讓外國觀光客入境 When the COVID-19 pandemic (疫情) began in 2020, many countries quickly closed their borders (關閉國界). That means those countries stopped allowing (不允許了) people from other countries to enter (入境). Now, more than two years later, most countries have already reopened their borders (重新開放邊界). But some are reopening much slower than others, like Taiwan and Japan (日本). But now, Japan's government has announced (宣布了) that it will reopen to foreign tourists (外國觀光客). Starting from October 11th, travelers to Japan (去日本的旅客) will be able to enter the country on their own, without a visa (簽證). Many people in Japan are excited to see more tourists (觀光客) visiting the country. 日本接待越多觀光客，店家賺的錢就越多，日本的經濟就可以慢慢復甦。 So if you're thinking of planning a trip to Japan, you should probably start looking at plane tickets (機票), before they're all gone!",
+ "en": "In today's news, with Trevor and Clifford: A Taiwan panda feels a bit better, a computer wins an art contest, and Japan gets ready for tourists again. Stay tuned for more on those stories, coming up next. ________________________________ Taipei Zoo Panda Recovering After Treatment These days, there aren't very many pandas left in the world. And recently, the father panda, Tuan Tuan, has not been feeling well. At first, zoo vets thought Tuan Tuan had a disease called epilepsy, because he was having trouble moving, and had no appetite. Now, Tuan Tuan is 18 years old. That's pretty old for a panda! So it's actually normal that he may be showing signs of age. They say after the tests are done, they will know how to take the best care of him. Let's hope he can get well soon! ________________________________ Artificial Intelligence Wins Art Contest Art is made in so many different ways. Nowadays, we can use computers to make art even more quickly and easily. But what happens if the computer makes art by itself? And now, people are letting them make their own art! Now, a lot of people are angry that this picture won, because it wasn't really made by him. They say that because it was made by an A.I., it isn't really art. Of course, maybe this man shouldn't have won the contest, when other people worked so hard on their own pictures. But the question still stands: If a computer can make art by itself… is it an artist? ________________________________ Japan Will Reopen to Foreign Tourists This is because some governments still want to be very careful. That's because when Japan gets more tourists, businesses can make more money, and Japan's economy can recover from the pandemic. ________________________________ So, in today's News Bites: Taipei Zoo veterinarians have recently found some small problems in the brain of Tuan Tuan the panda. Tuan Tuan is pretty old for a panda, so the vets say it's normal that he may be showing signs of age. ________________________________ And, A picture made by an artificial intelligence computer has won an art contest. Many people are angry that the picture won, because it wasn't really made by a person. They say that because it was made by an A.I., it isn't really art. ________________________________ And, Japan's government has announced that foreign tourists will be allowed to enter the country without a visa, starting from October 11th. Many people in Japan are excited to see more tourists visiting the country. ________________________________ And that's today's episode of News Bites!",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hey there, and here we are with another episode of News Bites!"
+    ],
+    [
+     "I'm Trevor Tortomasi..."
+    ],
+    [
+     "And I'm Clifford Chu."
+    ],
+    [
+     "In today's news:"
+    ],
+    [
+     "A Taiwan panda feels a bit better, a computer wins an art contest, and Japan gets ready for tourists again."
+    ],
+    [
+     "Stay tuned for more on those stories, coming up next."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "These days, there aren't very many pandas left in the world."
+    ]
+   ],
+   "zh": "世界上現在已經沒有很多熊貓了。",
+   "h": {
+    "en": "Taipei Zoo Panda Recovering After Treatment",
+    "zh": "台北動物園熊貓 治療之後康復",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "That's why we have to take care of (照顧) the pandas we have!"
+    ],
+    [
+     "Even Taiwan's Taipei Zoo (台北動物園) only has four pandas."
+    ],
+    [
+     "The zoo has two older pandas, named Tuan Tuan (團團) and Yuan Yuan (圓圓)."
+    ],
+    [
+     "And they have two cubs (熊寶寶), named Yuan Zai (圓仔) and Yuan Bao (圓寶)."
+    ],
+    [
+     "And recently, the father panda, Tuan Tuan, has not been feeling well."
+    ],
+    [
+     "Veterinarians (獸醫), also called \"vets\", did some tests (測試) to see what was wrong."
+    ],
+    [
+     "At first, zoo vets thought Tuan Tuan had a disease called epilepsy, because he was having trouble moving, and had no appetite."
+    ]
+   ],
+   "zh": "台北動物園的獸醫剛開始以為團團有癲癇，因為他在圍欄裡動作遲緩，胃口也很差。"
+  },
+  {
+   "paras": [
+    [
+     "But later, they found that there were some other small problems in the panda's brain (腦部有病變)."
+    ],
+    [
+     "Now, Tuan Tuan is 18 years old."
+    ],
+    [
+     "That's pretty old for a panda!"
+    ],
+    [
+     "So it's actually normal that he may be showing signs of age."
+    ]
+   ],
+   "zh": "所以牠開始出現老化的現象，其實很正常。"
+  },
+  {
+   "paras": [
+    [
+     "But after getting treatment (治療) from vets, Tuan Tuan has almost fully recovered (幾乎完全康復)."
+    ],
+    [
+     "Vets say they are still conducting (執行) more tests on Tuan Tuan's brain."
+    ],
+    [
+     "They say after the tests are done, they will know how to take the best care of him."
+    ]
+   ],
+   "zh": "獸醫說，做完檢驗之後，就會知道要怎麼樣繼續照顧團團。"
+  },
+  {
+   "paras": [
+    [
+     "Let's hope he can get well soon!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Art is made in so many different ways."
+    ],
+    [
+     "People can make it with pencils (鉛筆), paint (漆), and all kinds of objects (東西)."
+    ],
+    [
+     "And you'd probably call them artists (藝術家)!"
+    ],
+    [
+     "Nowadays, we can use computers to make art even more quickly and easily."
+    ],
+    [
+     "But what happens if the computer makes art by itself?"
+    ],
+    [
+     "Recently, the world has seen many new machines (機器) that can speak, play games, and even make decisions by themselves (自己做決定)."
+    ],
+    [
+     "This kind of machine is called \"artificial intelligence\" (人工智慧), or A.I."
+    ],
+    [
+     "And now, people are letting them make their own art!"
+    ],
+    [
+     "In the U.S., a picture made by an A.I. has won $300 dollars in an art contest (藝術比賽)."
+    ],
+    [
+     "The picture is called \"Th??tre D'op?ra Spatial\", and people say it looks like a European painting from the 1800s (歐洲1800年代的一幅畫)."
+    ],
+    [
+     "First, the \"creator\" (製作者) of this picture had an AI generate hundreds of random images (輸出數百張隨機製造的圖畫)."
+    ],
+    [
+     "He then picked his favorite image, and used his own computer to make some edits (編輯)."
+    ],
+    [
+     "Now, a lot of people are angry that this picture won, because it wasn't really made by him."
+    ],
+    [
+     "They say that because it was made by an A.I., it isn't really art."
+    ],
+    [
+     "Of course, maybe this man shouldn't have won the contest, when other people worked so hard on their own pictures."
+    ],
+    [
+     "But the question still stands:"
+    ]
+   ],
+   "zh": "這個問題還在：",
+   "h": {
+    "en": "Artificial Intelligence Wins Art Contest",
+    "zh": "人工智慧圖畫 藝術比賽獲勝",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "If a computer can make art by itself... is it an artist?"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "When the COVID-19 pandemic (疫情) began in 2020, many countries quickly closed their borders (關閉國界)."
+    ],
+    [
+     "That means those countries stopped allowing (不允許了) people from other countries to enter (入境)."
+    ],
+    [
+     "Now, more than two years later, most countries have already reopened their borders (重新開放邊界)."
+    ],
+    [
+     "But some are reopening much slower than others, like Taiwan and Japan (日本)."
+    ],
+    [
+     "This is because some governments still want to be very careful."
+    ],
+    [
+     "But now, Japan's government has announced (宣布了) that it will reopen to foreign tourists (外國觀光客)."
+    ],
+    [
+     "Starting from October 11th, travelers to Japan (去日本的旅客) will be able to enter the country on their own, without a visa (簽證)."
+    ],
+    [
+     "Many people in Japan are excited to see more tourists (觀光客) visiting the country."
+    ],
+    [
+     "That's because when Japan gets more tourists, businesses can make more money, and Japan's economy can recover from the pandemic."
+    ]
+   ],
+   "zh": "日本接待越多觀光客，店家賺的錢就越多，日本的經濟就可以慢慢復甦。",
+   "h": {
+    "en": "Japan Will Reopen to Foreign Tourists",
+    "zh": "日本重新開放邊界 讓外國觀光客入境",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "So if you're thinking of planning a trip to Japan, you should probably start looking at plane tickets (機票), before they're all gone!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites:"
+    ],
+    [
+     "Taipei Zoo veterinarians have recently found some small problems in the brain of Tuan Tuan the panda."
+    ],
+    [
+     "Tuan Tuan is pretty old for a panda, so the vets say it's normal that he may be showing signs of age."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "A picture made by an artificial intelligence computer has won an art contest."
+    ],
+    [
+     "Many people are angry that the picture won, because it wasn't really made by a person."
+    ],
+    [
+     "They say that because it was made by an A.I., it isn't really art."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "Japan's government has announced that foreign tourists will be allowed to enter the country without a visa, starting from October 11th."
+    ],
+    [
+     "Many people in Japan are excited to see more tourists visiting the country."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "And that's today's episode of News Bites!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "This week, we asked you to have your say about being an animal at the zoo."
+    ],
+    [
+     "11-year-old Olivia, from Guangming Elementary School, says she wants to be a panda."
+    ],
+    [
+     "***"
+    ],
+    [
+     "And Zoe, a grade 4 student at Wego Elementary School, says she wants to be a rabbit."
+    ],
+    [
+     "***"
+    ],
+    [
+     "And that does it for this week's \"Have Your Say\"!"
+    ],
+    [
+     "Remember, if your answer was used in the show this month, we'll be sending you a gift in the mail."
+    ],
+    [
+     "Make sure to tune in again next week for an all-new question!"
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Have Your Say",
+    "zh": "主播每周一問"
+   }
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "台北動物園熊貓 治療之後康復／人工智慧圖畫 藝術比賽獲勝／日本重新開放邊界 讓外國觀光客入境",
+ "k": 3,
+ "show": "nb",
+ "rssTitle": "Taiwan Panda, ARTificial Intelligence, Japan Reopening"
+}
