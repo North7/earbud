@@ -127,6 +127,9 @@ body.playing .logo .w1{animation:wave 1.1s ease-in-out infinite}
 .row .m .new{color:var(--acc-ink);font-weight:600}
 .row .t{font:700 17px/1.28 var(--en);margin-top:5px;letter-spacing:-.005em}
 .row .z{font-size:14px;color:var(--mt);margin-top:5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row .z.hit{-webkit-line-clamp:3;color:var(--fg);opacity:.85}
+.row mark{background:var(--hi);color:inherit;border-radius:3px;padding:0 1px;box-shadow:inset 0 -2px 0 var(--acc)}
+.row .where{display:inline-block;font:600 11px var(--mono);letter-spacing:.06em;color:var(--acc-ink);border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-right:6px;vertical-align:1px}
 .row .a{display:flex;align-items:center;gap:12px;margin-top:11px}
 .pill{height:34px;padding:0 14px 0 11px;border-radius:99px;background:var(--sunk);display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:13.5px;color:var(--acc-ink)}
 .pill svg{width:13px;height:13px}
@@ -166,11 +169,13 @@ body.playing .pp .i-pause{display:block}
 .sh-head{display:flex;gap:14px;align-items:center}
 .sh-head .th{width:62px;height:62px;border-radius:14px;overflow:hidden;flex:none}
 .sh-head .tx{flex:1;min-width:0}
-.sh-head .tx span{font-size:12.5px;color:var(--acc-ink);font-weight:600}
-.sh-head .tx span em{font-style:normal;color:var(--mt);font-weight:500}
+.sh-head .tx span{font:500 12px var(--mono);letter-spacing:.05em;color:var(--mt)}
+.sh-head .tx span em{font-style:normal}
 .sh-head h2{font:800 20px/1.15 var(--head);letter-spacing:-.01em;margin-top:2px}
-.close{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;align-self:flex-start}
-.close svg{width:18px;height:18px}
+.sh-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}
+.back{height:44px;padding:0 18px 0 12px;border-radius:99px;background:var(--fg);color:var(--bg);display:flex;align-items:center;gap:4px;font-size:15.5px;font-weight:700;box-shadow:var(--shadow)}
+.back svg{width:20px;height:20px}
+.sh-src{font-size:12.5px;font-weight:600;color:var(--acc-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .seg{display:flex;gap:6px;margin-top:14px;align-items:center}
 .seg button{height:34px;padding:0 13px;border-radius:99px;font-size:14px;font-weight:600;color:var(--mt);white-space:nowrap}
 .seg button b{font-family:var(--head);font-weight:800}
@@ -296,6 +301,7 @@ body.playing .pp .i-pause{display:block}
     <symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M5 5.5v13a.8.8 0 0 0 1.25.66L15 12.66a.8.8 0 0 0 0-1.32L6.25 4.84A.8.8 0 0 0 5 5.5z" fill="currentColor"/></symbol>
     <symbol id="i-loop1" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2.5 20 5.5l-3 3"/><path d="M4 11.5v-1a5 5 0 0 1 5-5h11"/><path d="M7 21.5l-3-3 3-3"/><path d="M20 12.5v1a5 5 0 0 1-5 5H4"/></g><text x="12" y="14.6" text-anchor="middle" font-size="7.5" font-weight="800" fill="currentColor" font-family="Archivo,sans-serif">1</text></symbol>
     <symbol id="i-cont" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11M3 11h11M3 16h7"/></g><path d="M15 13.5v7a.6.6 0 0 0 .9.5l5.3-3.5a.6.6 0 0 0 0-1L15.9 13a.6.6 0 0 0-.9.5z" fill="currentColor"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5.5 8.5 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></g></symbol>
     <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5h14M5 10h14M5 15h9M5 20h6"/></g></symbol>
@@ -332,7 +338,7 @@ body.playing .pp .i-pause{display:block}
 
   <section id="list">
     <div class="list-head"><h3>全部集數</h3><span id="count"></span></div>
-    <label class="search" id="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="找新聞，例如 bear、熊、bus" autocomplete="off" enterkeyhint="search"><button class="x" id="q-x" type="button">清除</button></label>
+    <label class="search" id="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="想聽什麼？森林大火、熊、bear、12/8" autocomplete="off" enterkeyhint="search"><button class="x" id="q-x" type="button">清除</button></label>
     <div class="chips" id="filters">
       <button class="chip on" data-f="all">全部</button>
       <button class="chip" data-f="todo">還沒聽完</button>
@@ -360,10 +366,13 @@ body.playing .pp .i-pause{display:block}
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="播放畫面">
   <div class="sh-top" id="sh-top">
     <div class="grab"></div>
+    <div class="sh-bar">
+      <button class="back press" id="sh-close" aria-label="回到全部集數"><svg><use href="#i-back"/></svg>全部集數</button>
+      <span class="sh-src">ICRT News for Kids</span>
+    </div>
     <div class="sh-head">
       <div class="th" id="sh-art"></div>
-      <div class="tx"><span>ICRT News for Kids <em id="sh-date"></em></span><h2 id="sh-title"></h2></div>
-      <button class="close press" id="sh-close" aria-label="收起"><svg><use href="#i-down"/></svg></button>
+      <div class="tx"><span><em id="sh-date"></em></span><h2 id="sh-title"></h2></div>
     </div>
     <div class="seg" id="seg">
       <button class="on" data-sec="story">故事 <b id="n-s"></b></button>
@@ -445,14 +454,22 @@ function art(d, opt = {}) {
   let h = 0; for (const c of d) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const rnd = () => (h = (h * 1103515245 + 12345) >>> 0) / 4294967296;
   const W = opt.w || 400, H = opt.h || 400;
-  const cx = rnd() < .5 ? W * (.05 + rnd() * .25) : W * (.7 + rnd() * .25);
-  const cy = H * (.55 + rnd() * .5);
+  const cx = rnd() < .5 ? W * (.12 + rnd() * .2) : W * (.68 + rnd() * .2);
+  const cy = H * (.3 + rnd() * .45);
   const n = 5 + Math.floor(rnd() * 4), gap = Math.max(W, H) * (.09 + rnd() * .05);
   let arcs = "";
   for (let i = 1; i <= n; i++) arcs += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(gap * i).toFixed(1)}" fill="none" stroke="var(--art-fg)" stroke-width="${(W / 130).toFixed(2)}" opacity="${(0.08 + (n - i) * 0.035).toFixed(2)}"/>`;
   const dot = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(W / 26).toFixed(1)}" fill="var(--art-fg)"/>`;
   const big = opt.label === false ? "" : `<text x="${W * .07}" y="${H * .93}" font-family="Archivo,sans-serif" font-weight="900" font-size="${(opt.h ? H * .5 : W * .3).toFixed(0)}" letter-spacing="-.03em" fill="var(--art-fg)">${md(d)}</text>`;
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMax slice" aria-hidden="true"><rect width="${W}" height="${H}" fill="var(--art-bg)"/>${arcs}${dot}${big}</svg>`;
+}
+/* 小圖（播放畫面、迷你播放條）：像一張日曆小卡，上面月份、下面大大的日期，角落淡淡的聲波 */
+function thumb(d) {
+  const m = +d.slice(5, 7), day = +d.slice(8, 10);
+  return `<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="var(--art-bg)"/>
+  ${[1,2,3].map(i => `<circle cx="100" cy="0" r="${i * 17}" fill="none" stroke="var(--art-fg)" stroke-width="2.4" opacity="${0.22 - i * 0.05}"/>`).join("")}
+  <text x="12" y="30" font-family="JetBrains Mono,monospace" font-weight="600" font-size="14" letter-spacing="1" fill="var(--art-fg)" opacity=".72">${m}月</text>
+  <text x="9" y="88" font-family="Archivo,sans-serif" font-weight="900" font-size="${day > 9 ? 56 : 62}" letter-spacing="-3" fill="var(--art-fg)">${day}</text></svg>`;
 }
 function showCover() {
   return `<svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="var(--art-bg)"/>
@@ -499,14 +516,108 @@ async function renderToday() {
 /* ---------- 列表：搜尋、篩選、月份快速跳 ---------- */
 let filter = "all", query = "", shown = [], rendered = 0;
 const PAGE = 40;
-function matches(e) {
+function passFilter(e) {
   const p = st.p[e.d] || {};
   if (filter === "todo" && p.done) return false;
   if (filter === "done" && !p.done) return false;
   if (filter === "text" && !e.n) return false;
-  if (!query) return true;
-  const q = query.toLowerCase();
-  return e.t.toLowerCase().includes(q) || (e.zh || "").includes(query) || e.d.includes(query);
+  return true;
+}
+
+/* ---------- 模糊搜尋 ----------
+   中文：整段相同最好；字的順序不同、中間隔了幾個字、打錯一個字也算（字在附近就好）。
+   英文：標題、字稿裡的字；開頭相同、差一兩個字母也算。
+   比對標題、中文簡介，還有每集字稿裡的中文翻譯、單字（search.json，第一次搜尋才載入）。 */
+let FT = null, ftLoad = null, hits = new Map();
+function loadFT() {
+  if (!ftLoad) ftLoad = fetch("data/search.json").then(r => r.json()).then(j => { FT = j; if (query) renderList(); }).catch(() => { FT = {}; });
+  return ftLoad;
+}
+const isCJK = s => /[㐀-鿿]/.test(s);
+const normZH = s => (s || "").replace(/臺/g, "台").replace(/裏/g, "裡");
+function zhMatch(term, text) {
+  if (!text) return null;
+  const at = text.indexOf(term);
+  if (at >= 0) return {s: 1, at, len: term.length};
+  const L = term.length;
+  if (L < 2) return null;
+  const set = new Set(term), W = L * 2 + 2;
+  let best = 0, bestAt = -1, bestEnd = -1;
+  for (let i = 0; i < text.length; i++) {
+    if (!set.has(text[i])) continue;
+    const got = new Set();
+    let end = i;
+    for (let j = i; j < Math.min(text.length, i + W); j++) if (set.has(text[j]) && !got.has(text[j])) { got.add(text[j]); end = j; }
+    if (got.size > best) { best = got.size; bestAt = i; bestEnd = end; if (best === set.size) break; }
+  }
+  if (best === set.size) return {s: .85, at: bestAt, len: bestEnd - bestAt + 1};
+  if (L >= 3 && best >= set.size - 1) return {s: .6, at: bestAt, len: bestEnd - bestAt + 1};
+  return null;
+}
+function lev1(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return false;
+  const dp = Array.from({length: b.length + 1}, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = dp[0]; dp[0] = i; let rowMin = dp[0];
+    for (let j = 1; j <= b.length; j++) {
+      const tmp = dp[j];
+      dp[j] = Math.min(dp[j] + 1, dp[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = tmp; rowMin = Math.min(rowMin, dp[j]);
+    }
+    if (rowMin > max) return false;
+  }
+  return dp[b.length] <= max;
+}
+function enMatch(term, words) {
+  let best = 0;
+  for (const w of words) {
+    if (w === term) return 1;
+    if (w.startsWith(term)) best = Math.max(best, .9);
+    else if (term.length >= 4 && w.includes(term)) best = Math.max(best, .7);
+    else if (term.length >= 5 && best < .6 && lev1(term, w, term.length >= 8 ? 2 : 1)) best = .6;
+  }
+  return best;
+}
+function searchScore(e, terms) {
+  const ft = FT?.[e.d];
+  const title = e.t.toLowerCase(), tWords = title.match(/[a-z0-9']+/g) || [];
+  const zhSum = normZH(e.zh), zhAll = normZH(ft?.[0]);
+  let total = 0, snip = null;
+  for (const term of terms) {
+    let b = 0, where = null;
+    if (/^\d/.test(term)) {
+      if (e.d.includes(term) || md(e.d) === term || md(e.d).startsWith(term)) b = 3;
+    } else if (isCJK(term)) {
+      const t = normZH(term);
+      const m1 = zhMatch(t, normZH(e.t)), m2 = zhMatch(t, zhSum), m3 = zhMatch(t, zhAll);
+      const opts = [[m1 && m1.s * 3, null], [m2 && m2.s * 2, m2 && {f: "zh", m: m2, t}], [m3 && m3.s * 1.2, m3 && {f: "all", m: m3, t}]];
+      for (const [v, w] of opts) if (v && v > b) { b = v; where = w; }
+    } else {
+      const t = term.toLowerCase();
+      const inTitle = title.includes(t) ? 1 : enMatch(t, tWords);
+      const inBody = ft ? enMatch(t, ft[1].split(" ")) : 0;
+      b = Math.max(inTitle * 3, inBody * 1.2);
+    }
+    if (!b) return null;
+    total += b;
+    if (where && (!snip || where.m.s > snip.m.s)) snip = where;
+  }
+  return {s: total, snip};
+}
+function snippetHTML(h, e) {
+  const text = h.f === "zh" ? normZH(e.zh) : normZH(FT[e.d][0]);
+  const {at, len} = h.m, set = new Set(h.t);
+  // 往前後各帶一點，切在「｜」（段落分隔）就停
+  let a = Math.max(0, at - 14), b = Math.min(text.length, at + len + 18);
+  const sepL = text.lastIndexOf("｜", at); if (sepL >= a) a = sepL + 1;
+  const sepR = text.indexOf("｜", at + len); if (sepR >= 0 && sepR < b) b = sepR;
+  let out = a > 0 ? "…" : "";
+  for (let i = a; i < b; i++) {
+    const c = esc(text[i]);
+    out += i >= at && i < at + len && set.has(text[i]) ? `<mark>${c}</mark>` : c;
+  }
+  if (b < text.length && text[b] !== "｜") out += "…";
+  return (h.f === "all" ? `<span class="where">字稿裡</span>` : "") + out;
 }
 function rowHTML(e) {
   const p = st.p[e.d] || {};
@@ -520,16 +631,53 @@ function rowHTML(e) {
   return `<div class="row${cur ? " playing" : ""}" data-d="${e.d}" role="button" tabindex="0">
     <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)} ${wd(e.d)}</span>${e.n ? `<span>· ${e.n} 句</span>` : ""}</div>
     <div class="t">${esc(e.t)}</div>
-    ${e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}
+    ${hits.get(e.d)?.snip ? `<div class="z hit">${snippetHTML(hits.get(e.d).snip, e)}</div>` : hits.get(e.d)?.sem ? `<div class="z hit"><span class="where">意思相近</span>${esc(e.zh || "")}</div>` : e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}
     <div class="a"><span class="pill press${cur && !au.paused ? " now" : ""}" data-play="${e.d}"><svg><use href="#${cur && !au.paused ? "i-pause" : "i-play"}"/></svg>${cur && !au.paused ? "播放中" : p.t > 5 && !p.done ? "繼續" : mins(e.s)}</span>${right}</div>
   </div>`;
 }
-function renderList(resetScroll) {
-  shown = EPS.filter(matches);
+/* 意思相近：問 /api/search（Cloudflare Workers AI，bge-m3）。拿不到就只用上面的字面比對 */
+const SEM_MIN = 0.42;
+let sem = {q: null, r: null}, semT = 0;
+function fetchSem(q) {
+  clearTimeout(semT);
+  semT = setTimeout(async () => {
+    try {
+      const r = await fetch("api/search?q=" + encodeURIComponent(q));
+      if (!r.ok) throw new Error(r.status);
+      const j = await r.json();
+      sem = {q, r: j.r || []};
+    } catch (err) { sem = {q, r: []}; }
+    if (query === q) renderList();
+  }, 280);
+}
+function renderList() {
+  hits = new Map();
+  if (query) {
+    if (!FT) loadFT();
+    const terms = query.split(/\s+/).filter(Boolean);
+    const scored = [];
+    for (const e of EPS) {
+      if (!passFilter(e)) continue;
+      const r = searchScore(e, terms);
+      if (r) { hits.set(e.d, r); scored.push(e); }
+    }
+    if (sem.q !== query) { if (query.length >= 2 && !/^\d/.test(query)) fetchSem(query); }
+    else if (sem.r?.length) {
+      const top = sem.r[0][1];
+      for (const [d, sc] of sem.r) {
+        if (sc < SEM_MIN || sc < top - 0.14) continue;
+        const e = BY[d]; if (!e || !passFilter(e)) continue;
+        if (hits.has(d)) { hits.get(d).s += sc * 2; continue; }
+        hits.set(d, {s: sc * 2, sem: true}); scored.push(e);
+      }
+    }
+    shown = scored.sort((a, b) => hits.get(b.d).s - hits.get(a.d).s || (a.d < b.d ? 1 : -1));
+  } else shown = EPS.filter(passFilter);
   rendered = 0;
+  $("#months").style.display = query ? "none" : "";
   $("#rows").innerHTML = "";
-  $("#count").textContent = shown.length === EPS.length ? `${EPS.length} 集` : `找到 ${shown.length} 集`;
-  if (!shown.length) { $("#rows").innerHTML = `<div class="empty">找不到這樣的新聞，換個字試試看。</div>`; return; }
+  $("#count").textContent = shown.length === EPS.length ? `${EPS.length} 集` : query ? `找到 ${shown.length} 集${FT ? "" : "…"}` : `${shown.length} 集`;
+  if (!shown.length) { $("#rows").innerHTML = `<div class="empty">${query && !FT ? '<span class="eq"><i></i><i></i><i></i></span>' : "找不到這樣的新聞，換個字試試看。"}</div>`; return; }
   moreRows();
   renderMonths();
 }
@@ -540,7 +688,7 @@ function moreRows(untilIdx = 0) {
   let html = "", lastM = rendered ? shown[rendered - 1].d.slice(0, 7) : "";
   for (let i = rendered; i < end; i++) {
     const e = shown[i], m = e.d.slice(0, 7);
-    if (m !== lastM) { html += `<div class="month-h" id="m-${m}">${m.slice(0, 4)} 年 ${+m.slice(5)} 月</div>`; lastM = m; }
+    if (!query && m !== lastM) { html += `<div class="month-h" id="m-${m}">${m.slice(0, 4)} 年 ${+m.slice(5)} 月</div>`; lastM = m; }
     html += rowHTML(e);
   }
   box.insertAdjacentHTML("beforeend", html);
@@ -573,6 +721,7 @@ $("#filters").onclick = ev => {
   renderList();
 };
 let qT;
+$("#q").addEventListener("focus", loadFT);
 $("#q").addEventListener("input", () => {
   clearTimeout(qT);
   qT = setTimeout(() => { query = $("#q").value.trim(); $("#search").classList.toggle("has", !!query); renderList(); }, 120);
@@ -582,6 +731,7 @@ $("#b-search").onclick = () => {
   const y = $("#list").getBoundingClientRect().top + scrollY - 64;
   window.scrollTo({top: y, behavior: reduce ? "auto" : "smooth"});
   setTimeout(() => $("#q").focus({preventScroll: true}), reduce ? 0 : 350);
+  loadFT();
 };
 $("#rows").addEventListener("click", ev => {
   const pl = ev.target.closest("[data-play]");
@@ -625,7 +775,7 @@ function updateMini() {
   if (!cur_d) return;
   const e = BY[cur_d];
   $("#mini").classList.add("show");
-  $("#mini-art").innerHTML = art(e.d, {label: false});
+  $("#mini-art").innerHTML = thumb(e.d);
   $("#mini-t").textContent = e.t;
   $("#mini-s").textContent = `ICRT News for Kids · ${md(e.d)} ${wd(e.d)}`;
 }
@@ -705,8 +855,8 @@ let sheetOpen = false;
 async function openSheet(d, replace) {
   const e = BY[d]; if (!e) return;
   view_d = d;
-  $("#sh-art").innerHTML = art(d, {label: false});
-  $("#sh-date").textContent = `· ${md(d)} ${wd(d)}`;
+  $("#sh-art").innerHTML = thumb(d);
+  $("#sh-date").textContent = `${d.slice(0, 4)} · ${md(d)} ${wd(d)}`;
   $("#sh-title").textContent = e.t;
   $("#n-s").textContent = e.n || ""; $("#n-v").textContent = e.v || ""; $("#n-q").textContent = e.q || "";
   $("#seg").style.display = "";

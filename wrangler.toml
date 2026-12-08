@@ -1,0 +1,7 @@
+# Cloudflare Pages：site/ 是網站，functions/ 是語意搜尋 API（用 Workers AI）
+name = "earbud"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-01"
+
+[ai]
+binding = "AI"

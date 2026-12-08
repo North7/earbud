@@ -293,11 +293,36 @@ def main():
     write_index(eps)
 
 
+STOP = set("the a an and or but to of in on at for is are was were be been it its this that these those "
+           "they them their he she his her him we you i my your our with from as by so do did does not no "
+           "can could will would have has had there here what when where who how why very".split())
+
+
+def search_doc(e):
+    """模糊搜尋用：文字稿裡的中文（段落翻譯、單字、例句）＋英文字（去重、去掉常見小字）。"""
+    zh = [c["zh"] for c in e["story"] if c.get("zh")]
+    zh += [e["vocab"].get("intro", "")]
+    for v in e["vocab"]["items"]:
+        zh.append(v["zh"])
+        zh += [x["zh"] for x in v["ex"] if x.get("zh")]
+    words, seen = [], set()
+    texts = [s for c in e["story"] for p in c["paras"] for s in p]
+    texts += [v["word"] for v in e["vocab"]["items"]]
+    for w in re.findall(r"[A-Za-z][A-Za-z'-]+", " ".join(texts)):
+        w = w.lower().strip("'-")
+        if len(w) < 3 or w in STOP or w in seen:
+            continue
+        seen.add(w)
+        words.append(w)
+    return "｜".join(z for z in zh if z), " ".join(words)
+
+
 def write_index(eps):
-    """首頁和列表用的輕量清單。有文字稿的集數多帶句數、單字數、題數。"""
-    stats = {}
+    """首頁和列表用的輕量清單（index.json），和模糊搜尋用的全文（search.json）。"""
+    stats, search = {}, {}
     for f in EP_DIR.glob("*.json"):
         e = json.loads(f.read_text("utf-8"))
+        search[f.stem] = search_doc(e)
         stats[f.stem] = (sum(len(p) for c in e["story"] for p in c["paras"]),
                          len(e["vocab"]["items"]), len(e["quiz"]),
                          1 if e.get("aligned") else 0, e.get("title") or "")
@@ -311,6 +336,8 @@ def write_index(eps):
     (DATA / "index.json").write_text(json.dumps(
         {"updated": (datetime.utcnow() + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M"),
          "episodes": index}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    (DATA / "search.json").write_text(json.dumps(
+        dict(sorted(search.items(), reverse=True)), ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(f"index.json：{len(index)} 集，其中 {len(stats)} 集有文字稿、"
           f"{sum(1 for s in stats.values() if s[3])} 集有時間軸")
 
