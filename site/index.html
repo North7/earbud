@@ -161,8 +161,8 @@ footer{margin:46px 0 0;padding:22px 0 150px;border-top:1px solid var(--line);fon
 footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 
 /* ---------- 迷你播放條 ---------- */
-.mini{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,140%);width:min(calc(100% - 24px),720px);z-index:30;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;padding:9px 10px 9px 9px;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
-.mini.show{transform:translate(-50%,0)}
+.mini{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,calc(100% + 40px + env(safe-area-inset-bottom)));visibility:hidden;width:min(calc(100% - 24px),720px);z-index:30;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;padding:9px 10px 9px 9px;transition:transform .6s cubic-bezier(.3,1.4,.5,1),visibility 0s .6s}
+.mini.show{transform:translate(-50%,0);visibility:visible;transition:transform .6s cubic-bezier(.3,1.4,.5,1),visibility 0s}
 .mini .th{width:46px;height:46px;border-radius:11px;overflow:hidden;flex:none}
 .mini .tx{flex:1;min-width:0;text-align:left}
 .mini .tx b{display:block;font-size:14.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
