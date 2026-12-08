@@ -75,12 +75,12 @@ body.playing .logo .w1{animation:wave 1.1s ease-in-out infinite}
 .ib svg{width:18px;height:18px}
 
 /* ---------- 節目資訊（像 Apple Podcasts 的節目頁） ---------- */
-.show{display:flex;gap:16px;align-items:center;padding:14px 0 4px}
-.show .cover{width:84px;height:84px;border-radius:16px;overflow:hidden;flex:none;box-shadow:var(--shadow)}
-.show h1{font:800 24px/1.1 var(--head);letter-spacing:-.015em}
-.show .by{font-size:14px;color:var(--acc-ink);font-weight:600;margin-top:3px}
-.show .by span{color:var(--mt);font-weight:500}
-.show p{font-size:13px;color:var(--mt);margin-top:4px;line-height:1.45}
+#show{display:flex;gap:16px;align-items:center;padding:14px 0 4px}
+#show .cover{width:84px;height:84px;border-radius:16px;overflow:hidden;flex:none;box-shadow:var(--shadow)}
+#show h1{font:800 24px/1.1 var(--head);letter-spacing:-.015em}
+#show .by{font-size:14px;color:var(--acc-ink);font-weight:600;margin-top:3px}
+#show .by span{color:var(--mt);font-weight:500}
+#show p{font-size:13px;color:var(--mt);margin-top:4px;line-height:1.45}
 
 /* 節目不只一個時：上面一排節目，像 Apple Podcasts 的資料庫 */
 .show-pick{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:12px 0 2px}
@@ -298,11 +298,11 @@ body.playing .pp .i-pause{display:block}
 
 /* 手機：今天這一集整張卡（含「開始聽」）要在第一屏看得到 */
 @media (max-width:759px){
-  .show{gap:12px;padding:8px 0 0}
-  .show .cover{width:60px;height:60px;border-radius:13px}
-  .show h1{font-size:21px}
-  .show .by{font-size:13px;margin-top:2px}
-  .show p{display:none}
+  #show{gap:12px;padding:8px 0 0}
+  #show .cover{width:60px;height:60px;border-radius:13px}
+  #show h1{font-size:21px}
+  #show .by{font-size:13px;margin-top:2px}
+  #show p{display:none}
   .today{margin-top:14px;border-radius:24px}
   .today .art{height:124px}
   .today .tag{top:12px;left:12px}
@@ -613,6 +613,12 @@ async function loadEp(d) {
 }
 
 /* ---------- 今天這一集 ---------- */
+function todayCta(e) {
+  if (cur_d === e.d && !au.paused) return `<svg><use href="#i-pause"/></svg>暫停`;
+  const p = st.p[e.d] || {};
+  return `<svg><use href="#i-play"/></svg>${p.done ? "再聽一次" : p.t > 5 ? `繼續 ${fmt(p.t)}` : "開始聽"}`;
+}
+function syncToday() { const b = $("#today-play"); if (b && EPS[0]) b.innerHTML = todayCta(EPS[0]); }
 // 照卡片實際的長寬比畫，聲波中心才不會被裁到畫面外
 function todayArt(d) {
   const box = $("#today"), w = box.clientWidth || 360, h = innerWidth >= 760 ? 230 : 124;
@@ -627,7 +633,7 @@ addEventListener("resize", () => {
 async function renderToday() {
   const e = EPS[0]; if (!e) return;
   const p = st.p[e.d] || {};
-  const cta = p.done ? "再聽一次" : p.t > 5 ? `繼續 ${fmt(p.t)}` : "開始聽";
+  const cta = todayCta(e);
   const isNew = (Date.now() - new Date(e.date + "T06:00:00+08:00")) < 36 * 3600e3;
   $("#today").innerHTML = `
     <div class="art">${todayArt(e.d)}<span class="tag"><i></i>${isNew ? "TODAY" : "LATEST"} · ${md(e.d)} ${wd(e.d)}</span></div>
@@ -638,11 +644,12 @@ async function renderToday() {
       ${e.n ? `<div class="stats"><div><b>${e.n}</b><span>句</span></div><div><b>${e.v}</b><span>個單字</span></div><div><b>${e.q}</b><span>題測驗</span></div><div><b>${Math.round(e.s / 60)}</b><span>分鐘</span></div></div>` : ""}
       <div class="bar" style="${p.t && !p.done ? "display:block" : ""}"><i style="width:${e.s ? Math.min(100, (p.t || 0) / e.s * 100) : 0}%"></i></div>
       <div class="cta">
-        <button class="btn-main press" id="today-play"><svg><use href="#i-play"/></svg>${cta}</button>
+        <button class="btn-main press" id="today-play">${cta}</button>
         <button class="btn-sub press" id="today-read"><svg><use href="#i-doc"/></svg>字稿</button>
       </div>
     </div>`;
-  $("#today-play").onclick = () => play(e.d, {open: true});
+  // 正在播今天這集時，這顆就是暫停鍵
+  $("#today-play").onclick = () => cur_d === e.d && !au.paused ? au.pause() : play(e.d, {open: true});
   $("#today-read").onclick = () => openSheet(e.d);
 }
 
@@ -1351,6 +1358,7 @@ function syncPP() {
   $("#b-pp").querySelector(".i-pause").style.display = same && !au.paused ? "block" : "none";
 }
 au.addEventListener("play", syncPP); au.addEventListener("pause", syncPP);
+au.addEventListener("play", syncToday); au.addEventListener("pause", syncToday);
 $("#b-pp").onclick = () => { if (view_d && view_d !== cur_d) play(view_d); else toggle(); };
 $("#b-rate").onclick = () => {
   const i = RATES.indexOf(st.rate);
