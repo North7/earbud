@@ -1,10 +1,12 @@
 {
  "date": "2026-02-23",
- "title": "AI Machine Wins Cooking Contest",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/115773820/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-20%2F67c5b563-4ff1-fd6c-044d-4484d587f2bb.mp3",
  "dur": 326,
  "zh": "AI 可以完成很多事情，比如說創作音樂，也可以很快回答問題，甚至還能烹飪。",
  "en": "AI is amazing! It can do so much. It can make music. It can find answers fast. It can make good food!",
+ "rssTitle": "AI Machine Wins Cooking Contest",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260220NK.mp3",
+ "title": "AI Machine Wins Cooking Contest",
  "story": [
   {
    "paras": [
@@ -130,11 +132,13 @@
      {
       "en": "",
       "zh": "只要買菜煮飯打掃。"
-     },
-     {
-      "en": "2) amazing",
-      "zh": "很棒的。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "amazing",
+    "zh": "很棒的",
+    "ex": [
      {
       "en": "So a chef and a vacuum cleaner in one machine.",
       "zh": ""
@@ -146,11 +150,13 @@
      {
       "en": "Yeah, wouldn't that be amazing!",
       "zh": "對啊，那不是很棒嗎?"
-     },
-     {
-      "en": "3) machine",
-      "zh": "機器。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "machine",
+    "zh": "機器",
+    "ex": [
      {
       "en": "I'd like a machine that can drive me around.",
       "zh": ""
@@ -166,11 +172,13 @@
      {
       "en": "Yeah, it also plays my favorite music.",
       "zh": "對，還可以放我最喜歡的音樂。"
-     },
-     {
-      "en": "4) rest",
-      "zh": "休息。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "rest",
+    "zh": "休息",
+    "ex": [
      {
       "en": "And I can just rest.",
       "zh": "我只休息就對了。"
@@ -212,6 +220,5 @@
    "a": 1
   }
  ],
- "rssTitle": "AI Machine Wins Cooking Contest",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260220NK.mp3"
+ "show": "nfk"
 }

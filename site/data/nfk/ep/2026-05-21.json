@@ -1,10 +1,12 @@
 {
  "date": "2026-05-21",
- "title": "Gold for Water Pipes",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120267193/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-20%2F88a56fff-073c-7557-c75d-c87e2143f53a.mp3",
  "dur": 321,
  "zh": "有人送了日本一座城市二十一公斤的黃金！贈送的人隱姓埋名，黃金是意外的驚喜。",
  "en": "Someone in Japan gave gold to a city! No one knows who the person is. The gold was a big surprise. The person gave 21 kilograms of gold!",
+ "rssTitle": "Gold for Water Pipes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260520NK.mp3",
+ "title": "Gold for Water Pipes",
  "story": [
   {
    "paras": [
@@ -99,155 +101,128 @@
     [
      "It is important for us to care about our water.",
      "How is your city's water?"
-    ],
-    [
-     "________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "日本這座城市獲得黃金贈禮，但是必須用來修水管。"
-  },
-  {
-   "paras": [
-    [
-     "1. fix 修理。"
-    ],
-    [
-     "What?",
-     "No water? 什麼啊，沒水?"
-    ],
-    [
-     "You’ve got to be kidding! 開什麼玩笑!"
-    ],
-    [
-     "Uh-oh.",
-     "I’ll call the water company. 我來打電話給自來水公司。"
-    ],
-    [
-     "So?",
-     "What happened? 結果呢? 發生了什麼事?"
-    ],
-    [
-     "An underground water pipe is broken. 一根地下管線破了。"
-    ],
-    [
-     "They’re fixing it now. 他們正在修。"
-    ],
-    [
-     "2. swim 游泳。"
-    ],
-    [
-     "Great… and what do we do without water? 很好，那我們沒水怎麼辦?"
-    ],
-    [
-     "Let’s go swimming! 我們去游泳吧!"
-    ],
-    [
-     "There’s a pool just two Metro stations away. 捷運坐兩站就有游泳池。"
-    ],
-    [
-     "3. cost 花費。"
-    ],
-    [
-     "That’s brilliant! 真聰明!"
-    ],
-    [
-     "Then we can take a shower there! 然後可以在那裏洗澡!"
-    ],
-    [
-     "And it only costs 100 NT. 只要一百塊。"
-    ],
-    [
-     "4. drink 喝。"
-    ],
-    [
-     "And we can buy some drinking water on our way back. 回家路上還可以買喝的水。"
-    ]
-   ],
-   "zh": "來跟我讀今天的單字。"
-  },
-  {
-   "paras": [
-    [
-     "fix修理 swim游泳 cost花費 drink喝"
-    ],
-    [
-     "________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What did the person give to a city?"
-    ],
-    [
-     "a.",
-     "Water"
-    ],
-    [
-     "b.",
-     "Coins"
-    ],
-    [
-     "c.",
-     "Gold"
-    ],
-    [
-     "2.",
-     "Why do the pipes need to be fixed?"
-    ],
-    [
-     "a.",
-     "They are big."
-    ],
-    [
-     "b.",
-     "They are old."
-    ],
-    [
-     "c.",
-     "They are small."
-    ],
-    [
-     "3.",
-     "What does the city's water smell like?"
-    ],
-    [
-     "a.",
-     "Swimming pool water"
-    ],
-    [
-     "b.",
-     "Big holes"
-    ],
-    [
-     "c.",
-     "The ground"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "日本這座城市獲得黃金贈禮，但是必須用來修水管。",
+  "items": [
+   {
+    "word": "fix",
+    "zh": "修理",
+    "ex": [
+     {
+      "en": "What? No water?",
+      "zh": "什麼啊，沒水?"
+     },
+     {
+      "en": "You’ve got to be kidding!",
+      "zh": "開什麼玩笑!"
+     },
+     {
+      "en": "Uh-oh. I’ll call the water company.",
+      "zh": "我來打電話給自來水公司。"
+     },
+     {
+      "en": "So? What happened?",
+      "zh": "結果呢? 發生了什麼事?"
+     },
+     {
+      "en": "An underground water pipe is broken.",
+      "zh": "一根地下管線破了。"
+     },
+     {
+      "en": "They’re fixing it now.",
+      "zh": "他們正在修。"
+     }
+    ]
+   },
+   {
+    "word": "swim",
+    "zh": "游泳",
+    "ex": [
+     {
+      "en": "Great… and what do we do without water?",
+      "zh": "很好，那我們沒水怎麼辦?"
+     },
+     {
+      "en": "Let’s go swimming!",
+      "zh": "我們去游泳吧!"
+     },
+     {
+      "en": "There’s a pool just two Metro stations away.",
+      "zh": "捷運坐兩站就有游泳池。"
+     }
+    ]
+   },
+   {
+    "word": "cost",
+    "zh": "花費",
+    "ex": [
+     {
+      "en": "That’s brilliant!",
+      "zh": "真聰明!"
+     },
+     {
+      "en": "Then we can take a shower there!",
+      "zh": "然後可以在那裏洗澡!"
+     },
+     {
+      "en": "And it only costs 100 NT.",
+      "zh": "只要一百塊。"
+     }
+    ]
+   },
+   {
+    "word": "drink",
+    "zh": "喝",
+    "ex": [
+     {
+      "en": "And we can buy some drinking water on our way back.",
+      "zh": "回家路上還可以買喝的水。"
+     },
+     {
+      "en": "",
+      "zh": "來跟我讀今天的單字。"
+     },
+     {
+      "en": "fix",
+      "zh": "修理 swim游泳 cost花費 drink喝"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Gold for Water Pipes",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260520NK.mp3"
+ "quiz": [
+  {
+   "q": "What did the person give to a city?",
+   "opts": [
+    "Water",
+    "Coins",
+    "Gold"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Why do the pipes need to be fixed?",
+   "opts": [
+    "They are big.",
+    "They are old.",
+    "They are small."
+   ],
+   "a": 1
+  },
+  {
+   "q": "What does the city's water smell like?",
+   "opts": [
+    "Swimming pool water",
+    "Big holes",
+    "The ground"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

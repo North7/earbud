@@ -1,10 +1,12 @@
 {
  "date": "2025-10-20",
- "title": "Play in Nature and Learn",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109803649/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-17%2Fe627a3aa-8543-6e3d-fddf-c2575549e19d.mp3",
  "dur": 327,
  "zh": "大自然無所不在，你要是對海洋，山脈或是動物有更多了解，就可以保護它們。",
  "en": "Nature is everywhere! There are oceans, mountains, forests, animals, and much, much more. When you learn about nature, you can help keep it safe.",
+ "rssTitle": "Play in Nature and Learn",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251017NK.mp3",
+ "title": "Play in Nature and Learn",
  "story": [
   {
    "paras": [
@@ -109,148 +111,120 @@
     [
      "It's fun to play in nature and learn!",
      "Play and learn how to keep nature safe!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "擺脫城市走進大自然，你會有不同的收穫。"
-  },
-  {
-   "paras": [
-    [
-     "1. snake 蛇。"
-    ],
-    [
-     "We should go camping this weekend. 我們這周末應該去露營。"
-    ],
-    [
-     "I miss being in nature.我想念大自然。"
-    ],
-    [
-     "Nature? 大自然?"
-    ],
-    [
-     "The last time you saw a snake,你上次看到蛇，"
-    ],
-    [
-     "you screamed and jumped around! 不但尖叫，還跳來跳去!"
-    ],
-    [
-     "2. forest 森林。"
-    ],
-    [
-     "Because that's one ugly snake! 因為那條蛇好醜!"
-    ],
-    [
-     "That's what you get when you go into a forest. 你進入森林就會看到那些。"
-    ]
-   ],
-   "zh": "3. owl 貓頭鷹。"
-  },
-  {
-   "paras": [
-    [
-     "What I want to see are owls and other birds. 我想看的是貓頭鷹跟別的鳥類。"
-    ],
-    [
-     "4. hear 聽到。"
-    ],
-    [
-     "I want to hear the sounds of the forest at night. 我想聽森林在晚上的聲音。"
-    ],
-    [
-     "Like wolves howling. 比如說狼嚎。"
-    ],
-    [
-     "There are no wild wolves in Taiwan! 台灣沒有野生的狼!"
-    ],
-    [
-     "Do you like nature?"
-    ]
-   ],
-   "zh": "來讀單字。snake蛇 forest森林 owl貓頭鷹 hear聽到"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What can you do when you learn about nature?"
-    ],
-    [
-     "a.",
-     "Eat healthy food"
-    ],
-    [
-     "b.",
-     "Keep nature safe"
-    ],
-    [
-     "c.",
-     "Touch frogs"
-    ],
-    [
-     "2.",
-     "What do you do on a nature walk at night?"
-    ],
-    [
-     "a.",
-     "Listen"
-    ],
-    [
-     "b.",
-     "Jump"
-    ],
-    [
-     "c.",
-     "Sing"
-    ],
-    [
-     "3.",
-     "How can you help owls be safe?"
-    ],
-    [
-     "a.",
-     "Give them food"
-    ],
-    [
-     "b.",
-     "Walk in a forest"
-    ],
-    [
-     "c.",
-     "Make Earth cleaner"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "擺脫城市走進大自然，你會有不同的收穫。",
+  "items": [
+   {
+    "word": "snake",
+    "zh": "蛇",
+    "ex": [
+     {
+      "en": "We should go camping this weekend.",
+      "zh": "我們這周末應該去露營。"
+     },
+     {
+      "en": "I miss being in nature.",
+      "zh": "我想念大自然。"
+     },
+     {
+      "en": "Nature?",
+      "zh": "大自然?"
+     },
+     {
+      "en": "The last time you saw a snake,",
+      "zh": "你上次看到蛇，"
+     },
+     {
+      "en": "you screamed and jumped around!",
+      "zh": "不但尖叫，還跳來跳去!"
+     }
+    ]
+   },
+   {
+    "word": "forest",
+    "zh": "森林",
+    "ex": [
+     {
+      "en": "Because that's one ugly snake!",
+      "zh": "因為那條蛇好醜!"
+     },
+     {
+      "en": "That's what you get when you go into a forest.",
+      "zh": "你進入森林就會看到那些。"
+     }
+    ]
+   },
+   {
+    "word": "owl",
+    "zh": "貓頭鷹",
+    "ex": [
+     {
+      "en": "What I want to see are owls and other birds.",
+      "zh": "我想看的是貓頭鷹跟別的鳥類。"
+     }
+    ]
+   },
+   {
+    "word": "hear",
+    "zh": "聽到",
+    "ex": [
+     {
+      "en": "I want to hear the sounds of the forest at night.",
+      "zh": "我想聽森林在晚上的聲音。"
+     },
+     {
+      "en": "Like wolves howling.",
+      "zh": "比如說狼嚎。"
+     },
+     {
+      "en": "There are no wild wolves in Taiwan!",
+      "zh": "台灣沒有野生的狼!"
+     },
+     {
+      "en": "Do you like nature?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "來讀單字。snake蛇 forest森林 owl貓頭鷹 hear聽到"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Play in Nature and Learn",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251017NK.mp3"
+ "quiz": [
+  {
+   "q": "What can you do when you learn about nature?",
+   "opts": [
+    "Eat healthy food",
+    "Keep nature safe",
+    "Touch frogs"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do you do on a nature walk at night?",
+   "opts": [
+    "Listen",
+    "Jump",
+    "Sing"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How can you help owls be safe?",
+   "opts": [
+    "Give them food",
+    "Walk in a forest",
+    "Make Earth cleaner"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

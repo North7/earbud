@@ -1,10 +1,12 @@
 {
  "date": "2025-05-27",
- "title": "A Mom's Cute Buns",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103200783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-26%2F50527b7b-3682-ee4f-8450-c4b8046ea132.mp3",
  "dur": 322,
  "zh": "雲林一個女孩長不高，醫生告訴媽媽，要讓她吃各式各樣的食物，媽媽該怎麼做呢?",
  "en": "A mom in Yunlin has a daughter. She took her daughter to the doctor. The doctor told the mom her daughter needed to eat many kinds of food. What if her daughter didn't want to? The doctor said the mom needed to find ways to get her daughter to eat them.",
+ "rssTitle": "A Mom's Cute Buns",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250526NK.mp3",
+ "title": "A Mom's Cute Buns",
  "story": [
   {
    "paras": [
@@ -106,150 +108,120 @@
    "paras": [
     [
      "Do you want to try a cute steamed bun?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這位媽媽做饅頭做出了名聲，上網也買得到。"
-  },
-  {
-   "paras": [
-    [
-     "1. daughter 女兒。"
-    ],
-    [
-     "You should see my daughter today. 你今天應該看看我女兒。"
-    ],
-    [
-     "She's cooking again? 她又在煮東西了嗎?"
-    ],
-    [
-     "She is.",
-     "She's baked a big pumpkin pie. 對，她烤了一個好大的南瓜派。"
-    ],
-    [
-     "My favorite pie! 我最喜歡的派!"
-    ],
-    [
-     "2. look like 看起來像。"
-    ],
-    [
-     "That's why I'm telling you this. 這是為什麼我跟你說。"
-    ],
-    [
-     "You'll love it.",
-     "It looks like a giraffe.你會很喜歡的，它看起來像長頸鹿。"
-    ],
-    [
-     "3. colorful 五顏六色。"
-    ],
-    [
-     "The pie looks like a giraffe?! 南瓜派像長頸鹿?!"
-    ]
-   ],
-   "zh": "No, just kidding. 不是啦，開玩笑的。"
-  },
-  {
-   "paras": [
-    [
-     "But it IS quite colorful. 不過它的確色彩繽紛。"
-    ],
-    [
-     "4. try 嘗試。"
-    ],
-    [
-     "Hmmm, I'm not sure if I want to try it....我不確定想不想試吃..."
-    ],
-    [
-     "Don't worry, the flavor should be good. 別擔心，味道應該很好。"
-    ]
-   ],
-   "zh": "來複習單字。"
-  },
-  {
-   "paras": [
-    [
-     "daughter女兒 look like看起來像 colorful五顏六色 try嘗試"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where did the mom take her daughter?"
-    ],
-    [
-     "a.",
-     "Her school"
-    ],
-    [
-     "b.",
-     "Their home"
-    ],
-    [
-     "c.",
-     "The doctor"
-    ],
-    [
-     "2.",
-     "Which of the mom's cute steamed buns won an award?"
-    ],
-    [
-     "a.",
-     "Halloween pumpkin buns"
-    ],
-    [
-     "b.",
-     "Pink baby pig buns"
-    ],
-    [
-     "c.",
-     "Taiwan blue magpie buns"
-    ],
-    [
-     "3.",
-     "Where is the mom now teaching classes?"
-    ],
-    [
-     "a.",
-     "At schools"
-    ],
-    [
-     "b.",
-     "Online"
-    ],
-    [
-     "c.",
-     "Her home"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這位媽媽做饅頭做出了名聲，上網也買得到。",
+  "items": [
+   {
+    "word": "daughter",
+    "zh": "女兒",
+    "ex": [
+     {
+      "en": "You should see my daughter today.",
+      "zh": "你今天應該看看我女兒。"
+     },
+     {
+      "en": "She's cooking again?",
+      "zh": "她又在煮東西了嗎?"
+     },
+     {
+      "en": "She is. She's baked a big pumpkin pie.",
+      "zh": "對，她烤了一個好大的南瓜派。"
+     },
+     {
+      "en": "My favorite pie!",
+      "zh": "我最喜歡的派!"
+     }
+    ]
+   },
+   {
+    "word": "look like",
+    "zh": "看起來像",
+    "ex": [
+     {
+      "en": "That's why I'm telling you this.",
+      "zh": "這是為什麼我跟你說。"
+     },
+     {
+      "en": "You'll love it. It looks like a giraffe.",
+      "zh": "你會很喜歡的，它看起來像長頸鹿。"
+     }
+    ]
+   },
+   {
+    "word": "colorful",
+    "zh": "五顏六色",
+    "ex": [
+     {
+      "en": "The pie looks like a giraffe?!",
+      "zh": "南瓜派像長頸鹿?!"
+     },
+     {
+      "en": "No, just kidding.",
+      "zh": "不是啦，開玩笑的。"
+     },
+     {
+      "en": "But it IS quite colorful.",
+      "zh": "不過它的確色彩繽紛。"
+     }
+    ]
+   },
+   {
+    "word": "try",
+    "zh": "嘗試",
+    "ex": [
+     {
+      "en": "Hmmm, I'm not sure if I want to try it....",
+      "zh": "我不確定想不想試吃..."
+     },
+     {
+      "en": "Don't worry, the flavor should be good.",
+      "zh": "別擔心，味道應該很好。"
+     },
+     {
+      "en": "",
+      "zh": "來複習單字。"
+     },
+     {
+      "en": "daughter",
+      "zh": "女兒 look like看起來像 colorful五顏六色 try嘗試"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "A Mom's Cute Buns",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250526NK.mp3"
+ "quiz": [
+  {
+   "q": "Where did the mom take her daughter?",
+   "opts": [
+    "Her school",
+    "Their home",
+    "The doctor"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which of the mom's cute steamed buns won an award?",
+   "opts": [
+    "Halloween pumpkin buns",
+    "Pink baby pig buns",
+    "Taiwan blue magpie buns"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where is the mom now teaching classes?",
+   "opts": [
+    "At schools",
+    "Online",
+    "Her home"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

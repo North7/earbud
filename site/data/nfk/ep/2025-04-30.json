@@ -1,10 +1,12 @@
 {
  "date": "2025-04-30",
- "title": "After Long Wait, Taichung School Gets New Sports Field",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101937485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-29%2Fa8546d98-ebec-dd69-c245-d2859b4bace9.mp3",
  "dur": 307,
  "zh": "2004 年有一個大颱風襲擊台灣，台中受到很大損失，一座小學操場被風雨毀掉!",
  "en": "In 2004, a big typhoon hit Taiwan. It hurt many people. It destroyed many homes and businesses. Taichung was one of the cities the big typhoon hit. The wind and rain were very strong! The typhoon destroyed an elementary school sports field!",
+ "rssTitle": "After Long Wait, Taichung School Gets New Sports Field",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250429NK.mp3",
+ "title": "After Long Wait, Taichung School Gets New Sports Field",
  "story": [
   {
    "paras": [
@@ -90,150 +92,120 @@
    "paras": [
     [
      "Everyone can have fun together at Taichung's newest school sports field!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "小學操場被颱風摧毀之後二十一年，終於重建。"
-  },
-  {
-   "paras": [
-    [
-     "1. field 操場。"
-    ],
-    [
-     "Oh boy, look at this field! 天哪，你看這個操場!"
-    ],
-    [
-     "It's totally destroyed! 全部毀掉了。"
-    ],
-    [
-     "Well, it's not that bad. 也沒那麼糟糕。"
-    ]
-   ],
-   "zh": "2. hurt 受傷的。"
-  },
-  {
-   "paras": [
-    [
-     "Just some fallen trees and running tracks with big"
-    ]
-   ],
-   "zh": "holes.只有一些倒下的樹，跑道上有幾個大洞。"
-  },
-  {
-   "paras": [
-    [
-     "I hope no children got hurt. 希望沒有小孩受傷。"
-    ],
-    [
-     "3. clean up 清理。"
-    ],
-    [
-     "They'd better clean up this place fast. 他們最好趕快把這裡清理乾淨。"
-    ],
-    [
-     "Workers must be very busy today. 工人今天一定都很忙。"
-    ],
-    [
-     "4. hit 打擊。"
-    ],
-    [
-     "No typhoon holiday for them. 他們沒有颱風假。"
-    ],
-    [
-     "How many typhoons have hit us so far? 到現在為止有幾個颱風來?"
-    ],
-    [
-     "Four, I think. 我想有四個。"
-    ]
-   ],
-   "zh": "你有見過很恐怖的颱風嗎? 來一起讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "field操場 hurt受傷的 clean up清理 hit打擊"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "In this story, when did the big typhoon hit Taichung?"
-    ],
-    [
-     "a.",
-     "2004"
-    ],
-    [
-     "b.",
-     "2021"
-    ],
-    [
-     "c.",
-     "2024"
-    ],
-    [
-     "2.",
-     "What did the big typhoon do to a school sports field?"
-    ],
-    [
-     "a.",
-     "Built it"
-    ],
-    [
-     "b.",
-     "Destroyed it"
-    ],
-    [
-     "c.",
-     "Fixed it"
-    ],
-    [
-     "3.",
-     "When can people enjoy the new sports field?"
-    ],
-    [
-     "a.",
-     "In 21 years"
-    ],
-    [
-     "b.",
-     "At the end of this year"
-    ],
-    [
-     "c.",
-     "At the end of next year"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "小學操場被颱風摧毀之後二十一年，終於重建。",
+  "items": [
+   {
+    "word": "field",
+    "zh": "操場",
+    "ex": [
+     {
+      "en": "Oh boy, look at this field!",
+      "zh": "天哪，你看這個操場!"
+     },
+     {
+      "en": "It's totally destroyed!",
+      "zh": "全部毀掉了。"
+     },
+     {
+      "en": "Well, it's not that bad.",
+      "zh": "也沒那麼糟糕。"
+     }
+    ]
+   },
+   {
+    "word": "hurt",
+    "zh": "受傷的",
+    "ex": [
+     {
+      "en": "Just some fallen trees and running tracks with big",
+      "zh": ""
+     },
+     {
+      "en": "holes.",
+      "zh": "只有一些倒下的樹，跑道上有幾個大洞。"
+     },
+     {
+      "en": "I hope no children got hurt.",
+      "zh": "希望沒有小孩受傷。"
+     }
+    ]
+   },
+   {
+    "word": "clean up",
+    "zh": "清理",
+    "ex": [
+     {
+      "en": "They'd better clean up this place fast.",
+      "zh": "他們最好趕快把這裡清理乾淨。"
+     },
+     {
+      "en": "Workers must be very busy today.",
+      "zh": "工人今天一定都很忙。"
+     }
+    ]
+   },
+   {
+    "word": "hit",
+    "zh": "打擊",
+    "ex": [
+     {
+      "en": "No typhoon holiday for them.",
+      "zh": "他們沒有颱風假。"
+     },
+     {
+      "en": "How many typhoons have hit us so far?",
+      "zh": "到現在為止有幾個颱風來?"
+     },
+     {
+      "en": "Four, I think.",
+      "zh": "我想有四個。"
+     },
+     {
+      "en": "",
+      "zh": "你有見過很恐怖的颱風嗎? 來一起讀單字。"
+     },
+     {
+      "en": "field",
+      "zh": "操場 hurt受傷的 clean up清理 hit打擊"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "After Long Wait, Taichung School Gets New Sports Field",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250429NK.mp3"
+ "quiz": [
+  {
+   "q": "In this story, when did the big typhoon hit Taichung?",
+   "opts": [
+    "2004",
+    "2021",
+    "2024"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the big typhoon do to a school sports field?",
+   "opts": [
+    "Built it",
+    "Destroyed it",
+    "Fixed it"
+   ],
+   "a": 1
+  },
+  {
+   "q": "When can people enjoy the new sports field?",
+   "opts": [
+    "In 21 years",
+    "At the end of this year",
+    "At the end of next year"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

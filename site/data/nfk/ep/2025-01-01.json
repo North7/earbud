@@ -1,10 +1,12 @@
 {
  "date": "2025-01-01",
- "title": "New Year's Special (Part I): Calendars!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96444203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-31%2F071f9902-2012-a9fd-b431-c6b92fb40596.mp3",
  "dur": 306,
  "zh": "你知道世界新年的日子很不一樣嗎? 因為每一個文化有自己特別的月曆。",
  "en": "It's 2025! HAPPY NEW YEAR! Welcome to our three-part New Year’s Special! There are many days for the new year all overthe world. Why? Well, different cultures use different calendars.",
+ "rssTitle": "New Year’s Special (Part I): Calendars!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241231NK.mp3",
+ "title": "New Year's Special (Part I): Calendars!",
  "story": [
   {
    "paras": [
@@ -89,155 +91,124 @@
     ],
     [
      "Year?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "不同的文化，造成有的國家用陽曆，有的用陰曆。"
-  },
-  {
-   "paras": [
-    [
-     "1) snake 蛇。"
-    ],
-    [
-     "Did you know this year is the Year of the Snake? 你可知道今年是蛇年?"
-    ],
-    [
-     "I thought it's the Year of the Dragon. 我以為是龍年。"
-    ],
-    [
-     "2) January 一月。"
-    ],
-    [
-     "Guess I'm still stuck in last year's calendar. 我還卡在去年的月曆呢。"
-    ],
-    [
-     "You are always one month behind.你老是落後一個月。"
-    ],
-    [
-     "What's next? 之後會怎樣?"
-    ],
-    [
-     "Celebrating January in February? 二月時慶祝一月?"
-    ]
-   ],
-   "zh": "3) lunar 月球的。"
-  },
-  {
-   "paras": [
-    [
-     "Well, at least I'm not tracking time with a lunar calendar."
-    ]
-   ],
-   "zh": "至少我不用陰曆計時。"
-  },
-  {
-   "paras": [
-    [
-     "I like the lunar calendar! 我喜歡陰曆!"
-    ],
-    [
-     "4) New Year 新年。"
-    ],
-    [
-     "It reminds me of when to eat zongzi or moon cake."
-    ]
-   ],
-   "zh": "它提醒我哪時候吃粽子或是月餅。"
-  },
-  {
-   "paras": [
-    [
-     "My favorite one is still Lunar New Year's Eve dinner. 我最喜歡的還是年夜飯。"
-    ]
-   ],
-   "zh": "來一起複習單字。"
-  },
-  {
-   "paras": [
-    [
-     "snake蛇 January一月 lunar月球的 New Year新年"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What kind of calendar do most countries use?"
-    ],
-    [
-     "a.",
-     "Solar"
-    ],
-    [
-     "b.",
-     "Lunar"
-    ],
-    [
-     "c.",
-     "Lunar and solar"
-    ],
-    [
-     "2.",
-     "Who uses the calendar that's on month seven now??"
-    ],
-    [
-     "a.",
-     "Taiwanese"
-    ],
-    [
-     "b.",
-     "Muslims"
-    ],
-    [
-     "c.",
-     "Dragons"
-    ],
-    [
-     "3.",
-     "What does a lunar calendar use?"
-    ],
-    [
-     "a.",
-     "The moon"
-    ],
-    [
-     "b.",
-     "The sun"
-    ],
-    [
-     "c.",
-     "The moon and the sun"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "不同的文化，造成有的國家用陽曆，有的用陰曆。",
+  "items": [
+   {
+    "word": "snake",
+    "zh": "蛇",
+    "ex": [
+     {
+      "en": "Did you know this year is the Year of the Snake?",
+      "zh": "你可知道今年是蛇年?"
+     },
+     {
+      "en": "I thought it's the Year of the Dragon.",
+      "zh": "我以為是龍年。"
+     }
+    ]
+   },
+   {
+    "word": "January",
+    "zh": "一月",
+    "ex": [
+     {
+      "en": "Guess I'm still stuck in last year's calendar.",
+      "zh": "我還卡在去年的月曆呢。"
+     },
+     {
+      "en": "You are always one month behind.",
+      "zh": "你老是落後一個月。"
+     },
+     {
+      "en": "What's next?",
+      "zh": "之後會怎樣?"
+     },
+     {
+      "en": "Celebrating January in February?",
+      "zh": "二月時慶祝一月?"
+     }
+    ]
+   },
+   {
+    "word": "lunar",
+    "zh": "月球的",
+    "ex": [
+     {
+      "en": "Well, at least I'm not tracking time with a lunar calendar.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "至少我不用陰曆計時。"
+     },
+     {
+      "en": "I like the lunar calendar!",
+      "zh": "我喜歡陰曆!"
+     }
+    ]
+   },
+   {
+    "word": "New Year",
+    "zh": "新年",
+    "ex": [
+     {
+      "en": "It reminds me of when to eat zongzi or moon cake.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "它提醒我哪時候吃粽子或是月餅。"
+     },
+     {
+      "en": "My favorite one is still Lunar New Year's Eve dinner.",
+      "zh": "我最喜歡的還是年夜飯。"
+     },
+     {
+      "en": "",
+      "zh": "來一起複習單字。"
+     },
+     {
+      "en": "snake",
+      "zh": "蛇 January一月 lunar月球的 New Year新年"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "New Year’s Special (Part I): Calendars!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241231NK.mp3"
+ "quiz": [
+  {
+   "q": "What kind of calendar do most countries use?",
+   "opts": [
+    "Solar",
+    "Lunar",
+    "Lunar and solar"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who uses the calendar that's on month seven now??",
+   "opts": [
+    "Taiwanese",
+    "Muslims",
+    "Dragons"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What does a lunar calendar use?",
+   "opts": [
+    "The moon",
+    "The sun",
+    "The moon and the sun"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-10-22",
- "title": "Wild Mushrooms Can Make You Sick",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109994561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-21%2F441b34cf-ded3-a6e8-bf28-3d24a120b587.mp3",
  "dur": 318,
  "zh": "台灣氣候潮濕，非常適合野生菇類的生長。這些菇類會長在山上、農場上、也可能從你家後院的泥土中冒出來！",
  "en": "Mushrooms love rainy and humid weather. Taiwan is often rainy and humid. Wild mushrooms grow everywhere here! You might see them in the mountains, on farms or fields, at school, or in your backyard.",
+ "rssTitle": "Wild Mushrooms Can Make You Sick",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251021NK.mp3",
+ "title": "Wild Mushrooms Can Make You Sick",
  "story": [
   {
    "paras": [
@@ -125,11 +127,13 @@
      {
       "en": "Mushrooms! I love mushrooms stir fried with shrimps.",
       "zh": "蘑菇! 我愛吃蘑菇炒蝦仁。"
-     },
-     {
-      "en": "2) weather",
-      "zh": "天氣。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "weather",
+    "zh": "天氣",
+    "ex": [
      {
       "en": "Then you must come to my house and eat them.",
       "zh": "那你一定要來我家來吃。"
@@ -145,11 +149,13 @@
      {
       "en": "It's easy in this humid weather.",
       "zh": "天氣這麼潮濕，很容易的。"
-     },
-     {
-      "en": "3) wild",
-      "zh": "野生的。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "wild",
+    "zh": "野生的",
+    "ex": [
      {
       "en": "I've seen wild mushrooms in the grass after it rained.",
       "zh": ""
@@ -161,11 +167,13 @@
      {
       "en": "Those may be dangerous.",
       "zh": "那些可能有危險。"
-     },
-     {
-      "en": "4) sick",
-      "zh": "生病的。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "sick",
+    "zh": "生病的",
+    "ex": [
      {
       "en": "I know. That's why I didn't dare touch them.",
       "zh": "我知道，這是為什麼我碰都不敢碰。"
@@ -215,6 +223,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Wild Mushrooms Can Make You Sick",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251021NK.mp3"
+ "show": "nfk"
 }

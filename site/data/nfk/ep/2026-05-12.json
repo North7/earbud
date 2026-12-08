@@ -1,10 +1,12 @@
 {
  "date": "2026-05-12",
- "title": "Long Python from Long Ago Found in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119813135/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-11%2F59f8825b-78ab-2f7c-d694-93c0de06c2ed.mp3",
  "dur": 331,
  "zh": "在台灣，人們常會新發現已經存在的動物。偶而也會發現很久以前存在，卻一直不為人知的種類。",
  "en": "New living animals are often found in Taiwan. But sometimes people find new animals from long ago here too.",
+ "rssTitle": "Long Python from Long Ago Found in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260511NK.mp3",
+ "title": "Long Python from Long Ago Found in Taiwan",
  "story": [
   {
    "paras": [
@@ -94,154 +96,128 @@
     [
      "and very long pythons!",
      "How sssssscary!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "台南發現大型肉食動物的化石，例如鱷魚，蟒蛇等等。"
-  },
-  {
-   "paras": [
-    [
-     "1. ground 地面。"
-    ],
-    [
-     "Look what I found! 你看我找到什麼!"
-    ],
-    [
-     "Where did you find it? 你在哪裡找到的?"
-    ],
-    [
-     "In the ground, when I was planting tomatoes. 我種番茄時在地下發現的。"
-    ],
-    [
-     "2. bone 骨頭。"
-    ],
-    [
-     "I think those are human bones. 我覺得它是人類骨頭。"
-    ],
-    [
-     "No way!",
-     "You're trying to scare me, right? 不會吧!你在嚇唬我對不對?"
-    ],
-    [
-     "Look, they're big. 你看它很大。"
-    ],
-    [
-     "3. snake 蛇。"
-    ],
-    [
-     "Bigger than cat bones. 比貓的骨頭大。"
-    ],
-    [
-     "Maybe they're from a snake. 也許是一條蛇的。"
-    ],
-    [
-     "A snake?",
-     "You have snakes in your garden? 蛇? 你家院子裡有蛇?"
-    ],
-    [
-     "I'm not sure. 我不確定。"
-    ],
-    [
-     "4. expert 專家。"
-    ],
-    [
-     "But I think I'll stop digging now! 但我可不要再挖了。"
-    ],
-    [
-     "Yeah, and you'd better take the bones to experts."
-    ]
-   ],
-   "zh": "對，而且你最好把骨頭帶給專家看看。"
-  },
-  {
-   "paras": [
-    [
-     "Please read the words with me."
-    ],
-    [
-     "ground地面 bone骨頭 snake蛇 expert專家"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where is the good place to find bones from long ago?"
-    ],
-    [
-     "a.",
-     "In Tainan"
-    ],
-    [
-     "b.",
-     "In Taichung"
-    ],
-    [
-     "c.",
-     "In Taitung"
-    ],
-    [
-     "2.",
-     "How long was the snake from long ago?"
-    ],
-    [
-     "a.",
-     "4 meters long"
-    ],
-    [
-     "b.",
-     "6 meters long"
-    ],
-    [
-     "c.",
-     "8 meters long"
-    ],
-    [
-     "3.",
-     "Which animal had not been found in Taiwan before?"
-    ],
-    [
-     "a.",
-     "A cat"
-    ],
-    [
-     "b.",
-     "A crocodile"
-    ],
-    [
-     "c.",
-     "A python"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "台南發現大型肉食動物的化石，例如鱷魚，蟒蛇等等。",
+  "items": [
+   {
+    "word": "ground",
+    "zh": "地面",
+    "ex": [
+     {
+      "en": "Look what I found!",
+      "zh": "你看我找到什麼!"
+     },
+     {
+      "en": "Where did you find it?",
+      "zh": "你在哪裡找到的?"
+     },
+     {
+      "en": "In the ground, when I was planting tomatoes.",
+      "zh": "我種番茄時在地下發現的。"
+     }
+    ]
+   },
+   {
+    "word": "bone",
+    "zh": "骨頭",
+    "ex": [
+     {
+      "en": "I think those are human bones.",
+      "zh": "我覺得它是人類骨頭。"
+     },
+     {
+      "en": "No way! You're trying to scare me, right?",
+      "zh": "不會吧!你在嚇唬我對不對?"
+     },
+     {
+      "en": "Look, they're big.",
+      "zh": "你看它很大。"
+     }
+    ]
+   },
+   {
+    "word": "snake",
+    "zh": "蛇",
+    "ex": [
+     {
+      "en": "Bigger than cat bones.",
+      "zh": "比貓的骨頭大。"
+     },
+     {
+      "en": "Maybe they're from a snake.",
+      "zh": "也許是一條蛇的。"
+     },
+     {
+      "en": "A snake? You have snakes in your garden?",
+      "zh": "蛇? 你家院子裡有蛇?"
+     },
+     {
+      "en": "I'm not sure.",
+      "zh": "我不確定。"
+     }
+    ]
+   },
+   {
+    "word": "expert",
+    "zh": "專家",
+    "ex": [
+     {
+      "en": "But I think I'll stop digging now!",
+      "zh": "但我可不要再挖了。"
+     },
+     {
+      "en": "Yeah, and you'd better take the bones to experts.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對，而且你最好把骨頭帶給專家看看。"
+     },
+     {
+      "en": "Please read the words with me.",
+      "zh": ""
+     },
+     {
+      "en": "ground",
+      "zh": "地面 bone骨頭 snake蛇 expert專家"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Long Python from Long Ago Found in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260511NK.mp3"
+ "quiz": [
+  {
+   "q": "Where is the good place to find bones from long ago?",
+   "opts": [
+    "In Tainan",
+    "In Taichung",
+    "In Taitung"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How long was the snake from long ago?",
+   "opts": [
+    "4 meters long",
+    "6 meters long",
+    "8 meters long"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which animal had not been found in Taiwan before?",
+   "opts": [
+    "A cat",
+    "A crocodile",
+    "A python"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2026-07-27",
- "title": "Man Makes Big Mistake with Water",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/123258115/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-24%2Fe73706a8-6d8a-846a-911d-6f604e5aa081.mp3",
  "dur": 332,
  "zh": "恆河是一條貫穿印度與孟加拉的河。有許多人仰賴這條河生存，他們認為恆河的水從天上來，是潔淨的水。",
  "en": "The Ganges is a river in India and Bangladesh. It is very important to many people. They say it is from heaven. They say the water is very clean.",
+ "rssTitle": "Man Makes Big Mistake with Water",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260724NK.mp3",
+ "title": "Man Makes Big Mistake with Water",
  "story": [
   {
    "paras": [
@@ -91,128 +93,88 @@
     ],
     [
      "you take home!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "印度人尊敬恆河，相信它可以清潔靈魂。"
-  },
-  {
-   "paras": [
-    [
-     "1. show 顯示，或是指出。I made a big mistake yesterday. 我昨天犯了大錯。Oh no, what did you"
-    ],
-    [
-     "do? 糟糕，你做了什麼?",
-     "I showed my son how to do his math homework.教我兒子怎麼做數學作業。"
-    ],
-    [
-     "2. mistake 錯誤。Why was that a mistake? 那為什麼錯了?",
-     "Because his teacher wanted him"
-    ]
-   ],
-   "zh": "to explain how he did it.因為他的老師叫他解釋怎麼做的。"
-  },
-  {
-   "paras": [
-    [
-     "3. take 帶。And he didn’t know? 而他不知道?",
-     "He didn’t. 他不知道。So what happened? 然後呢?"
-    ],
-    [
-     "She told him to take the homework back and redo it.老師叫他帶回家重寫。"
-    ],
-    [
-     "4. important 重要的。She said it’s important that he really learns.老師說真的學會很重要。So"
-    ],
-    [
-     "will you help him this time? 你這次會幫忙嗎?",
-     "No way! 不會!"
-    ]
-   ],
-   "zh": "學英文很重要喔。show顯示，或是指出 mistake錯誤 take帶 important重要的"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What do many people say the Ganges takes away?"
-    ],
-    [
-     "a.",
-     "Heaven"
-    ],
-    [
-     "b.",
-     "Bad mistakes"
-    ],
-    [
-     "c.",
-     "Clean water"
-    ],
-    [
-     "2.",
-     "Where was the man from?"
-    ],
-    [
-     "a.",
-     "India"
-    ],
-    [
-     "b.",
-     "Bangladesh"
-    ],
-    [
-     "c.",
-     "Taiwan"
-    ],
-    [
-     "3.",
-     "How many bottles of water did the man take from the Ganges?"
-    ],
-    [
-     "a.",
-     "1"
-    ],
-    [
-     "b.",
-     "2"
-    ],
-    [
-     "c.",
-     "3"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "印度人尊敬恆河，相信它可以清潔靈魂。",
+  "items": [
+   {
+    "word": "show",
+    "zh": "顯示，或是指出。I made a big mistake yesterday. 我昨天犯了大錯。Oh no, what did you",
+    "ex": [
+     {
+      "en": "do?",
+      "zh": "糟糕，你做了什麼? I showed my son how to do his math homework.教我兒子怎麼做數學作業。"
+     }
+    ]
+   },
+   {
+    "word": "mistake",
+    "zh": "錯誤。Why was that a mistake? 那為什麼錯了? Because his teacher wanted him",
+    "ex": [
+     {
+      "en": "to explain how he did it.",
+      "zh": "因為他的老師叫他解釋怎麼做的。"
+     }
+    ]
+   },
+   {
+    "word": "take",
+    "zh": "帶。And he didn’t know? 而他不知道? He didn’t. 他不知道。So what happened? 然後呢?",
+    "ex": [
+     {
+      "en": "She told him to take the homework back and redo it.",
+      "zh": "老師叫他帶回家重寫。"
+     }
+    ]
+   },
+   {
+    "word": "important",
+    "zh": "重要的。She said it’s important that he really learns.老師說真的學會很重要。So",
+    "ex": [
+     {
+      "en": "will you help him this time?",
+      "zh": "你這次會幫忙嗎? No way! 不會!"
+     },
+     {
+      "en": "",
+      "zh": "學英文很重要喔。show顯示，或是指出 mistake錯誤 take帶 important重要的"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Man Makes Big Mistake with Water",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260724NK.mp3"
+ "quiz": [
+  {
+   "q": "What do many people say the Ganges takes away?",
+   "opts": [
+    "Heaven",
+    "Bad mistakes",
+    "Clean water"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where was the man from?",
+   "opts": [
+    "India",
+    "Bangladesh",
+    "Taiwan"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many bottles of water did the man take from the Ganges?",
+   "opts": [
+    "1",
+    "2",
+    "3"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

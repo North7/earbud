@@ -1,10 +1,12 @@
 {
  "date": "2025-04-23",
- "title": "A New Kind of Olympics Is Coming",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101640405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-22%2F6cc1e4e6-65a7-1b98-1ec6-44c7cf583b8f.mp3",
  "dur": 315,
  "zh": "去年有超精彩的夏季奧林匹克運動會，台灣運動員得了 7 個獎牌!",
  "en": "Last year, the best athletes from many countries took part in the Summer Olympics. All athletes trained hard. Taiwan did very well. Our athletes won seven medals!",
+ "rssTitle": "A New Kind of Olympics Is Coming",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250422NK.mp3",
+ "title": "A New Kind of Olympics Is Coming",
  "story": [
   {
    "paras": [
@@ -101,159 +103,128 @@
     [
      "Start training!",
      "The World English Language Olympics are coming!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "世界英語大賽會是怎樣的比賽呢? 實在讓人很好奇。"
-  },
-  {
-   "paras": [
-    [
-     "1) summer 夏天。"
-    ],
-    [
-     "I'm taking part in an English competition this summer."
-    ]
-   ],
-   "zh": "我要參加今年夏天的英語比賽。"
-  },
-  {
-   "paras": [
-    [
-     "Really?",
-     "That's so cool! 真的嗎?好酷喔!"
-    ],
-    [
-     "So what's your goal? 所以你的目標是什麼?"
-    ]
-   ],
-   "zh": "2) best 最好的。"
-  },
-  {
-   "paras": [
-    [
-     "To win the first prize, of course! 當然是拿第一名啦!"
-    ],
-    [
-     "But the first prize in what? 什麼的第一名呢?"
-    ],
-    [
-     "The best English speaker in the world. 全世界最佳英語演講者。"
-    ],
-    [
-     "3) train 訓練。"
-    ],
-    [
-     "How do you plan to train yourself? 你打算怎麼訓練自己?"
-    ],
-    [
-     "By speaking to you! 就對著你講。"
-    ]
-   ],
-   "zh": "No, spare me. 不，饒了我吧。"
-  },
-  {
-   "paras": [
-    [
-     "4) fan 粉絲。"
-    ],
-    [
-     "Didn't you say you're my biggest fan? 你不是說你是我最大的粉絲?"
-    ],
-    [
-     "I said no such thing! 我才沒說過這種話!"
-    ],
-    [
-     "Please, I can't win without you. 拜託，沒有你我不能贏。"
-    ]
-   ],
-   "zh": "今天的單字好用又好記。"
-  },
-  {
-   "paras": [
-    [
-     "summer夏天 best最好的 train訓練 fan粉絲"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Which Olympics were last year?"
-    ],
-    [
-     "a.",
-     "The Summer Olympics"
-    ],
-    [
-     "b.",
-     "The Winter Olympics"
-    ],
-    [
-     "c.",
-     "The Spring Olympics"
-    ],
-    [
-     "2.",
-     "What is the new kind of Olympics for?"
-    ],
-    [
-     "a.",
-     "Sports"
-    ],
-    [
-     "b.",
-     "English"
-    ],
-    [
-     "c.",
-     "Training"
-    ],
-    [
-     "3.",
-     "Who can take part in the new kind of Olympics?"
-    ],
-    [
-     "a.",
-     "The best learners' fans"
-    ],
-    [
-     "b.",
-     "Country Olympics winners"
-    ],
-    [
-     "c.",
-     "Winter Olympic athletes"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "世界英語大賽會是怎樣的比賽呢? 實在讓人很好奇。",
+  "items": [
+   {
+    "word": "summer",
+    "zh": "夏天",
+    "ex": [
+     {
+      "en": "I'm taking part in an English competition this summer.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我要參加今年夏天的英語比賽。"
+     },
+     {
+      "en": "Really? That's so cool!",
+      "zh": "真的嗎?好酷喔!"
+     },
+     {
+      "en": "So what's your goal?",
+      "zh": "所以你的目標是什麼?"
+     }
+    ]
+   },
+   {
+    "word": "best",
+    "zh": "最好的",
+    "ex": [
+     {
+      "en": "To win the first prize, of course!",
+      "zh": "當然是拿第一名啦!"
+     },
+     {
+      "en": "But the first prize in what?",
+      "zh": "什麼的第一名呢?"
+     },
+     {
+      "en": "The best English speaker in the world.",
+      "zh": "全世界最佳英語演講者。"
+     }
+    ]
+   },
+   {
+    "word": "train",
+    "zh": "訓練",
+    "ex": [
+     {
+      "en": "How do you plan to train yourself?",
+      "zh": "你打算怎麼訓練自己?"
+     },
+     {
+      "en": "By speaking to you!",
+      "zh": "就對著你講。"
+     },
+     {
+      "en": "No, spare me.",
+      "zh": "不，饒了我吧。"
+     }
+    ]
+   },
+   {
+    "word": "fan",
+    "zh": "粉絲",
+    "ex": [
+     {
+      "en": "Didn't you say you're my biggest fan?",
+      "zh": "你不是說你是我最大的粉絲?"
+     },
+     {
+      "en": "I said no such thing!",
+      "zh": "我才沒說過這種話!"
+     },
+     {
+      "en": "Please, I can't win without you.",
+      "zh": "拜託，沒有你我不能贏。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字好用又好記。"
+     },
+     {
+      "en": "summer",
+      "zh": "夏天 best最好的 train訓練 fan粉絲"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "A New Kind of Olympics Is Coming",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250422NK.mp3"
+ "quiz": [
+  {
+   "q": "Which Olympics were last year?",
+   "opts": [
+    "The Summer Olympics",
+    "The Winter Olympics",
+    "The Spring Olympics"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the new kind of Olympics for?",
+   "opts": [
+    "Sports",
+    "English",
+    "Training"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who can take part in the new kind of Olympics?",
+   "opts": [
+    "The best learners' fans",
+    "Country Olympics winners",
+    "Winter Olympic athletes"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

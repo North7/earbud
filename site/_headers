@@ -1,4 +1,10 @@
-/data/*
-  Cache-Control: public, max-age=300
+/
+  Cache-Control: no-cache
 /index.html
+  Cache-Control: no-cache
+/version.json
+  Cache-Control: no-store
+/manifest.webmanifest
+  Cache-Control: no-cache
+/data/*
   Cache-Control: public, max-age=300

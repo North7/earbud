@@ -1,10 +1,12 @@
 {
  "date": "2025-12-31",
- "title": "Fireworks for the New Year",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113275714/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-30%2Ffb00e28a-7607-3c7b-d7ba-8e154b753bd3.mp3",
  "dur": 325,
  "zh": "今晚是跨年夜！明天就是嶄新的一年了！ 台北今晚有一場超大的跨年派對，有好幾千人要參加！除了會有很多藝人出席，也會有好聽的音樂。最棒的是，台北 101 會有漂亮的煙火秀！",
  "en": "It is New Year’s Eve! Tomorrow is a new year! Taipei is having a big New Year's Eve party tonight. Thousands of people are going! There will be famous people and great music. And Taipei 101 will have beautiful fireworks!",
+ "rssTitle": "Fireworks for the New Year",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251230NK.mp3",
+ "title": "Fireworks for the New Year",
  "story": [
   {
    "paras": [
@@ -95,152 +97,116 @@
     [
      "Enjoy Taipei 101's famous fireworks tonight!",
      "See you next year!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "台北101的跨年煙火，每年都有新花樣，慶祝新年。"
-  },
-  {
-   "paras": [
-    [
-     "1. color 顏色。"
-    ],
-    [
-     "I love fireworks! 我喜歡煙火!",
-     "You feel the whole world is"
-    ]
-   ],
-   "zh": "celebrating!你會覺得整個世界都在慶祝!"
-  },
-  {
-   "paras": [
-    [
-     "I love the shining colors in the night sky.我喜歡夜空中亮晶晶的顏色。"
-    ]
-   ],
-   "zh": "2. red 紅色，green 綠色。"
-  },
-  {
-   "paras": [
-    [
-     "Colors like red and green.比如說紅色跟綠色。"
-    ],
-    [
-     "3.",
-     "New Year's Eve 除夕。"
-    ],
-    [
-     "Why do we only have fireworks shows on New Year's"
-    ]
-   ],
-   "zh": "Eve?為什麼我們只有除夕放煙火?"
-  },
-  {
-   "paras": [
-    [
-     "That's not true.",
-     "We have that on Valentine's Day too.不對，情人節也放。"
-    ],
-    [
-     "4. more than 比較多。"
-    ],
-    [
-     "We should have more than 2 fireworks shows a year. 應該比一年放兩次多。Let's"
-    ],
-    [
-     "have it every weekend! 我們來每個周末都放吧!"
-    ],
-    [
-     "Yeah, when you become the mayor. 好啊，你當了市長之後。"
-    ]
-   ],
-   "zh": "你是不是已經記住今天的單字? color顏色 red紅色，green綠色 New Year's"
-  },
-  {
-   "paras": [
-    [
-     "Eve除夕 more than比較多"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What were the first fireworks made of?"
-    ],
-    [
-     "a.",
-     "Bamboo"
-    ],
-    [
-     "b.",
-     "China"
-    ],
-    [
-     "c.",
-     "Colors"
-    ],
-    [
-     "2.",
-     "What did fireworks get in Europe?"
-    ],
-    [
-     "a.",
-     "A grand opening"
-    ],
-    [
-     "b.",
-     "Orange"
-    ],
-    [
-     "c.",
-     "New colors"
-    ],
-    [
-     "3.",
-     "How many fireworks did Taipei 101's show have 15 years ago?"
-    ],
-    [
-     "a.",
-     "9,000"
-    ],
-    [
-     "b.",
-     "16,000"
-    ],
-    [
-     "c.",
-     "30,000"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "台北101的跨年煙火，每年都有新花樣，慶祝新年。",
+  "items": [
+   {
+    "word": "color",
+    "zh": "顏色",
+    "ex": [
+     {
+      "en": "I love fireworks!",
+      "zh": "我喜歡煙火! You feel the whole world is"
+     },
+     {
+      "en": "celebrating!",
+      "zh": "你會覺得整個世界都在慶祝!"
+     },
+     {
+      "en": "I love the shining colors in the night sky.",
+      "zh": "我喜歡夜空中亮晶晶的顏色。"
+     }
+    ]
+   },
+   {
+    "word": "red",
+    "zh": "紅色，green 綠色",
+    "ex": [
+     {
+      "en": "Colors like red and green.",
+      "zh": "比如說紅色跟綠色。"
+     }
+    ]
+   },
+   {
+    "word": "New Year's Eve",
+    "zh": "除夕",
+    "ex": [
+     {
+      "en": "Why do we only have fireworks shows on New Year's",
+      "zh": ""
+     },
+     {
+      "en": "Eve?",
+      "zh": "為什麼我們只有除夕放煙火?"
+     },
+     {
+      "en": "That's not true. We have that on Valentine's Day too.",
+      "zh": "不對，情人節也放。"
+     }
+    ]
+   },
+   {
+    "word": "more than",
+    "zh": "比較多",
+    "ex": [
+     {
+      "en": "We should have more than 2 fireworks shows a year.",
+      "zh": "應該比一年放兩次多。Let's"
+     },
+     {
+      "en": "have it every weekend!",
+      "zh": "我們來每個周末都放吧!"
+     },
+     {
+      "en": "Yeah, when you become the mayor.",
+      "zh": "好啊，你當了市長之後。"
+     },
+     {
+      "en": "",
+      "zh": "你是不是已經記住今天的單字? color顏色 red紅色，green綠色 New Year's"
+     },
+     {
+      "en": "Eve",
+      "zh": "除夕 more than比較多"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Fireworks for the New Year",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251230NK.mp3"
+ "quiz": [
+  {
+   "q": "What were the first fireworks made of?",
+   "opts": [
+    "Bamboo",
+    "China",
+    "Colors"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did fireworks get in Europe?",
+   "opts": [
+    "A grand opening",
+    "Orange",
+    "New colors"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many fireworks did Taipei 101's show have 15 years ago?",
+   "opts": [
+    "9,000",
+    "16,000",
+    "30,000"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2026-07-22",
- "title": "Grandma in the Baseball Game",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/123113290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-21%2Fbae0225a-eb09-7540-eb42-42d2d871015a.mp3",
  "dur": 340,
  "zh": "阿嬤通常都在做什麼？ 在台灣，有一位阿嬤參加了一場棒球賽，但她不是觀眾，而是場上的球星！",
  "en": "What do you think grandmas do? Well, in Taiwan, one grandma went to a baseball game. But she did not watch it. She was the star!",
+ "rssTitle": "Grandma in the Baseball Game",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260721NK.mp3",
+ "title": "Grandma in the Baseball Game",
  "story": [
   {
    "paras": [
@@ -112,8 +114,73 @@
   }
  ],
  "vocab": {
-  "intro": "老阿嬤喜歡熱鬧的球賽，也喜歡新鮮的挑戰。1) baseball game 棒球賽。Did you hear the story about this grandma? 你有沒有聽說阿嬤的故事?She threw the first ball for a baseball game! 她在棒球比賽開球!She was 90! 她九十歲!2) dance 跳舞。Hmmm…I hope I can do that when I turn 90.我希望我九十歲也可以辦到。You don’t even watch baseball games! 你根本不看棒球!Good point. I hope I can still dance when I’m 90.說得對，那我希望九十歲還能跳舞。3) cheerleader 啦啦隊。Just like those Korean cheerleaders? 就像那些韓國啦啦隊?No way, I can’t even move that fast now.不行，我現在都沒辦法跳那麼快。4) famous 有名的。You might become famous! 你可能變成名人!Yeah, for breaking my bones.對，因為摔斷骨頭而成名。來一起讀單字。baseball game棒球賽 dance跳舞cheerleader啦啦隊 famous有名的",
-  "items": []
+  "intro": "老阿嬤喜歡熱鬧的球賽，也喜歡新鮮的挑戰。",
+  "items": [
+   {
+    "word": "baseball game",
+    "zh": "棒球賽",
+    "ex": [
+     {
+      "en": "Did you hear the story about this grandma?",
+      "zh": "你有沒有聽說阿嬤的故事?"
+     },
+     {
+      "en": "She threw the first ball for a baseball game!",
+      "zh": "她在棒球比賽開球!"
+     },
+     {
+      "en": "She was 90!",
+      "zh": "她九十歲!"
+     }
+    ]
+   },
+   {
+    "word": "dance",
+    "zh": "跳舞",
+    "ex": [
+     {
+      "en": "Hmmm…I hope I can do that when I turn 90.",
+      "zh": "我希望我九十歲也可以辦到。"
+     },
+     {
+      "en": "You don’t even watch baseball games!",
+      "zh": "你根本不看棒球!"
+     },
+     {
+      "en": "Good point. I hope I can still dance when I’m 90.",
+      "zh": "說得對，那我希望九十歲還能跳舞。"
+     }
+    ]
+   },
+   {
+    "word": "cheerleader",
+    "zh": "啦啦隊。Just like those Korean cheerleaders? 就像那些韓國啦啦隊?",
+    "ex": [
+     {
+      "en": "No way, I can’t even move that fast now.",
+      "zh": "不行，我現在都沒辦法跳那麼快。"
+     }
+    ]
+   },
+   {
+    "word": "famous",
+    "zh": "有名的",
+    "ex": [
+     {
+      "en": "You might become famous!",
+      "zh": "你可能變成名人!"
+     },
+     {
+      "en": "Yeah, for breaking my bones.",
+      "zh": "對，因為摔斷骨頭而成名。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。baseball game棒球賽 dance跳舞cheerleader啦啦隊 famous有名的"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -144,6 +211,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Grandma in the Baseball Game",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260721NK.mp3"
+ "show": "nfk"
 }

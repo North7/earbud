@@ -1,10 +1,12 @@
 {
  "date": "2025-04-16",
- "title": "Ang Lee Wins Special Award",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101317700/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-15%2F2fc96fb2-6161-6ccf-b16d-49ed8e683329.mp3",
  "dur": 310,
  "zh": "實現夢想很不容易，出生台灣的李安，努力實現夢想，成為世界有名的大導演!",
  "en": "Everybody has dreams. But not everyone can make their dream come true. Ang Lee is a Taiwanese movie director. He made his dream come true.",
+ "rssTitle": "Ang Lee Wins Special Award",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250415NK.mp3",
+ "title": "Ang Lee Wins Special Award",
  "story": [
   {
    "paras": [
@@ -95,8 +97,89 @@
   }
  ],
  "vocab": {
-  "intro": "台灣出生的電影導演李安，最近榮獲大獎。1) life 人生。Have you ever watched Life of Pi? 你有沒有看過少年Pi的奇幻漂流?No, is it good? 沒有，好看嗎?I find it very interesting. 我覺得它很有趣。2) movie 電影。It's a strange movie. 它是很奇特的電影。It's very different. 很不一樣。It's about a boy and a tiger, right? 它是講一個男孩跟一頭老虎，對嗎?3) angry 生氣的。Yeah, and the tiger sometimes gets angry. 對，那頭老虎有時候會生氣So the angry tiger ate the boy. 所以生氣的老虎把男孩吃掉了。No! Go watch it yourself. 沒有! 你自己去看。4) win 贏得。Ang Lee won the Best Director Oscar for it. 李安因為這部電影拿到奧斯卡最佳導演獎。Oh, I love Ang Lee! 我好喜歡李安。Me too. 我也是。你有看過大導演李安的作品嗎?life人生 movie電影 angry生氣的 win贏得",
-  "items": []
+  "intro": "台灣出生的電影導演李安，最近榮獲大獎。",
+  "items": [
+   {
+    "word": "life",
+    "zh": "人生",
+    "ex": [
+     {
+      "en": "Have you ever watched Life of Pi?",
+      "zh": "你有沒有看過少年Pi的奇幻漂流?"
+     },
+     {
+      "en": "No, is it good?",
+      "zh": "沒有，好看嗎?"
+     },
+     {
+      "en": "I find it very interesting.",
+      "zh": "我覺得它很有趣。"
+     }
+    ]
+   },
+   {
+    "word": "movie",
+    "zh": "電影",
+    "ex": [
+     {
+      "en": "It's a strange movie.",
+      "zh": "它是很奇特的電影。"
+     },
+     {
+      "en": "It's very different.",
+      "zh": "很不一樣。"
+     },
+     {
+      "en": "It's about a boy and a tiger, right?",
+      "zh": "它是講一個男孩跟一頭老虎，對嗎?"
+     }
+    ]
+   },
+   {
+    "word": "angry",
+    "zh": "生氣的",
+    "ex": [
+     {
+      "en": "Yeah, and the tiger sometimes gets angry.",
+      "zh": "對，那頭老虎有時候會生氣"
+     },
+     {
+      "en": "So the angry tiger ate the boy.",
+      "zh": "所以生氣的老虎把男孩吃掉了。"
+     },
+     {
+      "en": "No! Go watch it yourself.",
+      "zh": "沒有! 你自己去看。"
+     }
+    ]
+   },
+   {
+    "word": "win",
+    "zh": "贏得",
+    "ex": [
+     {
+      "en": "Ang Lee won the Best Director Oscar for it.",
+      "zh": "李安因為這部電影拿到奧斯卡最佳導演獎。"
+     },
+     {
+      "en": "Oh, I love Ang Lee!",
+      "zh": "我好喜歡李安。"
+     },
+     {
+      "en": "Me too.",
+      "zh": "我也是。"
+     },
+     {
+      "en": "",
+      "zh": "你有看過大導演李安的作品嗎?"
+     },
+     {
+      "en": "life",
+      "zh": "人生 movie電影 angry生氣的 win贏得"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -127,6 +210,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Ang Lee Wins Special Award",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250415NK.mp3"
+ "show": "nfk"
 }

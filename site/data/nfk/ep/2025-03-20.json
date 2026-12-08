@@ -1,10 +1,12 @@
 {
  "date": "2025-03-20",
- "title": "Teaching Taiwanese with Stories",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100076922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-19%2F1d53a22f-bea3-bb57-b64a-7df25f5191f1.mp3",
  "dur": 308,
  "zh": "今天是個特別的日子... 世界說故事日!",
  "en": "Today is World Storytelling Day!",
+ "rssTitle": "Teaching Taiwanese with Stories",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250319NK.mp3",
+ "title": "Teaching Taiwanese with Stories",
  "story": [
   {
    "paras": [
@@ -95,139 +97,112 @@
     [
      "kids have a great time!",
      "They learn some Taiwanese, too!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這位女士走遍各地，用生動活潑的台語，講故事給小學生聽。"
-  },
-  {
-   "paras": [
-    [
-     "1. storyteller 說故事的人。"
-    ],
-    [
-     "My mom was a very good storyteller. 我媽媽很會說故事。"
-    ],
-    [
-     "I learned so much from her. 我從她那裏知道好多。"
-    ],
-    [
-     "2. tell 告訴。"
-    ],
-    [
-     "What stories did she tell you? 她跟你說什麼故事呢?"
-    ],
-    [
-     "About her family and memories of war. 有關她的家人還有戰爭的回憶。"
-    ],
-    [
-     "3. read 閱讀。"
-    ],
-    [
-     "My parents didn't tell me much.我爸媽很少跟我講什麼。"
-    ],
-    [
-     "I learned about the world from reading books.我都是從看書認識世界。"
-    ],
-    [
-     "4.",
-     "Internet 網路。"
-    ],
-    [
-     "Children today don't read anymore.這年頭小孩不看書了。"
-    ],
-    [
-     "I know.",
-     "They prefer to watch things on the"
-    ]
-   ],
-   "zh": "Internet.我知道。他們比較喜歡在網路上看東西。你喜歡自己看書還是看YouTube呢? 來讀今天的單字。"
-  },
-  {
-   "paras": [
-    [
-     "storyteller說故事的人 tell告訴 read閱讀 Internet網路"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What day is today?"
-    ],
-    [
-     "a.",
-     "World Storytelling Day"
-    ],
-    [
-     "b.",
-     "World Story Day"
-    ],
-    [
-     "c.",
-     "World Book Day"
-    ],
-    [
-     "2.",
-     "What is storytelling good for?"
-    ],
-    [
-     "a.",
-     "Reading"
-    ],
-    [
-     "b.",
-     "Teaching"
-    ],
-    [
-     "c.",
-     "Writing"
-    ],
-    [
-     "3.",
-     "How many elementary schools does the storyteller want to visit?"
-    ],
-    [
-     "a.",
-     "Ten"
-    ],
-    [
-     "b.",
-     "One hundred"
-    ],
-    [
-     "c.",
-     "One thousand"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這位女士走遍各地，用生動活潑的台語，講故事給小學生聽。",
+  "items": [
+   {
+    "word": "storyteller",
+    "zh": "說故事的人",
+    "ex": [
+     {
+      "en": "My mom was a very good storyteller.",
+      "zh": "我媽媽很會說故事。"
+     },
+     {
+      "en": "I learned so much from her.",
+      "zh": "我從她那裏知道好多。"
+     }
+    ]
+   },
+   {
+    "word": "tell",
+    "zh": "告訴",
+    "ex": [
+     {
+      "en": "What stories did she tell you?",
+      "zh": "她跟你說什麼故事呢?"
+     },
+     {
+      "en": "About her family and memories of war.",
+      "zh": "有關她的家人還有戰爭的回憶。"
+     }
+    ]
+   },
+   {
+    "word": "read",
+    "zh": "閱讀",
+    "ex": [
+     {
+      "en": "My parents didn't tell me much.",
+      "zh": "我爸媽很少跟我講什麼。"
+     },
+     {
+      "en": "I learned about the world from reading books.",
+      "zh": "我都是從看書認識世界。"
+     }
+    ]
+   },
+   {
+    "word": "Internet",
+    "zh": "網路",
+    "ex": [
+     {
+      "en": "Children today don't read anymore.",
+      "zh": "這年頭小孩不看書了。"
+     },
+     {
+      "en": "I know. They prefer to watch things on the",
+      "zh": ""
+     },
+     {
+      "en": "Internet.",
+      "zh": "我知道。他們比較喜歡在網路上看東西。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡自己看書還是看YouTube呢? 來讀今天的單字。"
+     },
+     {
+      "en": "storyteller",
+      "zh": "說故事的人 tell告訴 read閱讀 Internet網路"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Teaching Taiwanese with Stories",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250319NK.mp3"
+ "quiz": [
+  {
+   "q": "What day is today?",
+   "opts": [
+    "World Storytelling Day",
+    "World Story Day",
+    "World Book Day"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is storytelling good for?",
+   "opts": [
+    "Reading",
+    "Teaching",
+    "Writing"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How many elementary schools does the storyteller want to visit?",
+   "opts": [
+    "Ten",
+    "One hundred",
+    "One thousand"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2024-12-24",
- "title": "Taiwanese Wins the Triple Crown of Open Water Swimming",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96180973/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-23%2Fce252eea-9d54-737c-ff6a-64fcb7dbb8ce.mp3",
  "dur": 330,
  "zh": "「如果失敗了，就要一直試到成功!」意思是如果你想要完成一件事的話，就要努力堅持下去!",
  "en": "Taiwanese Wins the Triple Crown of Open Water Swimming \"If at first you don't succeed, try, try again.\" This means when you want something very much, keep going! Never give up!",
+ "rssTitle": "Taiwanese Wins the Triple Crown of Open Water Swimming",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241223NK.mp3",
+ "title": "Taiwanese Wins the Triple Crown of Open Water Swimming",
  "story": [
   {
    "paras": [
@@ -98,149 +100,120 @@
     ],
     [
      "be like Hsu and never give up!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "許汶而以堅忍不拔的精神，贏得三冠王的殊榮。"
-  },
-  {
-   "paras": [
-    [
-     "1. swim 游泳。"
-    ],
-    [
-     "What's the matter? 妳怎麼了?"
-    ],
-    [
-     "You look pale.你臉色發白。"
-    ],
-    [
-     "I'm so tired! 我好累!"
-    ],
-    [
-     "I ran 3,000 meters and then swam for an hour. 我跑了三千公尺，還游泳一個鐘頭。"
-    ],
-    [
-     "In one day?",
-     "That's too much. 在一天之內嗎? 那太多了。"
-    ],
-    [
-     "2. give up 放棄。"
-    ],
-    [
-     "Didn't you tell me not to give up? 你不是告訴我不要放棄?"
-    ],
-    [
-     "So I decided to finish it. 所以我決定做完。"
-    ],
-    [
-     "3. stop 停止。"
-    ]
-   ],
-   "zh": "You did. 你是做到了。"
-  },
-  {
-   "paras": [
-    [
-     "But too much exercise can hurt you. 但是運動太多也有可能造成傷害。You need to"
-    ]
-   ],
-   "zh": "know when to stop.你得知道什麼時候叫停。"
-  },
-  {
-   "paras": [
-    [
-     "4. finish 完成。"
-    ],
-    [
-     "Just finish 40 minutes of swimming tomorrow. 明天完成四十分鐘游泳就可以了。"
-    ],
-    [
-     "Do you know how to swim?"
-    ],
-    [
-     "swim游泳 give up放棄 stop停止 finish完成"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where do open swimmers swim?"
-    ],
-    [
-     "a.",
-     "Pools"
-    ],
-    [
-     "b.",
-     "Baths"
-    ],
-    [
-     "c.",
-     "Seas"
-    ],
-    [
-     "2.",
-     "What was Hsu's fastest swim time?"
-    ],
-    [
-     "a.",
-     "9 hours"
-    ],
-    [
-     "b.",
-     "12 hours"
-    ],
-    [
-     "c.",
-     "13 hours"
-    ],
-    [
-     "3.",
-     "Which swim was from England to France?"
-    ],
-    [
-     "a.",
-     "The first swim"
-    ],
-    [
-     "b.",
-     "The second swim"
-    ],
-    [
-     "c.",
-     "The third swim"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "許汶而以堅忍不拔的精神，贏得三冠王的殊榮。",
+  "items": [
+   {
+    "word": "swim",
+    "zh": "游泳",
+    "ex": [
+     {
+      "en": "What's the matter?",
+      "zh": "妳怎麼了?"
+     },
+     {
+      "en": "You look pale.",
+      "zh": "你臉色發白。"
+     },
+     {
+      "en": "I'm so tired!",
+      "zh": "我好累!"
+     },
+     {
+      "en": "I ran 3,000 meters and then swam for an hour.",
+      "zh": "我跑了三千公尺，還游泳一個鐘頭。"
+     },
+     {
+      "en": "In one day? That's too much.",
+      "zh": "在一天之內嗎? 那太多了。"
+     }
+    ]
+   },
+   {
+    "word": "give up",
+    "zh": "放棄",
+    "ex": [
+     {
+      "en": "Didn't you tell me not to give up?",
+      "zh": "你不是告訴我不要放棄?"
+     },
+     {
+      "en": "So I decided to finish it.",
+      "zh": "所以我決定做完。"
+     }
+    ]
+   },
+   {
+    "word": "stop",
+    "zh": "停止",
+    "ex": [
+     {
+      "en": "You did.",
+      "zh": "你是做到了。"
+     },
+     {
+      "en": "But too much exercise can hurt you.",
+      "zh": "但是運動太多也有可能造成傷害。You need to"
+     },
+     {
+      "en": "know when to stop.",
+      "zh": "你得知道什麼時候叫停。"
+     }
+    ]
+   },
+   {
+    "word": "finish",
+    "zh": "完成",
+    "ex": [
+     {
+      "en": "Just finish 40 minutes of swimming tomorrow.",
+      "zh": "明天完成四十分鐘游泳就可以了。"
+     },
+     {
+      "en": "Do you know how to swim?",
+      "zh": ""
+     },
+     {
+      "en": "swim",
+      "zh": "游泳 give up放棄 stop停止 finish完成"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Taiwanese Wins the Triple Crown of Open Water Swimming",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241223NK.mp3"
+ "quiz": [
+  {
+   "q": "Where do open swimmers swim?",
+   "opts": [
+    "Pools",
+    "Baths",
+    "Seas"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What was Hsu's fastest swim time?",
+   "opts": [
+    "9 hours",
+    "12 hours",
+    "13 hours"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which swim was from England to France?",
+   "opts": [
+    "The first swim",
+    "The second swim",
+    "The third swim"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

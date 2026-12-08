@@ -1,10 +1,12 @@
 {
  "date": "2025-02-24",
- "title": "Mom Throws Away Comic Books",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/98812118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-21%2F2788f12a-f3eb-35c5-c661-3024c3976296.mp3",
  "dur": 324,
  "zh": "有一個媽媽和非常愛看漫畫書的兒子住在一起，她兒子收藏了很多老漫畫書。",
  "en": "A mom lives with her son. He likes comic books. He has lots of them. Many are old.",
+ "rssTitle": "Mom Throws Away Comic Books",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250221NK.mp3",
+ "title": "Mom Throws Away Comic Books",
  "story": [
   {
    "paras": [
@@ -124,151 +126,124 @@
     ],
     [
      "Narrator: MOM!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "媽媽扔掉了髒兮兮的舊漫畫書，結果必須賠錢。"
-  },
-  {
-   "paras": [
-    [
-     "1. smelly 臭臭的。"
-    ],
-    [
-     "Ugh!",
-     "This box is wet and smelly! 這個盒子是濕的，還有臭味。"
-    ],
-    [
-     "What's inside? 裡面是什麼?"
-    ],
-    [
-     "Just some old food, I guess. 我猜是一些舊的食物。"
-    ],
-    [
-     "2. throw away 扔掉。"
-    ],
-    [
-     "Yuck!",
-     "There's mold on the food! 好噁，上面長黴了!"
-    ],
-    [
-     "Sorry, I should throw it away. 對不起，我應該把它扔掉的。"
-    ],
-    [
-     "You should! 你應該。"
-    ],
-    [
-     "3. maybe 也許。"
-    ],
-    [
-     "When did you buy it? 你什麼時候買的?"
-    ],
-    [
-     "I forgot.",
-     "Maybe last week. 忘記了，也許是上星期。"
-    ],
-    [
-     "I believe it's older than a week. 我想比一個星期久。"
-    ]
-   ],
-   "zh": "4. again 再一次。"
-  },
-  {
-   "paras": [
-    [
-     "I won't buy it again. 我不會再買了。"
-    ],
-    [
-     "No, you can still buy it. 不，你可以再買。"
-    ]
-   ],
-   "zh": "But eat it soon. 但是要趕快吃掉。來一起讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "smelly臭臭的 throw away扔掉 maybe也許 again再一次"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What did the mom want her son to do?"
-    ],
-    [
-     "a.",
-     "Make a mess"
-    ],
-    [
-     "b.",
-     "Get angry"
-    ],
-    [
-     "c.",
-     "Clean up"
-    ],
-    [
-     "2.",
-     "What does the son like?"
-    ],
-    [
-     "a.",
-     "Moldy books"
-    ],
-    [
-     "b.",
-     "Comic books"
-    ],
-    [
-     "c.",
-     "Smelly books"
-    ],
-    [
-     "3.",
-     "What happened to some of the comic books?"
-    ],
-    [
-     "a.",
-     "The son took them to a bookstore."
-    ],
-    [
-     "b.",
-     "The mom and son read them."
-    ],
-    [
-     "c.",
-     "The mom threw them away."
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "媽媽扔掉了髒兮兮的舊漫畫書，結果必須賠錢。",
+  "items": [
+   {
+    "word": "smelly",
+    "zh": "臭臭的",
+    "ex": [
+     {
+      "en": "Ugh! This box is wet and smelly!",
+      "zh": "這個盒子是濕的，還有臭味。"
+     },
+     {
+      "en": "What's inside?",
+      "zh": "裡面是什麼?"
+     },
+     {
+      "en": "Just some old food, I guess.",
+      "zh": "我猜是一些舊的食物。"
+     }
+    ]
+   },
+   {
+    "word": "throw away",
+    "zh": "扔掉",
+    "ex": [
+     {
+      "en": "Yuck! There's mold on the food!",
+      "zh": "好噁，上面長黴了!"
+     },
+     {
+      "en": "Sorry, I should throw it away.",
+      "zh": "對不起，我應該把它扔掉的。"
+     },
+     {
+      "en": "You should!",
+      "zh": "你應該。"
+     }
+    ]
+   },
+   {
+    "word": "maybe",
+    "zh": "也許",
+    "ex": [
+     {
+      "en": "When did you buy it?",
+      "zh": "你什麼時候買的?"
+     },
+     {
+      "en": "I forgot. Maybe last week.",
+      "zh": "忘記了，也許是上星期。"
+     },
+     {
+      "en": "I believe it's older than a week.",
+      "zh": "我想比一個星期久。"
+     }
+    ]
+   },
+   {
+    "word": "again",
+    "zh": "再一次",
+    "ex": [
+     {
+      "en": "I won't buy it again.",
+      "zh": "我不會再買了。"
+     },
+     {
+      "en": "No, you can still buy it.",
+      "zh": "不，你可以再買。"
+     },
+     {
+      "en": "But eat it soon.",
+      "zh": "但是要趕快吃掉。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "smelly",
+      "zh": "臭臭的 throw away扔掉 maybe也許 again再一次"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Mom Throws Away Comic Books",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250221NK.mp3"
+ "quiz": [
+  {
+   "q": "What did the mom want her son to do?",
+   "opts": [
+    "Make a mess",
+    "Get angry",
+    "Clean up"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What does the son like?",
+   "opts": [
+    "Moldy books",
+    "Comic books",
+    "Smelly books"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What happened to some of the comic books?",
+   "opts": [
+    "The son took them to a bookstore.",
+    "The mom and son read them.",
+    "The mom threw them away."
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

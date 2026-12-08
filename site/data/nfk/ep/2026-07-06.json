@@ -1,10 +1,12 @@
 {
  "date": "2026-07-06",
- "title": "Little Dark Chocolate Might Be Good for You",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122332032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-3%2F73e3c378-fa1a-5a98-449c-273127d03ae1.mp3",
  "dur": 330,
  "zh": "你可知道，我們身體的年齡可能會比實際年齡年輕或者年老呢? 身體年齡從細胞衰退的程度可以看出來。那麼科學家怎麼知道細胞正在衰退呢？",
  "en": "Did you know our bodies can be younger or older than we are? Maybe you are ten, but your body is twelve! Our bodies' age shows how worn out our cells are. How do scientists know they are wearing out?",
+ "rssTitle": "A Little Dark Chocolate Might Be Good for You",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260703NK.mp3",
+ "title": "Little Dark Chocolate Might Be Good for You",
  "story": [
   {
    "paras": [
@@ -87,8 +89,69 @@
   }
  ],
  "vocab": {
-  "intro": "科學家正在研究，如何讓人體老化的速度變慢。1) younger 比較年輕。Look at this photo of me when I was younger. 你看我比較年輕時的照片。Wow, you look so different! 哇，你看起來很不一樣!2) longer 比較長。How so? 怎麼說?Your hair was longer, 頭髮比較長，and you looked like a teenager! 而且看起來才十幾歲!Come on, I wasn’t that young! 好啦，沒那麼年輕!3) wear out 變弱，或是衰退。Hey, you don’t look old now. 你現在看起來也並不老!But I feel worn out all the time. 但是我經常覺得好累。You just need a vacation. 你只是需要去度假。4) body 身體。Definitely! It’ll be good for my body and soul. 一定要的! 對我的身體和靈魂都有好處!今天你學到哪些單字? younger比較年輕    longer比較長    wear out變弱，衰退    body身體",
-  "items": []
+  "intro": "科學家正在研究，如何讓人體老化的速度變慢。",
+  "items": [
+   {
+    "word": "younger",
+    "zh": "比較年輕",
+    "ex": [
+     {
+      "en": "Look at this photo of me when I was younger.",
+      "zh": "你看我比較年輕時的照片。Wow, you look so different! 哇，你看起來很不一樣!"
+     }
+    ]
+   },
+   {
+    "word": "longer",
+    "zh": "比較長",
+    "ex": [
+     {
+      "en": "How so?",
+      "zh": "怎麼說?"
+     },
+     {
+      "en": "Your hair was longer,",
+      "zh": "頭髮比較長，and you looked like a teenager! 而且看起來才十幾歲!"
+     },
+     {
+      "en": "Come on, I wasn’t that young!",
+      "zh": "好啦，沒那麼年輕!"
+     }
+    ]
+   },
+   {
+    "word": "wear out",
+    "zh": "變弱，或是衰退",
+    "ex": [
+     {
+      "en": "Hey, you don’t look old now.",
+      "zh": "你現在看起來也並不老!"
+     },
+     {
+      "en": "But I feel worn out all the time.",
+      "zh": "但是我經常覺得好累。"
+     },
+     {
+      "en": "You just need a vacation.",
+      "zh": "你只是需要去度假。"
+     }
+    ]
+   },
+   {
+    "word": "body",
+    "zh": "身體",
+    "ex": [
+     {
+      "en": "Definitely! It’ll be good for my body and soul.",
+      "zh": "一定要的! 對我的身體和靈魂都有好處!"
+     },
+     {
+      "en": "",
+      "zh": "今天你學到哪些單字? younger比較年輕    longer比較長    wear out變弱，衰退    body身體"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -119,6 +182,5 @@
    "a": 2
   }
  ],
- "rssTitle": "A Little Dark Chocolate Might Be Good for You",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260703NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-06-24",
- "title": "A Day To Play Taiwan’s Indigenous Sports",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104509482/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-23%2F4624d378-e80f-830b-f52d-20f3db3214f5.mp3",
  "dur": 315,
  "zh": "台灣很喜歡運動，我們去年贏得世界棒球十二強，今年還舉辦世狀運!",
  "en": "Taiwan loves sports! We won the WBSC Premier12 last year! The World Masters Games were here this year.",
+ "rssTitle": "A Day To Play Taiwan’s Indigenous Sports",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250623NK.mp3",
+ "title": "A Day To Play Taiwan’s Indigenous Sports",
  "story": [
   {
    "paras": [
@@ -97,155 +99,129 @@
     ]
    ],
    "zh": "大家玩得很開心之外，也更認識這些運動，將它們傳承下去!"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "原住民的運動項目，跟一般的球類或是田徑很不一樣。"
-  },
-  {
-   "paras": [
-    [
-     "1.",
-     "Indigenous 原住民的。"
-    ],
-    [
-     "Have you ever tried walking with something on your head?"
-    ]
-   ],
-   "zh": "你有試過在頭上頂個東西走路嗎?No, it’ll fall. 沒有，它會掉下來。"
-  },
-  {
-   "paras": [
-    [
-     "Indigenous people can do it. 原住民可以。"
-    ]
-   ],
-   "zh": "It’s a sport. 它是一種運動。2. heavy 沉重的。"
-  },
-  {
-   "paras": [
-    [
-     "So they just ran with something heavy on their heads?"
-    ]
-   ],
-   "zh": "所以他們就頭頂重重的東西賽跑?"
-  },
-  {
-   "paras": [
-    [
-     "Yeah, wouldn't it be fun? 是啊，會很好玩吧?"
-    ],
-    [
-     "3. wood 木頭。"
-    ],
-    [
-     "It would be fun to watch. 會很好看。"
-    ],
-    [
-     "Here’s another sporting event. 這裡還有另外一種運動。"
-    ],
-    [
-     "A wood sawing race. 鋸木頭比賽。"
-    ],
-    [
-     "4. win 贏。"
-    ],
-    [
-     "Oh, that’s my kind of sport! 那我就會了。"
-    ],
-    [
-     "You know how to saw wood? 你會鋸木頭?"
-    ]
-   ],
-   "zh": "No, but I know I’ll win. 不會，但我知道我會贏。來讀今天的單字。"
-  },
-  {
-   "paras": [
-    [
-     "Indigenous原住民的 heavy沉重的 wood木頭 win贏"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What did Taiwan win last year?"
-    ],
-    [
-     "a.",
-     "The World Masters Games"
-    ],
-    [
-     "b.",
-     "The WBSC Premier12"
-    ],
-    [
-     "c.",
-     "The FIFA World Cup"
-    ],
-    [
-     "2.",
-     "Where did students play Taiwan’s Indigenous sports that day?"
-    ],
-    [
-     "a.",
-     "At a sports day"
-    ],
-    [
-     "b.",
-     "In a classroom"
-    ],
-    [
-     "c.",
-     "At the National Indigenous Games"
-    ],
-    [
-     "3.",
-     "What is not an Indigenous sport in Taiwan?"
-    ],
-    [
-     "a.",
-     "Pole pushing"
-    ],
-    [
-     "b.",
-     "Wood sawing"
-    ],
-    [
-     "c.",
-     "Badminton"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
-    ]
-   ],
-   "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "原住民的運動項目，跟一般的球類或是田徑很不一樣。",
+  "items": [
+   {
+    "word": "Indigenous",
+    "zh": "原住民的",
+    "ex": [
+     {
+      "en": "Have you ever tried walking with something on your head?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你有試過在頭上頂個東西走路嗎?"
+     },
+     {
+      "en": "No, it’ll fall.",
+      "zh": "沒有，它會掉下來。"
+     },
+     {
+      "en": "Indigenous people can do it.",
+      "zh": "原住民可以。"
+     },
+     {
+      "en": "It’s a sport.",
+      "zh": "它是一種運動。"
+     }
+    ]
+   },
+   {
+    "word": "heavy",
+    "zh": "沉重的",
+    "ex": [
+     {
+      "en": "So they just ran with something heavy on their heads?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "所以他們就頭頂重重的東西賽跑?"
+     },
+     {
+      "en": "Yeah, wouldn't it be fun?",
+      "zh": "是啊，會很好玩吧?"
+     }
+    ]
+   },
+   {
+    "word": "wood",
+    "zh": "木頭",
+    "ex": [
+     {
+      "en": "It would be fun to watch.",
+      "zh": "會很好看。"
+     },
+     {
+      "en": "Here’s another sporting event.",
+      "zh": "這裡還有另外一種運動。"
+     },
+     {
+      "en": "A wood sawing race.",
+      "zh": "鋸木頭比賽。"
+     }
+    ]
+   },
+   {
+    "word": "win",
+    "zh": "贏",
+    "ex": [
+     {
+      "en": "Oh, that’s my kind of sport!",
+      "zh": "那我就會了。"
+     },
+     {
+      "en": "You know how to saw wood?",
+      "zh": "你會鋸木頭?"
+     },
+     {
+      "en": "No, but I know I’ll win.",
+      "zh": "不會，但我知道我會贏。"
+     },
+     {
+      "en": "",
+      "zh": "來讀今天的單字。"
+     },
+     {
+      "en": "Indigenous",
+      "zh": "原住民的 heavy沉重的 wood木頭 win贏"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "A Day To Play Taiwan’s Indigenous Sports",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250623NK.mp3"
+ "quiz": [
+  {
+   "q": "What did Taiwan win last year?",
+   "opts": [
+    "The World Masters Games",
+    "The WBSC Premier12",
+    "The FIFA World Cup"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where did students play Taiwan’s Indigenous sports that day?",
+   "opts": [
+    "At a sports day",
+    "In a classroom",
+    "At the National Indigenous Games"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is not an Indigenous sport in Taiwan?",
+   "opts": [
+    "Pole pushing",
+    "Wood sawing",
+    "Badminton"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2026-09-04",
- "title": "Cows Need New Homes",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/125147312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F46970b8e-d4e3-d963-a13e-162f013a637b.mp3",
  "dur": 331,
  "zh": "",
  "en": "Argentina is a country. It is in South America. It rains a lot in some places in Argentina. But this year, there was more rain. There was too much rain! Now 700,000 cows there need to find new homes.",
+ "rssTitle": "Cows Need New Homes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260903NK.mp3",
+ "title": "Cows Need New Homes",
  "story": [
   {
    "paras": [
@@ -113,18 +115,6 @@
     [
      "c.",
      "700,000"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
@@ -135,6 +125,5 @@
   "items": []
  },
  "quiz": [],
- "rssTitle": "Cows Need New Homes",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260903NK.mp3"
+ "show": "nfk"
 }

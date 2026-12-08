@@ -9,5 +9,16 @@
   "link": "https://www.icrt.com.tw/news_lunchbox.php?s_date={d}&e_date={d}&mlevel1=7&mlevel2=96&mlevel3=",
   "copyright": "ICRT（台北國際社區廣播電台）",
   "count": 1086
+ },
+ {
+  "id": "nb",
+  "name": "News Bites",
+  "by": "ICRT",
+  "tag": "國中英文新聞",
+  "desc": "上學期間週一到週五早上更新，一集約 8 分鐘：兩三則新聞、重點回顧、一個今日單字。",
+  "home": "https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96",
+  "link": "https://www.icrt.com.tw/news_lunchbox.php?s_date={d}&e_date={d}&mlevel1=7&mlevel2=96&mlevel3=",
+  "copyright": "ICRT（台北國際社區廣播電台）",
+  "count": 1092
  }
 ]

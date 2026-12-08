@@ -1,10 +1,12 @@
 {
  "date": "2025-04-28",
- "title": "Too Many Mattresses Making a Mess in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101760329/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-25%2F6ec69ae2-4b6c-2add-a379-c781c5cdbdd8.mp3",
  "dur": 325,
  "zh": "這個床墊好爛哦，我要丟掉! 台灣每年丟掉 95 萬個床墊! 我們面臨舊床墊大災難!",
  "en": "Narrator: Uhh! This mattress is so bad! Urgh … I can't sleep on it! It's time to throw it away … In Taiwan, we throw away more than 950,000 mattresses every year! Cities are having a hard time with old mattresses.",
+ "rssTitle": "Too Many Mattresses Making a Mess in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250425NK.mp3",
+ "title": "Too Many Mattresses Making a Mess in Taiwan",
  "story": [
   {
    "paras": [
@@ -107,158 +109,132 @@
     ],
     [
      "Kid: Awww!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "厚厚的床墊一旦變成垃圾，很不好處理。"
-  },
-  {
-   "paras": [
-    [
-     "1. recycle 回收。"
-    ],
-    [
-     "There's a mattress on the first floor. 一樓有一個床墊。"
-    ],
-    [
-     "It's mine. 是我的。"
-    ],
-    [
-     "I want to have it recycled. 我要把它回收。"
-    ],
-    [
-     "What's wrong with it? 它有什麼不對?"
-    ],
-    [
-     "It's dirty. 髒掉了。"
-    ],
-    [
-     "2. bad 壞的。"
-    ],
-    [
-     "You want to throw it away before you buy a new one? 你買新床墊之前就把它扔掉?"
-    ]
-   ],
-   "zh": "Yeah. 是啊。Bad idea. 糟糕的主意。"
-  },
-  {
-   "paras": [
-    [
-     "That's okay. 沒關係的。"
-    ],
-    [
-     "3. sleep 睡覺。"
-    ],
-    [
-     "I can sleep on the sofa. 我可以睡沙發。"
-    ]
-   ],
-   "zh": "Another bad idea. 又是一個壞主意。"
-  },
-  {
-   "paras": [
-    [
-     "You won't sleep well. 你會睡不好。"
-    ]
-   ],
-   "zh": "4. many 很多的。"
-  },
-  {
-   "paras": [
-    [
-     "And you have too many opinions! 而你意見太多!"
-    ],
-    [
-     "It's better than having none. 總比什麼意見都沒有好。"
-    ]
-   ],
-   "zh": "你有注意到自己用什麼床墊嗎? 請跟我讀今天的單字。"
-  },
-  {
-   "paras": [
-    [
-     "recycle回收 bad壞的 sleep睡覺 many很多的"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How many mattresses do we throw away every year in Taiwan?"
-    ],
-    [
-     "a.",
-     "50,000"
-    ],
-    [
-     "b.",
-     "900,000"
-    ],
-    [
-     "c.",
-     "950,000"
-    ],
-    [
-     "2.",
-     "What are growing in many Taiwan cities?"
-    ],
-    [
-     "a.",
-     "Rivers of mattresses"
-    ],
-    [
-     "b.",
-     "Mountains of mattresses"
-    ],
-    [
-     "c.",
-     "Forests of mattresses"
-    ],
-    [
-     "3.",
-     "What can we do with our mattresses to help?"
-    ],
-    [
-     "a.",
-     "Jump on them"
-    ],
-    [
-     "b.",
-     "Take care of them"
-    ],
-    [
-     "c.",
-     "Throw them away"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "厚厚的床墊一旦變成垃圾，很不好處理。",
+  "items": [
+   {
+    "word": "recycle",
+    "zh": "回收",
+    "ex": [
+     {
+      "en": "There's a mattress on the first floor.",
+      "zh": "一樓有一個床墊。"
+     },
+     {
+      "en": "It's mine.",
+      "zh": "是我的。"
+     },
+     {
+      "en": "I want to have it recycled.",
+      "zh": "我要把它回收。"
+     },
+     {
+      "en": "What's wrong with it?",
+      "zh": "它有什麼不對?"
+     },
+     {
+      "en": "It's dirty.",
+      "zh": "髒掉了。"
+     }
+    ]
+   },
+   {
+    "word": "bad",
+    "zh": "壞的",
+    "ex": [
+     {
+      "en": "You want to throw it away before you buy a new one?",
+      "zh": "你買新床墊之前就把它扔掉?"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "是啊。"
+     },
+     {
+      "en": "Bad idea.",
+      "zh": "糟糕的主意。"
+     },
+     {
+      "en": "That's okay.",
+      "zh": "沒關係的。"
+     }
+    ]
+   },
+   {
+    "word": "sleep",
+    "zh": "睡覺",
+    "ex": [
+     {
+      "en": "I can sleep on the sofa.",
+      "zh": "我可以睡沙發。"
+     },
+     {
+      "en": "Another bad idea.",
+      "zh": "又是一個壞主意。"
+     },
+     {
+      "en": "You won't sleep well.",
+      "zh": "你會睡不好。"
+     }
+    ]
+   },
+   {
+    "word": "many",
+    "zh": "很多的",
+    "ex": [
+     {
+      "en": "And you have too many opinions!",
+      "zh": "而你意見太多!"
+     },
+     {
+      "en": "It's better than having none.",
+      "zh": "總比什麼意見都沒有好。"
+     },
+     {
+      "en": "",
+      "zh": "你有注意到自己用什麼床墊嗎? 請跟我讀今天的單字。"
+     },
+     {
+      "en": "recycle",
+      "zh": "回收 bad壞的 sleep睡覺 many很多的"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Too Many Mattresses Making a Mess in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250425NK.mp3"
+ "quiz": [
+  {
+   "q": "How many mattresses do we throw away every year in Taiwan?",
+   "opts": [
+    "50,000",
+    "900,000",
+    "950,000"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What are growing in many Taiwan cities?",
+   "opts": [
+    "Rivers of mattresses",
+    "Mountains of mattresses",
+    "Forests of mattresses"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What can we do with our mattresses to help?",
+   "opts": [
+    "Jump on them",
+    "Take care of them",
+    "Throw them away"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

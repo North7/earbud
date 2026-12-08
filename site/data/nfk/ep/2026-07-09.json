@@ -1,10 +1,12 @@
 {
  "date": "2026-07-09",
- "title": "Man Runs to Help Scientists and Blind People",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122543290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-8%2F38363ba9-9209-c461-0d21-591007ff2863.mp3",
  "dur": 340,
  "zh": "當人們看不見的時候，生活會變得很困難。一位失明的男子決定挑戰馬拉松賽！許多人捐款給他，而他用這個錢來支持視障人士和科學研究。",
  "en": "Narrator: Scientists around the world worry about blindness. When people cannot see, their lives are not easy. So one blind man ran a marathon. That is more than 42 kilometers! People gave him money for running. He helps blind people and scientists with the money.",
+ "rssTitle": "Man Runs to Help Scientists and Blind People",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260708NK.mp3",
+ "title": "Man Runs to Help Scientists and Blind People",
  "story": [
   {
    "paras": [
@@ -105,144 +107,108 @@
     [
      "Go outside!",
      "Your eyes need it!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這位雙眼失明的男子，不但跑完馬拉松，還能募款。"
-  },
-  {
-   "paras": [
-    [
-     "1. glasses 眼鏡。"
-    ],
-    [
-     "Are you really running the Taipei Marathon this weekend? 你這周末真的要去跑台北馬拉松?"
-    ],
-    [
-     "I am!",
-     "I can’t wait! 對，我等不及了!"
-    ],
-    [
-     "But you wear glasses. 但是你戴眼鏡。"
-    ],
-    [
-     "That won’t be a problem. 那不是問題。"
-    ]
-   ],
-   "zh": "2. blind 眼盲的。"
-  },
-  {
-   "paras": [
-    [
-     "What if you lose them? 要是眼鏡掉了怎麼辦?",
-     "You’ll be blind! 你會變成盲人!"
-    ]
-   ],
-   "zh": "Not blind, just a little blurry. 不會是盲人，只是看東西有點模糊。"
-  },
-  {
-   "paras": [
-    [
-     "3. worry 擔憂。"
-    ],
-    [
-     "Actually I’m more worried about my legs than my eyes. 其實我更擔心我的腿，而不是眼睛。"
-    ],
-    [
-     "4. cheer 加油。"
-    ],
-    [
-     "I’ll be there to cheer you on. 我會去替你加油。"
-    ],
-    [
-     "Thank you! 謝謝!",
-     "Just don’t expect me to win. 只是別期待我會贏。"
-    ]
-   ],
-   "zh": "我們一起來讀單字。glasses眼鏡 blind眼盲的 worry擔憂 cheer加油"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How long is a marathon?"
-    ],
-    [
-     "a.",
-     "More than 42 kilometers"
-    ],
-    [
-     "b.",
-     "Up to 90 centimeters"
-    ],
-    [
-     "c.",
-     "115 meters"
-    ],
-    [
-     "2.",
-     "What did the man wear to run safely?"
-    ],
-    [
-     "a.",
-     "Smart shoes"
-    ],
-    [
-     "b.",
-     "A smart suit"
-    ],
-    [
-     "c.",
-     "Smart glasses"
-    ],
-    [
-     "3.",
-     "What do doctors say helps kids see better?"
-    ],
-    [
-     "a.",
-     "Running marathons"
-    ],
-    [
-     "b.",
-     "Being outside"
-    ],
-    [
-     "c.",
-     "Worrying about blindness"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這位雙眼失明的男子，不但跑完馬拉松，還能募款。",
+  "items": [
+   {
+    "word": "glasses",
+    "zh": "眼鏡",
+    "ex": [
+     {
+      "en": "Are you really running the Taipei Marathon this weekend?",
+      "zh": "你這周末真的要去跑台北馬拉松?"
+     },
+     {
+      "en": "I am! I can’t wait!",
+      "zh": "對，我等不及了!"
+     },
+     {
+      "en": "But you wear glasses.",
+      "zh": "但是你戴眼鏡。"
+     },
+     {
+      "en": "That won’t be a problem.",
+      "zh": "那不是問題。"
+     }
+    ]
+   },
+   {
+    "word": "blind",
+    "zh": "眼盲的",
+    "ex": [
+     {
+      "en": "What if you lose them?",
+      "zh": "要是眼鏡掉了怎麼辦? You’ll be blind! 你會變成盲人!"
+     },
+     {
+      "en": "Not blind, just a little blurry.",
+      "zh": "不會是盲人，只是看東西有點模糊。"
+     }
+    ]
+   },
+   {
+    "word": "worry",
+    "zh": "擔憂",
+    "ex": [
+     {
+      "en": "Actually I’m more worried about my legs than my eyes.",
+      "zh": "其實我更擔心我的腿，而不是眼睛。"
+     }
+    ]
+   },
+   {
+    "word": "cheer",
+    "zh": "加油",
+    "ex": [
+     {
+      "en": "I’ll be there to cheer you on.",
+      "zh": "我會去替你加油。"
+     },
+     {
+      "en": "Thank you!",
+      "zh": "謝謝! Just don’t expect me to win. 只是別期待我會贏。"
+     },
+     {
+      "en": "",
+      "zh": "我們一起來讀單字。glasses眼鏡 blind眼盲的 worry擔憂 cheer加油"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Man Runs to Help Scientists and Blind People",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260708NK.mp3"
+ "quiz": [
+  {
+   "q": "How long is a marathon?",
+   "opts": [
+    "More than 42 kilometers",
+    "Up to 90 centimeters",
+    "115 meters"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What did the man wear to run safely?",
+   "opts": [
+    "Smart shoes",
+    "A smart suit",
+    "Smart glasses"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do doctors say helps kids see better?",
+   "opts": [
+    "Running marathons",
+    "Being outside",
+    "Worrying about blindness"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

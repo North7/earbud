@@ -1,10 +1,12 @@
 {
  "date": "2025-04-17",
- "title": "Teaching Taiwan to Enjoy the Ocean",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101366620/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-16%2F972fbc39-cae7-3b04-e4f6-0c536e5a19f4.mp3",
  "dur": 311,
  "zh": "你喜歡水上運動嗎?世界上很多人喜歡游泳跟玩水，還有衝浪、駕駛帆船或是浮潛!",
  "en": "Many people around the world enjoy swimming and playing in the ocean. They play sports and games. They go surfing, sailing, and snorkeling!",
+ "rssTitle": "Teaching Taiwan to Enjoy the Ocean",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250416NK.mp3",
+ "title": "Teaching Taiwan to Enjoy the Ocean",
  "story": [
   {
    "paras": [
@@ -14,14 +16,190 @@
      "They go surfing, sailing, and snorkeling!"
     ]
    ],
+   "zh": "你喜歡水上運動嗎?世界上很多人喜歡游泳跟玩水，還有衝浪、駕駛帆船或是浮潛!"
+  },
+  {
+   "paras": [
+    [
+     "The ocean is fun!",
+     "And having fun in the ocean is a great way to stay cool in hot weather.",
+     "But you have to know how to enjoy it safely."
+    ]
+   ],
+   "zh": "海洋很好玩，而且在夏天玩水特別涼爽，不過你知道怎麼安全地玩水嗎?"
+  },
+  {
+   "paras": [
+    [
+     "Taiwan is very hot.",
+     "But many people here don't know how to be safe in the ocean.",
+     "Many cannot swim.",
+     "Many don’t go to the ocean."
+    ]
+   ],
+   "zh": "台灣是個很熱的海島，但很多人不會游泳，也不知道怎麼在海邊安全玩耍。"
+  },
+  {
+   "paras": [
+    [
+     "But some students in Kenting are learning how to enjoy the ocean safely.",
+     "Their teacher thinks everyone should learn!"
+    ]
+   ],
+   "zh": "墾丁的一個老師覺得這很重要，所以正在教一些學生學習如何安全地玩水!"
+  },
+  {
+   "paras": [
+    [
+     "These students are ten years old.",
+     "Their teacher shows them how to breathe when they're in the water.",
+     "He teaches them how to float on the water and swim."
+    ]
+   ],
+   "zh": "這些十歲學生學習換氣跟游泳，以及練習怎麼在海上漂浮。"
+  },
+  {
+   "paras": [
+    [
+     "He tells them how the water is that day.",
+     "He tells them where currents are moving in the ocean.",
+     "The students are careful!"
+    ]
+   ],
+   "zh": "他也告訴學生每天海的狀況，還有海裡不同的水流，他的學生都很小心!"
+  },
+  {
+   "paras": [
+    [
+     "Now the students can play games!",
+     "They feel happy and safe in the water."
+    ]
+   ],
+   "zh": "現在，上過課後，學生知道怎麼在海上玩，而且是安全又可以好玩!"
+  },
+  {
+   "paras": [
+    [
+     "Do you love the ocean?",
+     "For happy times, learn how to enjoy it safely!"
+    ]
+   ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "炎熱的海島台灣，最適合安全的水上活動。",
+  "items": [
+   {
+    "word": "cool",
+    "zh": "涼爽的",
+    "ex": [
+     {
+      "en": "The ocean looks so cool!",
+      "zh": "這海看起來真涼快!"
+     },
+     {
+      "en": "I want to get in the water !",
+      "zh": "我想要下水。"
+     },
+     {
+      "en": "Wait, here?",
+      "zh": "等等，就在這兒嗎?"
+     }
+    ]
+   },
+   {
+    "word": "water",
+    "zh": "水",
+    "ex": [
+     {
+      "en": "Why not?",
+      "zh": "為什麼不行?"
+     },
+     {
+      "en": "I just need to take off my shirt.",
+      "zh": "我只需要脫掉襯衫。"
+     },
+     {
+      "en": "But the water here is not safe.",
+      "zh": "但是這裡的海水不安全。"
+     }
+    ]
+   },
+   {
+    "word": "sail",
+    "zh": "駕駛帆船",
+    "ex": [
+     {
+      "en": "It’s okay. I can swim.",
+      "zh": "沒有關係，我會游泳。"
+     },
+     {
+      "en": "I know you can.",
+      "zh": "我知道你會。"
+     },
+     {
+      "en": "But wouldn’t it be better if we go sailing?",
+      "zh": "不過我們去玩帆船不是更好?"
+     }
+    ]
+   },
+   {
+    "word": "sport",
+    "zh": "運動",
+    "ex": [
+     {
+      "en": "Sailing? That’s a fancy sport.",
+      "zh": "玩帆船? 那是很花俏的運動。"
+     },
+     {
+      "en": "It’s a fun sport for sure.",
+      "zh": "它絕對是好玩的運動。"
+     },
+     {
+      "en": "Come on, let me show you how to do it.",
+      "zh": "來吧，我來教你怎麼玩。"
+     },
+     {
+      "en": "",
+      "zh": "來跟我一起讀單字。"
+     },
+     {
+      "en": "cool",
+      "zh": "涼爽的    water水    sail駕駛帆船    sport運動"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Teaching Taiwan to Enjoy the Ocean",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250416NK.mp3"
+ "quiz": [
+  {
+   "q": "Which sport is played in the ocean?",
+   "opts": [
+    "Soccer",
+    "Snorkeling",
+    "Snooker"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where are students learning how to enjoy the ocean safely?",
+   "opts": [
+    "Taipei",
+    "Kenting",
+    "Kaohsiung"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What are students careful about?",
+   "opts": [
+    "Currents in the ocean",
+    "Games in the ocean",
+    "Hot weather"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

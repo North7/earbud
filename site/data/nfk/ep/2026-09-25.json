@@ -1,10 +1,12 @@
 {
  "date": "2026-09-25",
- "title": "A Big Job on a Roof",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/126230009/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2F658c5c5a-7250-1290-f51e-05e4cd35438b.mp3",
  "dur": 334,
  "zh": "",
  "en": "In one part of New Taipei, people were very worried about a building. They called the city. City workers went to the building. They went up to the top. They looked at the roof.",
+ "rssTitle": "A Big Job on a Roof",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260924NK.mp3",
+ "title": "A Big Job on a Roof",
  "story": [
   {
    "paras": [
@@ -128,11 +130,13 @@
      {
       "en": "I know.",
       "zh": "我知道。"
-     },
-     {
-      "en": "2) full",
-      "zh": "滿的。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "full",
+    "zh": "滿的",
+    "ex": [
      {
       "en": "But my living room is not full yet.",
       "zh": "不過我的客廳還沒有放滿。"
@@ -144,11 +148,13 @@
      {
       "en": "I have to move around things just to get to the door!",
       "zh": "我要繞過一堆東西才能走到門口。"
-     },
-     {
-      "en": "3) table",
-      "zh": "桌子，chair 椅子。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "table",
+    "zh": "桌子，chair 椅子",
+    "ex": [
      {
       "en": "And I can’t sit down.",
       "zh": "而且還沒辦法坐。"
@@ -160,11 +166,13 @@
      {
       "en": "You’re right, sorry about that.",
       "zh": "你說的對，真抱歉。"
-     },
-     {
-      "en": "4) carry",
-      "zh": "搬運。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "carry",
+    "zh": "搬運",
+    "ex": [
      {
       "en": "I can help you carry some of these downstairs.",
       "zh": "我可以幫你把一些搬下樓。"
@@ -214,6 +222,5 @@
    "a": 2
   }
  ],
- "rssTitle": "A Big Job on a Roof",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260924NK.mp3"
+ "show": "nfk"
 }

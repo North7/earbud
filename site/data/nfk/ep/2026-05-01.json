@@ -1,10 +1,12 @@
 {
  "date": "2026-05-01",
- "title": "Workers",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119268118/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-30%2F6fb43053-84d1-16e2-9e0a-19772277749c.mp3",
  "dur": 333,
  "zh": "你今天花了多少錢呢？可能比你想的多喔！",
  "en": "How much money have you spent today? It is more than you think!",
+ "rssTitle": "Workers March on Labor Day",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260430NK.mp3",
+ "title": "Workers",
  "story": [
   {
    "paras": [
@@ -32,6 +34,76 @@
     [
      "On Labor Day, some workers march together.",
      "They march for better and safer work."
+    ],
+    [
+     "On Labor Day, some workers take to the streets to protest for better and safer working conditions."
+    ],
+    [
+     "People who work to earn money are called laborers.",
+     "May 1st is Taiwan's \"Labor Day,\" which is today!",
+     "This is a holiday for laborers to celebrate together."
+    ],
+    [
+     "On Labor Day, some workers march together.",
+     "They march for better and safer work."
+    ],
+    [
+     "On Labor Day, some workers take to the streets to protest for better and safer working conditions."
+    ],
+    [
+     "People who work to earn money are called laborers.",
+     "May 1st is Taiwan's \"Labor Day,\" which is today!",
+     "This is a holiday for laborers to celebrate together."
+    ],
+    [
+     "On Labor Day, some workers march together.",
+     "They march for better and safer work."
+    ],
+    [
+     "On Labor Day, some workers take to the streets to protest for better and safer working conditions."
+    ],
+    [
+     "Workers carry signs.",
+     "These signs express what they want."
+    ],
+    [
+     "They might say things like \"equal pay,\" \" fewer working hours,\" or \"save"
+    ],
+    [
+     "our jobs.\"",
+     "Workers everywhere are worried about AI now.",
+     "AI may take their jobs .",
+     "AI also creates jobs .",
+     "But many are low-paying jobs.",
+     "This year, workers' signs will be about AI.",
+     "They will say things like \"humans first, not AI\" or \"make AI good for workers too.\"",
+     "What will workers march for when you grow up? ________________________________________ Vocabulary: May Day is a holiday celebrated by workers worldwide.",
+     "1. grow up: to mature.",
+     "I'm so tired.",
+     "I need a vacation!",
+     "You know, when I was growing up, I never thought I'd end up an office worker.",
+     "2. how much.",
+     "And yet…here you are.",
+     "Yeah…here I am.",
+     "Tell me, how much money do we really need to live?",
+     "3. everywhere.",
+     "More than you think.",
+     "The cost of living is going up everywhere.",
+     "4. pay.",
+     "That's the problem.",
+     "My pay never feels enough Please review the vocabulary with me. grow uphow mucheverywhere pays wages_________________________________________ Quiz 1.",
+     "When is Labor Day in Taiwan? a.",
+     "March 1st b.",
+     "May 1st c.",
+     "September 1st 2.",
+     "What do workers carry with them when they march? a.",
+     "Toothbrushes b.",
+     "Computers c.",
+     "Signs 3.",
+     "What are workers worried about this year? a.",
+     "AI b.",
+     "Water c.",
+     "Growing up Answers 1. b 2. c 3. a"
     ]
    ],
    "zh": ""
@@ -42,6 +114,5 @@
   "items": []
  },
  "quiz": [],
- "rssTitle": "Workers March on Labor Day",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260430NK.mp3"
+ "show": "nfk"
 }

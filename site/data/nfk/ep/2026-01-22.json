@@ -1,10 +1,12 @@
 {
  "date": "2026-01-22",
- "title": "Farm Plays Jazz to Cows",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114323818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-21%2F23247bde-07fd-4f04-1e81-836c52be0cff.mp3",
  "dur": 328,
  "zh": "英國一所畜牧場養了許多乳牛。生產出來的鮮奶會裝進容器裡面出售，或是做成奶油，優格，跟冰淇淋!",
  "en": "Narrator: There is a dairy farm in the UK. It has many cows. The farmers want a lot of milk. Most goes into bottles. Some is used to make butter, yogurt, and ice cream!",
+ "rssTitle": "Farm Plays Jazz to Cows",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260121NK.mp3",
+ "title": "Farm Plays Jazz to Cows",
  "story": [
   {
    "paras": [
@@ -108,153 +110,120 @@
    "paras": [
     [
      "Thanks for the milk and thanks for the \"mooo-sic\"!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "據說乳牛愛聽爵士樂，牧場主人實驗的結果，好像真有其事。"
-  },
-  {
-   "paras": [
-    [
-     "1. milk 牛奶。"
-    ],
-    [
-     "Have you heard that happy cows give more milk?"
-    ]
-   ],
-   "zh": "你有聽過快樂乳牛會生產更多牛奶嗎?"
-  },
-  {
-   "paras": [
-    [
-     "No, but it makes sense. 沒有，不過有道理。"
-    ],
-    [
-     "2) butter 奶油。"
-    ],
-    [
-     "However, I can't say I like milk. 但是我不喜歡牛奶。"
-    ],
-    [
-     "How about butter, cheese or yoghurt? 那麼奶油，起司或優格呢?"
-    ]
-   ],
-   "zh": "I love butter on my crispy toast! 我很喜歡在脆脆的吐司上塗奶油。"
-  },
-  {
-   "paras": [
-    [
-     "3) lick 舔。"
-    ],
-    [
-     "I try not to eat too much ice cream. 我努力不要吃太多冰淇淋。"
-    ],
-    [
-     "That's fine.",
-     "You can just lick it and give me the rest."
-    ]
-   ],
-   "zh": "沒關係，你可以舔一舔，剩下都的給我。"
-  },
-  {
-   "paras": [
-    [
-     "Ew….!"
-    ],
-    [
-     "4) farm 農場。"
-    ],
-    [
-     "We should visit a dairy farm someday. 我們應該哪天去牧場逛逛。"
-    ],
-    [
-     "Okay, I like cows. 好啊，我喜歡牛。"
-    ]
-   ],
-   "zh": "牛奶很營養喔，來一起讀單字。milk牛奶 butter奶油 lick舔 farm農場"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What do the farmers want a lot of?"
-    ],
-    [
-     "a.",
-     "Beef"
-    ],
-    [
-     "b.",
-     "Milk"
-    ],
-    [
-     "c.",
-     "Cheese"
-    ],
-    [
-     "2.",
-     "What do cows like to listen to?"
-    ],
-    [
-     "a.",
-     "Dairy farms"
-    ],
-    [
-     "b.",
-     "Videos"
-    ],
-    [
-     "c.",
-     "Jazz"
-    ],
-    [
-     "3.",
-     "What did one of the cows lick?"
-    ],
-    [
-     "a.",
-     "A trumpet"
-    ],
-    [
-     "b.",
-     "A farmer"
-    ],
-    [
-     "c.",
-     "Ice cream"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "據說乳牛愛聽爵士樂，牧場主人實驗的結果，好像真有其事。",
+  "items": [
+   {
+    "word": "milk",
+    "zh": "牛奶",
+    "ex": [
+     {
+      "en": "Have you heard that happy cows give more milk?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你有聽過快樂乳牛會生產更多牛奶嗎?"
+     },
+     {
+      "en": "No, but it makes sense.",
+      "zh": "沒有，不過有道理。"
+     }
+    ]
+   },
+   {
+    "word": "butter",
+    "zh": "奶油",
+    "ex": [
+     {
+      "en": "However, I can't say I like milk.",
+      "zh": "但是我不喜歡牛奶。"
+     },
+     {
+      "en": "How about butter, cheese or yoghurt?",
+      "zh": "那麼奶油，起司或優格呢?"
+     },
+     {
+      "en": "I love butter on my crispy toast!",
+      "zh": "我很喜歡在脆脆的吐司上塗奶油。"
+     }
+    ]
+   },
+   {
+    "word": "lick",
+    "zh": "舔",
+    "ex": [
+     {
+      "en": "I try not to eat too much ice cream.",
+      "zh": "我努力不要吃太多冰淇淋。"
+     },
+     {
+      "en": "That's fine. You can just lick it and give me the rest.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "沒關係，你可以舔一舔，剩下都的給我。"
+     },
+     {
+      "en": "Ew….!",
+      "zh": ""
+     }
+    ]
+   },
+   {
+    "word": "farm",
+    "zh": "農場",
+    "ex": [
+     {
+      "en": "We should visit a dairy farm someday.",
+      "zh": "我們應該哪天去牧場逛逛。"
+     },
+     {
+      "en": "Okay, I like cows.",
+      "zh": "好啊，我喜歡牛。"
+     },
+     {
+      "en": "",
+      "zh": "牛奶很營養喔，來一起讀單字。milk牛奶 butter奶油 lick舔 farm農場"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Farm Plays Jazz to Cows",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260121NK.mp3"
+ "quiz": [
+  {
+   "q": "What do the farmers want a lot of?",
+   "opts": [
+    "Beef",
+    "Milk",
+    "Cheese"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do cows like to listen to?",
+   "opts": [
+    "Dairy farms",
+    "Videos",
+    "Jazz"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did one of the cows lick?",
+   "opts": [
+    "A trumpet",
+    "A farmer",
+    "Ice cream"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

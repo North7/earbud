@@ -1,10 +1,12 @@
 {
  "date": "2025-05-29",
- "title": "People Pedal for Power",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103320973/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-28%2F988e42a6-1922-2ed0-c125-fcc3ce352e96.mp3",
  "dur": 334,
  "zh": "在太陽下跟朋友玩很享受，如果可以同時運動跟幫助人，感覺更棒!",
  "en": "Being out in the sun with friends feels good! Doing this when we're exercising, having fun, and helping others feels GREAT!",
+ "rssTitle": "People Pedal for Power",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250528NK.mp3",
+ "title": "People Pedal for Power",
  "story": [
   {
    "paras": [
@@ -92,152 +94,116 @@
     ],
     [
      "fun, and helped others!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "騎腳踏車可以發電，電力還可以供應住家呢!"
-  },
-  {
-   "paras": [
-    [
-     "1. exercise 運動。"
-    ],
-    [
-     "That was lots of fun! 真是有趣!"
-    ],
-    [
-     "Yeah, I forgot how much I enjoy biking. 對啊，我都忘了我有多喜歡騎車。It's"
-    ]
-   ],
-   "zh": "great exercise too! 它也是很棒的運動。"
-  },
-  {
-   "paras": [
-    [
-     "I hope I burned at least 500 calories. 我希望至少燒掉了五百卡路里。"
-    ]
-   ],
-   "zh": "2. gym 健身房。"
-  },
-  {
-   "paras": [
-    [
-     "And it's way better than the gym. 比健身房好多了。"
-    ],
-    [
-     "Totally.",
-     "Fresh air and sunshine win every time! 當然輸給新鮮空氣跟陽光。"
-    ],
-    [
-     "3. together 一起。"
-    ],
-    [
-     "We should do this every week. 我們應該每星期都來。"
-    ],
-    [
-     "Good idea.",
-     "Let's do it together with the kids. 好主意，來跟小孩一起騎。"
-    ]
-   ],
-   "zh": "4. pedal 踩踏板。"
-  },
-  {
-   "paras": [
-    [
-     "My 3-year-old has yet to learn how to pedal. 我的三歲小孩還沒有學會踩踏板。"
-    ],
-    [
-     "No worries.",
-     "He'll learn fast. 別擔心，他會學很快的。"
-    ]
-   ],
-   "zh": "來一起讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "exercise運動 gym健身房 together一起 pedal踩踏板"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What did schools send to the meeting?"
-    ],
-    [
-     "a.",
-     "Lots of exercise bikes"
-    ],
-    [
-     "b.",
-     "Lots of students"
-    ],
-    [
-     "c.",
-     "Lots of adults"
-    ],
-    [
-     "2.",
-     "How much electricity did the big group make?"
-    ],
-    [
-     "a.",
-     "One watt"
-    ],
-    [
-     "b.",
-     "Three hundred watts"
-    ],
-    [
-     "c.",
-     "Ten thousand watts"
-    ],
-    [
-     "3.",
-     "Where was the electricity sent?"
-    ],
-    [
-     "a.",
-     "To people who needed it"
-    ],
-    [
-     "b.",
-     "To a bike in a living room"
-    ],
-    [
-     "c.",
-     "Outside"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "騎腳踏車可以發電，電力還可以供應住家呢!",
+  "items": [
+   {
+    "word": "exercise",
+    "zh": "運動",
+    "ex": [
+     {
+      "en": "That was lots of fun!",
+      "zh": "真是有趣!"
+     },
+     {
+      "en": "Yeah, I forgot how much I enjoy biking.",
+      "zh": "對啊，我都忘了我有多喜歡騎車。It's"
+     },
+     {
+      "en": "great exercise too!",
+      "zh": "它也是很棒的運動。"
+     },
+     {
+      "en": "I hope I burned at least 500 calories.",
+      "zh": "我希望至少燒掉了五百卡路里。"
+     }
+    ]
+   },
+   {
+    "word": "gym",
+    "zh": "健身房",
+    "ex": [
+     {
+      "en": "And it's way better than the gym.",
+      "zh": "比健身房好多了。"
+     },
+     {
+      "en": "Totally. Fresh air and sunshine win every time!",
+      "zh": "當然輸給新鮮空氣跟陽光。"
+     }
+    ]
+   },
+   {
+    "word": "together",
+    "zh": "一起",
+    "ex": [
+     {
+      "en": "We should do this every week.",
+      "zh": "我們應該每星期都來。"
+     },
+     {
+      "en": "Good idea. Let's do it together with the kids.",
+      "zh": "好主意，來跟小孩一起騎。"
+     }
+    ]
+   },
+   {
+    "word": "pedal",
+    "zh": "踩踏板",
+    "ex": [
+     {
+      "en": "My 3-year-old has yet to learn how to pedal.",
+      "zh": "我的三歲小孩還沒有學會踩踏板。"
+     },
+     {
+      "en": "No worries. He'll learn fast.",
+      "zh": "別擔心，他會學很快的。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "exercise",
+      "zh": "運動 gym健身房 together一起 pedal踩踏板"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "People Pedal for Power",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250528NK.mp3"
+ "quiz": [
+  {
+   "q": "What did schools send to the meeting?",
+   "opts": [
+    "Lots of exercise bikes",
+    "Lots of students",
+    "Lots of adults"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How much electricity did the big group make?",
+   "opts": [
+    "One watt",
+    "Three hundred watts",
+    "Ten thousand watts"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where was the electricity sent?",
+   "opts": [
+    "To people who needed it",
+    "To a bike in a living room",
+    "Outside"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2026-01-15",
- "title": "Fake Famous Singer Sings “Sorry”",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113977276/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-14%2Fb5b0d110-5608-28e6-70db-63db79feb3f3.mp3",
  "dur": 331,
  "zh": "通常大家都喜歡巧遇只在照片和影片裡面出現的名人。假如在真實生活中碰到，多半會很興奮！泰勒絲的粉絲假如在超市看到她，一定會尖叫。",
  "en": "Everyone likes to see famous people. We see pictures and videos of them. They are everywhere! Some people see a famous person in real life. How exciting … Maybe they see Taylor Swift at their supermarket!!",
+ "rssTitle": "Fake Famous Singer Sings “Sorry”",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260114NK.mp3",
+ "title": "Fake Famous Singer Sings “Sorry”",
  "story": [
   {
    "paras": [
@@ -105,147 +107,124 @@
    "paras": [
     [
      "Will this fake Justin Bieber say \"Sorry\" to the DJ?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "撲朔迷離的小賈斯汀，讓人真假分不清。"
-  },
-  {
-   "paras": [
-    [
-     "1. sing 唱歌，dance 跳舞。"
-    ],
-    [
-     "Are you going to the club tonight? 你今晚要去夜店嗎?"
-    ],
-    [
-     "I am.",
-     "How can I miss the singing and dancing? 要啊，我怎麼會錯過唱歌跳舞?"
-    ],
-    [
-     "2) music 音樂。"
-    ],
-    [
-     "And the good food. 還有美食。"
-    ],
-    [
-     "Exactly 正是。"
-    ],
-    [
-     "I’ll bring earplugs too. 我也會帶耳塞。"
-    ],
-    [
-     "The music can be very loud! 音樂有可能太吵。"
-    ],
-    [
-     "Good idea! 好主意。"
-    ],
-    [
-     "3) sunglasses 太陽眼鏡。"
-    ],
-    [
-     "I also plan to wear sunglasses, to look cool. 我也打算戴太陽眼鏡，看起來才酷。"
-    ],
-    [
-     "So people might think you’re a secret star? 這樣大家就會以為你是祕密明星?"
-    ],
-    [
-     "Yeah. 是。"
-    ],
-    [
-     "4) picture 照片。"
-    ],
-    [
-     "Just don’t trip when you’re dancing; the picture won’t look cool."
-    ]
-   ],
-   "zh": "可別在跳舞時絆倒，相片就不酷了。來一起來讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "Sing 唱歌 dance 跳舞 music 音樂 sunglasses 太陽眼鏡 picture照片"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where was everyone dancing?"
-    ],
-    [
-     "a.",
-     "A supermarket"
-    ],
-    [
-     "b.",
-     "A club"
-    ],
-    [
-     "c.",
-     "Everywhere"
-    ],
-    [
-     "2.",
-     "What was the man wearing?"
-    ],
-    [
-     "a.",
-     "Justin Bieber's clothes"
-    ],
-    [
-     "b.",
-     "Sunglasses and a big hoodie"
-    ],
-    [
-     "c.",
-     "A black T-shirt"
-    ],
-    [
-     "3.",
-     "Who said the man was Justin Bieber?"
-    ],
-    [
-     "a.",
-     "His friends"
-    ],
-    [
-     "b.",
-     "The DJ"
-    ],
-    [
-     "c.",
-     "Tay Tay"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "撲朔迷離的小賈斯汀，讓人真假分不清。",
+  "items": [
+   {
+    "word": "sing",
+    "zh": "唱歌，dance 跳舞",
+    "ex": [
+     {
+      "en": "Are you going to the club tonight?",
+      "zh": "你今晚要去夜店嗎?"
+     },
+     {
+      "en": "I am. How can I miss the singing and dancing?",
+      "zh": "要啊，我怎麼會錯過唱歌跳舞?"
+     }
+    ]
+   },
+   {
+    "word": "music",
+    "zh": "音樂",
+    "ex": [
+     {
+      "en": "And the good food.",
+      "zh": "還有美食。"
+     },
+     {
+      "en": "Exactly",
+      "zh": "正是。"
+     },
+     {
+      "en": "I’ll bring earplugs too.",
+      "zh": "我也會帶耳塞。"
+     },
+     {
+      "en": "The music can be very loud!",
+      "zh": "音樂有可能太吵。"
+     },
+     {
+      "en": "Good idea!",
+      "zh": "好主意。"
+     }
+    ]
+   },
+   {
+    "word": "sunglasses",
+    "zh": "太陽眼鏡",
+    "ex": [
+     {
+      "en": "I also plan to wear sunglasses, to look cool.",
+      "zh": "我也打算戴太陽眼鏡，看起來才酷。"
+     },
+     {
+      "en": "So people might think you’re a secret star?",
+      "zh": "這樣大家就會以為你是祕密明星?"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "是。"
+     }
+    ]
+   },
+   {
+    "word": "picture",
+    "zh": "照片",
+    "ex": [
+     {
+      "en": "Just don’t trip when you’re dancing; the picture won’t look cool.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "可別在跳舞時絆倒，相片就不酷了。"
+     },
+     {
+      "en": "",
+      "zh": "來一起來讀單字。"
+     },
+     {
+      "en": "Sing",
+      "zh": "唱歌 dance 跳舞 music 音樂 sunglasses 太陽眼鏡 picture照片"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Fake Famous Singer Sings “Sorry”",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260114NK.mp3"
+ "quiz": [
+  {
+   "q": "Where was everyone dancing?",
+   "opts": [
+    "A supermarket",
+    "A club",
+    "Everywhere"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What was the man wearing?",
+   "opts": [
+    "Justin Bieber's clothes",
+    "Sunglasses and a big hoodie",
+    "A black T-shirt"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who said the man was Justin Bieber?",
+   "opts": [
+    "His friends",
+    "The DJ",
+    "Tay Tay"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

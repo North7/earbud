@@ -1,10 +1,12 @@
 {
  "date": "2025-01-02",
- "title": "New Year's Special (Part II): Party Time!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96501630/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-0-2%2F42b18b47-cec2-e903-ac94-eb3c327ac1b7.mp3",
  "dur": 309,
  "zh": "昨天大家認識了各國的月曆，今天來聊聊不同的慶祝方式!",
  "en": "Yesterday was about calendars. Today, we’re talking about celebrations!",
+ "rssTitle": "New Year’s Special (Part II): Party Time!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250101NK.mp3",
+ "title": "New Year's Special (Part II): Party Time!",
  "story": [
   {
    "paras": [
@@ -95,155 +97,128 @@
     ],
     [
      "Year?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "過新年有很多種不同的方式，重點是跟親友一起歡度。"
-  },
-  {
-   "paras": [
-    [
-     "1. celebrate 慶祝。"
-    ],
-    [
-     "I really hope to go to Thailand to celebrate their New Year!"
-    ]
-   ],
-   "zh": "我好希望去泰國慶祝新年!"
-  },
-  {
-   "paras": [
-    [
-     "For Songkran, right? 參加潑水節嗎?"
-    ],
-    [
-     "Right, you've been there?對，你去過?"
-    ],
-    [
-     "2. throw 扔。"
-    ],
-    [
-     "No, but I've heard so much about it !沒有，但是聽說過很多次。"
-    ],
-    [
-     "Yeah, throwing water at people you don't know… 對啊，潑水到陌生人身上..."
-    ],
-    [
-     "And they won't get angry? 他們還不會生氣?"
-    ],
-    [
-     "That's crazy! 太狂了!"
-    ],
-    [
-     "3. lots of 很多的。"
-    ],
-    [
-     "Don't forget they'll throw water at you too. 別忘了他們也會對你潑水。"
-    ],
-    [
-     "I'll bring a BIG water gun! 我會帶一支好大的水槍。"
-    ],
-    [
-     "It must be lots of fun! 一定很好玩。"
-    ],
-    [
-     "4.",
-     "April 四月。"
-    ],
-    [
-     "Is Songkran in March or April? 潑水節在三月還是四月?"
-    ],
-    [
-     "In April, I believe. 我想是四月。"
-    ]
-   ],
-   "zh": "來一起讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "celebrate慶祝 throw扔 lots of很多的 April四月"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How long is the Persian New Year?"
-    ],
-    [
-     "a.",
-     "3 days"
-    ],
-    [
-     "b.",
-     "13 days"
-    ],
-    [
-     "c.",
-     "Many weeks"
-    ],
-    [
-     "2.",
-     "When is the Persian New Year?"
-    ],
-    [
-     "a.",
-     "February"
-    ],
-    [
-     "b.",
-     "March"
-    ],
-    [
-     "c.",
-     "April"
-    ],
-    [
-     "3.",
-     "How do people celebrate the Thai New Year?"
-    ],
-    [
-     "a.",
-     "They sing and dance."
-    ],
-    [
-     "b.",
-     "They watch fireworks."
-    ],
-    [
-     "c.",
-     "They have a big water fight."
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "過新年有很多種不同的方式，重點是跟親友一起歡度。",
+  "items": [
+   {
+    "word": "celebrate",
+    "zh": "慶祝",
+    "ex": [
+     {
+      "en": "I really hope to go to Thailand to celebrate their New Year!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我好希望去泰國慶祝新年!"
+     },
+     {
+      "en": "For Songkran, right?",
+      "zh": "參加潑水節嗎?"
+     },
+     {
+      "en": "Right, you've been there?",
+      "zh": "對，你去過?"
+     }
+    ]
+   },
+   {
+    "word": "throw",
+    "zh": "扔",
+    "ex": [
+     {
+      "en": "No, but I've heard so much about it !",
+      "zh": "沒有，但是聽說過很多次。"
+     },
+     {
+      "en": "Yeah, throwing water at people you don't know…",
+      "zh": "對啊，潑水到陌生人身上..."
+     },
+     {
+      "en": "And they won't get angry?",
+      "zh": "他們還不會生氣?"
+     },
+     {
+      "en": "That's crazy!",
+      "zh": "太狂了!"
+     }
+    ]
+   },
+   {
+    "word": "lots of",
+    "zh": "很多的",
+    "ex": [
+     {
+      "en": "Don't forget they'll throw water at you too.",
+      "zh": "別忘了他們也會對你潑水。"
+     },
+     {
+      "en": "I'll bring a BIG water gun!",
+      "zh": "我會帶一支好大的水槍。"
+     },
+     {
+      "en": "It must be lots of fun!",
+      "zh": "一定很好玩。"
+     }
+    ]
+   },
+   {
+    "word": "April",
+    "zh": "四月",
+    "ex": [
+     {
+      "en": "Is Songkran in March or April?",
+      "zh": "潑水節在三月還是四月?"
+     },
+     {
+      "en": "In April, I believe.",
+      "zh": "我想是四月。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "celebrate",
+      "zh": "慶祝 throw扔 lots of很多的 April四月"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "New Year’s Special (Part II): Party Time!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250101NK.mp3"
+ "quiz": [
+  {
+   "q": "How long is the Persian New Year?",
+   "opts": [
+    "3 days",
+    "13 days",
+    "Many weeks"
+   ],
+   "a": 1
+  },
+  {
+   "q": "When is the Persian New Year?",
+   "opts": [
+    "February",
+    "March",
+    "April"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How do people celebrate the Thai New Year?",
+   "opts": [
+    "They sing and dance.",
+    "They watch fireworks.",
+    "They have a big water fight."
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

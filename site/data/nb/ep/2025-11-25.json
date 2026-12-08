@@ -1,0 +1,405 @@
+{
+ "date": "2025-11-25",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/111614414/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-24%2Fd80e0b0c-1c5b-e3e1-f134-9a74b691dcb7.mp3",
+ "dur": 510,
+ "zh": "",
+ "en": "In today's News Bites: A new tiger roars into the Taipei Zoo, and a new robot helps keep firefighters safe. And in today's News Flash: a word for bigger, better, faster! If you have a fun fact, a joke, or interesting news you'd liketo share with us, record your message and send us your Bite-sized Break to newsbites@icrt.com.tw, and you mighthear it in an episode! We'll see you next time for an exciting new episode of NewsBites!",
+ "rssTitle": "A Malayan Tiger, and a FireBot",
+ "title": "A Malayan Tiger, and a FireBot",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hi everyone, welcome to a new episode of News Bites!"
+    ],
+    [
+     "I'm Nancy Sun…"
+    ],
+    [
+     "And I'm Allie Highsmith."
+    ],
+    [
+     "Coming up next in today's news: a new tiger roars into the Taipei Zoo, and a"
+    ],
+    [
+     "new robot helps keep firefighters safe."
+    ],
+    [
+     "And in today's News Flash: a word for bigger, better, faster!"
+    ],
+    [
+     "Stay tuned for more on those stories!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "It's a roaring good time at the Taipei Zoo!"
+    ],
+    [
+     "Guess what?"
+    ],
+    [
+     "There's a new tiger at the Taipei Zoo!"
+    ],
+    [
+     "His name is Arhaa, and he came all the way from the Singapore Zoo!"
+    ],
+    [
+     "That's really far, right?"
+    ],
+    [
+     "Arhaa is a Malayan tiger (馬來虎), and he's about four years old."
+    ],
+    [
+     "That means he's a grown-up tiger now."
+    ],
+    [
+     "When he first arrived in Taiwan, he had to spend over two months getting used"
+    ],
+    [
+     "to his new home."
+    ],
+    [
+     "But now, he feels happy and safe!"
+    ]
+   ],
+   "zh": "來自新加坡的馬來虎Arhaa完成兩個多月檢疫，已在臺北市立動物園熱帶雨林區與大家見面。",
+   "h": {
+    "en": "New Stripes in Town! Arhaa at the Taipei Zoo",
+    "zh": "馬來虎Arhaa北市動物園見客",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "And there's more good news!"
+    ],
+    [
+     "Arhaa has made a new friend..."
+    ],
+    [
+     "A female tiger named Shima."
+    ],
+    [
+     "Shima came to the Taipei Zoo from France last year."
+    ],
+    [
+     "At first, when Arhaa saw Shima, he was a bit shy."
+    ],
+    [
+     "He just stood and looked at her."
+    ],
+    [
+     "But soon, he started to make friendly puffing sounds with his nose."
+    ],
+    [
+     "That's how tigers say \"hello!\""
+    ],
+    [
+     "Shima wasn't sure about Arhaa at first."
+    ],
+    [
+     "She roared (吼叫) at him."
+    ],
+    [
+     "She was warning him, \"Hey, this is my territory!\""
+    ],
+    [
+     "But Arhaa stayed friendly."
+    ],
+    [
+     "And now, Arhaa and Shima like to greet each other (互相打招呼) through the"
+    ],
+    [
+     "fence."
+    ],
+    [
+     "They both take turns going outside in the Tropical Rainforest Zone, so"
+    ],
+    [
+     "visitors can meet them."
+    ],
+    [
+     "If you want to tell them apart, here's a fun tip!"
+    ],
+    [
+     "Shima has neat, even stripes (條文) on her head."
+    ],
+    [
+     "She also has a clear line down the middle."
+    ],
+    [
+     "Arhaa, on the other hand, has two small black marks above his eyes..."
+    ],
+    [
+     "They look like eyebrows!"
+    ],
+    [
+     "Tigers like Arhaa and Shima are endangered animals."
+    ],
+    [
+     "This means there aren't many of them left in the wild."
+    ],
+    [
+     "That's why zoos around the world are working together to help protect them."
+    ],
+    [
+     "They hope one day, Arhaa and Shima can have baby tigers too."
+    ],
+    [
+     "So if you visit the Taipei Zoo, remember to stop by and say hi to Arhaa and"
+    ],
+    [
+     "Shima!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Today, we have a special student from Taipei, here to give you your daily"
+    ],
+    [
+     "dose of the giggles!",
+     "You ready?"
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Bite-sized Break",
+    "zh": "",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "When a fire breaks out..."
+    ],
+    [
+     "We call firefighters for help."
+    ],
+    [
+     "But they face a lot of danger."
+    ],
+    [
+     "They are up against heat, smoke and tons more."
+    ],
+    [
+     "A group of university students in the U.S. wanted to help."
+    ],
+    [
+     "They made a firefighting robot!"
+    ],
+    [
+     "It's called FireBot."
+    ],
+    [
+     "The robot goes into the place on fire."
+    ],
+    [
+     "It sends back pictures and information about what's happening inside."
+    ],
+    [
+     "The idea came from a man named Siddharth Thakur."
+    ],
+    [
+     "When he was 10 years old, Siddharth heard about a big fire in Houston, Texas."
+    ],
+    [
+     "The fire took the lives of five firefighters."
+    ],
+    [
+     "Siddhart knew two of them."
+    ],
+    [
+     "That made him want to build something to help keep them safe."
+    ],
+    [
+     "He started drawing ideas for robots."
+    ],
+    [
+     "When he was 13 years old he used a barbeque grill to build the first"
+    ],
+    [
+     "prototype."
+    ]
+   ],
+   "zh": "Siddharth 13歲的時候用家裡的烤肉架搭建出簡易原型。",
+   "h": {
+    "en": "FireBot to the Rescue!",
+    "zh": "德州大學生發明耐火機器人",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "It took a lot of learning and building..."
+    ],
+    [
+     "And now, FireBot is real!"
+    ],
+    [
+     "The robot is just over 1 meter long."
+    ],
+    [
+     "It weighs over 130 kilograms."
+    ],
+    [
+     "It's made of really strong metals, like steel and titanium."
+    ],
+    [
+     "That's the same kind of metal used on rockets and airplanes."
+    ],
+    [
+     "FireBot is super tough."
+    ],
+    [
+     "It can stand temperatures up to over 500 degrees Celsius!"
+    ],
+    [
+     "FireBot has special cameras and sensors (感應器)."
+    ],
+    [
+     "It can see through smoke, and feel the heat."
+    ],
+    [
+     "It can tell firefighters if there are dangerous gases (氣體) inside."
+    ],
+    [
+     "People can control FireBot with a remote (遙控器)."
+    ],
+    [
+     "The team of students hopes that one day..."
+    ],
+    [
+     "Every firetruck will have a FireBot on board."
+    ],
+    [
+     "The bot would be ready to roll in and explore, before firefighters enter"
+    ],
+    [
+     "danger."
+    ],
+    [
+     "Firebot to the rescue, keeping heroes safe."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So in today's News Bites:"
+    ],
+    [
+     "There's a new tiger at the Taipei Zoo!"
+    ],
+    [
+     "His name is Arhaa, and he came all the way from the Singapore Zoo!"
+    ],
+    [
+     "Arhaa is a Malayan tiger, and he's about four years old."
+    ],
+    [
+     "So if you visit the Taipei Zoo, remember to stop by and say hi to Arhaa and"
+    ],
+    [
+     "the zoo's other Malayan tiger Shima!"
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And..."
+    ],
+    [
+     "A group of university students in the U.S. made a firefighting robot, FireBot."
+    ],
+    [
+     "The robot goes into the place on fire, and sends back pictures and"
+    ],
+    [
+     "information about what's happening inside."
+    ],
+    [
+     "FireBot can stand temperatures up to over 500 degrees Celsius!"
+    ],
+    [
+     "The team of students hopes that one day, the bot would be ready to roll in"
+    ],
+    [
+     "and explore, before firefighters enter danger."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "In today's News Flash, the word \"boost\" often comes up in the news."
+    ],
+    [
+     "Boost means to help something go higher, faster, or better."
+    ],
+    [
+     "For example, \"Eating breakfast can boost your energy.\""
+    ],
+    [
+     "Or \"Sunshine can boost your mood!\""
+    ],
+    [
+     "You can often see this word in business news, like when companies boost their"
+    ],
+    [
+     "profits, or boost spending."
+    ],
+    [
+     "And now you know."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Do you have a fun fact or a joke you'd like to share with us?"
+    ],
+    [
+     "Record your message and send your Bite-Sized Break to us at"
+    ],
+    [
+     "newsbites@icrt.com.tw."
+    ],
+    [
+     "You might hear it in an episode!"
+    ],
+    [
+     "We'll see you next time for an exciting new episode of News Bites!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "馬來虎Arhaa北市動物園見客／德州大學生發明耐火機器人",
+ "k": 3,
+ "show": "nb"
+}

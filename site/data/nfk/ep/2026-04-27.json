@@ -1,10 +1,12 @@
 {
  "date": "2026-04-27",
- "title": "Taiwan's Famous Puppets to Tell New Stories for Kids",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118975643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-24%2F17fbce9c-db11-accb-9ae0-f537f6b47f4e.mp3",
  "dur": 328,
  "zh": "木偶是由人來操控的娃娃。有一些藝術家很喜歡木偶，用它們演戲，講故事、說笑話。",
  "en": "Puppets are dolls that people move. Some people love puppets! They have puppet shows. They tell stories and jokes with their puppets.",
+ "rssTitle": "Taiwan's Famous Puppets to Tell New Stories for Kids",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260424NK.mp3",
+ "title": "Taiwan's Famous Puppets to Tell New Stories for Kids",
  "story": [
   {
    "paras": [
@@ -102,158 +104,125 @@
     ]
    ],
    "zh": "*布袋戲"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "布袋戲在台灣很受歡迎，歷久不衰，現在還有給兒童看的布袋戲。"
-  },
-  {
-   "paras": [
-    [
-     "1. puppet show 布袋戲。"
-    ],
-    [
-     "Ooo, a puppet!",
-     "Fancy. 一個木偶，真稀奇。"
-    ],
-    [
-     "Did you make it yourself? 自己做的嗎?"
-    ],
-    [
-     "Of course not. 當然不是。 My teacher made it. 我的老師做的。"
-    ],
-    [
-     "We're prepping for a puppet show. 我們準備演一齣布袋戲。"
-    ],
-    [
-     "2. monster 怪獸。"
-    ],
-    [
-     "Nice.",
-     "Do you have a name for it? 真好，你的木偶有名字嗎?"
-    ],
-    [
-     "I call it Wugui, meaning turtle. 我叫它烏龜。"
-    ],
-    [
-     "It looks more like a monster. 看起來更像怪獸。"
-    ]
-   ],
-   "zh": "3. kind 和善的。"
-  },
-  {
-   "paras": [
-    [
-     "Hey, it's a very kind monster! 是很友善的怪獸!"
-    ],
-    [
-     "So what's the show about? 布袋戲在演什麼?"
-    ],
-    [
-     "A super scary story! 很可怕的故事!"
-    ],
-    [
-     "4. last year 去年。"
-    ],
-    [
-     "You must come and watch! 你一定要來看!"
-    ],
-    [
-     "I watched one last year. 我去年看過一齣。"
-    ],
-    [
-     "It was really bad. 很糟糕。"
-    ]
-   ],
-   "zh": "你有沒有看過布袋戲?"
-  },
-  {
-   "paras": [
-    [
-     "puppet show布袋戲 monster怪獸 kind和善的 last year去年"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What kind of puppets do people put on their hands?"
-    ],
-    [
-     "a.",
-     "Shoe puppets"
-    ],
-    [
-     "b.",
-     "Sock puppets"
-    ],
-    [
-     "c.",
-     "Glove puppets"
-    ],
-    [
-     "2.",
-     "Who had a contest last year?"
-    ],
-    [
-     "a.",
-     "Monsters"
-    ],
-    [
-     "b.",
-     "Taiwan's arts center"
-    ],
-    [
-     "c.",
-     "Amis people"
-    ],
-    [
-     "3.",
-     "How many winning stories will be shown in Taipei this August?"
-    ],
-    [
-     "a.",
-     "3 stories"
-    ],
-    [
-     "b.",
-     "6 stories"
-    ],
-    [
-     "c.",
-     "300 stories"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
-    ]
-   ],
-   "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "布袋戲在台灣很受歡迎，歷久不衰，現在還有給兒童看的布袋戲。",
+  "items": [
+   {
+    "word": "puppet show",
+    "zh": "布袋戲",
+    "ex": [
+     {
+      "en": "Ooo, a puppet! Fancy.",
+      "zh": "一個木偶，真稀奇。"
+     },
+     {
+      "en": "Did you make it yourself?",
+      "zh": "自己做的嗎?"
+     },
+     {
+      "en": "Of course not.",
+      "zh": "當然不是。 My teacher made it. 我的老師做的。"
+     },
+     {
+      "en": "We're prepping for a puppet show.",
+      "zh": "我們準備演一齣布袋戲。"
+     }
+    ]
+   },
+   {
+    "word": "monster",
+    "zh": "怪獸",
+    "ex": [
+     {
+      "en": "Nice. Do you have a name for it?",
+      "zh": "真好，你的木偶有名字嗎?"
+     },
+     {
+      "en": "I call it Wugui, meaning turtle.",
+      "zh": "我叫它烏龜。"
+     },
+     {
+      "en": "It looks more like a monster.",
+      "zh": "看起來更像怪獸。"
+     }
+    ]
+   },
+   {
+    "word": "kind",
+    "zh": "和善的",
+    "ex": [
+     {
+      "en": "Hey, it's a very kind monster!",
+      "zh": "是很友善的怪獸!"
+     },
+     {
+      "en": "So what's the show about?",
+      "zh": "布袋戲在演什麼?"
+     },
+     {
+      "en": "A super scary story!",
+      "zh": "很可怕的故事!"
+     }
+    ]
+   },
+   {
+    "word": "last year",
+    "zh": "去年",
+    "ex": [
+     {
+      "en": "You must come and watch!",
+      "zh": "你一定要來看!"
+     },
+     {
+      "en": "I watched one last year.",
+      "zh": "我去年看過一齣。"
+     },
+     {
+      "en": "It was really bad.",
+      "zh": "很糟糕。"
+     },
+     {
+      "en": "",
+      "zh": "你有沒有看過布袋戲?"
+     },
+     {
+      "en": "puppet show",
+      "zh": "布袋戲 monster怪獸 kind和善的 last year去年"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Taiwan's Famous Puppets to Tell New Stories for Kids",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260424NK.mp3"
+ "quiz": [
+  {
+   "q": "What kind of puppets do people put on their hands?",
+   "opts": [
+    "Shoe puppets",
+    "Sock puppets",
+    "Glove puppets"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who had a contest last year?",
+   "opts": [
+    "Monsters",
+    "Taiwan's arts center",
+    "Amis people"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How many winning stories will be shown in Taipei this August?",
+   "opts": [
+    "3 stories",
+    "6 stories",
+    "300 stories"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

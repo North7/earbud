@@ -1,10 +1,12 @@
 {
  "date": "2025-06-17",
- "title": "Goodbye to Antarctica's Big Red Bus",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104199502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-16%2F3da95ae7-68b9-309c-e030-594247fe0d5f.mp3",
  "dur": 324,
  "zh": "南極是風大寒冷的地方，那裏有一台紅白相間的依凡巴士，依凡巴士負責載科學家到研究站。",
  "en": "Antarctica is at the bottom of the world. It's a cold and windy place. A red and white bus called Ivan worked there. He took people from planes to research stations.",
+ "rssTitle": "Goodbye to Antarctica's Big Red Bus",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250616NK.mp3",
+ "title": "Goodbye to Antarctica's Big Red Bus",
  "story": [
   {
    "paras": [
@@ -112,8 +114,89 @@
   }
  ],
  "vocab": {
-  "intro": "對南極的科學家大有貢獻的依凡巴士，退休之後也不會寂寞。1) windy 颳風的。It's so hot today! 今天好熱!I wish I were in Antartica. 我希望我在南極洲。You wouldn't like it there. 你不會喜歡那裡的。It's super cold and windy. 那裡超級冷，又颳風。2) place 地方。I like having some wind. 我喜歡有點兒風。No, when there's wind in a place like Antarctica, 不，在南極洲那種地方，it's more like a storm. 颳風時就像暴風。3) polar bear 北極熊。At least I'd get to see polar bears. 至少可以看到北極熊。Yeah, if they can swim 20,000 kilometers across the ocean.對，要是牠們能游過兩萬公里的海洋。4) take photos 照相。Oh … I forgot that only penguins are there! 我忘了那裡只有企鵝。Be sure to take photos with them! 一定要跟牠們照相喔!來讀單字。windy颳風的 place地方 polar bear北極熊 take photos照相",
-  "items": []
+  "intro": "對南極的科學家大有貢獻的依凡巴士，退休之後也不會寂寞。",
+  "items": [
+   {
+    "word": "windy",
+    "zh": "颳風的",
+    "ex": [
+     {
+      "en": "It's so hot today!",
+      "zh": "今天好熱!"
+     },
+     {
+      "en": "I wish I were in Antartica.",
+      "zh": "我希望我在南極洲。"
+     },
+     {
+      "en": "You wouldn't like it there.",
+      "zh": "你不會喜歡那裡的。"
+     },
+     {
+      "en": "It's super cold and windy.",
+      "zh": "那裡超級冷，又颳風。"
+     }
+    ]
+   },
+   {
+    "word": "place",
+    "zh": "地方",
+    "ex": [
+     {
+      "en": "I like having some wind.",
+      "zh": "我喜歡有點兒風。"
+     },
+     {
+      "en": "No, when there's wind in a place like Antarctica,",
+      "zh": "不，在南極洲那種地方，"
+     },
+     {
+      "en": "it's more like a storm.",
+      "zh": "颳風時就像暴風。"
+     }
+    ]
+   },
+   {
+    "word": "polar bear",
+    "zh": "北極熊",
+    "ex": [
+     {
+      "en": "At least I'd get to see polar bears.",
+      "zh": "至少可以看到北極熊。"
+     },
+     {
+      "en": "Yeah, if they can swim 20,000 kilometers across the ocean.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對，要是牠們能游過兩萬公里的海洋。"
+     }
+    ]
+   },
+   {
+    "word": "take photos",
+    "zh": "照相",
+    "ex": [
+     {
+      "en": "Oh … I forgot that only penguins are there!",
+      "zh": "我忘了那裡只有企鵝。"
+     },
+     {
+      "en": "Be sure to take photos with them!",
+      "zh": "一定要跟牠們照相喔!"
+     },
+     {
+      "en": "",
+      "zh": "來讀單字。"
+     },
+     {
+      "en": "windy",
+      "zh": "颳風的 place地方 polar bear北極熊 take photos照相"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -144,6 +227,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Goodbye to Antarctica's Big Red Bus",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250616NK.mp3"
+ "show": "nfk"
 }

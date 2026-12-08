@@ -1,10 +1,12 @@
 {
  "date": "2025-11-04",
- "title": "Belize Wins the World Cup for a Very Old Ballgame",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110613383/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-3%2F44aef4a0-a979-7313-a524-3b7a8fc3d189.mp3",
  "dur": 330,
  "zh": "住在中美洲好幾千年的馬雅人十分聰明。他們發明了很多東西！",
  "en": "The Maya people have lived in Central America for thousands of years. These smart people made many new things.",
+ "rssTitle": "Belize Wins the World Cup for a Very Old Ballgame",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251103NK.mp3",
+ "title": "Belize Wins the World Cup for a Very Old Ballgame",
  "story": [
   {
    "paras": [
@@ -106,160 +108,128 @@
     [
      "played the last game!",
      "And, Belize won!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "古老的馬雅文化可以追溯到西元前兩千年，他們也會玩球。"
-  },
-  {
-   "paras": [
-    [
-     "1. volleyball 排球。"
-    ],
-    [
-     "Hey, Nancy!",
-     "Long time no see! 南西，好久不見!",
-     "What have you been up to"
-    ]
-   ],
-   "zh": "lately? 最近都在忙什麼?"
-  },
-  {
-   "paras": [
-    [
-     "I've been playing volleyball with some friends after"
-    ]
-   ],
-   "zh": "work.我下班之後都跟朋友打排球。"
-  },
-  {
-   "paras": [
-    [
-     "2. ballgame 球類遊戲。"
-    ],
-    [
-     "Really?",
-     "I didn't know you liked ballgames.真的喔?我都不知道你喜歡玩球。"
-    ],
-    [
-     "I thought you were more of a biker.我以為你比較愛騎車。"
-    ],
-    [
-     "3. play 玩。"
-    ]
-   ],
-   "zh": "I was. 以前是。"
-  },
-  {
-   "paras": [
-    [
-     "But my office has this game night every"
-    ]
-   ],
-   "zh": "Friday,但是我的公司每周五晚上是玩球日，"
-  },
-  {
-   "paras": [
-    [
-     "and they always play volleyball. 都是打排球。"
-    ],
-    [
-     "4. keep 保持。"
-    ],
-    [
-     "That's so cool! 真酷呢!"
-    ],
-    [
-     "I tried it once but had trouble keeping it in the air."
-    ]
-   ],
-   "zh": "我玩過一次但是很難維持球不掉下來。你喜歡打什麼球? 來讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "volleyball排球 ballgame球類遊戲 play玩 keep保持"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where have the Maya people lived for thousands of years?"
-    ],
-    [
-     "a.",
-     "North America"
-    ],
-    [
-     "b.",
-     "Central America"
-    ],
-    [
-     "c.",
-     "South America"
-    ],
-    [
-     "2.",
-     "Who first made rubber?"
-    ],
-    [
-     "a.",
-     "Pok-ta-pok players"
-    ],
-    [
-     "b.",
-     "The Maya"
-    ],
-    [
-     "c.",
-     "A Mexican man"
-    ],
-    [
-     "3.",
-     "What do pok-ta-pok players hit the ball with?"
-    ],
-    [
-     "a.",
-     "Their hands"
-    ],
-    [
-     "b.",
-     "Their feet"
-    ],
-    [
-     "c.",
-     "Their hips"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "古老的馬雅文化可以追溯到西元前兩千年，他們也會玩球。",
+  "items": [
+   {
+    "word": "volleyball",
+    "zh": "排球",
+    "ex": [
+     {
+      "en": "Hey, Nancy! Long time no see!",
+      "zh": "南西，好久不見! What have you been up to"
+     },
+     {
+      "en": "lately?",
+      "zh": "最近都在忙什麼?"
+     },
+     {
+      "en": "I've been playing volleyball with some friends after",
+      "zh": ""
+     },
+     {
+      "en": "work.",
+      "zh": "我下班之後都跟朋友打排球。"
+     }
+    ]
+   },
+   {
+    "word": "ballgame",
+    "zh": "球類遊戲",
+    "ex": [
+     {
+      "en": "Really? I didn't know you liked ballgames.",
+      "zh": "真的喔?我都不知道你喜歡玩球。"
+     },
+     {
+      "en": "I thought you were more of a biker.",
+      "zh": "我以為你比較愛騎車。"
+     }
+    ]
+   },
+   {
+    "word": "play",
+    "zh": "玩",
+    "ex": [
+     {
+      "en": "I was.",
+      "zh": "以前是。"
+     },
+     {
+      "en": "But my office has this game night every",
+      "zh": ""
+     },
+     {
+      "en": "Friday,",
+      "zh": "但是我的公司每周五晚上是玩球日，"
+     },
+     {
+      "en": "and they always play volleyball.",
+      "zh": "都是打排球。"
+     }
+    ]
+   },
+   {
+    "word": "keep",
+    "zh": "保持",
+    "ex": [
+     {
+      "en": "That's so cool!",
+      "zh": "真酷呢!"
+     },
+     {
+      "en": "I tried it once but had trouble keeping it in the air.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我玩過一次但是很難維持球不掉下來。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡打什麼球? 來讀單字。"
+     },
+     {
+      "en": "volleyball",
+      "zh": "排球 ballgame球類遊戲 play玩 keep保持"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Belize Wins the World Cup for a Very Old Ballgame",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251103NK.mp3"
+ "quiz": [
+  {
+   "q": "Where have the Maya people lived for thousands of years?",
+   "opts": [
+    "North America",
+    "Central America",
+    "South America"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who first made rubber?",
+   "opts": [
+    "Pok-ta-pok players",
+    "The Maya",
+    "A Mexican man"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do pok-ta-pok players hit the ball with?",
+   "opts": [
+    "Their hands",
+    "Their feet",
+    "Their hips"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

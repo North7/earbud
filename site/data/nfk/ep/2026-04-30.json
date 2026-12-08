@@ -1,10 +1,12 @@
 {
  "date": "2026-04-30",
- "title": "Kigali Is Bringing Back Its Wetlands",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119215032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-29%2F4131569a-d22b-5153-eedf-b753a0583b33.mp3",
  "dur": 343,
  "zh": "濕地是被水覆蓋的土地，有很多動物跟植物住在那裡！走在濕地上，只要一不小心鞋子就可能會陷在泥巴裡！",
  "en": "Wetlands are land covered in water. Taiwan has many wetlands. Go for a walk in one. You will lose your boots in the mud! Wetlands are full of life! Many animals and plants livethere.",
+ "rssTitle": "Kigali Is Bringing Back Its Wetlands",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260429NK.mp3",
+ "title": "Kigali Is Bringing Back Its Wetlands",
  "story": [
   {
    "paras": [
@@ -103,140 +105,43 @@
     [
      "Wetlands save lives.",
      "Let's all keep our wetlands safe!"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "在非洲的基加利市，政府和人民合作搶救濕地。"
-  },
-  {
-   "paras": [
-    [
-     "o island 島嶼。"
-    ],
-    [
-     "Going birdwatching next weekend? 下個周末要去賞鳥嗎?"
-    ],
-    [
-     "Yeah, this time we're heading to the Matsu islands. 對，這次我們要去馬祖。"
-    ],
-    [
-     "o water 水。"
-    ],
-    [
-     "Aren't those just tiny islands? 不就是很小的幾個島?"
-    ],
-    [
-     "Small, yeah, but packed with water birds. 是很小，但是有很多水鳥。"
-    ]
-   ],
-   "zh": "o full 充滿的。"
-  },
-  {
-   "paras": [
-    [
-     "I don't get it.",
-     "What's so interesting about birds? 我真不懂，鳥怎麼會有趣?"
-    ],
-    [
-     "Just wait till you see them flying over the islands;"
-    ],
-    [
-     "你等看到牠們飛越小島就知道了，the whole place is so full of life!"
-    ]
-   ],
-   "zh": "整個地方都生氣蓬勃!"
-  },
-  {
-   "paras": [
-    [
-     "o rain 下雨。"
-    ],
-    [
-     "Okay, that does sound cool. 好吧，聽起來是很酷。"
-    ],
-    [
-     "And after a little rain, the birds will look for food.",
-     "It's cute!"
-    ]
-   ],
-   "zh": "而且下過雨牠們會找食物，很可愛。我們一起讀單字。island島嶼 water水 full充滿的 rain下雨"
-  },
-  {
-   "paras": [
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What are wetlands?"
-    ],
-    [
-     "a.",
-     "Land covered in water"
-    ],
-    [
-     "b.",
-     "Water covered with land"
-    ],
-    [
-     "c.",
-     "Land covered with life"
-    ],
-    [
-     "2.",
-     "What is hurting wetlands?"
-    ],
-    [
-     "a.",
-     "Plants"
-    ],
-    [
-     "b.",
-     "Climate change"
-    ],
-    [
-     "c.",
-     "Animals"
-    ],
-    [
-     "3.",
-     "Where is Kigali?"
-    ],
-    [
-     "a.",
-     "Romania"
-    ],
-    [
-     "b.",
-     "Rwanda"
-    ],
-    [
-     "c.",
-     "Russia"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
+  "intro": "在非洲的基加利市，政府和人民合作搶救濕地。o island 島嶼。Going birdwatching next weekend? 下個周末要去賞鳥嗎?Yeah, this time we're heading to the Matsu islands. 對，這次我們要去馬祖。o water 水。Aren't those just tiny islands? 不就是很小的幾個島?Small, yeah, but packed with water birds. 是很小，但是有很多水鳥。o full 充滿的。I don't get it. What's so interesting about birds? 我真不懂，鳥怎麼會有趣?Just wait till you see them flying over the islands;你等看到牠們飛越小島就知道了，the whole place is so full of life!整個地方都生氣蓬勃!o rain 下雨。Okay, that does sound cool. 好吧，聽起來是很酷。And after a little rain, the birds will look for food. It's cute!而且下過雨牠們會找食物，很可愛。我們一起讀單字。island島嶼 water水 full充滿的 rain下雨",
   "items": []
  },
- "quiz": [],
- "rssTitle": "Kigali Is Bringing Back Its Wetlands",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260429NK.mp3"
+ "quiz": [
+  {
+   "q": "What are wetlands?",
+   "opts": [
+    "Land covered in water",
+    "Water covered with land",
+    "Land covered with life"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is hurting wetlands?",
+   "opts": [
+    "Plants",
+    "Climate change",
+    "Animals"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is Kigali?",
+   "opts": [
+    "Romania",
+    "Rwanda",
+    "Russia"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

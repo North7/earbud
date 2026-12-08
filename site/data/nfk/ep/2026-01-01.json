@@ -1,10 +1,12 @@
 {
  "date": "2026-01-01",
- "title": "Making a Good Change in 2026",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113322618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-31%2F1505cfb1-b692-e6b0-8284-47b15c927e2e.mp3",
  "dur": 320,
  "zh": "Narrator: 現在是 2026 年！新年快樂喔！",
  "en": "Narrator: It is 2026! Happy New Year! Crowd: Happy New Year!!",
+ "rssTitle": "Making a Good Change in 2026",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251231NK.mp3",
+ "title": "Making a Good Change in 2026",
  "story": [
   {
    "paras": [
@@ -112,144 +114,112 @@
     ],
     [
      "You will feel good and have a happier year!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "新的一年來臨，你可以決心做很多新的事。"
-  },
-  {
-   "paras": [
-    [
-     "1. want 想要。"
-    ],
-    [
-     "What's your New Year's resolution, Nancy? 你的新年決心是什麼，南西?"
-    ],
-    [
-     "I want to learn how to say \"thank you\" in 10 languages!"
-    ]
-   ],
-   "zh": "我要學會用十種語言講謝謝。"
-  },
-  {
-   "paras": [
-    [
-     "2. join 加入。"
-    ],
-    [
-     "And I'll join a group of hot pot eaters! 還要加入一個吃火鍋的團體。"
-    ],
-    [
-     "That sounds…not so healthy. 聽起來...不太健康。"
-    ],
-    [
-     "3. every month 每個月。"
-    ],
-    [
-     "Oh, we'll only get together once every month, I think."
-    ]
-   ],
-   "zh": "我想我們每個月只會聚會一次。What about you? 你呢?"
-  },
-  {
-   "paras": [
-    [
-     "4. change 改變。"
-    ],
-    [
-     "I'll make a good change in my life. 我的生活要有很好的改變。"
-    ],
-    [
-     "By doing what…? 怎麼做呢...?"
-    ],
-    [
-     "By feeling great about me! 就從覺得自己很棒開始!"
-    ]
-   ],
-   "zh": "新年你想做什麼呢? want想要 join加入 every month每個月 change改變"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How can you try to be healthier this year?"
-    ],
-    [
-     "a.",
-     "Eat more candy"
-    ],
-    [
-     "b.",
-     "Drink lots of coffee"
-    ],
-    [
-     "c.",
-     "Drink more water"
-    ],
-    [
-     "2.",
-     "How can you be neater this year?"
-    ],
-    [
-     "a.",
-     "Make your bed"
-    ],
-    [
-     "b.",
-     "Play a new sport"
-    ],
-    [
-     "c.",
-     "Get a plant"
-    ],
-    [
-     "3.",
-     "How can you help the Earth?"
-    ],
-    [
-     "a.",
-     "Join a sports team"
-    ],
-    [
-     "b.",
-     "Drink more water"
-    ],
-    [
-     "c.",
-     "Use less plastic"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "新的一年來臨，你可以決心做很多新的事。",
+  "items": [
+   {
+    "word": "want",
+    "zh": "想要",
+    "ex": [
+     {
+      "en": "What's your New Year's resolution, Nancy?",
+      "zh": "你的新年決心是什麼，南西?"
+     },
+     {
+      "en": "I want to learn how to say \"thank you\" in 10 languages!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我要學會用十種語言講謝謝。"
+     }
+    ]
+   },
+   {
+    "word": "join",
+    "zh": "加入",
+    "ex": [
+     {
+      "en": "And I'll join a group of hot pot eaters!",
+      "zh": "還要加入一個吃火鍋的團體。"
+     },
+     {
+      "en": "That sounds…not so healthy.",
+      "zh": "聽起來...不太健康。"
+     }
+    ]
+   },
+   {
+    "word": "every month",
+    "zh": "每個月",
+    "ex": [
+     {
+      "en": "Oh, we'll only get together once every month, I think.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我想我們每個月只會聚會一次。What about you? 你呢?"
+     }
+    ]
+   },
+   {
+    "word": "change",
+    "zh": "改變",
+    "ex": [
+     {
+      "en": "I'll make a good change in my life.",
+      "zh": "我的生活要有很好的改變。"
+     },
+     {
+      "en": "By doing what…?",
+      "zh": "怎麼做呢...?"
+     },
+     {
+      "en": "By feeling great about me!",
+      "zh": "就從覺得自己很棒開始!"
+     },
+     {
+      "en": "",
+      "zh": "新年你想做什麼呢? want想要 join加入 every month每個月 change改變"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Making a Good Change in 2026",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251231NK.mp3"
+ "quiz": [
+  {
+   "q": "How can you try to be healthier this year?",
+   "opts": [
+    "Eat more candy",
+    "Drink lots of coffee",
+    "Drink more water"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How can you be neater this year?",
+   "opts": [
+    "Make your bed",
+    "Play a new sport",
+    "Get a plant"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How can you help the Earth?",
+   "opts": [
+    "Join a sports team",
+    "Drink more water",
+    "Use less plastic"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

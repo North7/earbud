@@ -1,10 +1,12 @@
 {
  "date": "2025-04-15",
- "title": "The AI Grandma Who Talks and Talks",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101265753/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-14%2F7fa28b37-12d7-ad8c-2df7-5f5ff28863eb.mp3",
  "dur": 318,
  "zh": "阿菊說她是個78 歲的老奶奶，很喜歡整天在手機上跟人聊天!",
  "en": "Daisy says she's 78. She says she's a grandma. She loves to talk. She can talk on the phone all day!",
+ "rssTitle": "The AI Grandma Who Talks and Talks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250414NK.mp3",
+ "title": "The AI Grandma Who Talks and Talks",
  "story": [
   {
    "paras": [
@@ -15,14 +17,182 @@
      "She can talk on the phone all day!"
     ]
    ],
+   "zh": "阿菊說她是個78 歲的老奶奶，很喜歡整天在手機上跟人聊天!"
+  },
+  {
+   "paras": [
+    [
+     "But Daisy is not a real grandma.",
+     "She is a chatbot!",
+     "That's a computer program.",
+     "It uses AI.",
+     "Scientists made Daisy to help stop scammers."
+    ]
+   ],
+   "zh": "但是，阿菊根本不是真人! 而是一個 AI 聊天機器人，科學家發明阿菊來阻擋詐騙電話。"
+  },
+  {
+   "paras": [
+    [
+     "Scammers say they are helping people, but they are not.",
+     "They call people to get money.",
+     "When they call Daisy, she does not make getting her money easy!"
+    ]
+   ],
+   "zh": "詐騙電話說要幫助人其實是騙人的，他們只想騙錢，不過阿菊讓他們無法得逞!"
+  },
+  {
+   "paras": [
+    [
+     "Daisy takes a long time to find her glasses.",
+     "She says she doesn't know how to use her computer.",
+     "She talks about cookies.",
+     "She talks about the night sky.",
+     "She does not listen well."
+    ]
+   ],
+   "zh": "阿菊接到詐騙電話時，她會花很多時間找眼鏡、問詐騙集團怎麼用電腦，還會一直聊餅乾、星空這些不相干的事!"
+  },
+  {
+   "paras": [
+    [
+     "Daisy wastes scammers' time.",
+     "This way, they have less time to get money from real people.",
+     "She keeps them busy for hours!"
+    ]
+   ],
+   "zh": "阿菊會一直拖延，浪費詐騙集團好幾小時，讓他們沒有時間打給無辜的民眾騙錢!"
+  },
+  {
+   "paras": [
+    [
+     "Some scammers get mad.",
+     "Daisy is so slow!",
+     "They give up!",
+     "Scientists say Daisy shows that AI chatbots can help stop scammers!"
+    ]
+   ],
+   "zh": "阿菊動作太慢，很多詐騙集團講到生氣了，只好放棄。聊天機器人成功阻擋詐騙電話!"
+  },
+  {
+   "paras": [
+    [
+     "Do you hear grandmas talk and talk on the phone?",
+     "Maybe they are stopping scammers, like Daisy does!"
+    ]
+   ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "聊天機器人可以幫忙阻擋詐騙電話呢!",
+  "items": [
+   {
+    "word": "call",
+    "zh": "打電話",
+    "ex": [
+     {
+      "en": "A woman called me yesterday.",
+      "zh": "昨天有個女的打電話給我。"
+     },
+     {
+      "en": "And?",
+      "zh": "然後呢?"
+     },
+     {
+      "en": "She called me aunt, saying she's my niece.",
+      "zh": "她叫我姑姑，說她是我姪女。"
+     }
+    ]
+   },
+   {
+    "word": "talk",
+    "zh": "談話",
+    "ex": [
+     {
+      "en": "And asking you if you remembered her.",
+      "zh": "還問你記不記得她。"
+     },
+     {
+      "en": "Yeah, how did you know?",
+      "zh": "對，你怎麼知道?"
+     },
+     {
+      "en": "She talked about needing money.",
+      "zh": "她說到需要錢。"
+     }
+    ]
+   },
+   {
+    "word": "give up",
+    "zh": "放棄",
+    "ex": [
+     {
+      "en": "I wanted to cut her off,",
+      "zh": "我要打斷她，"
+     },
+     {
+      "en": "but she wouldn't give up.",
+      "zh": "但是她不肯放棄。"
+     }
+    ]
+   },
+   {
+    "word": "waste",
+    "zh": "浪費",
+    "ex": [
+     {
+      "en": "I had to tell her not to waste her time.",
+      "zh": "我不得不告訴她別浪費時間了。"
+     },
+     {
+      "en": "My brother doesn't have any children.",
+      "zh": "我哥哥沒有小孩。"
+     },
+     {
+      "en": "That's good!",
+      "zh": "真好!"
+     },
+     {
+      "en": "",
+      "zh": "請跟我讀今天的單字。"
+     },
+     {
+      "en": "call",
+      "zh": "打電話    talk談話    give up放棄    waste浪費"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "The AI Grandma Who Talks and Talks",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250414NK.mp3"
+ "quiz": [
+  {
+   "q": "What is Daisy?",
+   "opts": [
+    "A grandma",
+    "A flower",
+    "A chatbot"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do scammers want?",
+   "opts": [
+    "To get money",
+    "To talk about cookies",
+    "To play games"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Why was Daisy made?",
+   "opts": [
+    "To talk about sewing",
+    "To look for her glasses",
+    "To stop scammers"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

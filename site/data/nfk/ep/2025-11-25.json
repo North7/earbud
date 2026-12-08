@@ -1,10 +1,12 @@
 {
  "date": "2025-11-25",
- "title": "Little Boy Calls Police",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111614580/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-24%2F62266fd0-07df-3c0a-bde9-23b16060c61b.mp3",
  "dur": 328,
  "zh": "有一個四歲的小男孩想問關於足球和游泳的問題，但他沒有問他的家人或是朋友，而是打電話給警察！",
  "en": "Narrator: A four-year-old boy wanted to know about soccer and swimming. But he didn't go to his family or friends. He called the police!",
+ "rssTitle": "Little Boy Calls Police",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251124NK.mp3",
+ "title": "Little Boy Calls Police",
  "story": [
   {
    "paras": [
@@ -99,140 +101,116 @@
     ],
     [
      "But, please, do not call the police to talk about sports!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這群童心未泯的警察，跟兩個小男孩玩得很高興!"
-  },
-  {
-   "paras": [
-    [
-     "1. police 警察。"
-    ],
-    [
-     "I was once stopped by the police on the street.我有一次在街上被警察攔住。"
-    ],
-    [
-     "What did you do? 你做了什麼?"
-    ]
-   ],
-   "zh": "I jaywalked. 我亂過馬路。"
-  },
-  {
-   "paras": [
-    [
-     "You shouldn't do that, Jane. 你不應該那樣。"
-    ],
-    [
-     "2. in the morning 在早上。"
-    ],
-    [
-     "I know, but it was in the morning. 我知道，可是那是早上。 I was running to"
-    ]
-   ],
-   "zh": "catch the bus. 我跑去趕公車。3. kind 親切的。"
-  },
-  {
-   "paras": [
-    [
-     "Anyway, that policeman was not kind at all! 那個警察一點也不親切!"
-    ],
-    [
-     "He gave you a ticket? 他給你罰單?"
-    ]
-   ],
-   "zh": "No, but he shouted at me! 沒有，但是他對我大喊大叫。4. safe 安全的。"
-  },
-  {
-   "paras": [
-    [
-     "He was trying to keep you safe! 他想保護你安全!"
-    ]
-   ],
-   "zh": "No, he was warning me. 才不是呢，他是在警告我。今天有哪些單字? police警察 in the morning在早上 kind親切的 safe安全的"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How old is the little boy?"
-    ],
-    [
-     "a.",
-     "2 years old"
-    ],
-    [
-     "b.",
-     "4 years old"
-    ],
-    [
-     "c.",
-     "8 years old"
-    ],
-    [
-     "2.",
-     "What did the little boy ask the police about?"
-    ],
-    [
-     "a.",
-     "Friends and family"
-    ],
-    [
-     "b.",
-     "Sirens and loudspeakers"
-    ],
-    [
-     "c.",
-     "Soccer and swimming"
-    ],
-    [
-     "3.",
-     "Whose birthday was the next day?"
-    ],
-    [
-     "a.",
-     "The little boy's"
-    ],
-    [
-     "b.",
-     "The little boy's brother's"
-    ],
-    [
-     "c.",
-     "The police dog's"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這群童心未泯的警察，跟兩個小男孩玩得很高興!",
+  "items": [
+   {
+    "word": "police",
+    "zh": "警察",
+    "ex": [
+     {
+      "en": "I was once stopped by the police on the street.",
+      "zh": "我有一次在街上被警察攔住。"
+     },
+     {
+      "en": "What did you do?",
+      "zh": "你做了什麼?"
+     },
+     {
+      "en": "I jaywalked.",
+      "zh": "我亂過馬路。"
+     },
+     {
+      "en": "You shouldn't do that, Jane.",
+      "zh": "你不應該那樣。"
+     }
+    ]
+   },
+   {
+    "word": "in the morning",
+    "zh": "在早上",
+    "ex": [
+     {
+      "en": "I know, but it was in the morning.",
+      "zh": "我知道，可是那是早上。 I was running to"
+     },
+     {
+      "en": "catch the bus.",
+      "zh": "我跑去趕公車。"
+     }
+    ]
+   },
+   {
+    "word": "kind",
+    "zh": "親切的",
+    "ex": [
+     {
+      "en": "Anyway, that policeman was not kind at all!",
+      "zh": "那個警察一點也不親切!"
+     },
+     {
+      "en": "He gave you a ticket?",
+      "zh": "他給你罰單?"
+     },
+     {
+      "en": "No, but he shouted at me!",
+      "zh": "沒有，但是他對我大喊大叫。"
+     }
+    ]
+   },
+   {
+    "word": "safe",
+    "zh": "安全的",
+    "ex": [
+     {
+      "en": "He was trying to keep you safe!",
+      "zh": "他想保護你安全!"
+     },
+     {
+      "en": "No, he was warning me.",
+      "zh": "才不是呢，他是在警告我。"
+     },
+     {
+      "en": "",
+      "zh": "今天有哪些單字? police警察 in the morning在早上 kind親切的 safe安全的"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Little Boy Calls Police",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251124NK.mp3"
+ "quiz": [
+  {
+   "q": "How old is the little boy?",
+   "opts": [
+    "2 years old",
+    "4 years old",
+    "8 years old"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the little boy ask the police about?",
+   "opts": [
+    "Friends and family",
+    "Sirens and loudspeakers",
+    "Soccer and swimming"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Whose birthday was the next day?",
+   "opts": [
+    "The little boy's",
+    "The little boy's brother's",
+    "The police dog's"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

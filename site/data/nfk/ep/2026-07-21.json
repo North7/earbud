@@ -1,10 +1,12 @@
 {
  "date": "2026-07-21",
- "title": "Big Umbrellas for Taiwan’s Cities",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/123059601/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-20%2F0b55d336-acca-e928-2d26-f49c2b4e817c.mp3",
  "dur": 337,
  "zh": "台灣的夏天很熱，只要一出門就會全身是汗！",
  "en": "Summer is very hot in Taiwan! The sun is very strong. Walking outside is not fun. We get sweaty very fast!",
+ "rssTitle": "Big Umbrellas for Taiwan’s Cities",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260720NK.mp3",
+ "title": "Big Umbrellas for Taiwan’s Cities",
  "story": [
   {
    "paras": [
@@ -125,11 +127,13 @@
      {
       "en": "Of course. It’s summer!",
       "zh": "當然啦，現在是夏天。"
-     },
-     {
-      "en": "2) shade",
-      "zh": "陰影。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "shade",
+    "zh": "陰影",
+    "ex": [
      {
       "en": "Well, I need to cool off.",
       "zh": "我需要涼快一點。"
@@ -141,11 +145,13 @@
      {
       "en": "Let's sit in the shade of that tree.",
       "zh": "我們去那棵樹蔭下坐吧。"
-     },
-     {
-      "en": "3) umbrella",
-      "zh": "傘。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "umbrella",
+    "zh": "傘",
+    "ex": [
      {
       "en": "I wish I had brought an umbrella.",
       "zh": "我真希望帶了傘。"
@@ -153,11 +159,13 @@
      {
       "en": "I never bother to carry one. It’s too heavy!",
       "zh": "我從來不帶，太重了!"
-     },
-     {
-      "en": "4) heavy rain",
-      "zh": "大雨。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "heavy rain",
+    "zh": "大雨",
+    "ex": [
      {
       "en": "What if there’s heavy rain?",
       "zh": "要是下大雨呢?"
@@ -211,6 +219,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Big Umbrellas for Taiwan’s Cities",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260720NK.mp3"
+ "show": "nfk"
 }

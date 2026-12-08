@@ -1,10 +1,12 @@
 {
  "date": "2025-03-21",
- "title": "Fisherman Catches a Woman",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100128922/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-20%2F9e9dcd00-619b-a109-5c52-f47ca6cc295c.mp3",
  "dur": 316,
  "zh": "在海裡游泳聽起來很好玩，但比游泳池危險很多，一不小心，海浪可能把你推到離岸很遠的地方！",
  "en": "Swimming in the ocean can be fun. But you have to be very careful. It's not like swimming in a swimming pool or a lake. It can be dangerous. The waves can be very strong. They can push you out far from the beach!",
+ "rssTitle": "Fisherman Catches a Woman",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250320NK.mp3",
+ "title": "Fisherman Catches a Woman",
  "story": [
   {
    "paras": [
@@ -104,8 +106,85 @@
   }
  ],
  "vocab": {
-  "intro": "這名漁夫急中生智，用吊鉤把女士救回岸上。1) beach 海灘。Wow, I love this beach! 哇，我喜歡這個海灘。The sand is so clean, and the water so blue! 沙子好乾淨，海水又那麼藍!Yeah, perfect for swimming.對啊，完美的游泳地點。2) wave 海浪。I'm not going into the water. 我可不要下水。The waves are too strong for me. 海浪對我來說太大了。Okay, I'm going in. 好，那我要下水囉。3) far from 距離很遠。Don't get too far from the beach. 不要離海灘太遠。There's no lifeguard here.這裡沒有救生員。4) save 拯救。Will you save me? 你會不會救我?No, I can't even save myself! 不會，我連自己都救不了!Come back if you're not sure! 你沒有把握的話就回來!來讀一讀今天的單字。beach海灘 wave海浪 far from距離很遠 save拯救",
-  "items": []
+  "intro": "這名漁夫急中生智，用吊鉤把女士救回岸上。",
+  "items": [
+   {
+    "word": "beach",
+    "zh": "海灘",
+    "ex": [
+     {
+      "en": "Wow, I love this beach!",
+      "zh": "哇，我喜歡這個海灘。"
+     },
+     {
+      "en": "The sand is so clean, and the water so blue!",
+      "zh": "沙子好乾淨，海水又那麼藍!"
+     },
+     {
+      "en": "Yeah, perfect for swimming.",
+      "zh": "對啊，完美的游泳地點。"
+     }
+    ]
+   },
+   {
+    "word": "wave",
+    "zh": "海浪",
+    "ex": [
+     {
+      "en": "I'm not going into the water.",
+      "zh": "我可不要下水。"
+     },
+     {
+      "en": "The waves are too strong for me.",
+      "zh": "海浪對我來說太大了。"
+     },
+     {
+      "en": "Okay, I'm going in.",
+      "zh": "好，那我要下水囉。"
+     }
+    ]
+   },
+   {
+    "word": "far from",
+    "zh": "距離很遠",
+    "ex": [
+     {
+      "en": "Don't get too far from the beach.",
+      "zh": "不要離海灘太遠。"
+     },
+     {
+      "en": "There's no lifeguard here.",
+      "zh": "這裡沒有救生員。"
+     }
+    ]
+   },
+   {
+    "word": "save",
+    "zh": "拯救",
+    "ex": [
+     {
+      "en": "Will you save me?",
+      "zh": "你會不會救我?"
+     },
+     {
+      "en": "No, I can't even save myself!",
+      "zh": "不會，我連自己都救不了!"
+     },
+     {
+      "en": "Come back if you're not sure!",
+      "zh": "你沒有把握的話就回來!"
+     },
+     {
+      "en": "",
+      "zh": "來讀一讀今天的單字。"
+     },
+     {
+      "en": "beach",
+      "zh": "海灘 wave海浪 far from距離很遠 save拯救"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -136,6 +215,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Fisherman Catches a Woman",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250320NK.mp3"
+ "show": "nfk"
 }

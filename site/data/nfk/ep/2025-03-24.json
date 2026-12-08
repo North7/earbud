@@ -1,10 +1,12 @@
 {
  "date": "2025-03-24",
- "title": "Watch Out for Sugary Drinks",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100176462/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-21%2F39cadae5-38bd-3bbe-c3ea-37c9c98d28c1.mp3",
  "dur": 317,
  "zh": "你知道裡面有多少糖嗎? 很驚人哦!",
  "en": "How much sugar is in your drinks? You might be surprised!",
+ "rssTitle": "Watch Out for Sugary Drinks",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250321NK.mp3",
+ "title": "Watch Out for Sugary Drinks",
  "story": [
   {
    "paras": [
@@ -86,8 +88,89 @@
   }
  ],
  "vocab": {
-  "intro": "口渴的時候，喝水最好也最健康。1) sugar 糖。What would you like to drink? Coffee? Tea? 你想喝什麼，咖啡還是茶?I'd like to have coke. 我想喝可樂。Coke has too much sugar.可樂含有太多糖了。2) worse 比較壞的。Maybe a sports drink? 也許喝個運動飲料?Isn't that just as sugary? 那不是跟可樂一樣多糖?No, coke is worse. 不會，可樂更糟糕。3) how much 多少。How much sugar is in coke, do you know? 可樂裡面有多少糖，你知道嗎?I don't. A lot, I think, because it's sweet.不知道，我想有很多，因為它很甜。4) hot 熱的。Are you sure you don't want some nice hot tea? 你確定不想來一點好喝的熱茶?No, thank you. 不了，謝謝。Can I have my coke now? 現在我可以喝可樂了嗎?Oh alright. 好吧。你喜歡哪一種飲料呢?sugar糖 worse比較壞的 how much多少 hot熱的",
-  "items": []
+  "intro": "口渴的時候，喝水最好也最健康。",
+  "items": [
+   {
+    "word": "sugar",
+    "zh": "糖",
+    "ex": [
+     {
+      "en": "What would you like to drink? Coffee? Tea?",
+      "zh": "你想喝什麼，咖啡還是茶?"
+     },
+     {
+      "en": "I'd like to have coke.",
+      "zh": "我想喝可樂。"
+     },
+     {
+      "en": "Coke has too much sugar.",
+      "zh": "可樂含有太多糖了。"
+     }
+    ]
+   },
+   {
+    "word": "worse",
+    "zh": "比較壞的",
+    "ex": [
+     {
+      "en": "Maybe a sports drink?",
+      "zh": "也許喝個運動飲料?"
+     },
+     {
+      "en": "Isn't that just as sugary?",
+      "zh": "那不是跟可樂一樣多糖?"
+     },
+     {
+      "en": "No, coke is worse.",
+      "zh": "不會，可樂更糟糕。"
+     }
+    ]
+   },
+   {
+    "word": "how much",
+    "zh": "多少",
+    "ex": [
+     {
+      "en": "How much sugar is in coke, do you know?",
+      "zh": "可樂裡面有多少糖，你知道嗎?"
+     },
+     {
+      "en": "I don't. A lot, I think, because it's sweet.",
+      "zh": "不知道，我想有很多，因為它很甜。"
+     }
+    ]
+   },
+   {
+    "word": "hot",
+    "zh": "熱的",
+    "ex": [
+     {
+      "en": "Are you sure you don't want some nice hot tea?",
+      "zh": "你確定不想來一點好喝的熱茶?"
+     },
+     {
+      "en": "No, thank you.",
+      "zh": "不了，謝謝。"
+     },
+     {
+      "en": "Can I have my coke now?",
+      "zh": "現在我可以喝可樂了嗎?"
+     },
+     {
+      "en": "Oh alright.",
+      "zh": "好吧。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡哪一種飲料呢?"
+     },
+     {
+      "en": "sugar",
+      "zh": "糖 worse比較壞的 how much多少 hot熱的"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -118,6 +201,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Watch Out for Sugary Drinks",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250321NK.mp3"
+ "show": "nfk"
 }

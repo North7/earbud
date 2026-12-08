@@ -1,10 +1,12 @@
 {
  "date": "2026-05-26",
- "title": "Boy Swims to Save Family",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120502955/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-25%2Fedcf4fe9-c233-ed75-018d-f5d6e7ab6193.mp3",
  "dur": 327,
  "zh": "一個十三歲的男孩和他的媽媽跟弟弟妹妹去海邊玩。他們一起划小船，玩立式划槳，非常開心！",
  "en": "A thirteen-year-old boy, his mom, and his younger brother and sister went to the beach. They had fun! They paddled a small boat. They rode two paddleboards.",
+ "rssTitle": "Boy Swims to Save Family",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260525NK.mp3",
+ "title": "Boy Swims to Save Family",
  "story": [
   {
    "paras": [
@@ -107,148 +109,116 @@
     ],
     [
      "hero!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這個十三歲的男孩運氣真糟糕，但是他竭盡全力，終於救了家人。"
-  },
-  {
-   "paras": [
-    [
-     "1. boat 船。"
-    ],
-    [
-     "The ocean looks beautiful today. 今天大海看起來真美!"
-    ],
-    [
-     "Let’s rent a boat! 我們租一艘船吧!"
-    ]
-   ],
-   "zh": "Okay, but you paddle. 可以，但是由你來划船。"
-  },
-  {
-   "paras": [
-    [
-     "2. rescue 拯救。"
-    ],
-    [
-     "Sure.",
-     "The wind is perfect, and the water is so calm. 當然，風力剛剛好，水面又這麼平靜。"
-    ],
-    [
-     "That’s often what people say before needing rescue. 人們需要救難之前都這麼講。"
-    ],
-    [
-     "3. paddle 槳。"
-    ],
-    [
-     "Oh no!",
-     "My paddle fell into the water! 糟了，我的槳掉進水裡了!"
-    ],
-    [
-     "My God!",
-     "How could this happen?! 天哪，怎麼會發生這種事!"
-    ],
-    [
-     "4. phone 電話。"
-    ],
-    [
-     "Hurry, call for help! 趕快求救!"
-    ],
-    [
-     "But I don’t have my phone with me! 可是我沒帶電話!"
-    ],
-    [
-     "We are doomed! 我們完蛋了!"
-    ]
-   ],
-   "zh": "還記得我們剛剛講的單字嗎?"
-  },
-  {
-   "paras": [
-    [
-     "boat船 rescue拯救 paddle槳 phone電話"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What pushed the boy and his family too far from the beach?"
-    ],
-    [
-     "a.",
-     "His mom"
-    ],
-    [
-     "b.",
-     "A rescue boat"
-    ],
-    [
-     "c.",
-     "The wind"
-    ],
-    [
-     "2.",
-     "What did the boy hold on to?"
-    ],
-    [
-     "a.",
-     "His family"
-    ],
-    [
-     "b.",
-     "His mom’s bag"
-    ],
-    [
-     "c.",
-     "The broken boat"
-    ],
-    [
-     "3.",
-     "Where did the boy wake up?"
-    ],
-    [
-     "a.",
-     "On the beach"
-    ],
-    [
-     "b.",
-     "In the ocean"
-    ],
-    [
-     "c.",
-     "In a hospital"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這個十三歲的男孩運氣真糟糕，但是他竭盡全力，終於救了家人。",
+  "items": [
+   {
+    "word": "boat",
+    "zh": "船",
+    "ex": [
+     {
+      "en": "The ocean looks beautiful today.",
+      "zh": "今天大海看起來真美!"
+     },
+     {
+      "en": "Let’s rent a boat!",
+      "zh": "我們租一艘船吧!"
+     },
+     {
+      "en": "Okay, but you paddle.",
+      "zh": "可以，但是由你來划船。"
+     }
+    ]
+   },
+   {
+    "word": "rescue",
+    "zh": "拯救",
+    "ex": [
+     {
+      "en": "Sure. The wind is perfect, and the water is so calm.",
+      "zh": "當然，風力剛剛好，水面又這麼平靜。"
+     },
+     {
+      "en": "That’s often what people say before needing rescue.",
+      "zh": "人們需要救難之前都這麼講。"
+     }
+    ]
+   },
+   {
+    "word": "paddle",
+    "zh": "槳",
+    "ex": [
+     {
+      "en": "Oh no! My paddle fell into the water!",
+      "zh": "糟了，我的槳掉進水裡了!"
+     },
+     {
+      "en": "My God! How could this happen?!",
+      "zh": "天哪，怎麼會發生這種事!"
+     }
+    ]
+   },
+   {
+    "word": "phone",
+    "zh": "電話",
+    "ex": [
+     {
+      "en": "Hurry, call for help!",
+      "zh": "趕快求救!"
+     },
+     {
+      "en": "But I don’t have my phone with me!",
+      "zh": "可是我沒帶電話!"
+     },
+     {
+      "en": "We are doomed!",
+      "zh": "我們完蛋了!"
+     },
+     {
+      "en": "",
+      "zh": "還記得我們剛剛講的單字嗎?"
+     },
+     {
+      "en": "boat",
+      "zh": "船 rescue拯救 paddle槳 phone電話"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Boy Swims to Save Family",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260525NK.mp3"
+ "quiz": [
+  {
+   "q": "What pushed the boy and his family too far from the beach?",
+   "opts": [
+    "His mom",
+    "A rescue boat",
+    "The wind"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What did the boy hold on to?",
+   "opts": [
+    "His family",
+    "His mom’s bag",
+    "The broken boat"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where did the boy wake up?",
+   "opts": [
+    "On the beach",
+    "In the ocean",
+    "In a hospital"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

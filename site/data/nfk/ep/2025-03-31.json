@@ -1,10 +1,12 @@
 {
  "date": "2025-03-31",
- "title": "Scientists Say Some Whales Can Live Long, Long Lives",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100500941/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-28%2F9880e6b4-4285-a033-d5e2-039c87f9f510.mp3",
  "dur": 328,
  "zh": "之前我們學到胭脂魚可以長命百歲，科學家說有一些鯨魚也非常長壽。",
  "en": "Last week, we learned that bigmouth buffalo fish can live for more than one hundred years. Now scientists say that some kinds of whales can too!",
+ "rssTitle": "Scientists Say Some Whales Can Live Long, Long Lives",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250328NK.mp3",
+ "title": "Scientists Say Some Whales Can Live Long, Long Lives",
  "story": [
   {
    "paras": [
@@ -95,8 +97,85 @@
   }
  ],
  "vocab": {
-  "intro": "科學家發現，有些種類的鯨魚可以活兩百年。1) hundred 百。Living to one hundred years is a long time. 活一百年是很長一段時間。For human beings, yes. 沒錯，對人類來說。Most people live to 70 or 80.大部分人活到七八十歲。2) year 年。But whales can live to two hundred years. 但是鯨魚可以活到兩百歲。Wow, they live for so long! 哇，活得真久!And they don't even have to work. 還不用工作。3) problem問題。They do need to work. 牠們還是需要工作。To look for food.去找食物。That's not a problem for them.那對牠們不是問題。4) safe 安全的。There's a lot of food in the ocean. 海裡有很多食物啊。The problem is whether they can stay safe. 問題在於牠們能不能保持安全。你有親眼看過鯨魚嗎?hundred百 year年 problem問題 safe安全的",
-  "items": []
+  "intro": "科學家發現，有些種類的鯨魚可以活兩百年。",
+  "items": [
+   {
+    "word": "hundred",
+    "zh": "百",
+    "ex": [
+     {
+      "en": "Living to one hundred years is a long time.",
+      "zh": "活一百年是很長一段時間。"
+     },
+     {
+      "en": "For human beings, yes.",
+      "zh": "沒錯，對人類來說。"
+     },
+     {
+      "en": "Most people live to 70 or 80.",
+      "zh": "大部分人活到七八十歲。"
+     }
+    ]
+   },
+   {
+    "word": "year",
+    "zh": "年",
+    "ex": [
+     {
+      "en": "But whales can live to two hundred years.",
+      "zh": "但是鯨魚可以活到兩百歲。"
+     },
+     {
+      "en": "Wow, they live for so long!",
+      "zh": "哇，活得真久!"
+     },
+     {
+      "en": "And they don't even have to work.",
+      "zh": "還不用工作。"
+     }
+    ]
+   },
+   {
+    "word": "problem",
+    "zh": "問題",
+    "ex": [
+     {
+      "en": "They do need to work.",
+      "zh": "牠們還是需要工作。"
+     },
+     {
+      "en": "To look for food.",
+      "zh": "去找食物。"
+     },
+     {
+      "en": "That's not a problem for them.",
+      "zh": "那對牠們不是問題。"
+     }
+    ]
+   },
+   {
+    "word": "safe",
+    "zh": "安全的",
+    "ex": [
+     {
+      "en": "There's a lot of food in the ocean.",
+      "zh": "海裡有很多食物啊。"
+     },
+     {
+      "en": "The problem is whether they can stay safe.",
+      "zh": "問題在於牠們能不能保持安全。"
+     },
+     {
+      "en": "",
+      "zh": "你有親眼看過鯨魚嗎?"
+     },
+     {
+      "en": "hundred",
+      "zh": "百 year年 problem問題 safe安全的"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -127,6 +206,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Scientists Say Some Whales Can Live Long, Long Lives",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250328NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-06-10",
- "title": "Young Students Get Free Milk in Taipei",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103863783/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-9%2F84ff9213-1304-d7e6-2290-7c27a584771f.mp3",
  "dur": 317,
  "zh": "牛奶對小朋友很重要，能讓骨頭跟牙齒更強壯。",
  "en": "Taipei knows milk is good for kids. It makes bones and teeth strong and healthy.",
+ "rssTitle": "Young Students Get Free Milk in Taipei",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250609NK.mp3",
+ "title": "Young Students Get Free Milk in Taipei",
  "story": [
   {
    "paras": [
@@ -104,8 +106,85 @@
   }
  ],
  "vocab": {
-  "intro": "台北市學童每星期可以領一次牛奶或是豆漿。1) stomach 肚子或是胃。Do you still drink milk in the morning? 你早上還是喝牛奶?No, usually soy milk these days. 不了，這段時間都喝豆漿。It's easier on my stomach. 對我的胃比較好。2) bone 骨頭。I stick with cow's milk. Old habit. 我堅持喝牛奶，習慣了。Plus it's good for the bones. 而且對骨頭好。3) strong 強壯的。True. And teeth too. 那是真的，對牙齒也好。We've gotta stay strong as we grow older. 我們年齡增加更要身體強壯。But I do cheat a little. 不過我會小小作弊。4) drink 喝。I blend milk with banana or mango. 我會把香蕉或是芒果打進牛奶裡。That sounds good! 聽起來不錯。Yeah, I can drink three glasses every day. 對啊，我一天可以喝三杯。你喜歡牛奶還是豆漿?stomach肚子或是胃 bone骨頭 strong強壯的 drink喝",
-  "items": []
+  "intro": "台北市學童每星期可以領一次牛奶或是豆漿。",
+  "items": [
+   {
+    "word": "stomach",
+    "zh": "肚子或是胃",
+    "ex": [
+     {
+      "en": "Do you still drink milk in the morning?",
+      "zh": "你早上還是喝牛奶?"
+     },
+     {
+      "en": "No, usually soy milk these days.",
+      "zh": "不了，這段時間都喝豆漿。"
+     },
+     {
+      "en": "It's easier on my stomach.",
+      "zh": "對我的胃比較好。"
+     }
+    ]
+   },
+   {
+    "word": "bone",
+    "zh": "骨頭",
+    "ex": [
+     {
+      "en": "I stick with cow's milk. Old habit.",
+      "zh": "我堅持喝牛奶，習慣了。"
+     },
+     {
+      "en": "Plus it's good for the bones.",
+      "zh": "而且對骨頭好。"
+     }
+    ]
+   },
+   {
+    "word": "strong",
+    "zh": "強壯的",
+    "ex": [
+     {
+      "en": "True. And teeth too.",
+      "zh": "那是真的，對牙齒也好。"
+     },
+     {
+      "en": "We've gotta stay strong as we grow older.",
+      "zh": "我們年齡增加更要身體強壯。"
+     },
+     {
+      "en": "But I do cheat a little.",
+      "zh": "不過我會小小作弊。"
+     }
+    ]
+   },
+   {
+    "word": "drink",
+    "zh": "喝",
+    "ex": [
+     {
+      "en": "I blend milk with banana or mango.",
+      "zh": "我會把香蕉或是芒果打進牛奶裡。"
+     },
+     {
+      "en": "That sounds good!",
+      "zh": "聽起來不錯。"
+     },
+     {
+      "en": "Yeah, I can drink three glasses every day.",
+      "zh": "對啊，我一天可以喝三杯。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡牛奶還是豆漿?"
+     },
+     {
+      "en": "stomach",
+      "zh": "肚子或是胃 bone骨頭 strong強壯的 drink喝"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -136,6 +215,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Young Students Get Free Milk in Taipei",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250609NK.mp3"
+ "show": "nfk"
 }

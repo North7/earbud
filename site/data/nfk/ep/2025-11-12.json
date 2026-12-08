@@ -1,10 +1,12 @@
 {
  "date": "2025-11-12",
- "title": "Man Saves Many With Bulldozer",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/111016102/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-11%2Ff328b097-f0e8-d412-a026-41d50e728254.mp3",
  "dur": 335,
  "zh": "下暴雨了！很多街道跟住宅都淹水了！",
  "en": "It is raining very hard. Streets and homes are flooded. The water is one meter high!",
+ "rssTitle": "Man Saves Many With Bulldozer",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251111NK.mp3",
+ "title": "Man Saves Many With Bulldozer",
  "story": [
   {
    "paras": [
@@ -136,11 +138,13 @@
      {
       "en": "The street in front of my house was flooded !",
       "zh": "我家前面的路都淹水了!"
-     },
-     {
-      "en": "2) firefighter",
-      "zh": "消防員。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "firefighter",
+    "zh": "消防員",
+    "ex": [
      {
       "en": "I almost needed a boat to get to my car!",
       "zh": "差點就需要船來送我去車子。"
@@ -152,11 +156,13 @@
      {
       "en": "Yeah, and even firefighters came around.",
       "zh": "對啊，連消防員都跑來。"
-     },
-     {
-      "en": "3) carry",
-      "zh": "揹著。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "carry",
+    "zh": "揹著",
+    "ex": [
      {
       "en": "On a boat?",
       "zh": "坐船嗎?"
@@ -164,11 +170,13 @@
      {
       "en": "No, they walked by, carrying sandbags.",
       "zh": "沒有，他們揹著沙包走過去。"
-     },
-     {
-      "en": "4) wake up",
-      "zh": "叫醒。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "wake up",
+    "zh": "叫醒",
+    "ex": [
      {
       "en": "How about you?",
       "zh": "你呢?"
@@ -226,6 +234,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Man Saves Many With Bulldozer",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251111NK.mp3"
+ "show": "nfk"
 }

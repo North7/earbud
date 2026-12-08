@@ -1,10 +1,12 @@
 {
  "date": "2026-03-12",
- "title": "Zhongli Goat Runs Free on Streets",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116746912/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-11%2F1baf5f98-5abe-826a-878b-5d0c2479b88d.mp3",
  "dur": 322,
  "zh": "有一隻山羊在桃園的路上跑來跑去！",
  "en": "A goat ran this way and that way on the streets of Taoyuan!",
+ "rssTitle": "Zhongli Goat Runs Free on Streets",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260311NK.mp3",
+ "title": "Zhongli Goat Runs Free on Streets",
  "story": [
   {
    "paras": [
@@ -96,143 +98,116 @@
     ],
     [
      "are safe from the goat... for now."
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "一隻驚惶亂竄的山羊，讓主人追了好一陣子。1. fast 快速地。"
-  },
-  {
-   "paras": [
-    [
-     "Slow down!",
-     "You are driving too fast! 慢一點，你開太快了!"
-    ],
-    [
-     "Relax, I'm a great driver. 放心，我很會開車。"
-    ],
-    [
-     "I just don't always know which way I'm going. 我只是不見得知道該走哪裡。"
-    ]
-   ],
-   "zh": "2. left 左邊的。"
-  },
-  {
-   "paras": [
-    [
-     "You should stay on the left side. 你應該待在左邊。"
-    ],
-    [
-     "We are turning left in a minute. 我們馬上就要左轉了。"
-    ]
-   ],
-   "zh": "3. right 右邊的。"
-  },
-  {
-   "paras": [
-    [
-     "Okay, okay, I'm turning left here. 好啦，我在這裡左轉。"
-    ],
-    [
-     "Wait, the hotel is on the right side! 等一下，飯店在我們右邊!"
-    ],
-    [
-     "No worries, we're parking across from it! 別擔心，我們要停在它對面。"
-    ],
-    [
-     "4. hit 撞上。"
-    ],
-    [
-     "Whew!",
-     "We're finally here! 我們終於到了!"
-    ],
-    [
-     "Yeah, without hitting anyone. 對啊，沒撞到任何人。"
-    ]
-   ],
-   "zh": "來一起讀單字。fast快速地 left左邊的 right右邊的 hit撞上"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How old is Renhai Temple in Zhongli?"
-    ],
-    [
-     "a.",
-     "200 years old"
-    ],
-    [
-     "b.",
-     "202 years old"
-    ],
-    [
-     "c.",
-     "222 years old"
-    ],
-    [
-     "2.",
-     "What kind of goat did the temple want to find?"
-    ],
-    [
-     "a.",
-     "The fastest goat"
-    ],
-    [
-     "b.",
-     "The best goat"
-    ],
-    [
-     "c.",
-     "The most beautiful goat"
-    ],
-    [
-     "3.",
-     "When did the goat run away?"
-    ],
-    [
-     "a.",
-     "In the morning"
-    ],
-    [
-     "b.",
-     "At lunchtime"
-    ],
-    [
-     "c.",
-     "At night"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "一隻驚惶亂竄的山羊，讓主人追了好一陣子。",
+  "items": [
+   {
+    "word": "fast",
+    "zh": "快速地",
+    "ex": [
+     {
+      "en": "Slow down! You are driving too fast!",
+      "zh": "慢一點，你開太快了!"
+     },
+     {
+      "en": "Relax, I'm a great driver.",
+      "zh": "放心，我很會開車。"
+     },
+     {
+      "en": "I just don't always know which way I'm going.",
+      "zh": "我只是不見得知道該走哪裡。"
+     }
+    ]
+   },
+   {
+    "word": "left",
+    "zh": "左邊的",
+    "ex": [
+     {
+      "en": "You should stay on the left side.",
+      "zh": "你應該待在左邊。"
+     },
+     {
+      "en": "We are turning left in a minute.",
+      "zh": "我們馬上就要左轉了。"
+     }
+    ]
+   },
+   {
+    "word": "right",
+    "zh": "右邊的",
+    "ex": [
+     {
+      "en": "Okay, okay, I'm turning left here.",
+      "zh": "好啦，我在這裡左轉。"
+     },
+     {
+      "en": "Wait, the hotel is on the right side!",
+      "zh": "等一下，飯店在我們右邊!"
+     },
+     {
+      "en": "No worries, we're parking across from it!",
+      "zh": "別擔心，我們要停在它對面。"
+     }
+    ]
+   },
+   {
+    "word": "hit",
+    "zh": "撞上",
+    "ex": [
+     {
+      "en": "Whew! We're finally here!",
+      "zh": "我們終於到了!"
+     },
+     {
+      "en": "Yeah, without hitting anyone.",
+      "zh": "對啊，沒撞到任何人。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "fast",
+      "zh": "快速地 left左邊的 right右邊的 hit撞上"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Zhongli Goat Runs Free on Streets",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260311NK.mp3"
+ "quiz": [
+  {
+   "q": "How old is Renhai Temple in Zhongli?",
+   "opts": [
+    "200 years old",
+    "202 years old",
+    "222 years old"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What kind of goat did the temple want to find?",
+   "opts": [
+    "The fastest goat",
+    "The best goat",
+    "The most beautiful goat"
+   ],
+   "a": 1
+  },
+  {
+   "q": "When did the goat run away?",
+   "opts": [
+    "In the morning",
+    "At lunchtime",
+    "At night"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

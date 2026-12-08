@@ -1,10 +1,12 @@
 {
  "date": "2026-04-07",
- "title": "Free School Lunches in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/118020514/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-6%2Fbe162e91-21e5-86d4-b2f6-b1d0094b44b0.mp3",
  "dur": 333,
  "zh": "你今天午餐吃什麼呢？有些人說「吃什麼像什麼」，但這不代表我們吃香腸就會變成香腸了！",
  "en": "Narrator: What did you eat for lunch? Some people say: Auntie: You are what you eat. Narrator: Does that mean if you eat a sausage, you are a sausage?! No, no, no.",
+ "rssTitle": "Free School Lunches in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260406NK.mp3",
+ "title": "Free School Lunches in Taiwan",
  "story": [
   {
    "paras": [
@@ -104,154 +106,124 @@
     [
      "help students eat healthy food?",
      "What do you think?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "學校的營養午餐，對很多小朋友來說是重要的一餐。"
-  },
-  {
-   "paras": [
-    [
-     "1. lunch 午餐。"
-    ],
-    [
-     "What are we having for lunch? 我們中飯吃什麼?"
-    ],
-    [
-     "Something healthy. 健康的東西。"
-    ],
-    [
-     "You don’t mean vegetable soup and cheese, right?"
-    ]
-   ],
-   "zh": "你的意思不是指青菜湯跟起司吧?"
-  },
-  {
-   "paras": [
-    [
-     "Hey, they are healthy! 那些是很健康啊!"
-    ],
-    [
-     "2. body 身體。"
-    ],
-    [
-     "Maybe, but they make me twice as hungry. 也許，但是會讓我的肚子加倍餓。"
-    ],
-    [
-     "Okay, how about an egg, fish and tomato sandwich?"
-    ]
-   ],
-   "zh": "好吧，那來個蛋跟魚，還有番茄的三明治如何?"
-  },
-  {
-   "paras": [
-    [
-     "Good for your body and brain. 對你的身體跟腦部都很好。"
-    ],
-    [
-     "3. give 給予。"
-    ],
-    [
-     "And also give you a lot of energy. 也會給你滿滿能量。"
-    ],
-    [
-     "4. energy 能量。"
-    ],
-    [
-     "I can sure use more energy. 我確實需要更多能量。"
-    ],
-    [
-     "Great!",
-     "One sandwich coming right up! 好極了!一個三明治馬上就來。"
-    ]
-   ],
-   "zh": "來複習今天的單字。"
-  },
-  {
-   "paras": [
-    [
-     "lunch午餐 body身體 give給予 energy能量"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What does Auntie say?"
-    ],
-    [
-     "a.",
-     "You are what you see."
-    ],
-    [
-     "b.",
-     "You are what you eat."
-    ],
-    [
-     "c.",
-     "You are what you say."
-    ],
-    [
-     "2.",
-     "What does healthy food give us?"
-    ],
-    [
-     "a.",
-     "More sausages"
-    ],
-    [
-     "b.",
-     "Less brains"
-    ],
-    [
-     "c.",
-     "More energy"
-    ],
-    [
-     "3.",
-     "What do schools in Taiwan want kids to eat?"
-    ],
-    [
-     "a.",
-     "Food that is healthy"
-    ],
-    [
-     "b.",
-     "Food that is not healthy"
-    ],
-    [
-     "c.",
-     "Food that costs a lot of money"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "學校的營養午餐，對很多小朋友來說是重要的一餐。",
+  "items": [
+   {
+    "word": "lunch",
+    "zh": "午餐",
+    "ex": [
+     {
+      "en": "What are we having for lunch?",
+      "zh": "我們中飯吃什麼?"
+     },
+     {
+      "en": "Something healthy.",
+      "zh": "健康的東西。"
+     },
+     {
+      "en": "You don’t mean vegetable soup and cheese, right?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你的意思不是指青菜湯跟起司吧?"
+     },
+     {
+      "en": "Hey, they are healthy!",
+      "zh": "那些是很健康啊!"
+     }
+    ]
+   },
+   {
+    "word": "body",
+    "zh": "身體",
+    "ex": [
+     {
+      "en": "Maybe, but they make me twice as hungry.",
+      "zh": "也許，但是會讓我的肚子加倍餓。"
+     },
+     {
+      "en": "Okay, how about an egg, fish and tomato sandwich?",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "好吧，那來個蛋跟魚，還有番茄的三明治如何?"
+     },
+     {
+      "en": "Good for your body and brain.",
+      "zh": "對你的身體跟腦部都很好。"
+     }
+    ]
+   },
+   {
+    "word": "give",
+    "zh": "給予",
+    "ex": [
+     {
+      "en": "And also give you a lot of energy.",
+      "zh": "也會給你滿滿能量。"
+     }
+    ]
+   },
+   {
+    "word": "energy",
+    "zh": "能量",
+    "ex": [
+     {
+      "en": "I can sure use more energy.",
+      "zh": "我確實需要更多能量。"
+     },
+     {
+      "en": "Great! One sandwich coming right up!",
+      "zh": "好極了!一個三明治馬上就來。"
+     },
+     {
+      "en": "",
+      "zh": "來複習今天的單字。"
+     },
+     {
+      "en": "lunch",
+      "zh": "午餐 body身體 give給予 energy能量"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Free School Lunches in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260406NK.mp3"
+ "quiz": [
+  {
+   "q": "What does Auntie say?",
+   "opts": [
+    "You are what you see.",
+    "You are what you eat.",
+    "You are what you say."
+   ],
+   "a": 1
+  },
+  {
+   "q": "What does healthy food give us?",
+   "opts": [
+    "More sausages",
+    "Less brains",
+    "More energy"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do schools in Taiwan want kids to eat?",
+   "opts": [
+    "Food that is healthy",
+    "Food that is not healthy",
+    "Food that costs a lot of money"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

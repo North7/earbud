@@ -1,10 +1,12 @@
 {
  "date": "2026-01-30",
- "title": "New Dinosaur Found in Shop",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114727865/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-29%2F7bff002c-3298-df69-3825-334121ae9ee6.mp3",
  "dur": 333,
  "zh": "很久以前，地球上有很多種恐龍。除了最有名的暴龍之外，還有上千種恐龍沒有被發現！因此，專家一直在找新種的恐龍。",
  "en": "Long ago, there were many kinds of dinosaurs. T. rex is the most famous. But experts say there are thousands we do not know about! They always look for new kinds.",
+ "rssTitle": "New Dinosaur Found in Shop",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260129NK.mp3",
+ "title": "New Dinosaur Found in Shop",
  "story": [
   {
    "paras": [
@@ -107,154 +109,128 @@
    "paras": [
     [
      "Maybe you will find a dinosaur in a shop too!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這個新發現的恐龍品種，讓科學家大開眼界。"
-  },
-  {
-   "paras": [
-    [
-     "1. neck 脖子。"
-    ],
-    [
-     "Look at that giraffe! 你看那隻長頸鹿!"
-    ],
-    [
-     "That neck is so long, 那麼長的脖子，"
-    ],
-    [
-     "and the head is so tiny. 那麼小的頭。"
-    ],
-    [
-     "I know, right? 對啊。"
-    ],
-    [
-     "I keep wondering how many bones are in that neck."
-    ]
-   ],
-   "zh": "我一直在想牠的脖子有幾根骨頭。"
-  },
-  {
-   "paras": [
-    [
-     "2. tail 尾巴。"
-    ],
-    [
-     "And look at the spots. 而且你看牠的斑點。"
-    ],
-    [
-     "They are everywhere, even on the tail! 全身都有，連尾巴上也有。"
-    ],
-    [
-     "3. animal 動物。"
-    ],
-    [
-     "When I was little, I didn't believe an animal could look like that."
-    ]
-   ],
-   "zh": "我小時候根本不相信動物會長這樣。"
-  },
-  {
-   "paras": [
-    [
-     "4.",
-     "Africa 非洲。"
-    ],
-    [
-     "You're looking at it now. 你現在正看著牠。"
-    ],
-    [
-     "Yeah, and it's so far away from its home in Africa. 對啊，牠離非洲的家好遠喔。"
-    ]
-   ],
-   "zh": "I hope it's happy here. 我希望牠在這裡過得快活。來跟我讀今天的單字。"
-  },
-  {
-   "paras": [
-    [
-     "neck脖子 tail尾巴 animal動物 Africa非洲"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What is the most famous dinosaur?"
-    ],
-    [
-     "a.",
-     "Littlefoot"
-    ],
-    [
-     "b.",
-     "Spicomellus afer"
-    ],
-    [
-     "c.",
-     "T. rex"
-    ],
-    [
-     "2.",
-     "Where did an expert find a bone from the dinosaur?"
-    ],
-    [
-     "a.",
-     "In a shop"
-    ],
-    [
-     "b.",
-     "In her office"
-    ],
-    [
-     "c.",
-     "At a museum"
-    ],
-    [
-     "3.",
-     "Where did experts find more bones?"
-    ],
-    [
-     "a.",
-     "South Africa"
-    ],
-    [
-     "b.",
-     "Morocco"
-    ],
-    [
-     "c.",
-     "Egypt"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這個新發現的恐龍品種，讓科學家大開眼界。",
+  "items": [
+   {
+    "word": "neck",
+    "zh": "脖子",
+    "ex": [
+     {
+      "en": "Look at that giraffe!",
+      "zh": "你看那隻長頸鹿!"
+     },
+     {
+      "en": "That neck is so long,",
+      "zh": "那麼長的脖子，"
+     },
+     {
+      "en": "and the head is so tiny.",
+      "zh": "那麼小的頭。"
+     },
+     {
+      "en": "I know, right?",
+      "zh": "對啊。"
+     },
+     {
+      "en": "I keep wondering how many bones are in that neck.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我一直在想牠的脖子有幾根骨頭。"
+     }
+    ]
+   },
+   {
+    "word": "tail",
+    "zh": "尾巴",
+    "ex": [
+     {
+      "en": "And look at the spots.",
+      "zh": "而且你看牠的斑點。"
+     },
+     {
+      "en": "They are everywhere, even on the tail!",
+      "zh": "全身都有，連尾巴上也有。"
+     }
+    ]
+   },
+   {
+    "word": "animal",
+    "zh": "動物",
+    "ex": [
+     {
+      "en": "When I was little, I didn't believe an animal could look like that.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我小時候根本不相信動物會長這樣。"
+     }
+    ]
+   },
+   {
+    "word": "Africa",
+    "zh": "非洲",
+    "ex": [
+     {
+      "en": "You're looking at it now.",
+      "zh": "你現在正看著牠。"
+     },
+     {
+      "en": "Yeah, and it's so far away from its home in Africa.",
+      "zh": "對啊，牠離非洲的家好遠喔。"
+     },
+     {
+      "en": "I hope it's happy here.",
+      "zh": "我希望牠在這裡過得快活。"
+     },
+     {
+      "en": "",
+      "zh": "來跟我讀今天的單字。"
+     },
+     {
+      "en": "neck",
+      "zh": "脖子 tail尾巴 animal動物 Africa非洲"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "New Dinosaur Found in Shop",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260129NK.mp3"
+ "quiz": [
+  {
+   "q": "What is the most famous dinosaur?",
+   "opts": [
+    "Littlefoot",
+    "Spicomellus afer",
+    "T. rex"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where did an expert find a bone from the dinosaur?",
+   "opts": [
+    "In a shop",
+    "In her office",
+    "At a museum"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Where did experts find more bones?",
+   "opts": [
+    "South Africa",
+    "Morocco",
+    "Egypt"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

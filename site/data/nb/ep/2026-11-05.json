@@ -1,0 +1,309 @@
+{
+ "date": "2026-11-05",
+ "title": "Wastewater Power & NYC Carriage",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/128753429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fd01d95d8-5d31-04c4-5317-fc06ccf85580.mp3",
+ "dur": 481,
+ "zh": "",
+ "en": "Hello and welcome to another episode of News Bites! In today's news: A Taiwanese professor finds power in wastewater, and New York City votes to end horse-drawn carriage rides. And in today's News Flash, our word is \"transition.\"",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hello and welcome to another episode of News Bites!"
+    ],
+    [
+     "I'm Jacob Ingram."
+    ],
+    [
+     "And I'm Allie Highsmith."
+    ],
+    [
+     "In today's news: A Taiwanese professor finds power in wastewater, and New York City votes to end horse-drawn carriage rides."
+    ],
+    [
+     "And in today's News Flash, our word is \"transition.\""
+    ],
+    [
+     "Keep on listening to find out more!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "When you wash dishes, dirty water flows down the drain."
+    ],
+    [
+     "You probably don't think about it again."
+    ],
+    [
+     "But could wastewater help us produce electricity?"
+    ],
+    [
+     "A professor in Taiwan is researching how to do just that."
+    ],
+    [
+     "Wang Chin-tsan, from National Ilan University, received a gold award at a technology awards ceremony in Paris last week."
+    ],
+    [
+     "His research combines tiny living things with artificial intelligence, or AI."
+    ]
+   ],
+   "zh": "宜蘭大學教授王金燦結合微生物與人工智慧，研究如何利用廢水發電，並在巴黎領取科技獎項金獎。",
+   "h": {
+    "en": "Turning Wastewater into Electricity",
+    "zh": "廢水也能發電！宜大教授獲國際大獎",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "Here's how it works:"
+    ],
+    [
+     "Wastewater contains waste that some microorganisms can use as food."
+    ],
+    [
+     "Microorganisms (微生物) are living things too small to see without special equipment."
+    ],
+    [
+     "As they break down this waste, they can produce electricity inside a special device."
+    ],
+    [
+     "It's called a microbial fuel cell (微生物燃料電池)."
+    ],
+    [
+     "So the process does two useful things."
+    ],
+    [
+     "It removes pollutants, or harmful substances, from the water."
+    ],
+    [
+     "And it collects electricity at the same time!"
+    ]
+   ],
+   "zh": "微生物分解廢水中的有機污染物時，可以產生電能，同時幫助清除污染物。"
+  },
+  {
+   "paras": [
+    [
+     "But where does AI come in?"
+    ],
+    [
+     "The team collects information about the water and the equipment."
+    ],
+    [
+     "For example, how clean is the water?",
+     "How fast is it flowing?"
+    ],
+    [
+     "AI studies this information to predict how much electricity the system will produce."
+    ],
+    [
+     "It can also help researchers understand how well the system removes pollution."
+    ],
+    [
+     "The team uses a computer model called a \"digital twin,\" too."
+    ],
+    [
+     "This is a digital version of the real system."
+    ],
+    [
+     "Researchers can use it to test changes and find ways to make the equipment work better."
+    ]
+   ],
+   "zh": "研究團隊也利用「數位孿生」，在電腦中模擬真實系統，找出改善運作的方法。"
+  },
+  {
+   "paras": [
+    [
+     "Wang hopes this technology could one day help factories and communities far from major cities."
+    ],
+    [
+     "For now, these are goals for the future."
+    ],
+    [
+     "But his research offers an interesting idea:"
+    ],
+    [
+     "Water we no longer want may still contain something we can use."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Imagine visiting New York City's Central Park."
+    ],
+    [
+     "You see trees, people walking, and a horse pulling a carriage."
+    ],
+    [
+     "A carriage (馬車) is a vehicle that horses pull to carry people."
+    ],
+    [
+     "For many visitors, these rides have been part of the New York experience."
+    ],
+    [
+     "But the city is moving toward ending them."
+    ],
+    [
+     "On October 22, New York City's council passed a bill that would end horse-drawn carriage rides by June 1, 2028."
+    ]
+   ],
+   "zh": "紐約市議會通過一項法案，將在2028年6月1日前，逐步停止市內的觀光馬車營運。",
+   "h": {
+    "en": "New York City Votes to End Horse-Drawn Carriage Rides",
+    "zh": "紐約市議會通過法案，逐步停止觀光馬車",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "Supporters say the change would protect both horses and people."
+    ],
+    [
+     "Animal welfare groups, including the ASPCA, say busy streets create dangers for horses, passengers, and others nearby."
+    ],
+    [
+     "The bill is known as Romanch's Law."
+    ],
+    [
+     "It is named after an 18-year-old who died following a carriage accident in Central Park in June."
+    ],
+    [
+     "His death brought more attention to safety concerns."
+    ],
+    [
+     "But ending the rides also raises another question."
+    ],
+    [
+     "What happens to the people who work with these horses?"
+    ],
+    [
+     "Drivers and stable workers depend on the industry for their income."
+    ],
+    [
+     "Some workers and owners oppose the bill."
+    ],
+    [
+     "They worry about losing their jobs and businesses."
+    ]
+   ],
+   "zh": "部分車伕和業者反對這項法案，擔心失去工作和生計。"
+  },
+  {
+   "paras": [
+    [
+     "The bill would require the city to create a plan to help workers move into other jobs."
+    ],
+    [
+     "It also includes protections for the horses."
+    ],
+    [
+     "The ASPCA says it can help owners find safe new homes for horses that need them."
+    ],
+    [
+     "The change would happen over time, giving people a chance to prepare."
+    ],
+    [
+     "This period of change is called a transition (轉型；過渡)."
+    ],
+    [
+     "The council's vote is an important step."
+    ],
+    [
+     "But passing a bill in the council is different from putting a ban into effect."
+    ],
+    [
+     "For now, the plan sets out how the city would move away from carriage rides while supporting horses and workers."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites:"
+    ],
+    [
+     "A professor at National Ilan University received a gold technology award."
+    ],
+    [
+     "His research uses microorganisms to produce electricity from wastewater."
+    ],
+    [
+     "AI helps the team study and improve the system."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "New York City's council passed a bill to end horse-drawn carriage rides by June 2028."
+    ],
+    [
+     "The plan includes protections for horses and help for workers moving into other jobs."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [
+   {
+    "word": "transition",
+    "zh": "",
+    "ex": [
+     {
+      "en": "In today's News Flash, our word is \"transition\"!",
+      "zh": ""
+     },
+     {
+      "en": "\"Transition\" is a noun.",
+      "zh": ""
+     },
+     {
+      "en": "It means a change from one situation to another. 中文可以說「轉變」、「轉型」，或「過渡」。 A transition often takes time.",
+      "zh": ""
+     },
+     {
+      "en": "For example: \"The school helped new students with the transition to junior high.\"",
+      "zh": ""
+     },
+     {
+      "en": "In New York, ending carriage rides would mean a big transition for workers.",
+      "zh": ""
+     },
+     {
+      "en": "They would need time and support to prepare for different jobs.",
+      "zh": ""
+     },
+     {
+      "en": "What is a transition you've experienced?",
+      "zh": ""
+     }
+    ]
+   }
+  ],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "廢水也能發電！宜大教授獲國際大獎／紐約市議會通過法案，逐步停止觀光馬車",
+ "k": 2,
+ "show": "nb",
+ "rssTitle": "Wastewater Power & NYC Carriage"
+}

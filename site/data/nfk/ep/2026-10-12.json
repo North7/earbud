@@ -1,10 +1,12 @@
 {
  "date": "2026-10-12",
- "title": "Pizza Shop Robots",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/127162596/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-9%2F6bcb1a71-7dcd-1277-4a80-f0354a61f91f.mp3",
  "dur": 340,
  "zh": "機器人會做很多事，並且不會累。有些披薩店老闆也想雇用機器人來做披薩。",
  "en": "Robots are everywhere. They build cars. They clean floors. They help doctors. And they can work all day and night! Some pizza shop owners want robots. They do not want them to sell pizza. They do not want them to deliver it. They want robots to make it!",
+ "rssTitle": "Pizza Shop Robots",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261009NK.mp3",
+ "title": "Pizza Shop Robots",
  "story": [
   {
    "paras": [
@@ -107,8 +109,81 @@
   }
  ],
  "vocab": {
-  "intro": "到目前為止，披薩機器人比不上店員親自做披薩。1) shop 商店。I’m starving! Let’s order pizza.我餓死了，來點披薩吧。That’s always a good idea! 那永遠是個好主意! There’s a new pizza shop down thestreet. 這條街過去新開了一家披薩店。2) tomato 番茄。Yeah, I saw it. 我有看到。Have you tried it? 你吃過了嗎?I have. They make their own tomato sauce, 吃過，他們自製番茄醬，and they use a stoneoven. 並且用石頭烤箱。3) deliver 送貨。Sounds like my kind of place! 聽起來就是我喜歡的店! Do they deliver? 他們有外送嗎?I believe so.我相信有。4) put 放。Then what are we waiting for? 那我們還在等什麼?What do you want them to put on the pizza? 你要他們在披薩上放什麼料? Stinky tofu…? Justkidding. 臭豆腐...? 開玩笑的。來一起讀單字。 shop商店 tomato番茄 deliver送貨 put放",
-  "items": []
+  "intro": "到目前為止，披薩機器人比不上店員親自做披薩。",
+  "items": [
+   {
+    "word": "shop",
+    "zh": "商店",
+    "ex": [
+     {
+      "en": "I’m starving! Let’s order pizza.",
+      "zh": "我餓死了，來點披薩吧。"
+     },
+     {
+      "en": "That’s always a good idea!",
+      "zh": "那永遠是個好主意! There’s a new pizza shop down the"
+     },
+     {
+      "en": "street.",
+      "zh": "這條街過去新開了一家披薩店。"
+     }
+    ]
+   },
+   {
+    "word": "tomato",
+    "zh": "番茄",
+    "ex": [
+     {
+      "en": "Yeah, I saw it.",
+      "zh": "我有看到。Have you tried it? 你吃過了嗎?"
+     },
+     {
+      "en": "I have. They make their own tomato sauce,",
+      "zh": "吃過，他們自製番茄醬，and they use a stone"
+     },
+     {
+      "en": "oven.",
+      "zh": "並且用石頭烤箱。"
+     }
+    ]
+   },
+   {
+    "word": "deliver",
+    "zh": "送貨",
+    "ex": [
+     {
+      "en": "Sounds like my kind of place!",
+      "zh": "聽起來就是我喜歡的店! Do they deliver? 他們有外送嗎?"
+     },
+     {
+      "en": "I believe so.",
+      "zh": "我相信有。"
+     }
+    ]
+   },
+   {
+    "word": "put",
+    "zh": "放",
+    "ex": [
+     {
+      "en": "Then what are we waiting for?",
+      "zh": "那我們還在等什麼?"
+     },
+     {
+      "en": "What do you want them to put on the pizza?",
+      "zh": "你要他們在披薩上放什麼料? Stinky tofu…? Just"
+     },
+     {
+      "en": "kidding.",
+      "zh": "臭豆腐...? 開玩笑的。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。 shop商店 tomato番茄 deliver送貨 put放"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -139,6 +214,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Pizza Shop Robots",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20261009NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2024-12-11",
- "title": "Nurse Finds New Way to Keep Baby Kangaroos Warm",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95633690/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-10%2Fdbb151fb-da80-6aea-9646-0b1415b0e270.mp3",
  "dur": 327,
  "zh": "澳洲住著很多袋鼠，牠們有強壯的後腿，很會跳!",
  "en": "Kangaroos live in Australia. They have strongback legs. They can jump!",
+ "rssTitle": "Nurse Finds New Way to Keep Baby Kangaroos Warm",
+ "title": "Nurse Finds New Way to Keep Baby Kangaroos Warm",
  "story": [
   {
    "paras": [
@@ -105,8 +106,85 @@
   }
  ],
  "vocab": {
-  "intro": "人類小嬰兒用的保溫箱，找不到媽媽的袋鼠寶寶也可以用。1) Australia 澳洲。I'd like to visit Australia someday. 我想要哪天去澳洲玩。To see koalas? 去看無尾熊?Yeah, and kangaroos too. 對，還有袋鼠。2) in the wild 在野外。I hope to see a big mob of kangaroos in the wild.我希望在野外看到大群的袋鼠。That shouldn't be hard. 那應該不難吧。3) take care of 照顧。It's not an endangered species.牠不是瀕危物種。Taipei Zoo has kangaroos too, you know. 台北動物園也有袋鼠。Are they well taken care of? 牠們受到很好照顧嗎?4) jump 跳。I think so.我想是。They look happy, 牠們看起來滿快樂的，and often jump around when I see them.常看到牠們跳來跳去。你去過澳洲嗎?Australia澳洲 in the wild在野外 take care of照顧 jump跳",
-  "items": []
+  "intro": "人類小嬰兒用的保溫箱，找不到媽媽的袋鼠寶寶也可以用。",
+  "items": [
+   {
+    "word": "Australia",
+    "zh": "澳洲",
+    "ex": [
+     {
+      "en": "I'd like to visit Australia someday.",
+      "zh": "我想要哪天去澳洲玩。"
+     },
+     {
+      "en": "To see koalas?",
+      "zh": "去看無尾熊?"
+     },
+     {
+      "en": "Yeah, and kangaroos too.",
+      "zh": "對，還有袋鼠。"
+     }
+    ]
+   },
+   {
+    "word": "in the wild",
+    "zh": "在野外",
+    "ex": [
+     {
+      "en": "I hope to see a big mob of kangaroos in the wild.",
+      "zh": "我希望在野外看到大群的袋鼠。"
+     },
+     {
+      "en": "That shouldn't be hard.",
+      "zh": "那應該不難吧。"
+     }
+    ]
+   },
+   {
+    "word": "take care of",
+    "zh": "照顧",
+    "ex": [
+     {
+      "en": "It's not an endangered species.",
+      "zh": "牠不是瀕危物種。"
+     },
+     {
+      "en": "Taipei Zoo has kangaroos too, you know.",
+      "zh": "台北動物園也有袋鼠。"
+     },
+     {
+      "en": "Are they well taken care of?",
+      "zh": "牠們受到很好照顧嗎?"
+     }
+    ]
+   },
+   {
+    "word": "jump",
+    "zh": "跳",
+    "ex": [
+     {
+      "en": "I think so.",
+      "zh": "我想是。"
+     },
+     {
+      "en": "They look happy,",
+      "zh": "牠們看起來滿快樂的，"
+     },
+     {
+      "en": "and often jump around when I see them.",
+      "zh": "常看到牠們跳來跳去。"
+     },
+     {
+      "en": "",
+      "zh": "你去過澳洲嗎?"
+     },
+     {
+      "en": "Australia",
+      "zh": "澳洲 in the wild在野外 take care of照顧 jump跳"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -137,6 +215,5 @@
    "a": 2
   }
  ],
- "show": "nfk",
- "rssTitle": "Nurse Finds New Way to Keep Baby Kangaroos Warm"
+ "show": "nfk"
 }

@@ -1,10 +1,11 @@
 {
  "date": "2024-12-02",
- "title": "Transgender Teacher Wins Excellent Teacher Award",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/95119649/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-10-29%2F39a4ab8d-2833-13dc-a93e-b36286a43798.mp3",
  "dur": 310,
  "zh": "嘉義一位數學老師得到最佳教師獎，她是第一個得獎的跨性別老師。",
  "en": "Transgender Teacher Wins Excellent Teacher Award A math teacher from Chiayi has won an excellent teacher award. She is the first transgender person to win!",
+ "rssTitle": "Transgender Teacher Wins Excellent Teacher Award",
+ "title": "Transgender Teacher Wins Excellent Teacher Award",
  "story": [
   {
    "paras": [
@@ -102,149 +103,120 @@
    "paras": [
     [
      "She really is an excellent teacher!"
-    ],
-    [
-     "________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這位跨性別老師善於幫助學生，還獲得優良教師獎。"
-  },
-  {
-   "paras": [
-    [
-     "1. look like 看起來像。"
-    ],
-    [
-     "Do I look like a panda? 我看起來像不像熊貓?"
-    ],
-    [
-     "With the dark circles under your eyes? 因為你的黑眼圈嗎?"
-    ],
-    [
-     "No, you have no fur. 不像，你沒有皮毛。"
-    ],
-    [
-     "2. feel 感覺。"
-    ],
-    [
-     "Good!",
-     "I've only had 2 hours of sleep. 真好。我只睡了兩個鐘頭。"
-    ],
-    [
-     "I feel like I could fall asleep any time. 我覺得隨時都會睡著。"
-    ],
-    [
-     "3. understand 了解。"
-    ],
-    [
-     "Watching TV series again? 你又在追劇?"
-    ],
-    [
-     "Yeah, I just couldn't stop.對，就是停不下來。"
-    ],
-    [
-     "I totally understand. 我完全了解。"
-    ],
-    [
-     "4. girl 女孩。"
-    ],
-    [
-     "I've been watching a program about a boy and two girls."
-    ]
-   ],
-   "zh": "我在追一個男孩跟兩個女孩的劇。"
-  },
-  {
-   "paras": [
-    [
-     "I can't stop either. 我也停不下來。"
-    ]
-   ],
-   "zh": "今天的單字你記住了幾個?"
-  },
-  {
-   "paras": [
-    [
-     "look like看起來像 feel感覺 understand了解 girl女孩"
-    ],
-    [
-     "________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What does the teacher teach?"
-    ],
-    [
-     "a.",
-     "English"
-    ],
-    [
-     "b.",
-     "Science"
-    ],
-    [
-     "c.",
-     "Math"
-    ],
-    [
-     "2.",
-     "What award did the teacher win?"
-    ],
-    [
-     "a.",
-     "An excellent teacher award"
-    ],
-    [
-     "b.",
-     "A best friend award"
-    ],
-    [
-     "c.",
-     "A family award"
-    ],
-    [
-     "3.",
-     "What is the teacher now?"
-    ],
-    [
-     "a.",
-     "A baby"
-    ],
-    [
-     "b.",
-     "A boy"
-    ],
-    [
-     "c.",
-     "A transgender person"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這位跨性別老師善於幫助學生，還獲得優良教師獎。",
+  "items": [
+   {
+    "word": "look like",
+    "zh": "看起來像",
+    "ex": [
+     {
+      "en": "Do I look like a panda?",
+      "zh": "我看起來像不像熊貓?"
+     },
+     {
+      "en": "With the dark circles under your eyes?",
+      "zh": "因為你的黑眼圈嗎?"
+     },
+     {
+      "en": "No, you have no fur.",
+      "zh": "不像，你沒有皮毛。"
+     }
+    ]
+   },
+   {
+    "word": "feel",
+    "zh": "感覺",
+    "ex": [
+     {
+      "en": "Good! I've only had 2 hours of sleep.",
+      "zh": "真好。我只睡了兩個鐘頭。"
+     },
+     {
+      "en": "I feel like I could fall asleep any time.",
+      "zh": "我覺得隨時都會睡著。"
+     }
+    ]
+   },
+   {
+    "word": "understand",
+    "zh": "了解",
+    "ex": [
+     {
+      "en": "Watching TV series again?",
+      "zh": "你又在追劇?"
+     },
+     {
+      "en": "Yeah, I just couldn't stop.",
+      "zh": "對，就是停不下來。"
+     },
+     {
+      "en": "I totally understand.",
+      "zh": "我完全了解。"
+     }
+    ]
+   },
+   {
+    "word": "girl",
+    "zh": "女孩",
+    "ex": [
+     {
+      "en": "I've been watching a program about a boy and two girls.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我在追一個男孩跟兩個女孩的劇。"
+     },
+     {
+      "en": "I can't stop either.",
+      "zh": "我也停不下來。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了幾個?"
+     },
+     {
+      "en": "look like",
+      "zh": "看起來像 feel感覺 understand了解 girl女孩"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "show": "nfk",
- "rssTitle": "Transgender Teacher Wins Excellent Teacher Award"
+ "quiz": [
+  {
+   "q": "What does the teacher teach?",
+   "opts": [
+    "English",
+    "Science",
+    "Math"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What award did the teacher win?",
+   "opts": [
+    "An excellent teacher award",
+    "A best friend award",
+    "A family award"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the teacher now?",
+   "opts": [
+    "A baby",
+    "A boy",
+    "A transgender person"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-03-06",
- "title": "Luke Littler is Big in Darts",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99398127/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-5%2F904602a4-d259-8598-6ac9-de0649befa8d.mp3",
  "dur": 331,
  "zh": "飛鏢是一種小小、尖尖的箭頭，玩家把飛鏢扔向標靶，每個人輪流扔三次。",
  "en": "Darts are small, sharp arrows. Darts players throw them at a dartboard. They take turns throwing three darts.",
+ "rssTitle": "Luke Littler is Big in Darts",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250305NK.mp3",
+ "title": "Luke Littler is Big in Darts",
  "story": [
   {
    "paras": [
@@ -111,157 +113,128 @@
    "paras": [
     [
      "Which kid will become the next world darts champion?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "擲飛鏢是一種遊戲，這名年輕人玩著玩著，成了世界冠軍。"
-  },
-  {
-   "paras": [
-    [
-     "1. throw 扔。"
-    ],
-    [
-     "Alright, Paz, watch and learn. 好，你看喔，學著點。"
-    ],
-    [
-     "I'm going to throw this dart like a true champion!"
-    ]
-   ],
-   "zh": "我像個真正的冠軍要扔飛鏢了!"
-  },
-  {
-   "paras": [
-    [
-     "You missed it by a mile! 差了十萬八千里!"
-    ],
-    [
-     "2. champion 冠軍。"
-    ],
-    [
-     "Now let me show you how a champion should do. 現在讓你看看冠軍該怎麼做。"
-    ],
-    [
-     "Wow, that's really something! 哇，真不錯呢!"
-    ],
-    [
-     "3. record 紀錄。"
-    ],
-    [
-     "You missed again ! 你又射偏了!"
-    ],
-    [
-     "I know.",
-     "I'm trying to break my record of losing here."
-    ]
-   ],
-   "zh": "我知道。我是想打破失敗的紀錄。"
-  },
-  {
-   "paras": [
-    [
-     "4. win 贏得。"
-    ],
-    [
-     "Okay, my turn now. 好，該我了。"
-    ],
-    [
-     "Yeah, I win, I win! 我贏了，我贏了。"
-    ],
-    [
-     "Wait, you didn't win. 等等，你沒有贏。"
-    ],
-    [
-     "We have three more rounds to go.我們還要再比三回合。"
-    ]
-   ],
-   "zh": "你有扔過飛鏢嗎?"
-  },
-  {
-   "paras": [
-    [
-     "throw扔 champion冠軍 record紀錄 win贏得"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What do darts players throw darts at?"
-    ],
-    [
-     "a.",
-     "An arrow"
-    ],
-    [
-     "b.",
-     "A dartboard"
-    ],
-    [
-     "c.",
-     "A diaper"
-    ],
-    [
-     "2.",
-     "How old was Luke when he threw his first dart?"
-    ],
-    [
-     "a.",
-     "16 years old"
-    ],
-    [
-     "b.",
-     "17 years old"
-    ],
-    [
-     "c.",
-     "18 months old"
-    ],
-    [
-     "3.",
-     "What was Luke wearing when he threw his first dart?"
-    ],
-    [
-     "a.",
-     "A diaper"
-    ],
-    [
-     "b.",
-     "A scarf"
-    ],
-    [
-     "c.",
-     "A hat"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "擲飛鏢是一種遊戲，這名年輕人玩著玩著，成了世界冠軍。",
+  "items": [
+   {
+    "word": "throw",
+    "zh": "扔",
+    "ex": [
+     {
+      "en": "Alright, Paz, watch and learn.",
+      "zh": "好，你看喔，學著點。"
+     },
+     {
+      "en": "I'm going to throw this dart like a true champion!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我像個真正的冠軍要扔飛鏢了!"
+     },
+     {
+      "en": "You missed it by a mile!",
+      "zh": "差了十萬八千里!"
+     }
+    ]
+   },
+   {
+    "word": "champion",
+    "zh": "冠軍",
+    "ex": [
+     {
+      "en": "Now let me show you how a champion should do.",
+      "zh": "現在讓你看看冠軍該怎麼做。"
+     },
+     {
+      "en": "Wow, that's really something!",
+      "zh": "哇，真不錯呢!"
+     }
+    ]
+   },
+   {
+    "word": "record",
+    "zh": "紀錄",
+    "ex": [
+     {
+      "en": "You missed again !",
+      "zh": "你又射偏了!"
+     },
+     {
+      "en": "I know. I'm trying to break my record of losing here.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我知道。我是想打破失敗的紀錄。"
+     }
+    ]
+   },
+   {
+    "word": "win",
+    "zh": "贏得",
+    "ex": [
+     {
+      "en": "Okay, my turn now.",
+      "zh": "好，該我了。"
+     },
+     {
+      "en": "Yeah, I win, I win!",
+      "zh": "我贏了，我贏了。"
+     },
+     {
+      "en": "Wait, you didn't win.",
+      "zh": "等等，你沒有贏。"
+     },
+     {
+      "en": "We have three more rounds to go.",
+      "zh": "我們還要再比三回合。"
+     },
+     {
+      "en": "",
+      "zh": "你有扔過飛鏢嗎?"
+     },
+     {
+      "en": "throw",
+      "zh": "扔 champion冠軍 record紀錄 win贏得"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Luke Littler is Big in Darts",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250305NK.mp3"
+ "quiz": [
+  {
+   "q": "What do darts players throw darts at?",
+   "opts": [
+    "An arrow",
+    "A dartboard",
+    "A diaper"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How old was Luke when he threw his first dart?",
+   "opts": [
+    "16 years old",
+    "17 years old",
+    "18 months old"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What was Luke wearing when he threw his first dart?",
+   "opts": [
+    "A diaper",
+    "A scarf",
+    "A hat"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

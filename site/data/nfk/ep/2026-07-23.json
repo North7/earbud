@@ -1,10 +1,12 @@
 {
  "date": "2026-07-23",
- "title": "Young Man Runs to Be the World’s Fastest",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/123162166/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-22%2F405c9303-50d7-8ae5-8581-cf93fe233398.mp3",
  "dur": 325,
  "zh": "短跑賽是緊張刺激的比賽，世界上最快的飛毛腿尤塞恩·波特，是八面奧運金牌得主，也是男子一百米和兩百米短跑的世界紀錄保持人！",
  "en": "A sprint is a short, fast run. The world’s fastest sprinter is Usain Bolt. He has eight Olympic gold medals! He is the world's fastest in the 100-meter sprint. He is the world's fastest in the 200-meter sprint too!",
+ "rssTitle": "Young Man Runs to Be the World’s Fastest",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260722NK.mp3",
+ "title": "Young Man Runs to Be the World’s Fastest",
  "story": [
   {
    "paras": [
@@ -93,150 +95,120 @@
     ],
     [
      "will become the world's fastest sprinter one day!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "十八歲的高特是短跑賽的後起之秀，前途看好。"
-  },
-  {
-   "paras": [
-    [
-     "1. faster 更快。(race sound)"
-    ],
-    [
-     "Look at that guy, Bolt! 你看那個波特!"
-    ],
-    [
-     "The fast guy? 那個跑好快的?"
-    ],
-    [
-     "Yeah, look how much faster he's running than everyone else! 對，你看他跑得比別人快多少!"
-    ],
-    [
-     "2. fastest 最快。"
-    ],
-    [
-     "And he won! 而他贏了!"
-    ],
-    [
-     "He did, of course. 當然。He’s the fastest runner in the world! 他是世界上跑最快的人!"
-    ],
-    [
-     "And how many times have you watched this? 而你看了他幾次?"
-    ]
-   ],
-   "zh": "Not enough.看得不夠。"
-  },
-  {
-   "paras": [
-    [
-     "3. run 跑步。"
-    ],
-    [
-     "I want to run too, you know. 我也想去跑步。"
-    ],
-    [
-     "You say that all the time.你總是那樣說。"
-    ],
-    [
-     "4. train 訓練。"
-    ]
-   ],
-   "zh": "I mean it. 我是認真的。"
-  },
-  {
-   "paras": [
-    [
-     "Then let’s train together.那我們一起鍛鍊。"
-    ],
-    [
-     "Sure, you run first.好，你先跑。"
-    ]
-   ],
-   "zh": "你喜歡跑步嗎? 來一起讀單字。faster更快 fastest最快 run跑步 train訓練"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Who is the world's fastest in the 200-meter sprint?"
-    ],
-    [
-     "a.",
-     "The young man"
-    ],
-    [
-     "b.",
-     "Usain Bolt"
-    ],
-    [
-     "c.",
-     "A teenager"
-    ],
-    [
-     "2.",
-     "Where is the young man from?"
-    ],
-    [
-     "a.",
-     "Australia"
-    ],
-    [
-     "b.",
-     "Taiwan"
-    ],
-    [
-     "c.",
-     "The U.S."
-    ],
-    [
-     "3.",
-     "How old is the young man this year?"
-    ],
-    [
-     "a.",
-     "13"
-    ],
-    [
-     "b.",
-     "15"
-    ],
-    [
-     "c.",
-     "18"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "十八歲的高特是短跑賽的後起之秀，前途看好。",
+  "items": [
+   {
+    "word": "faster",
+    "zh": "更快。(race sound)",
+    "ex": [
+     {
+      "en": "Look at that guy, Bolt!",
+      "zh": "你看那個波特!"
+     },
+     {
+      "en": "The fast guy?",
+      "zh": "那個跑好快的?"
+     },
+     {
+      "en": "Yeah, look how much faster he's running than everyone else!",
+      "zh": "對，你看他跑得比別人快多少!"
+     }
+    ]
+   },
+   {
+    "word": "fastest",
+    "zh": "最快",
+    "ex": [
+     {
+      "en": "And he won!",
+      "zh": "而他贏了!"
+     },
+     {
+      "en": "He did, of course.",
+      "zh": "當然。He’s the fastest runner in the world! 他是世界上跑最快的人!"
+     },
+     {
+      "en": "And how many times have you watched this?",
+      "zh": "而你看了他幾次?"
+     },
+     {
+      "en": "Not enough.",
+      "zh": "看得不夠。"
+     }
+    ]
+   },
+   {
+    "word": "run",
+    "zh": "跑步",
+    "ex": [
+     {
+      "en": "I want to run too, you know.",
+      "zh": "我也想去跑步。"
+     },
+     {
+      "en": "You say that all the time.",
+      "zh": "你總是那樣說。"
+     }
+    ]
+   },
+   {
+    "word": "train",
+    "zh": "訓練",
+    "ex": [
+     {
+      "en": "I mean it.",
+      "zh": "我是認真的。"
+     },
+     {
+      "en": "Then let’s train together.",
+      "zh": "那我們一起鍛鍊。"
+     },
+     {
+      "en": "Sure, you run first.",
+      "zh": "好，你先跑。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡跑步嗎? 來一起讀單字。faster更快 fastest最快 run跑步 train訓練"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Young Man Runs to Be the World’s Fastest",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260722NK.mp3"
+ "quiz": [
+  {
+   "q": "Who is the world's fastest in the 200-meter sprint?",
+   "opts": [
+    "The young man",
+    "Usain Bolt",
+    "A teenager"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is the young man from?",
+   "opts": [
+    "Australia",
+    "Taiwan",
+    "The U.S."
+   ],
+   "a": 0
+  },
+  {
+   "q": "How old is the young man this year?",
+   "opts": [
+    "13",
+    "15",
+    "18"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

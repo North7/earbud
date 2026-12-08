@@ -1,10 +1,12 @@
 {
  "date": "2026-06-15",
- "title": "Kids Are the Chess Pieces on this Chessboard",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121372976/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-12%2Fcd2d129d-3d58-fe1c-89a9-8e924d8bf778.mp3",
  "dur": 344,
  "zh": "在雲林的棋盤村，很多村民都喜歡下象棋！這種遊戲對大腦很好，因為玩家必須懂得聆聽、思考跟做計畫。",
  "en": "Qipan is a village in Yunlin. \"Qipan\" means chessboard. And yes, Qipan loves Chinese chess! The game is good for the brain. Players have to listen, think, and plan.",
+ "rssTitle": "Kids Are the Chess Pieces on this Chessboard",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260612NK.mp3",
+ "title": "Kids Are the Chess Pieces on this Chessboard",
  "story": [
   {
    "paras": [
@@ -108,8 +110,93 @@
   }
  ],
  "vocab": {
-  "intro": "象棋也可以組成隊伍比賽，參加的人就是棋子。1) wrong 錯誤的。Do you play Chinese chess? 你會不會下象棋?I tried it once… then I gave up. 我試過一次就放棄了。Why? 為什麼?Because I made all the wrong moves. 因為每一步我都走錯了。2) early 很早。Even my horse looked confused. 連我的馬都很困惑。You quit too early! 你放棄得太早啦!Chinese chess is a really interesting game. 象棋真的很有趣。3) competition 比賽。Ah, I see what this is about. 我知道你想做什麼了。What? 什麼?You want me to join the competition, don’t you? 你想要我參加比賽，對吧?I do! 對!4) prize 獎品。There are many great prizes! 有很多棒棒獎品!I’d hate to see you miss them! 我不想看到你錯過。來一起下象棋，但是先讀單字。wrong錯誤的 early很早 competition比賽 prize獎品",
-  "items": []
+  "intro": "象棋也可以組成隊伍比賽，參加的人就是棋子。",
+  "items": [
+   {
+    "word": "wrong",
+    "zh": "錯誤的",
+    "ex": [
+     {
+      "en": "Do you play Chinese chess?",
+      "zh": "你會不會下象棋?"
+     },
+     {
+      "en": "I tried it once… then I gave up.",
+      "zh": "我試過一次就放棄了。"
+     },
+     {
+      "en": "Why?",
+      "zh": "為什麼?"
+     },
+     {
+      "en": "Because I made all the wrong moves.",
+      "zh": "因為每一步我都走錯了。"
+     }
+    ]
+   },
+   {
+    "word": "early",
+    "zh": "很早",
+    "ex": [
+     {
+      "en": "Even my horse looked confused.",
+      "zh": "連我的馬都很困惑。"
+     },
+     {
+      "en": "You quit too early!",
+      "zh": "你放棄得太早啦!"
+     },
+     {
+      "en": "Chinese chess is a really interesting game.",
+      "zh": "象棋真的很有趣。"
+     }
+    ]
+   },
+   {
+    "word": "competition",
+    "zh": "比賽",
+    "ex": [
+     {
+      "en": "Ah, I see what this is about.",
+      "zh": "我知道你想做什麼了。"
+     },
+     {
+      "en": "What?",
+      "zh": "什麼?"
+     },
+     {
+      "en": "You want me to join the competition, don’t you?",
+      "zh": "你想要我參加比賽，對吧?"
+     },
+     {
+      "en": "I do!",
+      "zh": "對!"
+     }
+    ]
+   },
+   {
+    "word": "prize",
+    "zh": "獎品",
+    "ex": [
+     {
+      "en": "There are many great prizes!",
+      "zh": "有很多棒棒獎品!"
+     },
+     {
+      "en": "I’d hate to see you miss them!",
+      "zh": "我不想看到你錯過。"
+     },
+     {
+      "en": "",
+      "zh": "來一起下象棋，但是先讀單字。"
+     },
+     {
+      "en": "wrong",
+      "zh": "錯誤的 early很早 competition比賽 prize獎品"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -140,6 +227,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Kids Are the Chess Pieces on this Chessboard",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260612NK.mp3"
+ "show": "nfk"
 }

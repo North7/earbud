@@ -1,10 +1,12 @@
 {
  "date": "2025-04-02",
- "title": "The World's Longest Limo",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100716665/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-2%2F52a95009-6b2c-4283-4d35-fd6598ec1fc0.mp3",
  "dur": 331,
  "zh": "哇！大家怎麼都在拍這台好長的車子？裡面載著什麼人呢？",
  "en": "Whoa … that car is so long! Is someone famous inside? Everyone is taking photos!",
+ "rssTitle": "The World's Longest Limo",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250401NK.mp3",
+ "title": "The World's Longest Limo",
  "story": [
   {
    "paras": [
@@ -94,146 +96,120 @@
    "paras": [
     [
      "Now go and find 74 friends to share The American Dream with!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "超長的禮車「美國夢」，曾經讓很多人嚮往。"
-  },
-  {
-   "paras": [
-    [
-     "1. ride 搭乘。"
-    ],
-    [
-     "Did you hear? 你聽說了嗎?"
-    ],
-    [
-     "Lisa wants to rent a limo for her wedding! 麗莎想要為她的婚禮租一部禮車。"
-    ],
-    [
-     "A limo?",
-     "Wow, I'd like to ride in it! 禮車?哇，我想要搭那部車!"
-    ],
-    [
-     "2. inside 在裡面。"
-    ],
-    [
-     "It must be very big inside. 裡面一定很大。"
-    ],
-    [
-     "I heard that she spent a lot of money on it. 聽說她花了很多錢租車。"
-    ],
-    [
-     "3. forget 忘記。"
-    ],
-    [
-     "Maybe she's hoping for a wedding no one can"
-    ]
-   ],
-   "zh": "forget.也許她希望有個大家都忘不了的婚禮。"
-  },
-  {
-   "paras": [
-    [
-     "Oh, I want to be her bridesmaid! 我要當她的伴娘!"
-    ],
-    [
-     "4. dream 夢想。"
-    ],
-    [
-     "Just because of the limo? 就因為那部禮車嗎?"
-    ],
-    [
-     "Yeah, and it's also my dream to get married someday."
-    ]
-   ],
-   "zh": "對，也是我夢想有一天我也能結婚。今天的單字很有用喔! 請跟我讀一遍。"
-  },
-  {
-   "paras": [
-    [
-     "ride搭乘 inside在裡面 forget忘記 dream夢想"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What is \"The American Dream\"?"
-    ],
-    [
-     "a.",
-     "Someone famous"
-    ],
-    [
-     "b.",
-     "A magazine"
-    ],
-    [
-     "c.",
-     "The world's longest limo"
-    ],
-    [
-     "2.",
-     "How many wheels does the world's longest limo have?"
-    ],
-    [
-     "a.",
-     "26"
-    ],
-    [
-     "b.",
-     "40"
-    ],
-    [
-     "c.",
-     "74"
-    ],
-    [
-     "3.",
-     "Where can a helicopter land on the world's longest limo?"
-    ],
-    [
-     "a.",
-     "On the mini golf course"
-    ],
-    [
-     "b.",
-     "By the pool"
-    ],
-    [
-     "c.",
-     "On the waterbed"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "超長的禮車「美國夢」，曾經讓很多人嚮往。",
+  "items": [
+   {
+    "word": "ride",
+    "zh": "搭乘",
+    "ex": [
+     {
+      "en": "Did you hear?",
+      "zh": "你聽說了嗎?"
+     },
+     {
+      "en": "Lisa wants to rent a limo for her wedding!",
+      "zh": "麗莎想要為她的婚禮租一部禮車。"
+     },
+     {
+      "en": "A limo? Wow, I'd like to ride in it!",
+      "zh": "禮車?哇，我想要搭那部車!"
+     }
+    ]
+   },
+   {
+    "word": "inside",
+    "zh": "在裡面",
+    "ex": [
+     {
+      "en": "It must be very big inside.",
+      "zh": "裡面一定很大。"
+     },
+     {
+      "en": "I heard that she spent a lot of money on it.",
+      "zh": "聽說她花了很多錢租車。"
+     }
+    ]
+   },
+   {
+    "word": "forget",
+    "zh": "忘記",
+    "ex": [
+     {
+      "en": "Maybe she's hoping for a wedding no one can",
+      "zh": ""
+     },
+     {
+      "en": "forget.",
+      "zh": "也許她希望有個大家都忘不了的婚禮。"
+     },
+     {
+      "en": "Oh, I want to be her bridesmaid!",
+      "zh": "我要當她的伴娘!"
+     }
+    ]
+   },
+   {
+    "word": "dream",
+    "zh": "夢想",
+    "ex": [
+     {
+      "en": "Just because of the limo?",
+      "zh": "就因為那部禮車嗎?"
+     },
+     {
+      "en": "Yeah, and it's also my dream to get married someday.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "對，也是我夢想有一天我也能結婚。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很有用喔! 請跟我讀一遍。"
+     },
+     {
+      "en": "ride",
+      "zh": "搭乘 inside在裡面 forget忘記 dream夢想"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "The World's Longest Limo",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250401NK.mp3"
+ "quiz": [
+  {
+   "q": "What is \"The American Dream\"?",
+   "opts": [
+    "Someone famous",
+    "A magazine",
+    "The world's longest limo"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How many wheels does the world's longest limo have?",
+   "opts": [
+    "26",
+    "40",
+    "74"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Where can a helicopter land on the world's longest limo?",
+   "opts": [
+    "On the mini golf course",
+    "By the pool",
+    "On the waterbed"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

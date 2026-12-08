@@ -1,10 +1,12 @@
 {
  "date": "2026-05-18",
- "title": "Dog Finds Little Boy for Police",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120032992/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-15%2Fb3972b5a-56cf-a0a0-40f1-1cb3b99aa677.mp3",
  "dur": 313,
  "zh": "有一家人的小孩不見了！大家都找不到他，小孩才三歲，讓人非常擔心。",
  "en": "A family could not find their little boy. No one could find him. Everyone was worried. The boy was three years old.",
+ "rssTitle": "Dog Finds Little Boy for Police",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260515NK.mp3",
+ "title": "Dog Finds Little Boy for Police",
  "story": [
   {
    "paras": [
@@ -111,8 +113,97 @@
   }
  ],
  "vocab": {
-  "intro": "聰明狗兒幫助警察找到了失蹤的小孩。1) walk 走路。Look what I found! 你看我找到的。My Gosh, Jane, where did you find it? 天哪，你在哪裡找到的?I was walking back from 7-11, 我從Seven走回來，and this kitten just followed me! 這隻小貓就跟著我。2) take 帶。Don't let it come in yet. 不要讓牠進來。Take it to the vet first. 先帶牠去看獸醫。He can check if it has a chip. 獸醫會檢查牠有沒有晶片。3) owner 主人。You think this little thing has an owner? 你覺得這個小東西有主人?It's possible. 有可能。What if it doesn't have a chip? 要是牠沒有晶片呢?Then you can give it to the police. 那你可以把牠交給警察。4) police 警察。Police!? It's a kitten, not a criminal! 警察!? 牠是一隻小貓，不是罪犯!If you let it in, it'll steal all your milk!如果你讓牠進來，牠會偷走你所有的牛奶!Are you a cat or dog owner?walk走路 take帶 owner主人 police警察",
-  "items": []
+  "intro": "聰明狗兒幫助警察找到了失蹤的小孩。",
+  "items": [
+   {
+    "word": "walk",
+    "zh": "走路",
+    "ex": [
+     {
+      "en": "Look what I found!",
+      "zh": "你看我找到的。"
+     },
+     {
+      "en": "My Gosh, Jane, where did you find it?",
+      "zh": "天哪，你在哪裡找到的?"
+     },
+     {
+      "en": "I was walking back from 7-11,",
+      "zh": "我從Seven走回來，"
+     },
+     {
+      "en": "and this kitten just followed me!",
+      "zh": "這隻小貓就跟著我。"
+     }
+    ]
+   },
+   {
+    "word": "take",
+    "zh": "帶",
+    "ex": [
+     {
+      "en": "Don't let it come in yet.",
+      "zh": "不要讓牠進來。"
+     },
+     {
+      "en": "Take it to the vet first.",
+      "zh": "先帶牠去看獸醫。"
+     },
+     {
+      "en": "He can check if it has a chip.",
+      "zh": "獸醫會檢查牠有沒有晶片。"
+     }
+    ]
+   },
+   {
+    "word": "owner",
+    "zh": "主人",
+    "ex": [
+     {
+      "en": "You think this little thing has an owner?",
+      "zh": "你覺得這個小東西有主人?"
+     },
+     {
+      "en": "It's possible.",
+      "zh": "有可能。"
+     },
+     {
+      "en": "What if it doesn't have a chip?",
+      "zh": "要是牠沒有晶片呢?"
+     },
+     {
+      "en": "Then you can give it to the police.",
+      "zh": "那你可以把牠交給警察。"
+     }
+    ]
+   },
+   {
+    "word": "police",
+    "zh": "警察",
+    "ex": [
+     {
+      "en": "Police!? It's a kitten, not a criminal!",
+      "zh": "警察!? 牠是一隻小貓，不是罪犯!"
+     },
+     {
+      "en": "If you let it in, it'll steal all your milk!",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "如果你讓牠進來，牠會偷走你所有的牛奶!"
+     },
+     {
+      "en": "Are you a cat or dog owner?",
+      "zh": ""
+     },
+     {
+      "en": "walk",
+      "zh": "走路 take帶 owner主人 police警察"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -143,6 +234,5 @@
    "a": 2
   }
  ],
- "rssTitle": "Dog Finds Little Boy for Police",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260515NK.mp3"
+ "show": "nfk"
 }

@@ -1,10 +1,12 @@
 {
  "date": "2025-03-12",
- "title": "Planting Cloud Trees in the Andes",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99689330/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-11%2F9e60bcc3-671f-553e-7aec-05ab2f54eb7d.mp3",
  "dur": 326,
  "zh": "安地斯是世界最長的山脈，它全長超過 9000 公里，比中國長城還要長!",
  "en": "The Andes are the world's longest mountain range. They're over 9,000 kilometers long. That's longer than the Great Wall of China!",
+ "rssTitle": "Planting Cloud Trees in the Andes",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250311NK.mp3",
+ "title": "Planting Cloud Trees in the Andes",
  "story": [
   {
    "paras": [
@@ -103,145 +105,120 @@
     ],
     [
      "Arbor Day news!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "南美洲安地斯山脈高大的樹木，有水土保持的功能。1. huge 巨大的。"
-  },
-  {
-   "paras": [
-    [
-     "Whoa!",
-     "This tree is huge! 喔，這棵樹可真大!"
-    ],
-    [
-     "I bet it's one thousand years old. 我猜它有一千年了。"
-    ],
-    [
-     "It says here that it's 1,500 years old. 這裡說它有一千五百年。"
-    ],
-    [
-     "2. forest 森林。"
-    ],
-    [
-     "It must be the biggest tree in this forest. 它一定是這座森林裡面最大的樹。"
-    ],
-    [
-     "It shouldn't be too hard to climb up. 爬上去應該不難。"
-    ],
-    [
-     "3. top 頂端。"
-    ],
-    [
-     "Don't even think about it, Nancy. 想都不要想，南西。"
-    ],
-    [
-     "You forgot how you fell last time? 你忘了上次怎麼摔下來的?"
-    ],
-    [
-     "But I did get to the top of the tree! 不過我確實有爬到樹頂。"
-    ],
-    [
-     "4. stop 停。"
-    ],
-    [
-     "And I'm going to try it again this time. 我這次還要再試一次。"
-    ],
-    [
-     "Hey, stop, Nancy! 停下來，南西!"
-    ],
-    [
-     "You can't climb this tree!",
-     "It's protected. 你不能爬這棵樹! 它是受保護的。"
-    ]
-   ],
-   "zh": "今天的單字你記住了嗎?"
-  },
-  {
-   "paras": [
-    [
-     "huge巨大的 forest森林 top頂端 stop停"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where are the Andes?"
-    ],
-    [
-     "a.",
-     "North America"
-    ],
-    [
-     "b.",
-     "Central America"
-    ],
-    [
-     "c.",
-     "South America"
-    ],
-    [
-     "2.",
-     "How long are the Andes?"
-    ],
-    [
-     "a.",
-     "900 kilometers"
-    ],
-    [
-     "b.",
-     "9,000 kilometers"
-    ],
-    [
-     "c.",
-     "90,000 kilometers"
-    ],
-    [
-     "3.",
-     "Where do small rivers in the Andes go to?"
-    ],
-    [
-     "a.",
-     "Seven countries"
-    ],
-    [
-     "b.",
-     "Cloud trees"
-    ],
-    [
-     "c.",
-     "The Amazon River"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "南美洲安地斯山脈高大的樹木，有水土保持的功能。",
+  "items": [
+   {
+    "word": "huge",
+    "zh": "巨大的",
+    "ex": [
+     {
+      "en": "Whoa! This tree is huge!",
+      "zh": "喔，這棵樹可真大!"
+     },
+     {
+      "en": "I bet it's one thousand years old.",
+      "zh": "我猜它有一千年了。"
+     },
+     {
+      "en": "It says here that it's 1,500 years old.",
+      "zh": "這裡說它有一千五百年。"
+     }
+    ]
+   },
+   {
+    "word": "forest",
+    "zh": "森林",
+    "ex": [
+     {
+      "en": "It must be the biggest tree in this forest.",
+      "zh": "它一定是這座森林裡面最大的樹。"
+     },
+     {
+      "en": "It shouldn't be too hard to climb up.",
+      "zh": "爬上去應該不難。"
+     }
+    ]
+   },
+   {
+    "word": "top",
+    "zh": "頂端",
+    "ex": [
+     {
+      "en": "Don't even think about it, Nancy.",
+      "zh": "想都不要想，南西。"
+     },
+     {
+      "en": "You forgot how you fell last time?",
+      "zh": "你忘了上次怎麼摔下來的?"
+     },
+     {
+      "en": "But I did get to the top of the tree!",
+      "zh": "不過我確實有爬到樹頂。"
+     }
+    ]
+   },
+   {
+    "word": "stop",
+    "zh": "停",
+    "ex": [
+     {
+      "en": "And I'm going to try it again this time.",
+      "zh": "我這次還要再試一次。"
+     },
+     {
+      "en": "Hey, stop, Nancy!",
+      "zh": "停下來，南西!"
+     },
+     {
+      "en": "You can't climb this tree! It's protected.",
+      "zh": "你不能爬這棵樹! 它是受保護的。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了嗎?"
+     },
+     {
+      "en": "huge",
+      "zh": "巨大的 forest森林 top頂端 stop停"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Planting Cloud Trees in the Andes",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250311NK.mp3"
+ "quiz": [
+  {
+   "q": "Where are the Andes?",
+   "opts": [
+    "North America",
+    "Central America",
+    "South America"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long are the Andes?",
+   "opts": [
+    "900 kilometers",
+    "9,000 kilometers",
+    "90,000 kilometers"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where do small rivers in the Andes go to?",
+   "opts": [
+    "Seven countries",
+    "Cloud trees",
+    "The Amazon River"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

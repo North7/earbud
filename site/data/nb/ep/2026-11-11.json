@@ -1,0 +1,349 @@
+{
+ "date": "2026-11-11",
+ "title": "Baseball Art & Shirt AI",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/129172685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2Fbb2b00a3-bd75-444c-2a4f-e2d16bae529c.mp3",
+ "dur": 484,
+ "zh": "",
+ "en": "Hello and welcome to another episode of News Bites! In today's news: An artist celebrates Taiwan's baseball heroes, and a colorful shirt puts AI to the test.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hello and welcome to another episode of News Bites!"
+    ],
+    [
+     "I'm Allie Highsmith."
+    ],
+    [
+     "And I'm Kelly Kimura."
+    ],
+    [
+     "In today's news:"
+    ],
+    [
+     "An artist celebrates Taiwan's baseball heroes, and a colorful shirt puts AI"
+    ],
+    [
+     "to the test."
+    ],
+    [
+     "Keep on listening to find out more!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "What would you do with a baseball signed by your favorite player?"
+    ],
+    [
+     "You might keep it somewhere safe."
+    ],
+    [
+     "But one Taiwanese artist has used hundreds of signed baseballs to create art!"
+    ],
+    [
+     "Lin Shih-pao has created a work called \"Glory — Team Taiwan.\""
+    ],
+    [
+     "It brings together 600 signed baseballs and 55 signed bats."
+    ]
+   ],
+   "zh": "藝術家林世寶用六百顆簽了名字的棒球和五十五支簽名球棒，作出成品向台灣隊致敬。",
+   "h": {
+    "en": "An artist turns baseballs into a tribute to Team Taiwan",
+    "zh": "簽名棒球變藝術，向台灣隊致敬",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "The artwork celebrates Taiwan's victory in the 2024 Premier12 baseball"
+    ],
+    [
+     "tournament."
+    ],
+    [
+     "A tournament (錦標賽) is a series of games that teams or players compete in to"
+    ],
+    [
+     "find a winner."
+    ],
+    [
+     "For Taiwan's players and fans, that victory was a moment to remember."
+    ],
+    [
+     "Now, Lin wants people to experience that excitement through art."
+    ],
+    [
+     "His work is an installation (裝置藝術)."
+    ],
+    [
+     "That means different objects are arranged in a space to create an artwork."
+    ],
+    [
+     "Here, the objects also carry memories (這件作品也有懷舊的意思)."
+    ],
+    [
+     "The collection includes a ball signed by baseball great Sadaharu Oh, also"
+    ],
+    [
+     "known as Wang Chen-chih."
+    ],
+    [
+     "There are also signatures from Major League Baseball stars and members of"
+    ],
+    [
+     "Taiwan's championship team."
+    ],
+    [
+     "Among the names is Wang Chien-min, the former New York Yankees pitcher who"
+    ],
+    [
+     "helped coach Taiwan's team."
+    ]
+   ],
+   "zh": "簽名包括了王貞治、王建民，以及台灣冠軍隊成員的名字。"
+  },
+  {
+   "paras": [
+    [
+     "Former baseball tournament director George Santiago helped collect the balls"
+    ],
+    [
+     "and bats from around the world."
+    ],
+    [
+     "Together, these objects connect different players, places, and moments in"
+    ],
+    [
+     "baseball."
+    ],
+    [
+     "The work was unveiled at Nanshan Art Gallery in New Taipei City."
+    ],
+    [
+     "That location (這個地點) has a special connection to Lin."
+    ],
+    [
+     "He studied art at Nanshan High School before continuing his studies in Japan"
+    ],
+    [
+     "and building his career in New York."
+    ],
+    [
+     "Now, his art has brought him back to his old school."
+    ],
+    [
+     "A baseball game ends...and the cheering stops (比賽結束，歡呼也結束)."
+    ],
+    [
+     "But an artwork can help people remember how that moment felt."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Can a colorful shirt make a computer miss the person wearing it?"
+    ],
+    [
+     "German artist Simon Weckert has designed a shirt to test that idea."
+    ],
+    [
+     "It's called \"Digital Camouflage.\""
+    ],
+    [
+     "Camouflage (偽裝) usually helps something become harder to see."
+    ],
+    [
+     "But this shirt has bright pink, orange, and green shapes."
+    ],
+    [
+     "People can see it easily!"
+    ],
+    [
+     "Its target is the computer software that studies camera images."
+    ]
+   ],
+   "zh": "人眼可以輕易辨識穿著花襯衫的人，但是分析影像的電腦就不一定了。",
+   "h": {
+    "en": "A designer creates a shirt to confuse AI",
+    "zh": "色彩繽紛的襯衫挑戰AI辨識",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "Some security camera systems use AI to detect (偵測) people."
+    ],
+    [
+     "They search for visual clues that help them decide what is in an image."
+    ],
+    [
+     "Weckert's shirt has a special pattern designed to confuse that process."
+    ],
+    [
+     "A pattern (圖案) is an arrangement of shapes, lines, or colors."
+    ],
+    [
+     "The project was tested with an AI system called YOLOv3."
+    ],
+    [
+     "According to Weckert, the system sometimes failed to identify the wearer as a"
+    ],
+    [
+     "person during testing."
+    ]
+   ],
+   "zh": "AI 系統有的時候看不見穿花襯衫的人影。"
+  },
+  {
+   "paras": [
+    [
+     "But that doesn't mean the wearer disappeared from the video."
+    ],
+    [
+     "A person watching the same video could still see them."
+    ],
+    [
+     "Nor does it mean the shirt works against every AI system."
+    ],
+    [
+     "The results depend on things like the software, lighting, distance, and"
+    ],
+    [
+     "viewing angle."
+    ]
+   ],
+   "zh": "不過AI靈敏度會受到軟體、光線、距離和拍攝角度影響，並不是穿上就能躲過所有AI系統。"
+  },
+  {
+   "paras": [
+    [
+     "The project is also about privacy (隱私)."
+    ],
+    [
+     "Weckert wants people to think about cameras that use AI to watch public"
+    ],
+    [
+     "spaces."
+    ],
+    [
+     "Who is watching?",
+     "What can the software learn?",
+     "And what happens when it makes"
+    ],
+    [
+     "a mistake?"
+    ],
+    [
+     "The shirt gives us something unusual to discuss."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites:"
+    ],
+    [
+     "Taiwanese artist Lin Shih-pao has created an artwork using 600 signed"
+    ],
+    [
+     "baseballs and 55 signed bats."
+    ],
+    [
+     "It celebrates Taiwan's victory in the 2024 Premier12 baseball tournament."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "German artist Simon Weckert has designed a colorful shirt to confuse AI"
+    ],
+    [
+     "software that detects people."
+    ],
+    [
+     "It worked in some tests, but it doesn't make people invisible or fool every"
+    ],
+    [
+     "system."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [
+   {
+    "word": "pattern",
+    "zh": "",
+    "ex": [
+     {
+      "en": "In today's News Flash, our word is \"pattern\"!",
+      "zh": ""
+     },
+     {
+      "en": "(圖案、規律)。 \"Pattern\" is a noun.",
+      "zh": ""
+     },
+     {
+      "en": "It can mean an arrangement of shapes, lines, or colors.",
+      "zh": ""
+     },
+     {
+      "en": "For example: \"My shirt has a pattern of blue and white stripes.\"",
+      "zh": ""
+     },
+     {
+      "en": "In today's story, a special pattern on a shirt can confuse AI software.",
+      "zh": ""
+     },
+     {
+      "en": "But a pattern isn't always something you wear or see.",
+      "zh": ""
+     },
+     {
+      "en": "It can also mean something that happens again and again.",
+      "zh": ""
+     },
+     {
+      "en": "For example: \"I've noticed a pattern.",
+      "zh": ""
+     },
+     {
+      "en": "Every time it rains, my dog hides under the table.\"",
+      "zh": ""
+     },
+     {
+      "en": "So, patterns can appear on your clothes, or in the things you do!",
+      "zh": ""
+     }
+    ]
+   }
+  ],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "簽名棒球變藝術，向台灣隊致敬／色彩繽紛的襯衫挑戰AI辨識",
+ "k": 2,
+ "show": "nb",
+ "rssTitle": "Baseball Art & Shirt AI"
+}

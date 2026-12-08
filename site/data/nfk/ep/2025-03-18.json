@@ -1,10 +1,12 @@
 {
  "date": "2025-03-18",
- "title": "A Sense for Music",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99972881/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-17%2F491d7af6-bb1d-3a79-cefa-742c7b819aca.mp3",
  "dur": 316,
  "zh": "我們會用感官到處探索世界，發現許多很酷的事物!",
  "en": "Our world is full of cool things! To find new things, we use our senses …",
+ "rssTitle": "A Sense for Music",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250317NK.mp3",
+ "title": "A Sense for Music",
  "story": [
   {
    "paras": [
@@ -81,10 +83,37 @@
   }
  ],
  "vocab": {
-  "intro": "",
+  "intro": "一名眼盲的音樂家，用他的觸覺和聽覺學會彈鋼琴。feel 感覺。Ah, life is full of beauty! 生命多麼美妙!Just see the trees, hear the birds, and feel the sun on your face. 你只需要看看樹，聽聽鳥叫，感覺陽光灑在臉上。smell 聞到。You’re right. 你說得對。But I also smell barbecued chicken, and I’m hungry.但是我也聞到烤雞的香味，我餓了。nose 鼻子。I don’t smell a thing. 我什麼都沒聞到。Can your nose tell us where it is? 你的鼻子能不能告訴我們在哪裡?I believe it’s coming from that family. 我想是從那一家人來的。taste 品嘗。Don’t go and ask them to share the food. 你別去求他們分享食物。Can I just ask to taste the chicken? 我能不能只去嘗一下烤雞?No! 不行。",
   "items": []
  },
- "quiz": [],
- "rssTitle": "A Sense for Music",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250317NK.mp3"
+ "quiz": [
+  {
+   "q": "How many basic senses do most of us have?",
+   "opts": [
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "a": -1
+  },
+  {
+   "q": "Where is Lín from?",
+   "opts": [
+    "Hong Kong",
+    "Hollywood",
+    "Hualien"
+   ],
+   "a": -1
+  },
+  {
+   "q": "What can’t Lin do?",
+   "opts": [
+    "See",
+    "Smell",
+    "Touch"
+   ],
+   "a": -1
+  }
+ ],
+ "show": "nfk"
 }

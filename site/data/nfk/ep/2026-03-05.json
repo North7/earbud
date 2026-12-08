@@ -1,10 +1,12 @@
 {
  "date": "2026-03-05",
- "title": "Man Cleans Clothes for People with No Home",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/116370649/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-4%2F5e83d5a3-4c55-f127-291a-24ceb9df1c78.mp3",
  "dur": 322,
  "zh": "穿著乾淨的衣服會讓人心情變好。乾淨的衣服既舒服又好看！",
  "en": "Clean clothes make us feel good. They smell good. They make us look good. And they feel good on us!",
+ "rssTitle": "Man Cleans Clothes for People with No Home",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260304NK.mp3",
+ "title": "Man Cleans Clothes for People with No Home",
  "story": [
   {
    "paras": [
@@ -97,141 +99,116 @@
     ],
     [
      "feel good!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "能夠穿乾淨的衣服是很大的福氣，一名好心人免費幫街友洗衣。"
-  },
-  {
-   "paras": [
-    [
-     "1. wash 洗。"
-    ],
-    [
-     "I have so many clothes to wash! 我有好多衣服要洗!"
-    ],
-    [
-     "That’s exactly what a washing machine is for. 洗衣機正是做這件事用的。"
-    ],
-    [
-     "2. dry 弄乾。"
-    ],
-    [
-     "I know, but I still have to dry them and fold them."
-    ]
-   ],
-   "zh": "我知道啊，可是我還得把它烘乾，摺起來。"
-  },
-  {
-   "paras": [
-    [
-     "Come on, let me give you a hand.來吧，我來幫你忙。"
-    ]
-   ],
-   "zh": "3. clean 乾淨的。"
-  },
-  {
-   "paras": [
-    [
-     "Aw, that’s so nice of you! 你真好!"
-    ],
-    [
-     "I’m happy to help. 我很樂意幫忙。"
-    ],
-    [
-     "Clean clothes always smell and feel good. 乾淨衣服好聞又舒服。"
-    ],
-    [
-     "4. job 工作。"
-    ],
-    [
-     "Come to think of it, maybe I should find a job that has something to do with"
-    ]
-   ],
-   "zh": "clothes. 想來我也許應該找一個 跟衣服有關的工作。還記得今天的單字嗎?wash洗 dry弄乾 clean乾淨的 job工作"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Who does the man help?"
-    ],
-    [
-     "a.",
-     "Police officers who have a home"
-    ],
-    [
-     "b.",
-     "People who do not have a home"
-    ],
-    [
-     "c.",
-     "People who have a home"
-    ],
-    [
-     "2.",
-     "Where did the man put the washing machines and clothes dryers?"
-    ],
-    [
-     "a.",
-     "Under the bus"
-    ],
-    [
-     "b.",
-     "On top of the bus"
-    ],
-    [
-     "c.",
-     "In the bus"
-    ],
-    [
-     "3.",
-     "What does the man want now?"
-    ],
-    [
-     "a.",
-     "A job"
-    ],
-    [
-     "b.",
-     "Free clothes"
-    ],
-    [
-     "c.",
-     "Another bus"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "能夠穿乾淨的衣服是很大的福氣，一名好心人免費幫街友洗衣。",
+  "items": [
+   {
+    "word": "wash",
+    "zh": "洗",
+    "ex": [
+     {
+      "en": "I have so many clothes to wash!",
+      "zh": "我有好多衣服要洗!"
+     },
+     {
+      "en": "That’s exactly what a washing machine is for.",
+      "zh": "洗衣機正是做這件事用的。"
+     }
+    ]
+   },
+   {
+    "word": "dry",
+    "zh": "弄乾",
+    "ex": [
+     {
+      "en": "I know, but I still have to dry them and fold them.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "我知道啊，可是我還得把它烘乾，摺起來。"
+     },
+     {
+      "en": "Come on, let me give you a hand.",
+      "zh": "來吧，我來幫你忙。"
+     }
+    ]
+   },
+   {
+    "word": "clean",
+    "zh": "乾淨的",
+    "ex": [
+     {
+      "en": "Aw, that’s so nice of you!",
+      "zh": "你真好!"
+     },
+     {
+      "en": "I’m happy to help.",
+      "zh": "我很樂意幫忙。"
+     },
+     {
+      "en": "Clean clothes always smell and feel good.",
+      "zh": "乾淨衣服好聞又舒服。"
+     }
+    ]
+   },
+   {
+    "word": "job",
+    "zh": "工作",
+    "ex": [
+     {
+      "en": "Come to think of it, maybe I should find a job that has something to do with",
+      "zh": ""
+     },
+     {
+      "en": "clothes.",
+      "zh": "想來我也許應該找一個 跟衣服有關的工作。"
+     },
+     {
+      "en": "",
+      "zh": "還記得今天的單字嗎?"
+     },
+     {
+      "en": "wash",
+      "zh": "洗 dry弄乾 clean乾淨的 job工作"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Man Cleans Clothes for People with No Home",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260304NK.mp3"
+ "quiz": [
+  {
+   "q": "Who does the man help?",
+   "opts": [
+    "Police officers who have a home",
+    "People who do not have a home",
+    "People who have a home"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where did the man put the washing machines and clothes dryers?",
+   "opts": [
+    "Under the bus",
+    "On top of the bus",
+    "In the bus"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What does the man want now?",
+   "opts": [
+    "A job",
+    "Free clothes",
+    "Another bus"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

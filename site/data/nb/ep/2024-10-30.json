@@ -1,0 +1,347 @@
+{
+ "date": "2024-10-30",
+ "title": "Taiwan Internet Freedom and AI Tracks a Worm",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/93680787/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-9-29%2Fdedce8fc-7b7c-55cc-b006-14127ab1dc44.mp3",
+ "dur": 513,
+ "zh": "",
+ "en": "In today's news: Taiwan is #1 for internet freedom, and AI helps scientists understand animal movements. And in today's Tasty Tidbit…the world's smallest guitar. If you have a fun fact, a joke or interesting news you'd like to share with us, record your message and send us your Tasty Tidbit to newsbites@icrt.com.tw, and you might hear it at the end of an episode.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hey there!",
+     "You're listening to an all-new episode of News Bites."
+    ],
+    [
+     "I'm Paz Bueno."
+    ],
+    [
+     "And I'm Nancy Sun."
+    ],
+    [
+     "In today's news:"
+    ],
+    [
+     "Taiwan is #1 for internet freedom, and AI helps scientists understand animal"
+    ],
+    [
+     "movements."
+    ],
+    [
+     "And in today's Tasty Tidbit…the world's smallest guitar."
+    ],
+    [
+     "Let's check it out!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Have you ever tried living without the internet?"
+    ],
+    [
+     "Ugh, no way!",
+     "How would I watch videos or chat with friends?"
+    ],
+    [
+     "The internet makes life easier, but not every country lets people use it"
+    ],
+    [
+     "freely (自由)."
+    ],
+    [
+     "Some places block (封鎖) websites or stop people from sharing opinions online."
+    ],
+    [
+     "Internet freedom (網路自由) means people can use the internet without unfair"
+    ],
+    [
+     "blocks (不公平的限制)."
+    ],
+    [
+     "They can read, watch, and share what they want."
+    ],
+    [
+     "It also lets people share ideas and stay connected with others."
+    ],
+    [
+     "If you're living in Taiwan, you're lucky!"
+    ],
+    [
+     "Taiwan is one of the best countries for internet freedom."
+    ],
+    [
+     "In fact, Taiwan was ranked #1 (排名第一) in Asia and seventh in the world."
+    ],
+    [
+     "This report comes from Freedom House, a non-profit group in the U.S."
+    ]
+   ],
+   "zh": "這份報告來自美國的非營利組織，自由之家。",
+   "h": {
+    "en": "Taiwan #1 in Asia for Free Internet",
+    "zh": "亞洲網路自由 台灣第一",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "The report looked at 72 countries to see how free their internet is."
+    ],
+    [
+     "It checked things like how easy it is to use the internet, what is blocked,"
+    ],
+    [
+     "and if people's rights are protected online."
+    ],
+    [
+     "Taiwan scored (得分) 79 out of 100!"
+    ],
+    [
+     "Taiwan ranked just behind countries like Iceland, Estonia, and Canada."
+    ],
+    [
+     "Sadly, China and Myanmar got the lowest scores-just 9 points."
+    ],
+    [
+     "Taiwan's internet was praised for being affordable, having lots of different"
+    ],
+    [
+     "content, and never going offline."
+    ]
+   ],
+   "zh": "台灣的網路被讚為價格合理、內容多元，而且不會隨意停擺。"
+  },
+  {
+   "paras": [
+    [
+     "But there are still areas to improve."
+    ],
+    [
+     "The report also said internet freedom around the world has been getting worse"
+    ],
+    [
+     "for the past 14 years."
+    ],
+    [
+     "Only 19 countries are still called \"free.\""
+    ],
+    [
+     "Taiwan's good internet freedom shows that it values (重視) open access to"
+    ],
+    [
+     "information."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "AI, or artificial intelligence, is a hot topic now!"
+    ]
+   ],
+   "zh": "人工智慧現在超熱門！",
+   "h": {
+    "en": "AI Tracks Animal Moves and Helps Science",
+    "zh": "AI追蹤動物行為 幫助科學研究",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "It's used everywhere-"
+    ],
+    [
+     "-from generative AI tools (生成式 AI 工具) to virtual assistants (虛擬助理)"
+    ],
+    [
+     "and self-driving cars (自動駕駛汽車)."
+    ],
+    [
+     "Scientists are using AI in new ways to learn more about animals."
+    ],
+    [
+     "They've built a model (模型) that can predict (預測) how animals move."
+    ],
+    [
+     "They did this by studying a tiny worm called a roundworm (線蟲)."
+    ],
+    [
+     "This worm is often used in science experiments (實驗)."
+    ],
+    [
+     "The AI model can track both predictable and random movements, which helps"
+    ],
+    [
+     "scientists understand animal behavior more accurately."
+    ]
+   ],
+   "zh": "這個AI模型可以追蹤規律和隨機的動作，幫助科學家更正確解讀動物的行為。"
+  },
+  {
+   "paras": [
+    [
+     "This research has exciting uses!"
+    ],
+    [
+     "In medicine, it can help doctors study movement disorders like Parkinson's"
+    ],
+    [
+     "disease (像帕金森症這樣的運動障礙)."
+    ],
+    [
+     "The AI model can track movements and provide more personalized treatments"
+    ],
+    [
+     "(提供更個人化的治療方案)."
+    ],
+    [
+     "In robotics (機器人領域), the model can help engineers build robots that move"
+    ],
+    [
+     "more like real animals."
+    ],
+    [
+     "These robots could be used for rescue missions (救援任務)."
+    ],
+    [
+     "To create the model, scientists recorded videos of the worms."
+    ],
+    [
+     "Then, they used machine learning (機器學習) to see how the worms change shape"
+    ],
+    [
+     "as they move."
+    ],
+    [
+     "The team is now working with companies that test chemicals on worms."
+    ],
+    [
+     "They're also using the AI model to study other animals, like zebrafish"
+    ],
+    [
+     "(斑馬魚), which are used in drug research (藥物研發)."
+    ],
+    [
+     "This AI model is a powerful tool that helps scientists understand animals"
+    ],
+    [
+     "better."
+    ],
+    [
+     "It could also lead to improved medical care (醫療保健) and smarter, more"
+    ],
+    [
+     "useful robots in the future!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites..."
+    ],
+    [
+     "Taiwan was ranked #1 in Asia and seventh in the world for internet freedom."
+    ],
+    [
+     "A non-profit group in the U.S. looked at 72 countries to see how free their"
+    ],
+    [
+     "internet is."
+    ],
+    [
+     "Taiwan scored 79 out of 100!"
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "Scientists are using AI in new ways to learn more about animals."
+    ],
+    [
+     "They've built an artificial intelligence model to predict how animals move by"
+    ],
+    [
+     "studying roundworms."
+    ],
+    [
+     "The research can help doctors improve medical care and help engineers build"
+    ],
+    [
+     "better robots!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "In 1997, scientists at Cornell University (美國康乃爾大學) made the world's"
+    ],
+    [
+     "smallest guitar…"
+    ],
+    [
+     "And it's so small, you need a microscope to see it."
+    ],
+    [
+     "It's about the size of a red blood cell!"
+    ],
+    [
+     "It was made from a special material called crystalline silicon and had six"
+    ],
+    [
+     "tiny strings, each only 50 nanometers wide."
+    ]
+   ],
+   "zh": "它是由一種稱為單晶矽的特殊材料製成，有六根細繩，每根細繩只有 50 奈米寬。",
+   "h": {
+    "en": "Tasty Tidbit",
+    "zh": "趣味小點"
+   }
+  },
+  {
+   "paras": [
+    [
+     "If you have a fun fact, a joke or interesting news you'd like to share with"
+    ],
+    [
+     "us, record your message and send us your Tasty Tidbit to"
+    ],
+    [
+     "newsbites@icrt.com.tw, and you might hear it at the end of an episode."
+    ],
+    [
+     "We'll see you next time for an exciting new episode of News Bites!"
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "亞洲網路自由 台灣第一／AI追蹤動物行為 幫助科學研究",
+ "k": 2,
+ "show": "nb",
+ "rssTitle": "Taiwan Internet Freedom and AI Tracks a Worm"
+}

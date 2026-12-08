@@ -1,10 +1,12 @@
 {
  "date": "2026-05-05",
- "title": "Taiwan's Newest Mountain Guides",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/119453379/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-4%2Fb91550c9-2404-c6de-9a17-8e3053573250.mp3",
  "dur": 329,
  "zh": "位於秀林鄉的太魯閣國家公園內有很多高山，其中有 27 座山高達三千公尺以上。",
  "en": "Taroko National Park is in Xiulin Township. The park has many mountains! Twenty-seven are three thousand meters tall or taller!",
+ "rssTitle": "Taiwan's Newest Mountain Guides",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260504NK.mp3",
+ "title": "Taiwan's Newest Mountain Guides",
  "story": [
   {
    "paras": [
@@ -96,158 +98,124 @@
     ],
     [
      "The next time you are on a mountain, get a guide!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "受過訓練的太魯閣高山嚮導，對登山客有很大的幫助。"
-  },
-  {
-   "paras": [
-    [
-     "1. climb 攀爬。"
-    ],
-    [
-     "Let’s go climb Xiangshan this Sunday. 我們這星期天去爬象山吧。"
-    ],
-    [
-     "Climb?",
-     "You mean like walking up a bunch of stairs? 爬山?"
-    ]
-   ],
-   "zh": "你的意思是爬一堆樓梯?"
-  },
-  {
-   "paras": [
-    [
-     "Yeah, pretty much, nothing too steep. 差不多，階梯並不陡。"
-    ],
-    [
-     "2. path 小徑。"
-    ],
-    [
-     "Wait, I thought it was just an easy hike. 等等，我以為只是輕鬆健行。"
-    ],
-    [
-     "It is!",
-     "You can’t find an easier path than Xiangshan."
-    ]
-   ],
-   "zh": "確實是，你找不到比象山更輕鬆的了。"
-  },
-  {
-   "paras": [
-    [
-     "3. able 能夠。"
-    ],
-    [
-     "Even so, I won’t be able to hike more than 20 minutes."
-    ]
-   ],
-   "zh": "就算那樣我最多也只能走二十分鐘。"
-  },
-  {
-   "paras": [
-    [
-     "What?! 什麼啊?!"
-    ],
-    [
-     "And I’m taking snack breaks. 而且我要點心休息時間。"
-    ],
-    [
-     "4. next time 下一次。"
-    ],
-    [
-     "Forget it.",
-     "I’ll catch you next time. 算了，我下次再找你。"
-    ]
-   ],
-   "zh": "來一起讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "climb攀爬 path小徑 able能夠 next time下次"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where is Taroko National Park?"
-    ],
-    [
-     "a.",
-     "Jiaoxi Township"
-    ],
-    [
-     "b.",
-     "Xiulin Township"
-    ],
-    [
-     "c.",
-     "Xiushui Township"
-    ],
-    [
-     "2.",
-     "Who is the township training to be guides?"
-    ],
-    [
-     "a.",
-     "Most people"
-    ],
-    [
-     "b.",
-     "Tourists in Taroko"
-    ],
-    [
-     "c.",
-     "Truku people"
-    ],
-    [
-     "3.",
-     "What do these guides do?"
-    ],
-    [
-     "a.",
-     "Keep people safe on mountains"
-    ],
-    [
-     "b.",
-     "Make paths on mountains"
-    ],
-    [
-     "c.",
-     "Find more tall mountains"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "受過訓練的太魯閣高山嚮導，對登山客有很大的幫助。",
+  "items": [
+   {
+    "word": "climb",
+    "zh": "攀爬",
+    "ex": [
+     {
+      "en": "Let’s go climb Xiangshan this Sunday.",
+      "zh": "我們這星期天去爬象山吧。"
+     },
+     {
+      "en": "Climb? You mean like walking up a bunch of stairs?",
+      "zh": "爬山?"
+     },
+     {
+      "en": "",
+      "zh": "你的意思是爬一堆樓梯?"
+     },
+     {
+      "en": "Yeah, pretty much, nothing too steep.",
+      "zh": "差不多，階梯並不陡。"
+     }
+    ]
+   },
+   {
+    "word": "path",
+    "zh": "小徑",
+    "ex": [
+     {
+      "en": "Wait, I thought it was just an easy hike.",
+      "zh": "等等，我以為只是輕鬆健行。"
+     },
+     {
+      "en": "It is! You can’t find an easier path than Xiangshan.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "確實是，你找不到比象山更輕鬆的了。"
+     }
+    ]
+   },
+   {
+    "word": "able",
+    "zh": "能夠",
+    "ex": [
+     {
+      "en": "Even so, I won’t be able to hike more than 20 minutes.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "就算那樣我最多也只能走二十分鐘。"
+     },
+     {
+      "en": "What?!",
+      "zh": "什麼啊?!"
+     },
+     {
+      "en": "And I’m taking snack breaks.",
+      "zh": "而且我要點心休息時間。"
+     }
+    ]
+   },
+   {
+    "word": "next time",
+    "zh": "下一次",
+    "ex": [
+     {
+      "en": "Forget it. I’ll catch you next time.",
+      "zh": "算了，我下次再找你。"
+     },
+     {
+      "en": "",
+      "zh": "來一起讀單字。"
+     },
+     {
+      "en": "climb",
+      "zh": "攀爬 path小徑 able能夠 next time下次"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Taiwan's Newest Mountain Guides",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260504NK.mp3"
+ "quiz": [
+  {
+   "q": "Where is Taroko National Park?",
+   "opts": [
+    "Jiaoxi Township",
+    "Xiulin Township",
+    "Xiushui Township"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who is the township training to be guides?",
+   "opts": [
+    "Most people",
+    "Tourists in Taroko",
+    "Truku people"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do these guides do?",
+   "opts": [
+    "Keep people safe on mountains",
+    "Make paths on mountains",
+    "Find more tall mountains"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

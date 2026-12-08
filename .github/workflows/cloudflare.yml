@@ -49,6 +49,16 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages project create ${{ env.PROJECT }} --production-branch=main
 
+      # 版本號：頁面和每個節目的 index.json 一起算，任何一個變了，已經打開的桌面 App 回到前景就會換新
+      - name: 寫入版本號
+        if: env.HAS_TOKEN == 'true'
+        run: |
+          V=$(cat site/index.html site/data/*/index.json | sha1sum | cut -c1-12)
+          sed -i "s/const BUILD = \"dev\";/const BUILD = \"$V\";/" site/index.html
+          grep -q "const BUILD = \"$V\";" site/index.html
+          echo "{\"v\":\"$V\"}" > site/version.json
+          echo "版本 $V"
+
       - name: 部署
         if: env.HAS_TOKEN == 'true'
         uses: cloudflare/wrangler-action@v3

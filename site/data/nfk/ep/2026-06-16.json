@@ -1,10 +1,12 @@
 {
  "date": "2026-06-16",
- "title": "Woman Finds Good Use for Broken Glass",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121499976/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-15%2F2e02c794-fa0c-d892-291c-647f4e3274e4.mp3",
  "dur": 327,
  "zh": "在美國，有些玻璃會被回收，但大部分的玻璃最後都會出現在垃圾掩埋場。玻璃需要一百萬年才能被分解，這很傷害環境！但現在，有一位女子正在努力回收玻璃。",
  "en": "In the U.S., some glass is recycled. But most glass goes to landfills. Glass can take one million years to break down. That’s not good for the environment! But one woman is recycling glass.",
+ "rssTitle": "Woman Finds Good Use for Broken Glass",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260615NK.mp3",
+ "title": "Woman Finds Good Use for Broken Glass",
  "story": [
   {
    "paras": [
@@ -106,8 +108,81 @@
   }
  ],
  "vocab": {
-  "intro": "玻璃需要非常長的時間才能分解，有人想出各種再利用的方式。1) pretty 好看的。What a pretty flower vase! 好美的花瓶!Isn’t it nice? 好看吧?It’s made from recycled glass. 它是回收玻璃做的。2) broken 破裂的。You mean this used to be broken windows or bottles? 這以前是破掉的窗戶或瓶子?Yeah, now it’s come alive. 對，現在它又活過來了。3) melt 熔化。Where did you find the vase? 你在哪裡找到花瓶的?There’s a little shop near the park. 公園附近有個小店。They melt old glass to make colorful lamps too. 他們也熔化舊玻璃來做彩色的燈。4) thing 東西。I have to see that place. 我得去看看那個地方。They must have things I like. 一定有我喜歡的東西。What have you learned today?pretty好看的 broken破裂的 melt熔化 thing東西",
-  "items": []
+  "intro": "玻璃需要非常長的時間才能分解，有人想出各種再利用的方式。",
+  "items": [
+   {
+    "word": "pretty",
+    "zh": "好看的",
+    "ex": [
+     {
+      "en": "What a pretty flower vase!",
+      "zh": "好美的花瓶!"
+     },
+     {
+      "en": "Isn’t it nice?",
+      "zh": "好看吧?"
+     },
+     {
+      "en": "It’s made from recycled glass.",
+      "zh": "它是回收玻璃做的。"
+     }
+    ]
+   },
+   {
+    "word": "broken",
+    "zh": "破裂的",
+    "ex": [
+     {
+      "en": "You mean this used to be broken windows or bottles?",
+      "zh": "這以前是破掉的窗戶或瓶子?"
+     },
+     {
+      "en": "Yeah, now it’s come alive.",
+      "zh": "對，現在它又活過來了。"
+     }
+    ]
+   },
+   {
+    "word": "melt",
+    "zh": "熔化",
+    "ex": [
+     {
+      "en": "Where did you find the vase?",
+      "zh": "你在哪裡找到花瓶的?"
+     },
+     {
+      "en": "There’s a little shop near the park.",
+      "zh": "公園附近有個小店。"
+     },
+     {
+      "en": "They melt old glass to make colorful lamps too.",
+      "zh": "他們也熔化舊玻璃來做彩色的燈。"
+     }
+    ]
+   },
+   {
+    "word": "thing",
+    "zh": "東西",
+    "ex": [
+     {
+      "en": "I have to see that place.",
+      "zh": "我得去看看那個地方。"
+     },
+     {
+      "en": "They must have things I like.",
+      "zh": "一定有我喜歡的東西。"
+     },
+     {
+      "en": "What have you learned today?",
+      "zh": ""
+     },
+     {
+      "en": "pretty",
+      "zh": "好看的 broken破裂的 melt熔化 thing東西"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -138,6 +213,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Woman Finds Good Use for Broken Glass",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260615NK.mp3"
+ "show": "nfk"
 }

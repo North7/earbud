@@ -1,10 +1,12 @@
 {
  "date": "2025-03-05",
- "title": "The Candy That Made a Town Famous",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/99347968/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-4%2F69c987a0-1893-c440-b672-a870879cbdc8.mp3",
  "dur": 322,
  "zh": "很久以前，一位住在瑞典小鎮的女士需要賺錢養家，所以她開始製作糖果。",
  "en": "Long ago, a woman lived in a small town in Sweden. She needed money to help her family. So she made and sold candy!",
+ "rssTitle": "The Candy That Made a Town Famous",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250304NK.mp3",
+ "title": "The Candy That Made a Town Famous",
  "story": [
   {
    "paras": [
@@ -107,8 +109,85 @@
   }
  ],
  "vocab": {
-  "intro": "一位很會製造糖果的女士，讓她的小鎮聲名大噪。1) candy 糖果。I'm so tired. 我好累.I need some candy. 需要吃一點糖。I have dark chocolate. 我有黑巧克力。Thank you, but I'd like some real candy. 謝謝，不過我想要真的糖果。2) red, white 紅的，白的。How about a Christmas candy cane? 來一點耶誕節拐杖糖如何?The red and white one? 那種紅白的糖嗎？I love that kind of candy! 我很喜歡那種糖果!3) daughter 女兒。It reminds me of festivals. 它讓我想到節慶。Yeah, it's my daughter's favorite too. 對，它也是我女兒的最愛。4) taste 品嚐。Mmmm, this tastes really good! 這真好吃!It's too sweet for my taste. 對我來說太甜了。你愛吃糖嗎?來一 起讀單字。candy糖果 red, white紅的，白的 daughter女兒 taste品嚐",
-  "items": []
+  "intro": "一位很會製造糖果的女士，讓她的小鎮聲名大噪。",
+  "items": [
+   {
+    "word": "candy",
+    "zh": "糖果",
+    "ex": [
+     {
+      "en": "I'm so tired.",
+      "zh": "我好累."
+     },
+     {
+      "en": "I need some candy.",
+      "zh": "需要吃一點糖。"
+     },
+     {
+      "en": "I have dark chocolate.",
+      "zh": "我有黑巧克力。"
+     },
+     {
+      "en": "Thank you, but I'd like some real candy.",
+      "zh": "謝謝，不過我想要真的糖果。"
+     }
+    ]
+   },
+   {
+    "word": "red, white",
+    "zh": "紅的，白的",
+    "ex": [
+     {
+      "en": "How about a Christmas candy cane?",
+      "zh": "來一點耶誕節拐杖糖如何?"
+     },
+     {
+      "en": "The red and white one?",
+      "zh": "那種紅白的糖嗎？"
+     },
+     {
+      "en": "I love that kind of candy!",
+      "zh": "我很喜歡那種糖果!"
+     }
+    ]
+   },
+   {
+    "word": "daughter",
+    "zh": "女兒",
+    "ex": [
+     {
+      "en": "It reminds me of festivals.",
+      "zh": "它讓我想到節慶。"
+     },
+     {
+      "en": "Yeah, it's my daughter's favorite too.",
+      "zh": "對，它也是我女兒的最愛。"
+     }
+    ]
+   },
+   {
+    "word": "taste",
+    "zh": "品嚐",
+    "ex": [
+     {
+      "en": "Mmmm, this tastes really good!",
+      "zh": "這真好吃!"
+     },
+     {
+      "en": "It's too sweet for my taste.",
+      "zh": "對我來說太甜了。"
+     },
+     {
+      "en": "",
+      "zh": "你愛吃糖嗎?來一 起讀單字。"
+     },
+     {
+      "en": "candy",
+      "zh": "糖果 red, white紅的，白的 daughter女兒 taste品嚐"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -139,6 +218,5 @@
    "a": 1
   }
  ],
- "rssTitle": "The Candy That Made a Town Famous",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250304NK.mp3"
+ "show": "nfk"
 }

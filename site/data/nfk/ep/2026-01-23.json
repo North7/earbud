@@ -1,10 +1,12 @@
 {
  "date": "2026-01-23",
- "title": "Women Dive to Fight Ghost Gear",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114377843/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-22%2Fab1d1042-6b11-7976-9ae0-d1a4787e6ce4.mp3",
  "dur": 324,
  "zh": "",
  "en": "Plastic bags and bottles are a big problem in the ocean. But the ocean has a bigger plastic problem. It is \"ghost gear.\"",
+ "rssTitle": "Women Dive to Fight Ghost Gear",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260122NK.mp3",
+ "title": "Women Dive to Fight Ghost Gear",
  "story": [
   {
    "paras": [
@@ -110,11 +112,13 @@
      {
       "en": "Uh-oh, what kind of mess?",
       "zh": "什麼樣的垃圾?"
-     },
-     {
-      "en": "2) broken",
-      "zh": "壞掉的。Bags, shoes, even broken bicycles!"
-     },
+     }
+    ]
+   },
+   {
+    "word": "broken",
+    "zh": "壞掉的。Bags, shoes, even broken bicycles!",
+    "ex": [
      {
       "en": "",
       "zh": "袋子，鞋子，甚至壞掉的腳踏車! They were just sitting there on the seabed."
@@ -126,11 +130,13 @@
      {
       "en": "That's terrible!",
       "zh": "真糟糕!"
-     },
-     {
-      "en": "3) every year",
-      "zh": "每一年。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "every year",
+    "zh": "每一年",
+    "ex": [
      {
       "en": "So many tourists go to Green Island every year.",
       "zh": "每年有那麼多遊客去綠島。Maybe"
@@ -138,11 +144,13 @@
      {
       "en": "they can help clean it up.",
       "zh": "也許他們可以幫忙清理。"
-     },
-     {
-      "en": "4) throw",
-      "zh": "扔。"
-     },
+     }
+    ]
+   },
+   {
+    "word": "throw",
+    "zh": "扔",
+    "ex": [
      {
       "en": "People will just throw in more trash.",
       "zh": "人們只會丟更多圾垃。"
@@ -188,6 +196,5 @@
    "a": 1
   }
  ],
- "rssTitle": "Women Dive to Fight Ghost Gear",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260122NK.mp3"
+ "show": "nfk"
 }

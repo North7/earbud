@@ -1,10 +1,12 @@
 {
  "date": "2026-06-18",
- "title": "A Friend to Every Orangutan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/121595985/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-17%2F7be1bd91-927d-fe36-e869-7f68afba165b.mp3",
  "dur": 344,
  "zh": "有一天，一位科學家想研究紅毛猩猩，所以她就去了婆羅洲。她在那裡總共研究了五十年！",
  "en": "One day, a scientist went to Borneo. She wanted to study orangutans. She studied them there for fifty years! Whoa!",
+ "rssTitle": "A Friend to Every Orangutan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260617NK.mp3",
+ "title": "A Friend to Every Orangutan",
  "story": [
   {
    "paras": [
@@ -110,8 +112,57 @@
   }
  ],
  "vocab": {
-  "intro": "一位科學家努力研究紅毛猩猩，希望牠們不要滅絕。1) tree 樹木。Humans are very close to orangutans.人類跟紅毛猩猩很接近。No way! They areugly! 不會吧! 牠們好醜! Hey, they have a big brain, just like us. 牠們有個大腦袋，跟我們一樣。Butthey live in the trees! 但是牠們住在樹上!2) fruit 水果。They eat worms! 牠們吃蟲子。Come on. They also eat fruits like apples.好啦，牠也吃水果，例如蘋果。3) climb 攀爬。You eat apples too! 你也吃蘋果啊! True, but I don’t climb trees.確實，但我不爬樹。4) lonely 寂寞的。Did you know they like to live alone? 紅毛猩猩其實喜歡單獨生活。 Really?Don't they feel lonely? 真的嗎？牠們不會覺得寂寞嗎？你有見過猩猩嗎? 一起讀單字。tree樹木 fruit水果 climb攀爬 lonely寂寞的",
-  "items": []
+  "intro": "一位科學家努力研究紅毛猩猩，希望牠們不要滅絕。",
+  "items": [
+   {
+    "word": "tree",
+    "zh": "樹木。Humans are very close to orangutans.人類跟紅毛猩猩很接近。No way! They are",
+    "ex": [
+     {
+      "en": "ugly!",
+      "zh": "不會吧! 牠們好醜! Hey, they have a big brain, just like us. 牠們有個大腦袋，跟我們一樣。But"
+     },
+     {
+      "en": "they live in the trees!",
+      "zh": "但是牠們住在樹上!"
+     }
+    ]
+   },
+   {
+    "word": "fruit",
+    "zh": "水果。They eat worms! 牠們吃蟲子。Come on. They also eat fruits like apples.",
+    "ex": [
+     {
+      "en": "",
+      "zh": "好啦，牠也吃水果，例如蘋果。"
+     }
+    ]
+   },
+   {
+    "word": "climb",
+    "zh": "攀爬。You eat apples too! 你也吃蘋果啊! True, but I don’t climb trees.",
+    "ex": [
+     {
+      "en": "",
+      "zh": "確實，但我不爬樹。"
+     }
+    ]
+   },
+   {
+    "word": "lonely",
+    "zh": "寂寞的。Did you know they like to live alone? 紅毛猩猩其實喜歡單獨生活。 Really?",
+    "ex": [
+     {
+      "en": "Don't they feel lonely?",
+      "zh": "真的嗎？牠們不會覺得寂寞嗎？"
+     },
+     {
+      "en": "",
+      "zh": "你有見過猩猩嗎? 一起讀單字。tree樹木 fruit水果 climb攀爬 lonely寂寞的"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -142,6 +193,5 @@
    "a": 0
   }
  ],
- "rssTitle": "A Friend to Every Orangutan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260617NK.mp3"
+ "show": "nfk"
 }

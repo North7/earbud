@@ -1,10 +1,12 @@
 {
  "date": "2025-11-11",
- "title": "Young Man Fights Cancer with His Plane",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/110957121/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-10%2F495906e9-df03-7e47-371d-31b102a1146e.mp3",
  "dur": 327,
  "zh": "一名熱愛飛機的青少年，十七歲那年成為飛行員。 他的家族中有個小孩得了癌症，他決心要幫忙抗癌。",
  "en": "A young man loves planes. He became a pilot three years ago. He was 17. A child in his family has cancer. It makes people very sick. The young man wanted to help fight it.",
+ "rssTitle": "Young Man Fights Cancer with His Plane",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251110NK.mp3",
+ "title": "Young Man Fights Cancer with His Plane",
  "story": [
   {
    "paras": [
@@ -104,153 +106,124 @@
     [
      "But now he is back in the U.S.",
      "He will keep flying and fighting cancer!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這個男孩不但創下世界紀錄，還能獲得捐款。"
-  },
-  {
-   "paras": [
-    [
-     "1. continent 洲。"
-    ],
-    [
-     "If you could fly anywhere in the world,要是你能飛到世界任何一個地方， where"
-    ],
-    [
-     "would you go? 你會去哪裡?"
-    ],
-    [
-     "Everywhere!",
-     "At least 3 continents! 哪裡都想去。至少三大洲!"
-    ],
-    [
-     "2.",
-     "Europe 歐洲。"
-    ],
-    [
-     "And they are…? 哪三大洲?"
-    ],
-    [
-     "Europe, North America and South America! 歐洲，北美洲，南美洲。"
-    ],
-    [
-     "So you like America. 所以你喜歡美洲。"
-    ],
-    [
-     "Oh, yes. 我是。"
-    ],
-    [
-     "3. country 國家。"
-    ],
-    [
-     "It has many cool countries like Canada and"
-    ]
-   ],
-   "zh": "Chile.它有很多很酷的國家，例如加拿大跟智利。"
-  },
-  {
-   "paras": [
-    [
-     "I guess you're right.你說對了。"
-    ]
-   ],
-   "zh": "4. pilot 飛機駕駛。"
-  },
-  {
-   "paras": [
-    [
-     "Ever thought of becoming a pilot? 你想過去當機師嗎?"
-    ],
-    [
-     "No, I can't.",
-     "I'd get air sick. 我不行，我會暈機。"
-    ]
-   ],
-   "zh": "你想開飛機嗎?那要會英文喔! continent洲 Europe歐洲 country國家pilot飛機駕駛"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How old was the man when he became a pilot?"
-    ],
-    [
-     "a.",
-     "7"
-    ],
-    [
-     "b.",
-     "17"
-    ],
-    [
-     "c.",
-     "60"
-    ],
-    [
-     "2.",
-     "Which continent did the man begin flying from?"
-    ],
-    [
-     "a.",
-     "North America"
-    ],
-    [
-     "b.",
-     "Asia"
-    ],
-    [
-     "c.",
-     "Australia"
-    ],
-    [
-     "3.",
-     "Where was the man for two months?"
-    ],
-    [
-     "a.",
-     "South America"
-    ],
-    [
-     "b.",
-     "Australia"
-    ],
-    [
-     "c.",
-     "Antarctica"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這個男孩不但創下世界紀錄，還能獲得捐款。",
+  "items": [
+   {
+    "word": "continent",
+    "zh": "洲",
+    "ex": [
+     {
+      "en": "If you could fly anywhere in the world,",
+      "zh": "要是你能飛到世界任何一個地方， where"
+     },
+     {
+      "en": "would you go?",
+      "zh": "你會去哪裡?"
+     },
+     {
+      "en": "Everywhere! At least 3 continents!",
+      "zh": "哪裡都想去。至少三大洲!"
+     }
+    ]
+   },
+   {
+    "word": "Europe",
+    "zh": "歐洲",
+    "ex": [
+     {
+      "en": "And they are…?",
+      "zh": "哪三大洲?"
+     },
+     {
+      "en": "Europe, North America and South America!",
+      "zh": "歐洲，北美洲，南美洲。"
+     },
+     {
+      "en": "So you like America.",
+      "zh": "所以你喜歡美洲。"
+     },
+     {
+      "en": "Oh, yes.",
+      "zh": "我是。"
+     }
+    ]
+   },
+   {
+    "word": "country",
+    "zh": "國家",
+    "ex": [
+     {
+      "en": "It has many cool countries like Canada and",
+      "zh": ""
+     },
+     {
+      "en": "Chile.",
+      "zh": "它有很多很酷的國家，例如加拿大跟智利。"
+     },
+     {
+      "en": "I guess you're right.",
+      "zh": "你說對了。"
+     }
+    ]
+   },
+   {
+    "word": "pilot",
+    "zh": "飛機駕駛",
+    "ex": [
+     {
+      "en": "Ever thought of becoming a pilot?",
+      "zh": "你想過去當機師嗎?"
+     },
+     {
+      "en": "No, I can't. I'd get air sick.",
+      "zh": "我不行，我會暈機。"
+     },
+     {
+      "en": "",
+      "zh": "你想開飛機嗎?那要會英文喔! continent洲 Europe歐洲 country國家"
+     },
+     {
+      "en": "pilot",
+      "zh": "飛機駕駛"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Young Man Fights Cancer with His Plane",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251110NK.mp3"
+ "quiz": [
+  {
+   "q": "How old was the man when he became a pilot?",
+   "opts": [
+    "7",
+    "17",
+    "60"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which continent did the man begin flying from?",
+   "opts": [
+    "North America",
+    "Asia",
+    "Australia"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Where was the man for two months?",
+   "opts": [
+    "South America",
+    "Australia",
+    "Antarctica"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

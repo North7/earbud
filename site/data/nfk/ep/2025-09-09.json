@@ -1,10 +1,12 @@
 {
  "date": "2025-09-09",
- "title": "Killer Frog Cancelled in North Carolina",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/108005951/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-8%2F67b474c6-3a9c-a7f8-8122-026043a1c34c.mp3",
  "dur": 317,
  "zh": "",
  "en": "Guys! Be careful… That’s an African clawed frog! That thing’s a killer! RUN!!! …",
+ "rssTitle": "Killer Frog Cancelled in North Carolina",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250908NK.mp3",
+ "title": "Killer Frog Cancelled in North Carolina",
  "story": [
   {
    "paras": [
@@ -116,150 +118,116 @@
     ],
     [
      "frogs!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這種青蛙侵略性太強，已經成為禍害。"
-  },
-  {
-   "paras": [
-    [
-     "1) African 非洲的。"
-    ],
-    [
-     "Africa…",
-     "I’ve only read about it in books. 非洲，我只在書本裡面讀過。"
-    ],
-    [
-     "Yeah?",
-     "There are many African countries worth a visit. 是嗎?"
-    ]
-   ],
-   "zh": "有很多非洲國家值得一遊。"
-  },
-  {
-   "paras": [
-    [
-     "2) animal 動物。"
-    ],
-    [
-     "How many have you been to? 你去過幾個?"
-    ],
-    [
-     "Just three. 只有三個。"
-    ],
-    [
-     "And I think I saw hundreds of animals. 我想我看到了好幾百個動物。"
-    ],
-    [
-     "3) careful 小心的。"
-    ],
-    [
-     "That's amazing! 真驚人!"
-    ],
-    [
-     "Yeah, but you have to be very careful. 對，不過要很小心。"
-    ],
-    [
-     "Wild animals can be dangerous.野生動物會危險。"
-    ],
-    [
-     "4) swimmer 游泳者。"
-    ],
-    [
-     "Did you know that tigers are good swimmers? 你可知老虎很會游泳?"
-    ],
-    [
-     "No, I didn’t. 我不知。"
-    ],
-    [
-     "They are. 真的。"
-    ],
-    [
-     "A tiger once almost caught me in the river. 有一次一頭老虎差點在河裡抓到我。"
-    ]
-   ],
-   "zh": "這些英文字你記住了嗎? African非洲的 animal動物 careful小心的"
-  },
-  {
-   "paras": [
-    [
-     "swimmer游泳者"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What will African clawed frogs eat?"
-    ],
-    [
-     "A: Eggs"
-    ],
-    [
-     "B: Swimmers"
-    ],
-    [
-     "C: Anything!"
-    ],
-    [
-     "2.",
-     "What do these frogs use their claws for?"
-    ],
-    [
-     "A: Ripping"
-    ],
-    [
-     "B: Breathing"
-    ],
-    [
-     "C: Tasting"
-    ],
-    [
-     "3.",
-     "How many eggs can these frogs lay?"
-    ],
-    [
-     "A: Hundreds"
-    ],
-    [
-     "B: Thousands"
-    ],
-    [
-     "C: Millions"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1.",
-     "C"
-    ],
-    [
-     "2.",
-     "A"
-    ],
-    [
-     "3.",
-     "B"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這種青蛙侵略性太強，已經成為禍害。",
+  "items": [
+   {
+    "word": "African",
+    "zh": "非洲的",
+    "ex": [
+     {
+      "en": "Africa… I’ve only read about it in books.",
+      "zh": "非洲，我只在書本裡面讀過。"
+     },
+     {
+      "en": "Yeah? There are many African countries worth a visit.",
+      "zh": "是嗎?"
+     },
+     {
+      "en": "",
+      "zh": "有很多非洲國家值得一遊。"
+     }
+    ]
+   },
+   {
+    "word": "animal",
+    "zh": "動物",
+    "ex": [
+     {
+      "en": "How many have you been to?",
+      "zh": "你去過幾個?"
+     },
+     {
+      "en": "Just three.",
+      "zh": "只有三個。"
+     },
+     {
+      "en": "And I think I saw hundreds of animals.",
+      "zh": "我想我看到了好幾百個動物。"
+     }
+    ]
+   },
+   {
+    "word": "careful",
+    "zh": "小心的",
+    "ex": [
+     {
+      "en": "That's amazing!",
+      "zh": "真驚人!"
+     },
+     {
+      "en": "Yeah, but you have to be very careful.",
+      "zh": "對，不過要很小心。"
+     },
+     {
+      "en": "Wild animals can be dangerous.",
+      "zh": "野生動物會危險。"
+     }
+    ]
+   },
+   {
+    "word": "swimmer",
+    "zh": "游泳者",
+    "ex": [
+     {
+      "en": "Did you know that tigers are good swimmers?",
+      "zh": "你可知老虎很會游泳?"
+     },
+     {
+      "en": "No, I didn’t.",
+      "zh": "我不知。"
+     },
+     {
+      "en": "They are.",
+      "zh": "真的。"
+     },
+     {
+      "en": "A tiger once almost caught me in the river.",
+      "zh": "有一次一頭老虎差點在河裡抓到我。"
+     },
+     {
+      "en": "",
+      "zh": "這些英文字你記住了嗎? African非洲的 animal動物 careful小心的"
+     },
+     {
+      "en": "swimmer",
+      "zh": "游泳者"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Killer Frog Cancelled in North Carolina",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250908NK.mp3"
+ "quiz": [
+  {
+   "q": "What will African clawed frogs eat? A: Eggs B: Swimmers C: Anything!",
+   "opts": [],
+   "a": 2
+  },
+  {
+   "q": "What do these frogs use their claws for? A: Ripping B: Breathing C: Tasting",
+   "opts": [],
+   "a": 0
+  },
+  {
+   "q": "How many eggs can these frogs lay? A: Hundreds B: Thousands C: Millions",
+   "opts": [],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

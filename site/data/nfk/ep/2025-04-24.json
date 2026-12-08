@@ -1,10 +1,12 @@
 {
  "date": "2025-04-24",
- "title": "Taiwan Fights Noise with Sound Cameras",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/101665495/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-23%2F04e6b28a-2d58-535f-281b-aefd7415e398.mp3",
  "dur": 331,
  "zh": "天啊! 這聲音太大聲太刺耳了!",
  "en": "Urgh! What is that sound! Oh! That noise is so loud!",
+ "rssTitle": "Taiwan Fights Noise with Sound Cameras",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250423NK.mp3",
+ "title": "Taiwan Fights Noise with Sound Cameras",
  "story": [
   {
    "paras": [
@@ -118,8 +120,81 @@
   }
  ],
  "vocab": {
-  "intro": "噪音讓很多人受不了，現在有辦法來抓噪音來源。1) loud 大聲的。Did you hear that sound last night? 你有沒有聽到昨晚那個聲音?Yeah, it was so loud! 有，超大聲的。What happened? 發生了什麼事?2) motorcycle 摩托車。I think a car hit a motorcycle.我想是一輛車撞上了摩托車。Gosh! Was the biker okay? 天哪，摩托車騎士還好嗎?That I don't know. I did hear a police car. 這我不知道。確實有聽到警車。3) record 紀錄。Cameras can show who was at fault. 攝影機會顯示誰犯錯。They record everything. 它們什麼都錄。4) camera 攝影機。I didn't know there were cameras on our street. 我不知道我們的街上有攝影機。Oh yes, cameras are everywhere. 有的，到處都有攝影機。今天的單字你記住了嗎?loud大聲的 motorcycle摩托車 record紀錄 camera攝影機",
-  "items": []
+  "intro": "噪音讓很多人受不了，現在有辦法來抓噪音來源。",
+  "items": [
+   {
+    "word": "loud",
+    "zh": "大聲的",
+    "ex": [
+     {
+      "en": "Did you hear that sound last night?",
+      "zh": "你有沒有聽到昨晚那個聲音?"
+     },
+     {
+      "en": "Yeah, it was so loud!",
+      "zh": "有，超大聲的。"
+     },
+     {
+      "en": "What happened?",
+      "zh": "發生了什麼事?"
+     }
+    ]
+   },
+   {
+    "word": "motorcycle",
+    "zh": "摩托車",
+    "ex": [
+     {
+      "en": "I think a car hit a motorcycle.",
+      "zh": "我想是一輛車撞上了摩托車。"
+     },
+     {
+      "en": "Gosh! Was the biker okay?",
+      "zh": "天哪，摩托車騎士還好嗎?"
+     },
+     {
+      "en": "That I don't know. I did hear a police car.",
+      "zh": "這我不知道。確實有聽到警車。"
+     }
+    ]
+   },
+   {
+    "word": "record",
+    "zh": "紀錄",
+    "ex": [
+     {
+      "en": "Cameras can show who was at fault.",
+      "zh": "攝影機會顯示誰犯錯。"
+     },
+     {
+      "en": "They record everything.",
+      "zh": "它們什麼都錄。"
+     }
+    ]
+   },
+   {
+    "word": "camera",
+    "zh": "攝影機",
+    "ex": [
+     {
+      "en": "I didn't know there were cameras on our street.",
+      "zh": "我不知道我們的街上有攝影機。"
+     },
+     {
+      "en": "Oh yes, cameras are everywhere.",
+      "zh": "有的，到處都有攝影機。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字你記住了嗎?"
+     },
+     {
+      "en": "loud",
+      "zh": "大聲的 motorcycle摩托車 record紀錄 camera攝影機"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -150,6 +225,5 @@
    "a": 0
   }
  ],
- "rssTitle": "Taiwan Fights Noise with Sound Cameras",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250423NK.mp3"
+ "show": "nfk"
 }

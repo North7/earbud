@@ -1,10 +1,12 @@
 {
  "date": "2026-01-26",
- "title": "Art Shows All Skin is Beautiful",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/114436199/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-23%2F883b84dc-2eac-748e-771d-3e18a0d36839.mp3",
  "dur": 321,
  "zh": "很久以前沒有照相機，但是有人像畫。人像畫是重要的藝術。",
  "en": "Long ago, there were no cameras. But there were portraits. Portraits are art. They show people.",
+ "rssTitle": "Art Shows All Skin is Beautiful",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260123NK.mp3",
+ "title": "Art Shows All Skin is Beautiful",
  "story": [
   {
    "paras": [
@@ -101,151 +103,124 @@
    "paras": [
     [
      "Let's see the beauty of the skin each person is in!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這位藝術家希望他的作品能彰顯人人都有美麗之處。"
-  },
-  {
-   "paras": [
-    [
-     "1. artist 藝術家。"
-    ],
-    [
-     "Hey, can I ask you to be my model? 我可以請你當我的模特兒嗎?"
-    ],
-    [
-     "Your model?",
-     "For what? 你的模特兒?要做什麼?"
-    ],
-    [
-     "Well, I'm trying to become an artist, remember? 我想當藝術家，你記得吧?"
-    ],
-    [
-     "Yeah, I know. 對，我知道。"
-    ],
-    [
-     "2. draw 畫畫。"
-    ],
-    [
-     "And I'm learning how to draw human faces. 我正在學怎麼畫人臉。"
-    ],
-    [
-     "And you like my face? 而你喜歡我的臉?"
-    ],
-    [
-     "Of course. 當然。"
-    ]
-   ],
-   "zh": "3. take 花時間。"
-  },
-  {
-   "paras": [
-    [
-     "I like anyone who's willing to sit still for me."
-    ]
-   ],
-   "zh": "任何人願意為我好好坐著，我都喜歡。"
-  },
-  {
-   "paras": [
-    [
-     "So how long will it take? 要花多久時間?"
-    ],
-    [
-     "4. look like 看起來像。"
-    ],
-    [
-     "About four hours a day for a week. 大約一個星期，每天四小時。"
-    ],
-    [
-     "Just don't make me look like my mom. 只要別把我畫得像我媽媽就好。"
-    ]
-   ],
-   "zh": "你喜歡畫圖嗎?artist藝術家 draw畫畫 take花時間 look like看起來像"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What do portraits show?"
-    ],
-    [
-     "a.",
-     "People"
-    ],
-    [
-     "b.",
-     "Places"
-    ],
-    [
-     "c.",
-     "Things"
-    ],
-    [
-     "2.",
-     "How many hours a day did the artist draw?"
-    ],
-    [
-     "a.",
-     "2 hours"
-    ],
-    [
-     "b.",
-     "8 hours"
-    ],
-    [
-     "c.",
-     "14 hours"
-    ],
-    [
-     "3.",
-     "Who did the artist draw?"
-    ],
-    [
-     "a.",
-     "A portrait"
-    ],
-    [
-     "b.",
-     "Another artist"
-    ],
-    [
-     "c.",
-     "A supermodel"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這位藝術家希望他的作品能彰顯人人都有美麗之處。",
+  "items": [
+   {
+    "word": "artist",
+    "zh": "藝術家",
+    "ex": [
+     {
+      "en": "Hey, can I ask you to be my model?",
+      "zh": "我可以請你當我的模特兒嗎?"
+     },
+     {
+      "en": "Your model? For what?",
+      "zh": "你的模特兒?要做什麼?"
+     },
+     {
+      "en": "Well, I'm trying to become an artist, remember?",
+      "zh": "我想當藝術家，你記得吧?"
+     },
+     {
+      "en": "Yeah, I know.",
+      "zh": "對，我知道。"
+     }
+    ]
+   },
+   {
+    "word": "draw",
+    "zh": "畫畫",
+    "ex": [
+     {
+      "en": "And I'm learning how to draw human faces.",
+      "zh": "我正在學怎麼畫人臉。"
+     },
+     {
+      "en": "And you like my face?",
+      "zh": "而你喜歡我的臉?"
+     },
+     {
+      "en": "Of course.",
+      "zh": "當然。"
+     }
+    ]
+   },
+   {
+    "word": "take",
+    "zh": "花時間",
+    "ex": [
+     {
+      "en": "I like anyone who's willing to sit still for me.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "任何人願意為我好好坐著，我都喜歡。"
+     },
+     {
+      "en": "So how long will it take?",
+      "zh": "要花多久時間?"
+     }
+    ]
+   },
+   {
+    "word": "look like",
+    "zh": "看起來像",
+    "ex": [
+     {
+      "en": "About four hours a day for a week.",
+      "zh": "大約一個星期，每天四小時。"
+     },
+     {
+      "en": "Just don't make me look like my mom.",
+      "zh": "只要別把我畫得像我媽媽就好。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡畫圖嗎?"
+     },
+     {
+      "en": "artist",
+      "zh": "藝術家 draw畫畫 take花時間 look like看起來像"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Art Shows All Skin is Beautiful",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260123NK.mp3"
+ "quiz": [
+  {
+   "q": "What do portraits show?",
+   "opts": [
+    "People",
+    "Places",
+    "Things"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many hours a day did the artist draw?",
+   "opts": [
+    "2 hours",
+    "8 hours",
+    "14 hours"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who did the artist draw?",
+   "opts": [
+    "A portrait",
+    "Another artist",
+    "A supermodel"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

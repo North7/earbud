@@ -1,0 +1,380 @@
+{
+ "date": "2026-06-05",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/120999204/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-4%2F28416cdb-c67f-2ffd-06da-c31d49036e8e.mp3",
+ "dur": 538,
+ "zh": "",
+ "en": "Hey there! Welcome back to News Bites. In today's news: A fireball lights up the sky over Taitung, and is this new gadget really talking to your pet? And in today's News Flash: debris.",
+ "rssTitle": "Space Junk and Pet Translator",
+ "title": "Space Junk and Pet Translator",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hey there!",
+     "Welcome back to News Bites."
+    ],
+    [
+     "I’m Jacob Ingram."
+    ],
+    [
+     "And I’m Kelly Kimura."
+    ],
+    [
+     "In today's news: A fireball lights up the sky over Taitung, and is this new"
+    ],
+    [
+     "gadget really talking to your pet?"
+    ],
+    [
+     "And in today's News Flash: debris."
+    ],
+    [
+     "Let's get into it!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Have you ever looked up at the night sky and seen something streak across it?"
+    ],
+    [
+     "That happened in Taiwan last week."
+    ],
+    [
+     "People in Taitung saw a bright light moving slowly across the sky."
+    ]
+   ],
+   "zh": "有人在台東的夜空中看到一道明亮的光，緩緩劃過天際。",
+   "h": {
+    "en": "A Fireball Over Taitung",
+    "zh": "台東上空的火球",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "It looked like a very big shooting star (流星)."
+    ],
+    [
+     "Cameras near the coast and on the Southern Cross-Island Highway caught the"
+    ],
+    [
+     "whole thing."
+    ]
+   ],
+   "zh": "那道光在直播攝影機前出現，慢慢地飛越夜空。"
+  },
+  {
+   "paras": [
+    [
+     "The object glowed brightly and moved across the sky for about 15 seconds."
+    ],
+    [
+     "Then it broke into two pieces and disappeared."
+    ],
+    [
+     "So…what was it?"
+    ],
+    [
+     "According to Liu Chih-an (劉志安), a director of the Taipei Amateur Astronomers"
+    ],
+    [
+     "Association (台北市天文協會), it was not a meteor (隕石)."
+    ],
+    [
+     "He thinks it was space debris (太空殘骸碎片) – a man-made object, like part of a"
+    ],
+    [
+     "rocket or a satellite (衛星)."
+    ],
+    [
+     "Here is how you can tell the difference."
+    ],
+    [
+     "Meteors usually move fast and stay in one piece."
+    ],
+    [
+     "Space debris moves more slowly."
+    ],
+    [
+     "Space debris also often breaks apart as it falls through the atmosphere (大氣層)."
+    ],
+    [
+     "That is exactly what happened last week."
+    ],
+    [
+     "The fireball (火球) got a lot of attention on social media."
+    ],
+    [
+     "Many people in Taiwan saw it and shared videos online."
+    ],
+    [
+     "And because the light lasted 15 whole seconds – much longer than a regular"
+    ],
+    [
+     "shooting star – people had some fun with it."
+    ],
+    [
+     "One user joked, \"Fifteen seconds is long enough to make a lot of wishes!\""
+    ],
+    [
+     "Others wondered: does a wish still count if it is not a real star?"
+    ],
+    [
+     "Scientists say the object burned up completely before it could reach the"
+    ],
+    [
+     "ground."
+    ]
+   ],
+   "zh": "科學家說，這個物體在落地之前就已經完全燃燒殆盡了。"
+  },
+  {
+   "paras": [
+    [
+     "So thankfully, no one was in danger."
+    ],
+    [
+     "As humans send more satellites and rockets into space, space debris is"
+    ],
+    [
+     "becoming a bigger topic."
+    ],
+    [
+     "There are thousands of old or broken objects floating in orbit (軌道) around"
+    ],
+    [
+     "Earth."
+    ],
+    [
+     "Sometimes, they fall back down."
+    ],
+    [
+     "Most of the time, they burn up – and give us an unexpected light show."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Have you ever looked at your dog or cat and wondered: what are you thinking"
+    ],
+    [
+     "right now?"
+    ],
+    [
+     "Well, a company in China says it has the answer."
+    ],
+    [
+     "A startup (新創公司) called Meng Xiaoyi, based in Hangzhou (杭州), just started"
+    ],
+    [
+     "selling a new device called PettiChat."
+    ],
+    [
+     "It is a small wearable gadget that clips around your pet's neck."
+    ],
+    [
+     "The company says it can listen to your pet's sounds and read its body"
+    ],
+    [
+     "language, and then translate them into words."
+    ],
+    [
+     "How accurate (準確) is it?"
+    ],
+    [
+     "The company says it is 95% accurate."
+    ],
+    [
+     "That means almost every message your pet \"sends\" gets correctly translated."
+    ],
+    [
+     "More than 10,000 people have already ordered one."
+    ],
+    [
+     "The device costs about 150 US dollars (約四千五百元台幣)."
+    ],
+    [
+     "But here is the part that makes scientists and many people raise an eyebrow."
+    ],
+    [
+     "The 95% accuracy claim has no proof behind it."
+    ],
+    [
+     "No studies."
+    ],
+    [
+     "No tests by other scientists."
+    ],
+    [
+     "Just a number the company put on their website."
+    ]
+   ],
+   "zh": "這個95%的準確率沒有任何科學研究或獨立測試來支持。",
+   "h": {
+    "en": "What Is Your Pet Saying?",
+    "zh": "你的寵物在說什麼？",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "The company was also started just four months ago – in January 2026."
+    ],
+    [
+     "Chinese social media users were quick to joke about it."
+    ],
+    [
+     "Some called the device a \"human intelligence test.\""
+    ],
+    [
+     "In other words: if you buy it without asking questions, the joke might be on"
+    ],
+    [
+     "you."
+    ],
+    [
+     "To be fair, the company did get one million US dollars from investors."
+    ],
+    [
+     "And the idea itself is not crazy."
+    ],
+    [
+     "Real scientists have been studying animal communication (動物溝通) for many years."
+    ],
+    [
+     "They believe AI might one day help us better understand what animals are"
+    ],
+    [
+     "saying."
+    ]
+   ],
+   "zh": "科學家相信，人工智慧未來也許能幫助我們更了解動物的語言。"
+  },
+  {
+   "paras": [
+    [
+     "So – maybe PettiChat works great."
+    ],
+    [
+     "Maybe it does not."
+    ],
+    [
+     "Right now, there is just not enough information to know."
+    ],
+    [
+     "But one thing is for sure: people really, really want to talk to their pets."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites:"
+    ],
+    [
+     "A bright fireball lit up the sky over Taitung last week."
+    ],
+    [
+     "Experts say it was likely space debris from a man-made object, like a"
+    ],
+    [
+     "satellite or rocket."
+    ],
+    [
+     "It glowed for about 15 seconds before breaking apart and burning up safely in"
+    ],
+    [
+     "the atmosphere."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "A company in China launched a new AI device that it says can translate what"
+    ],
+    [
+     "your pet is saying."
+    ],
+    [
+     "More than 10,000 units have already been pre-ordered."
+    ],
+    [
+     "But people point out that the company is only four months old, and has no"
+    ],
+    [
+     "proof the device is actually accurate."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [
+   {
+    "word": "debris",
+    "zh": "",
+    "ex": [
+     {
+      "en": "In today's News Flash, our word is \"debris\"!",
+      "zh": ""
+     },
+     {
+      "en": "Debris is a noun.",
+      "zh": ""
+     },
+     {
+      "en": "Say it with us: deh-BREE.",
+      "zh": ""
+     },
+     {
+      "en": "Debris means broken pieces or waste material left behind after something is damaged or destroyed.",
+      "zh": ""
+     },
+     {
+      "en": "You can use this word in many situations. 碎片、殘骸、廢棄物，都可以用 debris 這個字。 For example: after a storm, there might be debris on the street – broken branches, leaves, and trash.",
+      "zh": ""
+     },
+     {
+      "en": "In space, debris means old satellites, broken rockets, and other man-made objects floating around Earth.",
+      "zh": ""
+     },
+     {
+      "en": "When these objects fall back into the atmosphere, they usually burn up.",
+      "zh": ""
+     },
+     {
+      "en": "But scientists keep track of space debris carefully, because some pieces are very large.",
+      "zh": ""
+     },
+     {
+      "en": "Understanding debris, in space and on Earth, helps us keep things safe and clean.",
+      "zh": ""
+     }
+    ]
+   }
+  ],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "台東上空的火球／你的寵物在說什麼？",
+ "k": 2,
+ "show": "nb"
+}

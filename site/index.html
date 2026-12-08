@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Earbud 小耳朵 · 給小朋友的英文新聞播放器</title>
-<meta name="description" content="用手機好好聽 ICRT News for Kids 這類英文節目：今天那一集、逐句字稿、調速度、單字和小測驗。非官方播放器。">
+<meta name="description" content="用手機好好聽 ICRT News for Kids、News Bites 這類英文節目：今天那一集、逐句字稿、調速度、單字和小測驗。非官方播放器。">
 <meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#060607" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -70,7 +70,35 @@ a{color:inherit}
 .logo .w{transform-origin:14px 16px}
 body.playing .logo .w1{animation:wave 1.1s ease-in-out infinite}
 @keyframes wave{50%{opacity:.35;transform:translateY(-1.2px) scale(1.15)}}
+/* 生命感：沒在播時，logo 的小耳朵每隔幾秒「聽一下」 */
+.logo .w1{animation:listen 7s ease-in-out infinite}
+@keyframes listen{0%,84%,100%{transform:none}88%{transform:translateY(-1.4px) scale(1.18)}92%{transform:none}95%{transform:translateY(-.8px) scale(1.08)}}
+/* 今天卡片的聲波：一圈一圈從圓點往外輕輕呼吸；正在播今天這集時變成一波波往外傳 */
+.today .art .rp{transform-box:fill-box;transform-origin:center;animation:ripple 5.2s ease-in-out infinite;animation-delay:calc(var(--i) * .42s)}
+@keyframes ripple{0%,100%{transform:scale(1)}45%{transform:scale(1.028)}}
+.today .art .dot{transform-box:fill-box;transform-origin:center;animation:beat 5.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}40%{transform:scale(1.1)}}
+body.playing .today.cur .art .rp{animation:ripple-on 1.5s cubic-bezier(.3,.6,.4,1) infinite;animation-delay:calc(var(--i) * .13s)}
+@keyframes ripple-on{0%,100%{transform:scale(1)}30%{transform:scale(1.06)}}
+body.playing .today.cur .art .dot{animation:beat-on .75s ease-in-out infinite}
+@keyframes beat-on{50%{transform:scale(1.22)}}
+/* 還沒聽的今天這集：播放鍵外面一圈細環往外擴散三次就停 */
+.btn-main{position:relative}
+.btn-main.invite::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--acc);animation:invite 1.6s 1s cubic-bezier(.2,.7,.3,1) 3 both;pointer-events:none}
+@keyframes invite{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.14,1.5);opacity:0}}
+/* 換節目、第一次載入：卡片和列表用彈簧滑進來 */
+@keyframes rise{0%{opacity:0;transform:translateY(18px) scale(.985)}100%{opacity:1;transform:none}}
+.today.enter{animation:rise .7s cubic-bezier(.3,1.35,.5,1) both}
 .icons{display:flex;gap:8px}
+/* 國小／國中：頂列裡的膠囊，選中的那格是一塊薄荷綠，用彈簧滑過去、到了會被壓扁一下再彈回 */
+.seg-show{position:relative;display:flex;padding:3px;border-radius:99px;background:var(--sunk);margin:0 10px 0 auto;flex:none}
+.seg-show[hidden]{display:none}
+.seg-show button{position:relative;z-index:1;height:34px;padding:0 15px;border-radius:99px;font:700 14px var(--en);color:var(--mt);transition:color .3s;white-space:nowrap}
+.seg-show button.on{color:var(--on-acc)}
+.seg-show .th{position:absolute;z-index:0;top:3px;bottom:3px;left:0;width:0;transition:transform .6s cubic-bezier(.3,1.5,.5,1),width .6s cubic-bezier(.3,1.5,.5,1)}
+.seg-show .th::before{content:"";position:absolute;inset:0;border-radius:99px;background:var(--acc)}
+.seg-show .th.squash::before{animation:squash .55s .1s cubic-bezier(.3,1.6,.5,1)}
+@keyframes squash{30%{transform:scale(1.14,.84)}62%{transform:scale(.96,1.05)}}
 .ib{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
 .ib svg{width:18px;height:18px}
 
@@ -83,14 +111,6 @@ body.playing .logo .w1{animation:wave 1.1s ease-in-out infinite}
 #show p{font-size:13px;color:var(--mt);margin-top:4px;line-height:1.45}
 
 /* 節目不只一個時：上面一排節目，像 Apple Podcasts 的資料庫 */
-.show-pick[hidden]{display:none}
-.show-pick{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:12px 0 2px}
-.show-pick::-webkit-scrollbar{display:none}
-.show-pick button{flex:none;display:flex;align-items:center;gap:9px;height:48px;padding:0 14px 0 5px;border-radius:14px;border:1px solid var(--line);font-weight:700;font-size:14px;white-space:nowrap}
-.show-pick button .c{width:38px;height:38px;border-radius:10px;overflow:hidden}
-.show-pick button span small{display:block;font-size:11px;color:var(--mt);font-weight:500}
-.show-pick button.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.show-pick button.on small{color:var(--bg);opacity:.7}
 
 /* ---------- 今天這一集（大卡片） ---------- */
 .today{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
@@ -187,18 +207,27 @@ body.playing .pp .i-pause{display:block}
 .sh-head .tx span{font:500 12px var(--mono);letter-spacing:.05em;color:var(--mt)}
 .sh-head .tx span em{font-style:normal}
 .sh-head h2{font:800 20px/1.15 var(--head);letter-spacing:-.01em;margin-top:2px}
-.sh-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}
-.back{height:44px;padding:0 18px 0 12px;border-radius:99px;background:var(--fg);color:var(--bg);display:flex;align-items:center;gap:4px;font-size:15.5px;font-weight:700;box-shadow:var(--shadow)}
-.back svg{width:20px;height:20px}
+.sh-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px}
+.back{height:40px;padding:0 10px 0 2px;margin-left:-6px;border-radius:99px;color:var(--fg);display:flex;align-items:center;gap:2px;font-size:14.5px;font-weight:600;flex:none}
+.back svg{width:19px;height:19px;color:var(--mt)}
+.sh-bar{position:relative}
+.sh-mini{position:absolute;left:96px;right:0;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .4s cubic-bezier(.3,1.5,.5,1);pointer-events:none}
+.sh-src{transition:opacity .2s}
+.fold{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s cubic-bezier(.3,1.15,.5,1),opacity .25s}
+.fold>div{min-height:0;overflow:hidden}
+.sheet.compact .fold{grid-template-rows:0fr;opacity:0}
+.sheet.compact .seg{margin-top:0}
+.sheet.compact .sh-src{opacity:0}
+.sheet.compact .sh-mini{opacity:1;transform:none;pointer-events:auto}
 .sh-src{font-size:12.5px;font-weight:600;color:var(--acc-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.seg{display:flex;gap:6px;margin-top:14px;align-items:center}
+.seg{display:flex;gap:6px;margin-top:12px;align-items:center;transition:margin .45s cubic-bezier(.3,1.15,.5,1)}
 .seg button{height:34px;padding:0 13px;border-radius:99px;font-size:14px;font-weight:600;color:var(--mt);white-space:nowrap}
 .seg button b{font-family:var(--head);font-weight:800}
 .seg button.on{background:var(--fg);color:var(--bg)}
 .seg .sp{flex:1}
 .seg .zh-t{border:1px solid var(--line);color:var(--fg);display:flex;align-items:center;gap:6px}
 .seg .zh-t.on{background:var(--hi);border-color:var(--acc);color:var(--acc-ink)}
-.sh-body{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;position:relative;border-top:1px solid var(--line);margin-top:12px}
+.sh-body{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;position:relative;border-top:1px solid var(--line);margin-top:10px}
 .sh-in{max-width:calc(720px + var(--pad)*2);margin:0 auto;padding:6px var(--pad) 40px}
 .sec-h{font:600 12px var(--mono);letter-spacing:.14em;color:var(--mt);margin:28px 0 12px;display:flex;justify-content:space-between;align-items:center}
 .sec-h:first-child{margin-top:18px}
@@ -212,6 +241,12 @@ body.playing .pp .i-pause{display:block}
 .zh-b{margin:-4px 0 22px;font-size:15.5px;line-height:1.75;color:var(--mt);border-left:2.5px solid var(--line);padding:2px 0 2px 14px;transition:border-color .25s,color .25s}
 .zh-b.now{border-left-color:var(--acc);color:var(--fg)}
 .zh-b .peek{display:none;font-size:13.5px;font-weight:600;color:var(--acc-ink);align-items:center;gap:6px}
+.st-h{margin:34px 0 16px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.st-h b{font:800 19px/1.3 var(--head);letter-spacing:-.005em;color:var(--acc-ink)}
+.st-h span{font-size:13.5px;color:var(--mt);font-weight:600}
+.st-h.sp b{font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mt)}
+.para .gl{font-size:.62em;font-weight:500;color:var(--mt);letter-spacing:0;margin:0 .1em}
+.zh-off .gl,.zh-off .st-h span{display:none}
 .zh-off .zh-b:not(.peeked) .txt{display:none}
 .zh-off .zh-b:not(.peeked) .peek{display:inline-flex}
 .intro{font-size:13.5px;color:var(--mt);margin:4px 0 16px;display:flex;align-items:center;gap:8px}
@@ -262,7 +297,7 @@ body.playing .pp .i-pause{display:block}
 .follow svg{width:14px;height:14px}
 
 /* 播放控制 */
-.ctl{flex:none;border-top:1px solid var(--line);padding:10px var(--pad) calc(12px + env(safe-area-inset-bottom));max-width:calc(720px + var(--pad)*2);width:100%;margin:0 auto}
+.ctl{flex:none;position:relative;border-top:1px solid var(--line);padding:8px var(--pad) calc(12px + env(safe-area-inset-bottom));max-width:calc(720px + var(--pad)*2);width:100%;margin:0 auto}
 .scrub{position:relative;height:26px;display:flex;align-items:center;cursor:pointer;touch-action:none}
 .scrub .tr{position:absolute;left:0;right:0;height:5px;border-radius:5px;background:var(--line);overflow:hidden}
 .scrub .tr i{display:block;height:100%;background:var(--acc);width:0}
@@ -270,17 +305,24 @@ body.playing .pp .i-pause{display:block}
 .scrub .kn{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--acc);margin-left:-8px;left:0;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .2s}
 .scrub.drag .kn{transform:scale(1.35)}
 .times{display:flex;justify-content:space-between;font:500 11.5px var(--mono);color:var(--mt);margin-top:1px}
-.btns{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:6px}
+.btns{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:2px}
 .btns .sk{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;position:relative}
 .btns .sk svg{width:26px;height:26px}
 .btns .sk small{position:absolute;bottom:-3px;left:0;right:0;text-align:center;font-size:10.5px;color:var(--mt);font-weight:600;white-space:nowrap}
-.btns .pp{width:74px;height:74px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center}
+.btns .pp{width:64px;height:64px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center}
 .btns .pp svg{width:30px;height:30px}
-.opts-row{display:flex;gap:8px;margin-top:14px;justify-content:center;flex-wrap:wrap}
+.opts-row{display:flex;gap:8px;margin-top:10px;justify-content:center;flex-wrap:wrap}
 .tg{height:36px;padding:0 13px;border-radius:99px;border:1px solid var(--line);font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:6px;white-space:nowrap;color:var(--fg)}
 .tg svg{width:15px;height:15px}
 .tg.on{background:var(--hi);border-color:var(--acc);color:var(--acc-ink)}
 .tg .rate{font-family:var(--head);font-weight:800}
+.rates{position:absolute;left:50%;bottom:calc(100% - 4px);z-index:5;display:flex;gap:2px;padding:4px;border-radius:99px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transform:translate(-50%,10px) scale(.86);transform-origin:50% 100%;opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .16s}
+.rates.open{opacity:1;transform:translate(-50%,0) scale(1);pointer-events:auto}
+.rates button{min-width:48px;height:40px;padding:0 8px;border-radius:99px;font:800 15px var(--head);color:var(--fg);transition:background .2s,color .2s}
+.rates button small{font-size:.75em;margin-left:1px;color:inherit;opacity:.7}
+.rates button.on{background:var(--acc);color:var(--on-acc)}
+.rates .cap{align-self:center;font-size:11.5px;font-weight:700;color:var(--mt);padding:0 6px 0 10px;white-space:nowrap}
+@media (max-width:370px){.rates .cap{display:none}.rates button{min-width:0;padding:0 7px;font-size:14px}}
 .next-up{font-size:12px;color:var(--mt);text-align:center;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .next-up b{color:var(--fg);font-weight:600}
 
@@ -307,6 +349,10 @@ body.playing .pp .i-pause{display:block}
   .today{margin-top:14px;border-radius:24px}
   .today .art{height:124px}
   .today .tag{top:12px;left:12px}
+  /* 有兩個以上節目時：切換收在頂列，下面的節目標題和品牌旁的「小耳朵」就不放，頂列下面直接是今天卡片 */
+  body.multi #show,body.multi .brand small{display:none}
+  .seg-show button{padding:0 13px;height:32px;font-size:13.5px}
+  .top .icons{gap:6px}
   .today .body{padding:14px 18px 16px}
   .today h2{font-size:23px;margin-top:4px}
   .today .zh{font-size:14.5px;line-height:1.6;margin-top:7px}
@@ -358,6 +404,7 @@ body.playing .pp .i-pause{display:block}
 .guide .btns button{flex:1;height:52px;border-radius:99px;font-weight:700;font-size:16px}
 .guide .btns .pri{background:var(--acc);color:var(--on-acc)}
 .guide .btns .sec{border:1px solid var(--line)}
+@media (max-width:359px){.seg-show{margin-right:6px}.seg-show button{padding:0 10px}}
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
 }
@@ -393,6 +440,7 @@ body.playing .pp .i-pause{display:block}
       <svg class="logo" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 1A13 13 0 0 1 27 14A13 13 0 0 1 14 27H5A4 4 0 0 1 1 23V14A13 13 0 0 1 14 1Z" fill="var(--acc)"/><path class="w w1" d="M9.2 16.2a4.8 4.8 0 0 1 9.6 0" fill="none" stroke="var(--bg)" stroke-width="2.8" stroke-linecap="round"/></svg>
       Earbud<small>小耳朵</small>
     </a>
+    <div class="seg-show" id="seg-show" role="tablist" aria-label="選節目" hidden><i class="th"></i></div>
     <div class="icons">
       <button class="ib press" id="b-search" aria-label="搜尋集數"><svg><use href="#i-search"/></svg></button>
       <button class="ib press" id="b-theme" aria-label="切換深淺色"><svg><use href="#i-moon"/></svg></button>
@@ -401,7 +449,6 @@ body.playing .pp .i-pause{display:block}
 </header>
 
 <main class="wrap" id="home">
-  <div class="show-pick" id="show-pick" hidden></div>
   <section class="show" id="show"></section>
 
   <section class="today" id="today"><div class="loading"><span class="eq"><i></i><i></i><i></i></span>正在拿今天這一集</div></section>
@@ -443,11 +490,14 @@ body.playing .pp .i-pause{display:block}
     <div class="sh-bar">
       <button class="back press" id="sh-close" aria-label="回到全部集數"><svg><use href="#i-back"/></svg>全部集數</button>
       <span class="sh-src" id="sh-src"></span>
+      <button class="sh-mini" id="sh-mini" tabindex="-1"></button>
     </div>
+    <div class="fold"><div>
     <div class="sh-head">
       <div class="th" id="sh-art"></div>
       <div class="tx"><span><em id="sh-date"></em></span><h2 id="sh-title"></h2></div>
     </div>
+    </div></div>
     <div class="seg" id="seg">
       <button class="on" data-sec="story">故事 <b id="n-s"></b></button>
       <button data-sec="vocab">單字 <b id="n-v"></b></button>
@@ -461,6 +511,7 @@ body.playing .pp .i-pause{display:block}
   </div>
   <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg>回到正在播的句子</button>
   <div class="ctl">
+    <div class="rates" id="rates" role="menu" aria-label="播放速度"><span class="cap">速度</span></div>
     <div class="scrub" id="scrub"><div class="tr"><i id="sc-fill"></i></div><div class="kn" id="sc-kn"></div></div>
     <div class="times"><span id="t-cur">0:00</span><span id="t-left">-0:00</span></div>
     <div class="btns">
@@ -498,7 +549,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 const au = $("#au");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const WD = ["週日","週一","週二","週三","週四","週五","週六"];
-const RATES = [1, 0.9, 0.75, 0.6, 1.2];
+const RATES = [0.5, 0.6, 0.75, 0.9, 1, 1.2];
 /* 每一集的代號是「節目/日期」，例如 nfk/2026-12-08：聽過紀錄、網址、搜尋都用它 */
 let SHOWS = [], SHOW_BY = {}, SHOW = null, EPS_BY = {};
 const dateOf = k => k.slice(-10);
@@ -552,8 +603,8 @@ function art(d, opt = {}) {
   const cy = H * (.2 + rnd() * .22);
   const n = 5 + Math.floor(rnd() * 4), gap = Math.max(W, H) * (.09 + rnd() * .05);
   let arcs = "";
-  for (let i = 1; i <= n; i++) arcs += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(gap * i).toFixed(1)}" fill="none" stroke="var(--art-fg)" stroke-width="${(W / 130).toFixed(2)}" opacity="${(0.08 + (n - i) * 0.035).toFixed(2)}"/>`;
-  const dot = `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(W / 26).toFixed(1)}" fill="var(--art-fg)"/>`;
+  for (let i = 1; i <= n; i++) arcs += `<circle class="rp" style="--i:${i}" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(gap * i).toFixed(1)}" fill="none" stroke="var(--art-fg)" stroke-width="${(W / 130).toFixed(2)}" opacity="${(0.08 + (n - i) * 0.035).toFixed(2)}"/>`;
+  const dot = `<circle class="dot" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(W / 26).toFixed(1)}" fill="var(--art-fg)"/>`;
   const big = opt.label === false ? "" : `<text x="${W * .07}" y="${H * .93}" font-family="Archivo,sans-serif" font-weight="900" font-size="${(opt.h ? H * .5 : W * .3).toFixed(0)}" letter-spacing="-.03em" fill="var(--art-fg)">${md(d)}</text>`;
   return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMinYMax slice" aria-hidden="true"><rect width="${W}" height="${H}" fill="var(--art-bg)"/>${arcs}${dot}${big}</svg>`;
 }
@@ -584,23 +635,48 @@ function showCover(sh) {
 function renderShow() {
   const sh = SHOW_BY[SHOW];
   $("#show").innerHTML = `<div class="cover">${showCover(sh)}</div><div><h1>${esc(sh.name)}</h1><div class="by">${esc(sh.by)} <span>· ${esc(sh.tag)}</span></div><p>${esc(sh.desc)}</p></div>`;
-  const pick = $("#show-pick");
-  pick.hidden = SHOWS.length < 2;
-  if (SHOWS.length > 1) pick.innerHTML = SHOWS.map(x => `<button class="press${x.id === SHOW ? " on" : ""}" data-show="${x.id}"><span class="c">${showCover(x)}</span><span>${esc(x.name)}<small>${esc(x.by)} · ${esc(x.tag)}</small></span></button>`).join("");
+  const seg = $("#seg-show"), multi = SHOWS.length > 1;
+  seg.hidden = !multi; document.body.classList.toggle("multi", multi);
+  if (multi && !seg.querySelector("button")) {
+    // 按鈕上只寫「國小」「國中」：節目全名已經寫在今天卡片上
+    seg.insertAdjacentHTML("beforeend", SHOWS.map(x => `<button role="tab" data-show="${x.id}" title="${esc(label(x))}">${esc((x.tag || x.name).slice(0, 2))}</button>`).join(""));
+  }
+  if (multi) moveThumb();
   $("#credit").innerHTML = `Earbud 小耳朵是 Aron 做給自家小朋友的非官方播放器，和節目的電台沒有關係。<br>` +
-    SHOWS.map(x => `<a href="${x.home}" target="_blank" rel="noopener">${esc(label(x))}</a> 的新聞、音檔、文字稿、單字和測驗，版權都屬於 ${esc(x.copyright || x.by)}。`).join("<br>") +
+    // 同一家電台的節目併成一句
+    [...new Set(SHOWS.map(x => x.copyright || x.by))].map(c => SHOWS.filter(x => (x.copyright || x.by) === c).map(x => `<a href="${x.home}" target="_blank" rel="noopener">${esc(label(x))}</a>`).join("、") + ` 的新聞、音檔、文字稿、單字和測驗，版權都屬於 ${esc(c)}。`).join("<br>") +
     `<br>音檔直接播放節目官方 Podcast 的檔案。`;
 }
-$("#show-pick").onclick = ev => {
+$("#seg-show").onclick = ev => {
   const b = ev.target.closest("[data-show]"); if (!b || b.dataset.show === SHOW) return;
   switchShow(b.dataset.show);
 };
-function switchShow(sid) {
+function moveThumb() {
+  const seg = $("#seg-show"), th = seg.querySelector(".th");
+  const b = seg.querySelector(`[data-show="${SHOW}"]`); if (!b) return;
+  seg.querySelectorAll("button").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-selected", x === b); });
+  const x = `translateX(${b.offsetLeft - 3}px)`;
+  const first = !th.style.width;
+  if (first) th.style.transition = "none";
+  th.style.transform = x; th.style.width = b.offsetWidth + "px";
+  if (first) { void th.offsetWidth; th.style.transition = ""; }
+  else if (!reduce) { th.classList.remove("squash"); void th.offsetWidth; th.classList.add("squash"); }
+}
+async function switchShow(sid) {
+  const dir = SHOWS.findIndex(x => x.id === sid) > SHOWS.findIndex(x => x.id === SHOW) ? 1 : -1;
+  const els = [$("#today"), $("#list")];
+  if (!reduce) await Promise.all(els.map(el => el.animate(
+    [{opacity: 1, transform: "none"}, {opacity: 0, transform: `translateX(${-dir * 24}px)`}],
+    {duration: 150, easing: "ease-in", fill: "forwards"}).finished));
   SHOW = sid; st.show = sid; save(true);
   EPS = EPS_BY[sid] || [];
   FT = null; ftLoad = null; sem = {q: null, show: null, r: null};
   query = ""; $("#q").value = ""; $("#search").classList.remove("has");
   renderShow(); renderToday(); renderList(); updateMini();
+  els.forEach(el => { el.getAnimations().forEach(a => a.cancel()); $("#today").classList.remove("enter"); });
+  if (!reduce) els.forEach((el, k) => el.animate(
+    [{opacity: 0, transform: `translateX(${dir * 32}px)`}, {opacity: 1, transform: "none"}],
+    {duration: 620, delay: k * 60, easing: "cubic-bezier(.3,1.4,.5,1)", fill: "backwards"}));
 }
 
 
@@ -621,7 +697,12 @@ function todayCta(e) {
   const p = st.p[e.d] || {};
   return `<svg><use href="#i-play"/></svg>${p.done ? "再聽一次" : p.t > 5 ? `繼續 ${fmt(p.t)}` : "開始聽"}`;
 }
-function syncToday() { const b = $("#today-play"); if (b && EPS[0]) b.innerHTML = todayCta(EPS[0]); }
+function syncToday() {
+  const b = $("#today-play"); if (!b || !EPS[0]) return;
+  b.innerHTML = todayCta(EPS[0]);
+  $("#today").classList.toggle("cur", cur_d === EPS[0].d);
+  if (cur_d === EPS[0].d) b.classList.remove("invite");
+}
 // 照卡片實際的長寬比畫，聲波中心才不會被裁到畫面外
 function todayArt(d) {
   const box = $("#today"), w = box.clientWidth || 360, h = innerWidth >= 760 ? 230 : 124;
@@ -633,6 +714,20 @@ addEventListener("resize", () => {
   const w = $("#today").clientWidth; if (Math.abs(w - todayW) < 8) return;
   todayW = w; a.firstElementChild.outerHTML = todayArt(EPS[0].d);
 });
+let shownToday = null;
+function rollNums(els) {
+  els.forEach((el, k) => {
+    const to = +el.textContent; if (!to) return;
+    const t0 = performance.now() + k * 70, dur = 700;
+    el.textContent = "0";
+    const step = now => {
+      const x = Math.min(1, Math.max(0, (now - t0) / dur));
+      el.textContent = Math.round(to * (1 - Math.pow(1 - x, 3)));
+      if (x < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+}
 async function renderToday() {
   const e = EPS[0]; if (!e) return;
   const p = st.p[e.d] || {};
@@ -644,13 +739,24 @@ async function renderToday() {
       <div class="show-name">${esc(label(showOf(e.d)))}</div>
       <h2>${esc(e.t)}</h2>
       ${e.zh ? `<p class="zh">${esc(e.zh)}</p>` : ""}
-      ${e.n ? `<div class="stats"><div><b>${e.n}</b><span>句</span></div><div><b>${e.v}</b><span>個單字</span></div><div><b>${e.q}</b><span>題測驗</span></div><div><b>${Math.round(e.s / 60)}</b><span>分鐘</span></div></div>` : ""}
+      ${e.n ? `<div class="stats">${[[e.n, "句"], [e.k, "則新聞"], [e.v, "個單字"], [e.q, "題測驗"], [Math.round(e.s / 60), "分鐘"]].filter(x => x[0]).map(([n, u]) => `<div><b>${n}</b><span>${u}</span></div>`).join("")}</div>` : ""}
       <div class="bar" style="${p.t && !p.done ? "display:block" : ""}"><i style="width:${e.s ? Math.min(100, (p.t || 0) / e.s * 100) : 0}%"></i></div>
       <div class="cta">
         <button class="btn-main press" id="today-play">${cta}</button>
         <button class="btn-sub press" id="today-read"><svg><use href="#i-doc"/></svg>字稿</button>
       </div>
     </div>`;
+  const box = $("#today");
+  box.classList.toggle("cur", cur_d === e.d);
+  if (e.d !== shownToday) {
+    // 換了一集（第一次打開、換節目、新的一集）才演：卡片彈進來、數字從 0 滾到真的值
+    shownToday = e.d;
+    if (!reduce) {
+      box.classList.remove("enter"); void box.offsetWidth; box.classList.add("enter");
+      rollNums($$("#today .stats b"));
+    }
+  }
+  $("#today-play").classList.toggle("invite", !p.t && !p.done && cur_d !== e.d);
   // 正在播今天這集時，這顆就是暫停鍵
   $("#today-play").onclick = () => cur_d === e.d && !au.paused ? au.pause() : play(e.d, {open: true});
   $("#today-read").onclick = () => openSheet(e.d);
@@ -1058,8 +1164,38 @@ function update() {
 }
 // 畫面在前景時每格由 tick() 更新；螢幕鎖了 requestAnimationFrame 會停，改靠 timeupdate
 au.addEventListener("timeupdate", () => { if (au.paused || document.hidden) update(); });
-document.addEventListener("visibilitychange", () => { if (document.hidden) persist(true); else if (!au.paused) tick(); });
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) { persist(true); if (newVer) applyVer(); }
+  else { if (!au.paused) tick(); if (newVer) applyVer(); else checkVer(true); }
+});
 addEventListener("pagehide", () => persist(true));
+addEventListener("pageshow", ev => { if (ev.persisted) checkVer(true); });
+
+/* 新版本：放在桌面的 App 會一直留在記憶體裡，不會自己重新整理。
+   回到前景時問一下 version.json（部署時寫入），有新版就趁沒在播的時候重新載入；
+   位置、設定都在 localStorage，打開中的那一集靠網址 #節目/日期 接回來。 */
+const BUILD = "dev";
+let newVer = false, verAt = 0;
+async function checkVer(resume) {
+  if (BUILD === "dev" || newVer || Date.now() - verAt < 30e3) return;
+  verAt = Date.now();
+  try {
+    const j = await fetch("version.json", {cache: "no-store"}).then(r => r.json());
+    if (!j.v || j.v === BUILD) return;
+    newVer = true;
+    if (resume || document.hidden) applyVer();  // 剛打開或在背景：直接換；正在看的時候等下次離開或回來
+  } catch (e) {}
+}
+function applyVer() {
+  if (!newVer || !au.paused) return;  // 正在聽就不打斷，等停下來以後下次切走或回來
+  // 保險：萬一版本號一直對不上（快取、部署到一半），5 分鐘內只自動重載一次，不會一直跳
+  const last = +sessionStorage.getItem("earbud-reload") || 0;
+  if (Date.now() - last < 5 * 60e3) return;
+  sessionStorage.setItem("earbud-reload", Date.now());
+  persist(true);
+  location.reload();
+}
+setInterval(() => { if (!document.hidden) checkVer(false); }, 30 * 60e3);
 au.addEventListener("seeked", () => update());
 
 function setMediaSession(e) {
@@ -1085,8 +1221,9 @@ async function openSheet(d, replace) {
   $("#sh-art").innerHTML = thumb(d);
   $("#sh-date").textContent = `${dateOf(d).slice(0, 4)} · ${md(d)} ${wd(d)}`;
   $("#sh-src").textContent = label(showOf(d));
-  $("#sh-title").textContent = e.t;
+  $("#sh-title").textContent = e.t; $("#sh-mini").textContent = e.t; $("#sheet").classList.remove("compact");
   $("#n-s").textContent = e.n || ""; $("#n-v").textContent = e.v || ""; $("#n-q").textContent = e.q || "";
+  $("#seg [data-sec=vocab]").hidden = !e.v; $("#seg [data-sec=quiz]").hidden = !e.q;
   $("#seg").style.display = "";
   $("#sh-in").innerHTML = `<div class="loading"><span class="eq"><i></i><i></i><i></i></span>拿字稿中</div>`;
   $("#sh-body").scrollTop = 0;
@@ -1168,18 +1305,19 @@ function renderNoText(e) {
 function renderEp(e, ep) {
   const aligned = !!ep.aligned;
   let h = `<div class="sec-h" id="sec-story"><span>STORY 故事</span></div>`;
-  h += `<div class="intro" data-k="intro"><span class="eq" style="height:12px"><i></i><i></i><i></i></span>片頭音樂，接著就是新聞</div>`;
+  h += `<div class="intro" data-k="intro"><span class="eq" style="height:12px"><i></i><i></i><i></i></span>${ep.k ? "片頭音樂" : "片頭音樂，接著就是新聞"}</div>`;
   ep.story.forEach((c, ci) => {
+    if (c.h) h += `<div class="st-h${c.h.news ? "" : " sp"}"><b>${esc(c.h.en)}</b>${c.h.zh ? `<span>${esc(c.h.zh)}</span>` : ""}</div>`;
     c.paras.forEach((p, pi) => {
       h += `<p class="para">` + p.map((s, si) => {
         const t = c.t?.[pi]?.[si], en = c.e?.[pi]?.[si];
-        return `<span class="s" ${aligned ? `data-t="${t}" data-e="${en}"` : ""}>${esc(s)}</span>`;
+        return `<span class="s" ${aligned ? `data-t="${t}" data-e="${en}"` : ""}>${gloss(s)}</span>`;
       }).join(" ") + `</p>`;
     });
     if (c.zh) h += `<div class="zh-b" data-ci="${ci}"><button class="peek">看中文</button><span class="txt">${esc(c.zh)}</span></div>`;
   });
   if (ep.vocab?.items?.length) {
-    h += `<div class="sec-h" id="sec-vocab"><span>VOCABULARY 單字</span></div>`;
+    h += `<div class="sec-h" id="sec-vocab"><span>${esc(ep.vocab.label || "VOCABULARY 單字")}</span></div>`;
     if (ep.vocab.intro) h += `<p class="intro" style="margin-top:-2px">${esc(ep.vocab.intro)}</p>`;
     h += `<div class="vocab">` + ep.vocab.items.map((v, i) => `
       <div class="vc" ${aligned && v.t != null ? `data-t="${v.t}"` : ""}>
@@ -1206,6 +1344,8 @@ function renderEp(e, ep) {
   scoreLine(e.d, ep);
   bindMarks();
 }
+// 句子裡「gate (門欄)」這種中文小註解：包起來，中文關掉時藏起來
+const gloss = s => esc(s).replace(/([(（])([^()（）]*[\u3400-\u9fff][^()（）]*)([)）])/g, '<span class="gl">$1$2$3</span>');
 const qs_get = (d, i) => (st.p[d]?.quiz || {})[i];
 
 function bindMarks() {
@@ -1284,6 +1424,9 @@ let autoScrolling = false, asT;
   followUntil = Date.now() + 5000;
 }, {passive: true}));
 $("#sh-body").addEventListener("scroll", () => {
+  const y = $("#sh-body").scrollTop, sh = $("#sheet");
+  if (y > 48 && !sh.classList.contains("compact")) sh.classList.add("compact");
+  else if (y < 6 && sh.classList.contains("compact")) sh.classList.remove("compact");
   // 對著「目前位置」那個膠囊：放在控制列上面
   if (!autoScrolling && Date.now() < followUntil && !au.paused && view_d === cur_d) showFollow(true);
   // 分段切換跟著捲動位置亮
@@ -1292,6 +1435,7 @@ $("#sh-body").addEventListener("scroll", () => {
   let on = "story"; secs.forEach(s => { if (s.getBoundingClientRect().top < top) on = s.id.slice(4); });
   $$("#seg [data-sec]").forEach(b => b.classList.toggle("on", b.dataset.sec === on));
 }, {passive: true});
+$("#sh-mini").onclick = () => $("#sh-body").scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
 $("#follow").onclick = () => { followUntil = 0; showFollow(false); const m = marks[activeMark]; if (m) scrollToEl(m.el); };
 
 $("#seg").onclick = ev => {
@@ -1390,11 +1534,21 @@ function syncPP() {
 au.addEventListener("play", syncPP); au.addEventListener("pause", syncPP);
 au.addEventListener("play", syncToday); au.addEventListener("pause", syncToday);
 $("#b-pp").onclick = () => { if (view_d && view_d !== cur_d) play(view_d); else toggle(); };
-$("#b-rate").onclick = () => {
-  const i = RATES.indexOf(st.rate);
-  st.rate = RATES[(i + 1) % RATES.length]; au.playbackRate = au.defaultPlaybackRate = st.rate; save(true); updateCtl();
-  toast(st.rate < 1 ? `放慢到 ${st.rate} 倍` : st.rate > 1 ? `加快到 ${st.rate} 倍` : "回到正常速度");
+// 速度：點一下打開一排，直接點要的那個
+$("#rates").insertAdjacentHTML("beforeend", RATES.map(r => `<button class="press" role="menuitemradio" data-r="${r}">${r}<small>×</small></button>`).join(""));
+function rateMenu(on) {
+  $("#rates").classList.toggle("open", on); $("#b-rate").setAttribute("aria-expanded", on);
+  if (on) showFollow(false);
+  $$("#rates [data-r]").forEach(b => { const y = +b.dataset.r === st.rate; b.classList.toggle("on", y); b.setAttribute("aria-checked", y); });
+}
+$("#b-rate").onclick = ev => { ev.stopPropagation(); rateMenu(!$("#rates").classList.contains("open")); };
+$("#rates").onclick = ev => {
+  ev.stopPropagation();
+  const b = ev.target.closest("[data-r]"); if (!b) return;
+  st.rate = +b.dataset.r; au.playbackRate = au.defaultPlaybackRate = st.rate; save(true); updateCtl(); rateMenu(true);
+  setTimeout(() => rateMenu(false), reduce ? 0 : 260);
 };
+document.addEventListener("click", () => { if ($("#rates").classList.contains("open")) rateMenu(false); });
 $("#b-rep").onclick = () => {
   st.rep = !st.rep; save(true); lockSent = st.rep && marksD === cur_d ? lockAt(au.currentTime) : -1; updateCtl();
   toast(st.rep ? "單句重複：點一句就一直重複那一句" : "單句重複關了");

@@ -1,10 +1,12 @@
 {
  "date": "2025-12-29",
- "title": "Taiwan's Drivers Help Baby Get to Hospital Safely",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113122845/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-26%2F7f884b84-c5c7-28a3-3239-7e9a4dff8b4f.mp3",
  "dur": 324,
  "zh": "小嬰兒剛出生時都很小，他們需要很多照顧與幫忙。",
  "en": "Babies start out very small. They are so small that they need lots of care and help.",
+ "rssTitle": "Taiwan’s Drivers Help Baby Get to Hospital Safely",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251226NK.mp3",
+ "title": "Taiwan's Drivers Help Baby Get to Hospital Safely",
  "story": [
   {
    "paras": [
@@ -102,137 +104,108 @@
     ],
     [
      "thanks to her mom, her doctors, and Taiwan's helpful drivers!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "在媽媽的呼籲下，駕駛紛紛讓路給小嬰兒救護車!"
-  },
-  {
-   "paras": [
-    [
-     "1. post 訊息。"
-    ],
-    [
-     "Did you see the social media post? 有看到社群媒體上的訊息嗎?"
-    ],
-    [
-     "No, what happened? 沒有，怎麼了?"
-    ],
-    [
-     "A baby was born on the train! 有個嬰兒在火車上出生!"
-    ],
-    [
-     "2. doctor 醫生。"
-    ],
-    [
-     "On the train from Taitung to Taipei! 從台東到台北的火車!"
-    ],
-    [
-     "Wow, did the mother get any help? 哇，有沒有人幫媽媽?"
-    ],
-    [
-     "Yeah, a doctor just happened to be on that train. 有，有醫生剛好在火車上。"
-    ],
-    [
-     "3. get to 到達。"
-    ],
-    [
-     "Everything happened very fast! 一切都發生得好快!",
-     "They said mom and baby got"
-    ]
-   ],
-   "zh": "to the hospital. 他們說媽媽跟寶寶都到醫院了。4. well 很好地。"
-  },
-  {
-   "paras": [
-    [
-     "They are both doing well. 兩個人的狀況都很好。That's very nice! 真好!"
-    ]
-   ],
-   "zh": "來跟我一起讀單字。post訊息 doctor醫生 get to到達 well很好地"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where was the baby born?"
-    ],
-    [
-     "a.",
-     "Tainan"
-    ],
-    [
-     "b.",
-     "Taipei"
-    ],
-    [
-     "c.",
-     "Linkou"
-    ],
-    [
-     "2.",
-     "How long was the baby's ambulance ride?"
-    ],
-    [
-     "a.",
-     "2 hours"
-    ],
-    [
-     "b.",
-     "3 hours"
-    ],
-    [
-     "c.",
-     "4 hours"
-    ],
-    [
-     "3.",
-     "What did the mom ask drivers to do?"
-    ],
-    [
-     "a.",
-     "Go to the hospital with her baby"
-    ],
-    [
-     "b.",
-     "Like her social media post"
-    ],
-    [
-     "c.",
-     "Let her baby's ambulance go first"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "在媽媽的呼籲下，駕駛紛紛讓路給小嬰兒救護車!",
+  "items": [
+   {
+    "word": "post",
+    "zh": "訊息",
+    "ex": [
+     {
+      "en": "Did you see the social media post?",
+      "zh": "有看到社群媒體上的訊息嗎?"
+     },
+     {
+      "en": "No, what happened?",
+      "zh": "沒有，怎麼了?"
+     },
+     {
+      "en": "A baby was born on the train!",
+      "zh": "有個嬰兒在火車上出生!"
+     }
+    ]
+   },
+   {
+    "word": "doctor",
+    "zh": "醫生",
+    "ex": [
+     {
+      "en": "On the train from Taitung to Taipei!",
+      "zh": "從台東到台北的火車!"
+     },
+     {
+      "en": "Wow, did the mother get any help?",
+      "zh": "哇，有沒有人幫媽媽?"
+     },
+     {
+      "en": "Yeah, a doctor just happened to be on that train.",
+      "zh": "有，有醫生剛好在火車上。"
+     }
+    ]
+   },
+   {
+    "word": "get to",
+    "zh": "到達",
+    "ex": [
+     {
+      "en": "Everything happened very fast!",
+      "zh": "一切都發生得好快! They said mom and baby got"
+     },
+     {
+      "en": "to the hospital.",
+      "zh": "他們說媽媽跟寶寶都到醫院了。"
+     }
+    ]
+   },
+   {
+    "word": "well",
+    "zh": "很好地",
+    "ex": [
+     {
+      "en": "They are both doing well.",
+      "zh": "兩個人的狀況都很好。That's very nice! 真好!"
+     },
+     {
+      "en": "",
+      "zh": "來跟我一起讀單字。post訊息 doctor醫生 get to到達 well很好地"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Taiwan’s Drivers Help Baby Get to Hospital Safely",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251226NK.mp3"
+ "quiz": [
+  {
+   "q": "Where was the baby born?",
+   "opts": [
+    "Tainan",
+    "Taipei",
+    "Linkou"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How long was the baby's ambulance ride?",
+   "opts": [
+    "2 hours",
+    "3 hours",
+    "4 hours"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the mom ask drivers to do?",
+   "opts": [
+    "Go to the hospital with her baby",
+    "Like her social media post",
+    "Let her baby's ambulance go first"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

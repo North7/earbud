@@ -1,10 +1,12 @@
 {
  "date": "2024-12-20",
- "title": "It's Tangyuan Time for Taiwan Tomorrow",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/96034503/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2024-11-19%2F310cb73f-f07e-af38-0f09-be78d3257c28.mp3",
  "dur": 326,
  "zh": "台灣在地球的北半球，而明天是很重要的日子! 是北半球白天最短，夜晚最長的一天。",
  "en": "It's Tangyuan Time for Taiwan Tomorrow Where is Taiwan? It's in the northern half of the world. And, tomorrow is a special day for this half of the world! Tomorrow the sun shines for the shortest time this year. And the night is the longest this year.",
+ "rssTitle": "It's Tangyuan Time for Taiwan Tomorrow",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241219NK.mp3",
+ "title": "It's Tangyuan Time for Taiwan Tomorrow",
  "story": [
   {
    "paras": [
@@ -99,153 +101,132 @@
     [
      "eat 503 of them!",
      "And don't stay up too late!"
-    ],
-    [
-     "________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "冬至要吃湯圓，有人說最好吃雙數的湯圓。1. lucky 幸運的。"
-  },
-  {
-   "paras": [
-    [
-     "Do people believe even numbers are lucky? 人們相信偶數是幸運的嗎?",
-     "Not always."
-    ]
-   ],
-   "zh": "那不一定。"
-  },
-  {
-   "paras": [
-    [
-     "In some hospitals, there's no 4th floor.有的醫院就沒有四樓。"
-    ],
-    [
-     "2. luck 運氣。"
-    ],
-    [
-     "That's because \"four\" sounds like \"death\" in Chinese."
-    ]
-   ],
-   "zh": "因為它的中文發音聽起來像死亡。I see. 原來如此。"
-  },
-  {
-   "paras": [
-    [
-     "And many people eat for good luck too.很多人也會以吃東西來求好運。"
-    ],
-    [
-     "3. do 做。"
-    ],
-    [
-     "Like what? 比如說什麼?"
-    ],
-    [
-     "Like some students eat zongzi before a big test."
-    ]
-   ],
-   "zh": "比如有學生會在大考之前吃粽子。"
-  },
-  {
-   "paras": [
-    [
-     "Why do they do that? 他們為什麼那樣做?"
-    ],
-    [
-     "4. special 特別的。"
-    ],
-    [
-     "Is it because zongzi are special? 是因為粽子很特別嗎?"
-    ],
-    [
-     "Because they think zongzi sounds like \"ace it\" in Chinese."
-    ]
-   ],
-   "zh": "因為他們相信粽子的中文聽起來像高中。今天的單字很有用喔。"
-  },
-  {
-   "paras": [
-    [
-     "lucky幸運的 luck運氣 do做 special特別的"
-    ],
-    [
-     "________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What is Dongzhi?"
-    ],
-    [
-     "a.",
-     "The shortest day of the year"
-    ],
-    [
-     "b.",
-     "The coldest day of the year"
-    ],
-    [
-     "c.",
-     "The shortest night of the year"
-    ],
-    [
-     "2.",
-     "What do people eat for Dongzhi?"
-    ],
-    [
-     "a.",
-     "Mooncakes"
-    ],
-    [
-     "b.",
-     "Suncakes"
-    ],
-    [
-     "c.",
-     "Rice balls"
-    ],
-    [
-     "3.",
-     "Which is an even number?"
-    ],
-    [
-     "a.",
-     "11"
-    ],
-    [
-     "b.",
-     "52"
-    ],
-    [
-     "c.",
-     "503"
-    ],
-    [
-     "Answers:"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "冬至要吃湯圓，有人說最好吃雙數的湯圓。",
+  "items": [
+   {
+    "word": "lucky",
+    "zh": "幸運的",
+    "ex": [
+     {
+      "en": "Do people believe even numbers are lucky?",
+      "zh": "人們相信偶數是幸運的嗎? Not always."
+     },
+     {
+      "en": "",
+      "zh": "那不一定。"
+     },
+     {
+      "en": "In some hospitals, there's no 4th floor.",
+      "zh": "有的醫院就沒有四樓。"
+     }
+    ]
+   },
+   {
+    "word": "luck",
+    "zh": "運氣",
+    "ex": [
+     {
+      "en": "That's because \"four\" sounds like \"death\" in Chinese.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "因為它的中文發音聽起來像死亡。"
+     },
+     {
+      "en": "I see.",
+      "zh": "原來如此。"
+     },
+     {
+      "en": "And many people eat for good luck too.",
+      "zh": "很多人也會以吃東西來求好運。"
+     }
+    ]
+   },
+   {
+    "word": "do",
+    "zh": "做",
+    "ex": [
+     {
+      "en": "Like what?",
+      "zh": "比如說什麼?"
+     },
+     {
+      "en": "Like some students eat zongzi before a big test.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "比如有學生會在大考之前吃粽子。"
+     },
+     {
+      "en": "Why do they do that?",
+      "zh": "他們為什麼那樣做?"
+     }
+    ]
+   },
+   {
+    "word": "special",
+    "zh": "特別的",
+    "ex": [
+     {
+      "en": "Is it because zongzi are special?",
+      "zh": "是因為粽子很特別嗎?"
+     },
+     {
+      "en": "Because they think zongzi sounds like \"ace it\" in Chinese.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "因為他們相信粽子的中文聽起來像高中。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很有用喔。"
+     },
+     {
+      "en": "lucky",
+      "zh": "幸運的 luck運氣 do做 special特別的"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "It's Tangyuan Time for Taiwan Tomorrow",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20241219NK.mp3"
+ "quiz": [
+  {
+   "q": "What is Dongzhi?",
+   "opts": [
+    "The shortest day of the year",
+    "The coldest day of the year",
+    "The shortest night of the year"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What do people eat for Dongzhi?",
+   "opts": [
+    "Mooncakes",
+    "Suncakes",
+    "Rice balls"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which is an even number?",
+   "opts": [
+    "11",
+    "52",
+    "503"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

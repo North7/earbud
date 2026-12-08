@@ -33,6 +33,8 @@ def doc_text(e, ep):
     parts = [e["t"], e.get("zh", "")]
     if ep:
         parts += [c["zh"] for c in ep["story"] if c.get("zh")]
+        # News Bites：每則新聞的中英標題最能代表這集在講什麼
+        parts += [f'{c["h"].get("zh", "")} {c["h"]["en"]}' for c in ep["story"] if c.get("h", {}).get("news")]
         # 英文故事的前幾句也放進去，英文搜尋比較準
         sents = [s for c in ep["story"] for p in c["paras"] for s in p]
         parts.append(" ".join(sents[:12]))

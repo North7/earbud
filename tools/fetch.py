@@ -43,7 +43,7 @@ def get(url):
 
 
 def strip_tags(s):
-    s = re.sub(r"<br\s*/?>|</p>", "\n", s)
+    s = re.sub(r"<br\s*/?>|</p>|</div>", "\n", s)
     s = re.sub(r"<[^>]+>", "", s)
     return html.unescape(s).replace("\xa0", " ")
 
@@ -98,8 +98,15 @@ def lunchbox_block(page, section):
     j = page.find('<div class="txts">', i)
     if j < 0:
         return None
-    k = page.find("</div>", j)
-    raw = page[j + len('<div class="txts">'):k]
+    # 有些集數每一行各包一層 <div>：要把 div 開關配對，找到 txts 真正的結尾（不能停在第一個 </div>）
+    start = j + len('<div class="txts">')
+    end, depth = len(page), 1
+    for m in re.finditer(r"<(/?)div\b[^>]*>", page[start:]):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            end = start + m.start()
+            break
+    raw = page[start:end]
     text = strip_tags(raw)
     return text
 
@@ -134,7 +141,7 @@ def parse_story(lines):
         if not s:
             flush_para()
             continue
-        if CJK.search(s) and len(CJK.findall(s)) > len(s) * 0.3:
+        if zh_line(s):
             flush_para()
             if paras:
                 chunks.append({"paras": paras, "zh": s})
@@ -149,6 +156,14 @@ def parse_story(lines):
     if paras:
         chunks.append({"paras": paras, "zh": ""})
     return chunks
+
+
+PAREN = r"[(（][^()（）]*[)）]"
+
+
+def zh_line(s):
+    rest = re.sub(PAREN, "", s)
+    return bool(CJK.search(rest)) and len(CJK.findall(rest)) > len(rest) * 0.3
 
 
 def split_en_zh(s):
@@ -166,7 +181,7 @@ def parse_vocab(lines):
             continue
         if s.startswith("請跟我一起讀"):
             break
-        m = re.match(r"^(\d+)[.、]\s*(.+)$", s)
+        m = re.match(r"^(\d+)[.、)）]\s*(.+)$", s)  # 編號有「1.」「1、」也有「1)」
         if m:
             word, meaning = split_en_zh(m.group(2))
             cur = {"word": word, "zh": meaning.rstrip("。"), "ex": []}
@@ -215,13 +230,23 @@ def parse_transcript(text):
     # 依 ---- 分段
     sections, cur = [], []
     for ln in lines:
-        if re.match(r"^\s*-{8,}\s*$", ln):
+        # 分段線大多是 ----，有些集數用 ____（2026 年常見）：兩種都算
+        if re.match(r"^\s*[-_]{8,}\s*$", ln):
             sections.append(cur)
             cur = []
+        elif re.match(r"^\s*(vocabulary|quiz|answers?)\s*:?\s*$", ln, re.I) and any(l.strip() for l in cur):
+            # 少數集數沒有分段線，「Vocabulary」「Quiz」「Answers」直接換行開始
+            sections.append(cur)
+            cur = [ln]
         else:
             cur.append(ln)
     sections.append(cur)
-    story_lines = sections[0]
+    sections = [sec for sec in sections if any(l.strip() for l in sec)] or [[]]
+    head_of = lambda sec: next((l.strip().lower() for l in sec if l.strip()), "")
+    # 故事可能被分段線切成好幾段：第一個「單字／測驗／答案」之前的都算故事
+    k = next((i for i, sec in enumerate(sections) if re.match(r"^(vocab|quiz|answer)", head_of(sec))), len(sections))
+    story_lines = [l for sec in sections[:k] for l in sec + [""]]
+    sections = [[]] + sections[k:]
     # 去掉開頭的底線、空行，第一行非空就是標題
     title = ""
     body = []
@@ -233,14 +258,132 @@ def parse_transcript(text):
             title = s
             continue
         body.append(ln)
-    vocab, quiz = {"intro": "", "items": []}, []
+    vocab, quiz_lines = {"intro": "", "items": []}, []
     for sec in sections[1:]:
-        head = next((l.strip().lower() for l in sec if l.strip()), "")
+        head = head_of(sec)
         if head.startswith("vocab"):
             vocab = parse_vocab(sec)
-        elif head.startswith("quiz"):
-            quiz = parse_quiz(sec)
+        elif head.startswith("quiz") or head.startswith("answer"):
+            quiz_lines += sec  # 答案有時候自己一段，接在題目後面一起解析
+    quiz = parse_quiz(quiz_lines) if quiz_lines else []
     return {"title": title, "story": parse_story(body), "vocab": vocab, "quiz": quiz}
+
+
+# ---------- News Bites（國中）----------
+# 格式（2021 至今大致一樣）：用一排 ____ 分段。
+#   開場（主持人打招呼）→ 每則新聞一段（第一行中文標題、第二行英文標題，2026 年起有時只有英文）
+#   → 重點回顧（「So, in today's News Bites」或「RECAP」開頭，後面幾段「And,」）
+#   → 各年份不同的單元：主播每周一問 Have Your Say、趣味小點 Tasty Tidbit、NEWS FLASH 今日單字
+#   → 結尾。全部照播出順序放進 story，逐句對時間；NEWS FLASH 另外做成單字卡。
+SPECIAL = {"recap": "重點回顧", "news flash": "今日單字", "have your say": "主播每周一問",
+           "tasty tidbit": "趣味小點"}
+
+
+def is_title(s):
+    """英文標題：不是句子（結尾沒有 . ! ? , : ），不太長；「Food from Air and...」這種刪節號結尾的也算（但「And...」不算）。"""
+    if not s or CJK.search(s) or len(s.split()) > 16:
+        return False
+    if re.search(r"(\.\.\.|…)$", s):
+        return len(s.split()) >= 3
+    return not re.search(r"[.!?,:;\"”’)]$", s)
+
+
+def en_headline(s, strict=True):
+    """中文標題下一行的英文標題：沒有中文、不太長、不是一般句子（結尾不是句點逗號冒號）。
+    strict：中文那行混了英文（「Cool English英閱王開跑」）時，再要求大多數字大寫開頭。"""
+    if not s or CJK.search(s) or len(s.split()) > 18 or re.search(r"[.,:;]$", s) and not re.search(r"(\.\.\.|…)$", s):
+        return False
+    if not strict:
+        return True
+    w = [x for x in re.findall(r"[A-Za-z][A-Za-z'’-]*", s) if len(x) >= 4]
+    return bool(w) and sum(x[0].isupper() for x in w) / len(w) >= 0.6
+
+
+def title_case(s):
+    """只有英文標題時（沒有中文那行）多一道檢查：全大寫（RECAP），或長一點的字大多大寫開頭。
+    換行換斷的句子（「Scientists say since the 1700s, Asian elephants have lost more than 64」）就不會被當標題。"""
+    if s.isupper():
+        return True
+    if "," in s:
+        return False
+    w = [x for x in re.findall(r"[A-Za-z][A-Za-z'’-]*", s) if len(x) >= 4]
+    return bool(w) and sum(x[0].isupper() for x in w) / len(w) >= 0.6
+
+
+def join_glosses(lines):
+    """字稿是固定寬度換行：括號跨兩行就接起來；只剩「(撤離).」這種註解的一行，接回上一行。"""
+    out = []
+    for ln in lines:
+        s = ln.strip()
+        if out and out[-1].strip() and len(re.findall(r"[(（]", out[-1])) > len(re.findall(r"[)）]", out[-1])):
+            out[-1] = out[-1].rstrip() + ("" if CJK.search(s[:1]) else " ") + s
+            continue
+        if s and out and out[-1].strip() and not re.sub(PAREN + r"|[\s.,!?;:…\"”’]", "", s):
+            out[-1] = out[-1].rstrip() + " " + s
+            continue
+        m = re.match(r"^(.*[A-Za-z].*?[.!?\"”’])\s*([㐀-鿿「『].*)$", s)
+        if m and zh_line(m.group(2)) and not re.search(r"[A-Za-z]{3,}", m.group(2)):
+            out += [m.group(1), "", m.group(2), ""]
+            continue
+        out.append(ln)
+    return out
+
+
+def parse_bites(text):
+    lines = text.replace("\r", "").split("\n")
+    secs, cur = [], []
+    for ln in lines:
+        if re.match(r"^\s*[_\-=]{6,}\s*$", ln):
+            secs.append(cur)
+            cur = []
+        else:
+            cur.append(ln)
+    secs.append(cur)
+    chunks, vocab = [], {"intro": "", "items": [], "label": "NEWS FLASH 今日單字"}
+    for sec in secs:
+        body = join_glosses(sec)
+        while body and not body[0].strip():
+            body.pop(0)
+        if not body:
+            continue
+        first = body[0].strip()
+        nxt = next((l.strip() for l in body[1:] if l.strip()), "")
+        h = None
+        if CJK.search(first) and len(first) <= 45 and en_headline(nxt, strict=not zh_line(first)):
+            h = {"en": nxt, "zh": first}
+            body = body[body.index(next(l for l in body[1:] if l.strip())) + 1:]
+        elif re.match(r"^so,? in today'?’?s news bites", first, re.I):
+            h = {"en": "Recap", "zh": SPECIAL["recap"]}
+        elif is_title(first) and nxt and title_case(first):
+            key = first.lower()
+            h = {"en": first.title() if first.isupper() else first, "zh": SPECIAL.get(key, "")}
+            body = body[1:]
+        if h and h["en"].lower() not in SPECIAL:
+            h["news"] = 1
+        if h and h["en"].lower() == "news flash":
+            # 今日單字：引號裡的第一個字／片語，後面括號裡的中文是意思；整段的句子都放進卡片
+            raw = " ".join(l.strip() for l in body if l.strip())
+            m = re.search(r"(?<![A-Za-z])[\"“‘']([^\"”’']{1,40})[\"”’'](?![A-Za-z])\s*(?:[(（]([^)）]*)[)）])?", raw)
+            word = m.group(1).strip(" !.,") if m else ""
+            if not word:
+                m2 = re.search(r"(?:word|phrase)(?: of the day)? (?:is|was)[:\s]+([A-Za-z][A-Za-z'’ -]{0,30}?)\s*(?:[!.(（]|$)", raw, re.I)
+                word = m2.group(1).strip() if m2 else ""
+            zh = (m.group(2) or "").strip() if m and m.group(2) and CJK.search(m.group(2)) else ""
+            if not zh and word:
+                m3 = re.search(re.escape(word) + r"[\"”’']?(?:\s*[(（]|,? or [\"“‘'])([^)）\"”’']*[㐀-鿿][^)）\"”’']*)", raw, re.I)
+                zh = m3.group(1).strip() if m3 else ""
+            sents = split_sentences(raw)
+            vocab["items"].append({"word": word, "zh": zh, "ex": [{"en": s, "zh": ""} for s in sents]})
+            break  # 後面只剩結尾的招呼，不放
+        story = parse_story(body)
+        if not story:
+            continue
+        if h:
+            story[0]["h"] = h
+        chunks += story
+    heads = [c["h"] for c in chunks if c.get("h", {}).get("news")]
+    return {"title": "", "story": chunks, "vocab": vocab, "quiz": [],
+            "zhSum": "／".join(h["zh"] for h in heads if h["zh"]), "k": len(heads)}
 
 
 def fetch_episode(show, ep):
@@ -251,7 +394,7 @@ def fetch_episode(show, ep):
     block = lunchbox_block(page, tr["section"])
     if not block:
         return None
-    t = parse_transcript(block)
+    t = parse_bites(block) if tr.get("format") == "bites" else parse_transcript(block)
     return {**ep, **t, "show": show["id"], "rssTitle": ep["title"], "title": t["title"] or ep["title"]}
 
 
@@ -330,12 +473,15 @@ STOP = set("the a an and or but to of in on at for is are was were be been it it
 def search_doc(e):
     """模糊搜尋用：文字稿裡的中文（段落翻譯、單字、例句）＋英文字（去重、去掉常見小字）。"""
     zh = [c["zh"] for c in e["story"] if c.get("zh")]
+    zh += [c["h"]["zh"] for c in e["story"] if c.get("h", {}).get("zh")]
+    zh += re.findall(r"[(（]([^()（）]*[㐀-鿿][^()（）]*)[)）]", " ".join(s for c in e["story"] for p in c["paras"] for s in p))
     zh += [e["vocab"].get("intro", "")]
     for v in e["vocab"]["items"]:
         zh.append(v["zh"])
         zh += [x["zh"] for x in v["ex"] if x.get("zh")]
     words, seen = [], set()
     texts = [s for c in e["story"] for p in c["paras"] for s in p]
+    texts += [c["h"]["en"] for c in e["story"] if c.get("h")]
     texts += [v["word"] for v in e["vocab"]["items"]]
     for w in re.findall(r"[A-Za-z][A-Za-z'-]+", " ".join(texts)):
         w = w.lower().strip("'-")
@@ -354,13 +500,17 @@ def write_index(data, eps):
         search[f.stem] = search_doc(e)
         stats[f.stem] = (sum(len(p) for c in e["story"] for p in c["paras"]),
                          len(e["vocab"]["items"]), len(e["quiz"]),
-                         1 if e.get("aligned") else 0, e.get("title") or "")
+                         1 if e.get("aligned") else 0, e.get("title") or "", e.get("zhSum", ""), e.get("k", 0))
     index = []
     for e in eps:
         row = {"d": e["date"], "t": e["title"], "a": e["audio"], "s": e["dur"], "zh": e["zh"]}
         if e["date"] in stats:
-            n, v, q, al, title = stats[e["date"]]
+            n, v, q, al, title, zs, k = stats[e["date"]]
             row.update({"n": n, "v": v, "q": q, "al": al})
+            if zs:  # News Bites：RSS 的中文是一大段混著英文，改用每則新聞的中文標題
+                row["zh"] = zs
+            if k:
+                row["k"] = k
         index.append(row)
     (data / "index.json").write_text(json.dumps(
         {"updated": (datetime.utcnow() + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M"),

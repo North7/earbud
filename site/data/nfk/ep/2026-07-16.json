@@ -1,10 +1,12 @@
 {
  "date": "2026-07-16",
- "title": "Boy Wins Taiwan’s First Skateboarding Medal",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122859917/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-15%2Ff707bb68-8cf6-cbcb-b76d-763380221645.mp3",
  "dur": 338,
  "zh": "一名十一歲的台灣小男孩在亞洲錦標賽獲得了滑板銀牌！",
  "en": "Taiwan has a new champion! He is a skateboarder. He won a silver medal! And he is eleven years old!",
+ "rssTitle": "Boy Wins Taiwan’s First Skateboarding Medal",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260715NK.mp3",
+ "title": "Boy Wins Taiwan’s First Skateboarding Medal",
  "story": [
   {
    "paras": [
@@ -108,131 +110,104 @@
     ],
     [
      "Go, Team Taiwan!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "來自台灣的男孩，榮獲亞洲滑板錦標賽第二名。"
-  },
-  {
-   "paras": [
-    [
-     "1. one more time 再一次。"
-    ],
-    [
-     "Hurry up! 趕快!",
-     "The game is about to start! 比賽就要開始了!"
-    ],
-    [
-     "I know.",
-     "I just need to tie my shoes one more time.我知道，我只是需要再綁一次鞋帶。"
-    ],
-    [
-     "2. this time 這一次。"
-    ],
-    [
-     "Believe me, your shoes look perfect.想信我，你的鞋子很完美了。"
-    ],
-    [
-     "There, this time they are really perfect.好了，這次它真的完美了。"
-    ],
-    [
-     "3. gold medal 金牌。"
-    ],
-    [
-     "Now, we are playing against the Shark team, right? 現在我們的對手是鯊魚隊，對吧?"
-    ],
-    [
-     "Yeah, and if we win, we’ll get the gold medal.對，假如我們贏就拿金牌。"
-    ],
-    [
-     "4. start 開始。"
-    ],
-    [
-     "What do you plan to do with the medal? 你準備拿那個牌子做什麼?"
-    ],
-    [
-     "I’ll start calling myself “Champion”! 我會開始叫自己[冠軍]!"
-    ],
-    [
-     "你喜歡體育競賽嗎? one more time再一次 this time這一次 gold medal金牌 start開始"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How old is the boy?"
-    ],
-    [
-     "a. five"
-    ],
-    [
-     "b. seven"
-    ],
-    [
-     "c. eleven"
-    ],
-    [
-     "2.",
-     "Where were the boy and his dad skiing?"
-    ],
-    [
-     "a.",
-     "Taiwan"
-    ],
-    [
-     "b.",
-     "Japan"
-    ],
-    [
-     "c.",
-     "China"
-    ],
-    [
-     "3.",
-     "Where did the team go?"
-    ],
-    [
-     "a.",
-     "The Taiwan Skateboarding Championships"
-    ],
-    [
-     "b.",
-     "The World Skateboarding Championships"
-    ],
-    [
-     "c.",
-     "The Asian Skateboarding Championships"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "來自台灣的男孩，榮獲亞洲滑板錦標賽第二名。",
+  "items": [
+   {
+    "word": "one more time",
+    "zh": "再一次",
+    "ex": [
+     {
+      "en": "Hurry up!",
+      "zh": "趕快! The game is about to start! 比賽就要開始了!"
+     },
+     {
+      "en": "I know. I just need to tie my shoes one more time.",
+      "zh": "我知道，我只是需要再綁一次鞋帶。"
+     }
+    ]
+   },
+   {
+    "word": "this time",
+    "zh": "這一次",
+    "ex": [
+     {
+      "en": "Believe me, your shoes look perfect.",
+      "zh": "想信我，你的鞋子很完美了。"
+     },
+     {
+      "en": "There, this time they are really perfect.",
+      "zh": "好了，這次它真的完美了。"
+     }
+    ]
+   },
+   {
+    "word": "gold medal",
+    "zh": "金牌",
+    "ex": [
+     {
+      "en": "Now, we are playing against the Shark team, right?",
+      "zh": "現在我們的對手是鯊魚隊，對吧?"
+     },
+     {
+      "en": "Yeah, and if we win, we’ll get the gold medal.",
+      "zh": "對，假如我們贏就拿金牌。"
+     }
+    ]
+   },
+   {
+    "word": "start",
+    "zh": "開始",
+    "ex": [
+     {
+      "en": "What do you plan to do with the medal?",
+      "zh": "你準備拿那個牌子做什麼?"
+     },
+     {
+      "en": "I’ll start calling myself “Champion”!",
+      "zh": "我會開始叫自己[冠軍]!"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡體育競賽嗎? one more time再一次 this time這一次 gold medal金牌 start開始"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Boy Wins Taiwan’s First Skateboarding Medal",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260715NK.mp3"
+ "quiz": [
+  {
+   "q": "How old is the boy?",
+   "opts": [
+    "five",
+    "seven",
+    "eleven"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where were the boy and his dad skiing?",
+   "opts": [
+    "Taiwan",
+    "Japan",
+    "China"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where did the team go?",
+   "opts": [
+    "The Taiwan Skateboarding Championships",
+    "The World Skateboarding Championships",
+    "The Asian Skateboarding Championships"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

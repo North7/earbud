@@ -1,10 +1,12 @@
 {
  "date": "2025-10-02",
- "title": "The Moon Shakes!",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/109055177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-1%2Feb3df745-6a19-dd0e-0687-6efcae848dec.mp3",
  "dur": 317,
  "zh": "發生地震的時候，我們腳下的地球震動。那月震呢? 沒錯，就是月球的地面發生震動!",
  "en": "What happens in an earthquake? Under our feet, the ground shakes - on the Earth! What about moonquakes? Yup, the ground shakes on the moon!",
+ "rssTitle": "The Moon Shakes!",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251001NK.mp3",
+ "title": "The Moon Shakes!",
  "story": [
   {
    "paras": [
@@ -100,165 +102,140 @@
     [
      "little smaller.",
      "And they shake the moon!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "地球有地震，月球也有月震，而且是熱脹冷縮造成的。"
-  },
-  {
-   "paras": [
-    [
-     "1. earthquake 地震"
-    ],
-    [
-     "What's that? 那是什麼?"
-    ],
-    [
-     "Oh no, it's an earthquake! 糟糕，是地震!"
-    ],
-    [
-     "Should we run? 我們應該跑嗎?"
-    ],
-    [
-     "No, let's hide under the table. 不，來躲到桌子底下。"
-    ],
-    [
-     "2. bigger 更大的"
-    ],
-    [
-     "Wow, this one is big! 哇，這個地震好大!"
-    ],
-    [
-     "And it's getting bigger! 還更大了。"
-    ],
-    [
-     "I wonder what's happening. 我想知道發生了什麼事。"
-    ],
-    [
-     "3. year 年"
-    ],
-    [
-     "The TV says it's the biggest earthquake in ten years."
-    ]
-   ],
-   "zh": "電視上說這是十年來最大的地震。"
-  },
-  {
-   "paras": [
-    [
-     "It's certainly very scary. 真的很嚇人。"
-    ],
-    [
-     "4. shake 震動"
-    ],
-    [
-     "My books are all on the floor! 我的書都掉到地上了。"
-    ],
-    [
-     "It must be because of the shaking.一定是因為震動的關係。"
-    ]
-   ],
-   "zh": "I was shaking for sure.我剛剛是真的在發抖。"
-  },
-  {
-   "paras": [
-    [
-     "Let's read the vocabulary together."
-    ],
-    [
-     "earthquake地震"
-    ]
-   ],
-   "zh": "bigger更大的"
-  },
-  {
-   "paras": [
-    [
-     "year年"
-    ],
-    [
-     "shake震動"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What happens when the moon gets very hot?"
-    ],
-    [
-     "a.",
-     "It gets bigger."
-    ],
-    [
-     "b.",
-     "It gets smaller."
-    ],
-    [
-     "c.",
-     "It shakes."
-    ],
-    [
-     "2.",
-     "When is the moon very cold?"
-    ],
-    [
-     "a.",
-     "In the morning"
-    ],
-    [
-     "b.",
-     "All day"
-    ],
-    [
-     "c.",
-     "At night"
-    ],
-    [
-     "3.",
-     "What makes the very small moonquakes happen?"
-    ],
-    [
-     "a.",
-     "Earthquakes"
-    ],
-    [
-     "b.",
-     "A rocket part"
-    ],
-    [
-     "c.",
-     "Our feet"
-    ],
-    [
-     "Answers:"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. c"
-    ],
-    [
-     "3. b"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "地球有地震，月球也有月震，而且是熱脹冷縮造成的。",
+  "items": [
+   {
+    "word": "earthquake",
+    "zh": "地震",
+    "ex": [
+     {
+      "en": "What's that?",
+      "zh": "那是什麼?"
+     },
+     {
+      "en": "Oh no, it's an earthquake!",
+      "zh": "糟糕，是地震!"
+     },
+     {
+      "en": "Should we run?",
+      "zh": "我們應該跑嗎?"
+     },
+     {
+      "en": "No, let's hide under the table.",
+      "zh": "不，來躲到桌子底下。"
+     }
+    ]
+   },
+   {
+    "word": "bigger",
+    "zh": "更大的",
+    "ex": [
+     {
+      "en": "Wow, this one is big!",
+      "zh": "哇，這個地震好大!"
+     },
+     {
+      "en": "And it's getting bigger!",
+      "zh": "還更大了。"
+     },
+     {
+      "en": "I wonder what's happening.",
+      "zh": "我想知道發生了什麼事。"
+     }
+    ]
+   },
+   {
+    "word": "year",
+    "zh": "年",
+    "ex": [
+     {
+      "en": "The TV says it's the biggest earthquake in ten years.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "電視上說這是十年來最大的地震。"
+     },
+     {
+      "en": "It's certainly very scary.",
+      "zh": "真的很嚇人。"
+     }
+    ]
+   },
+   {
+    "word": "shake",
+    "zh": "震動",
+    "ex": [
+     {
+      "en": "My books are all on the floor!",
+      "zh": "我的書都掉到地上了。"
+     },
+     {
+      "en": "It must be because of the shaking.",
+      "zh": "一定是因為震動的關係。"
+     },
+     {
+      "en": "I was shaking for sure.",
+      "zh": "我剛剛是真的在發抖。"
+     },
+     {
+      "en": "Let's read the vocabulary together.",
+      "zh": ""
+     },
+     {
+      "en": "earthquake",
+      "zh": "地震"
+     },
+     {
+      "en": "bigger",
+      "zh": "更大的"
+     },
+     {
+      "en": "year",
+      "zh": "年"
+     },
+     {
+      "en": "shake",
+      "zh": "震動"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "The Moon Shakes!",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251001NK.mp3"
+ "quiz": [
+  {
+   "q": "What happens when the moon gets very hot?",
+   "opts": [
+    "It gets bigger.",
+    "It gets smaller.",
+    "It shakes."
+   ],
+   "a": 0
+  },
+  {
+   "q": "When is the moon very cold?",
+   "opts": [
+    "In the morning",
+    "All day",
+    "At night"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What makes the very small moonquakes happen?",
+   "opts": [
+    "Earthquakes",
+    "A rocket part",
+    "Our feet"
+   ],
+   "a": 1
+  }
+ ],
+ "show": "nfk"
 }

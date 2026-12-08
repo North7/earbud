@@ -1,10 +1,12 @@
 {
  "date": "2026-05-20",
- "title": "A Temple Goes on a Ride",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/120220686/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-19%2F04a4b3db-10e7-c01a-7952-304f74532b1c.mp3",
  "dur": 336,
  "zh": "台灣有各式各樣的寺廟。寺廟有大有小，有新有舊，有在市區的也有在山林間的。",
  "en": "Taiwan has all kinds of temples. It has big temples and small temples. It has old temples. It has temples in cities. It has temples in the mountains. And there, they stay.",
+ "rssTitle": "A Temple Goes on a Ride",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260519NK.mp3",
+ "title": "A Temple Goes on a Ride",
  "story": [
   {
    "paras": [
@@ -108,8 +110,73 @@
   }
  ],
  "vocab": {
-  "intro": "新竹這座廟宇，是先在屏東製造它的各個部分，再運到當地蓋起來。1) build 建造。Would you help me build my doll house this weekend? 你這周末能不能幫我做娃娃屋?Again? You’re still not done with it? 又要嗎?你還沒有做好?2) make sure 確定。No, I want to make sure everything is perfect. 沒有，我要確定一切都很完美!But you started building it last year! 但是你從去年就開始做了!3) slowly 緩慢地。Yeah, I’m doing it very slowly. 對，我很慢很慢的做。Your dolls will be old by the time the house is finished! 等你的娃娃屋完成，你的娃娃都老了!4) put together 組裝。Ha ha, very funny! 很好笑! Luckily, my dolls never grow old. 還好我的娃娃會永保青春。Alright, I’ll go and put the parts together on Sunday. 好吧，我星期天去把零件拼好。Let’s read the words.build 建造 make sure 確定 slowly 緩慢地 put together 組裝",
-  "items": []
+  "intro": "新竹這座廟宇，是先在屏東製造它的各個部分，再運到當地蓋起來。",
+  "items": [
+   {
+    "word": "build",
+    "zh": "建造",
+    "ex": [
+     {
+      "en": "Would you help me build my doll house this weekend?",
+      "zh": "你這周末能不能幫我做娃娃屋?"
+     },
+     {
+      "en": "Again? You’re still not done with it?",
+      "zh": "又要嗎?你還沒有做好?"
+     }
+    ]
+   },
+   {
+    "word": "make sure",
+    "zh": "確定",
+    "ex": [
+     {
+      "en": "No, I want to make sure everything is perfect.",
+      "zh": "沒有，我要確定一切都很完美!"
+     },
+     {
+      "en": "But you started building it last year!",
+      "zh": "但是你從去年就開始做了!"
+     }
+    ]
+   },
+   {
+    "word": "slowly",
+    "zh": "緩慢地",
+    "ex": [
+     {
+      "en": "Yeah, I’m doing it very slowly.",
+      "zh": "對，我很慢很慢的做。"
+     },
+     {
+      "en": "Your dolls will be old by the time the house is finished!",
+      "zh": "等你的娃娃屋完成，你的娃娃都老了!"
+     }
+    ]
+   },
+   {
+    "word": "put together",
+    "zh": "組裝",
+    "ex": [
+     {
+      "en": "Ha ha, very funny!",
+      "zh": "很好笑! Luckily, my dolls never grow old. 還好我的娃娃會永保青春。"
+     },
+     {
+      "en": "Alright, I’ll go and put the parts together on Sunday.",
+      "zh": "好吧，我星期天去把零件拼好。"
+     },
+     {
+      "en": "Let’s read the words.",
+      "zh": ""
+     },
+     {
+      "en": "build",
+      "zh": "建造 make sure 確定 slowly 緩慢地 put together 組裝"
+     }
+    ]
+   }
+  ]
  },
  "quiz": [
   {
@@ -140,6 +207,5 @@
    "a": 1
   }
  ],
- "rssTitle": "A Temple Goes on a Ride",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260519NK.mp3"
+ "show": "nfk"
 }

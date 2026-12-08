@@ -1,10 +1,12 @@
 {
  "date": "2025-06-06",
- "title": "A Very Important Place You Don't Know About",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/103703753/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-5%2Fb90a5ead-b7e0-ca4c-0ce8-4ea4f8292467.mp3",
  "dur": 313,
  "zh": "海草長在照得到陽光的海底，可能是有 50 公尺深的海中央!",
  "en": "Seagrass grows in the ocean. It grows where the bottom of the ocean gets some sunlight. That's up to fifty meters deep. Seagrass fields can grow in the middle of the ocean!",
+ "rssTitle": "A Very Important Place You Don't Know About",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250605NK.mp3",
+ "title": "A Very Important Place You Don't Know About",
  "story": [
   {
    "paras": [
@@ -97,147 +99,120 @@
     [
      "needs to be healthy.",
      "What can we do to help it?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "這塊海草生長地，範圍比台灣還大。"
-  },
-  {
-   "paras": [
-    [
-     "1) dolphin 海豚。"
-    ],
-    [
-     "A friend of mine saw dolphins yesterday! 我一個朋友昨天看到海豚!"
-    ],
-    [
-     "That's awesome! 真驚人!"
-    ],
-    [
-     "Where did he see them? 他在哪裡看到的?"
-    ],
-    [
-     "Somewhere northeast of Keelung Harbor. 基隆港東北方某個地方。"
-    ],
-    [
-     "2) sea 大海。"
-    ],
-    [
-     "Out on the sea? 在外海嗎?"
-    ],
-    [
-     "Yeah, he was sailing when they showed up. 對，海豚出現時他正在駕帆船。"
-    ],
-    [
-     "Wow, your friend is living the dream life! 哇，你的朋友過夢幻的生活!"
-    ],
-    [
-     "3) fish 釣魚。"
-    ],
-    [
-     "Yeah, sometimes he goes fishing on his boat too. 有時候他還駕船去釣魚。"
-    ],
-    [
-     "Tell him to save me a seat on that boat! 告訴他幫我在船上留個位子。"
-    ],
-    [
-     "4) bigger 更大的"
-    ],
-    [
-     "His boat is not much bigger than your bathtub. 他的船沒有比你的澡缸大多少。"
-    ],
-    [
-     "I don't care.",
-     "I want to see dolphins. 我不在乎，我要看海豚。"
-    ]
-   ],
-   "zh": "今天的單字很容易記。"
-  },
-  {
-   "paras": [
-    [
-     "dolphin海豚 sea大海 fish釣魚 bigger更大的"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where is the Saya de Malha Bank?"
-    ],
-    [
-     "a.",
-     "In an ocean"
-    ],
-    [
-     "b.",
-     "In Taiwan"
-    ],
-    [
-     "c.",
-     "In Sri Lanka"
-    ],
-    [
-     "2.",
-     "What grows on the Saya de Malha Bank?"
-    ],
-    [
-     "a.",
-     "Carbon"
-    ],
-    [
-     "b.",
-     "Seagrass"
-    ],
-    [
-     "c.",
-     "Monsters"
-    ],
-    [
-     "3.",
-     "What is hurting the Saya de Malha Bank?"
-    ],
-    [
-     "a.",
-     "People"
-    ],
-    [
-     "b.",
-     "Water"
-    ],
-    [
-     "c.",
-     "Animals"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. a"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "這塊海草生長地，範圍比台灣還大。",
+  "items": [
+   {
+    "word": "dolphin",
+    "zh": "海豚",
+    "ex": [
+     {
+      "en": "A friend of mine saw dolphins yesterday!",
+      "zh": "我一個朋友昨天看到海豚!"
+     },
+     {
+      "en": "That's awesome!",
+      "zh": "真驚人!"
+     },
+     {
+      "en": "Where did he see them?",
+      "zh": "他在哪裡看到的?"
+     },
+     {
+      "en": "Somewhere northeast of Keelung Harbor.",
+      "zh": "基隆港東北方某個地方。"
+     }
+    ]
+   },
+   {
+    "word": "sea",
+    "zh": "大海",
+    "ex": [
+     {
+      "en": "Out on the sea?",
+      "zh": "在外海嗎?"
+     },
+     {
+      "en": "Yeah, he was sailing when they showed up.",
+      "zh": "對，海豚出現時他正在駕帆船。"
+     },
+     {
+      "en": "Wow, your friend is living the dream life!",
+      "zh": "哇，你的朋友過夢幻的生活!"
+     }
+    ]
+   },
+   {
+    "word": "fish",
+    "zh": "釣魚",
+    "ex": [
+     {
+      "en": "Yeah, sometimes he goes fishing on his boat too.",
+      "zh": "有時候他還駕船去釣魚。"
+     },
+     {
+      "en": "Tell him to save me a seat on that boat!",
+      "zh": "告訴他幫我在船上留個位子。"
+     }
+    ]
+   },
+   {
+    "word": "bigger",
+    "zh": "更大的",
+    "ex": [
+     {
+      "en": "His boat is not much bigger than your bathtub.",
+      "zh": "他的船沒有比你的澡缸大多少。"
+     },
+     {
+      "en": "I don't care. I want to see dolphins.",
+      "zh": "我不在乎，我要看海豚。"
+     },
+     {
+      "en": "",
+      "zh": "今天的單字很容易記。"
+     },
+     {
+      "en": "dolphin",
+      "zh": "海豚 sea大海 fish釣魚 bigger更大的"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "A Very Important Place You Don't Know About",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250605NK.mp3"
+ "quiz": [
+  {
+   "q": "Where is the Saya de Malha Bank?",
+   "opts": [
+    "In an ocean",
+    "In Taiwan",
+    "In Sri Lanka"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What grows on the Saya de Malha Bank?",
+   "opts": [
+    "Carbon",
+    "Seagrass",
+    "Monsters"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What is hurting the Saya de Malha Bank?",
+   "opts": [
+    "People",
+    "Water",
+    "Animals"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

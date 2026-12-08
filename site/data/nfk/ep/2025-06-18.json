@@ -1,10 +1,12 @@
 {
  "date": "2025-06-18",
- "title": "AI Helping Teachers in Taiwan",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/104255942/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-17%2F03136ea1-53fe-ed66-d327-ef1aa62a5f0d.mp3",
  "dur": 309,
  "zh": "大家每天用 AI 寫文章、做圖片或找資料，很快地，新北跟新竹的老師也會用 AI 幫忙 !",
  "en": "People use AI every day. It writes words and makes pictures. It finds information online. And soon, it will help teachers in New Taipei City and Hsinchu City!",
+ "rssTitle": "AI Helping Teachers in Taiwan",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250617NK.mp3",
+ "title": "AI Helping Teachers in Taiwan",
  "story": [
   {
    "paras": [
@@ -92,148 +94,116 @@
    "paras": [
     [
      "Soon, AI may change teaching and learning!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "人工智慧是老師的得力助手，可以幫忙準備教材。"
-  },
-  {
-   "paras": [
-    [
-     "1. teacher 老師。"
-    ]
-   ],
-   "zh": "I love AI! 我愛人工智慧!"
-  },
-  {
-   "paras": [
-    [
-     "It's like having a teacher that never sleeps. 就好像有個從來不睡覺的老師。"
-    ],
-    [
-     "I agree.",
-     "It's so useful! 我同意，它真有用。"
-    ]
-   ],
-   "zh": "2. fast 快速的。"
-  },
-  {
-   "paras": [
-    [
-     "I ask my AI all kinds of questions. 我問人工智慧各種問題。"
-    ],
-    [
-     "And it gives answers very fast! 它很快就給答案!"
-    ],
-    [
-     "3. language 語言。"
-    ],
-    [
-     "I even used it to learn a new language! 我甚至用它學新的語言。"
-    ],
-    [
-     "Korean. 韓語。"
-    ],
-    [
-     "I wanted to understand Korean TV dramas better. 我想更懂韓劇。"
-    ],
-    [
-     "4. learn 學習。"
-    ],
-    [
-     "How much have you learned so far? 你到目前學了多少了?"
-    ],
-    [
-     "Probably just enough to order food at a restaurant. 可能只夠在餐廳裡點菜。"
-    ]
-   ],
-   "zh": "你是怎麼用AI的呢? 請來跟我一起讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "teacher老師 fast快速的 language語言 learn學習"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Which cities are working together to teach teachers?"
-    ],
-    [
-     "a.",
-     "Hsinchu and Taipei"
-    ],
-    [
-     "b.",
-     "New Taipei and Taipei"
-    ],
-    [
-     "c.",
-     "New Taipei and Hsinchu"
-    ],
-    [
-     "2.",
-     "What do the cities want teachers to do?"
-    ],
-    [
-     "a.",
-     "Make a language"
-    ],
-    [
-     "b.",
-     "Use AI"
-    ],
-    [
-     "c.",
-     "Like culture"
-    ],
-    [
-     "3.",
-     "What do the cities want Indigenous students to learn?"
-    ],
-    [
-     "a.",
-     "Making pictures"
-    ],
-    [
-     "b.",
-     "AI"
-    ],
-    [
-     "c.",
-     "Their languages and cultures"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "人工智慧是老師的得力助手，可以幫忙準備教材。",
+  "items": [
+   {
+    "word": "teacher",
+    "zh": "老師",
+    "ex": [
+     {
+      "en": "I love AI!",
+      "zh": "我愛人工智慧!"
+     },
+     {
+      "en": "It's like having a teacher that never sleeps.",
+      "zh": "就好像有個從來不睡覺的老師。"
+     },
+     {
+      "en": "I agree. It's so useful!",
+      "zh": "我同意，它真有用。"
+     }
+    ]
+   },
+   {
+    "word": "fast",
+    "zh": "快速的",
+    "ex": [
+     {
+      "en": "I ask my AI all kinds of questions.",
+      "zh": "我問人工智慧各種問題。"
+     },
+     {
+      "en": "And it gives answers very fast!",
+      "zh": "它很快就給答案!"
+     }
+    ]
+   },
+   {
+    "word": "language",
+    "zh": "語言",
+    "ex": [
+     {
+      "en": "I even used it to learn a new language!",
+      "zh": "我甚至用它學新的語言。"
+     },
+     {
+      "en": "Korean.",
+      "zh": "韓語。"
+     },
+     {
+      "en": "I wanted to understand Korean TV dramas better.",
+      "zh": "我想更懂韓劇。"
+     }
+    ]
+   },
+   {
+    "word": "learn",
+    "zh": "學習",
+    "ex": [
+     {
+      "en": "How much have you learned so far?",
+      "zh": "你到目前學了多少了?"
+     },
+     {
+      "en": "Probably just enough to order food at a restaurant.",
+      "zh": "可能只夠在餐廳裡點菜。"
+     },
+     {
+      "en": "",
+      "zh": "你是怎麼用AI的呢? 請來跟我一起讀單字。"
+     },
+     {
+      "en": "teacher",
+      "zh": "老師 fast快速的 language語言 learn學習"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "AI Helping Teachers in Taiwan",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250617NK.mp3"
+ "quiz": [
+  {
+   "q": "Which cities are working together to teach teachers?",
+   "opts": [
+    "Hsinchu and Taipei",
+    "New Taipei and Taipei",
+    "New Taipei and Hsinchu"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What do the cities want teachers to do?",
+   "opts": [
+    "Make a language",
+    "Use AI",
+    "Like culture"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do the cities want Indigenous students to learn?",
+   "opts": [
+    "Making pictures",
+    "AI",
+    "Their languages and cultures"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

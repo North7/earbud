@@ -1,10 +1,12 @@
 {
  "date": "2025-12-23",
- "title": "Man Pulls Tons with His Teeth",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/112978431/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-22%2Ff1fc4cfe-bfbc-189d-646e-d5e58a45c6c1.mp3",
  "dur": 325,
  "zh": "在埃及有一個超級強壯的男人。他可以用牙齒拖動一列 279 噸重的火車！",
  "en": "There's a very strong man in Egypt. He pulled a 279-ton train. He used his teeth to pull it!",
+ "rssTitle": "Man Pulls Tons with His Teeth",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251222NK.mp3",
+ "title": "Man Pulls Tons with His Teeth",
  "story": [
   {
    "paras": [
@@ -92,150 +94,124 @@
     ],
     [
      "man with strong teeth pull next?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "埃及這位大力士喜歡挑戰自己的牙齒和力氣。"
-  },
-  {
-   "paras": [
-    [
-     "1. strong 強壯的。"
-    ],
-    [
-     "I've made a decision. 我做了一個決定。"
-    ],
-    [
-     "I'll only eat food that makes me strong. 我將只吃會讓我強壯的食物。"
-    ],
-    [
-     "2. egg 雞蛋。"
-    ],
-    [
-     "Oh, like what?",
-     "Magic beans? 比如說什麼，魔術豆嗎?"
-    ],
-    [
-     "No, chicken and eggs. 不是，雞肉跟雞蛋。"
-    ],
-    [
-     "Don't forget fish. 別忘了吃魚。"
-    ],
-    [
-     "3. every day 每天。"
-    ],
-    [
-     "You're right, fish too. 你說得對，也要吃魚。"
-    ],
-    [
-     "So do you plan to eat them every day? 所以你打算每天都吃那些?"
-    ],
-    [
-     "Of course. 當然。"
-    ],
-    [
-     "4. together 在一起。"
-    ],
-    [
-     "And we'll also exercise together.我們也要一起做運動。"
-    ],
-    [
-     "Wait, you mean you and I together? 等一等? 你跟我一起?"
-    ],
-    [
-     "Yeah, don't you want to get strong? 對啊，你不想變強壯嗎?"
-    ],
-    [
-     "No, I hate exercising! 不想! 我討厭運動。"
-    ]
-   ],
-   "zh": "我們來讀讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "strong強壯的 egg雞蛋 every day每天 together在一起"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What do kids call the man?"
-    ],
-    [
-     "a.",
-     "Big Man"
-    ],
-    [
-     "b.",
-     "Strong Man"
-    ],
-    [
-     "c.",
-     "Amazing Man"
-    ],
-    [
-     "2.",
-     "How heavy was one of the ships?"
-    ],
-    [
-     "a.",
-     "100 tons"
-    ],
-    [
-     "b.",
-     "700 tons"
-    ],
-    [
-     "c.",
-     "1,150 tons"
-    ],
-    [
-     "3.",
-     "What did the man eat twelve of every day?"
-    ],
-    [
-     "a.",
-     "Eggs"
-    ],
-    [
-     "b.",
-     "Chickens"
-    ],
-    [
-     "c.",
-     "Fish"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "埃及這位大力士喜歡挑戰自己的牙齒和力氣。",
+  "items": [
+   {
+    "word": "strong",
+    "zh": "強壯的",
+    "ex": [
+     {
+      "en": "I've made a decision.",
+      "zh": "我做了一個決定。"
+     },
+     {
+      "en": "I'll only eat food that makes me strong.",
+      "zh": "我將只吃會讓我強壯的食物。"
+     }
+    ]
+   },
+   {
+    "word": "egg",
+    "zh": "雞蛋",
+    "ex": [
+     {
+      "en": "Oh, like what? Magic beans?",
+      "zh": "比如說什麼，魔術豆嗎?"
+     },
+     {
+      "en": "No, chicken and eggs.",
+      "zh": "不是，雞肉跟雞蛋。"
+     },
+     {
+      "en": "Don't forget fish.",
+      "zh": "別忘了吃魚。"
+     }
+    ]
+   },
+   {
+    "word": "every day",
+    "zh": "每天",
+    "ex": [
+     {
+      "en": "You're right, fish too.",
+      "zh": "你說得對，也要吃魚。"
+     },
+     {
+      "en": "So do you plan to eat them every day?",
+      "zh": "所以你打算每天都吃那些?"
+     },
+     {
+      "en": "Of course.",
+      "zh": "當然。"
+     }
+    ]
+   },
+   {
+    "word": "together",
+    "zh": "在一起",
+    "ex": [
+     {
+      "en": "And we'll also exercise together.",
+      "zh": "我們也要一起做運動。"
+     },
+     {
+      "en": "Wait, you mean you and I together?",
+      "zh": "等一等? 你跟我一起?"
+     },
+     {
+      "en": "Yeah, don't you want to get strong?",
+      "zh": "對啊，你不想變強壯嗎?"
+     },
+     {
+      "en": "No, I hate exercising!",
+      "zh": "不想! 我討厭運動。"
+     },
+     {
+      "en": "",
+      "zh": "我們來讀讀單字。"
+     },
+     {
+      "en": "strong",
+      "zh": "強壯的 egg雞蛋 every day每天 together在一起"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Man Pulls Tons with His Teeth",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20251222NK.mp3"
+ "quiz": [
+  {
+   "q": "What do kids call the man?",
+   "opts": [
+    "Big Man",
+    "Strong Man",
+    "Amazing Man"
+   ],
+   "a": 1
+  },
+  {
+   "q": "How heavy was one of the ships?",
+   "opts": [
+    "100 tons",
+    "700 tons",
+    "1,150 tons"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What did the man eat twelve of every day?",
+   "opts": [
+    "Eggs",
+    "Chickens",
+    "Fish"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }

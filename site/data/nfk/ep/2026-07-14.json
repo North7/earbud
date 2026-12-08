@@ -1,10 +1,12 @@
 {
  "date": "2026-07-14",
- "title": "A VERY Hungry Ghost Festival",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/122756705/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-13%2F068bf1a5-89ad-d034-f94d-8b9110ba0b7b.mp3",
  "dur": 339,
  "zh": "台灣很多地方都會過中元節。 他大概有超過兩千多年的歷史。每年的中元節，大家會緬懷過世的親人。",
  "en": "Every year, Taiwan has many Hungry Ghost festivals. It’s a very big, very old festival. Some say it’s more than two thousand years old! People honor the ghosts of family and friends who died.",
+ "rssTitle": "A VERY Hungry Ghost Festival",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260713NK.mp3",
+ "title": "A VERY Hungry Ghost Festival",
  "story": [
   {
    "paras": [
@@ -102,140 +104,108 @@
    "paras": [
     [
      "This year, you can also honor the ghosts during the Hungry Ghost Festival."
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "中元節是重要的民俗節日，今年落在九月六號。"
-  },
-  {
-   "paras": [
-    [
-     "1. die 死亡。"
-    ],
-    [
-     "I’m so hungry I could die.我快餓死了。"
-    ],
-    [
-     "Careful, if you die, you’ll come back as a ghost. 小心哦，你假如真的死了，會變成鬼回來。"
-    ],
-    [
-     "At least ghosts don’t get hungry. 至少做鬼不挨餓。"
-    ],
-    [
-     "2. hungry 飢餓的。"
-    ],
-    [
-     "From what I heard, they do. 我聽到的是他們也會餓。That’s why we have the Hungry Ghost"
-    ]
-   ],
-   "zh": "Festival. 這是為什麼我們有餓鬼節。"
-  },
-  {
-   "paras": [
-    [
-     "That’s the English name.那是英文名字。"
-    ],
-    [
-     "3. food 食物。"
-    ],
-    [
-     "It’s called the Zhongyuan Festival in Chinese. 中文叫做中元節。"
-    ],
-    [
-     "But you offer food to the spirits that day, right? 但是那一天你會拿食物祭拜亡靈，對吧?"
-    ],
-    [
-     "4. friend 朋友。"
-    ],
-    [
-     "Yes.",
-     "Rice, fruit and chicken.對，有米飯，水果，還有雞。 Ghosts have friends, too.鬼也是有朋友的。"
-    ]
-   ],
-   "zh": "我們一起來讀單字。die死亡 hungry飢餓的 food食物 friend朋友"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "How old do some say the Hungry Ghost Festival is?"
-    ],
-    [
-     "a.",
-     "More than 200 years old"
-    ],
-    [
-     "b.",
-     "More than 2,000 years old"
-    ],
-    [
-     "c.",
-     "More than 200,000 years old"
-    ],
-    [
-     "2.",
-     "Where is Taiwan’s biggest Hungry Ghost Festival?"
-    ],
-    [
-     "a.",
-     "Keelung"
-    ],
-    [
-     "b.",
-     "Chiayi"
-    ],
-    [
-     "c.",
-     "Jiadong"
-    ],
-    [
-     "3.",
-     "What helps the Hungry Ghosts go home?"
-    ],
-    [
-     "a.",
-     "Time"
-    ],
-    [
-     "b.",
-     "Food"
-    ],
-    [
-     "c.",
-     "Lanterns"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "中元節是重要的民俗節日，今年落在九月六號。",
+  "items": [
+   {
+    "word": "die",
+    "zh": "死亡",
+    "ex": [
+     {
+      "en": "I’m so hungry I could die.",
+      "zh": "我快餓死了。"
+     },
+     {
+      "en": "Careful, if you die, you’ll come back as a ghost.",
+      "zh": "小心哦，你假如真的死了，會變成鬼回來。"
+     },
+     {
+      "en": "At least ghosts don’t get hungry.",
+      "zh": "至少做鬼不挨餓。"
+     }
+    ]
+   },
+   {
+    "word": "hungry",
+    "zh": "飢餓的",
+    "ex": [
+     {
+      "en": "From what I heard, they do.",
+      "zh": "我聽到的是他們也會餓。That’s why we have the Hungry Ghost"
+     },
+     {
+      "en": "Festival.",
+      "zh": "這是為什麼我們有餓鬼節。"
+     },
+     {
+      "en": "That’s the English name.",
+      "zh": "那是英文名字。"
+     }
+    ]
+   },
+   {
+    "word": "food",
+    "zh": "食物",
+    "ex": [
+     {
+      "en": "It’s called the Zhongyuan Festival in Chinese.",
+      "zh": "中文叫做中元節。"
+     },
+     {
+      "en": "But you offer food to the spirits that day, right?",
+      "zh": "但是那一天你會拿食物祭拜亡靈，對吧?"
+     }
+    ]
+   },
+   {
+    "word": "friend",
+    "zh": "朋友",
+    "ex": [
+     {
+      "en": "Yes. Rice, fruit and chicken.",
+      "zh": "對，有米飯，水果，還有雞。 Ghosts have friends, too.鬼也是有朋友的。"
+     },
+     {
+      "en": "",
+      "zh": "我們一起來讀單字。die死亡 hungry飢餓的 food食物 friend朋友"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "A VERY Hungry Ghost Festival",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260713NK.mp3"
+ "quiz": [
+  {
+   "q": "How old do some say the Hungry Ghost Festival is?",
+   "opts": [
+    "More than 200 years old",
+    "More than 2,000 years old",
+    "More than 200,000 years old"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is Taiwan’s biggest Hungry Ghost Festival?",
+   "opts": [
+    "Keelung",
+    "Chiayi",
+    "Jiadong"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What helps the Hungry Ghosts go home?",
+   "opts": [
+    "Time",
+    "Food",
+    "Lanterns"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

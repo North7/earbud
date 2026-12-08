@@ -1,10 +1,12 @@
 {
  "date": "2025-09-03",
- "title": "Boy Gets Stuck in Claw Machine",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/107692716/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-2%2Fc2a665f1-3ee5-cea1-5df8-e503b8c06344.mp3",
  "dur": 308,
  "zh": "I'm at an arcade! They have lots of driving games! But they make me carsick. 我人在遊樂場，這裡有好多賽車遊戲，但我會暈車。",
  "en": "",
+ "rssTitle": "Boy Gets Stuck in Claw Machine",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250902NK.mp3",
+ "title": "Boy Gets Stuck in Claw Machine",
  "story": [
   {
    "paras": [
@@ -105,151 +107,120 @@
     ],
     [
      "way… wish me luck!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "夾不到獎品的小男孩，乾脆爬進夾娃娃機的玻璃櫃裡。"
-  },
-  {
-   "paras": [
-    [
-     "1. prize 獎品。"
-    ],
-    [
-     "Wait, I want to play this one. 等一下，我要玩這個。"
-    ],
-    [
-     "You're such a child, Paz. 你真是個小孩。"
-    ],
-    [
-     "Look at all these prizes. 你看這些獎品。"
-    ],
-    [
-     "They are so much fun! 都很好玩呢。"
-    ],
-    [
-     "2. toy 玩具。"
-    ],
-    [
-     "They are just cheap toys. 它們都只是些便宜玩具。"
-    ],
-    [
-     "You're not still playing with toys, are you? 你沒有在玩玩具了吧?"
-    ],
-    [
-     "3. pick up 撿起來。"
-    ],
-    [
-     "I am.",
-     "And I like cheap toys. 我有，我喜歡便宜玩具。"
-    ],
-    [
-     "Now I have to pick up this car. 現在我一定要夾這個汽車。"
-    ],
-    [
-     "4. over there 在那裏。"
-    ],
-    [
-     "Oh no!",
-     "Why is it so hard? 糟糕，怎麼這麼難?"
-    ],
-    [
-     "Come on.",
-     "Let me buy you ice cream at the store over there."
-    ]
-   ],
-   "zh": "來吧，我請你到那邊店裡吃冰淇淋。你喜歡玩夾娃娃機嗎?"
-  },
-  {
-   "paras": [
-    [
-     "prize獎品"
-    ]
-   ],
-   "zh": "toy玩具"
-  },
-  {
-   "paras": [
-    [
-     "pick up撿起來"
-    ],
-    [
-     "over there在那裏"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What does a claw machine look like?"
-    ],
-    [
-     "A: A driving game"
-    ],
-    [
-     "B: Some candy"
-    ],
-    [
-     "C: A big glass box"
-    ],
-    [
-     "2.",
-     "What is always inside a claw machine?"
-    ],
-    [
-     "A: A boy"
-    ],
-    [
-     "B: A prize"
-    ],
-    [
-     "C: An arcade"
-    ],
-    [
-     "3.",
-     "When can the boy play the claw machine again?"
-    ],
-    [
-     "A: One week"
-    ],
-    [
-     "B: One month"
-    ],
-    [
-     "C: One year"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1.",
-     "C"
-    ],
-    [
-     "2.",
-     "B"
-    ],
-    [
-     "3.",
-     "C"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "夾不到獎品的小男孩，乾脆爬進夾娃娃機的玻璃櫃裡。",
+  "items": [
+   {
+    "word": "prize",
+    "zh": "獎品",
+    "ex": [
+     {
+      "en": "Wait, I want to play this one.",
+      "zh": "等一下，我要玩這個。"
+     },
+     {
+      "en": "You're such a child, Paz.",
+      "zh": "你真是個小孩。"
+     },
+     {
+      "en": "Look at all these prizes.",
+      "zh": "你看這些獎品。"
+     },
+     {
+      "en": "They are so much fun!",
+      "zh": "都很好玩呢。"
+     }
+    ]
+   },
+   {
+    "word": "toy",
+    "zh": "玩具",
+    "ex": [
+     {
+      "en": "They are just cheap toys.",
+      "zh": "它們都只是些便宜玩具。"
+     },
+     {
+      "en": "You're not still playing with toys, are you?",
+      "zh": "你沒有在玩玩具了吧?"
+     }
+    ]
+   },
+   {
+    "word": "pick up",
+    "zh": "撿起來",
+    "ex": [
+     {
+      "en": "I am. And I like cheap toys.",
+      "zh": "我有，我喜歡便宜玩具。"
+     },
+     {
+      "en": "Now I have to pick up this car.",
+      "zh": "現在我一定要夾這個汽車。"
+     }
+    ]
+   },
+   {
+    "word": "over there",
+    "zh": "在那裏",
+    "ex": [
+     {
+      "en": "Oh no! Why is it so hard?",
+      "zh": "糟糕，怎麼這麼難?"
+     },
+     {
+      "en": "Come on. Let me buy you ice cream at the store over there.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "來吧，我請你到那邊店裡吃冰淇淋。"
+     },
+     {
+      "en": "",
+      "zh": "你喜歡玩夾娃娃機嗎?"
+     },
+     {
+      "en": "prize",
+      "zh": "獎品"
+     },
+     {
+      "en": "toy",
+      "zh": "玩具"
+     },
+     {
+      "en": "pick up",
+      "zh": "撿起來"
+     },
+     {
+      "en": "over there",
+      "zh": "在那裏"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Boy Gets Stuck in Claw Machine",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250902NK.mp3"
+ "quiz": [
+  {
+   "q": "What does a claw machine look like? A: A driving game B: Some candy C: A big glass box",
+   "opts": [],
+   "a": 2
+  },
+  {
+   "q": "What is always inside a claw machine? A: A boy B: A prize C: An arcade",
+   "opts": [],
+   "a": 1
+  },
+  {
+   "q": "When can the boy play the claw machine again? A: One week B: One month C: One year",
+   "opts": [],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

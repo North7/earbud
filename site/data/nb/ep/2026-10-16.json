@@ -1,0 +1,387 @@
+{
+ "date": "2026-10-16",
+ "title": "Pet Care & Digestible Batteries",
+ "audio": "https://anchor.fm/s/fb3f6028/podcast/play/127505590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-15%2F9f5e868b-4c48-e6b1-fc1b-a4c6c643b5dd.mp3",
+ "dur": 520,
+ "zh": "",
+ "en": "Hello and welcome to another episode of News Bites! In today's news: Better training for pet care workers, and tiny batteries that can break down inside the body. And in today's News Flash, our word is: care.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Hello and welcome to another episode of News Bites!"
+    ],
+    [
+     "I'm Allie Highsmith."
+    ],
+    [
+     "And I'm Hope Ngo."
+    ],
+    [
+     "In today's news:"
+    ],
+    [
+     "Better training for pet care workers, and tiny batteries that can break down"
+    ],
+    [
+     "inside the body."
+    ],
+    [
+     "And in today's News Flash, our word is: care."
+    ],
+    [
+     "Keep on listening to find out more!"
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Who takes care of your pet when your family goes on vacation?"
+    ],
+    [
+     "Maybe a friend helps."
+    ],
+    [
+     "Or maybe your pet stays at a pet hotel."
+    ],
+    [
+     "People who work there need to know more than how to fill a food bowl."
+    ],
+    [
+     "They need to understand animals and their needs."
+    ],
+    [
+     "Now, the Ministry of Agriculture (農業部) is preparing new teaching materials"
+    ],
+    [
+     "for people who work in pet care."
+    ]
+   ],
+   "zh": "農業部正在編寫新的專業教材，希望改善寵物照護人員的訓練。",
+   "h": {
+    "en": "Taiwan Plans Better Training for Pet Care Workers",
+    "zh": "照顧寵物也需要專業訓練",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "According to the ministry, Taiwan's growing pet market needs more trained"
+    ],
+    [
+     "workers."
+    ],
+    [
+     "But different training programs don't always teach the same things."
+    ],
+    [
+     "Sometimes, their advice even conflicts (互相矛盾)."
+    ],
+    [
+     "One course might teach one method, while another teaches something different."
+    ],
+    [
+     "The ministry wants to give schools and training programs a shared set of"
+    ],
+    [
+     "professional materials."
+    ],
+    [
+     "These materials will cover animal care, how animals' bodies work, and"
+    ],
+    [
+     "nutrition (營養)."
+    ],
+    [
+     "Nutrition is about food and how it helps the body stay healthy."
+    ],
+    [
+     "The first materials will focus on dogs and cats."
+    ],
+    [
+     "They could be published as early as 2028."
+    ],
+    [
+     "High schools and colleges with animal-related courses could use them."
+    ],
+    [
+     "But these won't be simple guides for families with pets."
+    ],
+    [
+     "They will help students prepare to care for animals as a job."
+    ]
+   ],
+   "zh": "這些教材不是一般的養寵物指南，而是培養專業照護人員的參考書。"
+  },
+  {
+   "paras": [
+    [
+     "The ministry also plans to work with the Ministry of Labor (勞動部) on a pet"
+    ],
+    [
+     "care certificate (證照)."
+    ],
+    [
+     "A certificate can show that someone has met certain training or skill"
+    ],
+    [
+     "requirements."
+    ],
+    [
+     "Taiwan already has a certification for pet grooming."
+    ],
+    [
+     "That's work such as washing pets and cutting their fur."
+    ],
+    [
+     "The proposed certificate would focus on pet care."
+    ],
+    [
+     "However, officials haven't decided when it would begin."
+    ],
+    [
+     "For now, the first step is improving what future pet care workers learn."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "Batteries power phones, clocks, and toys."
+    ],
+    [
+     "But could a battery also power a tiny medical device inside your stomach?"
+    ],
+    [
+     "Researchers at MIT, a university in the United States, have developed special"
+    ],
+    [
+     "batteries that could do just that."
+    ],
+    [
+     "These batteries are designed to break down and be absorbed (被吸收) by the body."
+    ]
+   ],
+   "zh": "研究人員開發的特殊電池，可以在體內分解，並且被身體吸收。",
+   "h": {
+    "en": "Tiny Batteries Could Power Devices Inside the Body",
+    "zh": "能在體內分解的微型電池",
+    "news": 1
+   }
+  },
+  {
+   "paras": [
+    [
+     "Why would doctors need them?"
+    ],
+    [
+     "Some medical devices are small enough to swallow (吞下)."
+    ],
+    [
+     "These devices could collect information or deliver medicine inside the body."
+    ],
+    [
+     "But some need electricity to work."
+    ],
+    [
+     "Ordinary small batteries can create safety risks if their protective covering"
+    ],
+    [
+     "gets damaged."
+    ],
+    [
+     "So the researchers developed a different kind."
+    ],
+    [
+     "They used materials that the body can tolerate in small amounts."
+    ],
+    [
+     "One version is a tiny round battery, just seven point five millimeters across"
+    ],
+    [
+     "(寬七點五公釐)."
+    ],
+    [
+     "That's less than one centimeter!"
+    ],
+    [
+     "The team tested the batteries in a liquid similar to stomach acid (跟胃酸相似的液體)."
+    ],
+    [
+     "They worked normally for about three days."
+    ],
+    [
+     "Then, their power slowly decreased."
+    ],
+    [
+     "Within a few weeks, they broke down completely."
+    ]
+   ],
+   "zh": "在模擬胃酸的液體中，電池正常運作約三天，然後在幾個星期之後完全分解。"
+  },
+  {
+   "paras": [
+    [
+     "The researchers also tested battery-powered devices in animals."
+    ],
+    [
+     "One device sent a signal from inside the stomach."
+    ],
+    [
+     "This technology could help doctors check whether a patient has swallowed"
+    ],
+    [
+     "their medicine."
+    ],
+    [
+     "Another device used a small electric current to help the stomach produce more"
+    ],
+    [
+     "of a hormone (荷爾蒙)."
+    ],
+    [
+     "Hormones are chemicals that carry messages inside the body."
+    ],
+    [
+     "This one helps make us feel hungry."
+    ],
+    [
+     "In the future, that technology might help people who lose their appetite"
+    ],
+    [
+     "because of illness."
+    ],
+    [
+     "But these devices still need more testing before they can be used in people."
+    ]
+   ],
+   "zh": "目前這些裝置仍需要進一步測試，才能用於人體。"
+  },
+  {
+   "paras": [
+    [
+     "And these are specially designed research batteries."
+    ],
+    [
+     "Ordinary batteries are dangerous to swallow."
+    ],
+    [
+     "The goal is to make tiny medical devices safer, with a power source that can"
+    ],
+    [
+     "disappear after its work is done."
+    ]
+   ],
+   "zh": ""
+  },
+  {
+   "paras": [
+    [
+     "So, in today's News Bites:"
+    ],
+    [
+     "The Ministry of Agriculture is preparing professional teaching materials for"
+    ],
+    [
+     "pet care workers."
+    ],
+    [
+     "The first materials will focus on dogs and cats."
+    ],
+    [
+     "Officials also plan a pet care certificate, but there's no starting date yet."
+    ]
+   ],
+   "zh": "",
+   "h": {
+    "en": "Recap",
+    "zh": "重點回顧"
+   }
+  },
+  {
+   "paras": [
+    [
+     "And,"
+    ],
+    [
+     "MIT researchers have developed tiny batteries designed to break down inside"
+    ],
+    [
+     "the body."
+    ],
+    [
+     "Tests in animals showed that they could power small medical devices."
+    ],
+    [
+     "More testing is needed before these devices can be used in people."
+    ]
+   ],
+   "zh": ""
+  }
+ ],
+ "vocab": {
+  "intro": "",
+  "items": [
+   {
+    "word": "care",
+    "zh": "",
+    "ex": [
+     {
+      "en": "In today's News Flash, our word is \"care\"!",
+      "zh": ""
+     },
+     {
+      "en": "(照護、照顧) \"Care\" can be a noun.",
+      "zh": ""
+     },
+     {
+      "en": "It means looking after someone or something and meeting their needs.",
+      "zh": ""
+     },
+     {
+      "en": "For example: \"Our dog needs special care after an operation.\"",
+      "zh": ""
+     },
+     {
+      "en": "\"Care\" can also be a verb.",
+      "zh": ""
+     },
+     {
+      "en": "To \"care for\" someone means to look after them.",
+      "zh": ""
+     },
+     {
+      "en": "For example: \"My brother cares for our cat when I'm away.\"",
+      "zh": ""
+     },
+     {
+      "en": "And \"care about\" means to think something is important.",
+      "zh": ""
+     },
+     {
+      "en": "For example: \"We care about keeping our school clean.\"",
+      "zh": ""
+     },
+     {
+      "en": "In our first story, workers learn how to care for pets.",
+      "zh": ""
+     },
+     {
+      "en": "In our second story, scientists develop technology that could improve medical care.",
+      "zh": ""
+     }
+    ]
+   }
+  ],
+  "label": "NEWS FLASH 今日單字"
+ },
+ "quiz": [],
+ "zhSum": "照顧寵物也需要專業訓練／能在體內分解的微型電池",
+ "k": 2,
+ "show": "nb",
+ "rssTitle": "Pet Care & Digestible Batteries"
+}

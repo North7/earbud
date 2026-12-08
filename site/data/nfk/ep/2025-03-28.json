@@ -1,10 +1,12 @@
 {
  "date": "2025-03-28",
- "title": "Taiwan's New Professional Sports League",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/100449060/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-27%2F2367dd91-14ac-b090-99be-caad6c286df3.mp3",
  "dur": 317,
  "zh": "台灣人很喜歡排球，我們會在沙灘、室內、公園玩，現在有個大好消息，讓台灣的排球選手和粉絲很期待!",
  "en": "Taiwan loves volleyball! We play it on the beach! We play it indoors! We play it outdoors in parks! And now there's something new and exciting for Taiwan's volleyball players and fans!",
+ "rssTitle": "Taiwan's New Professional Sports League",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250327NK.mp3",
+ "title": "Taiwan's New Professional Sports League",
  "story": [
   {
    "paras": [
@@ -92,151 +94,124 @@
     ],
     [
      "league!"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "排球現在有了職業聯盟，讓粉絲很開心!1. play 打球或是玩球。"
-  },
-  {
-   "paras": [
-    [
-     "Hey, Jane, do you want to play volleyball this weekend? 你這周末想打排球嗎?"
-    ],
-    [
-     "Volleyball?",
-     "That sounds fun! 排球? 聽起來很好玩!"
-    ],
-    [
-     "2. indoors 室內。"
-    ],
-    [
-     "Where are we playing?",
-     "Indoors or at the beach? 我們在哪裡玩? 室內還是沙灘?"
-    ]
-   ],
-   "zh": "There's a gym down the road. 這條路過去一點就有健身房。"
-  },
-  {
-   "paras": [
-    [
-     "We can play there.可以在那裏玩。"
-    ],
-    [
-     "3. player 球員。"
-    ],
-    [
-     "Then you need 12 players in all. 那你總共需要12名球員。"
-    ],
-    [
-     "No, we don't need that many. 不，不需要那麼多人。"
-    ],
-    [
-     "4. team隊伍。"
-    ],
-    [
-     "You and I will be one team, and I'll find another two."
-    ]
-   ],
-   "zh": "你跟我一隊，我另外再找兩個人。"
-  },
-  {
-   "paras": [
-    [
-     "Uh, you don't want to be on my team.你不會想跟我同一隊。"
-    ]
-   ],
-   "zh": "Why not? 為什麼不會?"
-  },
-  {
-   "paras": [
-    [
-     "I've never played volleyball before. 我從來沒打過排球。"
-    ]
-   ],
-   "zh": "你會打排球嗎?play打球或是玩球 indoors室內 player球員 team隊伍"
-  },
-  {
-   "paras": [
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "What is TPVL short for?"
-    ],
-    [
-     "a.",
-     "Taiwan's Play Volleyball League"
-    ],
-    [
-     "b.",
-     "Taiwan Professional Volleyball League"
-    ],
-    [
-     "c.",
-     "Taiwan Players Volleyball League"
-    ],
-    [
-     "2.",
-     "What is the job of TPVL players?"
-    ],
-    [
-     "a.",
-     "To win games"
-    ],
-    [
-     "b.",
-     "To cheer teams"
-    ],
-    [
-     "c.",
-     "To watch TV"
-    ],
-    [
-     "3.",
-     "How many TPVL teams are there?"
-    ],
-    [
-     "a.",
-     "448"
-    ],
-    [
-     "b.",
-     "48"
-    ],
-    [
-     "c.",
-     "4"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. b"
-    ],
-    [
-     "2. a"
-    ],
-    [
-     "3. c"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "排球現在有了職業聯盟，讓粉絲很開心!",
+  "items": [
+   {
+    "word": "play",
+    "zh": "打球或是玩球",
+    "ex": [
+     {
+      "en": "Hey, Jane, do you want to play volleyball this weekend?",
+      "zh": "你這周末想打排球嗎?"
+     },
+     {
+      "en": "Volleyball? That sounds fun!",
+      "zh": "排球? 聽起來很好玩!"
+     }
+    ]
+   },
+   {
+    "word": "indoors",
+    "zh": "室內",
+    "ex": [
+     {
+      "en": "Where are we playing? Indoors or at the beach?",
+      "zh": "我們在哪裡玩? 室內還是沙灘?"
+     },
+     {
+      "en": "There's a gym down the road.",
+      "zh": "這條路過去一點就有健身房。"
+     },
+     {
+      "en": "We can play there.",
+      "zh": "可以在那裏玩。"
+     }
+    ]
+   },
+   {
+    "word": "player",
+    "zh": "球員",
+    "ex": [
+     {
+      "en": "Then you need 12 players in all.",
+      "zh": "那你總共需要12名球員。"
+     },
+     {
+      "en": "No, we don't need that many.",
+      "zh": "不，不需要那麼多人。"
+     }
+    ]
+   },
+   {
+    "word": "team",
+    "zh": "隊伍",
+    "ex": [
+     {
+      "en": "You and I will be one team, and I'll find another two.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "你跟我一隊，我另外再找兩個人。"
+     },
+     {
+      "en": "Uh, you don't want to be on my team.",
+      "zh": "你不會想跟我同一隊。"
+     },
+     {
+      "en": "Why not?",
+      "zh": "為什麼不會?"
+     },
+     {
+      "en": "I've never played volleyball before.",
+      "zh": "我從來沒打過排球。"
+     },
+     {
+      "en": "",
+      "zh": "你會打排球嗎?"
+     },
+     {
+      "en": "play",
+      "zh": "打球或是玩球 indoors室內 player球員 team隊伍"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Taiwan's New Professional Sports League",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20250327NK.mp3"
+ "quiz": [
+  {
+   "q": "What is TPVL short for?",
+   "opts": [
+    "Taiwan's Play Volleyball League",
+    "Taiwan Professional Volleyball League",
+    "Taiwan Players Volleyball League"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What is the job of TPVL players?",
+   "opts": [
+    "To win games",
+    "To cheer teams",
+    "To watch TV"
+   ],
+   "a": 0
+  },
+  {
+   "q": "How many TPVL teams are there?",
+   "opts": [
+    "448",
+    "48",
+    "4"
+   ],
+   "a": 2
+  }
+ ],
+ "show": "nfk"
 }

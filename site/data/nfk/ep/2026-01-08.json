@@ -1,10 +1,12 @@
 {
  "date": "2026-01-08",
- "title": "Indigenous Houses at Taiwan's Schools",
  "audio": "https://anchor.fm/s/fbf5f338/podcast/play/113631644/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-7%2Ffc46abd5-f40f-0a0c-994e-9bb14bfb7483.mp3",
  "dur": 330,
  "zh": "台灣有很多原住民，保留他們的生活方式很重要。",
  "en": "Taiwan has many Indigenous groups. Keeping their ways of life is important for Taiwan.",
+ "rssTitle": "Indigenous Houses at Taiwan's Schools",
+ "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260107NK.mp3",
+ "title": "Indigenous Houses at Taiwan's Schools",
  "story": [
   {
    "paras": [
@@ -96,151 +98,128 @@
     ],
     [
      "have an Indigenous house?"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Vocabulary"
-    ]
-   ],
-   "zh": "台灣很多國小教導兒童原住民文化，希望讓它延續。"
-  },
-  {
-   "paras": [
-    [
-     "1. understand 了解。"
-    ],
-    [
-     "Did you understand what she said? 你聽懂她在講什麼嗎?"
-    ],
-    [
-     "Not at all. 完全不懂。"
-    ],
-    [
-     "Was she speaking Chinese? 她在講中文嗎?"
-    ],
-    [
-     "I believe so. 我想是。"
-    ],
-    [
-     "2. language 語言。"
-    ],
-    [
-     "I thought it’s another language. 我還以為是在講另外一種話。"
-    ],
-    [
-     "Yeah, Chinese can be hard. 對啊，中文是滿難的。"
-    ],
-    [
-     "3. way of life 生活方式。"
-    ],
-    [
-     "I think when learning a new language, 我覺得學一種新語言，"
-    ],
-    [
-     "you need to learn their way of life. 也需要學他們的生活方式。"
-    ],
-    [
-     "4. help 幫助。"
-    ]
-   ],
-   "zh": "I agree. 我同意。"
-  },
-  {
-   "paras": [
-    [
-     "When I was learning Japanese, 我學日文時，"
-    ],
-    [
-     "I ate raw fish every day. 每天吃生的魚。"
-    ],
-    [
-     "Did it help? 有幫助嗎?"
-    ]
-   ],
-   "zh": "No. 沒有。你想學新的語言嗎? 來讀單字。"
-  },
-  {
-   "paras": [
-    [
-     "understand了解 language語言 way of life生活方式 help幫助"
-    ],
-    [
-     "________________________________________"
-    ],
-    [
-     "Quiz"
-    ],
-    [
-     "1.",
-     "Where is the school with Atayal houses?"
-    ],
-    [
-     "a.",
-     "Keelung"
-    ],
-    [
-     "b.",
-     "Hualien"
-    ],
-    [
-     "c.",
-     "Taoyuan"
-    ],
-    [
-     "2.",
-     "What is the Bunun house made of?"
-    ],
-    [
-     "a.",
-     "Ways"
-    ],
-    [
-     "b.",
-     "Stone"
-    ],
-    [
-     "c.",
-     "Tools"
-    ],
-    [
-     "3.",
-     "What do all of the houses have?"
-    ],
-    [
-     "a.",
-     "Indigenous art"
-    ],
-    [
-     "b.",
-     "Atayal tools"
-    ],
-    [
-     "c.",
-     "Bunun and Amis songs"
-    ],
-    [
-     "Answers"
-    ],
-    [
-     "1. c"
-    ],
-    [
-     "2. b"
-    ],
-    [
-     "3. a"
     ]
    ],
    "zh": ""
   }
  ],
  "vocab": {
-  "intro": "",
-  "items": []
+  "intro": "台灣很多國小教導兒童原住民文化，希望讓它延續。",
+  "items": [
+   {
+    "word": "understand",
+    "zh": "了解",
+    "ex": [
+     {
+      "en": "Did you understand what she said?",
+      "zh": "你聽懂她在講什麼嗎?"
+     },
+     {
+      "en": "Not at all.",
+      "zh": "完全不懂。"
+     },
+     {
+      "en": "Was she speaking Chinese?",
+      "zh": "她在講中文嗎?"
+     },
+     {
+      "en": "I believe so.",
+      "zh": "我想是。"
+     }
+    ]
+   },
+   {
+    "word": "language",
+    "zh": "語言",
+    "ex": [
+     {
+      "en": "I thought it’s another language.",
+      "zh": "我還以為是在講另外一種話。"
+     },
+     {
+      "en": "Yeah, Chinese can be hard.",
+      "zh": "對啊，中文是滿難的。"
+     }
+    ]
+   },
+   {
+    "word": "way of life",
+    "zh": "生活方式",
+    "ex": [
+     {
+      "en": "I think when learning a new language,",
+      "zh": "我覺得學一種新語言，"
+     },
+     {
+      "en": "you need to learn their way of life.",
+      "zh": "也需要學他們的生活方式。"
+     }
+    ]
+   },
+   {
+    "word": "help",
+    "zh": "幫助",
+    "ex": [
+     {
+      "en": "I agree.",
+      "zh": "我同意。"
+     },
+     {
+      "en": "When I was learning Japanese,",
+      "zh": "我學日文時，"
+     },
+     {
+      "en": "I ate raw fish every day.",
+      "zh": "每天吃生的魚。"
+     },
+     {
+      "en": "Did it help?",
+      "zh": "有幫助嗎?"
+     },
+     {
+      "en": "No.",
+      "zh": "沒有。"
+     },
+     {
+      "en": "",
+      "zh": "你想學新的語言嗎? 來讀單字。"
+     },
+     {
+      "en": "understand",
+      "zh": "了解 language語言 way of life生活方式 help幫助"
+     }
+    ]
+   }
+  ]
  },
- "quiz": [],
- "rssTitle": "Indigenous Houses at Taiwan's Schools",
- "audioAlt": "https://www.icrt.com.tw//en/ext/rss/LunchBox/20260107NK.mp3"
+ "quiz": [
+  {
+   "q": "Where is the school with Atayal houses?",
+   "opts": [
+    "Keelung",
+    "Hualien",
+    "Taoyuan"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What is the Bunun house made of?",
+   "opts": [
+    "Ways",
+    "Stone",
+    "Tools"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What do all of the houses have?",
+   "opts": [
+    "Indigenous art",
+    "Atayal tools",
+    "Bunun and Amis songs"
+   ],
+   "a": 0
+  }
+ ],
+ "show": "nfk"
 }
