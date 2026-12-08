@@ -320,6 +320,43 @@ body.playing .pp .i-pause{display:block}
   .para{font-size:24px}
   .today .art{height:230px}
 }
+/* 放到手機桌面：首頁入口一條＋從下面彈出的教學面板 */
+.a2hs{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:10px 10px 10px 12px;border-radius:20px;background:var(--hi);text-align:left}
+.a2hs[hidden]{display:none}
+.a2hs .ic{width:40px;height:40px;border-radius:10px;flex:none;box-shadow:0 4px 10px -4px rgba(0,0,0,.3)}
+.a2hs .tx{flex:1;min-width:0}
+.a2hs .tx b{display:block;font-size:15px;font-weight:700}
+.a2hs .tx span{display:block;font-size:12.5px;color:var(--mt)}
+.a2hs .go{flex:none;height:36px;padding:0 14px;border-radius:99px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:14px;display:flex;align-items:center;gap:4px}
+.a2hs .go svg{width:16px;height:16px;transform:rotate(180deg)}
+.guide-scrim{position:fixed;inset:0;z-index:50;background:rgba(10,10,12,.42);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.guide-scrim.open{opacity:1;visibility:visible}
+.guide{position:fixed;left:50%;bottom:0;z-index:51;width:min(100%,520px);max-height:92svh;overflow-y:auto;background:var(--card);border-radius:28px 28px 0 0;padding:10px 22px calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,105%);visibility:hidden;transition:transform .55s cubic-bezier(.3,1.25,.5,1),visibility .55s}
+.guide.open{transform:translate(-50%,0);visibility:visible}
+.guide .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 14px}
+.guide .home{position:relative;height:118px;border-radius:20px;background:var(--sunk);display:grid;grid-template-columns:repeat(4,52px);justify-content:center;align-content:center;gap:10px 18px;overflow:hidden}
+.guide .home i{width:52px;height:52px;border-radius:13px;background:var(--line);opacity:.7}
+.guide .home .me{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:600;color:var(--fg)}
+.guide .home .me img{width:52px;height:52px;border-radius:13px;box-shadow:0 8px 16px -8px rgba(0,0,0,.45)}
+.guide.open .home .me{animation:pop .7s .25s both cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(0) rotate(-14deg);opacity:0}100%{transform:none;opacity:1}}
+.guide h4{font:800 23px var(--head);letter-spacing:-.01em;margin-top:16px}
+.guide .sub{font-size:14px;color:var(--mt);margin-top:2px}
+.guide .seg{display:flex;gap:4px;margin-top:14px;padding:3px;border-radius:99px;background:var(--sunk);width:max-content}
+.guide .seg button{height:32px;padding:0 16px;border-radius:99px;font-size:13.5px;font-weight:600;color:var(--mt)}
+.guide .seg button.on{background:var(--card);color:var(--fg);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.guide .warn{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--bad-hi);font-size:14px;line-height:1.55}
+.guide ol{list-style:none;margin-top:12px;counter-reset:s}
+.guide li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.guide li:first-child{border-top:0}
+.guide li:before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--on-acc);font:800 14px/26px var(--head);text-align:center;margin-top:1px}
+.guide li small{display:block;font-size:13px;color:var(--mt);margin-top:2px}
+.guide .k{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:30px;height:28px;padding:0 7px;margin:0 2px;border-radius:8px;border:1px solid var(--line);background:var(--bg);vertical-align:-7px;font-size:13px;font-weight:600;white-space:nowrap}
+.guide .k svg{width:17px;height:17px}
+.guide .btns{display:flex;gap:10px;margin-top:16px}
+.guide .btns button{flex:1;height:52px;border-radius:99px;font-weight:700;font-size:16px}
+.guide .btns .pri{background:var(--acc);color:var(--on-acc)}
+.guide .btns .sec{border:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
 }
@@ -342,6 +379,10 @@ body.playing .pp .i-pause{display:block}
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></g></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></g></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7.5 7.5 4.5-4.5 4.5 4.5"/><path d="M8 10.5H6.5a1.5 1.5 0 0 0-1.5 1.5v7.5A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V12a1.5 1.5 0 0 0-1.5-1.5H16"/></g></symbol>
+    <symbol id="i-addsq" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></g></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></g></symbol>
+    <symbol id="i-kebab" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></g></symbol>
   </defs>
 </svg>
 
@@ -363,6 +404,11 @@ body.playing .pp .i-pause{display:block}
   <section class="show" id="show"></section>
 
   <section class="today" id="today"><div class="loading"><span class="eq"><i></i><i></i><i></i></span>正在拿今天這一集</div></section>
+  <button class="a2hs press" id="a2hs" hidden>
+    <img class="ic" src="icon-192.png" alt="">
+    <span class="tx"><b>放到手機桌面</b><span>一點就打開，像 App 一樣</span></span>
+    <span class="go">怎麼放<svg><use href="#i-back"/></svg></span>
+  </button>
 
   <section id="list">
     <div class="list-head"><h3>全部集數</h3><span id="count"></span></div>
@@ -430,6 +476,16 @@ body.playing .pp .i-pause{display:block}
   </div>
 </section>
 
+<div class="guide-scrim" id="guide-scrim"></div>
+<section class="guide" id="guide" role="dialog" aria-modal="true" aria-label="放到手機桌面">
+  <div class="grab"></div>
+  <div class="home" aria-hidden="true"><i></i><i></i><i></i><div class="me"><img src="icon-192.png" alt="">Earbud</div></div>
+  <h4>放到手機桌面</h4>
+  <p class="sub">加好之後，桌面會多一個 Earbud 圖示，點一下就打開，不用再找網址。</p>
+  <div class="seg" id="g-seg"><button data-os="ios">iPhone／iPad</button><button data-os="android">Android</button></div>
+  <div id="g-body"></div>
+  <div class="btns" id="g-btns"></div>
+</section>
 <div class="toast" id="toast"></div>
 <audio id="au" preload="metadata"></audio>
 
@@ -854,6 +910,63 @@ async function play(d, opt = {}) {
   if (opt.open) openSheet(d);
 }
 function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play() : au.pause(); }
+
+/* ---------- 放到手機桌面 ---------- */
+const UA = navigator.userAgent;
+const isIOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+const isAndroid = /Android/.test(UA);
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+// 在 LINE、FB、IG、微信裡打開的網頁沒有「加入主畫面」，要先換到瀏覽器
+const inApp = (UA.match(/\b(Line|FBAN|FBAV|Instagram|MicroMessenger)\b/) || [])[1];
+const inAppName = {Line: "LINE", FBAN: "Facebook", FBAV: "Facebook", Instagram: "Instagram", MicroMessenger: "微信"}[inApp];
+let installEvt = null, gOS = isAndroid ? "android" : "ios";
+addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); installEvt = ev; showA2hs(); });
+addEventListener("appinstalled", () => { installEvt = null; $("#a2hs").hidden = true; closeGuide(); toast("裝好了！桌面上找 Earbud"); });
+function showA2hs() {
+  // 已經從桌面打開的不顯示；電腦上只有瀏覽器能直接安裝時才顯示
+  $("#a2hs").hidden = standalone || !(isIOS || isAndroid || installEvt);
+}
+const K = (icon, text = "") => `<span class="k">${icon ? `<svg><use href="#${icon}"/></svg>` : ""}${text}</span>`;
+function guideHTML(os) {
+  let h = "";
+  if (inAppName) h += `<div class="warn">你現在是在 <b>${inAppName}</b> 裡打開的，這裡沒辦法放到桌面。先點右上角 ${K("i-more")} 或 ${K("i-kebab")}，選「用瀏覽器開啟」，再照下面做。</div>`;
+  if (os === "ios") {
+    const chrome = /CriOS|EdgiOS|FxiOS/.test(UA);
+    h += `<ol>
+      <li><div>點瀏覽器的「分享」鈕 ${K("i-share")}<small>${chrome ? "Chrome 在網址列右邊。" : "Safari 在畫面下方；沒看到的話，先點右下角 " + K("i-more") + " 就會出現。"}</small></div></li>
+      <li><div>往下滑，點「加入主畫面」${K("i-addsq")}<small>沒看到就把選單再往下拉，或點「編輯動作」把它加進來。</small></div></li>
+      <li><div>右上角點「新增」<small>回到桌面，就會看到 Earbud 了。</small></div></li>
+    </ol>`;
+  } else {
+    h += installEvt
+      ? `<ol><li><div>點下面的「一鍵安裝」<small>跳出來的視窗再按「安裝」。</small></div></li><li><div>回到桌面，就會看到 Earbud 了。</div></li></ol>`
+      : `<ol>
+      <li><div>點 Chrome 右上角的 ${K("i-kebab")}</div></li>
+      <li><div>點「加到主畫面」或「安裝應用程式」<small>每支手機寫法不太一樣，找有「主畫面」或「安裝」的那個。</small></div></li>
+      <li><div>再按一次「安裝」或「新增」<small>回到桌面，就會看到 Earbud 了。</small></div></li>
+    </ol>`;
+  }
+  return h;
+}
+function renderGuide() {
+  document.querySelectorAll("#g-seg button").forEach(b => b.classList.toggle("on", b.dataset.os === gOS));
+  $("#g-body").innerHTML = guideHTML(gOS);
+  $("#g-btns").innerHTML = gOS === "android" && installEvt
+    ? `<button class="sec press" data-g="close">等一下</button><button class="pri press" data-g="install">一鍵安裝</button>`
+    : `<button class="pri press" data-g="close">知道了</button>`;
+}
+function openGuide() { if (!isIOS && installEvt) gOS = "android"; renderGuide(); $("#guide-scrim").classList.add("open"); $("#guide").classList.add("open"); }
+function closeGuide() { $("#guide-scrim").classList.remove("open"); $("#guide").classList.remove("open"); }
+$("#a2hs").onclick = () => openGuide();
+$("#guide-scrim").onclick = closeGuide;
+$("#g-seg").onclick = ev => { const b = ev.target.closest("button"); if (b) { gOS = b.dataset.os; renderGuide(); } };
+$("#g-btns").onclick = async ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  if (b.dataset.g === "install" && installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === "accepted") return; }
+  closeGuide();
+};
+addEventListener("keydown", ev => { if (ev.key === "Escape") closeGuide(); });
+showA2hs();
 au.playbackRate = st.rate;
 
 // 今天卡片還在畫面上、而且迷你條放的就是今天這集（還沒在播）時，迷你條先收起來，不重複也不蓋住卡片
