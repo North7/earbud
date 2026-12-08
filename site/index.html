@@ -216,14 +216,15 @@ body.playing .pp .i-pause{display:block}
 .back{height:40px;padding:0 10px 0 2px;margin-left:-6px;border-radius:99px;color:var(--fg);display:flex;align-items:center;gap:2px;font-size:14.5px;font-weight:600;flex:none}
 .back svg{width:19px;height:19px;color:var(--mt)}
 .sh-bar{position:relative}
-.sh-mini{position:absolute;left:96px;right:0;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .2s,transform .4s cubic-bezier(.3,1.5,.5,1);pointer-events:none}
-.sh-src{transition:opacity .2s}
+.sh-mini{position:absolute;left:96px;right:0;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .12s,transform .3s;pointer-events:none}
+/* 節目名和縮小的標題輪流出現（先淡出一個再淡入另一個），不會疊在一起 */
+.sh-src{transition:opacity .2s .12s}
 .fold{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s cubic-bezier(.3,1.15,.5,1),opacity .25s}
 .fold>div{min-height:0;overflow:hidden}
 .sheet.compact .fold{grid-template-rows:0fr;opacity:0}
 .sheet.compact .seg{margin-top:0}
-.sheet.compact .sh-src{opacity:0}
-.sheet.compact .sh-mini{opacity:1;transform:none;pointer-events:auto}
+.sheet.compact .sh-src{opacity:0;transition:opacity .12s}
+.sheet.compact .sh-mini{opacity:1;transform:none;pointer-events:auto;transition:opacity .2s .12s,transform .4s .12s cubic-bezier(.3,1.5,.5,1)}
 .sh-src{font-size:12.5px;font-weight:600;color:var(--acc-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .seg{display:flex;gap:6px;margin-top:12px;align-items:center;transition:margin .45s cubic-bezier(.3,1.15,.5,1)}
 .seg button{height:34px;padding:0 13px;border-radius:99px;font-size:14px;font-weight:600;color:var(--mt);white-space:nowrap}
@@ -668,6 +669,8 @@ function moveThumb() {
   else if (!reduce) { th.classList.remove("squash"); void th.offsetWidth; th.classList.add("squash"); }
 }
 async function switchShow(sid) {
+  if (!EPS_BY[sid]) await restIdx;  // 另一個節目的清單還在背景下載
+  if (!EPS_BY[sid]) await loadIndex(SHOW_BY[sid]).catch(() => {});  // 背景那次失敗就再拿一次
   const dir = SHOWS.findIndex(x => x.id === sid) > SHOWS.findIndex(x => x.id === SHOW) ? 1 : -1;
   const els = [$("#today"), $("#list")];
   if (!reduce) await Promise.all(els.map(el => el.animate(
@@ -1604,23 +1607,30 @@ document.addEventListener("keydown", ev => {
 });
 
 /* ---------- 開始 ---------- */
+let restIdx = Promise.resolve(), updatedAt = "";
+async function loadIndex(x) {
+  const j = await fetch(`data/${x.id}/index.json`, {cache: "no-cache"}).then(r => r.json());
+  EPS_BY[x.id] = j.episodes.map(e => Object.assign(e, {date: e.d, sid: x.id, d: `${x.id}/${e.d}`}));
+  EPS_BY[x.id].forEach(e => BY[e.d] = e);
+  if (j.updated > updatedAt) updatedAt = j.updated;
+}
+function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt}（台北時間）`; }
 (async () => {
   try {
     SHOWS = await fetch("data/shows.json", {cache: "no-cache"}).then(r => r.json());
     SHOWS.forEach(x => SHOW_BY[x.id] = x);
-    let updated = "";
-    await Promise.all(SHOWS.map(async x => {
-      const j = await fetch(`data/${x.id}/index.json`, {cache: "no-cache"}).then(r => r.json());
-      EPS_BY[x.id] = j.episodes.map(e => Object.assign(e, {date: e.d, sid: x.id, d: `${x.id}/${e.d}`}));
-      EPS_BY[x.id].forEach(e => BY[e.d] = e);
-      if (j.updated > updated) updated = j.updated;
-    }));
     // 網址帶著某一集（#nfk/2026-12-08，舊的 #2026-12-08 也認得）：先切到那個節目
     let h = decodeURIComponent(location.hash.slice(1));
     if (/^\d{4}-\d\d-\d\d$/.test(h)) h = "nfk/" + h;
-    SHOW = BY[h] ? sidOf(h) : SHOW_BY[st.show] ? st.show : SHOWS[0].id;
+    const hs = h.split("/")[0];
+    SHOW = SHOW_BY[hs] ? hs : SHOW_BY[st.show] ? st.show : SHOWS[0].id;
+    // 先只拿畫面要用的清單（這個節目，和上次聽到一半那集的節目），其他節目等畫面出來再拿
+    const need = new Set([SHOW]);
+    if (st.last && SHOW_BY[sidOf(st.last)]) need.add(sidOf(st.last));
+    await Promise.all(SHOWS.filter(x => need.has(x.id)).map(loadIndex));
     EPS = EPS_BY[SHOW];
-    $("#updated").textContent = `資料更新：${updated}（台北時間）`;
+    showUpdated();
+    restIdx = Promise.all(SHOWS.filter(x => !need.has(x.id)).map(loadIndex)).then(showUpdated).catch(() => {});
   } catch (err) {
     $("#today").innerHTML = `<div class="loading">資料載入失敗，請重新整理。</div>`;
     return;

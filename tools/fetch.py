@@ -600,6 +600,17 @@ def search_doc(e):
     return "｜".join(z for z in zh if z), " ".join(words)
 
 
+def short_zh(zh, intro):
+    """清單只顯示兩行中文簡介。舊集數的 RSS 說明是整段翻譯加單字（幾百字），
+    有文字稿的集數改用單字段開頭那句一句話簡介；全文翻譯本來就在每集的字稿裡。"""
+    zh = (zh or "").strip()
+    if zh and len(zh) <= 90 and CJK.match(zh):
+        return zh
+    if intro:
+        return intro
+    return re.split(r"(?<=[。！？!?])", zh)[0][:90]
+
+
 def write_index(data, eps):
     """首頁和列表用的輕量清單（index.json），和模糊搜尋用的全文（search.json）。"""
     stats, search = {}, {}
@@ -608,13 +619,15 @@ def write_index(data, eps):
         search[f.stem] = search_doc(e)
         stats[f.stem] = (sum(len(p) for c in e["story"] for p in c["paras"]),
                          len(e["vocab"]["items"]), len(e["quiz"]),
-                         1 if e.get("aligned") else 0, e.get("title") or "", e.get("zhSum", ""), e.get("k", 0))
+                         1 if e.get("aligned") else 0, e.get("title") or "", e.get("zhSum", ""), e.get("k", 0),
+                         e["vocab"].get("intro", ""))
     index = []
     for e in eps:
         row = {"d": e["date"], "t": e["title"], "a": e["audio"], "s": e["dur"], "zh": e["zh"]}
         if e["date"] in stats:
-            n, v, q, al, title, zs, k = stats[e["date"]]
+            n, v, q, al, title, zs, k, intro = stats[e["date"]]
             row.update({"n": n, "v": v, "q": q, "al": al})
+            row["zh"] = short_zh(row["zh"], intro)
             if zs:  # News Bites：RSS 的中文是一大段混著英文，改用每則新聞的中文標題
                 row["zh"] = zs
             if k:
