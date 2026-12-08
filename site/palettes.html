@@ -32,7 +32,7 @@ header p{color:var(--mt);font-size:14.5px;margin-top:6px;max-width:560px;line-he
 <body>
 <header>
   <div>
-    <h1>Earbud 換個顏色？</h1>
+    <h1>Earbud 哪一種綠？</h1>
     <p>每一欄都是真的首頁，只換主色，其他（紙色底、近黑深色、字）都不動。左右滑看全部，右邊切深淺色。</p>
   </div>
   <div class="seg" id="mode"><button data-m="light" class="on">淺色</button><button data-m="dark">深色</button></div>
@@ -40,12 +40,12 @@ header p{color:var(--mt);font-size:14.5px;margin-top:6px;max-width:560px;line-he
 <div class="row" id="row"></div>
 <script>
 const P = [
-  {k: "", name: "薄荷綠", c: "#14B88A", d: "#3BE3B0", now: true, t: "現在這套。清爽，但和 Peelback 的綠很像。"},
-  {k: "sky", name: "天空藍", c: "#2F7CF6", d: "#62A6FF", t: "像廣播、耳機的藍。最穩，男生女生都適合。"},
-  {k: "sun", name: "向日葵黃", c: "#F2B705", d: "#FFCE3A", t: "最活潑、最有小朋友感。黃底一律配深色字。"},
-  {k: "apricot", name: "杏桃橘", c: "#F2762E", d: "#FF9150", t: "溫暖、有精神。比 Aron Lab 的橘軟一點。"},
-  {k: "berry", name: "莓果粉", c: "#E5457B", d: "#FF6F9E", t: "甜但不幼稚，和其他產品最不會撞色。"},
-  {k: "ocean", name: "海洋青", c: "#1196B0", d: "#36CBE6", t: "比薄荷綠沉穩、偏藍，像水和天空中間。"},
+  {k: "", name: "薄荷綠", c: "#14B88A", d: "#3BE3B0", now: true, t: "現在這套。偏藍的綠，清爽，但和 Peelback 很像。"},
+  {k: "emerald", name: "翡翠綠", c: "#12A867", d: "#2EE08F", t: "更正的綠，少一點藍。乾淨、有精神。"},
+  {k: "forest", name: "森林綠", c: "#2A9D5C", d: "#56D68C", t: "深一點、穩，像樹林。大人小孩都順眼。"},
+  {k: "apple", name: "蘋果綠", c: "#4DBA3E", d: "#7EE36A", t: "最亮、最有活力，偏黃的嫩綠。"},
+  {k: "matcha", name: "抹茶綠", c: "#8AAE3C", d: "#B7D865", t: "偏黃、低飽和，溫和有質感。"},
+  {k: "sage", name: "鼠尾草綠", c: "#6FA58A", d: "#9ED8BA", t: "灰綠，最安靜、最高級，但比較不跳。"},
 ];
 let mode = "light";
 function render() {
