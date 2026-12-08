@@ -4,9 +4,10 @@
 const VEC = {}; // 節目 → {d: [...日期], k: Float32Array, q: Int8Array, dim}
 
 async function loadVec(env, url, show) {
+  const get = async p => { const r = await env.ASSETS.fetch(new URL(p, url)); if (!r.ok) throw new Error("no vec"); return r; };
   const [m, b] = await Promise.all([
-    env.ASSETS.fetch(new URL(`/data/${show}/vec.json`, url)).then(r => r.json()),
-    env.ASSETS.fetch(new URL(`/data/${show}/vec.bin`, url)).then(r => r.arrayBuffer()),
+    get(`/data/${show}/vec.json`).then(r => r.json()),
+    get(`/data/${show}/vec.bin`).then(r => r.arrayBuffer()),
   ]);
   // 扣分：每集「平常跟什麼都像」比中位數高多少，扣一半（tools/embed.py 的 hubness）
   const r = m.r || [], med = r.length ? [...r].sort((a, c) => a - c)[r.length >> 1] : 0;
@@ -28,7 +29,9 @@ export async function onRequestGet({ request, env, waitUntil }) {
   if (!env.AI) return json({ error: "AI binding missing" }, {}, 503);
 
   const cache = caches.default;
-  if (!VEC[show]) VEC[show] = await loadVec(env, url, show);
+  if (!VEC[show]) {
+    try { VEC[show] = await loadVec(env, url, show); } catch { return json({ error: "unknown show" }, {}, 404); }
+  }
   // 快取鍵帶上向量檔的版本：每天多了新集數，舊的快取自然不用
   const key = new Request(`${url.origin}/api/search?show=${show}&t=3&v=${encodeURIComponent(VEC[show].v)}&q=${encodeURIComponent(q.toLowerCase())}`);
   const hit = await cache.match(key);
@@ -46,7 +49,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
     scores[i] = [d[i], +(s * k[i] / n - hub[i]).toFixed(4)];
   }
   scores.sort((a, b) => b[1] - a[1]);
-  const res = json({ q, r: scores.slice(0, 30) }, { "cache-control": "public, max-age=86400" });
+  const res = json({ q, r: scores.slice(0, 30) }, { "cache-control": "public, max-age=600, s-maxage=86400" });
   waitUntil(cache.put(key, res.clone()));
   return res;
 }

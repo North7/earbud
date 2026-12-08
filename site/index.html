@@ -83,6 +83,7 @@ body.playing .logo .w1{animation:wave 1.1s ease-in-out infinite}
 #show p{font-size:13px;color:var(--mt);margin-top:4px;line-height:1.45}
 
 /* 節目不只一個時：上面一排節目，像 Apple Podcasts 的資料庫 */
+.show-pick[hidden]{display:none}
 .show-pick{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:12px 0 2px}
 .show-pick::-webkit-scrollbar{display:none}
 .show-pick button{flex:none;display:flex;align-items:center;gap:9px;height:48px;padding:0 14px 0 5px;border-radius:14px;border:1px solid var(--line);font-weight:700;font-size:14px;white-space:nowrap}
@@ -338,8 +339,8 @@ body.playing .pp .i-pause{display:block}
 .guide .home i{width:52px;height:52px;border-radius:13px;background:var(--line);opacity:.7}
 .guide .home .me{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:600;color:var(--fg)}
 .guide .home .me img{width:52px;height:52px;border-radius:13px;box-shadow:0 8px 16px -8px rgba(0,0,0,.45)}
-.guide.open .home .me{animation:pop .7s .25s both cubic-bezier(.3,1.6,.5,1)}
-@keyframes pop{0%{transform:scale(0) rotate(-14deg);opacity:0}100%{transform:none;opacity:1}}
+.guide.open .home .me{animation:pop-in .7s .25s both cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop-in{0%{transform:scale(0) rotate(-14deg);opacity:0}100%{transform:none;opacity:1}}
 .guide h4{font:800 23px var(--head);letter-spacing:-.01em;margin-top:16px}
 .guide .sub{font-size:14px;color:var(--mt);margin-top:2px}
 .guide .seg{display:flex;gap:4px;margin-top:14px;padding:3px;border-radius:99px;background:var(--sunk);width:max-content}
@@ -522,7 +523,7 @@ function applyTheme() {
   const dark = st.theme ? st.theme === "dark" : sysDark.matches;
   document.documentElement.dataset.theme = dark ? "dark" : "light";
   $("#b-theme use").setAttribute("href", dark ? "#i-sun" : "#i-moon");
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#060607" : "#F4F2EC";
+  document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.content = dark ? "#060607" : "#F4F2EC");
 }
 sysDark.addEventListener("change", applyTheme);
 $("#b-theme").onclick = () => {
@@ -536,7 +537,7 @@ applyTheme();
 const fmt = s => { s = Math.max(0, Math.round(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
 const mins = s => `${Math.max(1, Math.round((s || 0) / 60))} 分鐘`;
 const md = k => { const d = dateOf(k); return `${+d.slice(5, 7)}/${+d.slice(8, 10)}`; };
-const wd = k => WD[new Date(dateOf(k) + "T12:00:00+08:00").getDay()];
+const wd = k => WD[new Date(dateOf(k) + "T00:00:00Z").getUTCDay()];
 const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let toastT;
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2200); }
@@ -599,17 +600,19 @@ function switchShow(sid) {
   EPS = EPS_BY[sid] || [];
   FT = null; ftLoad = null; sem = {q: null, show: null, r: null};
   query = ""; $("#q").value = ""; $("#search").classList.remove("has");
-  renderShow(); renderToday(); renderList();
+  renderShow(); renderToday(); renderList(); updateMini();
 }
 
 
 /* ---------- 資料 ---------- */
 let EPS = [], BY = {}, epCache = {};
-async function loadEp(d) {
-  if (epCache[d]) return epCache[d];
-  const r = await fetch(`data/${sidOf(d)}/ep/${dateOf(d)}.json`);
-  if (!r.ok) throw new Error("no ep");
-  return (epCache[d] = await r.json());
+let epLoading = {};
+function loadEp(d) {
+  if (epCache[d]) return Promise.resolve(epCache[d]);
+  return epLoading[d] || (epLoading[d] = fetch(`data/${sidOf(d)}/ep/${dateOf(d)}.json`)
+    .then(r => { if (!r.ok) throw new Error("no ep"); return r.json(); })
+    .then(j => (epCache[d] = j))
+    .finally(() => { delete epLoading[d]; }));
 }
 
 /* ---------- 今天這一集 ---------- */
@@ -894,7 +897,11 @@ function refreshRow(d) {
 }
 
 /* ---------- 播放 ---------- */
-let cur_d = null, curEp = null, marks = [], sentIdx = [], activeMark = -1, lockSent = -1, view_d = null;
+let cur_d = null, marks = [], marksD = null, sentIdx = [], activeMark = -1, lockSent = -1, view_d = null;
+// 音檔還沒載好就要跳的位置：等 loadedmetadata 再跳；換集或使用者自己跳了就換掉
+let pendingSeek = null;
+au.addEventListener("loadedmetadata", () => { if (pendingSeek && pendingSeek.d === cur_d) au.currentTime = pendingSeek.at; pendingSeek = null; });
+function seekTo(t) { if (au.readyState >= 1) { pendingSeek = null; au.currentTime = t; } else pendingSeek = {d: cur_d, at: t}; }
 function epTitle(d) { return BY[d]?.t || ""; }
 
 async function play(d, opt = {}) {
@@ -906,17 +913,17 @@ async function play(d, opt = {}) {
     au.playbackRate = st.rate;
     const p = st.p[d] || {};
     const at = opt.at ?? (p.t > 5 && !p.done ? p.t - 1.5 : 0);
-    if (at) au.addEventListener("loadedmetadata", () => { au.currentTime = at; }, {once: true});
+    pendingSeek = at ? {d, at} : null;
     lockSent = -1;
     if (prev) refreshRow(prev);
     updateMini();
     setMediaSession(e);
-    loadEp(d).then(ep => { if (cur_d === d) { curEp = ep; if (view_d === d) bindMarks(); } }).catch(() => { curEp = null; });
-  } else if (opt.at != null) au.currentTime = opt.at;
+    loadEp(d).then(() => { if (cur_d === d && view_d === d) bindMarks(); }).catch(() => {});
+  } else if (opt.at != null) seekTo(opt.at);
   try { await au.play(); } catch (err) { /* iOS 需要使用者手勢；按播放鍵就會開始 */ }
   if (opt.open) openSheet(d);
 }
-function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play() : au.pause(); }
+function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play().catch(() => {}) : au.pause(); }
 
 /* ---------- 放到手機桌面 ---------- */
 const UA = navigator.userAgent;
@@ -969,12 +976,17 @@ $("#guide-scrim").onclick = closeGuide;
 $("#g-seg").onclick = ev => { const b = ev.target.closest("button"); if (b) { gOS = b.dataset.os; renderGuide(); } };
 $("#g-btns").onclick = async ev => {
   const b = ev.target.closest("button"); if (!b) return;
-  if (b.dataset.g === "install" && installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === "accepted") return; }
+  if (b.dataset.g === "install" && installEvt) {
+    const ev2 = installEvt; installEvt = null;
+    ev2.prompt(); const r = await ev2.userChoice;
+    showA2hs();
+    if (r.outcome === "accepted") return;
+  }
   closeGuide();
 };
 addEventListener("keydown", ev => { if (ev.key === "Escape") closeGuide(); });
 showA2hs();
-au.playbackRate = st.rate;
+au.playbackRate = au.defaultPlaybackRate = st.rate;
 
 // 今天卡片還在畫面上、而且迷你條放的就是今天這集（還沒在播）時，迷你條先收起來，不重複也不蓋住卡片
 let todayVisible = false;
@@ -994,15 +1006,17 @@ $("#mini").onclick = ev => { if (ev.target.closest("#mini-pp")) { ev.stopPropaga
 au.addEventListener("play", () => { document.body.classList.add("playing"); refreshRow(cur_d); updateMini(); tick(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
 au.addEventListener("pause", () => { document.body.classList.remove("playing"); refreshRow(cur_d); updateMini(); persist(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
 au.addEventListener("ended", () => {
-  const d = cur_d; const p = prog(d); p.done = 1; p.t = 0; save(true);
+  const d = cur_d;
+  if (st.rep && marksD === d && marks[lockSent]) { au.currentTime = marks[lockSent].t; au.play(); return; } const p = prog(d); p.done = 1; p.t = 0; save(true);
   refreshRow(d); if (d === EPS[0]?.d) renderToday();
   const n = nextEp(d);
-  if (st.cont && n) { toast(`接著播：${md(n)} ${epTitle(n).slice(0, 26)}`); play(n, {at: 0}).then(() => { if (sheetOpen) openSheet(n, true); }); }
+  if (st.cont && n) { toast(`接著播：${md(n)} ${epTitle(n).slice(0, 26)}`); play(n, {at: 0}).then(() => { if (sheetOpen && view_d === d) openSheet(n, true); }); }
 });
 au.addEventListener("error", () => { if (au.src) toast("音檔載入失敗，等一下再試試看"); });
 
 function persist(now) {
-  if (!cur_d || !au.duration) return;
+  // 還沒真的播過（只是把上次的位置擺好）就不記，免得每開一次頁面就往回退 1.5 秒
+  if (!cur_d || !au.duration || !au.played.length) return;
   const p = prog(cur_d);
   p.t = Math.round(au.currentTime);
   if (au.currentTime / au.duration > .93) p.done = 1;
@@ -1029,20 +1043,23 @@ function update() {
   const t = au.currentTime, D = au.duration || BY[cur_d]?.s || 0;
   const pct = D ? t / D * 100 : 0;
   $("#mini-line").style.width = pct + "%";
+  // 單句重複：螢幕關掉、面板收起來也照樣重複
+  if (st.rep && marksD === cur_d && marks.length) {
+    if (lockSent < 0) lockSent = lockAt(t);
+    const m = marks[lockSent];
+    if (m && (t >= Math.min(m.e, D || 1e9) - .05 || t < m.t - 1.2)) { au.currentTime = m.t; }
+  }
   if (view_d === cur_d) {
     if (!dragging) { $("#sc-fill").style.width = pct + "%"; $("#sc-kn").style.left = pct + "%"; }
     $("#t-cur").textContent = fmt(t); $("#t-left").textContent = "-" + fmt(D - t);
-    // 單句重複
-    if (st.rep && marks.length) {
-      if (lockSent < 0) lockSent = sentAt(t);
-      const m = marks[lockSent];
-      if (m && (t >= m.e || t < m.t - 1.2)) { au.currentTime = m.t; }
-    }
     highlight(t);
   }
   persist(false);
 }
-au.addEventListener("timeupdate", () => { if (au.paused) update(); });
+// 畫面在前景時每格由 tick() 更新；螢幕鎖了 requestAnimationFrame 會停，改靠 timeupdate
+au.addEventListener("timeupdate", () => { if (au.paused || document.hidden) update(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) persist(true); else if (!au.paused) tick(); });
+addEventListener("pagehide", () => persist(true));
 au.addEventListener("seeked", () => update());
 
 function setMediaSession(e) {
@@ -1064,7 +1081,7 @@ function setMediaSession(e) {
 let sheetOpen = false;
 async function openSheet(d, replace) {
   const e = BY[d]; if (!e) return;
-  view_d = d;
+  view_d = d; showFollow(false);
   $("#sh-art").innerHTML = thumb(d);
   $("#sh-date").textContent = `${dateOf(d).slice(0, 4)} · ${md(d)} ${wd(d)}`;
   $("#sh-src").textContent = label(showOf(d));
@@ -1092,7 +1109,7 @@ async function openSheet(d, replace) {
 }
 function closeSheet(fromPop) {
   if (!sheetOpen) return;
-  sheetOpen = false; view_d = null;
+  sheetOpen = false; view_d = null; showFollow(false);
   slideSheet(0);
   document.title = "Earbud 小耳朵 · 給小朋友的英文新聞播放器";
   if (!fromPop && history.state?.sheet) history.back();
@@ -1128,14 +1145,15 @@ function slideSheet(open) {
 }
 (() => {
   const top = $("#sh-top"); let y0 = null, t0 = 0;
-  top.addEventListener("pointerdown", ev => { if (ev.target.closest("button")) return; y0 = ev.clientY; t0 = performance.now(); cancelAnimationFrame(sRaf); top.setPointerCapture(ev.pointerId); });
+  top.addEventListener("pointerdown", ev => { if (!sheetOpen || ev.target.closest("button")) return; y0 = ev.clientY; t0 = performance.now(); cancelAnimationFrame(sRaf); top.setPointerCapture(ev.pointerId); });
   top.addEventListener("pointermove", ev => { if (y0 == null) return; sY = Math.max(0, (ev.clientY - y0) / innerHeight); $("#sheet").style.transform = `translateY(${sY * 100}%)`; });
   top.addEventListener("pointerup", ev => {
     if (y0 == null) return;
     const dy = ev.clientY - y0, v = dy / Math.max(1, performance.now() - t0);
     y0 = null; sV = v * 1000 / innerHeight;
-    if (dy > 120 || v > .6) closeSheet(); else slideSheet(1);
+    if (!sheetOpen) slideSheet(0); else if (dy > 120 || v > .6) closeSheet(); else slideSheet(1);
   });
+  top.addEventListener("pointercancel", () => { if (y0 == null) return; y0 = null; slideSheet(sheetOpen ? 1 : 0); });
 })();
 
 function renderNoText(e) {
@@ -1144,7 +1162,7 @@ function renderNoText(e) {
     ${e.zh ? `<p class="zh-sum">${esc(e.zh)}</p>` : ""}
     這一集還沒有逐句字稿。舊的集數每天會慢慢補上，現在可以先聽${showOf(e.d).link ? `，或到 ${esc(showOf(e.d).by)} 網站看文字稿` : ""}。
     ${showOf(e.d).link ? `<div class="src"><a href="${srcLink(e.d)}" target="_blank" rel="noopener">在 ${esc(showOf(e.d).by)} 網站看這一集 →</a></div>` : ""}</div>`;
-  marks = []; sentIdx = [];
+  marks = []; sentIdx = []; marksD = null;
 }
 
 function renderEp(e, ep) {
@@ -1191,8 +1209,8 @@ function renderEp(e, ep) {
 const qs_get = (d, i) => (st.p[d]?.quiz || {})[i];
 
 function bindMarks() {
-  marks = []; sentIdx = []; activeMark = -1;
-  if (view_d !== cur_d || !curEp?.aligned) { $$("#sh-in .now").forEach(x => x.classList.remove("now")); return; }
+  marks = []; sentIdx = []; activeMark = -1; marksD = null;
+  if (view_d !== cur_d || !epCache[cur_d]?.aligned) { $$("#sh-in .now").forEach(x => x.classList.remove("now")); return; }
   // 所有「有開始時間」的東西排成一條：句子、中文段、單字卡、題目
   const intro = $("#sh-in .intro[data-k=intro]");
   if (intro) marks.push({t: 0, e: 0, el: intro, k: "i"});
@@ -1208,12 +1226,20 @@ function bindMarks() {
   marks.forEach((m, i) => { if (m.k === "s") sentIdx.push(i); m.i = i; });
   // 沒有結束時間的，用下一個的開始時間
   marks.forEach((m, i) => { if (!m.e) m.e = marks[i + 1]?.t ?? 1e9; });
+  marksD = cur_d;
   ss.length && update();
 }
 function markAt(t) {
   let lo = 0, hi = marks.length - 1, r = -1;
   while (lo <= hi) { const mid = (lo + hi) >> 1; if (marks[mid].t <= t + .05) { r = mid; lo = mid + 1; } else hi = mid - 1; }
   return r;
+}
+// 單句重複要鎖哪一段：句子、單字卡、題目都可以；中文段算前一句，片頭算第一句
+function lockAt(t) {
+  let i = markAt(t);
+  if (i >= 0 && marks[i].k === "z") i--;
+  if (i < 0 || marks[i].k === "i") i = sentIdx[0] ?? -1;
+  return i;
 }
 function sentAt(t) {
   let i = markAt(t);
@@ -1235,8 +1261,13 @@ function highlight(t) {
   if (!m) return;
   m.el.classList.add("now");
   // 跟著捲：使用者剛滑過就先不搶
-  if (Date.now() > followUntil) scrollToEl(m.el);
-  else $("#follow").classList.add("show");
+  if (Date.now() > followUntil) { showFollow(false); scrollToEl(m.el); }
+  else showFollow(true);
+}
+function showFollow(on) {
+  const f = $("#follow");
+  if (on) f.style.top = ($("#sh-body").getBoundingClientRect().bottom - 54) + "px";
+  f.classList.toggle("show", !!on);
 }
 function scrollToEl(el) {
   const body = $("#sh-body");
@@ -1254,15 +1285,14 @@ let autoScrolling = false, asT;
 }, {passive: true}));
 $("#sh-body").addEventListener("scroll", () => {
   // 對著「目前位置」那個膠囊：放在控制列上面
-  const f = $("#follow"); f.style.top = ($("#sh-body").getBoundingClientRect().bottom - 54) + "px";
-  if (!autoScrolling && Date.now() < followUntil && !au.paused && view_d === cur_d) f.classList.add("show");
+  if (!autoScrolling && Date.now() < followUntil && !au.paused && view_d === cur_d) showFollow(true);
   // 分段切換跟著捲動位置亮
   const secs = ["story", "vocab", "quiz"].map(k => document.getElementById("sec-" + k)).filter(Boolean);
   const top = $("#sh-body").getBoundingClientRect().top + 80;
   let on = "story"; secs.forEach(s => { if (s.getBoundingClientRect().top < top) on = s.id.slice(4); });
   $$("#seg [data-sec]").forEach(b => b.classList.toggle("on", b.dataset.sec === on));
 }, {passive: true});
-$("#follow").onclick = () => { followUntil = 0; $("#follow").classList.remove("show"); const m = marks[activeMark]; if (m) scrollToEl(m.el); };
+$("#follow").onclick = () => { followUntil = 0; showFollow(false); const m = marks[activeMark]; if (m) scrollToEl(m.el); };
 
 $("#seg").onclick = ev => {
   const b = ev.target.closest("[data-sec]");
@@ -1297,7 +1327,7 @@ $("#sh-in").addEventListener("click", ev => {
 });
 function seekPlay(t) {
   if (cur_d !== view_d) { play(view_d, {at: t}); return; }
-  au.currentTime = t; lockSent = st.rep ? sentAt(t + .1) : -1;
+  seekTo(t); lockSent = st.rep ? lockAt(t + .1) : -1;
   if (au.paused) au.play();
 }
 
@@ -1322,7 +1352,7 @@ function markQuiz(i, j, a, quiet) {
 function scoreLine(d, ep) {
   const qz = prog(d).quiz || {}, n = ep.quiz?.length || 0;
   const done = Object.keys(qz).length;
-  const ok = ep.quiz?.filter((q, i) => qz[i] === q.a).length || 0;
+  const ok = ep.quiz?.filter((q, i) => qz[i] != null && (q.a < 0 || qz[i] === q.a)).length || 0;
   if ($("#qscore")) $("#qscore").textContent = done ? `答對 ${ok} / ${n}` : "";
   if (done === n && n && $("#score-box")) {
     const msg = ok === n ? "全部答對，太厲害了！" : ok >= n - 1 ? "差一點點就全對！" : "再聽一次，答案都在新聞裡。";
@@ -1362,11 +1392,11 @@ au.addEventListener("play", syncToday); au.addEventListener("pause", syncToday);
 $("#b-pp").onclick = () => { if (view_d && view_d !== cur_d) play(view_d); else toggle(); };
 $("#b-rate").onclick = () => {
   const i = RATES.indexOf(st.rate);
-  st.rate = RATES[(i + 1) % RATES.length]; au.playbackRate = st.rate; save(true); updateCtl();
+  st.rate = RATES[(i + 1) % RATES.length]; au.playbackRate = au.defaultPlaybackRate = st.rate; save(true); updateCtl();
   toast(st.rate < 1 ? `放慢到 ${st.rate} 倍` : st.rate > 1 ? `加快到 ${st.rate} 倍` : "回到正常速度");
 };
 $("#b-rep").onclick = () => {
-  st.rep = !st.rep; save(true); lockSent = st.rep && cur_d === view_d ? sentAt(au.currentTime) : -1; updateCtl();
+  st.rep = !st.rep; save(true); lockSent = st.rep && marksD === cur_d ? lockAt(au.currentTime) : -1; updateCtl();
   toast(st.rep ? "單句重複：點一句就一直重複那一句" : "單句重複關了");
 };
 $("#b-cont").onclick = () => { st.cont = !st.cont; save(true); updateCtl(); toast(st.cont ? "連續播放：播完自動接下一集" : "連續播放關了"); };
@@ -1381,8 +1411,8 @@ function jump(dir) {
   if (dir < 0) target = (i >= 0 && t - pts[i].t > 1.5) ? pts[i] : pts[Math.max(0, i - 1)];
   else target = pts[i + 1];
   if (!target) return;
-  au.currentTime = target.t;
-  if (st.rep) lockSent = target.k === "s" ? target.i : -1;
+  seekTo(target.t);
+  if (st.rep) lockSent = target.i;
   followUntil = 0;
   if (au.paused) au.play();
 }
@@ -1401,7 +1431,7 @@ let dragging = false;
     if (!dragging) return; dragging = false; sc.classList.remove("drag");
     const f = at(ev);
     if (view_d !== cur_d) { play(view_d, {at: f * (BY[view_d].s || 0)}); return; }
-    au.currentTime = f * (au.duration || 0); lockSent = -1; followUntil = 0;
+    seekTo(f * (au.duration || BY[cur_d]?.s || 0)); lockSent = -1; followUntil = 0;
   });
 })();
 
@@ -1443,9 +1473,9 @@ document.addEventListener("keydown", ev => {
     // 上次聽到一半：迷你播放條先擺好，不自動播
     cur_d = st.last; au.src = BY[cur_d].a; au.playbackRate = st.rate;
     const p = st.p[cur_d] || {};
-    if (p.t > 5 && !p.done) au.addEventListener("loadedmetadata", () => au.currentTime = p.t - 1.5, {once: true});
+    pendingSeek = p.t > 5 && !p.done ? {d: cur_d, at: p.t - 1.5} : null;
     updateMini(); setMediaSession(BY[cur_d]);
-    loadEp(cur_d).then(ep => curEp = ep).catch(() => {});
+    loadEp(cur_d).catch(() => {});
   }
   let h = decodeURIComponent(location.hash.slice(1));
   if (/^\d{4}-\d\d-\d\d$/.test(h)) h = "nfk/" + h;

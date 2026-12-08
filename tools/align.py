@@ -152,6 +152,8 @@ def main():
         ep = json.loads(f.read_text("utf-8"))
         if ep.get("aligned") and not args.force:
             continue
+        if ep.get("align_fail", 0) >= 3 and not args.force and not args.dates:
+            continue
         if args.limit and done >= args.limit:
             break
         done += 1
@@ -161,7 +163,10 @@ def main():
             m = align(ep, words)
         except Exception as e:
             print(f"  ✗ {ep['date']} {e}", file=sys.stderr)
+            ep["align_fail"] = ep.get("align_fail", 0) + 1
+            f.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
             continue
+        ep.pop("align_fail", None)
         f.write_text(json.dumps(ep, ensure_ascii=False, indent=1), "utf-8")
         flag = "" if m > 0.6 else "  ⚠ 對上的字偏少"
         print(f"  ✓ {f.parent.parent.name} {ep['date']} 對上 {m:.0%} 的字（音檔 {len(words)} 字）{flag}", flush=True)
