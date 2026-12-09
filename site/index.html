@@ -1956,7 +1956,8 @@ function sdMicTipHTML() {
   const how = standalone
     ? `打開 iPhone 的「設定」→「App」→「Safari」→「麥克風」選「允許」（iOS 17 以前是「設定」→「Safari」→「麥克風」）。這是 Safari 的總開關，所有網站都能直接用麥克風；從主畫面打開時如果還是會問，改用 Safari 打開這個網站，在網址列左邊的選單 →「網站設定」→「麥克風」選「允許」。`
     : `在 Safari 點網址列左邊的選單按鈕（舊版顯示「aA」或「大小」）→「網站設定」→「麥克風」選「允許」，之後就不會再問。`;
-  return `<div class="sd-intro sd-mic" style="margin:0 0 16px"><b>每念一句 iPhone 都會問一次麥克風？</b>${how}
+  const head = SP.micPrompted() ? "每念一句 iPhone 都會問一次麥克風？" : "如果每念一句 iPhone 都問一次麥克風";
+  return `<div class="sd-intro sd-mic" style="margin:0 0 16px"><b>${head}</b>${how}
     <div class="dl-btns"><button class="sec press" data-sp="mictip">知道了</button></div></div>`;
 }
 function sdMicTip() { st.micTipSeen = 0; sd.micTipOff = false; const fb = $("#sh-in .fb"); if (fb && !fb.querySelector(".sd-mic")) fb.insertAdjacentHTML("afterbegin", sdMicTipHTML()); }
@@ -2074,7 +2075,7 @@ function sdPrefetch(i) {
     const words = SP.wordsOf(s.text, ph);
     const res = await SP.analyze(clip.pcm, clip.sr, words, false);
     return {clip, res};
-  })().catch(() => null));
+  })().catch(e => { console.warn("原音分析失敗", e); sd.refs.delete(i); return null; }));
 }
 async function sdLoadModel(quiet) {
   if (sd.model === "ready") return true;
@@ -2109,6 +2110,7 @@ async function sdScore() {
   try {
     const ph = await sd.ph_[sd.d];
     const words = SP.wordsOf(s.text, ph);
+    if (!sd.refs.has(L.i)) sdPrefetch(L.i);  // 原音分析上次失敗、或還沒開始：現在再做一次
     const [user, ref] = await Promise.all([SP.analyze(L.rec.pcm, L.rec.sr, words, true), sd.refs.get(L.i) || Promise.resolve(null)]);
     if (sd.last !== L) return;
     L.ref = ref;

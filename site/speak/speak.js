@@ -143,38 +143,54 @@ export function audioCtx() {
   return ctx;
 }
 const WORKLET = `class R extends AudioWorkletProcessor{process(i){const c=i[0]&&i[0][0];if(c)this.port.postMessage(c.slice(0));return true}}registerProcessor("earbud-rec",R)`;
-let workletReady = null;
+const worklets = new WeakMap();  // 每個 AudioContext 要各自載一次
 export const micSupported = () => !!(navigator.mediaDevices?.getUserMedia && (window.AudioWorkletNode || window.ScriptProcessorNode));
 
 /* 開始錄音：回傳 {stop()}。onLevel(0–1) 每一小段呼叫一次，畫面畫音量。 */
 /* 麥克風：每句錄完就關。試過整段跟讀一直開著（iPhone 就不會每句都問權限），
    但開著麥克風時 iPhone 會把播放切到聽筒、聲音變很小，原音聽不清楚，所以不這樣做。
    iPhone Safari 沒設「永遠允許」時每次開麥克風都會問；Safari 不告訴網頁有沒有問，所以看打開花多久：
-   設了允許幾乎瞬間打開，跳出詢問要等人按，會超過 0.7 秒（micPrompted），網頁就教使用者設成允許。
-   不開回音消除：開了 iPhone 會改用通話模式、把播放的聲音壓小；錄音時原音已經停了，不需要它。 */
+   設了允許幾乎瞬間打開，跳出詢問要等人按，會超過 1.5 秒（micPrompted），網頁就教使用者設成允許。
+   不開回音消除：開了 iPhone 會改用通話模式、把播放的聲音壓小；錄音時原音已經停了，不需要它。
+   錄音用一個自己的 AudioContext，錄完就關掉：接過麥克風的 AudioContext 留著，iPhone 會一直停在
+   通話模式（聲音從聽筒出來、變小）；播放用另一個，從來不接麥克風。
+   設了允許，iPhone 打開麥克風也要切聲音模式、偶爾要將近一秒，所以超過 1.5 秒才算有跳出詢問。 */
 let mic = null, prompted = false;
 export const micPrompted = () => prompted;
 async function getMic() {
-  if (mic && mic.stream.getAudioTracks().some(t => t.readyState === "live")) return mic;
+  if (mic && mic.getAudioTracks().some(t => t.readyState === "live")) return mic;
   try { if (navigator.audioSession) navigator.audioSession.type = "auto"; } catch (e) {}
   const t0 = performance.now();
   const stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: true, autoGainControl: true, channelCount: 1}});
-  prompted = performance.now() - t0 > 700;
-  mic = {stream, src: audioCtx().createMediaStreamSource(stream)};
-  const m = mic;
-  stream.getAudioTracks().forEach(t => t.addEventListener("ended", () => { if (mic === m) mic = null; }));
+  prompted = performance.now() - t0 > 1500;
+  mic = stream;
+  stream.getAudioTracks().forEach(t => t.addEventListener("ended", () => { if (mic === stream) mic = null; }));
   return mic;
 }
 export function releaseMic() {
   if (!mic) return;
-  mic.stream.getTracks().forEach(t => t.stop());
-  try { mic.src.disconnect(); } catch (e) {}
+  mic.getTracks().forEach(t => t.stop());
   mic = null;
 }
+function backToSpeaker() {
+  try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
+}
+/* 錄音專用的 AudioContext；開不起來（例如 iPhone 不讓沒按按鈕就出聲）就退回共用的那個 */
+async function recCtx() {
+  try {
+    const rc = new (window.AudioContext || window.webkitAudioContext)();
+    if (rc.state !== "running") await Promise.race([rc.resume(), new Promise(r => setTimeout(r, 400))]);
+    if (rc.state === "running") return rc;
+    rc.close().catch(() => {});
+  } catch (e) {}
+  return null;
+}
 export async function record(onLevel) {
-  const ac = audioCtx();
-  if (ac.state === "suspended") await ac.resume().catch(() => {});
-  const {src} = await getMic();
+  const shared = audioCtx();
+  if (shared.state === "suspended") await shared.resume().catch(() => {});
+  const stream = await getMic();
+  const rc = await recCtx(), ac = rc || shared;
+  const src = ac.createMediaStreamSource(stream);
   const chunks = [];
   let node;
   const onData = d => {
@@ -183,8 +199,8 @@ export async function record(onLevel) {
     onLevel?.(Math.min(1, Math.sqrt(s / d.length) * 7));
   };
   if (window.AudioWorkletNode) {
-    if (!workletReady) workletReady = ac.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], {type: "text/javascript"})));
-    await workletReady;
+    if (!worklets.has(ac)) worklets.set(ac, ac.audioWorklet.addModule(URL.createObjectURL(new Blob([WORKLET], {type: "text/javascript"}))));
+    await worklets.get(ac);
     node = new AudioWorkletNode(ac, "earbud-rec");
     node.port.onmessage = e => onData(e.data);
   } else {
@@ -199,13 +215,15 @@ export async function record(onLevel) {
       try { src.disconnect(node); } catch (e) {}
       node.disconnect(); mute.disconnect();
       if (node.port) node.port.onmessage = null;
+      const sr = ac.sampleRate;
       releaseMic();
+      if (rc) rc.close().catch(() => {});
       // 讓 iPhone 的聲音切回喇叭
-      try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
+      backToSpeaker();
       const n = chunks.reduce((a, c) => a + c.length, 0), pcm = new Float32Array(n);
       let o = 0; for (const c of chunks) { pcm.set(c, o); o += c.length; }
-      const buf = ac.createBuffer(1, Math.max(1, n), ac.sampleRate); buf.copyToChannel(pcm, 0);
-      return {pcm, sr: ac.sampleRate, buf, ms: performance.now() - t0};
+      const buf = shared.createBuffer(1, Math.max(1, n), sr); buf.copyToChannel(pcm, 0);
+      return {pcm, sr, buf, ms: performance.now() - t0};
     },
   };
 }

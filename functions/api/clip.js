@@ -2,7 +2,8 @@
 // 節目的音檔放在別人的網站（anchor.fm／CloudFront），瀏覽器不讓網頁直接讀聲音資料（沒有 CORS），
 // 這裡照那一集的 JSON 找到音檔網址，只抓這一句前後的那一小段（MP3 可以照位元組切），轉給網頁分析。
 // 只認得自己網站上有的集數，不能拿來轉任意網址。片段不會變，快取一年。
-const PAD = 0.35; // 前後多抓一點，切在 MP3 的音框中間也沒關係
+const PAD = 0.35; // 前後多抓一點
+// 切出來的開頭對齊到第一個完整的音框：Chrome 會自己跳過半個音框，iPhone Safari 會整段解碼失敗
 
 export async function onRequestGet({ request, env, waitUntil }) {
   const url = new URL(request.url);
@@ -13,7 +14,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
     return new Response("bad request", { status: 400 });
   }
   const cache = caches.default;
-  const key = new Request(`${url.origin}/api/clip?show=${show}&d=${d}&t0=${t0.toFixed(2)}&t1=${t1.toFixed(2)}&v=2`);
+  const key = new Request(`${url.origin}/api/clip?show=${show}&d=${d}&t0=${t0.toFixed(2)}&t1=${t1.toFixed(2)}&v=3`);
   const hit = await cache.match(key);
   if (hit) return hit;
 
@@ -28,12 +29,14 @@ export async function onRequestGet({ request, env, waitUntil }) {
     const [o0, o1] = [m.offset(a), m.offset(b)];
     const r = await fetch(m.url, { headers: { range: `bytes=${o0}-${Math.min(m.total - 1, o1)}` } });
     if (r.status !== 206 && r.status !== 200) throw new Error("range " + r.status);
-    const body = await r.arrayBuffer();
+    const raw = new Uint8Array(await r.arrayBuffer());
+    const skip = firstFrame(raw);
+    const body = raw.subarray(skip, lastFrameEnd(raw, skip));
     const res = new Response(body, {
       headers: {
         "content-type": "audio/mpeg",
         // 這段聲音的第一個樣本大約在原音檔的第幾秒（解碼時差不到一個音框，約 26ms）
-        "x-clip-start": String(m.timeAt(o0)),
+        "x-clip-start": String(m.timeAt(o0 + skip)),
         "access-control-expose-headers": "x-clip-start",
         "cache-control": "public, max-age=31536000, immutable",
       },
@@ -43,6 +46,35 @@ export async function onRequestGet({ request, env, waitUntil }) {
   } catch (e) {
     return new Response("clip failed: " + e.message, { status: 502 });
   }
+}
+
+/* 第一個完整音框的位置：這個音框的長度算完，下一個位置也要是同規格的音框，才算數 */
+function frameAt(b, i) {
+  if (i + 4 > b.length || b[i] !== 0xff || (b[i + 1] & 0xe0) !== 0xe0) return null;
+  const ver = (b[i + 1] >> 3) & 3, layer = (b[i + 1] >> 1) & 3;
+  if (ver === 1 || layer !== 1) return null;  // 只認 MPEG Layer III
+  const bi = b[i + 2] >> 4, si = (b[i + 2] >> 2) & 3, pad = (b[i + 2] >> 1) & 1;
+  if (bi === 0 || bi === 15 || si === 3) return null;
+  const br = BR[ver === 3 ? 1 : 2][bi] * 1000, sr = SR[ver][si];
+  return {len: Math.floor((ver === 3 ? 144 : 72) * br / sr) + pad, ver, si};
+}
+function firstFrame(b) {
+  for (let i = 0; i + 4 < b.length && i < 16384; i++) {
+    const f = frameAt(b, i); if (!f) continue;
+    const g = frameAt(b, i + f.len), h = g && frameAt(b, i + f.len + g.len);
+    if (g && g.ver === f.ver && g.si === f.si && h && h.ver === f.ver && h.si === f.si) return i;
+  }
+  return 0;
+}
+/* 結尾也只留完整的音框（最後半個音框丟掉） */
+function lastFrameEnd(b, i) {
+  let end = b.length;
+  for (let n = 0; n < 5000; n++) {
+    const f = frameAt(b, i); if (!f) return n > 2 ? i : end;
+    if (i + f.len > b.length) return n > 2 ? i : end;
+    i += f.len;
+  }
+  return end;
 }
 
 /* 讀 MP3 開頭：跳過 ID3、看第一個音框的位元率；有 Xing 表（VBR）就照表換算時間和位元組 */
