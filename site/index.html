@@ -2034,8 +2034,8 @@ async function sdRecord() {
   }
   if (sd.ph !== "rec") { sd.rec.stop(); sd.rec = null; return; }
   sd.recT = performance.now();
-  // iPhone 會一直問麥克風（Safari 不告訴網頁這次有沒有問，所以不偵測）：第一次錄到聲音就教怎麼設成永遠允許，按「知道了」才不再出現
-  if (isIOS && !st.micTip && !$("#sh-in .sd-mic")) sdMicTip();
+  // iPhone 剛剛跳出了麥克風詢問（打開花了比較久）：教怎麼設成永遠允許，按「知道了」才不再出現。設好了就不會再看到
+  if (isIOS && M.micPrompted() && !st.micTip && !$("#sh-in .sd-mic")) sdMicTip();
   const ring = $("#sd-ring");
   ring.style.transition = "none"; ring.style.strokeDashoffset = 283; void ring.getBoundingClientRect();
   ring.style.transition = `stroke-dashoffset ${maxT}s linear`; ring.style.strokeDashoffset = 0;
