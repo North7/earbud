@@ -176,7 +176,10 @@ function backToSpeaker() {
   try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
 }
 /* 錄音專用的 AudioContext；開不起來（例如 iPhone 不讓沒按按鈕就出聲）就退回共用的那個 */
+// 測試用：網址加 ?rec=shared 就不開錄音專用的 AudioContext，錄音和播放共用一個（比較兩種做法在 iPhone 上的差別）；?rec=own 換回來
+const sharedRec = () => { try { return localStorage.getItem("earbud.rec") === "shared"; } catch (e) { return false; } };
 async function recCtx() {
+  if (sharedRec()) return null;
   try {
     const rc = new (window.AudioContext || window.webkitAudioContext)();
     if (rc.state !== "running") await Promise.race([rc.resume(), new Promise(r => setTimeout(r, 400))]);

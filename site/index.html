@@ -1264,6 +1264,8 @@ function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play().cat
 
 /* ---------- 放到手機桌面 ---------- */
 const UA = navigator.userAgent;
+// 測試用：網址加 ?rec=shared 讓錄音和播放共用一個 AudioContext，?rec=own 換回錄音專用的；記在這支手機上（網址上的參數一打開就會被拿掉）
+{ const m = location.search.match(/[?&]rec=(shared|own)\b/); if (m) { try { m[1] === "shared" ? localStorage.setItem("earbud.rec", "shared") : localStorage.removeItem("earbud.rec"); } catch (e) {} } }
 const isIOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1) || (location.hostname === "localhost" && /[?&]ios\b/.test(location.search));  // 本機測試：網址加 ?ios
 const isAndroid = /Android/.test(UA);
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
@@ -1957,10 +1959,15 @@ function sdMicTipHTML() {
   if (!SP.micPrompted() && st.micTipSeen) return "";
   if (!st.micTipSeen) { st.micTipSeen = 1; save(true); }
   // 從主畫面打開（standalone）看不到 Safari 的選單，只能教 iPhone「設定」裡 Safari 的麥克風總開關
-  const how = standalone
+  // iPhone 上的 Chrome（Edge、Firefox 類似）：每次打開網站問一次，允許後這次就不再問，
+  // 之後每念一句上方會閃一下「已允許存取麥克風」；離開網站就重設，沒有永遠允許的設定（Aron 實測）
+  const other = /CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(UA);
+  const how = other
+    ? `iPhone 上的 ${/CriOS/.test(UA) ? "Chrome" : /EdgiOS/.test(UA) ? "Edge" : /FxiOS/.test(UA) ? "Firefox" : "這個瀏覽器"} 每次打開網站會問一次，允許後這次就不用再按；之後每念一句，上方會閃一下「已允許存取麥克風」，不用理它。想連第一次都不用按，改用 Safari 打開這個網站，在網址列左邊的選單 →「網站設定」→「麥克風」選「允許」。`
+    : standalone
     ? `打開 iPhone 的「設定」→「App」→「Safari」→「麥克風」選「允許」（iOS 17 以前是「設定」→「Safari」→「麥克風」）。這是 Safari 的總開關，所有網站都能直接用麥克風；從主畫面打開時如果還是會問，改用 Safari 打開這個網站，在網址列左邊的選單 →「網站設定」→「麥克風」選「允許」。`
     : `在 Safari 點網址列左邊的選單按鈕（舊版顯示「aA」或「大小」）→「網站設定」→「麥克風」選「允許」，之後就不會再問。`;
-  const head = SP.micPrompted() ? "每念一句 iPhone 都會問一次麥克風？" : "如果每念一句 iPhone 都問一次麥克風";
+  const head = other ? "麥克風要每次打開網站都允許一次？" : SP.micPrompted() ? "每念一句 iPhone 都會問一次麥克風？" : "如果每念一句 iPhone 都問一次麥克風";
   return `<div class="sd-intro sd-mic" style="margin:0 0 16px"><b>${head}</b>${how}
     <div class="dl-btns"><button class="sec press" data-sp="mictip">知道了</button></div></div>`;
 }
