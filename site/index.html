@@ -1264,8 +1264,8 @@ function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play().cat
 
 /* ---------- 放到手機桌面 ---------- */
 const UA = navigator.userAgent;
-// 測試用：網址加 ?rec=shared 讓錄音和播放共用一個 AudioContext，?rec=own 換回錄音專用的；記在這支手機上（網址上的參數一打開就會被拿掉）
-{ const m = location.search.match(/[?&]rec=(shared|own)\b/); if (m) { try { m[1] === "shared" ? localStorage.setItem("earbud.rec", "shared") : localStorage.removeItem("earbud.rec"); } catch (e) {} } }
+// 之前測試錄音引擎時記在手機上的設定，已經不用了
+try { localStorage.removeItem("earbud.rec"); } catch (e) {}
 const isIOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1) || (location.hostname === "localhost" && /[?&]ios\b/.test(location.search));  // 本機測試：網址加 ?ios
 const isAndroid = /Android/.test(UA);
 const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;

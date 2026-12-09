@@ -152,8 +152,7 @@ export const micSupported = () => !!(navigator.mediaDevices?.getUserMedia && (wi
    iPhone Safari 沒設「永遠允許」時每次開麥克風都會問；Safari 不告訴網頁有沒有問，所以看打開花多久：
    設了允許幾乎瞬間打開，跳出詢問要等人按，會超過 1.5 秒（micPrompted），網頁就教使用者設成允許。
    不開回音消除：開了 iPhone 會改用通話模式、把播放的聲音壓小；錄音時原音已經停了，不需要它。
-   錄音用一個自己的 AudioContext，錄完就關掉：接過麥克風的 AudioContext 留著，iPhone 會一直停在
-   通話模式（聲音從聽筒出來、變小）；播放用另一個，從來不接麥克風。
+   錄音和播放共用一個 AudioContext（試過錄音另開一個、錄完關掉，Aron 在 iPhone 上比較沒差別）。
    設了允許，iPhone 打開麥克風也要切聲音模式、偶爾要將近一秒，所以超過 1.5 秒才算有跳出詢問。 */
 let mic = null, prompted = false;
 export const micPrompted = () => prompted;
@@ -175,29 +174,13 @@ export function releaseMic() {
 function backToSpeaker() {
   try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
 }
-/* 錄音專用的 AudioContext；開不起來（例如 iPhone 不讓沒按按鈕就出聲）就退回共用的那個 */
-// 測試用：網址加 ?rec=shared 就不開錄音專用的 AudioContext，錄音和播放共用一個（比較兩種做法在 iPhone 上的差別）；?rec=own 換回來
-const sharedRec = () => { try { return localStorage.getItem("earbud.rec") === "shared"; } catch (e) { return false; } };
-async function recCtx() {
-  if (sharedRec()) return null;
-  try {
-    const rc = new (window.AudioContext || window.webkitAudioContext)();
-    if (rc.state !== "running") await Promise.race([rc.resume(), new Promise(r => setTimeout(r, 400))]);
-    if (rc.state === "running") return rc;
-    rc.close().catch(() => {});
-  } catch (e) {}
-  return null;
-}
 /* 開始錄音：等聲音真的進來了才回傳（iPhone 打開麥克風後頭幾百毫秒是空的，
    畫面要等這時候才說「換你念」，不然一開口就念的前一兩個字會錄不到） */
 export async function record(onLevel) {
-  const shared = audioCtx();
-  if (shared.state === "suspended") await shared.resume().catch(() => {});
-  // 錄音用的 AudioContext 和麥克風同時準備，省一點時間
-  const [stream, rc0] = await Promise.all([getMic(), recCtx()]);
-  let rc = rc0;
-  if (rc && rc.state !== "running") { await Promise.race([rc.resume(), new Promise(r => setTimeout(r, 300))]); if (rc.state !== "running") { rc.close().catch(() => {}); rc = null; } }
-  const ac = rc || shared;
+  const ac = audioCtx();
+  if (ac.state === "suspended") await ac.resume().catch(() => {});
+  const stream = await getMic();
+  if (ac.state === "suspended") await ac.resume().catch(() => {});
   const src = ac.createMediaStreamSource(stream);
   const chunks = [];
   let node, live = false, onLive;
@@ -229,12 +212,11 @@ export async function record(onLevel) {
       if (node.port) node.port.onmessage = null;
       const sr = ac.sampleRate;
       releaseMic();
-      if (rc) rc.close().catch(() => {});
       // 讓 iPhone 的聲音切回喇叭
       backToSpeaker();
       const n = chunks.reduce((a, c) => a + c.length, 0), pcm = new Float32Array(n);
       let o = 0; for (const c of chunks) { pcm.set(c, o); o += c.length; }
-      const buf = shared.createBuffer(1, Math.max(1, n), sr); buf.copyToChannel(pcm, 0);
+      const buf = ac.createBuffer(1, Math.max(1, n), sr); buf.copyToChannel(pcm, 0);
       return {pcm, sr, buf, ms: performance.now() - t0};
     },
   };
