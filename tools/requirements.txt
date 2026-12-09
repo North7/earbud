@@ -8,3 +8,6 @@ cmudict
 g2p_en
 inflect
 wordfreq
+# tools/words.py：每個字的秒數（CTC 強制對齊）；forced_align 在 2.9 拿掉了，先釘 2.8
+torch==2.8.0
+torchaudio==2.8.0

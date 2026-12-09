@@ -1,0 +1,114 @@
+name: words-backfill
+
+# 一次補完舊集數「每個字的秒數」（tools/words.py）：切成好幾份，同時開好幾台 GitHub 機器一起跑，
+# 最後一台把結果合起來、提交、叫部署。只手動觸發；已經算過的（wv 是現在的版本）會跳過，可以重跑。
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "切成幾份同時跑"
+        default: "20"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: words-backfill
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - id: p
+        run: echo "shards=$(python3 -c "import json; print(json.dumps(list(range(int('${{ inputs.shards }}')))))")" >> "$GITHUB_OUTPUT"
+
+  words:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 模型快取（wav2vec2）
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/torch/hub/checkpoints
+          key: models-w2v-base-960h-v1
+
+      - name: 安裝（torch 用 CPU 版）
+        run: |
+          pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install faster-whisper==1.2.1 av==15.1.0 inflect
+
+      - name: 算每個字的秒數
+        env:
+          WORDS_DELETE: "1"
+          WORDS_THREADS: "4"
+          PYTHONWARNINGS: ignore
+        run: python tools/words.py --shard "${{ matrix.shard }}/${{ inputs.shards }}"
+
+      - name: 打包改到的集數
+        if: always()
+        run: |
+          git status --porcelain -- site/data | awk '{print $2}' > changed.txt
+          echo "改了 $(wc -l < changed.txt) 個檔"
+          if [ -s changed.txt ]; then tar czf shard.tgz -T changed.txt; else tar czf shard.tgz --files-from /dev/null; fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: words-${{ matrix.shard }}
+          path: shard.tgz
+          retention-days: 3
+
+  merge:
+    needs: words
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: words-*
+          path: shards
+
+      - name: 合起來
+        run: |
+          for f in shards/*/shard.tgz; do tar xzf "$f"; done
+          git status --short -- site/data | wc -l
+
+      - name: 提交
+        run: |
+          git config user.name "earbud-bot"
+          git config user.email "earbud-bot@users.noreply.github.com"
+          git add site/data
+          if git diff --cached --quiet; then echo "沒有變動"; exit 0; fi
+          git commit -m "data: 回補每個字的秒數 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            if git pull --rebase -q origin main && git push; then exit 0; fi
+            sleep 5
+          done
+          echo "推了三次都失敗" >&2; exit 1
+
+      # GITHUB_TOKEN 推的提交不會觸發 push 事件，所以直接叫部署
+      - name: 部署
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run cloudflare.yml --ref main

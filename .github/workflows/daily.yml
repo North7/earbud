@@ -41,12 +41,14 @@ jobs:
       - name: 模型快取（whisper base.en／small.en、bge-m3）
         uses: actions/cache@v4
         with:
-          path: ~/.cache/huggingface
-          key: models-base.en-small.en-bge-m3-v2
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/torch/hub/checkpoints
+          key: models-base.en-small.en-bge-m3-w2v-v3
 
       - name: 安裝（torch 用 CPU 版，小很多）
         run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -r tools/requirements.txt
 
       - name: 抓集數和文字稿
@@ -64,6 +66,9 @@ jobs:
           fi
           echo "這次對 $LIMIT 集"
           python tools/align.py --model base.en --fallback small.en --limit "$LIMIT"
+
+      - name: 每個字的秒數（逐字亮起、查字放原音）
+        run: python tools/words.py --limit 6  # 只做新集數；舊集數用 words-backfill.yml 一次補完
 
       - name: 重寫清單
         run: python tools/fetch.py --index-only

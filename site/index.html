@@ -273,6 +273,11 @@ body.playing .pp .i-pause{display:block}
 .s.past{opacity:.42}
 .s.now{background:var(--hi);color:var(--fg);box-shadow:inset 0 -2.5px 0 var(--acc);opacity:1}
 .noclick .s{cursor:default}
+/* 逐字亮起：正在播的那句，還沒念到的字淡，念到的字從左到右亮過去 */
+.s.now.wk .w{color:color-mix(in srgb,var(--fg) 45%,transparent);transition:color .3s}
+.s.now.wk .w.on{color:var(--fg)}
+.s.now.wk .w.cur{color:transparent;background:linear-gradient(90deg,var(--fg) calc(var(--p,0) * 120% - 20%),color-mix(in srgb,var(--fg) 45%,transparent) calc(var(--p,0) * 120%));-webkit-background-clip:text;background-clip:text;transition:none}
+@media (prefers-reduced-motion:reduce){.s.now.wk .w.cur{color:var(--fg);background:none}}
 .zh-b{margin:-4px 0 22px;font-size:15.5px;line-height:1.75;color:var(--mt);border-left:2.5px solid var(--line);padding:2px 0 2px 14px;transition:border-color .25s,color .25s}
 .zh-b.now{border-left-color:var(--acc);color:var(--fg)}
 .zh-b .peek{display:none;font-size:13.5px;font-weight:600;color:var(--acc-ink);align-items:center;gap:6px}
@@ -1721,8 +1726,8 @@ function renderEp(e, ep) {
     if (c.h) h += `<div class="st-h${c.h.news ? "" : " sp"}"><b>${esc(c.h.en)}</b>${c.h.zh ? `<span>${esc(c.h.zh)}</span>` : ""}</div>`;
     c.paras.forEach((p, pi) => {
       h += `<p class="para">` + p.map((s, si) => {
-        const t = c.t?.[pi]?.[si], en = c.e?.[pi]?.[si];
-        return `<span class="s" ${aligned ? `data-t="${t}" data-e="${en}"` : ""}>${gloss(s)}</span>`;
+        const t = c.t?.[pi]?.[si], en = c.e?.[pi]?.[si], w = aligned && c.w?.[pi]?.[si];
+        return `<span class="s" ${aligned ? `data-t="${t}" data-e="${en}"` : ""}${w?.length ? ` data-w="${w.join(",")}"` : ""}>${w?.length ? wordsHTML(s) : gloss(s)}</span>`;
       }).join(" ") + `</p>`;
     });
     if (c.zh) h += `<div class="zh-b" data-ci="${ci}"><button class="peek">看中文</button><span class="txt">${esc(c.zh)}</span></div>`;
@@ -1758,18 +1763,30 @@ function renderEp(e, ep) {
   bindMarks();
   lkAfterRender();
 }
+// 有每個字秒數的句子：每個字包一層，播到哪個字亮哪個字。切法和 tools/words.py 一樣：拿掉中文小註解後用空白切
+function wordsHTML(s) {
+  const re = new RegExp(GLOSS_RE.source, "g"), words = x => x.split(/(\s+)/).map(p => !p || /^\s+$/.test(p) ? p : `<span class="w">${esc(p)}</span>`).join("");
+  let out = "", last = 0, m;
+  while ((m = re.exec(s))) { out += words(s.slice(last, m.index)) + ` <span class="gl">${esc(m[0].trim())}</span>`; last = m.index + m[0].length; }
+  return out + words(s.slice(last));
+}
 // 句子裡「gate (門欄)」這種中文小註解：包起來，中文關掉時藏起來
 const gloss = s => esc(s).replace(/([(（])([^()（）]*[\u3400-\u9fff][^()（）]*)([)）])/g, '<span class="gl">$1$2$3</span>');
 const qs_get = (d, i) => (st.p[d]?.quiz || {})[i];
 
 function bindMarks() {
-  marks = []; sentIdx = []; activeMark = -1; marksD = null;
+  marks = []; sentIdx = []; activeMark = -1; marksD = null; wCur = null; wOn = -2;
   if (view_d !== cur_d || !epCache[cur_d]?.aligned) { $$("#sh-in .now").forEach(x => x.classList.remove("now")); return; }
   // 所有「有開始時間」的東西排成一條：句子、中文段、單字卡、題目
   const intro = $("#sh-in .intro[data-k=intro]");
   if (intro) marks.push({t: 0, e: 0, el: intro, k: "i"});
   const ss = $$("#sh-in .s[data-t]");
-  ss.forEach(el => marks.push({t: +el.dataset.t, e: +el.dataset.e, el, k: "s"}));
+  ss.forEach(el => {
+    const m = {t: +el.dataset.t, e: +el.dataset.e, el, k: "s"};
+    const wt = wTimes(el);
+    if (wt) { m.wt = wt; m.ws = [...el.querySelectorAll(".w")]; el.classList.add("wk"); }
+    marks.push(m);
+  });
   // 中文段：上一句英文結束到下一段英文開始
   $$("#sh-in .zh-b").forEach(el => {
     const prev = el.previousElementSibling?.querySelector(".s:last-child");
@@ -1782,6 +1799,12 @@ function bindMarks() {
   marks.forEach((m, i) => { if (!m.e) m.e = marks[i + 1]?.t ?? 1e9; });
   marksD = cur_d;
   ss.length && update();
+}
+// 一句裡每個字的開始、結束（秒，整集的時間）：[開始0, 結束0, 開始1, …]；字數對不上就不用
+function wTimes(el) {
+  if (!el?.dataset.w) return null;
+  const t = +el.dataset.t, a = el.dataset.w.split(",").map(v => t + v / 100);
+  return a.length === el.querySelectorAll(".w").length * 2 ? a : null;
 }
 function markAt(t) {
   let lo = 0, hi = marks.length - 1, r = -1;
@@ -1807,7 +1830,27 @@ function highlight(t) {
   // 不擋的話這裡會跟著播放位置把頁面捲走
   if (!marks.length || sd.on) return;
   const i = markAt(t);
-  if (i === activeMark) return;
+  if (i !== activeMark) sentHi(i);
+  wordHi(marks[i], t);
+}
+/* 逐字亮起（像 Apple Music 的歌詞）：正在播的句子裡，還沒念到的字淡、念過的亮，
+   正在念的那個字照它念了多久從左到右亮過去（--p 0→1） */
+let wCur = null, wOn = -2;
+function wordHi(m, t) {
+  if (wCur && wCur !== m) { wCur.ws.forEach(x => x.classList.remove("on", "cur")); wCur = null; wOn = -2; }
+  if (!m?.wt) return;
+  let j = -1;
+  for (let k = 0; k < m.ws.length; k++) { if (m.wt[2 * k] <= t + .03) j = k; else break; }
+  if (m !== wCur || j !== wOn) {
+    m.ws.forEach((x, k) => { x.classList.toggle("on", k < j); x.classList.toggle("cur", k === j); });
+    wCur = m; wOn = j;
+  }
+  if (j >= 0) {
+    const a = m.wt[2 * j], b = Math.max(m.wt[2 * j + 1], a + .14);
+    m.ws[j].style.setProperty("--p", Math.max(0, Math.min(1, (t - a) / (b - a))).toFixed(3));
+  }
+}
+function sentHi(i) {
   const prevEl = marks[activeMark]?.el;
   activeMark = i;
   prevEl?.classList.remove("now");
@@ -2534,6 +2577,18 @@ function sayWord(w, rate = .85) {
   }
 }
 
+// 主播念的這個字：拿那一句的原音（和跟讀同一份，解碼過），只放這個字那一小段；拿不到就用 /api/say
+function sayOrig(it, word) {
+  if (!it?.wt || it.t == null || it.e == null || !it.d) return sayWord(word);
+  try { SP?.audioCtx().resume(); } catch (e) {}  // iPhone：要在點擊當下喚醒聲音
+  if (!au.paused) au.pause();
+  sayAu.pause(); if (!wbAu.paused) wbAu.pause();
+  speakMod().then(M => M.refClip(sidOf(it.d), dateOf(it.d), it.t, it.e).then(c => {
+    M.audioCtx().resume();
+    return M.playBuf(c.buf, it.wt[0] - c.start - .05, it.wt[1] - c.start + .09);
+  })).catch(() => sayWord(word));
+}
+
 /* 找手指下面的那個字 */
 function wordAt(x, y) {
   let node, off;
@@ -2556,11 +2611,13 @@ function wordAt(x, y) {
 // 這個字是在哪一句遇到的：字稿的句子直接用；單字卡、測驗裡的，找這一集第一個有這個字的句子（才有原音）
 function ctxOf(el, w) {
   const text = n => { const c = n.cloneNode(true); c.querySelectorAll(".gl, .best, .wbw-x").forEach(x => x.remove()); return c.textContent.replace(/\s+/g, " ").trim(); };
+  // 這個字在那一句裡從幾秒到幾秒（有每個字秒數的集數才有）：查字、生字本放主播念的這個字
+  const wtOf = (s, wEl) => { const a = wTimes(s), ws = [...s.querySelectorAll(".w")], k = ws.indexOf(wEl); return a && k >= 0 ? [a[2 * k], a[2 * k + 1]] : null; };
   const s = el.closest(".s");
-  if (s) return {s: text(s), t: s.dataset.t != null ? +s.dataset.t : null, e: s.dataset.e != null ? +s.dataset.e : null};
+  if (s) return {s: text(s), t: s.dataset.t != null ? +s.dataset.t : null, e: s.dataset.e != null ? +s.dataset.e : null, wt: wtOf(s, el.closest(".w"))};
   const re = new RegExp(`\\b${w.replace(/[^A-Za-z']/g, "")}\\b`, "i");
   const hit = $$("#sh-in .s").find(x => re.test(x.textContent));
-  if (hit) return {s: text(hit), t: hit.dataset.t != null ? +hit.dataset.t : null, e: hit.dataset.e != null ? +hit.dataset.e : null};
+  if (hit) return {s: text(hit), t: hit.dataset.t != null ? +hit.dataset.t : null, e: hit.dataset.e != null ? +hit.dataset.e : null, wt: wtOf(hit, [...hit.querySelectorAll(".w")].find(x => re.test(x.textContent)))};
   const li = el.closest("li, .q, .opt");
   return {s: li ? text(li) : w, t: null, e: null};
 }
@@ -2624,7 +2681,7 @@ function lkClose(resume = true) {
 }
 $("#lk").addEventListener("click", ev => {
   if (ev.target.closest(".lk-x")) { lkClose(); return; }
-  const sy = ev.target.closest(".lk-say"); if (sy) { sayWord(sy.dataset.w); return; }
+  const sy = ev.target.closest(".lk-say"); if (sy) { sayOrig(lk.ctx?.wt ? {...lk.ctx, d: view_d} : null, sy.dataset.w); return; }
   const ad = ev.target.closest(".lk-add");
   if (ad && lk.r) {
     const {hw} = lk.r;
@@ -2633,7 +2690,7 @@ $("#lk").addEventListener("click", ev => {
       const {e, lem, k} = lk.r, ep = epCache[view_d];
       const v = (ep?.vocab?.items || []).find(x => [k, hw].includes(normW(x.word)));
       const z = e?.z?.length ? e.z : lem?.z?.length ? [pickLine(lem.z, e.k), ...lem.z.filter(x => x !== pickLine(lem.z, e.k))] : [];
-      st.wb[hw] = {w: hw, c: lk.r.disp || undefined, f: k, z, zv: v?.zh || "", d: view_d, s: lk.ctx?.s || "", t: lk.ctx?.t, e: lk.ctx?.e, a: Date.now(), b: 0, n: today(1), r: 0};
+      st.wb[hw] = {w: hw, c: lk.r.disp || undefined, f: k, z, zv: v?.zh || "", d: view_d, s: lk.ctx?.s || "", t: lk.ctx?.t, e: lk.ctx?.e, wt: lk.ctx?.wt || undefined, a: Date.now(), b: 0, n: today(1), r: 0};
       save(true);
       const left = Object.keys(st.wb).length;
       toast(`收進生字本了（${left} 個字）`);
@@ -2787,7 +2844,7 @@ $("#wb-in").addEventListener("click", ev => {
     if (a === "restore") return $("#wb-file").click();
     if (!it) return;
     if (a === "clip") playClip(it, b);
-    else if (a === "say") sayWord(it.w);
+    else if (a === "say") sayOrig(it, it.w);
     else if (a === "ep") { closeWB(); setTimeout(() => openSheet(it.d), 50); }
     else if (a === "del") {
       const keep = it; delete st.wb[it.w]; save(true); wbSel = null;
@@ -2858,7 +2915,7 @@ $("#wb-in").addEventListener("click", ev => {
   const it = st.wb[rv.q[rv.i]];
   switch (r.dataset.r) {
     case "clip": if (it) playClip(it, r); break;
-    case "say": if (it) sayWord(it.w); break;
+    case "say": if (it) sayOrig(it, it.w); break;
     case "show": rv.shown = true; rvRender(false); break;
     case "yes": rvGrade(true); break;
     case "no": rvGrade(false); break;
