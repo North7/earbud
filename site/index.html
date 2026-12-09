@@ -410,6 +410,8 @@ body.playing .pp .i-pause{display:block}
 .s .best.low{color:var(--bad);background:var(--bad-hi)}
 .sd-intro{margin:6px 0 20px;padding:14px 16px;border-radius:18px;background:var(--hi);font-size:14px;line-height:1.6}
 .sd-intro b{font-weight:700}
+.sd-intro .dl-btns{margin-top:10px}
+.sd-intro .dl-btns .sec{flex:none;padding:0 22px;height:38px;background:var(--card)}
 .sd-dl{margin:6px 0 20px;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:var(--card);animation:rise .5s cubic-bezier(.3,1.35,.5,1) both}
 .sd-dl .dl-btns{margin-top:10px}
 /* 分數卡 */
@@ -1393,6 +1395,8 @@ function update() {
 }
 // 畫面在前景時每格由 tick() 更新；螢幕鎖了 requestAnimationFrame 會停，改靠 timeupdate
 au.addEventListener("timeupdate", () => { if (au.paused || document.hidden) update(); });
+// 切到背景就關麥克風（回來要錄時再開）
+document.addEventListener("visibilitychange", () => { if (document.hidden && sd.on) { if (sd.ph === "rec") sdStopRec(true), sdPhase("idle"); SP?.releaseMic(); } });
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) { persist(true); if (newVer) applyVer(); }
   else { if (!au.paused) tick(); if (newVer) applyVer(); else checkVer(true); }
@@ -1924,7 +1928,7 @@ async function sdRetryModel() {
 window.addEventListener("online", () => { if (sd.on && sd.model === "none" && SP) sdRetryModel(); });
 function sdExit(quiet) {
   if (!sd.on) return;
-  sdStopRec(true); SP?.stopBuf();
+  sdStopRec(true); SP?.stopBuf(); SP?.releaseMic();
   if (sd.ph === "listen") au.pause();
   sd.on = false; sd.ph = "idle";
   au.playbackRate = au.defaultPlaybackRate = st.rate;
@@ -1939,8 +1943,9 @@ function sdIntro() {
 }
 function sdMicTip() {
   $("#sh-in .sd-intro")?.remove();
-  const p = sd.list[sd.i].el.closest(".para");
-  p.insertAdjacentHTML("beforebegin", `<div class="sd-intro"><b>不想每次都被問麥克風？</b>在 Safari 點網址列左邊的「大小」按鈕（aA）→「網站設定」→「麥克風」選「允許」，之後打開這個網站就不會再問。</div>`);
+  const p = $("#sh-in .para"); if (!p) return;
+  p.insertAdjacentHTML("beforebegin", `<div class="sd-intro sd-mic"><b>不想每次都被問麥克風？</b>在 Safari 點網址列左邊的選單按鈕（舊版顯示「aA」或「大小」）→「網站設定」→「麥克風」選「允許」，之後打開這個網站就不會再問。
+    <div class="dl-btns"><button class="sec press" data-sp="mictip">知道了</button></div></div>`);
 }
 function sdBadges() {
   const best = sdBest();
@@ -2013,9 +2018,6 @@ async function sdRecord() {
   if (!M || !M.micSupported()) { toast("這個瀏覽器不能錄音，用 Safari 或 Chrome 打開試試看"); sdPhase("idle"); return; }
   if (!au.paused) au.pause();
   sdPhase("rec");
-  // 這次會不會跳出麥克風詢問（iPhone Safari 每次重新打開網站都會再問一次）
-  let asking = false;
-  try { asking = (await navigator.permissions.query({name: "microphone"})).state === "prompt"; } catch (e) {}
   const maxT = Math.min(30, (s.e - s.t) * 1.6 + 2.5);
   let spoke = 0, quietSince = 0;
   try {
@@ -2032,12 +2034,8 @@ async function sdRecord() {
   }
   if (sd.ph !== "rec") { sd.rec.stop(); sd.rec = null; return; }
   sd.recT = performance.now();
-  if (asking && isIOS) {
-    st.micAsk = (st.micAsk || 0) + 1;
-    // 第二次被問（換了一天又打開）才教怎麼設成永遠允許；只教一次
-    if (st.micAsk >= 2 && !st.micTip) { st.micTip = 1; sdMicTip(); }
-    save(true);
-  }
+  // iPhone 會一直問麥克風（Safari 不告訴網頁這次有沒有問，所以不偵測）：第一次錄到聲音就教怎麼設成永遠允許，按「知道了」才不再出現
+  if (isIOS && !st.micTip && !$("#sh-in .sd-mic")) sdMicTip();
   const ring = $("#sd-ring");
   ring.style.transition = "none"; ring.style.strokeDashoffset = 283; void ring.getBoundingClientRect();
   ring.style.transition = `stroke-dashoffset ${maxT}s linear`; ring.style.strokeDashoffset = 0;
@@ -2266,6 +2264,7 @@ function sdClick(ev) {
     const k = b.dataset.sp;
     if (k === "again") { sdListen(); return true; }
     if (k === "dl") { if (sd.last && !sd.last.F) sdScore(); else sdRetryModel(); return true; }
+    if (k === "mictip") { st.micTip = 1; save(true); b.closest(".sd-mic").remove(); return true; }
     if (k === "dlb") { sdRetryModel().then(ok => { if (ok && sd.last && !sd.last.F) sdScore(); }); return true; }
     sdPlay(k, +b.dataset.wi);
     return true;
@@ -2291,7 +2290,7 @@ $("#sd-main").onclick = () => {
   } else if (ph === "listen") { au.pause(); sd.heard = sd.i; au.playbackRate = au.defaultPlaybackRate = st.rate; sdRecord(); }
   else if (ph === "rec") sdStopRec();
 };
-if (location.hostname === "localhost") window.__earbud = {sd, sdEnter, sdSelect, sdScore, sdLoadModel, speakMod};
+if (location.hostname === "localhost") window.__earbud = {sd, sdEnter, sdSelect, sdScore, sdLoadModel, speakMod, sdMicTip};
 
 /* ---------- 開始 ---------- */
 let restIdx = Promise.resolve(), updatedAt = "";

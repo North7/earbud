@@ -45,7 +45,7 @@ python3 -m http.server 8791 --directory site
 
 錄音不離開手機。`site/speak/`：
 
-- `model/phone.onnx.part*`：音素辨識模型 [HuBERT-base phoneme](https://huggingface.co/Peacockery/hubert-base-phoneme-en)（Apache-2.0，LibriSpeech 訓練，39 個 ARPAbet 音素），轉成 ONNX 再壓成 4 位元（卷積層 8 位元），63MB 切成四塊（Cloudflare Pages 單檔上限 25MB）。每次打開網站、畫面出來幾秒後先檢查手機裡的模型還在不在，不在就在背景下載（不問；也請瀏覽器不要自動清除這個網站的資料），存在瀏覽器的 Cache Storage，按「跟讀」時通常已經好了；念完時還沒下載完，分數卡先顯示進度，好了自動評分；下載失敗時，進跟讀會再試一次，還是不行就在字稿上方顯示「下載評分模型」按鈕，網路恢復也會自動再試。iPhone Safari 每次重新打開網站，第一次錄音會再問一次麥克風；第二次被問時會教使用者在網站設定裡設成「允許」。換模型時改 `worker.js` 裡的 `MODEL.v`，舊快取會自動刪掉。
+- `model/phone.onnx.part*`：音素辨識模型 [HuBERT-base phoneme](https://huggingface.co/Peacockery/hubert-base-phoneme-en)（Apache-2.0，LibriSpeech 訓練，39 個 ARPAbet 音素），轉成 ONNX 再壓成 4 位元（卷積層 8 位元），63MB 切成四塊（Cloudflare Pages 單檔上限 25MB）。每次打開網站、畫面出來幾秒後先檢查手機裡的模型還在不在，不在就在背景下載（不問；也請瀏覽器不要自動清除這個網站的資料），存在瀏覽器的 Cache Storage，按「跟讀」時通常已經好了；念完時還沒下載完，分數卡先顯示進度，好了自動評分；下載失敗時，進跟讀會再試一次，還是不行就在字稿上方顯示「下載評分模型」按鈕，網路恢復也會自動再試。麥克風在跟讀時只開一次、每句重複用（iPhone Safari 每次重新開麥克風都會再問一次權限），離開跟讀或切到背景才關；不開回音消除，免得 iPhone 改用通話模式把播放聲音壓小。iPhone Safari 每次重新打開網站，第一次錄音還是會問一次；iPhone 使用者第一次錄音時會出現教學小卡，教他在網站設定裡設成「允許」，按「知道了」就不再出現。換模型時改 `worker.js` 裡的 `MODEL.v`，舊快取會自動刪掉。
 - `ort/`：onnxruntime-web（WASM，單執行緒：多執行緒要跨來源隔離，會擋掉 ICRT 的音檔）。
 - `worker.js`：背景執行緒。模型算出每 20 毫秒每個音素的機率 → CTC 強制對齊拿到每個字的時間 → 每個音念對的機率（GOP：把這個音換成其他 38 個音或拿掉，看哪個最像），順便找「字尾多加了 ㄜ」；YIN 算音高。
 - `speak.js`：麥克風錄音、拿原音片段、把引擎的數字變成分數和中文講評（台灣學生常見的混淆：th→s、v→b、字尾 n/ng、l/r…）。

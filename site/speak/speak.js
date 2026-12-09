@@ -147,10 +147,28 @@ let workletReady = null;
 export const micSupported = () => !!(navigator.mediaDevices?.getUserMedia && (window.AudioWorkletNode || window.ScriptProcessorNode));
 
 /* 開始錄音：回傳 {stop()}。onLevel(0–1) 每一小段呼叫一次，畫面畫音量。 */
+/* 麥克風：跟讀時只開一次、之後每句重複用（iPhone Safari 每次重新開麥克風都會再問一次權限）。
+   離開跟讀、切到背景時才關（releaseMic）。不開回音消除：開了 iPhone 會改用通話模式、把播放的聲音壓小；
+   錄音時原音已經停了，不需要它。 */
+let mic = null;
+async function getMic() {
+  if (mic && mic.stream.getAudioTracks().some(t => t.readyState === "live")) return mic;
+  const stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: true, autoGainControl: true, channelCount: 1}});
+  mic = {stream, src: audioCtx().createMediaStreamSource(stream)};
+  const m = mic;
+  stream.getAudioTracks().forEach(t => t.addEventListener("ended", () => { if (mic === m) mic = null; }));
+  return mic;
+}
+export function releaseMic() {
+  if (!mic) return;
+  mic.stream.getTracks().forEach(t => t.stop());
+  try { mic.src.disconnect(); } catch (e) {}
+  mic = null;
+}
 export async function record(onLevel) {
   const ac = audioCtx();
-  const stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1}});
-  const src = ac.createMediaStreamSource(stream);
+  if (ac.state === "suspended") await ac.resume().catch(() => {});
+  const {src} = await getMic();
   const chunks = [];
   let node;
   const onData = d => {
@@ -172,8 +190,9 @@ export async function record(onLevel) {
   const t0 = performance.now();
   return {
     stop() {
-      src.disconnect(); node.disconnect(); mute.disconnect();
-      stream.getTracks().forEach(t => t.stop());  // 一停就關麥克風：iPhone 開著麥克風會把播放的聲音壓小
+      try { src.disconnect(node); } catch (e) {}
+      node.disconnect(); mute.disconnect();
+      if (node.port) node.port.onmessage = null;
       const n = chunks.reduce((a, c) => a + c.length, 0), pcm = new Float32Array(n);
       let o = 0; for (const c of chunks) { pcm.set(c, o); o += c.length; }
       const buf = ac.createBuffer(1, Math.max(1, n), ac.sampleRate); buf.copyToChannel(pcm, 0);
