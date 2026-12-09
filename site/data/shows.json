@@ -8,7 +8,7 @@
   "home": "https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96",
   "link": "https://www.icrt.com.tw/news_lunchbox.php?s_date={d}&e_date={d}&mlevel1=7&mlevel2=96&mlevel3=",
   "copyright": "ICRT（台北國際社區廣播電台）",
-  "count": 1086
+  "count": 1087
  },
  {
   "id": "nb",
@@ -19,6 +19,6 @@
   "home": "https://www.icrt.com.tw/news_lunchbox.php?mlevel1=7&mlevel2=96",
   "link": "https://www.icrt.com.tw/news_lunchbox.php?s_date={d}&e_date={d}&mlevel1=7&mlevel2=96&mlevel3=",
   "copyright": "ICRT（台北國際社區廣播電台）",
-  "count": 1092
+  "count": 1093
  }
 ]

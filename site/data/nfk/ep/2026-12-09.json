@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-09",
+ "title": "Small Dog Is a Big Help to Soldiers",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130933469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F0fcc702e-c58e-f781-42ac-69b70222c2cc.mp3",
+ "dur": 330,
+ "zh": "",
+ "en": "The National Guard in Mexico helps keep people safe. It has soldiers. About 350 dogs help them! The dogs are big and strong. When there are earthquakes, floods, or other disasters, they help find people.",
+ "story": [
+  {
+   "paras": [
+    [
+     "The National Guard in Mexico helps keep people safe.",
+     "It has soldiers.",
+     "About 350 dogs help them!",
+     "The dogs are big and strong.",
+     "When there are earthquakes, floods, or other disasters, they help find people."
+    ],
+    [
+     "A new dog is with the National Guard.",
+     "But he is small!",
+     "He is 21 centimeters tall.",
+     "He weighs seven kilograms.",
+     "Hmmm...",
+     "Can he help in disasters?",
+     "Yes, he can!"
+    ]
+   ],
+   "zh": "墨西哥國民兵擁有高大強壯的救難犬，在地震或是其他災害發生的時候幫忙救援。這天來了一隻新成員，但牠的體型又小又輕。牠幫得上忙嗎?",
+   "t": [
+    [
+     20.3,
+     26.08,
+     27.96,
+     30.78,
+     34.82
+    ],
+    [
+     42.56,
+     46.04,
+     47.58,
+     50.64,
+     52.32,
+     54.0,
+     57.32
+    ]
+   ],
+   "e": [
+    [
+     25.79,
+     27.43,
+     30.78,
+     33.99,
+     41.87
+    ],
+    [
+     45.87,
+     47.58,
+     50.63,
+     52.32,
+     54.0,
+     56.73,
+     59.37
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "This dog is learning how to help find people.",
+     "He can go into small places.",
+     "He can climb up stairs.",
+     "Rocks and other things do not stop him.",
+     "He goes over them!"
+    ],
+    [
+     "The dog wears a black helmet on his head for work.",
+     "He wears dark goggles over his eyes.",
+     "He wears a black vest on his body.",
+     "These keep him safe.",
+     "And he looks cool!"
+    ]
+   ],
+   "zh": "這隻狗嬌小的身體可以鑽進各種縫隙，越過岩石和階梯。牠頭戴黑色安全帽和深色護目鏡，穿著黑色背心，這些裝備可以保護牠，也讓牠看起來很帥。",
+   "t": [
+    [
+     78.76,
+     83.58,
+     86.16,
+     89.72,
+     92.66
+    ],
+    [
+     94.34,
+     98.9,
+     102.54,
+     106.36,
+     108.78
+    ]
+   ],
+   "e": [
+    [
+     83.37,
+     86.16,
+     88.69,
+     92.65,
+     94.23
+    ],
+    [
+     98.75,
+     102.25,
+     105.99,
+     108.47,
+     110.99
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "People love this dog.",
+     "He visits schools and events with soldiers.",
+     "Some people are scared of the soldiers.",
+     "But they are not scared of the dog.",
+     "Soon they are not scared of the soldiers!"
+    ]
+   ],
+   "zh": "人們都超喜歡這隻狗狗！國民兵執行任務的時候，人們看到狗也會比較放鬆。牠給國民兵的形象大大加分！",
+   "t": [
+    [
+     131.3,
+     134.68,
+     138.22,
+     142.96,
+     147.52
+    ]
+   ],
+   "e": [
+    [
+     134.37,
+     138.22,
+     142.69,
+     146.97,
+     151.09
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "This small dog is a big help to the National Guard!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     164.08
+    ]
+   ],
+   "e": [
+    [
+     170.79
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "有時候小隻的搜救犬，也能派上很大的用場。",
+  "items": [
+   {
+    "word": "learn",
+    "zh": "學習",
+    "ex": [
+     {
+      "en": "I’m adopting a rescue dog.",
+      "zh": "我要收養一隻救難犬。"
+     },
+     {
+      "en": "Why a rescue dog?",
+      "zh": "為什麼要救難犬？"
+     },
+     {
+      "en": "Well, it has already learned how to be with people.",
+      "zh": "因為牠已經學會怎麼跟人相處。"
+     }
+    ],
+    "t": 178.32
+   },
+   {
+    "word": "earthquake",
+    "zh": "地震",
+    "ex": [
+     {
+      "en": "So you want a friendly dog.",
+      "zh": "所以你想要一隻友善的狗。"
+     },
+     {
+      "en": "Yeah, I’m hoping it’ll save me in an earthquake.",
+      "zh": "我希望牠在地震時救我。"
+     }
+    ],
+    "t": 194.14
+   },
+   {
+    "word": "disaster",
+    "zh": "災難",
+    "ex": [
+     {
+      "en": "But we don’t have many big earthquakes here.",
+      "zh": "但是我們這兒大地震不多。"
+     },
+     {
+      "en": "Still, there are typhoons, floods and other disasters.",
+      "zh": "還是有颱風，洪水和其他災難。"
+     }
+    ],
+    "t": 207.96
+   },
+   {
+    "word": "scared",
+    "zh": "害怕",
+    "ex": [
+     {
+      "en": "I didn’t know you were so scared of disasters!",
+      "zh": "我不知道你那麼怕災難！"
+     },
+     {
+      "en": "I’m not… as long as I have a strong dog by my side.",
+      "zh": "只要有一隻強壯的狗在我身邊我就不怕。"
+     },
+     {
+      "en": "",
+      "zh": "你有沒有學會今天的單字？"
+     },
+     {
+      "en": "learn",
+      "zh": "學習    earthquake地震    disaster災難    scared害怕"
+     }
+    ],
+    "t": 224.66
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "How tall is the dog?",
+   "opts": [
+    "7 centimeters",
+    "21 centimeters",
+    "350 centimeters"
+   ],
+   "a": 1,
+   "t": 261.38
+  },
+  {
+   "q": "What is the dog learning how to do?",
+   "opts": [
+    "Help find people",
+    "Look cool",
+    "Be big and strong"
+   ],
+   "a": 0,
+   "t": 273.36
+  },
+  {
+   "q": "What does the dog wear for work?",
+   "opts": [
+    "Pants",
+    "Shoes",
+    "Goggles"
+   ],
+   "a": 2,
+   "t": 284.32
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Small Dog Is a Big Help to Soldiers",
+ "aligned": 0.926
+}
