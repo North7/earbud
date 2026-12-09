@@ -1948,7 +1948,11 @@ function sdMicTipHTML() {
   if (!isIOS || sd.micTipOff || !SP) return "";
   if (!SP.micPrompted() && st.micTipSeen) return "";
   if (!st.micTipSeen) { st.micTipSeen = 1; save(true); }
-  return `<div class="sd-intro sd-mic" style="margin:0 0 16px"><b>每念一句 iPhone 都會問一次麥克風？</b>在 Safari 點網址列左邊的選單按鈕（舊版顯示「aA」或「大小」）→「網站設定」→「麥克風」選「允許」，之後就不會再問。
+  // 從主畫面打開（standalone）看不到 Safari 的選單，只能教 iPhone「設定」裡 Safari 的麥克風總開關
+  const how = standalone
+    ? `打開 iPhone 的「設定」→「App」→「Safari」→「麥克風」選「允許」（iOS 17 以前是「設定」→「Safari」→「麥克風」）。這是 Safari 的總開關，所有網站都能直接用麥克風；從主畫面打開時如果還是會問，改用 Safari 打開這個網站，在網址列左邊的選單 →「網站設定」→「麥克風」選「允許」。`
+    : `在 Safari 點網址列左邊的選單按鈕（舊版顯示「aA」或「大小」）→「網站設定」→「麥克風」選「允許」，之後就不會再問。`;
+  return `<div class="sd-intro sd-mic" style="margin:0 0 16px"><b>每念一句 iPhone 都會問一次麥克風？</b>${how}
     <div class="dl-btns"><button class="sec press" data-sp="mictip">知道了</button></div></div>`;
 }
 function sdMicTip() { st.micTipSeen = 0; sd.micTipOff = false; const fb = $("#sh-in .fb"); if (fb && !fb.querySelector(".sd-mic")) fb.insertAdjacentHTML("afterbegin", sdMicTipHTML()); }
