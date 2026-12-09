@@ -274,9 +274,10 @@ body.playing .pp .i-pause{display:block}
 .s.now{background:var(--hi);color:var(--fg);box-shadow:inset 0 -2.5px 0 var(--acc);opacity:1}
 .noclick .s{cursor:default}
 /* 逐字亮起：正在播的那句，還沒念到的字淡，念到的字從左到右亮過去 */
-.s.now.wk .w{color:color-mix(in srgb,var(--fg) 45%,transparent);transition:color .3s}
+/* 不加顏色過渡：念完那一刻掃過的漸層剛好全亮，直接換成亮色才不會閃 */
+.s.now.wk .w{color:color-mix(in srgb,var(--fg) 45%,transparent)}
 .s.now.wk .w.on{color:var(--fg)}
-.s.now.wk .w.cur{color:transparent;background:linear-gradient(90deg,var(--fg) calc(var(--p,0) * 120% - 20%),color-mix(in srgb,var(--fg) 45%,transparent) calc(var(--p,0) * 120%));-webkit-background-clip:text;background-clip:text;transition:none}
+.s.now.wk .w.cur{color:transparent;background:linear-gradient(90deg,var(--fg) calc(var(--p,0) * 130% - 30%),color-mix(in srgb,var(--fg) 45%,transparent) calc(var(--p,0) * 130%));-webkit-background-clip:text;background-clip:text}
 @media (prefers-reduced-motion:reduce){.s.now.wk .w.cur{color:var(--fg);background:none}}
 .zh-b{margin:-4px 0 22px;font-size:15.5px;line-height:1.75;color:var(--mt);border-left:2.5px solid var(--line);padding:2px 0 2px 14px;transition:border-color .25s,color .25s}
 .zh-b.now{border-left-color:var(--acc);color:var(--fg)}
@@ -1846,7 +1847,9 @@ function wordHi(m, t) {
     wCur = m; wOn = j;
   }
   if (j >= 0) {
-    const a = m.wt[2 * j], b = Math.max(m.wt[2 * j + 1], a + .14);
+    // 掃到下一個字開始為止：連在一起念的字，前一個剛好掃滿再換下一個
+    const a = m.wt[2 * j], nx = j + 1 < m.ws.length ? m.wt[2 * j + 2] : 1e9;
+    const b = Math.max(a + .08, Math.min(Math.max(m.wt[2 * j + 1], a + .14), nx));
     m.ws[j].style.setProperty("--p", Math.max(0, Math.min(1, (t - a) / (b - a))).toFixed(3));
   }
 }
