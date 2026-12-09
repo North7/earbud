@@ -676,7 +676,7 @@ body.playing .pp .i-pause{display:block}
   <div class="sh-body" id="sh-body">
     <div class="sh-in" id="sh-in"></div>
   </div>
-  <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg>回到正在播的句子</button>
+  <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg><span>回到正在播的句子</span></button>
   <div class="ctl">
     <div class="rates" id="rates" role="menu" aria-label="播放速度"><span class="cap">速度</span></div>
     <div class="pl">
@@ -1672,7 +1672,7 @@ function highlight(t) {
 }
 function showFollow(on) {
   const f = $("#follow");
-  if (on) f.style.top = ($("#sh-body").getBoundingClientRect().bottom - 54) + "px";
+  if (on) { f.style.top = ($("#sh-body").getBoundingClientRect().bottom - 54) + "px"; f.lastElementChild.textContent = sd.on ? "回到正在練的句子" : "回到正在播的句子"; }
   f.classList.toggle("show", !!on);
 }
 function scrollToEl(el) {
@@ -1694,7 +1694,7 @@ $("#sh-body").addEventListener("scroll", () => {
   if (y > 48 && !sh.classList.contains("compact")) sh.classList.add("compact");
   else if (y < 6 && sh.classList.contains("compact")) sh.classList.remove("compact");
   // 對著「目前位置」那個膠囊：放在控制列上面
-  if (!autoScrolling && Date.now() < followUntil && !au.paused && view_d === cur_d) showFollow(true);
+  if (!autoScrolling && Date.now() < followUntil && (!au.paused || sd.on) && view_d === cur_d) showFollow(true);
   // 分段切換跟著捲動位置亮
   const secs = ["story", "vocab", "quiz"].map(k => document.getElementById("sec-" + k)).filter(Boolean);
   const top = $("#sh-body").getBoundingClientRect().top + 80;
@@ -1702,7 +1702,8 @@ $("#sh-body").addEventListener("scroll", () => {
   $$("#seg [data-sec]").forEach(b => b.classList.toggle("on", b.dataset.sec === on));
 }, {passive: true});
 $("#sh-mini").onclick = () => $("#sh-body").scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
-$("#follow").onclick = () => { followUntil = 0; showFollow(false); const m = marks[activeMark]; if (m) scrollToEl(m.el); };
+// 跟讀時回到正在練的那一句（播放位置在跟讀時會被拉來拉去，不準）
+$("#follow").onclick = () => { followUntil = 0; showFollow(false); const el = sd.on ? sd.list[sd.i]?.el : marks[activeMark]?.el; if (el) scrollToEl(el); };
 
 $("#seg").onclick = ev => {
   const b = ev.target.closest("[data-sec]");
