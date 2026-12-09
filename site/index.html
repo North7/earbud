@@ -393,6 +393,9 @@ body.playing .pp .i-pause{display:block}
 .sd[data-ph="rec"] .ring .bg{opacity:1}
 .sd[data-ph="rec"] .ring .fg{stroke:var(--bad)}
 .sd[data-ph="listen"] .sd-main .lv{animation:sd-breathe 1.2s ease-in-out infinite}
+/* 準備麥克風：按鈕先是淡紅色，真的開始收音才變成實心紅色 */
+.sd.sd-prep .sd-main{background:color-mix(in srgb,var(--bad) 40%,var(--bg));transition:background .2s}
+.sd.sd-prep #sd-lab{color:var(--mt)}
 @keyframes sd-breathe{50%{transform:scale(1.16)}}
 .sd-main .eq{height:24px}
 .sd-main .eq i{width:5px;background:var(--on-acc)}
@@ -2034,7 +2037,9 @@ async function sdRecord() {
   const M = await speakMod().catch(() => null);
   if (!M || !M.micSupported()) { toast("這個瀏覽器不能錄音，用 Safari 或 Chrome 打開試試看"); sdPhase("idle"); return; }
   if (!au.paused) au.pause();
-  sdPhase("rec");
+  // 麥克風還沒真的開始收音前，先別叫人開口
+  sdPhase("rec", "準備麥克風…");
+  $("#sd").classList.add("sd-prep");
   const maxT = Math.min(30, (s.e - s.t) * 1.6 + 2.5);
   let spoke = 0, quietSince = 0;
   try {
@@ -2045,11 +2050,14 @@ async function sdRecord() {
       if (spoke && quietSince && now - quietSince > 1100 && now - spoke > 500) sdStopRec();
     });
   } catch (e) {
+    $("#sd").classList.remove("sd-prep");
     sdPhase("idle", "");
     toast(e.name === "NotAllowedError" ? "要允許使用麥克風才能跟讀評分" : "打不開麥克風");
     return;
   }
+  $("#sd").classList.remove("sd-prep");
   if (sd.ph !== "rec") { sd.rec.stop(); sd.rec = null; return; }
+  $("#sd-lab").textContent = "換你念！念完停一下就好";
   sd.recT = performance.now();
   const ring = $("#sd-ring");
   ring.style.transition = "none"; ring.style.strokeDashoffset = 283; void ring.getBoundingClientRect();
@@ -2058,7 +2066,7 @@ async function sdRecord() {
 }
 function sdStopRec(cancel) {
   clearTimeout(sd.recTO);
-  if (!sd.rec) return;
+  if (!sd.rec) { if (sd.ph === "rec") sdPhase("idle"); return; }  // 還在準備麥克風就按停：不錄了
   const r = sd.rec.stop(); sd.rec = null;
   if (cancel) return;
   // 太小聲（幾乎沒聲音）就不評分
@@ -2314,7 +2322,7 @@ $("#sd-main").onclick = () => {
   } else if (ph === "listen") { au.pause(); sd.heard = sd.i; au.playbackRate = au.defaultPlaybackRate = st.rate; sdRecord(); }
   else if (ph === "rec") sdStopRec();
 };
-if (location.hostname === "localhost") window.__earbud = {sd, sdEnter, sdSelect, sdScore, sdLoadModel, speakMod, sdMicTip};
+if (location.hostname === "localhost") window.__earbud = {sd, sdEnter, sdSelect, sdScore, sdLoadModel, speakMod, sdMicTip, sdRecord, sdPhase};
 
 /* ---------- 開始 ---------- */
 let restIdx = Promise.resolve(), updatedAt = "";

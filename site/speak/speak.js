@@ -185,15 +185,23 @@ async function recCtx() {
   } catch (e) {}
   return null;
 }
+/* 開始錄音：等聲音真的進來了才回傳（iPhone 打開麥克風後頭幾百毫秒是空的，
+   畫面要等這時候才說「換你念」，不然一開口就念的前一兩個字會錄不到） */
 export async function record(onLevel) {
   const shared = audioCtx();
   if (shared.state === "suspended") await shared.resume().catch(() => {});
-  const stream = await getMic();
-  const rc = await recCtx(), ac = rc || shared;
+  // 錄音用的 AudioContext 和麥克風同時準備，省一點時間
+  const [stream, rc0] = await Promise.all([getMic(), recCtx()]);
+  let rc = rc0;
+  if (rc && rc.state !== "running") { await Promise.race([rc.resume(), new Promise(r => setTimeout(r, 300))]); if (rc.state !== "running") { rc.close().catch(() => {}); rc = null; } }
+  const ac = rc || shared;
   const src = ac.createMediaStreamSource(stream);
   const chunks = [];
-  let node;
+  let node, live = false, onLive;
+  const liveP = new Promise(r => { onLive = r; });
   const onData = d => {
+    // 麥克風剛打開的空白（全是 0）不算
+    if (!live) { let m = 0; for (let i = 0; i < d.length; i++) m = Math.max(m, Math.abs(d[i])); if (m < 1e-5) return; live = true; onLive(); }
     chunks.push(d);
     let s = 0; for (let i = 0; i < d.length; i++) s += d[i] * d[i];
     onLevel?.(Math.min(1, Math.sqrt(s / d.length) * 7));
@@ -209,6 +217,7 @@ export async function record(onLevel) {
   }
   const mute = ac.createGain(); mute.gain.value = 0;
   src.connect(node); node.connect(mute); mute.connect(ac.destination);
+  await Promise.race([liveP, new Promise(r => setTimeout(r, 1500))]);
   const t0 = performance.now();
   return {
     stop() {
