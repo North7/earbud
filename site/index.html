@@ -568,6 +568,132 @@ body.playing .pp .i-pause{display:block}
 .guide .btns button{flex:1;height:52px;border-radius:99px;font-weight:700;font-size:16px}
 .guide .btns .pri{background:var(--acc);color:var(--on-acc)}
 .guide .btns .sec{border:1px solid var(--line)}
+
+/* ---------- 查字小卡、生字本 ---------- */
+#sh-in{-webkit-touch-callout:none}
+@media (pointer:coarse){#sh-in{-webkit-user-select:none;user-select:none}}
+mark.lkw{background:var(--acc);color:var(--on-acc);border-radius:5px;padding:0 3px;margin:0 -3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.wbw{text-decoration:underline 2px color-mix(in srgb,var(--acc) 75%,transparent);text-underline-offset:6px;text-decoration-skip-ink:none}
+.lk-tip{display:flex;align-items:center;gap:10px;margin:-2px 0 16px;padding:10px 10px 10px 12px;border-radius:16px;background:var(--hi);font-size:14px;line-height:1.45}
+.lk-tip span{flex:1}
+.lk-tip button{flex:none;height:32px;padding:0 12px;border-radius:99px;font-size:13px;font-weight:700;color:var(--acc-ink)}
+svg.hold{width:24px;height:24px;flex:none}
+svg.hold circle{fill:none;stroke-width:2;transform-origin:12px 12px}
+svg.hold .bg{stroke:var(--line)}
+svg.hold .fg{stroke:var(--acc-ink);stroke-dasharray:56.6;stroke-dashoffset:56.6;transform:rotate(-90deg);animation:hold 2.2s cubic-bezier(.5,0,.4,1) infinite}
+svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezier(.3,1.6,.5,1) infinite}
+@keyframes hold{0%,8%{stroke-dashoffset:56.6;opacity:1}55%{stroke-dashoffset:0;opacity:1}70%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes hold-dot{0%,8%{transform:scale(1)}14%,55%{transform:scale(.72)}66%{transform:scale(1.35)}80%,100%{transform:scale(1)}}
+.lk{position:absolute;left:50%;z-index:20;width:min(calc(100% - 20px),560px);max-height:min(62svh,440px);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:14px 16px 16px 20px;transform:translate(-50%,24px) scale(.94);opacity:0;visibility:hidden;transition:transform .55s cubic-bezier(.3,1.45,.5,1),opacity .18s,visibility 0s .55s}
+.lk.open{transform:translate(-50%,0);opacity:1;visibility:visible;transition:transform .55s cubic-bezier(.3,1.45,.5,1),opacity .18s}
+.lk-h{display:flex;align-items:center;gap:10px;min-height:40px}
+.lk-w{font:800 30px/1.1 var(--head);letter-spacing:-.015em;overflow-wrap:anywhere}
+.lk-say{width:40px;height:40px;border-radius:50%;background:var(--sunk);display:grid;place-items:center;color:var(--acc-ink);flex:none}
+.lk-say svg{width:20px;height:20px}
+.lk-x{margin-left:auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--mt);flex:none;margin-right:-6px}
+.lk-x svg{width:18px;height:18px}
+.lk-load{display:flex;align-items:center;gap:8px;color:var(--mt);font-size:14px;margin:10px 0 4px}
+.lk-f{font-size:14px;color:var(--mt);margin-top:2px}
+.lk-f b{color:var(--fg)}
+.lk-v{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:17px;font-weight:700;flex-wrap:wrap}
+.lk-v span{font:700 11px var(--mono);letter-spacing:.06em;color:var(--on-acc);background:var(--acc);border-radius:6px;padding:3px 7px}
+.lk-z{list-style:none;margin-top:8px}
+.lk-z li{font-size:16px;line-height:1.55;padding:3px 0}
+.lk-z i{display:inline-block;min-width:34px;font:600 12px var(--mono);color:var(--mt);font-style:normal;margin-right:6px}
+.lk-also{font-size:14.5px;color:var(--mt);margin-top:6px;line-height:1.5}
+.lk-also b{color:var(--fg)}
+.lk-none{font-size:15px;color:var(--mt);margin-top:10px;line-height:1.55}
+.lk-add{margin-top:14px;width:100%;height:50px;border-radius:99px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;gap:7px}
+.lk-add svg{width:18px;height:18px}
+.lk-add.in{background:none;border:1px solid var(--line);color:var(--fg)}
+.lk-add.in svg{color:var(--acc-ink)}
+/* 頂列的生字本鈕：有要複習的字，右上角一顆數字 */
+.ib{position:relative}
+.ib .bd{position:absolute;top:-4px;right:-5px;min-width:19px;height:19px;padding:0 5px;border-radius:99px;background:var(--acc);color:var(--on-acc);font:800 11.5px/19px var(--head);text-align:center;animation:pop-in .6s cubic-bezier(.3,1.6,.5,1)}
+.ib .bd[hidden]{display:none}
+/* 手機頂列放不下第三顆：生字本從首頁那一條進去 */
+@media (max-width:519px){#b-wb{display:none}}
+/* 首頁入口一條 */
+.wbh{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:10px 10px 10px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card);text-align:left}
+.wbh[hidden]{display:none}
+.wbh .ic{width:40px;height:40px;border-radius:12px;background:var(--sunk);display:grid;place-items:center;color:var(--acc-ink);flex:none}
+.wbh .ic svg{width:21px;height:21px}
+.wbh .tx{flex:1;min-width:0}
+.wbh .tx b{display:block;font-size:15px;font-weight:700}
+.wbh .tx span{display:block;font-size:12.5px;color:var(--mt)}
+.wbh .go{flex:none;height:36px;padding:0 14px;border-radius:99px;border:1px solid var(--line);font-weight:700;font-size:14px;display:flex;align-items:center;gap:4px}
+.wbh .go svg{width:16px;height:16px;transform:rotate(180deg)}
+
+.wbh.due .go{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+/* 生字本頁 */
+.wb{position:fixed;inset:0;z-index:55;background:var(--bg);display:flex;flex-direction:column;transform:translateY(104%);visibility:hidden;transition:transform .6s cubic-bezier(.3,1.15,.5,1),visibility 0s .6s}
+.wb.open{transform:none;visibility:visible;transition:transform .6s cubic-bezier(.3,1.15,.5,1)}
+.wb-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;height:56px;margin-top:env(safe-area-inset-top);flex:none}
+.wb-bar .wb-t{font:600 12px var(--mono);letter-spacing:.14em;color:var(--mt)}
+.wb-body{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border-top:1px solid var(--line)}
+#wb-in{padding-top:18px;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+.wb .cap{font:600 12px var(--mono);letter-spacing:.14em;color:var(--mt)}
+.wb-hd{padding-bottom:20px}
+.wb-big{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.wb-big b{font:900 84px/.95 var(--head);letter-spacing:-.04em}
+.wb-big span{font-size:18px;color:var(--mt);font-weight:600}
+.wb-say{font-size:18px;font-weight:600;margin-top:10px;line-height:1.5}
+.wb-say b{color:var(--acc-ink)}
+.wb-go{margin-top:16px;width:100%;height:58px;border-radius:99px;background:var(--acc);color:var(--on-acc);font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;gap:10px}
+.wb-go small{font-size:13px;font-weight:700;opacity:.7}
+.wb-go.sec{background:none;border:1px solid var(--line);color:var(--fg)}
+.wb-go.sec small{color:var(--mt);opacity:1}
+.wb-how{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding:14px;border-radius:18px;background:var(--hi);font-size:15px;line-height:1.6}
+.wb-how svg{margin-top:2px}
+.wb-list{border-top:1px solid var(--line)}
+.wr{padding:16px 0 14px;border-bottom:1px solid var(--line);cursor:pointer;transition:height .3s,opacity .3s,transform .3s}
+.wr.gone{height:0!important;padding:0;opacity:0;transform:translateX(30px);overflow:hidden}
+.wr-h{display:flex;align-items:baseline;gap:10px}
+.wr-h b{font:800 22px var(--head);letter-spacing:-.01em}
+.wr-h .z{flex:1;min-width:0;font-size:15.5px;font-weight:600;color:var(--fg);opacity:.8}
+.wl{display:inline-flex;gap:2.5px;flex:none;align-self:center}
+.wl i{width:5px;height:12px;border-radius:2px;background:var(--line)}
+.wl i.on{background:var(--acc)}
+.wr-s{font-size:15px;line-height:1.55;color:var(--mt);margin-top:6px}
+.wr-s em,.rv-s em{font-style:normal;color:var(--fg);font-weight:700;background:var(--hi);border-radius:5px;padding:0 3px;box-shadow:inset 0 -2px 0 var(--acc)}
+.wr-m{display:flex;align-items:center;gap:8px;margin-top:10px}
+.wr-m .wsrc{flex:1;min-width:0;font:600 11.5px var(--mono);letter-spacing:.04em;color:var(--mt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wb-b{height:34px;padding:0 13px 0 11px;border-radius:99px;background:var(--sunk);font-size:13.5px;font-weight:700;color:var(--acc-ink);display:inline-flex;align-items:center;gap:6px;flex:none}
+.wb-b svg{width:15px;height:15px}
+.wb-b .eq,.rv-play .eq{display:none}
+.wb-b.playing svg,.rv-play.playing svg{display:none}
+.wb-b.playing .eq,.rv-play.playing .eq{display:inline-flex;height:13px}
+.wb-b.del{color:var(--bad)}
+.wr-x{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.3,1.2,.5,1)}
+.wr-x>div{overflow:hidden}
+.wr.sel .wr-x{grid-template-rows:1fr}
+.wr-acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.wb-bk{margin-top:34px;padding:18px;border-radius:20px;background:var(--sunk)}
+.wb-bk h4{font-size:16px;font-weight:700}
+.wb-bk p{font-size:14px;line-height:1.6;color:var(--mt);margin-top:4px}
+.wb-bk .wb-b{background:var(--card)}
+/* 複習卡 */
+.rv-top{display:flex;align-items:center;gap:12px}
+.rv-n{font:700 13px var(--mono);color:var(--mt);flex:none}
+.rv-bar{flex:1;height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.rv-bar i{display:block;height:100%;background:var(--acc);border-radius:4px;transition:width .6s cubic-bezier(.3,1.3,.5,1)}
+.rv-card{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:20px 20px 18px;box-shadow:var(--shadow);animation:rv-in .55s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes rv-in{from{transform:translateX(46px) scale(.96);opacity:0}}
+.rv-src{font:600 11.5px var(--mono);letter-spacing:.06em;color:var(--mt)}
+.rv-s{font:600 20px/1.5 var(--en);margin-top:10px}
+.rv-play{margin-top:12px;height:40px;padding:0 15px 0 12px;border-radius:99px;background:var(--sunk);font-size:14px;font-weight:700;color:var(--acc-ink);display:inline-flex;align-items:center;gap:7px}
+.rv-play svg{width:17px;height:17px}
+.rv-w{display:flex;align-items:center;gap:12px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.rv-w b{font:800 40px/1.05 var(--head);letter-spacing:-.02em;overflow-wrap:anywhere}
+.rv-ask{font-size:16px;color:var(--mt);margin-top:8px}
+.rv-ans.on{animation:rv-pop .5s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes rv-pop{from{transform:translateY(10px);opacity:0}}
+.rv-btns{display:flex;gap:10px;margin-top:20px}
+.rv-btns button{flex:1;height:56px;border-radius:99px;font-weight:800;font-size:17px}
+.rv-yes{background:var(--acc);color:var(--on-acc)}
+.rv-no{background:var(--bad-hi);color:var(--fg)}
+.rv-done{padding-top:10px}
+.rv-note{font-size:14px;color:var(--mt);margin-top:6px}
 @media (max-width:359px){.seg-show{margin-right:6px}.seg-show button{padding:0 10px}}
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
@@ -599,6 +725,10 @@ body.playing .pp .i-pause{display:block}
     <symbol id="i-addsq" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></g></symbol>
     <symbol id="i-more" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></g></symbol>
     <symbol id="i-kebab" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></g></symbol>
+    <symbol id="i-say" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.3 6.5a8 8 0 0 1 0 11"/></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><path d="M9 8h6M9 11.5h4"/></g></symbol>
   </defs>
 </svg>
 
@@ -610,6 +740,7 @@ body.playing .pp .i-pause{display:block}
     </a>
     <div class="seg-show" id="seg-show" role="tablist" aria-label="選節目" hidden><i class="th"></i></div>
     <div class="icons">
+      <button class="ib press" id="b-wb" aria-label="生字本"><svg><use href="#i-book"/></svg><i class="bd" hidden></i></button>
       <button class="ib press" id="b-search" aria-label="搜尋集數"><svg><use href="#i-search"/></svg></button>
       <button class="ib press" id="b-theme" aria-label="切換深淺色"><svg><use href="#i-moon"/></svg></button>
     </div>
@@ -624,6 +755,12 @@ body.playing .pp .i-pause{display:block}
     <img class="ic" src="icon-192.png" alt="">
     <span class="tx"><b>放到手機桌面</b><span>一點就打開，像 App 一樣</span></span>
     <span class="go">怎麼放<svg><use href="#i-back"/></svg></span>
+  </button>
+
+  <button class="wbh press" id="wbh" hidden>
+    <span class="ic"><svg><use href="#i-book"/></svg></span>
+    <span class="tx"><b>生字本</b><span></span></span>
+    <span class="go">複習<svg><use href="#i-back"/></svg></span>
   </button>
 
   <section id="list">
@@ -679,6 +816,7 @@ body.playing .pp .i-pause{display:block}
   <div class="sh-body" id="sh-body">
     <div class="sh-in" id="sh-in"></div>
   </div>
+  <div class="lk" id="lk" role="dialog" aria-label="查字"></div>
   <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg><span>回到正在播的句子</span></button>
   <div class="ctl">
     <div class="rates" id="rates" role="menu" aria-label="播放速度"><span class="cap">速度</span></div>
@@ -724,6 +862,11 @@ body.playing .pp .i-pause{display:block}
   <div class="seg" id="g-seg"><button data-os="ios">iPhone／iPad</button><button data-os="android">Android</button></div>
   <div id="g-body"></div>
   <div class="btns" id="g-btns"></div>
+</section>
+<section class="wb" id="wb" role="dialog" aria-modal="true" aria-label="生字本">
+  <div class="wrap wb-bar"><button class="back press" id="wb-close"><svg><use href="#i-back"/></svg>返回</button><span class="wb-t" id="wb-t">WORDS 生字本</span></div>
+  <div class="wb-body" id="wb-body"><div class="wrap" id="wb-in"></div></div>
+  <input type="file" id="wb-file" accept=".json,application/json" hidden>
 </section>
 <div class="toast" id="toast"></div>
 <audio id="au" preload="metadata"></audio>
@@ -832,7 +975,7 @@ function renderShow() {
   $("#credit").innerHTML = `Earbud 小耳朵是 Aron 做給自家小朋友的非官方播放器，和節目的電台沒有關係。<br>` +
     // 同一家電台的節目併成一句
     [...new Set(SHOWS.map(x => x.copyright || x.by))].map(c => SHOWS.filter(x => (x.copyright || x.by) === c).map(x => `<a href="${x.home}" target="_blank" rel="noopener">${esc(label(x))}</a>`).join("、") + ` 的新聞、音檔、文字稿、單字和測驗，版權都屬於 ${esc(c)}。`).join("<br>") +
-    `<br>音檔直接播放節目官方 Podcast 的檔案。`;
+    `<br>音檔直接播放節目官方 Podcast 的檔案。查字的英漢字典來自 <a href="https://github.com/skywind3000/ECDICT" target="_blank" rel="noopener">ECDICT</a>（MIT 授權），轉成台灣用字。`;
 }
 $("#seg-show").onclick = ev => {
   const b = ev.target.closest("[data-show]"); if (!b || b.dataset.show === SHOW) return;
@@ -1513,6 +1656,7 @@ async function renderRel(d) {
 function closeSheet(fromPop) {
   if (!sheetOpen) return;
   if (sd.on) sdExit(true);
+  lkClose(false);
   sheetOpen = false; view_d = null; showFollow(false);
   slideSheet(0);
   document.title = "Earbud 小耳朵 · 每天聽一點英文";
@@ -1612,6 +1756,7 @@ function renderEp(e, ep) {
   scoreLine(e.d, ep);
   renderRel(e.d);
   bindMarks();
+  lkAfterRender();
 }
 // 句子裡「gate (門欄)」這種中文小註解：包起來，中文關掉時藏起來
 const gloss = s => esc(s).replace(/([(（])([^()（）]*[\u3400-\u9fff][^()（）]*)([)）])/g, '<span class="gl">$1$2$3</span>');
@@ -1866,6 +2011,8 @@ let dragging = false;
 /* 鍵盤：空白鍵播放、左右鍵上一句下一句 */
 document.addEventListener("keydown", ev => {
   if (ev.target.matches("input,textarea")) return;
+  if (wbOpen) { if (ev.key === "Escape") wbView === "review" ? (wbView = "list", wbRender()) : closeWB(); return; }
+  if (lk.open && ev.key === "Escape") { lkClose(); return; }
   if (ev.key === " ") { ev.preventDefault(); if (sheetOpen) $("#b-pp").click(); else toggle(); }
   else if (sheetOpen && ev.key === "ArrowLeft") jump(-1);
   else if (sheetOpen && ev.key === "ArrowRight") jump(1);
@@ -2331,6 +2478,416 @@ $("#sd-main").onclick = () => {
 };
 if (location.hostname === "localhost") window.__earbud = {sd, sdEnter, sdSelect, sdScore, sdLoadModel, speakMod, sdMicTip, sdRecord, sdPhase};
 
+/* ---------- 查字＋生字本 ----------
+   按住字稿裡任何一個英文字（約 0.4 秒）→ 底下浮出小卡：意思、念給你聽、收進生字本。點一下照舊是跳到那句播。
+   字典是 ECDICT 轉成台灣用字（tools/dict.py），照字首分檔，查哪個字母才下載那一份。
+   生字本存在這支手機（st.wb），每個字記得是在哪一集、哪一句遇到的，複習時放那一句的原音（/api/clip）。
+   複習間隔：記得就往後推 1、2、4、7、15、30 天；還不熟就回到明天，這一輪最後再出現一次。 */
+st.wb = st.wb || {};
+const DICT = {};
+const dictShard = c => DICT[c] || (DICT[c] = fetch(`data/dict/${c}.json`).then(r => r.ok ? r.json() : {}).catch(() => { delete DICT[c]; return {}; }));
+const normW = w => w.toLowerCase().replace(/’/g, "'").replace(/'s$/, "");
+async function lookup(w) {
+  const k = normW(w);
+  if (!/^[a-z]/.test(k)) return null;
+  const sh = await dictShard(k[0]);
+  let e = sh[k];
+  if (!e) for (const [re, rep] of [[/ies$/, "y"], [/ied$/, "y"], [/es$/, ""], [/s$/, ""], [/ed$/, ""], [/ed$/, "e"], [/ing$/, ""], [/ing$/, "e"], [/n't$/, ""]]) {
+    const k2 = k.replace(re, rep);
+    if (k2 !== k && sh[k2]) { e = {l: k2}; break; }
+  }
+  const lem = e?.l ? (sh[e.l] || (await dictShard(e.l[0]))[e.l] || null) : null;
+  // 收進生字本用哪個字：只是變化形（went、wheelchairs）就收原形；自己也是常用字（left、better）就收它自己
+  const hw = e?.l && !e.z ? e.l : k;
+  return {k, e: e || null, lem, hw};
+}
+const today = (n = 0) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const IV = [1, 2, 4, 7, 15, 30];
+const wbList = () => Object.values(st.wb).sort((a, b) => b.a - a.a);
+const wbDue = () => wbList().filter(x => x.n <= today());
+const posLi = z => { const m = /^([a-z]+\.)\s*(.*)$/.exec(z); return `<li>${m ? `<i>${m[1]}</i>${esc(m[2])}` : esc(z)}</li>`; };
+// 變化形指回原形時，挑和它詞性對得上的那一行（left 是 leave 的過去式 → 挑 v. 那行，不是 n. 請假）
+const pickLine = (z, kind = "") => z.find(x => x.startsWith(/複數/.test(kind) ? "n." : /比較|最高/.test(kind) ? "adj." : "v.")) || z[0];
+const shortZh = it => it.zv || (it.z?.[0] || "").replace(/^[a-z]+\.\s*/, "").split("、").slice(0, 2).join("、");
+
+function sayWord(w, rate = .85) {
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(w); u.lang = "en-US"; u.rate = rate;
+    const v = speechSynthesis.getVoices().filter(v => v.lang === "en-US");
+    u.voice = v.find(v => /Samantha|Google US English|Aaron|Nicky/.test(v.name)) || v[0] || null;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+/* 找手指下面的那個字 */
+function wordAt(x, y) {
+  let node, off;
+  if (document.caretPositionFromPoint) { const p = document.caretPositionFromPoint(x, y); node = p?.offsetNode; off = p?.offset; }
+  else if (document.caretRangeFromPoint) { const r = document.caretRangeFromPoint(x, y); node = r?.startContainer; off = r?.startOffset; }
+  if (!node || node.nodeType !== 3 || !$("#sh-in").contains(node)) return null;
+  if (node.parentElement.closest(".gl, .zh-b, .sd-mic, .lk-tip, .nots, .loading, .sec-h")) return null;
+  const s = node.data, isW = c => c && /[A-Za-z'’]/.test(c);
+  let a = off, b = off;
+  while (a > 0 && isW(s[a - 1])) a--;
+  while (b < s.length && isW(s[b])) b++;
+  while (a < b && /['’]/.test(s[a])) a++;
+  while (b > a && /['’]/.test(s[b - 1])) b--;
+  const w = s.slice(a, b);
+  if (!/[A-Za-z]/.test(w)) return null;
+  const rg = document.createRange(); rg.setStart(node, a); rg.setEnd(node, b);
+  if (![...rg.getClientRects()].some(r => x >= r.left - 8 && x <= r.right + 8 && y >= r.top - 8 && y <= r.bottom + 8)) return null;
+  return {w, rg, el: node.parentElement};
+}
+// 這個字是在哪一句遇到的：字稿的句子直接用；單字卡、測驗裡的，找這一集第一個有這個字的句子（才有原音）
+function ctxOf(el, w) {
+  const text = n => { const c = n.cloneNode(true); c.querySelectorAll(".gl, .best, .wbw-x").forEach(x => x.remove()); return c.textContent.replace(/\s+/g, " ").trim(); };
+  const s = el.closest(".s");
+  if (s) return {s: text(s), t: s.dataset.t != null ? +s.dataset.t : null, e: s.dataset.e != null ? +s.dataset.e : null};
+  const re = new RegExp(`\\b${w.replace(/[^A-Za-z']/g, "")}\\b`, "i");
+  const hit = $$("#sh-in .s").find(x => re.test(x.textContent));
+  if (hit) return {s: text(hit), t: hit.dataset.t != null ? +hit.dataset.t : null, e: hit.dataset.e != null ? +hit.dataset.e : null};
+  const li = el.closest("li, .q, .opt");
+  return {s: li ? text(li) : w, t: null, e: null};
+}
+
+/* 小卡 */
+const lk = {open: false, r: null, mark: null, wasPlaying: false, ctx: null};
+function lkPlace() {
+  const card = $("#lk"), ctl = $("#sheet .ctl");
+  card.style.bottom = (ctl ? ctl.offsetHeight : 0) + 10 + "px";
+}
+function lkUnmark() {
+  const m = lk.mark; lk.mark = null;
+  if (m?.parentNode) { const p = m.parentNode; m.replaceWith(...m.childNodes); p.normalize(); }
+}
+async function lkOpen(hit) {
+  lkUnmark();
+  try { const m = document.createElement("mark"); m.className = "lkw"; hit.rg.surroundContents(m); lk.mark = m; } catch (e) {}
+  lk.ctx = ctxOf(lk.mark || hit.el, hit.w);
+  if (!lk.open && !sd.on && !au.paused && cur_d === view_d) { lk.wasPlaying = true; au.pause(); }
+  lk.open = true;
+  const card = $("#lk");
+  card.innerHTML = `<div class="lk-h"><b class="lk-w">${esc(hit.w)}</b></div><div class="lk-load"><span class="eq"><i></i><i></i><i></i></span>查字典</div>`;
+  lkPlace(); card.classList.add("open");
+  if (!st.lkSeen) { st.lkSeen = 1; save(true); $$("#sh-in .lk-tip").forEach(x => x.remove()); }
+  const r = await lookup(hit.w);
+  if (!lk.open || lk.mark && !lk.mark.isConnected) return;
+  lk.r = r || {k: normW(hit.w), hw: normW(hit.w), e: null, lem: null};
+  // 專有名詞照原本的大小寫（Keelung、I）：字典有記就用字典的；句子中間大寫開頭的字也照它寫
+  const midCap = /^[A-Z]/.test(hit.w) && lk.ctx?.s && !lk.ctx.s.startsWith(hit.w) && lk.r.hw === lk.r.k;
+  lk.r.disp = lk.r.e?.c || (midCap ? hit.w.replace(/'s$/, "") : null);
+  lkRender();
+  // 小卡蓋住了那個字，就往上捲一點
+  const mr = lk.mark?.getBoundingClientRect(), cr = card.getBoundingClientRect();
+  if (mr && mr.bottom > cr.top - 12) $("#sh-body").scrollBy({top: mr.bottom - cr.top + 40, behavior: reduce ? "auto" : "smooth"});
+}
+function lkRender() {
+  const {k, e, lem, hw} = lk.r, card = $("#lk");
+  const ep = epCache[view_d];
+  const v = (ep?.vocab?.items || []).find(x => [k, hw].includes(normW(x.word)));
+  const own = e?.z || [], base = e?.l && lem?.z ? lem.z : [];
+  const main = own.length ? own : base.length ? [pickLine(base, e.k), ...base.filter(x => x !== pickLine(base, e.k))] : [];
+  const inWB = !!st.wb[hw];
+  let h = `<div class="lk-h"><b class="lk-w">${esc(lk.r.disp || hw)}</b>
+    <button class="lk-say press" data-w="${esc(hw)}" aria-label="念給我聽"><svg><use href="#i-say"/></svg></button>
+    <button class="lk-x press" aria-label="關掉"><svg><use href="#i-x"/></svg></button></div>`;
+  if (k !== hw && e?.l) h += `<div class="lk-f"><b>${esc(k)}</b> 是 ${esc(hw)} 的${esc(e.k || "變化形")}</div>`;
+  if (v) h += `<div class="lk-v"><span>這集的單字</span>${esc(v.zh)}</div>`;
+  if (main.length) h += `<ul class="lk-z">${main.map(posLi).join("")}</ul>`;
+  if (own.length && base.length && e.l !== hw) h += `<div class="lk-also">也是 <b>${esc(e.l)}</b> 的${esc(e.k || "變化形")}：${esc(pickLine(base, e.k).replace(/^[a-z]+\.\s*/, ""))}</div>`;
+  if (!main.length && !v) h += `<p class="lk-none">字典裡沒有這個字，可能是人名、地名，或比較新的詞。</p>`;
+  h += `<button class="lk-add press${inWB ? " in" : ""}"><svg><use href="${inWB ? "#i-check" : "#i-plus"}"/></svg>${inWB ? "已經在生字本了" : "收進生字本"}</button>`;
+  card.innerHTML = h;
+  lkPlace();
+}
+function lkClose(resume = true) {
+  if (!lk.open) return;
+  lk.open = false; $("#lk").classList.remove("open");
+  lkUnmark();
+  if (resume && lk.wasPlaying && au.paused && cur_d === view_d) au.play();
+  lk.wasPlaying = false;
+}
+$("#lk").addEventListener("click", ev => {
+  if (ev.target.closest(".lk-x")) { lkClose(); return; }
+  const sy = ev.target.closest(".lk-say"); if (sy) { sayWord(sy.dataset.w); return; }
+  const ad = ev.target.closest(".lk-add");
+  if (ad && lk.r) {
+    const {hw} = lk.r;
+    if (st.wb[hw]) { delete st.wb[hw]; save(true); toast(`${hw} 從生字本拿掉了`); }
+    else {
+      const {e, lem, k} = lk.r, ep = epCache[view_d];
+      const v = (ep?.vocab?.items || []).find(x => [k, hw].includes(normW(x.word)));
+      const z = e?.z?.length ? e.z : lem?.z?.length ? [pickLine(lem.z, e.k), ...lem.z.filter(x => x !== pickLine(lem.z, e.k))] : [];
+      st.wb[hw] = {w: hw, c: lk.r.disp || undefined, f: k, z, zv: v?.zh || "", d: view_d, s: lk.ctx?.s || "", t: lk.ctx?.t, e: lk.ctx?.e, a: Date.now(), b: 0, n: today(1), r: 0};
+      save(true);
+      const left = Object.keys(st.wb).length;
+      toast(`收進生字本了（${left} 個字）`);
+    }
+    lkRender(); wbMark(); wbHome();
+    const b = $("#lk .lk-add"); if (b && !reduce) b.animate([{transform: "scale(.9)"}, {transform: "scale(1.04)"}, {transform: "none"}], {duration: 450, easing: "cubic-bezier(.3,1.6,.5,1)"});
+  }
+});
+// 碰到小卡以外的地方就收起來（按住另一個字會直接換成那個字）
+document.addEventListener("pointerdown", ev => { if (lk.open && !ev.target.closest("#lk")) lkClose(!ev.target.closest("#sh-in .s, [data-seek], .ctl")); }, true);
+
+/* 按住查字：手指不動按住 0.4 秒；動了就是在捲動，放開得早就是普通的點一下 */
+(() => {
+  const box = $("#sh-in"); let tm = 0, x0 = 0, y0 = 0, fired = false;
+  box.addEventListener("pointerdown", ev => {
+    fired = false;
+    if (ev.button > 0 || ev.target.closest(".lk-tip button")) return;
+    x0 = ev.clientX; y0 = ev.clientY; clearTimeout(tm);
+    tm = setTimeout(() => {
+      tm = 0;
+      const hit = wordAt(x0, y0); if (!hit) return;
+      fired = true; navigator.vibrate?.(12);
+      lkOpen(hit);
+    }, 420);
+  });
+  box.addEventListener("pointermove", ev => { if (tm && Math.hypot(ev.clientX - x0, ev.clientY - y0) > 9) { clearTimeout(tm); tm = 0; } });
+  for (const t of ["pointerup", "pointercancel", "pointerleave"]) box.addEventListener(t, () => { clearTimeout(tm); tm = 0; });
+  // 按住查完字，放開時那一下不算點句子
+  box.addEventListener("click", ev => { if (fired) { fired = false; ev.stopImmediatePropagation(); ev.preventDefault(); } }, true);
+  box.addEventListener("contextmenu", ev => { if (fired || tm || lk.open) ev.preventDefault(); });
+})();
+
+/* 字稿上標出生字本裡的字；第一次打開有字稿的集數，故事上面放一行教學（查過一次就不再出現） */
+function wbMark() {
+  $$("#sh-in .wbw").forEach(x => { const p = x.parentNode; x.replaceWith(...x.childNodes); p.normalize(); });
+  const set = new Set(); for (const it of Object.values(st.wb)) { set.add(it.w); set.add(it.f); }
+  if (!set.size) return;
+  for (const s of $$("#sh-in .s")) {
+    const walk = document.createTreeWalker(s, NodeFilter.SHOW_TEXT, {acceptNode: n => n.parentElement.closest(".gl, .best, mark") ? 2 : 1});
+    const nodes = []; while (walk.nextNode()) nodes.push(walk.currentNode);
+    for (const n of nodes) {
+      const re = /[A-Za-z]+(?:['’][A-Za-z]+)*/g; let m; const hits = [];
+      while ((m = re.exec(n.data))) if (set.has(normW(m[0]))) hits.push([m.index, m.index + m[0].length]);
+      for (const [a, b] of hits.reverse()) {
+        const r = document.createRange(); r.setStart(n, a); r.setEnd(n, b);
+        const sp = document.createElement("span"); sp.className = "wbw"; r.surroundContents(sp);
+      }
+    }
+  }
+}
+function lkAfterRender() {
+  lkClose(false);
+  if (!st.lkSeen && $("#sh-in .para")) $("#sec-story")?.insertAdjacentHTML("afterend", `<div class="lk-tip"><svg class="hold" viewBox="0 0 24 24"><circle class="bg" cx="12" cy="12" r="9"/><circle class="fg" cx="12" cy="12" r="9"/><circle class="dot" cx="12" cy="12" r="3.2"/></svg><span><b>按住</b>任何一個英文字，就能查意思、收進生字本</span><button class="press" aria-label="知道了">知道了</button></div>`);
+  wbMark();
+}
+$("#sh-in").addEventListener("click", ev => { if (ev.target.closest(".lk-tip button")) { st.lkSeen = 1; save(true); ev.target.closest(".lk-tip").remove(); } });
+
+/* ---------- 生字本頁 ---------- */
+let wbOpen = false, wbView = "list", wbSel = null;
+const wbAu = new Audio(); wbAu.preload = "auto";
+const clipUrl = it => `api/clip?show=${sidOf(it.d)}&d=${dateOf(it.d)}&t0=${(+it.t).toFixed(2)}&t1=${(+it.e).toFixed(2)}`;
+const hasClip = it => it.t != null && it.e != null && it.e > it.t && it.e - it.t < 38;
+function playClip(it, btn) {
+  if (!au.paused) au.pause();
+  speechSynthesis?.cancel?.();
+  $$(".wb .playing").forEach(x => x.classList.remove("playing"));
+  if (!hasClip(it)) { sayWord(it.s || it.w, .8); return; }
+  wbAu.src = clipUrl(it);
+  btn?.classList.add("playing");
+  wbAu.play().catch(() => { btn?.classList.remove("playing"); toast("原音載入失敗，等一下再試試看"); });
+}
+wbAu.addEventListener("ended", () => $$(".wb .playing").forEach(x => x.classList.remove("playing")));
+wbAu.addEventListener("error", () => { if (wbAu.src) { $$(".wb .playing").forEach(x => x.classList.remove("playing")); toast("原音載入失敗，等一下再試試看"); } });
+const hiSent = it => {
+  const s = esc(it.s || ""), forms = [...new Set([it.f, it.w])].filter(Boolean).map(f => f.replace(/[^a-z']/g, ""));
+  if (!forms.length) return s;
+  return s.replace(new RegExp(`\\b(${forms.join("|")})('s)?\\b`, "i"), "<em>$1$2</em>");
+};
+const lvBars = b => `<span class="wl" aria-label="熟悉度 ${b} / 6">${[1, 2, 3, 4, 5, 6].map(i => `<i${i <= b ? ' class="on"' : ""}></i>`).join("")}</span>`;
+
+function wbHome() {
+  const n = Object.keys(st.wb).length, due = wbDue().length, row = $("#wbh");
+  const bd = $("#b-wb .bd"); bd.textContent = due; bd.hidden = !due;
+  if (!n) { row.hidden = true; return; }
+  row.hidden = false;
+  row.querySelector(".tx span").textContent = due ? `${n} 個字，今天要複習 ${due} 個` : `${n} 個字，今天的都複習完了`;
+  row.querySelector(".go").firstChild.textContent = due ? "複習" : "打開";
+  row.classList.toggle("due", !!due);
+}
+function wbRender() {
+  const box = $("#wb-in"), all = wbList(), due = wbDue(), n = all.length;
+  if (wbView === "review") return rvRender();
+  if (!n) {
+    box.innerHTML = `<div class="wb-hd"><div class="wb-big"><b>0</b><span>個字</span></div>
+      <p class="wb-say">還沒有收任何字。</p>
+      <div class="wb-how"><svg class="hold" viewBox="0 0 24 24"><circle class="bg" cx="12" cy="12" r="9"/><circle class="fg" cx="12" cy="12" r="9"/><circle class="dot" cx="12" cy="12" r="3.2"/></svg><span>在播放畫面的字稿裡，<b>按住</b>任何一個英文字，就會出現意思，按「收進生字本」就會存到這裡。之後每天幫你挑該複習的字，放你當時聽到的那一句原音。</span></div></div>` + wbBackupHTML();
+    return;
+  }
+  const newToday = all.filter(x => x.n > today() && new Date(x.a).toDateString() === new Date().toDateString());
+  const next = all.filter(x => x.n > today()).map(x => x.n).sort()[0];
+  const nextTxt = next ? (next === today(1) ? "明天" : `${+next.slice(5, 7)}/${+next.slice(8, 10)}`) : "";
+  let h = `<div class="wb-hd"><div class="wb-big"><b>${n}</b><span>個字</span></div>`;
+  if (due.length) h += `<p class="wb-say">今天要複習 <b>${due.length}</b> 個字</p><button class="wb-go press" data-go="due">開始複習<small>${due.length} 個</small></button>`;
+  else {
+    h += `<p class="wb-say">今天的都複習完了${nextTxt ? `，下一次是${nextTxt}` : ""}。</p>`;
+    h += `<button class="wb-go sec press" data-go="${newToday.length ? "new" : "some"}">${newToday.length ? `先練一練今天收的 ${newToday.length} 個` : "隨便練幾個"}<small>不影響複習時間</small></button>`;
+  }
+  h += `</div><div class="wb-list">` + all.map(it => `
+    <div class="wr${wbSel === it.w ? " sel" : ""}" data-w="${esc(it.w)}">
+      <div class="wr-h"><b>${esc(it.c || it.w)}</b><span class="z">${esc(shortZh(it))}</span>${lvBars(it.b)}</div>
+      <p class="wr-s">${hiSent(it)}</p>
+      <div class="wr-m"><span class="wsrc">${esc(md(it.d))} ${esc(showOf(it.d).name || "")}</span>
+        <button class="wb-b press" data-a="clip"><span class="eq"><i></i><i></i><i></i></span><svg><use href="#i-play"/></svg>${hasClip(it) ? "原音" : "例句"}</button>
+        <button class="wb-b press" data-a="say"><svg><use href="#i-say"/></svg>念字</button></div>
+      <div class="wr-x"><div>
+        ${it.zv ? `<div class="lk-v"><span>那集的單字</span>${esc(it.zv)}</div>` : ""}
+        ${it.z?.length ? `<ul class="lk-z">${it.z.map(posLi).join("")}</ul>` : ""}
+        <div class="wr-acts">${BY[it.d] ? `<button class="wb-b press" data-a="ep">去這一集</button>` : ""}<button class="wb-b del press" data-a="del">從生字本拿掉</button></div>
+      </div></div>
+    </div>`).join("") + `</div>` + wbBackupHTML();
+  box.innerHTML = h;
+}
+const wbBackupHTML = () => `<div class="wb-bk"><h4>換手機、怕不見</h4>
+  <p>生字本、聽過的集數、分數都只存在這支手機的瀏覽器裡，不用帳號。換手機前先備份成一個小檔案，到新手機再還原。</p>
+  <div class="wr-acts"><button class="wb-b press" data-a="backup">備份成檔案</button><button class="wb-b press" data-a="restore">從檔案還原</button></div></div>`;
+
+function openWB(go) {
+  if (!wbOpen) {
+    wbOpen = true; $("#wb").classList.add("open");
+    if (history.state?.wb !== 1) history.pushState({wb: 1}, "", "#words");
+  }
+  wbView = "list"; wbSel = null; wbRender(); $("#wb-body").scrollTop = 0;
+  if (go === "due" && wbDue().length) rvStart("due");
+}
+function closeWB(fromPop) {
+  if (!wbOpen) return;
+  wbOpen = false; $("#wb").classList.remove("open"); wbAu.pause(); speechSynthesis?.cancel?.();
+  if (!fromPop && history.state?.wb === 1) history.back();
+  wbHome();
+}
+window.addEventListener("popstate", () => { if (wbOpen && history.state?.wb !== 1) closeWB(true); else if (!wbOpen && location.hash === "#words") openWB(); });
+$("#wb-close").onclick = () => wbView === "review" ? (wbView = "list", wbRender()) : closeWB();
+$("#b-wb").onclick = () => openWB();
+$("#wbh").onclick = () => openWB(wbDue().length ? "due" : null);
+$("#wb-in").addEventListener("click", ev => {
+  const go = ev.target.closest("[data-go]"); if (go) { rvStart(go.dataset.go); return; }
+  const b = ev.target.closest("[data-a]"), row = ev.target.closest(".wr"), it = row && st.wb[row.dataset.w];
+  if (b) {
+    const a = b.dataset.a;
+    if (a === "backup") return backup();
+    if (a === "restore") return $("#wb-file").click();
+    if (!it) return;
+    if (a === "clip") playClip(it, b);
+    else if (a === "say") sayWord(it.w);
+    else if (a === "ep") { closeWB(); setTimeout(() => openSheet(it.d), 50); }
+    else if (a === "del") {
+      const keep = it; delete st.wb[it.w]; save(true); wbSel = null;
+      row.style.height = row.offsetHeight + "px"; row.classList.add("gone");
+      setTimeout(() => { wbRender(); wbHome(); }, reduce ? 0 : 320);
+      toast(`${keep.w} 拿掉了`);
+    }
+    return;
+  }
+  if (row) { wbSel = wbSel === row.dataset.w ? null : row.dataset.w; $$("#wb-in .wr").forEach(x => x.classList.toggle("sel", x.dataset.w === wbSel)); }
+});
+
+/* 複習：一張一張，先放那一句的原音，想想意思，再看答案 */
+const rv = {q: [], i: 0, mode: "due", yes: 0, no: 0, again: new Set(), shown: false};
+function rvStart(mode) {
+  const all = wbList();
+  let q = mode === "due" ? wbDue() : mode === "new" ? all.filter(x => new Date(x.a).toDateString() === new Date().toDateString()) : all.slice().sort(() => Math.random() - .5).slice(0, 8);
+  if (!q.length) return;
+  q = q.slice().sort((a, b) => a.b - b.b || Math.random() - .5);
+  Object.assign(rv, {q: q.map(x => x.w), i: 0, mode, yes: 0, no: 0, again: new Set(), shown: false});
+  wbView = "review"; $("#wb-body").scrollTop = 0; rvRender(true);
+}
+function rvRender(autoplay) {
+  const box = $("#wb-in");
+  if (rv.i >= rv.q.length) return rvDone();
+  const it = st.wb[rv.q[rv.i]]; if (!it) { rv.i++; return rvRender(autoplay); }
+  const total = rv.q.length;
+  box.innerHTML = `<div class="rv-top"><span class="rv-n">${rv.i + 1} / ${total}</span><span class="rv-bar"><i style="width:${(rv.i / total) * 100}%"></i></span></div>
+  <div class="rv-card">
+    <div class="rv-src">${esc(md(it.d))} · ${esc(label(showOf(it.d)))}</div>
+    <p class="rv-s">${hiSent(it)}</p>
+    <button class="rv-play press" data-r="clip"><span class="eq"><i></i><i></i><i></i></span><svg><use href="#i-again"/></svg>${hasClip(it) ? "再聽一次原音" : "聽例句（電腦語音）"}</button>
+    <div class="rv-w"><b>${esc(it.c || it.w)}</b><button class="lk-say press" data-r="say" aria-label="念給我聽"><svg><use href="#i-say"/></svg></button></div>
+    <div class="rv-ans${rv.shown ? " on" : ""}">
+      ${rv.shown ? `${it.zv ? `<div class="lk-v"><span>那集的單字</span>${esc(it.zv)}</div>` : ""}${it.z?.length ? `<ul class="lk-z">${it.z.map(posLi).join("")}</ul>` : (it.zv ? "" : `<p class="lk-none">字典裡沒有這個字。</p>`)}` : `<p class="rv-ask">想一想，它是什麼意思？</p>`}
+    </div>
+    <div class="rv-btns">${rv.shown ? `<button class="rv-no press" data-r="no">還不熟</button><button class="rv-yes press" data-r="yes">記得</button>` : `<button class="rv-yes press" data-r="show">看答案</button>`}</div>
+  </div>`;
+  requestAnimationFrame(() => { const bar = box.querySelector(".rv-bar i"); if (bar) bar.style.width = ((rv.i + (rv.shown ? .5 : 0)) / total) * 100 + "%"; });
+  if (autoplay) playClip(it, box.querySelector(".rv-play"));
+  // 下一張的原音先抓好
+  const nx = st.wb[rv.q[rv.i + 1]]; if (nx && hasClip(nx)) fetch(clipUrl(nx)).catch(() => {});
+}
+function rvGrade(ok) {
+  const it = st.wb[rv.q[rv.i]];
+  if (it && rv.mode === "due" && !rv.again.has(it.w)) {
+    if (ok) { it.b = Math.min(6, it.b + 1); it.n = today(IV[it.b - 1]); }
+    else { it.b = 0; it.n = today(1); }
+    it.r = (it.r || 0) + 1; save(true);
+  }
+  if (ok) rv.yes++; else { rv.no++; if (!rv.again.has(it?.w)) { rv.again.add(it.w); rv.q.push(it.w); } }
+  rv.i++; rv.shown = false; rvRender(true);
+}
+function rvDone() {
+  wbAu.pause(); wbHome();
+  const n = new Set(rv.q).size, again = rv.again.size;
+  const due = wbDue().length;
+  $("#wb-in").innerHTML = `<div class="rv-done">
+    <div class="cap">DONE 複習完了</div>
+    <div class="wb-big"><b>${n}</b><span>個字</span></div>
+    <p class="wb-say">${again ? `記得 <b>${n - again}</b> 個，<b>${again}</b> 個還不熟${rv.mode === "due" ? "，明天會再出現" : ""}。` : "全部都記得，好厲害！"}</p>
+    ${rv.mode !== "due" ? `<p class="rv-note">這一輪是練習，不會改變複習時間。</p>` : ""}
+    <button class="wb-go press" data-r="back">${due ? `還有 ${due} 個要複習` : "回生字本"}</button></div>`;
+}
+$("#wb-in").addEventListener("click", ev => {
+  const r = ev.target.closest("[data-r]"); if (!r || wbView !== "review" && r.dataset.r !== "back") return;
+  ev.stopPropagation();
+  const it = st.wb[rv.q[rv.i]];
+  switch (r.dataset.r) {
+    case "clip": if (it) playClip(it, r); break;
+    case "say": if (it) sayWord(it.w); break;
+    case "show": rv.shown = true; rvRender(false); break;
+    case "yes": rvGrade(true); break;
+    case "no": rvGrade(false); break;
+    case "back": wbDue().length ? rvStart("due") : (wbView = "list", wbRender()); break;
+  }
+}, true);
+
+/* 備份／還原：整份紀錄存成一個 JSON 檔；還原時和手機裡的合併（不會把現在的蓋掉） */
+async function backup() {
+  const name = `earbud-${today()}.json`;
+  const blob = new Blob([JSON.stringify({app: "earbud", v: 1, at: new Date().toISOString(), st}, null, 1)], {type: "application/json"});
+  const file = new File([blob], name, {type: "application/json"});
+  if (navigator.canShare?.({files: [file]}) && /iPhone|iPad|Android/.test(navigator.userAgent)) {
+    try { await navigator.share({files: [file], title: "Earbud 備份"}); return; } catch (e) { if (e.name === "AbortError") return; }
+  }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  toast("備份檔下載好了");
+}
+$("#wb-file").addEventListener("change", async ev => {
+  const f = ev.target.files?.[0]; ev.target.value = ""; if (!f) return;
+  try {
+    const j = JSON.parse(await f.text());
+    if (j.app !== "earbud" || !j.st) throw new Error("not ours");
+    const o = j.st; let nw = 0, ne = 0;
+    for (const [k, it] of Object.entries(o.wb || {})) {
+      const cur = st.wb[k];
+      if (!cur) { st.wb[k] = it; nw++; }
+      else if ((it.r || 0) > (cur.r || 0)) st.wb[k] = it;
+    }
+    for (const [k, p] of Object.entries(o.p || {})) {
+      const cur = st.p[k];
+      if (!cur) { st.p[k] = p; ne++; continue; }
+      if (p.done) cur.done = 1;
+      if (!cur.t && p.t) cur.t = p.t;
+      if (p.quiz) cur.quiz = Object.assign({}, p.quiz, cur.quiz || {});
+      if (p.sd) { cur.sd = cur.sd || {}; for (const [i, v] of Object.entries(p.sd)) if (!(cur.sd[i] >= v)) cur.sd[i] = v; }
+    }
+    save(true); wbRender(); wbHome(); renderList?.();
+    toast(`還原好了：多了 ${nw} 個生字、${ne} 集紀錄`);
+  } catch (e) { toast("這不是 Earbud 的備份檔"); }
+});
+
 /* ---------- 開始 ---------- */
 let restIdx = Promise.resolve(), updatedAt = "";
 async function loadIndex(x) {
@@ -2363,6 +2920,7 @@ function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt
   renderShow();
   renderToday();
   renderList();
+  wbHome();
   if (st.last && BY[st.last]) {
     // 上次聽到一半：迷你播放條先擺好，不自動播
     cur_d = st.last; au.src = BY[cur_d].a; au.playbackRate = st.rate;
@@ -2374,6 +2932,7 @@ function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt
   let h = decodeURIComponent(location.hash.slice(1));
   if (/^\d{4}-\d\d-\d\d$/.test(h)) h = "nfk/" + h;
   if (BY[h]) { history.replaceState(null, "", location.pathname); openSheet(h); }
+  else if (h === "words") { history.replaceState(null, "", location.pathname); openWB(); }
   // 跟讀的評分模型：每次打開網站，畫面出來、閒下來以後先檢查手機裡的模型還在不在（瀏覽器可能過幾天清掉），
   // 不在才在背景下載。順便請瀏覽器把這個網站的資料當成「不要自動清除」（Firefox 會跳詢問，所以不在 Firefox 問）
   setTimeout(() => (window.requestIdleCallback || (f => f()))(() => {
