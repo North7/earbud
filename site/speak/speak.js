@@ -147,18 +147,19 @@ let workletReady = null;
 export const micSupported = () => !!(navigator.mediaDevices?.getUserMedia && (window.AudioWorkletNode || window.ScriptProcessorNode));
 
 /* 開始錄音：回傳 {stop()}。onLevel(0–1) 每一小段呼叫一次，畫面畫音量。 */
-/* 麥克風：預設每句錄完就關（沒有副作用：不會一直亮橘點、不會壓小播放的聲音）。
-   但 iPhone Safari 沒設「永遠允許」時，每次重開麥克風都會再問一次權限。Safari 不告訴網頁有沒有問，
-   所以看打開花多久：設了允許幾乎瞬間打開；跳出詢問要等人按，會超過 0.7 秒。量到有問過，這次就改成
-   一直開著、每句重複用，離開跟讀或切到背景才關（releaseMic）。
+/* 麥克風：每句錄完就關。試過整段跟讀一直開著（iPhone 就不會每句都問權限），
+   但開著麥克風時 iPhone 會把播放切到聽筒、聲音變很小，原音聽不清楚，所以不這樣做。
+   iPhone Safari 沒設「永遠允許」時每次開麥克風都會問；Safari 不告訴網頁有沒有問，所以看打開花多久：
+   設了允許幾乎瞬間打開，跳出詢問要等人按，會超過 0.7 秒（micPrompted），網頁就教使用者設成允許。
    不開回音消除：開了 iPhone 會改用通話模式、把播放的聲音壓小；錄音時原音已經停了，不需要它。 */
-let mic = null, keepMic = false, prompted = false;
+let mic = null, prompted = false;
 export const micPrompted = () => prompted;
 async function getMic() {
   if (mic && mic.stream.getAudioTracks().some(t => t.readyState === "live")) return mic;
+  try { if (navigator.audioSession) navigator.audioSession.type = "auto"; } catch (e) {}
   const t0 = performance.now();
   const stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: false, noiseSuppression: true, autoGainControl: true, channelCount: 1}});
-  if (performance.now() - t0 > 700) { prompted = true; keepMic = true; }
+  prompted = performance.now() - t0 > 700;
   mic = {stream, src: audioCtx().createMediaStreamSource(stream)};
   const m = mic;
   stream.getAudioTracks().forEach(t => t.addEventListener("ended", () => { if (mic === m) mic = null; }));
@@ -198,7 +199,9 @@ export async function record(onLevel) {
       try { src.disconnect(node); } catch (e) {}
       node.disconnect(); mute.disconnect();
       if (node.port) node.port.onmessage = null;
-      if (!keepMic) releaseMic();
+      releaseMic();
+      // 讓 iPhone 的聲音切回喇叭
+      try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
       const n = chunks.reduce((a, c) => a + c.length, 0), pcm = new Float32Array(n);
       let o = 0; for (const c of chunks) { pcm.set(c, o); o += c.length; }
       const buf = ac.createBuffer(1, Math.max(1, n), ac.sampleRate); buf.copyToChannel(pcm, 0);
