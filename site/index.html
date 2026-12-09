@@ -2519,7 +2519,7 @@ function sayWord(w, rate = .85) {
   if (!wbAu.paused) wbAu.pause();
   let fell = false;
   sayAu.onerror = () => fallback();
-  sayAu.src = `api/say?w=${encodeURIComponent(w)}`;
+  sayAu.src = `api/say?w=${encodeURIComponent(w)}&v=2`;  // v 跟著 functions/api/say.js 的 V（手機會快取一年）
   sayAu.play().catch(e => { if (e.name !== "AbortError") fallback(); });
   function fallback() {
     if (fell) return; fell = true;
