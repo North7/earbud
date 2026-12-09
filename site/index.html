@@ -410,6 +410,8 @@ body.playing .pp .i-pause{display:block}
 .s .best.low{color:var(--bad);background:var(--bad-hi)}
 .sd-intro{margin:6px 0 20px;padding:14px 16px;border-radius:18px;background:var(--hi);font-size:14px;line-height:1.6}
 .sd-intro b{font-weight:700}
+.sd-dl{margin:6px 0 20px;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:var(--card);animation:rise .5s cubic-bezier(.3,1.35,.5,1) both}
+.sd-dl .dl-btns{margin-top:10px}
 /* 分數卡 */
 .fb{margin:12px 0 16px;line-height:normal;letter-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 18px 8px;box-shadow:var(--shadow);animation:rise .6s cubic-bezier(.3,1.35,.5,1) both;font-family:var(--en)}
 .fb-top{display:flex;gap:14px;align-items:center}
@@ -1891,13 +1893,35 @@ async function sdEnter() {
     if (!sd.on) return;
     sd.ph_ = sd.ph_ || {};
     if (!sd.ph_[d]) sd.ph_[d] = fetch(`data/${sidOf(d)}/ph/${dateOf(d)}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}));
-    if (sd.model == null) sd.model = await M.isCached().catch(() => false) ? "cached" : "none";
-    if (sd.model === "cached") sdLoadModel(true);
-    sdPrefetch(sd.i);
+    // 一按「跟讀」就在背景下載評分模型（不先問）；聽原音、念一句的這幾秒通常就下載好了
+    // 網站打開時的背景下載可能失敗（網路斷了、空間不夠）：進跟讀時再檢查、再試一次；還是不行就請使用者手動下載
+    sdLoadModel(true).then(ok => { if (!ok && sd.on) sdDlBanner("fail"); });
   }).catch(() => toast("跟讀功能載入失敗，等一下再試"));
   sdSelect(i, true);
   if (!st.sdSeen) { st.sdSeen = 1; save(true); sdIntro(); }
 }
+/* 評分模型下載失敗的提示：放在字稿最上面，按鈕手動重新下載，下載中顯示進度 */
+function sdDlBanner(state) {
+  let box = $("#sh-in .sd-dl");
+  if (!box) {
+    const first = $("#sh-in .para"); if (!first) return;
+    first.insertAdjacentHTML("beforebegin", `<div class="sd-dl"></div>`);
+    box = $("#sh-in .sd-dl");
+  }
+  const ing = state === "loading", pct = sd.pct || 0;
+  box.innerHTML = `<div class="dl"><div class="pc"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" stroke="var(--line)"/><circle class="fg" cx="27" cy="27" r="24" stroke="var(--acc)" stroke-dasharray="151" stroke-dashoffset="${ing ? 151 * (1 - pct) : 151}"/></svg><em style="font-style:normal">${ing ? Math.round(pct * 100) + "%" : "!"}</em></div>
+    <div>${ing ? `<b>正在下載評分模型</b><span>下載好就能打分數，可以先開始練。</span>` : `<b>要先下載評分模型，才能打分數</b><span>${navigator.onLine === false ? "現在沒有網路，連上網路後會自動下載。" : "約 60MB，只要下載一次。"}下載好之前，還是可以聽原音、錄音聽自己。</span>`}</div></div>
+    ${ing ? "" : `<div class="dl-btns"><button class="pri press" data-sp="dlb">下載評分模型</button></div>`}`;
+}
+async function sdRetryModel() {
+  if (sd.model === "ready") return true;
+  sdDlBanner("loading");
+  const ok = await sdLoadModel(true);
+  if (!ok && sd.on) sdDlBanner("fail");
+  return ok;
+}
+// 網路恢復時自動再試
+window.addEventListener("online", () => { if (sd.on && sd.model === "none" && SP) sdRetryModel(); });
 function sdExit(quiet) {
   if (!sd.on) return;
   sdStopRec(true); SP?.stopBuf();
@@ -1906,12 +1930,17 @@ function sdExit(quiet) {
   au.playbackRate = au.defaultPlaybackRate = st.rate;
   $("#sheet").classList.remove("shadow");
   $$("#sh-in .tgt").forEach(x => x.classList.remove("tgt"));
-  $$("#sh-in .fb, #sh-in .sd-intro, #sh-in .s .best").forEach(x => x.remove());
+  $$("#sh-in .fb, #sh-in .sd-intro, #sh-in .sd-dl, #sh-in .s .best").forEach(x => x.remove());
   if (!quiet) { activeMark = -1; update(); }
 }
 function sdIntro() {
   const p = sd.list[sd.i].el.closest(".para");
   p.insertAdjacentHTML("beforebegin", `<div class="sd-intro"><b>跟讀怎麼玩：</b>按下面的綠色按鈕，先聽這一句；聽完會自動開始錄音，換你跟著念，念完停一下就會幫你打分數。點字稿裡的任何一句，就換練那一句。</div>`);
+}
+function sdMicTip() {
+  $("#sh-in .sd-intro")?.remove();
+  const p = sd.list[sd.i].el.closest(".para");
+  p.insertAdjacentHTML("beforebegin", `<div class="sd-intro"><b>不想每次都被問麥克風？</b>在 Safari 點網址列左邊的「大小」按鈕（aA）→「網站設定」→「麥克風」選「允許」，之後打開這個網站就不會再問。</div>`);
 }
 function sdBadges() {
   const best = sdBest();
@@ -1984,6 +2013,9 @@ async function sdRecord() {
   if (!M || !M.micSupported()) { toast("這個瀏覽器不能錄音，用 Safari 或 Chrome 打開試試看"); sdPhase("idle"); return; }
   if (!au.paused) au.pause();
   sdPhase("rec");
+  // 這次會不會跳出麥克風詢問（iPhone Safari 每次重新打開網站都會再問一次）
+  let asking = false;
+  try { asking = (await navigator.permissions.query({name: "microphone"})).state === "prompt"; } catch (e) {}
   const maxT = Math.min(30, (s.e - s.t) * 1.6 + 2.5);
   let spoke = 0, quietSince = 0;
   try {
@@ -2000,6 +2032,12 @@ async function sdRecord() {
   }
   if (sd.ph !== "rec") { sd.rec.stop(); sd.rec = null; return; }
   sd.recT = performance.now();
+  if (asking && isIOS) {
+    st.micAsk = (st.micAsk || 0) + 1;
+    // 第二次被問（換了一天又打開）才教怎麼設成永遠允許；只教一次
+    if (st.micAsk >= 2 && !st.micTip) { st.micTip = 1; sdMicTip(); }
+    save(true);
+  }
   const ring = $("#sd-ring");
   ring.style.transition = "none"; ring.style.strokeDashoffset = 283; void ring.getBoundingClientRect();
   ring.style.transition = `stroke-dashoffset ${maxT}s linear`; ring.style.strokeDashoffset = 0;
@@ -2033,8 +2071,9 @@ async function sdLoadModel(quiet) {
   sd.model = "loading";
   sd.dl = (async () => {
     try {
-      await SP.loadModel(p => { const el = $("#sh-in .dl .pc"); if (el) { el.querySelector("em").textContent = Math.round(p * 100) + "%"; el.querySelector(".fg").style.strokeDashoffset = 151 * (1 - p); } });
+      await SP.loadModel(p => { sd.pct = p; $$("#sh-in .dl .pc").forEach(el => { el.querySelector("em").textContent = Math.round(p * 100) + "%"; el.querySelector(".fg").style.strokeDashoffset = 151 * (1 - p); }); });
       sd.model = "ready";
+      if ($("#sh-in .sd-dl")) { $("#sh-in .sd-dl").remove(); toast("評分模型好了，可以打分數了"); }
       sdPrefetch(sd.i); sdPrefetch(sd.i + 1);
       return true;
     } catch (e) {
@@ -2048,10 +2087,12 @@ async function sdLoadModel(quiet) {
 async function sdScore() {
   const L = sd.last, s = sd.list[L.i];
   if (sd.model !== "ready") {
-    // 還沒有模型：先給「聽自己 vs 原音」，再問要不要下載評分模型
-    sdPhase("done", "聽聽看你的和原音哪裡不一樣");
+    // 模型還在下載：卡片上先放下載進度和「聽自己／聽原音」，下載好就自動接著評分
+    sdPhase("wait", "評分模型下載中，好了就打分數…");
     sdCard(null);
-    return;
+    const ok = $("#sh-in .sd-dl") ? await sdRetryModel() : await sdLoadModel(true);
+    if (sd.last !== L || !sd.on) return;
+    if (!ok) { sdPhase("done", "評分模型下載失敗"); sdCard(null, true); return; }
   }
   sdPhase("wait");
   try {
@@ -2072,16 +2113,16 @@ async function sdScore() {
   }
 }
 const PLAYI = `<svg><use href="#i-play"/></svg>`;
-function sdCard(F) {
+function sdCard(F, failed) {
   $$("#sh-in .fb").forEach(x => x.remove());
   const s = sd.list[sd.i], L = sd.last;
   let h = "";
   if (!F) {
     h = `<div class="fb-act" style="margin-top:0"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${PLAYI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
       <div class="fb-h" style="margin-top:16px"><span>幫你打分數</span></div>
-      <div class="dl"><div class="pc"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" stroke="var(--line)"/><circle class="fg" cx="27" cy="27" r="24" stroke="var(--acc)" stroke-dasharray="151" stroke-dashoffset="151"/></svg><em style="font-style:normal">63MB</em></div>
-      <div><b>要先下載發音評分模型</b><span>約 63MB，只要下載一次。之後每個音念得對不對、哪裡要改、語速和語調，都在這支手機上算，錄音不會上傳。</span></div></div>
-      <div class="dl-btns"><button class="sec press" data-sp="nodl">先不用</button><button class="pri press" data-sp="dl">下載${navigator.connection?.type === "cellular" ? "（建議用 Wi‑Fi）" : ""}</button></div>`;
+      <div class="dl"><div class="pc"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" stroke="var(--line)"/><circle class="fg" cx="27" cy="27" r="24" stroke="var(--acc)" stroke-dasharray="151" stroke-dashoffset="${151 * (1 - (sd.pct || 0))}"/></svg><em style="font-style:normal">${failed ? "!" : Math.round((sd.pct || 0) * 100) + "%"}</em></div>
+      <div>${failed ? `<b>評分模型沒有下載成功</b><span>網路好一點再按一次。</span>` : `<b>正在準備發音評分</b><span>第一次用要下載一次（約 60MB），之後每個音念得對不對、哪裡要改，都在這支手機上算，錄音不會上傳。</span>`}</div></div>
+      ${failed ? `<div class="dl-btns"><button class="pri press" data-sp="dl">再試一次</button></div>` : ""}`;
   } else {
     const b = SP.band(F.total), cls = b === "low" ? "low" : b === "ok" ? "ok" : "";
     const up = L.prev != null ? (F.total > L.prev ? `<span class="up">比上次多 ${F.total - L.prev} 分！</span>` : `<span class="up" style="color:var(--mt)">這句最高 ${L.prev} 分</span>`) : "";
@@ -2224,8 +2265,8 @@ function sdClick(ev) {
   if (b) {
     const k = b.dataset.sp;
     if (k === "again") { sdListen(); return true; }
-    if (k === "dl") { b.disabled = true; b.textContent = "下載中…"; sdLoadModel().then(ok => { if (ok && sd.last && !sd.last.F) sdScore(); }); return true; }
-    if (k === "nodl") { b.closest(".fb").querySelector(".dl")?.remove(); b.closest(".dl-btns").remove(); return true; }
+    if (k === "dl") { if (sd.last && !sd.last.F) sdScore(); else sdRetryModel(); return true; }
+    if (k === "dlb") { sdRetryModel().then(ok => { if (ok && sd.last && !sd.last.F) sdScore(); }); return true; }
     sdPlay(k, +b.dataset.wi);
     return true;
   }
@@ -2295,6 +2336,12 @@ function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt
   let h = decodeURIComponent(location.hash.slice(1));
   if (/^\d{4}-\d\d-\d\d$/.test(h)) h = "nfk/" + h;
   if (BY[h]) { history.replaceState(null, "", location.pathname); openSheet(h); }
+  // 跟讀的評分模型：每次打開網站，畫面出來、閒下來以後先檢查手機裡的模型還在不在（瀏覽器可能過幾天清掉），
+  // 不在才在背景下載。順便請瀏覽器把這個網站的資料當成「不要自動清除」（Firefox 會跳詢問，所以不在 Firefox 問）
+  setTimeout(() => (window.requestIdleCallback || (f => f()))(() => {
+    if (!/Firefox\//.test(navigator.userAgent)) navigator.storage?.persisted?.().then(p => p || navigator.storage.persist()).catch(() => {});
+    speakMod().then(M => M.prefetch()).catch(() => {});
+  }), 4000);
 })();
 })();
 </script>

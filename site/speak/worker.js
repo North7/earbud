@@ -57,10 +57,27 @@ async function fetchModel(onProgress) {
   return all;
 }
 
+/* 下載只跑一次：預先下載（網站一打開就在背景做）和真的要用時同時來，共用同一次下載和進度 */
+let fetching = null;
+const listeners = new Set();
+function getModel(onProgress) {
+  if (onProgress) listeners.add(onProgress);
+  if (!fetching) fetching = fetchModel(p => listeners.forEach(f => f(p))).catch(e => { fetching = null; throw e; });
+  return fetching;
+}
+async function prefetch() {
+  if (session || await cached()) return;
+  await getModel();
+  if (!loading) fetching = null;  // 已經存進快取，記憶體裡這份先放掉
+  // 引擎的 wasm 也先拿一次，放進瀏覽器的 HTTP 快取
+  await fetch(ort.env.wasm.wasmPaths + "ort-wasm-simd-threaded.wasm").then(r => r.arrayBuffer()).catch(() => {});
+}
+
 async function load(onProgress) {
   if (session) return session;
   if (!loading) loading = (async () => {
-    const bytes = await fetchModel(onProgress);
+    const bytes = await getModel(onProgress);
+    fetching = null; listeners.clear();
     session = await ort.InferenceSession.create(bytes, {executionProviders: ["wasm"], graphOptimizationLevel: "all"});
     return session;
   })().catch(e => { loading = null; throw e; });
@@ -317,6 +334,7 @@ self.onmessage = async ({data}) => {
   const {id, type} = data;
   try {
     if (type === "cached") return self.postMessage({id, ok: true, r: await cached()});
+    if (type === "prefetch") { await prefetch(); return self.postMessage({id, ok: true}); }
     if (type === "load") {
       await load(p => self.postMessage({id, progress: p}));
       return self.postMessage({id, ok: true});

@@ -127,6 +127,7 @@ function call(type, data = {}, onProgress, transfer = []) {
   const id = ++seq;
   return new Promise((res, rej) => { pend.set(id, {res, rej, onProgress}); worker.postMessage({id, type, ...data}, transfer); });
 }
+export const prefetch = () => call("prefetch");
 export const isCached = () => call("cached");
 export const loadModel = onProgress => call("load", {}, onProgress);
 export function analyze(pcm, sr, words, full = true) {
