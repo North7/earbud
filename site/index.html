@@ -2510,14 +2510,28 @@ const posLi = z => { const m = /^([a-z]+\.)\s*(.*)$/.exec(z); return `<li>${m ? 
 const pickLine = (z, kind = "") => z.find(x => x.startsWith(/複數/.test(kind) ? "n." : /比較|最高/.test(kind) ? "adj." : "v.")) || z[0];
 const shortZh = it => it.zv || (it.z?.[0] || "").replace(/^[a-z]+\.\s*/, "").split("、").slice(0, 2).join("、");
 
+// 念給我聽：/api/say 念成 MP3，用一般的 <audio> 播（iPhone 的網頁語音常常沒聲音）；抓不到才退回瀏覽器語音
+const sayAu = new Audio(); sayAu.preload = "auto";
 function sayWord(w, rate = .85) {
-  try {
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(w); u.lang = "en-US"; u.rate = rate;
-    const v = speechSynthesis.getVoices().filter(v => v.lang === "en-US");
-    u.voice = v.find(v => /Samantha|Google US English|Aaron|Nicky/.test(v.name)) || v[0] || null;
-    speechSynthesis.speak(u);
-  } catch (e) {}
+  w = String(w || "").replace(/[’]/g, "'").replace(/[^A-Za-z0-9 ,.'!?;:"()\-]+/g, " ").replace(/\s+/g, " ").trim().slice(0, 240);
+  if (!w) return;
+  if (!au.paused) au.pause();
+  if (!wbAu.paused) wbAu.pause();
+  let fell = false;
+  sayAu.onerror = () => fallback();
+  sayAu.src = `api/say?w=${encodeURIComponent(w)}`;
+  sayAu.play().catch(e => { if (e.name !== "AbortError") fallback(); });
+  function fallback() {
+    if (fell) return; fell = true;
+    sayAu.onerror = null;
+    try {
+      if (speechSynthesis.speaking) speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(w); u.lang = "en-US"; u.rate = rate;
+      const v = speechSynthesis.getVoices().filter(v => v.lang === "en-US");
+      u.voice = v.find(v => /Samantha|Google US English|Aaron|Nicky/.test(v.name)) || v[0] || null;
+      setTimeout(() => speechSynthesis.speak(u), 60);
+    } catch (e) {}
+  }
 }
 
 /* 找手指下面的那個字 */
@@ -2684,7 +2698,7 @@ const clipUrl = it => `api/clip?show=${sidOf(it.d)}&d=${dateOf(it.d)}&t0=${(+it.
 const hasClip = it => it.t != null && it.e != null && it.e > it.t && it.e - it.t < 38;
 function playClip(it, btn) {
   if (!au.paused) au.pause();
-  speechSynthesis?.cancel?.();
+  sayAu.pause();
   $$(".wb .playing").forEach(x => x.classList.remove("playing"));
   if (!hasClip(it)) { sayWord(it.s || it.w, .8); return; }
   wbAu.src = clipUrl(it);
@@ -2756,7 +2770,7 @@ function openWB(go) {
 }
 function closeWB(fromPop) {
   if (!wbOpen) return;
-  wbOpen = false; $("#wb").classList.remove("open"); wbAu.pause(); speechSynthesis?.cancel?.();
+  wbOpen = false; $("#wb").classList.remove("open"); wbAu.pause(); sayAu.pause();
   if (!fromPop && history.state?.wb === 1) history.back();
   wbHome();
 }

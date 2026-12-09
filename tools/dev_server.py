@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """本機預覽：伺服 site/，並用本機的 bge-m3 模擬 /api/search（線上是 Cloudflare Workers AI），
 /api/clip 模擬跟讀用的原音片段（線上是 functions/api/clip.js；這裡整個音檔抓下來照位元率切，只認 CBR）。
+/api/say 模擬查字的「念給我聽」（線上是 functions/api/say.js 的 Workers AI；這裡用 macOS 的 say 念成 AAC）。
 用法：python3 tools/dev_server.py [port]"""
-import json, sys, urllib.parse
+import json, subprocess, sys, tempfile, urllib.parse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -57,6 +58,17 @@ class H(SimpleHTTPRequestHandler):
             self.send_response(200)
             self.send_header("content-type", "audio/mpeg")
             self.send_header("x-clip-start", str(start))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        if u.path == "/api/say":
+            w = urllib.parse.parse_qs(u.query).get("w", [""])[0][:240]
+            with tempfile.TemporaryDirectory() as d:
+                subprocess.run(["say", "-v", "Samantha", "-r", "160", "-o", f"{d}/a.aiff", w], check=True)
+                subprocess.run(["afconvert", "-f", "m4af", "-d", "aac", f"{d}/a.aiff", f"{d}/a.m4a"], check=True)
+                body = Path(f"{d}/a.m4a").read_bytes()
+            self.send_response(200)
+            self.send_header("content-type", "audio/mp4")
             self.end_headers()
             self.wfile.write(body)
             return
