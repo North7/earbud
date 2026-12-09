@@ -181,6 +181,35 @@ body.playing .today.cur .art .dot{animation:beat-on .75s ease-in-out infinite}
 .row .only{font-size:12px;color:var(--mt)}
 .row.playing .t{color:var(--acc-ink)}
 .empty{padding:40px 0;text-align:center;color:var(--mt)}
+/* 難度：三格像訊號，格數＝難度 */
+.lv{display:inline-flex;align-items:flex-end;gap:2px;white-space:nowrap}
+.lv i{width:3.5px;border-radius:2px;background:var(--line)}
+.lv i:nth-child(1){height:6px}.lv i:nth-child(2){height:9px}.lv i:nth-child(3){height:12px}
+.lv.l1 i:nth-child(1),.lv.l2 i:nth-child(-n+2),.lv.l3 i{background:var(--acc)}
+.lv b{font-weight:inherit;margin-left:4px}
+.chips .sep{flex:none;width:1px;background:var(--line);margin:7px 2px}
+.chip .lv{margin-right:6px;vertical-align:-1px}
+.chip.on .lv i{background:color-mix(in srgb,var(--bg) 35%,transparent)}
+.chip.on .lv.l1 i:nth-child(1),.chip.on .lv.l2 i:nth-child(-n+2),.chip.on .lv.l3 i{background:var(--bg)}
+.chip small{font:600 11.5px var(--head);opacity:.6;margin-left:5px}
+#topics{margin-top:8px}
+#topics .chip{height:32px;padding:0 12px;font-size:13.5px}
+.lv-note{font-size:13px;color:var(--mt);line-height:1.6;margin-top:10px;animation:rise .45s cubic-bezier(.3,1.35,.5,1)}
+.lv-note b{color:var(--fg);font-weight:700}
+.sh-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.sh-tags>*{height:26px;display:inline-flex;align-items:center;padding:0 9px;border-radius:99px;background:var(--sunk);font-size:12.5px;font-weight:600;color:var(--mt)}
+.sh-tags button{color:var(--fg)}
+.sh-tags button:after{content:"›";margin-left:4px;color:var(--mt)}
+/* 相關新聞 */
+.rel{margin:34px 0 4px}
+.rel h4{font:600 11.5px var(--mono);letter-spacing:.12em;color:var(--mt);margin-bottom:4px}
+.rel-row{display:block;width:100%;text-align:left;padding:13px 0;border-bottom:1px solid var(--line)}
+.rel-row:last-child{border-bottom:0}
+.rel-row .m{font:500 12px var(--mono);letter-spacing:.05em;color:var(--mt);display:flex;gap:8px;align-items:center}
+.rel-row .m .lv{font-family:var(--en);letter-spacing:0}
+.rel-row .t{font:700 16px/1.3 var(--en);margin-top:4px}
+.rel-row .z{font-size:13.5px;color:var(--mt);margin-top:4px;line-height:1.5}
+.sheet.shadow .rel{display:none}
 .more-sentinel{height:40px}
 
 footer{margin:46px 0 0;padding:22px 0 150px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mt);line-height:1.7}
@@ -311,17 +340,18 @@ body.playing .pp .i-pause{display:block}
 .scrub .kn{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--acc);margin-left:-8px;left:0;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .2s}
 .scrub.drag .kn{transform:scale(1.35)}
 .times{display:flex;justify-content:space-between;font:500 11.5px var(--mono);color:var(--mt);margin-top:1px}
-.btns{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:2px}
-.btns .sk{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;position:relative}
+.btns{display:flex;align-items:center;justify-content:center;gap:clamp(10px,3.6vw,26px);margin-top:2px}
+.btns .sk{flex:0 1 52px;min-width:44px;height:52px;border-radius:50%;display:grid;place-items:center;position:relative}
 .btns .sk svg{width:26px;height:26px}
 .btns .sk small{position:absolute;bottom:-3px;left:0;right:0;text-align:center;font-size:10.5px;color:var(--mt);font-weight:600;white-space:nowrap}
-.btns .pp{width:64px;height:64px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center}
+.btns .pp{flex:none;width:64px;height:64px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center}
 .btns .pp svg{width:30px;height:30px}
 .opts-row{display:flex;gap:8px;margin-top:10px;justify-content:center;flex-wrap:wrap}
 .tg{height:36px;padding:0 13px;border-radius:99px;border:1px solid var(--line);font-size:13.5px;font-weight:700;display:flex;align-items:center;gap:6px;white-space:nowrap;color:var(--fg)}
 .tg svg{width:15px;height:15px}
 .tg.on{background:var(--hi);border-color:var(--acc);color:var(--acc-ink)}
 .tg .rate{font-family:var(--head);font-weight:800}
+.btns .sk.on .rate{color:var(--acc-ink)}
 .rates{position:absolute;left:50%;bottom:calc(100% - 4px);z-index:5;display:flex;gap:2px;padding:4px;border-radius:99px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transform:translate(-50%,10px) scale(.86);transform-origin:50% 100%;opacity:0;pointer-events:none;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .16s}
 .rates.open{opacity:1;transform:translate(-50%,0) scale(1);pointer-events:auto}
 .rates button{min-width:48px;height:40px;padding:0 8px;border-radius:99px;font:800 15px var(--head);color:var(--fg);transition:background .2s,color .2s}
@@ -331,6 +361,127 @@ body.playing .pp .i-pause{display:block}
 @media (max-width:370px){.rates .cap{display:none}.rates button{min-width:0;padding:0 7px;font-size:14px}}
 .next-up{font-size:12px;color:var(--mt);text-align:center;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .next-up b{color:var(--fg);font-weight:600}
+
+/* ---------- 跟讀 ----------
+   打開後：字稿只亮正在練的那一句；下面的播放控制用彈簧換成跟讀的控制（上一句｜聽→念→評分｜下一句）；
+   分數卡長在那一句的段落下面，不另開視窗、不在卡片裡捲。 */
+.btns .sk.mic{color:var(--acc-ink)}
+.btns .sk.mic svg{width:25px;height:25px}
+.btns .sk .rate{font:800 19px var(--head);letter-spacing:-.02em;line-height:26px}
+.ctl .pl,.ctl .sd{transition:opacity .2s,transform .5s cubic-bezier(.3,1.5,.5,1)}
+.ctl .sd{display:none}
+.sheet.shadow .ctl .pl{display:none}
+.sheet.shadow .ctl .sd{display:block;animation:sd-in .55s cubic-bezier(.3,1.45,.5,1) both}
+@keyframes sd-in{0%{opacity:0;transform:translateY(16px) scale(.96)}100%{opacity:1;transform:none}}
+.sd-step{display:flex;align-items:center;justify-content:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--mt);margin:2px 0 4px}
+.sd-step span{transition:color .25s}
+.sd-step span.on{color:var(--acc-ink)}
+.sd-step i{width:18px;height:1.5px;background:var(--line);border-radius:2px}
+.sd-btns{display:flex;align-items:center;justify-content:center;gap:30px}
+.sd-btns .sk{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;position:relative}
+.sd-btns .sk svg{width:24px;height:24px}
+.sd-btns .sk small{position:absolute;bottom:-3px;left:0;right:0;text-align:center;font-size:10.5px;color:var(--mt);font-weight:600;white-space:nowrap}
+.sd-main{position:relative;width:70px;height:70px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center}
+.sd-main>svg.ic{width:30px;height:30px;position:relative;z-index:1}
+.sd-main .lv{position:absolute;inset:0;border-radius:50%;background:var(--acc);opacity:.22;transform:scale(1);transition:transform .08s linear}
+.sd-main .ring{position:absolute;inset:-7px;width:84px;height:84px;transform:rotate(-90deg);pointer-events:none}
+.sd-main .ring circle{fill:none;stroke-width:3;stroke-linecap:round}
+.sd-main .ring .bg{stroke:var(--line);opacity:0}
+.sd-main .ring .fg{stroke:var(--acc);stroke-dasharray:283;stroke-dashoffset:283}
+.sd[data-ph="rec"] .sd-main{background:var(--bad);color:#fff}
+.sd[data-ph="rec"] .sd-main .lv{background:var(--bad)}
+.sd[data-ph="rec"] .ring .bg{opacity:1}
+.sd[data-ph="rec"] .ring .fg{stroke:var(--bad)}
+.sd[data-ph="listen"] .sd-main .lv{animation:sd-breathe 1.2s ease-in-out infinite}
+@keyframes sd-breathe{50%{transform:scale(1.16)}}
+.sd-main .eq{height:24px}
+.sd-main .eq i{width:5px;background:var(--on-acc)}
+.sd-lab{text-align:center;font-size:14px;font-weight:600;margin-top:6px;min-height:21px}
+.sd .opts-row{margin-top:6px;flex-wrap:nowrap}
+.sd-next-hint .sd-btns #sd-next{animation:nudge 1.4s .4s ease-in-out 2}
+@keyframes nudge{30%{transform:translateX(5px)}60%{transform:translateX(-2px)}}
+/* 字稿：只亮正在練的那一句，點別句就換練那一句 */
+.sheet.shadow .s{opacity:.32;cursor:pointer}
+.sheet.shadow .s.now:not(.tgt){background:none;box-shadow:none}
+.sheet.shadow .s.tgt{opacity:1;background:var(--hi);box-shadow:inset 0 -2.5px 0 var(--acc)}
+.sheet.shadow #seg [data-sec=vocab],.sheet.shadow #seg [data-sec=quiz],.sheet.shadow #sec-vocab,.sheet.shadow .vocab,.sheet.shadow #sec-vocab+.intro,.sheet.shadow #sec-quiz,.sheet.shadow .quiz,.sheet.shadow #score-box,.sheet.shadow .src,.sheet.shadow .intro[data-k]{display:none}
+.s .best{display:none;font:800 11px/1 var(--head);color:var(--acc-ink);background:var(--hi);border-radius:6px;padding:3px 5px;margin-left:5px;vertical-align:3px;letter-spacing:0}
+.sheet.shadow .s .best{display:inline-block}
+.s .best.low{color:var(--bad);background:var(--bad-hi)}
+.sd-intro{margin:6px 0 20px;padding:14px 16px;border-radius:18px;background:var(--hi);font-size:14px;line-height:1.6}
+.sd-intro b{font-weight:700}
+/* 分數卡 */
+.fb{margin:12px 0 16px;line-height:normal;letter-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 18px 8px;box-shadow:var(--shadow);animation:rise .6s cubic-bezier(.3,1.35,.5,1) both;font-family:var(--en)}
+.fb-top{display:flex;gap:14px;align-items:center}
+.fb-big{font:900 64px/0.9 var(--head);letter-spacing:-.04em;color:var(--acc-ink);flex:none}
+.fb-big.ok{color:var(--fg)}
+.fb-big.low{color:var(--bad)}
+.fb-big small{font-size:18px;color:var(--mt);letter-spacing:0;margin-left:2px}
+.fb-v{font-size:16px;font-weight:700;line-height:1.35}
+.fb-v .up{display:block;font-size:12.5px;font-weight:600;color:var(--acc-ink);margin-top:3px}
+.fb-sub{display:flex;gap:0;margin-top:14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fb-sub div{flex:1;text-align:center;padding:9px 0 8px}
+.fb-sub div+div{border-left:1px solid var(--line)}
+.fb-sub b{display:block;font:800 21px/1 var(--head);letter-spacing:-.02em}
+.fb-sub b.low{color:var(--bad)}
+.fb-sub span{font-size:11.5px;color:var(--mt);font-weight:600}
+.fb-act{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.fb-act button,.fb-pl button{height:34px;padding:0 12px;border-radius:99px;background:var(--sunk);font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.fb-act button svg,.fb-pl button svg{width:12px;height:12px}
+.fb-act .me,.fb-pl .me{color:var(--acc-ink)}
+.fb-h{font:600 11.5px var(--mono);letter-spacing:.12em;color:var(--mt);margin:18px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.fb-h em{font:600 12px var(--en);letter-spacing:0;font-style:normal}
+.fb-sent{font:600 20px/1.6 var(--en);letter-spacing:-.005em}
+.fw{border-radius:6px;padding:1px 2px;margin:0 -1px;cursor:pointer;transition:background .2s}
+.fw.ok{text-decoration:underline dotted var(--mt);text-decoration-thickness:2px;text-underline-offset:5px}
+.fw.low{color:var(--bad);background:var(--bad-hi)}
+.fw.omit{color:var(--mt);text-decoration:line-through;text-decoration-thickness:2px}
+.fw.na{color:var(--mt)}
+.fw.sel{box-shadow:0 0 0 2px var(--fg)}
+.fb-key{font-size:12px;color:var(--mt);margin-top:6px;display:flex;gap:12px;flex-wrap:wrap}
+.fb-key i{font-style:normal}
+.fb-key .k1{color:var(--bad);font-weight:700}
+.fb-key .k2{text-decoration:underline dotted;text-decoration-thickness:2px;text-underline-offset:4px}
+.wd{margin-top:12px;padding:14px;border-radius:16px;background:var(--sunk);animation:pop .45s cubic-bezier(.34,1.8,.5,1)}
+.wd-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.wd-h b{font:800 24px var(--head);letter-spacing:-.01em}
+.wd-h b u,.fb-is u{text-decoration:none;color:var(--bad);box-shadow:inset 0 -2px 0 var(--bad)}
+.wd-h span{font:500 15px var(--en);color:var(--mt)}
+.wd-h em{margin-left:auto;font:800 20px var(--head);font-style:normal}
+.chips-ph{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.chips-ph div{min-width:44px;padding:6px 8px 5px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-align:center}
+.chips-ph div b{display:block;font:700 15px var(--en)}
+.chips-ph div span{display:block;font:500 12px var(--en);color:var(--mt)}
+.chips-ph div.low{border-color:var(--bad);background:var(--bad-hi)}
+.chips-ph div.low span{color:var(--bad);font-weight:700}
+.chips-ph div.ok{border-style:dashed;border-color:var(--mt)}
+.wd p{font-size:14px;line-height:1.6;margin-top:10px}
+.wd p b{font-weight:700}
+.fb-pl{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.fb-is{list-style:none;counter-reset:n}
+.fb-is li{counter-increment:n;display:grid;grid-template-columns:24px 1fr;gap:4px 10px;padding:12px 0;border-top:1px solid var(--line)}
+.fb-is li:first-child{border-top:0;padding-top:2px}
+.fb-is li:before{content:counter(n);width:22px;height:22px;border-radius:50%;background:var(--bad);color:#fff;font:800 12px/22px var(--head);text-align:center;margin-top:1px}
+.fb-is .t{font-size:15px;font-weight:600;line-height:1.45}
+.fb-is .t b{font-weight:800}
+.fb-is .b{grid-column:2;font-size:13.5px;line-height:1.6;color:var(--mt)}
+.fb-is .fb-pl{grid-column:2;margin-top:4px}
+.fb-good{font-size:14px;line-height:1.6;padding:4px 0 10px}
+.fb-viz{width:100%;display:block;overflow:visible}
+.fb-note{font-size:13.5px;line-height:1.6;margin:6px 0 4px}
+.fb-note b{font-weight:700}
+.fb-note .bad{color:var(--bad);font-weight:700}
+.fb-tail{font-size:12px;color:var(--mt);line-height:1.6;padding:12px 0 8px;border-top:1px solid var(--line);margin-top:14px}
+.dl{display:flex;gap:14px;align-items:center}
+.dl .pc{flex:none;width:54px;height:54px;position:relative;display:grid;place-items:center;font:800 14px var(--head)}
+.dl .pc svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.dl .pc circle{fill:none;stroke-width:4}
+.dl b{display:block;font-size:16px;font-weight:700}
+.dl span{display:block;font-size:13px;color:var(--mt);line-height:1.55;margin-top:2px}
+.dl-btns{display:flex;gap:8px;margin-top:12px}
+.dl-btns button{flex:1;height:44px;border-radius:99px;font-weight:700;font-size:14.5px}
+.dl-btns .pri{background:var(--acc);color:var(--on-acc)}
+.dl-btns .sec{border:1px solid var(--line)}
 
 /* 載入：三條聲波一高一低地跳 */
 .eq{display:inline-flex;gap:3px;align-items:flex-end;height:18px}
@@ -426,6 +577,10 @@ body.playing .pp .i-pause{display:block}
     <symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M5 5.5v13a.8.8 0 0 0 1.25.66L15 12.66a.8.8 0 0 0 0-1.32L6.25 4.84A.8.8 0 0 0 5 5.5z" fill="currentColor"/></symbol>
     <symbol id="i-loop1" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2.5 20 5.5l-3 3"/><path d="M4 11.5v-1a5 5 0 0 1 5-5h11"/><path d="M7 21.5l-3-3 3-3"/><path d="M20 12.5v1a5 5 0 0 1-5 5H4"/></g><text x="12" y="14.6" text-anchor="middle" font-size="7.5" font-weight="800" fill="currentColor" font-family="Archivo,sans-serif">1</text></symbol>
     <symbol id="i-cont" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11M3 11h11M3 16h7"/></g><path d="M15 13.5v7a.6.6 0 0 0 .9.5l5.3-3.5a.6.6 0 0 0 0-1L15.9 13a.6.6 0 0 0-.9.5z" fill="currentColor"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="currentColor" stroke="none"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/></g></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-again" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4 3.5v4.2h4.2"/></g></symbol>
+    <symbol id="i-slow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h13.5a4.5 4.5 0 0 0 0-9 4.5 4.5 0 0 0-4.5 4.5v.5"/><path d="M16.5 9 18 5M19 10.5l3-2"/><circle cx="12" cy="13.5" r="4.5"/></g></symbol>
     <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5.5 8.5 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></g></symbol>
@@ -473,6 +628,8 @@ body.playing .pp .i-pause{display:block}
       <button class="chip" data-f="done">聽完的</button>
       <button class="chip" data-f="text">有字稿</button>
     </div>
+    <div class="chips" id="topics"></div>
+    <div class="lv-note" id="lv-note" hidden></div>
     <div class="months" id="months"></div>
     <div id="rows"></div>
   </section>
@@ -501,7 +658,7 @@ body.playing .pp .i-pause{display:block}
     <div class="fold"><div>
     <div class="sh-head">
       <div class="th" id="sh-art"></div>
-      <div class="tx"><span><em id="sh-date"></em></span><h2 id="sh-title"></h2></div>
+      <div class="tx"><span><em id="sh-date"></em></span><h2 id="sh-title"></h2><div class="sh-tags" id="sh-tags"></div></div>
     </div>
     </div></div>
     <div class="seg" id="seg">
@@ -518,19 +675,36 @@ body.playing .pp .i-pause{display:block}
   <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg>回到正在播的句子</button>
   <div class="ctl">
     <div class="rates" id="rates" role="menu" aria-label="播放速度"><span class="cap">速度</span></div>
+    <div class="pl">
     <div class="scrub" id="scrub"><div class="tr"><i id="sc-fill"></i></div><div class="kn" id="sc-kn"></div></div>
     <div class="times"><span id="t-cur">0:00</span><span id="t-left">-0:00</span></div>
     <div class="btns">
+      <button class="sk mic press" id="b-shadow" aria-label="跟讀練習"><svg><use href="#i-mic"/></svg><small>跟讀</small></button>
       <button class="sk press" id="b-prev" aria-label="上一句"><svg><use href="#i-prev"/></svg><small>上一句</small></button>
       <button class="pp press" id="b-pp" aria-label="播放或暫停"><svg class="i-play"><use href="#i-play"/></svg><svg class="i-pause"><use href="#i-pause"/></svg></button>
       <button class="sk press" id="b-next" aria-label="下一句"><svg><use href="#i-next"/></svg><small>下一句</small></button>
+      <button class="sk press" id="b-rate" aria-label="播放速度"><span class="rate" id="rate">1×</span><small>速度</small></button>
     </div>
     <div class="opts-row">
-      <button class="tg press" id="b-rate" aria-label="播放速度"><span class="rate" id="rate">1×</span>速度</button>
       <button class="tg press" id="b-rep" aria-pressed="false"><svg><use href="#i-loop1"/></svg>單句重複</button>
       <button class="tg press" id="b-cont" aria-pressed="true"><svg><use href="#i-cont"/></svg>連續播放</button>
     </div>
     <div class="next-up" id="next-up"></div>
+    </div>
+    <div class="sd" id="sd" data-ph="idle">
+      <div class="sd-step" id="sd-step"><span data-k="listen">聽原音</span><i></i><span data-k="rec">換你念</span><i></i><span data-k="score">看分數</span></div>
+      <div class="sd-btns">
+        <button class="sk press" id="sd-prev" aria-label="上一句"><svg><use href="#i-prev"/></svg><small>上一句</small></button>
+        <button class="sd-main press" id="sd-main" aria-label="開始"><span class="lv" id="sd-lv"></span><svg class="ring" viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="45"/><circle class="fg" id="sd-ring" cx="50" cy="50" r="45"/></svg><svg class="ic" id="sd-ic"><use href="#i-play"/></svg></button>
+        <button class="sk press" id="sd-next" aria-label="下一句"><svg><use href="#i-next"/></svg><small>下一句</small></button>
+      </div>
+      <div class="sd-lab" id="sd-lab"></div>
+      <div class="opts-row">
+        <button class="tg press" id="sd-slow" aria-pressed="false"><svg><use href="#i-slow"/></svg>慢速</button>
+        <button class="tg press" id="sd-auto" aria-pressed="true"><svg><use href="#i-mic"/></svg>自動錄音</button>
+        <button class="tg press" id="sd-exit"><svg><use href="#i-back"/></svg>結束跟讀</button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -680,7 +854,7 @@ async function switchShow(sid) {
   EPS = EPS_BY[sid] || [];
   FT = null; ftLoad = null; sem = {q: null, show: null, r: null};
   query = ""; $("#q").value = ""; $("#search").classList.remove("has");
-  renderShow(); renderToday(); renderList(); updateMini();
+  renderShow(); renderToday(); renderList(); lvNote(); updateMini();
   els.forEach(el => { el.getAnimations().forEach(a => a.cancel()); $("#today").classList.remove("enter"); });
   if (!reduce) els.forEach((el, k) => el.animate(
     [{opacity: 0, transform: `translateX(${dir * 32}px)`}, {opacity: 1, transform: "none"}],
@@ -773,11 +947,52 @@ async function renderToday() {
 /* ---------- 列表：搜尋、篩選、月份快速跳 ---------- */
 let filter = "all", query = "", shown = [], rendered = 0;
 const PAGE = 40;
+/* ---------- 主題、難度 ----------
+   主題：每集 1–3 個（tools/derive.py 標的）。難度：說話速度、少見的字、句子長度，和同一個節目的其他集比，分三等份。 */
+let TOPICS = [], topic = null, level = 0, topicsFor = null;
+const LV = ["", "簡單", "中等", "較難"];
+const lvHTML = (e, word = true) => e.lv ? `<span class="lv l${e.lv}"><i></i><i></i><i></i>${word ? `<b>${LV[e.lv]}</b>` : ""}</span>` : "";
+fetch("data/topics.json").then(r => r.json()).then(t => { TOPICS = t; topicsFor = null; renderTopics(); if (view_d) sheetTags(BY[view_d]); }).catch(() => {});
+function renderTopics() {
+  if (!TOPICS.length || !EPS.length || topicsFor === SHOW) return;
+  topicsFor = SHOW;
+  const n = TOPICS.map(() => 0);
+  EPS.forEach(e => (e.tp || []).forEach(k => n[k]++));
+  if (topic != null && !n[topic]) topic = null;
+  // 第二排：難度三顆在前，後面接主題；再按一次同一顆就取消
+  $("#topics").innerHTML = [1, 2, 3].map(l => `<button class="chip${level === l ? " on" : ""}" data-lv="${l}"><span class="lv l${l}"><i></i><i></i><i></i></span>${LV[l]}</button>`).join("") + `<span class="sep"></span>` +
+    TOPICS.map((t, k) => n[k] ? `<button class="chip${topic === k ? " on" : ""}" data-tp="${k}">${esc(t.zh)}<small>${n[k]}</small></button>` : "").join("");
+}
+function setTopic(k) {
+  topic = k;
+  $$("#topics [data-tp]").forEach(x => x.classList.toggle("on", k != null && x.dataset.tp === String(k)));
+  renderList();
+}
+$("#topics").onclick = ev => {
+  const b = ev.target.closest(".chip"); if (!b) return;
+  if (b.dataset.lv) {
+    level = level === +b.dataset.lv ? 0 : +b.dataset.lv;
+    $$("#topics [data-lv]").forEach(x => x.classList.toggle("on", +x.dataset.lv === level));
+    lvNote(); renderList(); return;
+  }
+  const k = +b.dataset.tp;
+  setTopic(k === topic ? null : k);
+};
+function lvNote() {
+  const box = $("#lv-note");
+  if (!level) { box.hidden = true; return; }
+  const ws = EPS.filter(e => e.lv === level && e.wpm).map(e => e.wpm).sort((a, b) => a - b);
+  const med = ws[ws.length >> 1];
+  box.hidden = false;
+  box.innerHTML = `<b>${LV[level]}</b>：和這個節目的其他集比，${["", "說得比較慢、少見的字比較少", "速度和用字都在中間", "說得比較快、少見的字比較多"][level]}${med ? `，說話速度大約每分鐘 ${med} 個字` : ""}。`;
+}
 function passFilter(e) {
   const p = st.p[e.d] || {};
   if (filter === "todo" && p.done) return false;
   if (filter === "done" && !p.done) return false;
   if (filter === "text" && !e.n) return false;
+  if (level && e.lv !== level) return false;
+  if (topic != null && !(e.tp || []).includes(topic)) return false;
   return true;
 }
 
@@ -887,7 +1102,7 @@ function rowHTML(e) {
   if (!e.n) right += `<span class="only">只有音檔</span>`;
   const isNew = e === EPS[0];
   return `<div class="row${cur ? " playing" : ""}" data-d="${e.d}" role="button" tabindex="0">
-    <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)} ${wd(e.d)}</span>${e.n ? `<span>· ${e.n} 句</span>` : ""}</div>
+    <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)} ${wd(e.d)}</span>${e.n ? `<span>· ${e.n} 句</span>` : ""}${e.lv ? `<span>·</span>${lvHTML(e)}` : ""}</div>
     <div class="t">${esc(e.t)}</div>
     ${hits.get(e.d)?.snip ? `<div class="z hit">${snippetHTML(hits.get(e.d).snip, e)}</div>` : hits.get(e.d)?.sem ? `<div class="z hit"><span class="where">意思相近</span>${esc(e.zh || "")}</div>` : e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}
     <div class="a"><span class="pill press${cur && !au.paused ? " now" : ""}" data-play="${e.d}"><svg><use href="#${cur && !au.paused ? "i-pause" : "i-play"}"/></svg>${cur && !au.paused ? "播放中" : p.t > 5 && !p.done ? "繼續" : mins(e.s)}</span>${right}</div>
@@ -912,6 +1127,7 @@ function fetchSem(q) {
 }
 function renderList() {
   hits = new Map();
+  renderTopics();
   if (query) {
     if (!FT) loadFT();
     const terms = query.split(/\s+/).filter(Boolean);
@@ -982,7 +1198,7 @@ $("#months").onclick = ev => {
 $("#filters").onclick = ev => {
   const b = ev.target.closest(".chip"); if (!b) return;
   filter = b.dataset.f;
-  $$("#filters .chip").forEach(x => x.classList.toggle("on", x === b));
+  $$("#filters [data-f]").forEach(x => x.classList.toggle("on", x === b));
   renderList();
 };
 let qT;
@@ -1121,6 +1337,7 @@ au.addEventListener("play", () => { document.body.classList.add("playing"); refr
 au.addEventListener("pause", () => { document.body.classList.remove("playing"); refreshRow(cur_d); updateMini(); persist(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
 au.addEventListener("ended", () => {
   const d = cur_d;
+  if (sd.on) { if (sd.ph === "listen") sdListened(); return; }
   if (st.rep && marksD === d && marks[lockSent]) { au.currentTime = marks[lockSent].t; au.play(); return; } const p = prog(d); p.done = 1; p.t = 0; save(true);
   refreshRow(d); if (d === EPS[0]?.d) renderToday();
   const n = nextEp(d);
@@ -1157,8 +1374,10 @@ function update() {
   const t = au.currentTime, D = au.duration || BY[cur_d]?.s || 0;
   const pct = D ? t / D * 100 : 0;
   $("#mini-line").style.width = pct + "%";
+  // 跟讀：原音播到這句結尾就停，換小朋友念
+  if (sd.on && sd.ph === "listen" && cur_d === sd.d) { const s = sd.list[sd.i]; if (s && t >= s.e - .03) { au.pause(); sdListened(); } }
   // 單句重複：螢幕關掉、面板收起來也照樣重複
-  if (st.rep && marksD === cur_d && marks.length) {
+  else if (st.rep && marksD === cur_d && marks.length) {
     if (lockSent < 0) lockSent = lockAt(t);
     const m = marks[lockSent];
     if (m && (t >= Math.min(m.e, D || 1e9) - .05 || t < m.t - 1.2)) { au.currentTime = m.t; }
@@ -1225,11 +1444,13 @@ function setMediaSession(e) {
 let sheetOpen = false;
 async function openSheet(d, replace) {
   const e = BY[d]; if (!e) return;
+  if (sd.on) sdExit(true);
   view_d = d; showFollow(false);
   $("#sh-art").innerHTML = thumb(d);
   $("#sh-date").textContent = `${dateOf(d).slice(0, 4)} · ${md(d)} ${wd(d)}`;
   $("#sh-src").textContent = label(showOf(d));
   $("#sh-title").textContent = e.t; $("#sh-mini").textContent = e.t; $("#sheet").classList.remove("compact");
+  sheetTags(e);
   $("#n-s").textContent = e.n || ""; $("#n-v").textContent = e.v || ""; $("#n-q").textContent = e.q || "";
   $("#seg [data-sec=vocab]").hidden = !e.v; $("#seg [data-sec=quiz]").hidden = !e.q;
   $("#seg").style.display = "";
@@ -1252,8 +1473,35 @@ async function openSheet(d, replace) {
     renderNoText(e);
   }
 }
+function sheetTags(e) {
+  if (!e) return;
+  $("#sh-tags").innerHTML = (e.lv ? `<span>${lvHTML(e)}</span>` : "") + (e.wpm ? `<span>每分鐘 ${e.wpm} 字</span>` : "") +
+    (e.tp || []).map(k => TOPICS[k] ? `<button class="press" data-tp="${k}">${esc(TOPICS[k].zh)}</button>` : "").join("");
+}
+$("#sh-tags").onclick = ev => {
+  const b = ev.target.closest("[data-tp]"); if (!b) return;
+  const k = +b.dataset.tp, sid = sidOf(view_d);
+  closeSheet();
+  const go = () => { setTopic(k); $("#list").scrollIntoView({behavior: reduce ? "auto" : "smooth"}); toast(`${TOPICS[k].zh}：${shown.length} 集`); };
+  if (sid !== SHOW) switchShow(sid).then(go); else go();
+};
+/* 相關新聞：同一個節目裡內容最像的 3 集（bge-m3 向量，tools/derive.py 算好） */
+const relCache = {};
+async function renderRel(d) {
+  const sid = sidOf(d);
+  try {
+    if (!relCache[sid]) relCache[sid] = fetch(`data/${sid}/rel.json`).then(r => r.ok ? r.json() : {});
+    const rel = await relCache[sid];
+    const list = (rel[dateOf(d)] || []).map(x => BY[sid + "/" + x]).filter(Boolean);
+    const box = $("#rel"); if (!box || view_d !== d || !list.length) return;
+    box.innerHTML = `<h4>相關新聞</h4>` + list.map(e => `<button class="rel-row press" data-rel="${e.d}">
+      <div class="m"><span>${dateOf(e.d).slice(0, 4)} · ${md(e.d)}</span>${e.lv ? lvHTML(e) : ""}${st.p[e.d]?.done ? `<span style="color:var(--acc-ink)">聽過了</span>` : ""}</div>
+      <div class="t">${esc(e.t)}</div>${e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}</button>`).join("");
+  } catch (err) {}
+}
 function closeSheet(fromPop) {
   if (!sheetOpen) return;
+  if (sd.on) sdExit(true);
   sheetOpen = false; view_d = null; showFollow(false);
   slideSheet(0);
   document.title = "Earbud 小耳朵 · 每天聽一點英文";
@@ -1342,6 +1590,7 @@ function renderEp(e, ep) {
         ${aligned && q.t != null ? `<button class="qlisten" data-seek="${q.t}"><svg><use href="#i-play"/></svg>聽這一題</button>` : ""}
       </div>`).join("") + `</div><div id="score-box"></div>`;
   }
+  h += `<div class="rel" id="rel"></div>`;
   h += `<p class="src">文字稿、單字和測驗來自 <a href="${srcLink(e.d)}" target="_blank" rel="noopener">${esc(label(showOf(e.d)))} 原始頁面</a>，版權屬 ${esc(showOf(e.d).copyright || showOf(e.d).by)}。${aligned ? "" : "<br>這一集的句子時間還在處理，暫時不能點句子跳著播。"}</p>`;
   const box = $("#sh-in");
   box.innerHTML = h;
@@ -1350,6 +1599,7 @@ function renderEp(e, ep) {
   // 回填測驗
   ep.quiz?.forEach((q, i) => { if (qs_get(e.d, i) != null) markQuiz(i, qs_get(e.d, i), q.a, true); });
   scoreLine(e.d, ep);
+  renderRel(e.d);
   bindMarks();
 }
 // 句子裡「gate (門欄)」這種中文小註解：包起來，中文關掉時藏起來
@@ -1464,6 +1714,8 @@ $("#zh-t").onclick = () => {
 
 // 點句子：從那句開始播；點單字的「聽」、題目的「聽這一題」也一樣
 $("#sh-in").addEventListener("click", ev => {
+  if (sd.on && sdClick(ev)) return;
+  const rl = ev.target.closest("[data-rel]"); if (rl) { openSheet(rl.dataset.rel, true); return; }
   const pk = ev.target.closest(".peek"); if (pk) { pk.closest(".zh-b").classList.add("peeked"); return; }
   const sk = ev.target.closest("[data-seek]");
   if (sk) { seekPlay(+sk.dataset.seek); return; }
@@ -1605,6 +1857,400 @@ document.addEventListener("keydown", ev => {
   else if (sheetOpen && ev.key === "ArrowRight") jump(1);
   else if (sheetOpen && ev.key === "Escape") closeSheet();
 });
+
+/* ---------- 跟讀 ----------
+   一句一句：聽原音 → 換你念（自動錄音，念完停一下就自動結束）→ 在手機上評分。
+   評分引擎在 speak/（第一次用才載入；模型 63MB，問過才下載）。錄音只在這支手機上分析，不上傳。 */
+const sd = {on: false, d: null, list: [], i: 0, ph: "idle", rec: null, recT: 0, last: null, ph_: null, refs: new Map(), model: null, dl: null, ask: false};
+st.sd = Object.assign({slow: false, auto: true}, st.sd || {});
+let SP = null;
+const speakMod = async () => SP || (SP = await import("./speak/speak.js"));
+const GLOSS_RE = /\s*[(（][^()（）]*[㐀-鿿][^()（）]*[)）]/g;
+
+function sdSentences(ep) {
+  const raw = [];
+  ep.story.forEach(c => c.paras.forEach(p => p.forEach(x => raw.push(x))));
+  return $$("#sh-in .s").map((el, k) => ({text: (raw[k] || "").replace(GLOSS_RE, "").replace(/\s+/g, " ").trim(), t: +el.dataset.t, e: +el.dataset.e, el, k}))
+    .filter(x => x.text && x.t >= 0 && x.e > x.t);
+}
+const sdBest = () => prog(sd.d).sd || (prog(sd.d).sd = {});
+async function sdEnter() {
+  const d = view_d, ep = epCache[d];
+  if (!d || !ep?.aligned) { toast("這一集還沒有句子時間，暫時不能跟讀"); return; }
+  sd.list = sdSentences(ep);
+  if (!sd.list.length) { toast("這一集沒有可以跟讀的句子"); return; }
+  sd.on = true; sd.d = d; sd.refs = new Map(); sd.last = null;
+  if (!au.paused) au.pause();
+  rateMenu(false);
+  $("#sheet").classList.add("shadow");
+  // 從正在聽的那句開始；沒在聽就從第一句
+  let i = 0;
+  if (cur_d === d && au.currentTime > 1) { const m = marks[sentAt(au.currentTime)]; const j = sd.list.findIndex(x => x.el === m?.el); if (j >= 0) i = j; }
+  sdBadges();
+  speakMod().then(async M => {
+    if (!sd.on) return;
+    sd.ph_ = sd.ph_ || {};
+    if (!sd.ph_[d]) sd.ph_[d] = fetch(`data/${sidOf(d)}/ph/${dateOf(d)}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+    if (sd.model == null) sd.model = await M.isCached().catch(() => false) ? "cached" : "none";
+    if (sd.model === "cached") sdLoadModel(true);
+    sdPrefetch(sd.i);
+  }).catch(() => toast("跟讀功能載入失敗，等一下再試"));
+  sdSelect(i, true);
+  if (!st.sdSeen) { st.sdSeen = 1; save(true); sdIntro(); }
+}
+function sdExit(quiet) {
+  if (!sd.on) return;
+  sdStopRec(true); SP?.stopBuf();
+  if (sd.ph === "listen") au.pause();
+  sd.on = false; sd.ph = "idle";
+  au.playbackRate = au.defaultPlaybackRate = st.rate;
+  $("#sheet").classList.remove("shadow");
+  $$("#sh-in .tgt").forEach(x => x.classList.remove("tgt"));
+  $$("#sh-in .fb, #sh-in .sd-intro, #sh-in .s .best").forEach(x => x.remove());
+  if (!quiet) { activeMark = -1; update(); }
+}
+function sdIntro() {
+  const p = sd.list[sd.i].el.closest(".para");
+  p.insertAdjacentHTML("beforebegin", `<div class="sd-intro"><b>跟讀怎麼玩：</b>按下面的綠色按鈕，先聽這一句；聽完會自動開始錄音，換你跟著念，念完停一下就會幫你打分數。點字稿裡的任何一句，就換練那一句。</div>`);
+}
+function sdBadges() {
+  const best = sdBest();
+  sd.list.forEach((x, j) => {
+    x.el.querySelector(".best")?.remove();
+    const b = best[x.k];
+    if (b != null) x.el.insertAdjacentHTML("beforeend", `<span class="best${b < 60 ? " low" : ""}">${b}</span>`);
+  });
+}
+function sdSelect(i, first) {
+  if (i < 0 || i >= sd.list.length) return;
+  sdStopRec(true); SP?.stopBuf();
+  if (sd.ph === "listen") au.pause();
+  sd.i = i; sd.last = null;
+  $$("#sh-in .tgt").forEach(x => x.classList.remove("tgt"));
+  $$("#sh-in .fb").forEach(x => x.remove());
+  const s = sd.list[i];
+  s.el.classList.add("tgt");
+  followUntil = 0; scrollToEl(s.el);
+  sdPhase("idle");
+  sdPrefetch(i); sdPrefetch(i + 1);  // 原音分析在背景先做好
+}
+function sdPhase(ph, lab) {
+  sd.ph = ph;
+  const box = $("#sd"); box.dataset.ph = ph;
+  box.classList.toggle("sd-next-hint", ph === "done");
+  const ic = {idle: "#i-play", listen: "#i-pause", rec: "#i-stop", wait: "", done: "#i-again", say: "#i-mic"}[ph];
+  const main = $("#sd-main");
+  main.querySelector(".eq")?.remove();
+  $("#sd-ic").style.display = ic ? "" : "none";
+  if (ic) $("#sd-ic use").setAttribute("href", ic); else main.insertAdjacentHTML("beforeend", `<span class="eq"><i></i><i></i><i></i></span>`);
+  const L = {idle: "按一下，先聽原音", listen: "仔細聽…", rec: "換你念！念完停一下就好", say: "換你念！", wait: "聽聽看你念得怎樣…", done: "再念一次，或換下一句"};
+  $("#sd-lab").textContent = lab || L[ph];
+  const k = {idle: "", listen: "listen", rec: "rec", say: "rec", wait: "score", done: "score"}[ph];
+  $$("#sd-step span").forEach(x => x.classList.toggle("on", x.dataset.k === k));
+  $("#sd-ring").style.transition = "none"; $("#sd-ring").style.strokeDashoffset = 283;
+  $("#sd-lv").style.transform = "";
+  $("#sd-slow").classList.toggle("on", st.sd.slow); $("#sd-slow").setAttribute("aria-pressed", st.sd.slow);
+  $("#sd-auto").classList.toggle("on", st.sd.auto); $("#sd-auto").setAttribute("aria-pressed", st.sd.auto);
+  $("#sd-prev").disabled = sd.i <= 0; $("#sd-next").disabled = sd.i >= sd.list.length - 1;
+}
+async function sdListen() {
+  const s = sd.list[sd.i]; if (!s) return;
+  SP?.stopBuf();
+  sdPhase("listen");
+  const rate = st.sd.slow ? .75 : 1;
+  if (cur_d !== sd.d) await play(sd.d, {at: s.t}); else { seekTo(s.t); }
+  au.playbackRate = rate;
+  try { await au.play(); } catch (e) {}
+  // 用計時器準時停在句尾（畫面更新在背景會變慢，靠它會多播到下一句的開頭）
+  clearTimeout(sd.stopTO);
+  const tick = () => {
+    if (sd.ph !== "listen" || au.paused) return;
+    const left = (s.e - .02 - au.currentTime) / (au.playbackRate || 1);
+    if (left <= .012) { au.pause(); sdListened(); } else sd.stopTO = setTimeout(tick, Math.min(250, left * 1000 - 4));
+  };
+  tick();
+  // 先要麥克風權限（第一次會跳出詢問），聽完就能馬上開始錄
+  if (st.sd.auto) speakMod().catch(() => {});
+}
+function sdListened() {
+  if (sd.ph !== "listen") return;
+  au.playbackRate = au.defaultPlaybackRate = st.rate;
+  if (st.sd.auto) sdRecord(); else { sd.heard = sd.i; sdPhase("idle", "按下面的按鈕，換你念"); }
+}
+/* 錄音：最長是原句長度加幾秒；開始說話以後安靜超過 1 秒就自動停 */
+async function sdRecord() {
+  const s = sd.list[sd.i];
+  const M = await speakMod().catch(() => null);
+  if (!M || !M.micSupported()) { toast("這個瀏覽器不能錄音，用 Safari 或 Chrome 打開試試看"); sdPhase("idle"); return; }
+  if (!au.paused) au.pause();
+  sdPhase("rec");
+  const maxT = Math.min(30, (s.e - s.t) * 1.6 + 2.5);
+  let spoke = 0, quietSince = 0;
+  try {
+    sd.rec = await M.record(lv => {
+      $("#sd-lv").style.transform = `scale(${1 + lv * .5})`;
+      const now = performance.now();
+      if (lv > .1) { spoke = spoke || now; quietSince = 0; } else if (spoke && !quietSince) quietSince = now;
+      if (spoke && quietSince && now - quietSince > 1100 && now - spoke > 500) sdStopRec();
+    });
+  } catch (e) {
+    sdPhase("idle", "");
+    toast(e.name === "NotAllowedError" ? "要允許使用麥克風才能跟讀評分" : "打不開麥克風");
+    return;
+  }
+  if (sd.ph !== "rec") { sd.rec.stop(); sd.rec = null; return; }
+  sd.recT = performance.now();
+  const ring = $("#sd-ring");
+  ring.style.transition = "none"; ring.style.strokeDashoffset = 283; void ring.getBoundingClientRect();
+  ring.style.transition = `stroke-dashoffset ${maxT}s linear`; ring.style.strokeDashoffset = 0;
+  clearTimeout(sd.recTO); sd.recTO = setTimeout(() => { if (sd.ph === "rec") sdStopRec(); }, maxT * 1000);
+}
+function sdStopRec(cancel) {
+  clearTimeout(sd.recTO);
+  if (!sd.rec) return;
+  const r = sd.rec.stop(); sd.rec = null;
+  if (cancel) return;
+  // 太小聲（幾乎沒聲音）就不評分
+  let mx = 0; for (let k = 0; k < r.pcm.length; k += 4) mx = Math.max(mx, Math.abs(r.pcm[k]));
+  if (r.pcm.length < r.sr * .4 || mx < .02) { sdPhase("idle", "沒有聽到聲音，靠近手機再念一次"); return; }
+  sd.last = {rec: r, i: sd.i, F: null};
+  sdScore();
+}
+function sdPrefetch(i) {
+  const s = sd.list[i]; if (!s || !SP || sd.model !== "ready" || sd.refs.has(i)) return;
+  const d = sd.d;
+  sd.refs.set(i, (async () => {
+    const ph = await sd.ph_[d];
+    const clip = await SP.refClip(sidOf(d), dateOf(d), s.t, s.e);
+    const words = SP.wordsOf(s.text, ph);
+    const res = await SP.analyze(clip.pcm, clip.sr, words, false);
+    return {clip, res};
+  })().catch(() => null));
+}
+async function sdLoadModel(quiet) {
+  if (sd.model === "ready") return true;
+  if (sd.dl) return sd.dl;
+  sd.model = "loading";
+  sd.dl = (async () => {
+    try {
+      await SP.loadModel(p => { const el = $("#sh-in .dl .pc"); if (el) { el.querySelector("em").textContent = Math.round(p * 100) + "%"; el.querySelector(".fg").style.strokeDashoffset = 151 * (1 - p); } });
+      sd.model = "ready";
+      sdPrefetch(sd.i); sdPrefetch(sd.i + 1);
+      return true;
+    } catch (e) {
+      sd.model = "none"; sd.dl = null;
+      if (!quiet) toast("模型下載失敗，網路好一點再試");
+      return false;
+    }
+  })();
+  return sd.dl;
+}
+async function sdScore() {
+  const L = sd.last, s = sd.list[L.i];
+  if (sd.model !== "ready") {
+    // 還沒有模型：先給「聽自己 vs 原音」，再問要不要下載評分模型
+    sdPhase("done", "聽聽看你的和原音哪裡不一樣");
+    sdCard(null);
+    return;
+  }
+  sdPhase("wait");
+  try {
+    const ph = await sd.ph_[sd.d];
+    const words = SP.wordsOf(s.text, ph);
+    const [user, ref] = await Promise.all([SP.analyze(L.rec.pcm, L.rec.sr, words, true), sd.refs.get(L.i) || Promise.resolve(null)]);
+    if (sd.last !== L) return;
+    L.ref = ref;
+    L.F = SP.feedback(words, user, ref?.res || null);
+    const best = sdBest(), prev = best[s.k];
+    L.prev = prev;
+    if (prev == null || L.F.total > prev) { best[s.k] = L.F.total; save(true); sdBadges(); }
+    sdPhase("done");
+    sdCard(L.F);
+  } catch (e) {
+    console.error(e);
+    sdPhase("idle", "評分失敗，再念一次試試看");
+  }
+}
+const PLAYI = `<svg><use href="#i-play"/></svg>`;
+function sdCard(F) {
+  $$("#sh-in .fb").forEach(x => x.remove());
+  const s = sd.list[sd.i], L = sd.last;
+  let h = "";
+  if (!F) {
+    h = `<div class="fb-act" style="margin-top:0"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${PLAYI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
+      <div class="fb-h" style="margin-top:16px"><span>幫你打分數</span></div>
+      <div class="dl"><div class="pc"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" stroke="var(--line)"/><circle class="fg" cx="27" cy="27" r="24" stroke="var(--acc)" stroke-dasharray="151" stroke-dashoffset="151"/></svg><em style="font-style:normal">63MB</em></div>
+      <div><b>要先下載發音評分模型</b><span>約 63MB，只要下載一次。之後每個音念得對不對、哪裡要改、語速和語調，都在這支手機上算，錄音不會上傳。</span></div></div>
+      <div class="dl-btns"><button class="sec press" data-sp="nodl">先不用</button><button class="pri press" data-sp="dl">下載${navigator.connection?.type === "cellular" ? "（建議用 Wi‑Fi）" : ""}</button></div>`;
+  } else {
+    const b = SP.band(F.total), cls = b === "low" ? "low" : b === "ok" ? "ok" : "";
+    const up = L.prev != null ? (F.total > L.prev ? `<span class="up">比上次多 ${F.total - L.prev} 分！</span>` : `<span class="up" style="color:var(--mt)">這句最高 ${L.prev} 分</span>`) : "";
+    const sub = [["發音", F.pron], ["流暢", F.flu], ["語調", F.into], ["完整", F.complete < 100 ? F.complete : null]].filter(x => x[1] != null);
+    h += `<div class="fb-top"><div class="fb-big ${cls}">${F.total}<small>分</small></div><div class="fb-v">${SP.verdict(F.total)}${up}</div></div>
+      <div class="fb-sub">${sub.map(([k, v]) => `<div><b class="${v < 60 ? "low" : ""}">${v}</b><span>${k}</span></div>`).join("")}</div>
+      <div class="fb-act"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${PLAYI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
+      <div class="fb-h"><span>每個字</span><em>點一個字看細節</em></div>
+      <div class="fb-sent">${F.words.map((w, i) => {
+        const c = !w.scored || !w.phones.length ? "na" : w.omit ? "omit" : w.score < 50 ? "low" : w.score < 70 ? "ok" : "";
+        return `<span class="fw ${c}" data-wi="${i}">${esc(w.raw)}</span>`;
+      }).join(" ")}</div>
+      <div class="fb-key"><i class="k1">紅字：念錯</i><i class="k2">虛線：不太清楚</i><i>其他：念對了</i></div>
+      <div id="fb-wd"></div>`;
+    if (F.issues.length) {
+      h += `<div class="fb-h"><span>要注意的地方</span></div><ol class="fb-is">${F.issues.slice(0, 4).map(it => {
+        const t = SP.describe(it);
+        return `<li><div class="t">${t.title}</div><div class="b">${esc(t.body)}</div><div class="fb-pl">${sdWordBtns(F, it.w.i)}</div></li>`;
+      }).join("")}</ol>`;
+    } else h += `<div class="fb-h"><span>要注意的地方</span></div><div class="fb-good">每個音都念得很清楚，沒有要改的地方。可以試試不開慢速、或換下一句。</div>`;
+    h += sdRhythm(F) + sdPitch(F);
+    h += `<div class="fb-tail">分數是手機上的發音模型算的（每個音念對的機率），用大人的錄音訓練，小朋友的聲音偶爾會判得比較嚴，當作練習的參考就好。</div>`;
+  }
+  // 卡片緊貼在這一句下面（段落裡其他句子在跟讀時是淡的，拆開沒關係）
+  s.el.insertAdjacentHTML("afterend", `<div class="fb">${h}</div>`);
+  const fb = $("#sh-in .fb");
+  // 卡片長出來以後，讓分數那一塊露在畫面上
+  setTimeout(() => {
+    const body = $("#sh-body"), r = fb.getBoundingClientRect(), br = body.getBoundingClientRect();
+    const want = body.scrollTop + r.top - br.top - Math.min(br.height * .32, s.el.getBoundingClientRect().height + 40);
+    body.scrollTo({top: want, behavior: reduce ? "auto" : "smooth"});
+  }, 60);
+}
+function sdWordBtns(F, i) {
+  const L = sd.last, w = F.words[i];
+  return (L.ref && w.rsp ? `<button class="press" data-sp="rw" data-wi="${i}">${PLAYI}原音的 ${esc(w.key)}</button>` : "") +
+    (w.sp ? `<button class="press me" data-sp="mw" data-wi="${i}">${PLAYI}我念的</button>` : "");
+}
+/* 節奏：原音和你念的，每個字一塊，排在同一條時間軸上，停頓和快慢一眼看得出來 */
+function sdRhythm(F) {
+  if (!F.uSp.some(Boolean)) return "";
+  const u0 = F.uSp.find(Boolean)[0], r0 = F.rSp?.find(Boolean)?.[0] ?? 0;
+  const span = Math.max(F.uDur, F.rDur || 0, .5), W = 320, pad = 4, X = t => pad + t / span * (W - pad * 2);
+  const row = (sp, o, y, fill, ws) => sp.map((x, i) => x ? `<rect x="${X(x[0] - o).toFixed(1)}" y="${y}" width="${Math.max(3, X(x[1] - o) - X(x[0] - o) - 1.5).toFixed(1)}" height="12" rx="4" fill="${fill(i)}"/>` : "").join("");
+  const fillU = i => { const w = F.words[i]; return !w.scored ? "var(--mt)" : w.omit || w.score < 50 ? "var(--bad)" : "var(--acc)"; };
+  let svg = `<svg class="fb-viz" viewBox="0 0 ${W} ${F.rSp ? 58 : 34}">`;
+  let y = 4;
+  if (F.rSp) { svg += `<text x="0" y="${y + 10}" font-size="10" fill="var(--mt)" font-weight="600">原音</text>`; svg += `<g transform="translate(30,0)" >${row(F.rSp, r0, y, () => "var(--mt)").replace(/<rect /g, '<rect opacity=".45" ')}</g>`; y += 26; }
+  svg += `<text x="0" y="${y + 10}" font-size="10" fill="var(--acc-ink)" font-weight="700">你</text><g transform="translate(30,0)">${row(F.uSp, u0, y, fillU)}</g>`;
+  for (const p of F.pauses) {
+    const a = F.uSp[p.after]; if (!a) continue;
+    svg += `<text x="${(30 + X(a[1] - u0) + 2).toFixed(1)}" y="${y + 24}" font-size="9.5" fill="var(--bad)" font-weight="700">停 ${p.gap}s</text>`;
+  }
+  svg = svg.replace(`viewBox="0 0 ${W} `, `viewBox="0 0 ${W + 30} `) + `</svg>`;
+  const notes = [];
+  if (F.ratio != null) {
+    const pct = Math.round(Math.abs(F.ratio - 1) * 100);
+    notes.push(F.ratio > 1.3 ? `你念的比原音<b>慢 ${pct}%</b>。先求清楚沒關係，熟了再慢慢加快。` : F.ratio < .75 ? `你念的比原音<b>快 ${pct}%</b>，慢一點，每個音才念得清楚。` : `速度和原音差不多（${F.ratio > 1 ? "慢" : "快"} ${pct}%），很好。`);
+  }
+  if (F.pauses.length) notes.push(`在 ${F.pauses.map(p => `<b>${esc(F.words[p.after].key)}</b> 後面`).join("、")}<span class="bad">停頓太久</span>，一口氣念下去會更順。`);
+  else if (F.uSp.filter(Boolean).length > 3) notes.push("中間沒有卡住，很順。");
+  return `<div class="fb-h"><span>節奏</span><em>一塊是一個字</em></div>${svg}<p class="fb-note">${notes.join("")}</p>`;
+}
+/* 語調：音高的高低起伏，原音（灰）和你（綠）疊在一起，照每個字對齊 */
+function sdPitch(F) {
+  if (!F.ref || F.into == null) return "";
+  const ref = F.ref, user = F.user;
+  const rs = F.rSp, us = F.uSp;
+  const anchors = [];
+  rs.forEach((r, i) => { if (r && us[i]) anchors.push([us[i][0], r[0]], [us[i][1], r[1]]); });
+  if (anchors.length < 4) return "";
+  anchors.sort((a, b) => a[0] - b[0]);
+  const mapT = t => { let k = 1; while (k < anchors.length - 1 && anchors[k][0] < t) k++; const [a0, b0] = anchors[k - 1], [a1, b1] = anchors[k]; return a1 > a0 ? b0 + (t - a0) / (a1 - a0) * (b1 - b0) : b0; };
+  const med = a => { const b = [...a].filter(x => x > 0).sort((x, y) => x - y); return b[b.length >> 1] || 1; };
+  const t0 = rs.find(Boolean)[0], t1 = [...rs].reverse().find(Boolean)[1];
+  const W = 320, H = 86, X = t => (t - t0) / (t1 - t0) * W, Y = v => H / 2 - v * 3.2;
+  const line = (res, tm) => {
+    const m = med(res.f0); let d = "", pen = false;
+    for (let k = 0; k < res.f0.length; k++) {
+      const f = res.f0[k], tt = tm(k * .01 + res.off);
+      if (!f || tt < t0 || tt > t1) { pen = false; continue; }
+      const v = Math.max(-12, Math.min(12, 12 * Math.log2(f / m)));
+      d += (pen ? "L" : "M") + X(tt).toFixed(1) + " " + Y(v).toFixed(1); pen = true;
+    }
+    return d;
+  };
+  let svg = `<svg class="fb-viz" viewBox="0 -4 ${W} ${H + 22}"><path d="${line(ref, t => t)}" fill="none" stroke="var(--mt)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/>
+    <path d="${line(user, mapT)}" fill="none" stroke="var(--acc)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  let lastX = -99;
+  rs.forEach((r, i) => { if (!r) return; const x = X((r[0] + r[1]) / 2); if (x - lastX < 26) return; lastX = x; svg += `<text x="${x.toFixed(1)}" y="${H + 14}" font-size="9.5" text-anchor="middle" fill="var(--mt)">${esc(F.words[i].key)}</text>`; });
+  svg += `</svg>`;
+  const notes = [];
+  notes.push(F.into >= 80 ? "高低起伏和原音很像。" : F.into >= 60 ? "起伏大致有跟上，重要的字可以再念高一點、大聲一點。" : "起伏和原音不太一樣：跟著灰色的線，哪裡高、哪裡低。");
+  if (F.wp?.rise) notes.push(`句尾原音<b>往下降</b>，你的<span class="bad">往上揚</span>，聽起來像在問問題。`);
+  return `<div class="fb-h"><span>語調</span><em><span style="color:var(--mt)">灰：原音</span>　<span style="color:var(--acc-ink)">綠：你</span></em></div>${svg}<p class="fb-note">${notes.join("")}</p>`;
+}
+/* 點一個字：每個音念得怎樣、念成什麼、怎麼改 */
+function sdWord(i) {
+  const F = sd.last?.F; if (!F) return;
+  const w = F.words[i], box = $("#fb-wd");
+  $$("#sh-in .fw").forEach(x => x.classList.toggle("sel", +x.dataset.wi === i && box.dataset.wi != i));
+  if (box.dataset.wi == i) { box.innerHTML = ""; box.dataset.wi = ""; return; }
+  box.dataset.wi = i;
+  if (!w.scored || !w.phones.length) { box.innerHTML = `<div class="wd"><p>「${esc(w.raw)}」是數字或特別的寫法，這個字不評分。</p></div>`; return; }
+  const bad = w.phones.map((p, j) => [p, j]).filter(([p]) => p.post < .5);
+  const word = w.key.replace(/[^a-z']/g, "") || w.key;
+  let tips = "";
+  for (const [p, j] of bad.slice(0, 3)) {
+    const lt = SP.letters(w, j), name = `${lt ? `「${esc(lt)}」` : ""}/${SP.kk(p.p, p.stress)}/`;
+    const said = p.alt === "-" ? "幾乎沒聽到" : `聽起來像 /${SP.kk(p.alt, "1")}/`;
+    tips += `<p><b>${name}</b>：${said}。${esc(SP.TIP[p.p] || "")}</p>`;
+  }
+  if (!bad.length) tips = `<p>每個音都念對了。</p>`;
+  box.innerHTML = `<div class="wd"><div class="wd-h"><b>${SP.hiWord(w, bad.map(x => x[1]))}</b><span>/${esc(w.kk)}/</span><em style="color:${w.score < 50 ? "var(--bad)" : w.score < 70 ? "var(--fg)" : "var(--acc-ink)"}">${w.omit ? "漏念" : w.score}</em></div>
+    <div class="chips-ph">${w.phones.map((p, j) => {
+      const lt = SP.letters(w, j), c = p.post < .2 ? "low" : p.post < .5 ? "ok" : "";
+      return `<div class="${c}"><b>${esc(lt || "·")}</b><span>${p.post < .2 ? (p.alt === "-" ? "沒念" : "→ " + SP.kk(p.alt, "1")) : SP.kk(p.p, p.stress)}</span></div>`;
+    }).join("")}</div>${tips}<div class="fb-pl">${sdWordBtns(F, i)}</div></div>`;
+}
+async function sdPlay(kind, wi) {
+  const L = sd.last; if (!L) return;
+  if (!au.paused) au.pause();
+  const M = await speakMod();
+  const s = sd.list[L.i];
+  if (kind === "me") return M.playBuf(L.rec.buf, Math.max(0, (L.F?.user.off || 0) - .1));
+  if (kind === "mw") { const w = L.F.words[wi]; return M.playBuf(L.rec.buf, w.sp[0] - .03, w.sp[1] + .05); }
+  if (kind === "rw" && L.ref) { const w = L.F.words[wi]; return M.playBuf(L.ref.clip.buf, w.rsp[0] - .03, w.rsp[1] + .05); }
+  if (kind === "ref") {
+    const ref = L.ref || await sd.refs.get(L.i);
+    if (ref) return M.playBuf(ref.clip.buf, Math.max(0, s.t - ref.clip.start), s.e - ref.clip.start + .1);
+    // 拿不到原音片段：用播放器播這一句
+    sd.ph = "listenOnly"; if (cur_d !== sd.d) await play(sd.d, {at: s.t}); else seekTo(s.t);
+    au.play().catch(() => {});
+    const stop = () => { if (au.currentTime >= s.e) { au.pause(); au.removeEventListener("timeupdate", stop); sdPhase("done"); } };
+    au.addEventListener("timeupdate", stop);
+  }
+}
+function sdClick(ev) {
+  const b = ev.target.closest("[data-sp]");
+  if (b) {
+    const k = b.dataset.sp;
+    if (k === "again") { sdListen(); return true; }
+    if (k === "dl") { b.disabled = true; b.textContent = "下載中…"; sdLoadModel().then(ok => { if (ok && sd.last && !sd.last.F) sdScore(); }); return true; }
+    if (k === "nodl") { b.closest(".fb").querySelector(".dl")?.remove(); b.closest(".dl-btns").remove(); return true; }
+    sdPlay(k, +b.dataset.wi);
+    return true;
+  }
+  const fw = ev.target.closest(".fw"); if (fw) { sdWord(+fw.dataset.wi); return true; }
+  if (ev.target.closest(".fb")) return true;
+  const s = ev.target.closest(".s");
+  if (s) { const j = sd.list.findIndex(x => x.el === s); if (j >= 0 && j !== sd.i) sdSelect(j); else if (j >= 0 && sd.ph !== "listen" && sd.ph !== "rec") sdListen(); return true; }
+  return false;
+}
+$("#b-shadow").onclick = () => sdEnter();
+$("#sd-exit").onclick = () => sdExit();
+$("#sd-prev").onclick = () => sdSelect(sd.i - 1);
+$("#sd-next").onclick = () => sdSelect(sd.i + 1);
+$("#sd-slow").onclick = () => { st.sd.slow = !st.sd.slow; save(true); sdPhase(sd.ph, $("#sd-lab").textContent); toast(st.sd.slow ? "原音用 0.75 倍速播放" : "原音用正常速度播放"); };
+$("#sd-auto").onclick = () => { st.sd.auto = !st.sd.auto; save(true); sdPhase(sd.ph, $("#sd-lab").textContent); toast(st.sd.auto ? "聽完原音自動開始錄音" : "聽完原音先停住，按一下再錄"); };
+$("#sd-main").onclick = () => {
+  const ph = sd.ph;
+  if (ph === "idle" || ph === "done") {
+    // 沒開自動錄音、而且剛聽完：這一下就是開始錄
+    if (ph === "idle" && !st.sd.auto && sd.heard === sd.i) { sd.heard = -1; sdRecord(); return; }
+    sdListen();
+  } else if (ph === "listen") { au.pause(); sd.heard = sd.i; au.playbackRate = au.defaultPlaybackRate = st.rate; sdRecord(); }
+  else if (ph === "rec") sdStopRec();
+};
+if (location.hostname === "localhost") window.__earbud = {sd, sdEnter, sdSelect, sdScore, sdLoadModel, speakMod};
 
 /* ---------- 開始 ---------- */
 let restIdx = Promise.resolve(), updatedAt = "";

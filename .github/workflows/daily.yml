@@ -1,7 +1,7 @@
 name: daily-update
 
 # 每天抓新的一集：官方 Podcast RSS（集數、音檔）＋ ICRT News Lunchbox（文字稿、單字、測驗），
-# 再用 faster-whisper 幫每一句對上音檔時間、用 bge-m3 算語意搜尋向量。剩下的額度慢慢回補舊集數。
+# 再用 faster-whisper 幫每一句對上音檔時間、用 bge-m3 算語意搜尋向量，最後算難度、主題、相關新聞和發音表。剩下的額度慢慢回補舊集數。
 # 新集數台灣時間週一到週五 06:00 上架；文字稿有時晚一點才貼，所以一天跑好幾次（沒有新東西就不提交）。
 on:
   schedule:
@@ -70,6 +70,9 @@ jobs:
 
       - name: 語意搜尋向量（只算新的、內容變了的）
         run: python tools/embed.py
+
+      - name: 難度、主題、相關新聞、跟讀用的發音表
+        run: python tools/derive.py
 
       - name: 有變動才提交
         run: |

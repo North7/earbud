@@ -3,3 +3,8 @@ faster-whisper==1.2.1
 av==15.1.0
 sentence-transformers>=3.0
 numpy
+# tools/derive.py：發音字典（CMU、查不到的字用 g2p 猜）、數字念法、字的常見程度
+cmudict
+g2p_en
+inflect
+wordfreq

@@ -16,6 +16,9 @@
 | 控制 | 上一句／下一句（取代傳統的前後 15 秒）、速度 1 → 0.9 → 0.75 → 0.6 → 1.2、單句重複、連續播放（播完自動接下一集） |
 | 中文 | 預設藏起來：段落翻譯點「看中文」才出現、單字的中文模糊、點一下才看；右上「中文」一次全開 |
 | 單字、測驗 | 4 個單字卡（含例句，「聽」直接跳到那段）、3 題選擇題（點了馬上對錯、答對幾題記下來） |
+| 跟讀 | 播放畫面左下「跟讀」：一句一句「聽原音 → 換你念（聽完自動錄音，念完停一下自動結束）→ 看分數」。分數卡：總分＋發音、流暢、語調、完整四項；每個字照念對沒有上色，點字看每個音（KK 音標）念成什麼、怎麼改，可以分別聽原音和自己念的那個字；最多 4 個要注意的地方（th 念成 s、字尾子音沒念、多加了「ㄜ」…）；節奏圖（每個字一塊，停頓太久標出來，和原音比快慢）；語調曲線（音高起伏和原音疊在一起）。每句記住最高分 |
+| 主題、難度 | 列表第二排：簡單／中等／較難（說話速度、少見的字、句子長短，和同一個節目的其他集比）＋ 16 個主題（動物、太空、運動…），可以一起篩；播放畫面標題下也有，點主題就看那個主題的所有集數 |
+| 相關新聞 | 每集最後：同一個節目裡內容最像的 3 集 |
 | 紀錄 | 聽到哪、聽完沒、測驗答案都存在這台裝置（localStorage），不用登入 |
 | 其他 | 深淺色（跟系統，按了記住）、鎖定畫面控制（Media Session：上一集／下一集）、可以加到主畫面 |
 
@@ -27,7 +30,8 @@
 2. `tools/align.py`：faster-whisper 聽音檔（先用快的 `base.en`，對上不到 90% 的字再用 `small.en` 重對）拿到每個字的秒數，和字稿逐字對齊（difflib，單獨一個字的對應不採用），寫回每句的開始、結束時間。用英文模型是故意的：中文旁白它會直接跳過，不會把英文句子拉錯位置。一般對上 90% 以上的字。順序：最近 7 天的新集數先做，舊集數照 `shows.json` 的節目順序（國小先）從新到舊回補；早上兩次排程只對 5 集讓新集數早點上線，其他時段一次 45 集。對上不到 60% 時，多半是 ICRT 把別天的字稿貼到這天（差一兩天或兩天互換）：會到前後一週的頁面找真正對得上這集音檔的那份，明顯比較好才換，並在集數檔記 `srcDate`。國中字稿偶爾被整份貼兩三次，同一則新聞標題再出現就截掉。
 3. `site/data/<節目>/index.json`：全部集數的輕量清單；`search.json`：字面搜尋用的全文。
 4. `tools/embed.py`：語意搜尋的向量（BAAI/bge-m3，一律用 CPU 算：Mac 的 MPS 算短句會錯），存成 `vec.bin`＋`vec.json`；線上 `functions/api/search.js` 用 Cloudflare Workers AI 的同一個模型把搜尋字轉成向量比對。
-5. 有新資料才提交，`cloudflare.yml` 接著部署到 Cloudflare Pages。
+5. `tools/derive.py`：難度（每集的 `lv`、`wpm`，寫回 `index.json`）、主題（`tp`；舊集數照 `tools/topic_labels.json`，新集數照意思最像的 9 集投票）、相關新聞（`rel.json`）、跟讀用的發音表（`ph/日期.json`：CMU 發音字典，查不到的字用 g2p_en 猜）。
+6. 有新資料才提交，`cloudflare.yml` 接著部署到 Cloudflare Pages。
 
 本機：
 
@@ -36,6 +40,18 @@ python3 tools/fetch.py --max-new 10
 pip install -r tools/requirements.txt && python3 tools/align.py --limit 5
 python3 -m http.server 8791 --directory site
 ```
+
+## 跟讀評分（全部在手機上算）
+
+錄音不離開手機。`site/speak/`：
+
+- `model/phone.onnx.part*`：音素辨識模型 [HuBERT-base phoneme](https://huggingface.co/Peacockery/hubert-base-phoneme-en)（Apache-2.0，LibriSpeech 訓練，39 個 ARPAbet 音素），轉成 ONNX 再壓成 4 位元（卷積層 8 位元），63MB 切成四塊（Cloudflare Pages 單檔上限 25MB）。第一次用跟讀才問要不要下載，存在瀏覽器的 Cache Storage。換模型時改 `worker.js` 裡的 `MODEL.v`，舊快取會自動刪掉。
+- `ort/`：onnxruntime-web（WASM，單執行緒：多執行緒要跨來源隔離，會擋掉 ICRT 的音檔）。
+- `worker.js`：背景執行緒。模型算出每 20 毫秒每個音素的機率 → CTC 強制對齊拿到每個字的時間 → 每個音念對的機率（GOP：把這個音換成其他 38 個音或拿掉，看哪個最像），順便找「字尾多加了 ㄜ」；YIN 算音高。
+- `speak.js`：麥克風錄音、拿原音片段、把引擎的數字變成分數和中文講評（台灣學生常見的混淆：th→s、v→b、字尾 n/ng、l/r…）。
+- `functions/api/clip.js`：ICRT 的音檔沒有開放跨網域，原音那一句由這支 Pages Function 照秒數切 MP3 的位元組範圍轉給網頁（只接受 data 裡有的集數，不是開放代理），快取一年。
+
+分數是參考：模型用大人的錄音訓練，小朋友的聲音偶爾會判得比較嚴。
 
 ## 設計規則
 

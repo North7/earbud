@@ -1,0 +1,8517 @@
+{
+"nb/2021-09-01": [
+"animal",
+"travel",
+"art"
+],
+"nb/2021-09-02": [
+"nature",
+"animal",
+"art"
+],
+"nb/2021-09-03": [
+"people",
+"art"
+],
+"nb/2021-09-06": [
+"art",
+"animal"
+],
+"nb/2021-09-07": [
+"people",
+"nature",
+"art"
+],
+"nb/2021-09-08": [
+"animal",
+"culture",
+"art"
+],
+"nb/2021-09-09": [
+"art",
+"animal"
+],
+"nb/2021-09-10": [
+"nature",
+"animal",
+"art"
+],
+"nb/2021-09-11": [
+"animal",
+"food",
+"art"
+],
+"nb/2021-09-13": [
+"school",
+"science",
+"art"
+],
+"nb/2021-09-14": [
+"animal",
+"art"
+],
+"nb/2021-09-15": [
+"travel",
+"nature",
+"art"
+],
+"nb/2021-09-16": [
+"animal",
+"money",
+"art"
+],
+"nb/2021-09-17": [
+"animal",
+"tech",
+"art"
+],
+"nb/2021-09-20": [
+"space",
+"art"
+],
+"nb/2021-09-21": [
+"money",
+"animal",
+"art"
+],
+"nb/2021-09-22": [
+"food",
+"animal",
+"art"
+],
+"nb/2021-09-23": [
+"science",
+"safety",
+"art"
+],
+"nb/2021-09-24": [
+"culture",
+"food",
+"art"
+],
+"nb/2021-09-27": [
+"travel",
+"science",
+"art"
+],
+"nb/2021-09-28": [
+"safety",
+"animal",
+"art"
+],
+"nb/2021-09-29": [
+"space",
+"animal",
+"art"
+],
+"nb/2021-09-30": [
+"animal",
+"art"
+],
+"nb/2021-10-01": [
+"animal",
+"food",
+"art"
+],
+"nb/2021-10-04": [
+"art",
+"science"
+],
+"nb/2021-10-05": [
+"art",
+"space"
+],
+"nb/2021-10-06": [
+"nature",
+"animal"
+],
+"nb/2021-10-07": [
+"art",
+"tech"
+],
+"nb/2021-10-08": [
+"culture",
+"art"
+],
+"nb/2021-10-11": [
+"sport",
+"nature",
+"art"
+],
+"nb/2021-10-12": [
+"travel",
+"animal",
+"art"
+],
+"nb/2021-10-13": [
+"animal",
+"science",
+"art"
+],
+"nb/2021-10-14": [
+"tech",
+"animal",
+"art"
+],
+"nb/2021-10-15": [
+"art",
+"science"
+],
+"nb/2021-10-18": [
+"travel",
+"space",
+"art"
+],
+"nb/2021-10-19": [
+"animal",
+"food",
+"art"
+],
+"nb/2021-10-20": [
+"nature",
+"animal",
+"art"
+],
+"nb/2021-10-21": [
+"tech",
+"art"
+],
+"nb/2021-10-22": [
+"animal",
+"art",
+"school"
+],
+"nb/2021-10-25": [
+"animal",
+"food",
+"art"
+],
+"nb/2021-10-26": [
+"food",
+"animal",
+"art"
+],
+"nb/2021-10-27": [
+"sport",
+"space",
+"art"
+],
+"nb/2021-10-28": [
+"travel",
+"culture",
+"art"
+],
+"nb/2021-10-29": [
+"art",
+"animal"
+],
+"nb/2021-11-01": [
+"tech",
+"people",
+"art"
+],
+"nb/2021-11-02": [
+"animal",
+"travel",
+"art"
+],
+"nb/2021-11-03": [
+"art",
+"science"
+],
+"nb/2021-11-04": [
+"space",
+"food",
+"art"
+],
+"nb/2021-11-05": [
+"animal",
+"art"
+],
+"nb/2021-11-08": [
+"tech",
+"animal",
+"art"
+],
+"nb/2021-11-09": [
+"animal",
+"art"
+],
+"nb/2021-11-10": [
+"culture",
+"science",
+"art"
+],
+"nb/2021-11-11": [
+"travel",
+"animal",
+"art"
+],
+"nb/2021-11-12": [
+"art",
+"health"
+],
+"nb/2021-11-15": [
+"money",
+"space",
+"art"
+],
+"nb/2021-11-16": [
+"animal",
+"art"
+],
+"nb/2021-11-17": [
+"nature",
+"space",
+"art"
+],
+"nb/2021-11-18": [
+"food",
+"nature",
+"art"
+],
+"nb/2021-11-19": [
+"nature",
+"art"
+],
+"nb/2021-11-22": [
+"sport",
+"travel",
+"art"
+],
+"nb/2021-11-23": [
+"art",
+"tech"
+],
+"nb/2021-11-24": [
+"culture",
+"animal",
+"art"
+],
+"nb/2021-11-25": [
+"tech",
+"science",
+"art"
+],
+"nb/2021-11-26": [
+"art",
+"space"
+],
+"nb/2021-11-29": [
+"animal",
+"art"
+],
+"nb/2021-11-30": [
+"culture",
+"money"
+],
+"nb/2021-12-01": [
+"health",
+"animal",
+"art"
+],
+"nb/2021-12-02": [
+"animal",
+"health"
+],
+"nb/2021-12-03": [
+"art",
+"tech"
+],
+"nb/2021-12-06": [
+"culture",
+"tech",
+"art"
+],
+"nb/2021-12-07": [
+"money",
+"world",
+"art"
+],
+"nb/2021-12-08": [
+"travel",
+"tech",
+"art"
+],
+"nb/2021-12-09": [
+"art",
+"money"
+],
+"nb/2021-12-10": [
+"art",
+"money"
+],
+"nb/2021-12-13": [
+"sport",
+"science",
+"art"
+],
+"nb/2021-12-14": [
+"nature",
+"space",
+"art"
+],
+"nb/2021-12-15": [
+"world",
+"space",
+"art"
+],
+"nb/2021-12-16": [
+"world",
+"animal",
+"art"
+],
+"nb/2021-12-17": [
+"travel",
+"art"
+],
+"nb/2021-12-20": [
+"culture",
+"animal",
+"art"
+],
+"nb/2021-12-21": [
+"travel",
+"animal",
+"art"
+],
+"nb/2021-12-22": [
+"food",
+"nature",
+"sport"
+],
+"nb/2021-12-23": [
+"sport",
+"art"
+],
+"nb/2021-12-24": [
+"school",
+"culture",
+"animal"
+],
+"nb/2021-12-27": [
+"animal",
+"sport",
+"school"
+],
+"nb/2021-12-28": [
+"money",
+"space",
+"animal"
+],
+"nb/2021-12-29": [
+"nature",
+"people",
+"health"
+],
+"nb/2021-12-30": [
+"travel",
+"science",
+"art"
+],
+"nb/2021-12-31": [
+"culture",
+"space",
+"science"
+],
+"nb/2022-01-03": [
+"art",
+"nature",
+"world"
+],
+"nb/2022-01-04": [
+"food",
+"animal",
+"art"
+],
+"nb/2022-01-05": [
+"sport",
+"nature",
+"art"
+],
+"nb/2022-01-06": [
+"nature",
+"tech",
+"art"
+],
+"nb/2022-01-07": [
+"nature",
+"animal",
+"science"
+],
+"nb/2022-01-10": [
+"art",
+"nature"
+],
+"nb/2022-01-11": [
+"science",
+"people"
+],
+"nb/2022-01-12": [
+"nature",
+"sport"
+],
+"nb/2022-01-13": [
+"culture",
+"animal",
+"art"
+],
+"nb/2022-01-14": [
+"animal",
+"science"
+],
+"nb/2022-01-17": [
+"animal",
+"health",
+"science"
+],
+"nb/2022-01-18": [
+"culture",
+"travel",
+"art"
+],
+"nb/2022-01-19": [
+"art",
+"nature"
+],
+"nb/2022-01-20": [
+"nature",
+"animal"
+],
+"nb/2022-02-11": [
+"world",
+"nature",
+"tech"
+],
+"nb/2022-02-14": [
+"travel",
+"money",
+"animal"
+],
+"nb/2022-02-15": [
+"animal",
+"people"
+],
+"nb/2022-02-16": [
+"culture",
+"animal",
+"art"
+],
+"nb/2022-02-17": [
+"sport",
+"animal",
+"people"
+],
+"nb/2022-02-18": [
+"sport",
+"animal",
+"art"
+],
+"nb/2022-02-21": [
+"culture",
+"animal",
+"sport"
+],
+"nb/2022-02-22": [
+"science",
+"space",
+"art"
+],
+"nb/2022-02-23": [
+"nature",
+"animal",
+"art"
+],
+"nb/2022-02-24": [
+"culture",
+"animal"
+],
+"nb/2022-02-25": [
+"animal",
+"space",
+"art"
+],
+"nb/2022-02-28": [
+"culture",
+"food",
+"art"
+],
+"nb/2022-03-01": [
+"space",
+"animal"
+],
+"nb/2022-03-02": [
+"health",
+"animal",
+"art"
+],
+"nb/2022-03-03": [
+"school",
+"animal",
+"world"
+],
+"nb/2022-03-04": [
+"school",
+"art"
+],
+"nb/2022-03-07": [
+"culture",
+"art"
+],
+"nb/2022-03-08": [
+"world",
+"space",
+"people"
+],
+"nb/2022-03-09": [
+"health",
+"science",
+"art"
+],
+"nb/2022-03-10": [
+"animal",
+"space",
+"art"
+],
+"nb/2022-03-11": [
+"art",
+"sport",
+"people"
+],
+"nb/2022-03-14": [
+"science",
+"animal",
+"food"
+],
+"nb/2022-03-15": [
+"nature",
+"animal",
+"art"
+],
+"nb/2022-03-16": [
+"travel",
+"food",
+"art"
+],
+"nb/2022-03-17": [
+"school",
+"art"
+],
+"nb/2022-03-18": [
+"travel",
+"culture",
+"animal"
+],
+"nb/2022-03-21": [
+"health",
+"sport",
+"art"
+],
+"nb/2022-03-22": [
+"art",
+"science",
+"animal"
+],
+"nb/2022-03-23": [
+"animal",
+"food",
+"art"
+],
+"nb/2022-03-24": [
+"space",
+"travel",
+"art"
+],
+"nb/2022-03-25": [
+"animal",
+"space",
+"culture"
+],
+"nb/2022-03-28": [
+"animal",
+"safety"
+],
+"nb/2022-03-29": [
+"school",
+"food",
+"art"
+],
+"nb/2022-03-30": [
+"animal",
+"art"
+],
+"nb/2022-03-31": [
+"nature",
+"animal",
+"art"
+],
+"nb/2022-04-01": [
+"health",
+"space",
+"travel"
+],
+"nb/2022-04-04": [
+"health",
+"animal",
+"art"
+],
+"nb/2022-04-05": [
+"culture",
+"animal",
+"art"
+],
+"nb/2022-04-06": [
+"nature",
+"animal",
+"art"
+],
+"nb/2022-04-07": [
+"food",
+"animal"
+],
+"nb/2022-04-08": [
+"travel",
+"food"
+],
+"nb/2022-04-11": [
+"animal",
+"science",
+"art"
+],
+"nb/2022-04-12": [
+"food",
+"science",
+"culture"
+],
+"nb/2022-04-13": [
+"animal",
+"space",
+"art"
+],
+"nb/2022-04-14": [
+"food",
+"tech",
+"animal"
+],
+"nb/2022-04-15": [
+"animal",
+"space",
+"art"
+],
+"nb/2022-04-18": [
+"animal",
+"space"
+],
+"nb/2022-04-19": [
+"world",
+"culture",
+"tech"
+],
+"nb/2022-04-20": [
+"nature",
+"science",
+"art"
+],
+"nb/2022-04-21": [
+"culture",
+"animal"
+],
+"nb/2022-04-22": [
+"art",
+"culture",
+"sport"
+],
+"nb/2022-04-25": [
+"nature",
+"money",
+"art"
+],
+"nb/2022-04-26": [
+"animal",
+"nature"
+],
+"nb/2022-04-27": [
+"safety",
+"space",
+"animal"
+],
+"nb/2022-04-28": [
+"culture",
+"world",
+"art"
+],
+"nb/2022-04-29": [
+"travel",
+"food",
+"art"
+],
+"nb/2022-05-02": [
+"animal",
+"space",
+"science"
+],
+"nb/2022-05-03": [
+"culture",
+"animal"
+],
+"nb/2022-05-04": [
+"money",
+"space",
+"animal"
+],
+"nb/2022-05-05": [
+"animal",
+"space",
+"world"
+],
+"nb/2022-05-06": [
+"nature",
+"people",
+"tech"
+],
+"nb/2022-05-09": [
+"animal",
+"space",
+"nature"
+],
+"nb/2022-05-10": [
+"art",
+"food"
+],
+"nb/2022-05-11": [
+"nature",
+"food",
+"art"
+],
+"nb/2022-05-12": [
+"food",
+"science",
+"art"
+],
+"nb/2022-05-13": [
+"science",
+"health",
+"sport"
+],
+"nb/2022-05-16": [
+"food",
+"tech",
+"space"
+],
+"nb/2022-05-17": [
+"art",
+"tech",
+"space"
+],
+"nb/2022-05-18": [
+"art",
+"money",
+"people"
+],
+"nb/2022-05-19": [
+"travel",
+"science",
+"food"
+],
+"nb/2022-05-20": [
+"space",
+"people",
+"art"
+],
+"nb/2022-05-23": [
+"money",
+"animal",
+"art"
+],
+"nb/2022-05-24": [
+"nature",
+"science",
+"people"
+],
+"nb/2022-05-25": [
+"culture",
+"animal",
+"school"
+],
+"nb/2022-05-26": [
+"sport",
+"travel"
+],
+"nb/2022-05-27": [
+"animal",
+"tech"
+],
+"nb/2022-05-30": [
+"art",
+"science",
+"space"
+],
+"nb/2022-05-31": [
+"tech"
+],
+"nb/2022-06-01": [
+"art",
+"health",
+"animal"
+],
+"nb/2022-06-02": [
+"tech",
+"art",
+"animal"
+],
+"nb/2022-06-03": [
+"tech",
+"animal",
+"science"
+],
+"nb/2022-06-06": [
+"health",
+"animal",
+"science"
+],
+"nb/2022-06-07": [
+"science",
+"nature",
+"art"
+],
+"nb/2022-06-08": [
+"safety",
+"tech",
+"art"
+],
+"nb/2022-06-09": [
+"school",
+"art"
+],
+"nb/2022-06-10": [
+"nature",
+"animal"
+],
+"nb/2022-06-13": [
+"culture",
+"sport",
+"food"
+],
+"nb/2022-06-14": [
+"travel",
+"art"
+],
+"nb/2022-06-15": [
+"art",
+"animal",
+"science"
+],
+"nb/2022-06-16": [
+"school",
+"animal",
+"travel"
+],
+"nb/2022-06-17": [
+"nature",
+"animal"
+],
+"nb/2022-06-20": [
+"sport",
+"tech",
+"science"
+],
+"nb/2022-06-21": [
+"animal",
+"art"
+],
+"nb/2022-06-22": [
+"animal",
+"people"
+],
+"nb/2022-06-23": [
+"nature",
+"people"
+],
+"nb/2022-06-24": [
+"culture",
+"space"
+],
+"nb/2022-06-27": [
+"nature",
+"art"
+],
+"nb/2022-08-30": [
+"culture",
+"travel",
+"tech"
+],
+"nb/2022-08-31": [
+"art",
+"health",
+"animal"
+],
+"nb/2022-09-01": [
+"safety",
+"world",
+"food"
+],
+"nb/2022-09-02": [
+"tech",
+"health",
+"animal"
+],
+"nb/2022-09-05": [
+"money",
+"people"
+],
+"nb/2022-09-06": [
+"tech",
+"nature",
+"food"
+],
+"nb/2022-09-07": [
+"nature",
+"school",
+"health"
+],
+"nb/2022-09-08": [
+"food",
+"nature",
+"science"
+],
+"nb/2022-09-09": [
+"food",
+"nature",
+"animal"
+],
+"nb/2022-09-12": [
+"sport",
+"school",
+"travel"
+],
+"nb/2022-09-13": [
+"food",
+"travel",
+"science"
+],
+"nb/2022-09-14": [
+"school",
+"travel",
+"safety"
+],
+"nb/2022-09-15": [
+"nature",
+"school",
+"money"
+],
+"nb/2022-09-16": [
+"health",
+"world",
+"safety"
+],
+"nb/2022-09-19": [
+"travel",
+"safety",
+"health"
+],
+"nb/2022-09-20": [
+"animal",
+"space",
+"art"
+],
+"nb/2022-09-21": [
+"food",
+"animal",
+"people"
+],
+"nb/2022-09-22": [
+"culture",
+"sport",
+"art"
+],
+"nb/2022-09-23": [
+"culture",
+"travel",
+"nature"
+],
+"nb/2022-09-26": [
+"sport",
+"animal",
+"art"
+],
+"nb/2022-09-27": [
+"nature",
+"science",
+"travel"
+],
+"nb/2022-09-28": [
+"animal"
+],
+"nb/2022-09-29": [
+"art",
+"space",
+"health"
+],
+"nb/2022-09-30": [
+"animal",
+"tech",
+"travel"
+],
+"nb/2022-10-03": [
+"travel",
+"animal",
+"health"
+],
+"nb/2022-10-04": [
+"nature",
+"health",
+"art"
+],
+"nb/2022-10-05": [
+"nature",
+"world"
+],
+"nb/2022-10-06": [
+"art",
+"space"
+],
+"nb/2022-10-07": [
+"culture",
+"animal",
+"nature"
+],
+"nb/2022-10-10": [
+"animal",
+"art"
+],
+"nb/2022-10-11": [
+"health",
+"nature",
+"space"
+],
+"nb/2022-10-12": [
+"art",
+"people"
+],
+"nb/2022-10-13": [
+"nature",
+"sport",
+"animal"
+],
+"nb/2022-10-14": [
+"nature",
+"space"
+],
+"nb/2022-10-17": [
+"culture",
+"art"
+],
+"nb/2022-10-18": [
+"travel",
+"science"
+],
+"nb/2022-10-19": [
+"animal",
+"money"
+],
+"nb/2022-10-20": [
+"space",
+"tech",
+"nature"
+],
+"nb/2022-10-21": [
+"nature",
+"art"
+],
+"nb/2022-10-24": [
+"science",
+"safety",
+"space"
+],
+"nb/2022-10-25": [
+"sport",
+"safety"
+],
+"nb/2022-10-26": [
+"art",
+"nature"
+],
+"nb/2022-10-27": [
+"travel",
+"animal",
+"health"
+],
+"nb/2022-10-28": [
+"tech",
+"school",
+"art"
+],
+"nb/2022-10-31": [
+"art",
+"travel",
+"sport"
+],
+"nb/2022-11-01": [
+"people",
+"art"
+],
+"nb/2022-11-02": [
+"tech",
+"safety",
+"animal"
+],
+"nb/2022-11-03": [
+"space",
+"travel",
+"art"
+],
+"nb/2022-11-04": [
+"travel",
+"space",
+"food"
+],
+"nb/2022-11-07": [
+"animal",
+"nature",
+"safety"
+],
+"nb/2022-11-08": [
+"space",
+"animal",
+"art"
+],
+"nb/2022-11-09": [
+"art",
+"nature",
+"animal"
+],
+"nb/2022-11-10": [
+"art",
+"science"
+],
+"nb/2022-11-11": [
+"nature",
+"space",
+"art"
+],
+"nb/2022-11-14": [
+"art",
+"people",
+"science"
+],
+"nb/2022-11-15": [
+"space",
+"animal",
+"nature"
+],
+"nb/2022-11-16": [
+"travel",
+"art",
+"nature"
+],
+"nb/2022-11-17": [
+"animal",
+"art"
+],
+"nb/2022-11-18": [
+"culture",
+"science"
+],
+"nb/2022-11-21": [
+"sport",
+"space",
+"science"
+],
+"nb/2022-11-22": [
+"culture",
+"animal"
+],
+"nb/2022-11-23": [
+"travel",
+"tech",
+"nature"
+],
+"nb/2022-11-24": [
+"space",
+"nature",
+"travel"
+],
+"nb/2022-11-25": [
+"sport",
+"nature",
+"travel"
+],
+"nb/2022-11-28": [
+"art",
+"science",
+"health"
+],
+"nb/2022-11-29": [
+"animal",
+"nature",
+"tech"
+],
+"nb/2022-11-30": [
+"travel",
+"money"
+],
+"nb/2022-12-01": [
+"art",
+"nature",
+"animal"
+],
+"nb/2022-12-02": [
+"world",
+"nature"
+],
+"nb/2022-12-05": [
+"animal",
+"space"
+],
+"nb/2022-12-06": [
+"animal",
+"art"
+],
+"nb/2022-12-07": [
+"food",
+"nature"
+],
+"nb/2022-12-08": [
+"space",
+"animal"
+],
+"nb/2022-12-09": [
+"nature",
+"animal"
+],
+"nb/2022-12-12": [
+"nature"
+],
+"nb/2022-12-13": [
+"animal",
+"world",
+"people"
+],
+"nb/2022-12-14": [
+"travel",
+"animal",
+"nature"
+],
+"nb/2022-12-15": [
+"money",
+"sport",
+"art"
+],
+"nb/2022-12-16": [
+"tech",
+"space"
+],
+"nb/2022-12-19": [
+"space"
+],
+"nb/2022-12-20": [
+"nature",
+"art"
+],
+"nb/2022-12-21": [
+"travel",
+"nature"
+],
+"nb/2022-12-22": [
+"animal",
+"world",
+"space"
+],
+"nb/2022-12-23": [
+"tech",
+"science",
+"sport"
+],
+"nb/2022-12-26": [
+"travel",
+"nature",
+"tech"
+],
+"nb/2022-12-28": [
+"culture",
+"space",
+"animal"
+],
+"nb/2022-12-29": [
+"nature",
+"animal"
+],
+"nb/2022-12-30": [
+"culture",
+"nature",
+"tech"
+],
+"nb/2023-01-02": [
+"animal",
+"science",
+"nature"
+],
+"nb/2023-01-03": [
+"art",
+"world",
+"animal"
+],
+"nb/2023-01-04": [
+"money",
+"travel",
+"health"
+],
+"nb/2023-01-05": [
+"nature",
+"people",
+"travel"
+],
+"nb/2023-01-06": [
+"art",
+"food",
+"health"
+],
+"nb/2023-01-07": [
+"safety",
+"tech",
+"animal"
+],
+"nb/2023-01-09": [
+"animal",
+"nature",
+"culture"
+],
+"nb/2023-01-10": [
+"money",
+"art",
+"animal"
+],
+"nb/2023-01-11": [
+"world",
+"animal",
+"space"
+],
+"nb/2023-01-12": [
+"science",
+"art",
+"space"
+],
+"nb/2023-01-13": [
+"money",
+"space",
+"science"
+],
+"nb/2023-01-16": [
+"tech",
+"animal",
+"science"
+],
+"nb/2023-01-17": [
+"culture",
+"health",
+"science"
+],
+"nb/2023-01-18": [
+"food",
+"animal",
+"culture"
+],
+"nb/2023-01-19": [
+"animal",
+"nature",
+"health"
+],
+"nb/2023-02-13": [
+"world",
+"space"
+],
+"nb/2023-02-14": [
+"animal",
+"space",
+"safety"
+],
+"nb/2023-02-15": [
+"safety",
+"health",
+"tech"
+],
+"nb/2023-02-16": [
+"animal",
+"nature",
+"art"
+],
+"nb/2023-02-17": [
+"nature",
+"science"
+],
+"nb/2023-02-18": [
+"sport",
+"animal",
+"space"
+],
+"nb/2023-02-20": [
+"travel",
+"animal",
+"art"
+],
+"nb/2023-02-21": [
+"sport",
+"animal",
+"money"
+],
+"nb/2023-02-22": [
+"nature",
+"animal"
+],
+"nb/2023-02-23": [
+"animal",
+"travel",
+"tech"
+],
+"nb/2023-02-24": [
+"money",
+"tech"
+],
+"nb/2023-03-01": [
+"world",
+"nature",
+"animal"
+],
+"nb/2023-03-02": [
+"health",
+"art"
+],
+"nb/2023-03-03": [
+"animal",
+"tech",
+"art"
+],
+"nb/2023-03-06": [
+"tech",
+"culture",
+"science"
+],
+"nb/2023-03-07": [
+"money",
+"sport",
+"animal"
+],
+"nb/2023-03-08": [
+"nature",
+"space",
+"sport"
+],
+"nb/2023-03-09": [
+"animal",
+"tech",
+"art"
+],
+"nb/2023-03-10": [
+"space",
+"nature",
+"tech"
+],
+"nb/2023-03-13": [
+"nature",
+"health"
+],
+"nb/2023-03-14": [
+"school",
+"science",
+"art"
+],
+"nb/2023-03-15": [
+"safety",
+"nature"
+],
+"nb/2023-03-16": [
+"money",
+"travel",
+"art"
+],
+"nb/2023-03-17": [
+"sport",
+"art",
+"nature"
+],
+"nb/2023-03-20": [
+"travel",
+"nature",
+"health"
+],
+"nb/2023-03-21": [
+"school",
+"safety",
+"science"
+],
+"nb/2023-03-22": [
+"animal",
+"science"
+],
+"nb/2023-03-23": [
+"nature",
+"travel",
+"space"
+],
+"nb/2023-03-24": [
+"art",
+"nature",
+"sport"
+],
+"nb/2023-03-25": [
+"art",
+"travel",
+"science"
+],
+"nb/2023-03-27": [
+"animal"
+],
+"nb/2023-03-28": [
+"animal",
+"nature",
+"science"
+],
+"nb/2023-03-29": [
+"nature",
+"health",
+"tech"
+],
+"nb/2023-03-30": [
+"travel",
+"science"
+],
+"nb/2023-03-31": [
+"health",
+"sport",
+"space"
+],
+"nb/2023-04-06": [
+"nature",
+"art"
+],
+"nb/2023-04-07": [
+"world",
+"culture",
+"space"
+],
+"nb/2023-04-10": [
+"animal",
+"school",
+"culture"
+],
+"nb/2023-04-11": [
+"tech",
+"art"
+],
+"nb/2023-04-12": [
+"nature",
+"space"
+],
+"nb/2023-04-13": [
+"animal",
+"world",
+"space"
+],
+"nb/2023-04-14": [
+"animal",
+"science"
+],
+"nb/2023-04-17": [
+"nature",
+"animal",
+"art"
+],
+"nb/2023-04-18": [
+"culture",
+"nature"
+],
+"nb/2023-04-19": [
+"travel",
+"science"
+],
+"nb/2023-04-20": [
+"nature",
+"money",
+"health"
+],
+"nb/2023-04-21": [
+"animal",
+"money"
+],
+"nb/2023-04-24": [
+"animal",
+"nature",
+"art"
+],
+"nb/2023-04-25": [
+"art",
+"sport",
+"people"
+],
+"nb/2023-04-26": [
+"travel",
+"tech"
+],
+"nb/2023-04-27": [
+"school",
+"space"
+],
+"nb/2023-04-28": [
+"food",
+"science",
+"tech"
+],
+"nb/2023-05-01": [
+"world",
+"animal",
+"art"
+],
+"nb/2023-05-02": [
+"safety",
+"space",
+"world"
+],
+"nb/2023-05-03": [
+"food",
+"science",
+"art"
+],
+"nb/2023-05-04": [
+"animal",
+"culture",
+"art"
+],
+"nb/2023-05-05": [
+"health",
+"nature",
+"science"
+],
+"nb/2023-05-08": [
+"animal",
+"tech",
+"art"
+],
+"nb/2023-05-09": [
+"tech",
+"art",
+"nature"
+],
+"nb/2023-05-10": [
+"animal",
+"nature",
+"food"
+],
+"nb/2023-05-11": [
+"nature",
+"art",
+"animal"
+],
+"nb/2023-05-12": [
+"animal",
+"travel",
+"art"
+],
+"nb/2023-05-15": [
+"world",
+"science",
+"space"
+],
+"nb/2023-05-16": [
+"sport",
+"nature",
+"health"
+],
+"nb/2023-05-17": [
+"animal",
+"tech"
+],
+"nb/2023-05-18": [
+"animal",
+"nature"
+],
+"nb/2023-05-19": [
+"animal",
+"food",
+"people"
+],
+"nb/2023-05-22": [
+"nature",
+"space",
+"art"
+],
+"nb/2023-05-23": [
+"sport",
+"animal",
+"art"
+],
+"nb/2023-05-24": [
+"sport",
+"space",
+"health"
+],
+"nb/2023-05-25": [
+"world",
+"animal"
+],
+"nb/2023-05-26": [
+"science",
+"people",
+"animal"
+],
+"nb/2023-05-29": [
+"science",
+"people",
+"art"
+],
+"nb/2023-05-30": [
+"art",
+"space"
+],
+"nb/2023-05-31": [
+"school",
+"nature",
+"science"
+],
+"nb/2023-06-01": [
+"nature",
+"health",
+"tech"
+],
+"nb/2023-06-02": [
+"nature",
+"animal",
+"people"
+],
+"nb/2023-06-05": [
+"animal",
+"nature",
+"science"
+],
+"nb/2023-06-06": [
+"food",
+"nature",
+"safety"
+],
+"nb/2023-06-07": [
+"food",
+"space",
+"nature"
+],
+"nb/2023-06-08": [
+"tech",
+"space",
+"science"
+],
+"nb/2023-06-09": [
+"animal",
+"science"
+],
+"nb/2023-06-12": [
+"nature",
+"people",
+"art"
+],
+"nb/2023-06-13": [
+"nature",
+"school",
+"animal"
+],
+"nb/2023-06-14": [
+"travel",
+"nature"
+],
+"nb/2023-06-15": [
+"food",
+"tech",
+"space"
+],
+"nb/2023-06-16": [
+"culture",
+"nature",
+"animal"
+],
+"nb/2023-06-17": [
+"culture",
+"animal",
+"art"
+],
+"nb/2023-06-19": [
+"animal",
+"nature",
+"food"
+],
+"nb/2023-06-20": [
+"travel",
+"nature",
+"science"
+],
+"nb/2023-06-21": [
+"animal",
+"sport",
+"art"
+],
+"nb/2023-06-26": [
+"food",
+"sport",
+"art"
+],
+"nb/2023-06-27": [
+"food",
+"culture",
+"space"
+],
+"nb/2023-06-28": [
+"animal",
+"nature",
+"space"
+],
+"nb/2023-06-29": [
+"art",
+"science",
+"animal"
+],
+"nb/2023-06-30": [
+"space",
+"science"
+],
+"nb/2023-08-30": [
+"sport",
+"space"
+],
+"nb/2023-08-31": [
+"travel",
+"science"
+],
+"nb/2023-09-01": [
+"safety",
+"animal"
+],
+"nb/2023-09-04": [
+"nature",
+"animal"
+],
+"nb/2023-09-05": [
+"nature",
+"health"
+],
+"nb/2023-09-06": [
+"animal",
+"science"
+],
+"nb/2023-09-07": [
+"animal",
+"science"
+],
+"nb/2023-09-08": [
+"travel",
+"tech"
+],
+"nb/2023-09-11": [
+"tech",
+"art"
+],
+"nb/2023-09-12": [
+"animal",
+"nature"
+],
+"nb/2023-09-13": [
+"sport",
+"nature"
+],
+"nb/2023-09-14": [
+"school",
+"science"
+],
+"nb/2023-09-15": [
+"animal",
+"tech"
+],
+"nb/2023-09-18": [
+"animal",
+"people"
+],
+"nb/2023-09-20": [
+"tech",
+"nature"
+],
+"nb/2023-09-21": [
+"science",
+"tech"
+],
+"nb/2023-09-23": [
+"food",
+"art"
+],
+"nb/2023-09-25": [
+"safety",
+"animal"
+],
+"nb/2023-09-26": [
+"travel",
+"safety"
+],
+"nb/2023-09-27": [
+"sport",
+"travel"
+],
+"nb/2023-09-28": [
+"school",
+"art"
+],
+"nb/2023-09-29": [
+"health",
+"culture"
+],
+"nb/2023-10-02": [
+"tech",
+"animal"
+],
+"nb/2023-10-04": [
+"nature",
+"science"
+],
+"nb/2023-10-05": [
+"culture",
+"nature"
+],
+"nb/2023-10-06": [
+"world",
+"people"
+],
+"nb/2023-10-09": [
+"art",
+"nature"
+],
+"nb/2023-10-10": [
+"tech",
+"health"
+],
+"nb/2023-10-11": [
+"science",
+"safety"
+],
+"nb/2023-10-12": [
+"tech",
+"nature"
+],
+"nb/2023-10-13": [
+"nature",
+"travel"
+],
+"nb/2023-10-16": [
+"travel",
+"people"
+],
+"nb/2023-10-17": [
+"food",
+"travel"
+],
+"nb/2023-10-18": [
+"animal"
+],
+"nb/2023-10-19": [
+"people",
+"space"
+],
+"nb/2023-10-20": [
+"art",
+"science"
+],
+"nb/2023-10-23": [
+"health",
+"food"
+],
+"nb/2023-10-24": [
+"space",
+"nature"
+],
+"nb/2023-10-25": [
+"art",
+"space"
+],
+"nb/2023-10-26": [
+"nature",
+"food"
+],
+"nb/2023-10-27": [
+"food"
+],
+"nb/2023-10-30": [
+"nature",
+"food"
+],
+"nb/2023-10-31": [
+"nature",
+"people"
+],
+"nb/2023-11-01": [
+"nature",
+"animal"
+],
+"nb/2023-11-02": [
+"nature",
+"science"
+],
+"nb/2023-11-03": [
+"tech",
+"space"
+],
+"nb/2023-11-06": [
+"animal",
+"science"
+],
+"nb/2023-11-07": [
+"tech",
+"art"
+],
+"nb/2023-11-08": [
+"safety",
+"science"
+],
+"nb/2023-11-09": [
+"culture",
+"travel"
+],
+"nb/2023-11-10": [
+"animal",
+"space"
+],
+"nb/2023-11-13": [
+"travel",
+"money"
+],
+"nb/2023-11-14": [
+"nature",
+"space"
+],
+"nb/2023-11-15": [
+"nature",
+"science"
+],
+"nb/2023-11-16": [
+"art",
+"science"
+],
+"nb/2023-11-17": [
+"travel",
+"art"
+],
+"nb/2023-11-20": [
+"sport",
+"animal"
+],
+"nb/2023-11-21": [
+"safety",
+"nature"
+],
+"nb/2023-11-22": [
+"nature",
+"food"
+],
+"nb/2023-11-23": [
+"culture",
+"science"
+],
+"nb/2023-11-24": [
+"nature",
+"space"
+],
+"nb/2023-11-27": [
+"culture",
+"art"
+],
+"nb/2023-11-28": [
+"animal"
+],
+"nb/2023-11-29": [
+"money",
+"science"
+],
+"nb/2023-11-30": [
+"culture",
+"food"
+],
+"nb/2023-12-01": [
+"travel",
+"food"
+],
+"nb/2023-12-04": [
+"nature"
+],
+"nb/2023-12-05": [
+"nature",
+"people"
+],
+"nb/2023-12-06": [
+"animal"
+],
+"nb/2023-12-07": [
+"nature",
+"food"
+],
+"nb/2023-12-08": [
+"travel",
+"people"
+],
+"nb/2023-12-11": [
+"safety",
+"space"
+],
+"nb/2023-12-12": [
+"food",
+"animal"
+],
+"nb/2023-12-13": [
+"science",
+"culture"
+],
+"nb/2023-12-14": [
+"tech",
+"science"
+],
+"nb/2023-12-15": [
+"animal",
+"culture"
+],
+"nb/2023-12-19": [
+"health",
+"space"
+],
+"nb/2023-12-20": [
+"tech",
+"space"
+],
+"nb/2023-12-21": [
+"tech",
+"safety"
+],
+"nb/2023-12-22": [
+"school",
+"science"
+],
+"nb/2023-12-25": [
+"safety",
+"travel"
+],
+"nb/2023-12-26": [
+"nature",
+"culture"
+],
+"nb/2023-12-27": [
+"animal",
+"sport"
+],
+"nb/2023-12-28": [
+"travel",
+"nature"
+],
+"nb/2023-12-29": [
+"science"
+],
+"nb/2024-01-02": [
+"money",
+"people"
+],
+"nb/2024-01-03": [
+"tech",
+"science"
+],
+"nb/2024-01-04": [
+"art",
+"animal"
+],
+"nb/2024-01-05": [
+"animal",
+"school"
+],
+"nb/2024-01-08": [
+"nature",
+"tech"
+],
+"nb/2024-01-09": [
+"safety",
+"art"
+],
+"nb/2024-01-10": [
+"health",
+"animal"
+],
+"nb/2024-01-11": [
+"space",
+"tech"
+],
+"nb/2024-01-15": [
+"art",
+"science"
+],
+"nb/2024-01-16": [
+"culture",
+"people"
+],
+"nb/2024-01-17": [
+"animal",
+"world"
+],
+"nb/2024-01-18": [
+"food",
+"health"
+],
+"nb/2024-01-19": [
+"art",
+"animal"
+],
+"nb/2024-02-16": [
+"animal"
+],
+"nb/2024-02-17": [
+"art",
+"animal"
+],
+"nb/2024-02-19": [
+"people",
+"travel"
+],
+"nb/2024-02-20": [
+"food",
+"animal"
+],
+"nb/2024-02-22": [
+"culture",
+"people"
+],
+"nb/2024-02-23": [
+"health",
+"tech"
+],
+"nb/2024-02-26": [
+"safety",
+"science"
+],
+"nb/2024-02-27": [
+"safety",
+"animal"
+],
+"nb/2024-02-28": [
+"travel",
+"animal"
+],
+"nb/2024-02-29": [
+"school",
+"art"
+],
+"nb/2024-03-01": [
+"tech",
+"nature"
+],
+"nb/2024-03-04": [
+"animal",
+"money"
+],
+"nb/2024-03-05": [
+"science",
+"animal"
+],
+"nb/2024-03-06": [
+"nature"
+],
+"nb/2024-03-07": [
+"animal",
+"food"
+],
+"nb/2024-03-08": [
+"nature"
+],
+"nb/2024-03-11": [
+"health",
+"food"
+],
+"nb/2024-03-12": [
+"space",
+"safety"
+],
+"nb/2024-03-13": [
+"money",
+"animal"
+],
+"nb/2024-03-14": [
+"tech",
+"health"
+],
+"nb/2024-03-15": [
+"animal"
+],
+"nb/2024-03-18": [
+"nature",
+"travel"
+],
+"nb/2024-03-19": [
+"money",
+"animal"
+],
+"nb/2024-03-20": [
+"tech",
+"space"
+],
+"nb/2024-03-21": [
+"art",
+"animal"
+],
+"nb/2024-03-22": [
+"tech",
+"science"
+],
+"nb/2024-03-25": [
+"animal",
+"food"
+],
+"nb/2024-03-26": [
+"money"
+],
+"nb/2024-03-27": [
+"nature",
+"health"
+],
+"nb/2024-03-28": [
+"money"
+],
+"nb/2024-03-29": [
+"travel",
+"food"
+],
+"nb/2024-04-01": [
+"animal"
+],
+"nb/2024-04-02": [
+"animal",
+"art"
+],
+"nb/2024-04-03": [
+"food",
+"animal"
+],
+"nb/2024-04-04": [
+"people"
+],
+"nb/2024-04-05": [
+"health",
+"food"
+],
+"nb/2024-04-08": [
+"art",
+"money"
+],
+"nb/2024-04-09": [
+"animal",
+"nature"
+],
+"nb/2024-04-10": [
+"nature",
+"sport"
+],
+"nb/2024-04-11": [
+"nature",
+"science"
+],
+"nb/2024-04-12": [
+"food",
+"art"
+],
+"nb/2024-04-15": [
+"food",
+"science"
+],
+"nb/2024-04-16": [
+"food",
+"animal"
+],
+"nb/2024-04-17": [
+"art",
+"space"
+],
+"nb/2024-04-18": [
+"animal"
+],
+"nb/2024-04-19": [
+"health"
+],
+"nb/2024-04-22": [
+"food",
+"tech"
+],
+"nb/2024-04-23": [
+"animal"
+],
+"nb/2024-04-24": [
+"travel",
+"space"
+],
+"nb/2024-04-25": [
+"nature"
+],
+"nb/2024-04-26": [
+"animal",
+"space"
+],
+"nb/2024-04-29": [
+"world",
+"animal"
+],
+"nb/2024-04-30": [
+"sport",
+"nature"
+],
+"nb/2024-05-01": [
+"art",
+"animal"
+],
+"nb/2024-05-02": [
+"safety",
+"science"
+],
+"nb/2024-05-03": [
+"tech",
+"science"
+],
+"nb/2024-05-06": [
+"animal",
+"people"
+],
+"nb/2024-05-07": [
+"nature",
+"food"
+],
+"nb/2024-05-08": [
+"nature"
+],
+"nb/2024-05-09": [
+"travel"
+],
+"nb/2024-05-10": [
+"science",
+"school"
+],
+"nb/2024-05-13": [
+"travel",
+"food"
+],
+"nb/2024-05-14": [
+"travel",
+"safety"
+],
+"nb/2024-05-15": [
+"tech",
+"people"
+],
+"nb/2024-05-16": [
+"travel",
+"space"
+],
+"nb/2024-05-17": [
+"world",
+"animal"
+],
+"nb/2024-05-20": [
+"world"
+],
+"nb/2024-05-21": [
+"nature",
+"food"
+],
+"nb/2024-05-22": [
+"nature"
+],
+"nb/2024-05-23": [
+"travel",
+"space"
+],
+"nb/2024-05-24": [
+"nature",
+"animal"
+],
+"nb/2024-05-27": [
+"animal",
+"money"
+],
+"nb/2024-05-28": [
+"safety",
+"health"
+],
+"nb/2024-05-29": [
+"health",
+"art"
+],
+"nb/2024-05-30": [
+"nature",
+"school"
+],
+"nb/2024-05-31": [
+"art",
+"people"
+],
+"nb/2024-06-03": [
+"health",
+"school"
+],
+"nb/2024-06-04": [
+"nature",
+"travel"
+],
+"nb/2024-06-05": [
+"school",
+"money"
+],
+"nb/2024-06-06": [
+"money",
+"nature"
+],
+"nb/2024-06-07": [
+"animal",
+"travel"
+],
+"nb/2024-06-10": [
+"food",
+"art"
+],
+"nb/2024-06-11": [
+"animal",
+"tech"
+],
+"nb/2024-06-12": [
+"tech",
+"people"
+],
+"nb/2024-06-14": [
+"animal",
+"tech"
+],
+"nb/2024-06-17": [
+"school",
+"nature"
+],
+"nb/2024-06-18": [
+"tech",
+"travel"
+],
+"nb/2024-06-19": [
+"tech",
+"world"
+],
+"nb/2024-06-20": [
+"health",
+"animal"
+],
+"nb/2024-06-21": [
+"people",
+"tech"
+],
+"nb/2024-06-24": [
+"food",
+"art"
+],
+"nb/2024-06-25": [
+"people",
+"animal"
+],
+"nb/2024-06-26": [
+"nature",
+"people"
+],
+"nb/2024-06-27": [
+"money",
+"animal"
+],
+"nb/2024-06-28": [
+"animal",
+"space"
+],
+"nb/2024-07-01": [
+"science"
+],
+"nb/2024-07-02": [
+"animal",
+"nature"
+],
+"nb/2024-07-03": [
+"animal"
+],
+"nb/2024-07-04": [
+"sport",
+"nature"
+],
+"nb/2024-07-05": [
+"tech",
+"nature"
+],
+"nb/2024-07-08": [
+"nature"
+],
+"nb/2024-07-09": [
+"tech"
+],
+"nb/2024-07-10": [
+"tech",
+"sport"
+],
+"nb/2024-07-11": [
+"art",
+"space"
+],
+"nb/2024-08-30": [
+"animal"
+],
+"nb/2024-09-02": [
+"tech",
+"art"
+],
+"nb/2024-09-03": [
+"health",
+"animal"
+],
+"nb/2024-09-04": [
+"culture",
+"food"
+],
+"nb/2024-09-05": [
+"health",
+"animal"
+],
+"nb/2024-09-06": [
+"travel"
+],
+"nb/2024-09-09": [
+"animal",
+"food"
+],
+"nb/2024-09-10": [
+"money",
+"nature"
+],
+"nb/2024-09-11": [
+"nature",
+"science"
+],
+"nb/2024-09-12": [
+"money",
+"animal"
+],
+"nb/2024-09-13": [
+"travel",
+"tech"
+],
+"nb/2024-09-17": [
+"tech",
+"sport"
+],
+"nb/2024-09-18": [
+"travel",
+"art"
+],
+"nb/2024-09-20": [
+"travel",
+"nature"
+],
+"nb/2024-09-26": [
+"travel",
+"science"
+],
+"nb/2024-09-27": [
+"animal"
+],
+"nb/2024-09-30": [
+"nature",
+"sport"
+],
+"nb/2024-10-01": [
+"animal",
+"food"
+],
+"nb/2024-10-02": [
+"safety",
+"science"
+],
+"nb/2024-10-03": [
+"animal",
+"art"
+],
+"nb/2024-10-04": [
+"animal"
+],
+"nb/2024-10-07": [
+"nature",
+"space"
+],
+"nb/2024-10-08": [
+"science",
+"animal"
+],
+"nb/2024-10-09": [
+"animal",
+"people"
+],
+"nb/2024-10-10": [
+"sport",
+"animal"
+],
+"nb/2024-10-11": [
+"animal"
+],
+"nb/2024-10-14": [
+"art",
+"world"
+],
+"nb/2024-10-15": [
+"nature",
+"people"
+],
+"nb/2024-10-16": [
+"nature",
+"tech"
+],
+"nb/2024-10-17": [
+"nature",
+"health"
+],
+"nb/2024-10-18": [
+"school",
+"art"
+],
+"nb/2024-10-21": [
+"people",
+"nature"
+],
+"nb/2024-10-22": [
+"travel",
+"animal"
+],
+"nb/2024-10-23": [
+"food",
+"tech"
+],
+"nb/2024-10-24": [
+"food",
+"animal"
+],
+"nb/2024-10-25": [
+"nature",
+"animal"
+],
+"nb/2024-10-28": [
+"travel",
+"money"
+],
+"nb/2024-10-29": [
+"health",
+"travel"
+],
+"nb/2024-10-30": [
+"tech",
+"science"
+],
+"nb/2024-10-31": [
+"school",
+"health"
+],
+"nb/2024-11-01": [
+"nature",
+"space"
+],
+"nb/2024-11-04": [
+"science",
+"space"
+],
+"nb/2024-11-05": [
+"tech",
+"space"
+],
+"nb/2024-11-06": [
+"tech",
+"science"
+],
+"nb/2024-11-07": [
+"school",
+"food"
+],
+"nb/2024-11-08": [
+"nature",
+"school"
+],
+"nb/2024-11-12": [
+"health",
+"nature"
+],
+"nb/2024-11-13": [
+"animal",
+"science"
+],
+"nb/2024-11-14": [
+"animal",
+"space"
+],
+"nb/2024-11-18": [
+"tech",
+"animal"
+],
+"nb/2024-11-19": [
+"food",
+"space"
+],
+"nb/2024-11-20": [
+"people",
+"food"
+],
+"nb/2024-11-21": [
+"animal"
+],
+"nb/2024-11-22": [
+"animal",
+"travel"
+],
+"nb/2024-11-25": [
+"science",
+"animal"
+],
+"nb/2024-11-26": [
+"animal",
+"science"
+],
+"nb/2024-11-27": [
+"travel"
+],
+"nb/2024-11-28": [
+"art",
+"nature"
+],
+"nb/2024-11-29": [
+"animal"
+],
+"nb/2024-12-02": [
+"art",
+"nature"
+],
+"nb/2024-12-03": [
+"school"
+],
+"nb/2024-12-04": [
+"culture",
+"world"
+],
+"nb/2024-12-05": [
+"food",
+"people"
+],
+"nb/2024-12-06": [
+"school",
+"nature"
+],
+"nb/2024-12-09": [
+"nature",
+"art"
+],
+"nb/2024-12-10": [
+"art",
+"nature"
+],
+"nb/2024-12-11": [
+"travel",
+"school"
+],
+"nb/2024-12-12": [
+"science",
+"art"
+],
+"nb/2024-12-13": [
+"animal"
+],
+"nb/2024-12-16": [
+"culture",
+"travel"
+],
+"nb/2024-12-17": [
+"world",
+"animal"
+],
+"nb/2024-12-18": [
+"science",
+"money"
+],
+"nb/2024-12-19": [
+"tech",
+"school"
+],
+"nb/2024-12-20": [
+"tech",
+"science"
+],
+"nb/2024-12-23": [
+"culture",
+"money"
+],
+"nb/2024-12-24": [
+"travel",
+"culture"
+],
+"nb/2024-12-25": [
+"school",
+"nature"
+],
+"nb/2024-12-26": [
+"nature"
+],
+"nb/2024-12-27": [
+"safety",
+"travel"
+],
+"nb/2024-12-30": [
+"nature",
+"animal"
+],
+"nb/2024-12-31": [
+"culture",
+"tech"
+],
+"nb/2025-01-01": [
+"tech",
+"travel"
+],
+"nb/2025-01-02": [
+"people",
+"tech"
+],
+"nb/2025-01-03": [
+"safety",
+"animal"
+],
+"nb/2025-01-06": [
+"travel",
+"health"
+],
+"nb/2025-01-07": [
+"culture",
+"health"
+],
+"nb/2025-01-08": [
+"travel",
+"school"
+],
+"nb/2025-01-09": [
+"tech",
+"space"
+],
+"nb/2025-01-10": [
+"nature",
+"health"
+],
+"nb/2025-01-13": [
+"animal",
+"science"
+],
+"nb/2025-01-14": [
+"food",
+"art"
+],
+"nb/2025-01-15": [
+"school",
+"art"
+],
+"nb/2025-01-16": [
+"animal",
+"people"
+],
+"nb/2025-01-17": [
+"health",
+"science"
+],
+"nb/2025-01-20": [
+"safety",
+"tech"
+],
+"nb/2025-02-11": [
+"safety",
+"art"
+],
+"nb/2025-02-12": [
+"animal",
+"travel"
+],
+"nb/2025-02-13": [
+"travel",
+"science"
+],
+"nb/2025-02-14": [
+"nature",
+"space"
+],
+"nb/2025-02-17": [
+"travel",
+"science"
+],
+"nb/2025-02-18": [
+"culture",
+"space"
+],
+"nb/2025-02-19": [
+"tech",
+"animal"
+],
+"nb/2025-02-20": [
+"world",
+"tech"
+],
+"nb/2025-02-21": [
+"people",
+"animal"
+],
+"nb/2025-02-24": [
+"space",
+"science"
+],
+"nb/2025-02-25": [
+"money",
+"art"
+],
+"nb/2025-02-26": [
+"sport",
+"health"
+],
+"nb/2025-02-27": [
+"art",
+"nature"
+],
+"nb/2025-02-28": [
+"health",
+"science"
+],
+"nb/2025-03-03": [
+"space",
+"nature"
+],
+"nb/2025-03-04": [
+"art",
+"animal"
+],
+"nb/2025-03-05": [
+"animal"
+],
+"nb/2025-03-06": [
+"health",
+"animal"
+],
+"nb/2025-03-07": [
+"animal",
+"travel"
+],
+"nb/2025-03-10": [
+"animal",
+"nature"
+],
+"nb/2025-03-11": [
+"art",
+"tech"
+],
+"nb/2025-03-12": [
+"school",
+"animal"
+],
+"nb/2025-03-13": [
+"travel",
+"space"
+],
+"nb/2025-03-14": [
+"art",
+"animal"
+],
+"nb/2025-03-17": [
+"animal",
+"science"
+],
+"nb/2025-03-18": [
+"animal"
+],
+"nb/2025-03-19": [
+"culture",
+"animal"
+],
+"nb/2025-03-20": [
+"food",
+"people"
+],
+"nb/2025-03-21": [
+"art",
+"safety"
+],
+"nb/2025-03-24": [
+"culture",
+"space"
+],
+"nb/2025-03-25": [
+"travel",
+"nature"
+],
+"nb/2025-03-26": [
+"art",
+"culture"
+],
+"nb/2025-03-27": [
+"food",
+"people"
+],
+"nb/2025-03-28": [
+"art",
+"food"
+],
+"nb/2025-03-31": [
+"animal",
+"science"
+],
+"nb/2025-04-01": [
+"food"
+],
+"nb/2025-04-02": [
+"animal"
+],
+"nb/2025-04-03": [
+"food",
+"animal"
+],
+"nb/2025-04-07": [
+"nature",
+"science"
+],
+"nb/2025-04-08": [
+"animal",
+"nature"
+],
+"nb/2025-04-09": [
+"people",
+"art"
+],
+"nb/2025-04-10": [
+"nature",
+"science"
+],
+"nb/2025-04-11": [
+"animal",
+"science"
+],
+"nb/2025-04-14": [
+"safety",
+"animal"
+],
+"nb/2025-04-15": [
+"world",
+"school"
+],
+"nb/2025-04-16": [
+"animal",
+"space"
+],
+"nb/2025-04-17": [
+"science"
+],
+"nb/2025-04-18": [
+"travel",
+"safety"
+],
+"nb/2025-04-21": [
+"people",
+"animal"
+],
+"nb/2025-04-22": [
+"animal",
+"health"
+],
+"nb/2025-04-23": [
+"animal",
+"art"
+],
+"nb/2025-04-24": [
+"travel",
+"sport"
+],
+"nb/2025-04-25": [
+"animal"
+],
+"nb/2025-04-28": [
+"space"
+],
+"nb/2025-04-29": [
+"science",
+"sport"
+],
+"nb/2025-04-30": [
+"people",
+"food"
+],
+"nb/2025-05-01": [
+"sport",
+"tech"
+],
+"nb/2025-05-05": [
+"animal",
+"tech"
+],
+"nb/2025-05-06": [
+"tech"
+],
+"nb/2025-05-07": [
+"food",
+"animal"
+],
+"nb/2025-05-08": [
+"nature",
+"art"
+],
+"nb/2025-05-09": [
+"animal"
+],
+"nb/2025-05-12": [
+"art",
+"science"
+],
+"nb/2025-05-13": [
+"science",
+"space"
+],
+"nb/2025-05-14": [
+"nature",
+"animal"
+],
+"nb/2025-05-15": [
+"travel",
+"art"
+],
+"nb/2025-05-16": [
+"travel",
+"safety"
+],
+"nb/2025-05-19": [
+"health"
+],
+"nb/2025-05-20": [
+"animal",
+"food"
+],
+"nb/2025-05-21": [
+"culture",
+"animal"
+],
+"nb/2025-05-22": [
+"food",
+"people"
+],
+"nb/2025-05-23": [
+"nature",
+"health"
+],
+"nb/2025-05-26": [
+"culture",
+"animal"
+],
+"nb/2025-05-27": [
+"animal"
+],
+"nb/2025-05-28": [
+"sport",
+"animal"
+],
+"nb/2025-05-29": [
+"animal",
+"art"
+],
+"nb/2025-06-02": [
+"art"
+],
+"nb/2025-06-03": [
+"school",
+"space"
+],
+"nb/2025-06-04": [
+"world",
+"animal"
+],
+"nb/2025-06-05": [
+"animal"
+],
+"nb/2025-06-06": [
+"nature",
+"art"
+],
+"nb/2025-06-09": [
+"health",
+"science"
+],
+"nb/2025-06-10": [
+"nature",
+"science"
+],
+"nb/2025-06-11": [
+"safety",
+"tech"
+],
+"nb/2025-06-12": [
+"travel",
+"culture"
+],
+"nb/2025-06-13": [
+"nature",
+"animal"
+],
+"nb/2025-06-16": [
+"school",
+"tech"
+],
+"nb/2025-06-17": [
+"art",
+"animal"
+],
+"nb/2025-06-18": [
+"health",
+"tech"
+],
+"nb/2025-06-19": [
+"travel",
+"nature"
+],
+"nb/2025-06-20": [
+"nature",
+"animal"
+],
+"nb/2025-06-23": [
+"money",
+"art"
+],
+"nb/2025-06-24": [
+"culture",
+"science"
+],
+"nb/2025-06-25": [
+"health",
+"science"
+],
+"nb/2025-06-26": [
+"food",
+"school"
+],
+"nb/2025-06-27": [
+"health",
+"animal"
+],
+"nb/2025-06-30": [
+"art",
+"animal"
+],
+"nb/2025-09-01": [
+"tech",
+"animal"
+],
+"nb/2025-09-02": [
+"art",
+"science"
+],
+"nb/2025-09-03": [
+"travel",
+"people"
+],
+"nb/2025-09-04": [
+"health",
+"animal"
+],
+"nb/2025-09-05": [
+"tech",
+"sport"
+],
+"nb/2025-09-08": [
+"travel",
+"animal"
+],
+"nb/2025-09-09": [
+"nature",
+"travel"
+],
+"nb/2025-09-10": [
+"money",
+"science"
+],
+"nb/2025-09-11": [
+"sport",
+"animal"
+],
+"nb/2025-09-12": [
+"animal",
+"science"
+],
+"nb/2025-09-15": [
+"sport",
+"people"
+],
+"nb/2025-09-16": [
+"animal",
+"people"
+],
+"nb/2025-09-17": [
+"food",
+"travel"
+],
+"nb/2025-09-18": [
+"science",
+"tech"
+],
+"nb/2025-09-19": [
+"money",
+"school"
+],
+"nb/2025-09-22": [
+"travel",
+"tech"
+],
+"nb/2025-09-23": [
+"food",
+"animal"
+],
+"nb/2025-09-24": [
+"travel",
+"science"
+],
+"nb/2025-09-25": [
+"culture",
+"animal"
+],
+"nb/2025-09-26": [
+"people",
+"art"
+],
+"nb/2025-09-30": [
+"health",
+"food"
+],
+"nb/2025-10-01": [
+"nature",
+"people"
+],
+"nb/2025-10-02": [
+"money",
+"people"
+],
+"nb/2025-10-03": [
+"safety",
+"science"
+],
+"nb/2025-10-07": [
+"money",
+"school"
+],
+"nb/2025-10-08": [
+"safety",
+"space"
+],
+"nb/2025-10-09": [
+"animal",
+"travel"
+],
+"nb/2025-10-10": [
+"nature",
+"people"
+],
+"nb/2025-10-13": [
+"sport",
+"tech"
+],
+"nb/2025-10-14": [
+"people",
+"nature"
+],
+"nb/2025-10-15": [
+"travel",
+"health"
+],
+"nb/2025-10-16": [
+"animal",
+"school"
+],
+"nb/2025-10-17": [
+"travel",
+"people"
+],
+"nb/2025-10-20": [
+"school"
+],
+"nb/2025-10-21": [
+"safety",
+"people"
+],
+"nb/2025-10-22": [
+"money",
+"space"
+],
+"nb/2025-10-23": [
+"animal",
+"science"
+],
+"nb/2025-10-24": [
+"culture",
+"science"
+],
+"nb/2025-10-27": [
+"nature",
+"tech"
+],
+"nb/2025-10-28": [
+"art",
+"animal"
+],
+"nb/2025-10-29": [
+"school",
+"health"
+],
+"nb/2025-10-30": [
+"animal",
+"food"
+],
+"nb/2025-10-31": [
+"science",
+"food"
+],
+"nb/2025-11-03": [
+"world",
+"animal"
+],
+"nb/2025-11-04": [
+"culture",
+"school"
+],
+"nb/2025-11-05": [
+"school",
+"travel"
+],
+"nb/2025-11-06": [
+"nature",
+"art"
+],
+"nb/2025-11-07": [
+"people",
+"money"
+],
+"nb/2025-11-10": [
+"world",
+"animal"
+],
+"nb/2025-11-11": [
+"safety",
+"health"
+],
+"nb/2025-11-12": [
+"food",
+"art"
+],
+"nb/2025-11-13": [
+"art",
+"world"
+],
+"nb/2025-11-14": [
+"people",
+"animal"
+],
+"nb/2025-11-17": [
+"school",
+"animal"
+],
+"nb/2025-11-18": [
+"health",
+"animal"
+],
+"nb/2025-11-19": [
+"culture",
+"science"
+],
+"nb/2025-11-20": [
+"space",
+"culture"
+],
+"nb/2025-11-21": [
+"travel",
+"space"
+],
+"nb/2025-11-24": [
+"nature",
+"money"
+],
+"nb/2025-11-25": [
+"animal",
+"tech"
+],
+"nb/2025-11-26": [
+"culture",
+"money"
+],
+"nb/2025-11-27": [
+"school",
+"space"
+],
+"nb/2025-11-28": [
+"tech",
+"safety"
+],
+"nb/2025-12-01": [
+"people",
+"school"
+],
+"nb/2025-12-02": [
+"travel",
+"science"
+],
+"nb/2025-12-03": [
+"health",
+"science"
+],
+"nb/2025-12-04": [
+"animal"
+],
+"nb/2025-12-05": [
+"art",
+"food"
+],
+"nb/2025-12-08": [
+"health",
+"animal"
+],
+"nb/2025-12-09": [
+"nature",
+"space"
+],
+"nb/2025-12-10": [
+"health",
+"money"
+],
+"nb/2025-12-11": [
+"food",
+"nature"
+],
+"nb/2025-12-12": [
+"culture",
+"animal"
+],
+"nb/2025-12-15": [
+"art",
+"school"
+],
+"nb/2025-12-16": [
+"tech",
+"animal"
+],
+"nb/2025-12-17": [
+"health",
+"school"
+],
+"nb/2025-12-18": [
+"culture"
+],
+"nb/2025-12-19": [
+"school"
+],
+"nb/2025-12-22": [
+"tech",
+"school"
+],
+"nb/2025-12-23": [
+"culture",
+"art"
+],
+"nb/2025-12-24": [
+"animal",
+"health"
+],
+"nb/2025-12-25": [
+"nature",
+"space"
+],
+"nb/2025-12-26": [
+"animal"
+],
+"nb/2025-12-29": [
+"animal",
+"money"
+],
+"nb/2025-12-30": [
+"space",
+"people"
+],
+"nb/2025-12-31": [
+"travel",
+"tech"
+],
+"nb/2026-01-01": [
+"tech",
+"people"
+],
+"nb/2026-01-02": [
+"food",
+"animal"
+],
+"nb/2026-01-05": [
+"animal"
+],
+"nb/2026-01-06": [
+"art",
+"people"
+],
+"nb/2026-01-07": [
+"culture",
+"world"
+],
+"nb/2026-01-08": [
+"health",
+"space"
+],
+"nb/2026-01-09": [
+"travel",
+"school"
+],
+"nb/2026-01-12": [
+"culture",
+"money"
+],
+"nb/2026-01-13": [
+"tech"
+],
+"nb/2026-01-14": [
+"tech",
+"science"
+],
+"nb/2026-01-15": [
+"school",
+"people"
+],
+"nb/2026-01-16": [
+"sport",
+"art"
+],
+"nb/2026-01-19": [
+"people",
+"sport"
+],
+"nb/2026-01-20": [
+"health",
+"travel"
+],
+"nb/2026-01-21": [
+"culture",
+"money"
+],
+"nb/2026-01-22": [
+"money",
+"school"
+],
+"nb/2026-01-23": [
+"travel",
+"nature"
+],
+"nb/2026-01-26": [
+"art",
+"world"
+],
+"nb/2026-01-27": [
+"people"
+],
+"nb/2026-01-28": [
+"art",
+"animal"
+],
+"nb/2026-01-29": [
+"science",
+"world"
+],
+"nb/2026-01-30": [
+"animal",
+"world"
+],
+"nb/2026-02-02": [
+"animal",
+"nature"
+],
+"nb/2026-02-03": [
+"animal",
+"tech"
+],
+"nb/2026-02-04": [
+"travel",
+"school"
+],
+"nb/2026-02-05": [
+"nature",
+"science"
+],
+"nb/2026-02-06": [
+"art",
+"animal"
+],
+"nb/2026-02-09": [
+"school"
+],
+"nb/2026-02-10": [
+"sport",
+"health"
+],
+"nb/2026-02-23": [
+"culture",
+"animal"
+],
+"nb/2026-02-24": [
+"money",
+"sport"
+],
+"nb/2026-02-25": [
+"animal",
+"school"
+],
+"nb/2026-02-26": [
+"food",
+"nature"
+],
+"nb/2026-03-02": [
+"safety",
+"people"
+],
+"nb/2026-03-03": [
+"space",
+"food"
+],
+"nb/2026-03-04": [
+"health",
+"space"
+],
+"nb/2026-03-05": [
+"nature"
+],
+"nb/2026-03-06": [
+"money",
+"animal"
+],
+"nb/2026-03-09": [
+"art",
+"animal"
+],
+"nb/2026-03-10": [
+"nature",
+"space"
+],
+"nb/2026-03-11": [
+"nature"
+],
+"nb/2026-03-12": [
+"travel",
+"health"
+],
+"nb/2026-03-13": [
+"money",
+"people"
+],
+"nb/2026-03-16": [
+"travel",
+"sport"
+],
+"nb/2026-03-17": [
+"sport",
+"health"
+],
+"nb/2026-03-18": [
+"art",
+"world"
+],
+"nb/2026-03-19": [
+"animal"
+],
+"nb/2026-03-20": [
+"animal"
+],
+"nb/2026-03-23": [
+"culture",
+"animal"
+],
+"nb/2026-03-24": [
+"art",
+"animal"
+],
+"nb/2026-03-25": [
+"health",
+"animal"
+],
+"nb/2026-03-26": [
+"travel",
+"health"
+],
+"nb/2026-03-27": [
+"sport",
+"art"
+],
+"nb/2026-03-30": [
+"culture",
+"world"
+],
+"nb/2026-03-31": [
+"safety",
+"art"
+],
+"nb/2026-04-01": [
+"sport",
+"space"
+],
+"nb/2026-04-02": [
+"nature",
+"food"
+],
+"nb/2026-04-03": [
+"animal",
+"sport"
+],
+"nb/2026-04-06": [
+"travel",
+"tech"
+],
+"nb/2026-04-07": [
+"nature",
+"science"
+],
+"nb/2026-04-08": [
+"animal"
+],
+"nb/2026-04-09": [
+"money",
+"sport"
+],
+"nb/2026-04-10": [
+"travel",
+"food"
+],
+"nb/2026-04-13": [
+"culture",
+"art"
+],
+"nb/2026-04-14": [
+"food",
+"people"
+],
+"nb/2026-04-15": [
+"travel",
+"nature"
+],
+"nb/2026-04-16": [
+"art",
+"health"
+],
+"nb/2026-04-17": [
+"money",
+"animal"
+],
+"nb/2026-04-20": [
+"safety",
+"tech"
+],
+"nb/2026-04-21": [
+"tech",
+"sport"
+],
+"nb/2026-04-22": [
+"safety",
+"money"
+],
+"nb/2026-04-23": [
+"science",
+"sport"
+],
+"nb/2026-04-24": [
+"travel",
+"animal"
+],
+"nb/2026-04-27": [
+"culture",
+"science"
+],
+"nb/2026-04-28": [
+"nature",
+"science"
+],
+"nb/2026-04-29": [
+"food",
+"school"
+],
+"nb/2026-04-30": [
+"culture",
+"people"
+],
+"nb/2026-05-01": [
+"animal",
+"people"
+],
+"nb/2026-05-04": [
+"world",
+"food"
+],
+"nb/2026-05-05": [
+"safety",
+"tech"
+],
+"nb/2026-05-06": [
+"animal"
+],
+"nb/2026-05-07": [
+"animal"
+],
+"nb/2026-05-08": [
+"money",
+"safety"
+],
+"nb/2026-05-11": [
+"culture",
+"school"
+],
+"nb/2026-05-12": [
+"travel",
+"animal"
+],
+"nb/2026-05-13": [
+"animal"
+],
+"nb/2026-05-14": [
+"sport",
+"people"
+],
+"nb/2026-05-15": [
+"science",
+"space"
+],
+"nb/2026-05-18": [
+"animal",
+"tech"
+],
+"nb/2026-05-19": [
+"travel",
+"space"
+],
+"nb/2026-05-20": [
+"animal"
+],
+"nb/2026-05-21": [
+"school",
+"space"
+],
+"nb/2026-05-22": [
+"art",
+"nature"
+],
+"nb/2026-05-25": [
+"nature",
+"art"
+],
+"nb/2026-05-26": [
+"animal"
+],
+"nb/2026-05-27": [
+"space",
+"animal"
+],
+"nb/2026-05-28": [
+"food",
+"art"
+],
+"nb/2026-05-29": [
+"world",
+"art"
+],
+"nb/2026-06-01": [
+"school"
+],
+"nb/2026-06-02": [
+"money",
+"tech"
+],
+"nb/2026-06-03": [
+"travel",
+"world"
+],
+"nb/2026-06-04": [
+"nature",
+"animal"
+],
+"nb/2026-06-05": [
+"space",
+"animal"
+],
+"nb/2026-06-08": [
+"nature",
+"world"
+],
+"nb/2026-06-09": [
+"art",
+"tech"
+],
+"nb/2026-06-10": [
+"animal",
+"space"
+],
+"nb/2026-06-11": [
+"food"
+],
+"nb/2026-06-12": [
+"travel",
+"sport"
+],
+"nb/2026-06-15": [
+"animal"
+],
+"nb/2026-06-16": [
+"animal",
+"art"
+],
+"nb/2026-06-17": [
+"animal"
+],
+"nb/2026-06-19": [
+"people",
+"travel"
+],
+"nb/2026-06-22": [
+"tech",
+"world"
+],
+"nb/2026-06-23": [
+"space",
+"school"
+],
+"nb/2026-06-24": [
+"safety",
+"people"
+],
+"nb/2026-06-25": [
+"sport"
+],
+"nb/2026-06-26": [
+"school",
+"animal"
+],
+"nb/2026-06-29": [
+"animal",
+"health"
+],
+"nb/2026-06-30": [
+"people",
+"nature"
+],
+"nb/2026-07-01": [
+"health",
+"sport"
+],
+"nb/2026-07-02": [
+"money",
+"world"
+],
+"nb/2026-07-03": [
+"nature",
+"sport"
+],
+"nb/2026-07-06": [
+"food"
+],
+"nb/2026-07-07": [
+"health",
+"food"
+],
+"nb/2026-07-08": [
+"people",
+"school"
+],
+"nb/2026-07-09": [
+"animal",
+"health"
+],
+"nb/2026-07-10": [
+"animal"
+],
+"nb/2026-07-13": [
+"nature",
+"people"
+],
+"nb/2026-07-14": [
+"animal",
+"nature"
+],
+"nb/2026-07-15": [
+"people"
+],
+"nb/2026-07-16": [
+"nature",
+"people"
+],
+"nb/2026-07-17": [
+"health",
+"space"
+],
+"nb/2026-07-20": [
+"animal",
+"world"
+],
+"nb/2026-07-21": [
+"tech",
+"science"
+],
+"nb/2026-07-22": [
+"sport",
+"art"
+],
+"nb/2026-07-23": [
+"science",
+"world"
+],
+"nb/2026-07-24": [
+"tech"
+],
+"nb/2026-07-27": [
+"animal",
+"tech"
+],
+"nb/2026-07-28": [
+"travel",
+"tech"
+],
+"nb/2026-08-31": [
+"world",
+"tech"
+],
+"nb/2026-09-01": [
+"animal",
+"art"
+],
+"nb/2026-09-02": [
+"travel",
+"art"
+],
+"nb/2026-09-03": [
+"money",
+"people"
+],
+"nb/2026-09-04": [
+"food",
+"animal"
+],
+"nb/2026-09-07": [
+"sport",
+"world"
+],
+"nb/2026-09-08": [
+"culture",
+"science"
+],
+"nb/2026-09-09": [
+"tech",
+"people"
+],
+"nb/2026-09-10": [
+"animal",
+"science"
+],
+"nb/2026-09-11": [
+"world",
+"tech"
+],
+"nb/2026-09-14": [
+"culture",
+"sport"
+],
+"nb/2026-09-15": [
+"animal",
+"culture"
+],
+"nb/2026-09-16": [
+"tech",
+"school"
+],
+"nb/2026-09-17": [
+"food",
+"school"
+],
+"nb/2026-09-18": [
+"animal",
+"world"
+],
+"nb/2026-09-21": [
+"sport",
+"tech"
+],
+"nb/2026-09-22": [
+"nature",
+"tech"
+],
+"nb/2026-09-23": [
+"art",
+"space"
+],
+"nb/2026-09-24": [
+"animal",
+"art"
+],
+"nb/2026-09-25": [
+"food",
+"sport"
+],
+"nb/2026-09-28": [
+"world",
+"people"
+],
+"nb/2026-09-29": [
+"art",
+"science"
+],
+"nb/2026-09-30": [
+"culture",
+"health"
+],
+"nb/2026-10-01": [
+"nature",
+"animal"
+],
+"nb/2026-10-02": [
+"money",
+"science"
+],
+"nb/2026-10-05": [
+"animal",
+"money"
+],
+"nb/2026-10-06": [
+"travel",
+"animal"
+],
+"nb/2026-10-07": [
+"food",
+"travel"
+],
+"nb/2026-10-08": [
+"nature",
+"animal"
+],
+"nb/2026-10-09": [
+"food",
+"people"
+],
+"nb/2026-10-12": [
+"culture",
+"nature"
+],
+"nb/2026-10-13": [
+"art",
+"tech"
+],
+"nb/2026-10-14": [
+"world",
+"people"
+],
+"nb/2026-10-15": [
+"animal",
+"people"
+],
+"nb/2026-10-16": [
+"animal",
+"tech"
+],
+"nb/2026-10-19": [
+"money",
+"people"
+],
+"nb/2026-10-20": [
+"art",
+"animal"
+],
+"nb/2026-10-21": [
+"nature",
+"people"
+],
+"nb/2026-10-22": [
+"animal",
+"world"
+],
+"nb/2026-10-23": [
+"food",
+"art"
+],
+"nb/2026-10-26": [
+"world"
+],
+"nb/2026-10-27": [
+"sport",
+"tech"
+],
+"nb/2026-10-28": [
+"animal",
+"people"
+],
+"nb/2026-10-29": [
+"sport",
+"nature"
+],
+"nb/2026-10-30": [
+"money",
+"animal"
+],
+"nb/2026-11-02": [
+"space",
+"health"
+],
+"nb/2026-11-03": [
+"travel",
+"people"
+],
+"nb/2026-11-04": [
+"money",
+"food"
+],
+"nb/2026-11-05": [
+"tech",
+"animal"
+],
+"nb/2026-11-06": [
+"safety",
+"art"
+],
+"nb/2026-11-09": [
+"safety",
+"animal"
+],
+"nb/2026-11-10": [
+"nature",
+"animal"
+],
+"nb/2026-11-11": [
+"art",
+"tech"
+],
+"nb/2026-11-12": [
+"health",
+"sport"
+],
+"nb/2026-11-13": [
+"art"
+],
+"nb/2026-11-16": [
+"world"
+],
+"nb/2026-11-17": [
+"travel",
+"animal"
+],
+"nb/2026-11-18": [
+"travel",
+"safety"
+],
+"nb/2026-11-19": [
+"sport",
+"tech"
+],
+"nb/2026-11-20": [
+"school",
+"travel"
+],
+"nb/2026-11-23": [
+"travel",
+"school"
+],
+"nb/2026-11-24": [
+"food",
+"animal"
+],
+"nb/2026-11-25": [
+"culture",
+"school"
+],
+"nb/2026-11-26": [
+"space"
+],
+"nb/2026-11-27": [
+"animal"
+],
+"nb/2026-11-30": [
+"food",
+"world"
+],
+"nb/2026-12-01": [
+"travel",
+"nature"
+],
+"nb/2026-12-02": [
+"nature"
+],
+"nb/2026-12-03": [
+"food",
+"science"
+],
+"nb/2026-12-04": [
+"world",
+"animal"
+],
+"nb/2026-12-07": [
+"travel",
+"people"
+],
+"nb/2026-12-08": [
+"safety",
+"people"
+],
+"nfk/2021-09-01": [
+"space",
+"science"
+],
+"nfk/2021-09-02": [
+"sport"
+],
+"nfk/2021-09-03": [
+"animal",
+"nature"
+],
+"nfk/2021-09-06": [
+"science",
+"nature"
+],
+"nfk/2021-09-07": [
+"food",
+"tech"
+],
+"nfk/2021-09-08": [
+"animal",
+"people"
+],
+"nfk/2021-09-09": [
+"nature"
+],
+"nfk/2021-09-10": [
+"food",
+"health"
+],
+"nfk/2021-09-11": [
+"tech",
+"animal"
+],
+"nfk/2021-09-13": [
+"health",
+"tech"
+],
+"nfk/2021-09-14": [
+"sport",
+"people"
+],
+"nfk/2021-09-15": [
+"food",
+"art"
+],
+"nfk/2021-09-16": [
+"animal"
+],
+"nfk/2021-09-17": [
+"art",
+"tech"
+],
+"nfk/2021-09-20": [
+"animal",
+"science"
+],
+"nfk/2021-09-21": [
+"culture",
+"science"
+],
+"nfk/2021-09-22": [
+"food",
+"animal"
+],
+"nfk/2021-09-23": [
+"animal"
+],
+"nfk/2021-09-24": [
+"animal"
+],
+"nfk/2021-09-27": [
+"food",
+"tech"
+],
+"nfk/2021-09-28": [
+"travel",
+"tech"
+],
+"nfk/2021-09-29": [
+"nature",
+"tech"
+],
+"nfk/2021-09-30": [
+"animal"
+],
+"nfk/2021-10-01": [
+"animal"
+],
+"nfk/2021-10-04": [
+"people",
+"travel"
+],
+"nfk/2021-10-05": [
+"animal"
+],
+"nfk/2021-10-06": [
+"science",
+"nature"
+],
+"nfk/2021-10-07": [
+"art",
+"tech"
+],
+"nfk/2021-10-08": [
+"health"
+],
+"nfk/2021-10-11": [
+"tech",
+"health"
+],
+"nfk/2021-10-12": [
+"science"
+],
+"nfk/2021-10-13": [
+"money",
+"people"
+],
+"nfk/2021-10-14": [
+"art",
+"nature"
+],
+"nfk/2021-10-15": [
+"animal",
+"safety"
+],
+"nfk/2021-10-18": [
+"travel"
+],
+"nfk/2021-10-19": [
+"food",
+"travel"
+],
+"nfk/2021-10-20": [
+"nature",
+"travel"
+],
+"nfk/2021-10-21": [
+"animal"
+],
+"nfk/2021-10-22": [
+"animal",
+"safety"
+],
+"nfk/2021-10-25": [
+"tech"
+],
+"nfk/2021-10-26": [
+"people",
+"sport"
+],
+"nfk/2021-10-27": [
+"nature",
+"food"
+],
+"nfk/2021-10-28": [
+"safety"
+],
+"nfk/2021-10-29": [
+"art",
+"money"
+],
+"nfk/2021-11-01": [
+"nature",
+"health"
+],
+"nfk/2021-11-02": [
+"world",
+"people"
+],
+"nfk/2021-11-03": [
+"travel"
+],
+"nfk/2021-11-04": [
+"money"
+],
+"nfk/2021-11-05": [
+"space",
+"people"
+],
+"nfk/2021-11-08": [
+"animal"
+],
+"nfk/2021-11-09": [
+"art",
+"money"
+],
+"nfk/2021-11-10": [
+"animal"
+],
+"nfk/2021-11-11": [
+"science"
+],
+"nfk/2021-11-12": [
+"money",
+"travel"
+],
+"nfk/2021-11-15": [
+"tech",
+"nature"
+],
+"nfk/2021-11-16": [
+"travel"
+],
+"nfk/2021-11-17": [
+"health",
+"nature"
+],
+"nfk/2021-11-18": [
+"health",
+"food"
+],
+"nfk/2021-11-19": [
+"animal",
+"safety"
+],
+"nfk/2021-11-22": [
+"people",
+"travel"
+],
+"nfk/2021-11-23": [
+"animal",
+"science"
+],
+"nfk/2021-11-24": [
+"travel",
+"school"
+],
+"nfk/2021-11-25": [
+"food"
+],
+"nfk/2021-11-26": [
+"money",
+"culture"
+],
+"nfk/2021-11-29": [
+"animal",
+"safety"
+],
+"nfk/2021-11-30": [
+"art"
+],
+"nfk/2021-12-01": [
+"travel",
+"health"
+],
+"nfk/2021-12-02": [
+"nature"
+],
+"nfk/2021-12-03": [
+"art"
+],
+"nfk/2021-12-06": [
+"space",
+"safety"
+],
+"nfk/2021-12-07": [
+"food",
+"space"
+],
+"nfk/2021-12-08": [
+"animal",
+"safety"
+],
+"nfk/2021-12-09": [
+"science",
+"art"
+],
+"nfk/2021-12-10": [
+"space",
+"art"
+],
+"nfk/2021-12-13": [
+"food",
+"travel"
+],
+"nfk/2021-12-14": [
+"nature",
+"money"
+],
+"nfk/2021-12-15": [
+"animal"
+],
+"nfk/2021-12-16": [
+"travel"
+],
+"nfk/2021-12-17": [
+"sport",
+"animal"
+],
+"nfk/2021-12-20": [
+"travel"
+],
+"nfk/2021-12-21": [
+"science",
+"health"
+],
+"nfk/2021-12-22": [
+"animal"
+],
+"nfk/2021-12-23": [
+"culture",
+"money"
+],
+"nfk/2021-12-24": [
+"culture",
+"money"
+],
+"nfk/2021-12-27": [
+"culture",
+"travel"
+],
+"nfk/2021-12-28": [
+"nature",
+"travel"
+],
+"nfk/2021-12-29": [
+"tech"
+],
+"nfk/2021-12-30": [
+"art",
+"travel"
+],
+"nfk/2021-12-31": [
+"culture"
+],
+"nfk/2022-01-03": [
+"food",
+"people"
+],
+"nfk/2022-01-04": [
+"safety"
+],
+"nfk/2022-01-05": [
+"space",
+"travel"
+],
+"nfk/2022-01-06": [
+"travel"
+],
+"nfk/2022-01-07": [
+"animal",
+"safety"
+],
+"nfk/2022-01-10": [
+"safety",
+"culture"
+],
+"nfk/2022-01-11": [
+"animal",
+"health"
+],
+"nfk/2022-01-12": [
+"animal"
+],
+"nfk/2022-01-13": [
+"food",
+"travel"
+],
+"nfk/2022-01-14": [
+"tech",
+"food"
+],
+"nfk/2022-01-17": [
+"animal",
+"school"
+],
+"nfk/2022-01-18": [
+"tech",
+"travel"
+],
+"nfk/2022-01-19": [
+"animal"
+],
+"nfk/2022-01-20": [
+"animal",
+"art"
+],
+"nfk/2022-02-11": [
+"art",
+"money"
+],
+"nfk/2022-02-14": [
+"animal"
+],
+"nfk/2022-02-15": [
+"space",
+"science"
+],
+"nfk/2022-02-16": [
+"world",
+"travel"
+],
+"nfk/2022-02-17": [
+"nature"
+],
+"nfk/2022-02-18": [
+"travel",
+"sport"
+],
+"nfk/2022-02-21": [
+"nature",
+"animal"
+],
+"nfk/2022-02-22": [
+"tech",
+"food"
+],
+"nfk/2022-02-23": [
+"health",
+"food"
+],
+"nfk/2022-02-24": [
+"nature",
+"travel"
+],
+"nfk/2022-02-25": [
+"food"
+],
+"nfk/2022-02-28": [
+"travel",
+"nature"
+],
+"nfk/2022-03-01": [
+"tech",
+"animal"
+],
+"nfk/2022-03-02": [
+"travel"
+],
+"nfk/2022-03-03": [
+"animal"
+],
+"nfk/2022-03-04": [
+"animal"
+],
+"nfk/2022-03-07": [
+"animal"
+],
+"nfk/2022-03-08": [
+"animal"
+],
+"nfk/2022-03-09": [
+"science"
+],
+"nfk/2022-03-10": [
+"food",
+"nature"
+],
+"nfk/2022-03-11": [
+"food"
+],
+"nfk/2022-03-14": [
+"space"
+],
+"nfk/2022-03-15": [
+"animal"
+],
+"nfk/2022-03-16": [
+"health"
+],
+"nfk/2022-03-17": [
+"animal"
+],
+"nfk/2022-03-18": [
+"art"
+],
+"nfk/2022-03-21": [
+"animal",
+"safety"
+],
+"nfk/2022-03-22": [
+"people"
+],
+"nfk/2022-03-23": [
+"science"
+],
+"nfk/2022-03-24": [
+"animal"
+],
+"nfk/2022-03-25": [
+"animal"
+],
+"nfk/2022-03-28": [
+"tech",
+"food"
+],
+"nfk/2022-03-29": [
+"animal"
+],
+"nfk/2022-03-30": [
+"animal"
+],
+"nfk/2022-03-31": [
+"nature"
+],
+"nfk/2022-04-01": [
+"culture"
+],
+"nfk/2022-04-04": [
+"space"
+],
+"nfk/2022-04-05": [
+"culture"
+],
+"nfk/2022-04-06": [
+"people",
+"travel"
+],
+"nfk/2022-04-07": [
+"travel",
+"nature"
+],
+"nfk/2022-04-08": [
+"animal",
+"travel"
+],
+"nfk/2022-04-11": [
+"school",
+"people"
+],
+"nfk/2022-04-12": [
+"space"
+],
+"nfk/2022-04-13": [
+"travel"
+],
+"nfk/2022-04-14": [
+"animal",
+"safety"
+],
+"nfk/2022-04-15": [
+"culture"
+],
+"nfk/2022-04-18": [
+"health"
+],
+"nfk/2022-04-19": [
+"travel",
+"health"
+],
+"nfk/2022-04-20": [
+"animal"
+],
+"nfk/2022-04-21": [
+"world",
+"people"
+],
+"nfk/2022-04-22": [
+"food",
+"science"
+],
+"nfk/2022-04-25": [
+"tech",
+"travel"
+],
+"nfk/2022-04-26": [
+"science",
+"nature"
+],
+"nfk/2022-04-27": [
+"tech"
+],
+"nfk/2022-04-28": [
+"tech",
+"science"
+],
+"nfk/2022-04-29": [
+"tech",
+"art"
+],
+"nfk/2022-05-02": [
+"animal",
+"travel"
+],
+"nfk/2022-05-03": [
+"tech"
+],
+"nfk/2022-05-04": [
+"space"
+],
+"nfk/2022-05-05": [
+"health",
+"nature"
+],
+"nfk/2022-05-06": [
+"animal",
+"health"
+],
+"nfk/2022-05-09": [
+"world",
+"people"
+],
+"nfk/2022-05-10": [
+"safety",
+"people"
+],
+"nfk/2022-05-11": [
+"animal"
+],
+"nfk/2022-05-12": [
+"food",
+"science"
+],
+"nfk/2022-05-13": [
+"art"
+],
+"nfk/2022-05-16": [
+"art",
+"people"
+],
+"nfk/2022-05-17": [
+"space"
+],
+"nfk/2022-05-18": [
+"animal",
+"science"
+],
+"nfk/2022-05-19": [
+"animal"
+],
+"nfk/2022-05-20": [
+"sport"
+],
+"nfk/2022-05-23": [
+"animal",
+"science"
+],
+"nfk/2022-05-24": [
+"nature",
+"culture"
+],
+"nfk/2022-05-25": [
+"art"
+],
+"nfk/2022-05-26": [
+"animal"
+],
+"nfk/2022-05-27": [
+"food",
+"money"
+],
+"nfk/2022-05-30": [
+"school",
+"tech"
+],
+"nfk/2022-05-31": [
+"health",
+"safety"
+],
+"nfk/2022-06-01": [
+"nature"
+],
+"nfk/2022-06-02": [
+"space"
+],
+"nfk/2022-06-03": [
+"culture"
+],
+"nfk/2022-06-06": [
+"animal",
+"travel"
+],
+"nfk/2022-06-07": [
+"money",
+"nature"
+],
+"nfk/2022-06-08": [
+"animal"
+],
+"nfk/2022-06-09": [
+"science"
+],
+"nfk/2022-06-10": [
+"animal"
+],
+"nfk/2022-06-13": [
+"science",
+"nature"
+],
+"nfk/2022-06-14": [
+"animal"
+],
+"nfk/2022-06-15": [
+"science",
+"art"
+],
+"nfk/2022-06-16": [
+"animal",
+"health"
+],
+"nfk/2022-06-17": [
+"nature"
+],
+"nfk/2022-06-20": [
+"tech",
+"nature"
+],
+"nfk/2022-06-21": [
+"food"
+],
+"nfk/2022-06-22": [
+"animal"
+],
+"nfk/2022-06-23": [
+"people",
+"sport"
+],
+"nfk/2022-06-24": [
+"space",
+"science"
+],
+"nfk/2022-06-27": [
+"animal",
+"travel"
+],
+"nfk/2022-08-30": [
+"nature",
+"tech"
+],
+"nfk/2022-08-31": [
+"tech",
+"science"
+],
+"nfk/2022-09-01": [
+"sport",
+"health"
+],
+"nfk/2022-09-02": [
+"science",
+"money"
+],
+"nfk/2022-09-05": [
+"people",
+"sport"
+],
+"nfk/2022-09-06": [
+"sport",
+"people"
+],
+"nfk/2022-09-07": [
+"nature",
+"travel"
+],
+"nfk/2022-09-08": [
+"animal",
+"science"
+],
+"nfk/2022-09-09": [
+"culture",
+"space"
+],
+"nfk/2022-09-12": [
+"animal"
+],
+"nfk/2022-09-13": [
+"food"
+],
+"nfk/2022-09-14": [
+"animal"
+],
+"nfk/2022-09-15": [
+"nature",
+"animal"
+],
+"nfk/2022-09-16": [
+"nature"
+],
+"nfk/2022-09-19": [
+"health"
+],
+"nfk/2022-09-20": [
+"animal",
+"science"
+],
+"nfk/2022-09-21": [
+"nature",
+"science"
+],
+"nfk/2022-09-22": [
+"travel",
+"nature"
+],
+"nfk/2022-09-23": [
+"art",
+"health"
+],
+"nfk/2022-09-26": [
+"animal",
+"nature"
+],
+"nfk/2022-09-27": [
+"tech",
+"art"
+],
+"nfk/2022-09-28": [
+"animal"
+],
+"nfk/2022-09-29": [
+"travel",
+"tech"
+],
+"nfk/2022-09-30": [
+"art"
+],
+"nfk/2022-10-03": [
+"nature"
+],
+"nfk/2022-10-04": [
+"animal",
+"safety"
+],
+"nfk/2022-10-05": [
+"school",
+"tech"
+],
+"nfk/2022-10-06": [
+"animal"
+],
+"nfk/2022-10-07": [
+"tech",
+"health"
+],
+"nfk/2022-10-10": [
+"culture"
+],
+"nfk/2022-10-11": [
+"animal"
+],
+"nfk/2022-10-12": [
+"science"
+],
+"nfk/2022-10-13": [
+"animal",
+"sport"
+],
+"nfk/2022-10-14": [
+"tech",
+"food"
+],
+"nfk/2022-10-17": [
+"animal"
+],
+"nfk/2022-10-18": [
+"tech",
+"animal"
+],
+"nfk/2022-10-19": [
+"travel",
+"tech"
+],
+"nfk/2022-10-20": [
+"nature",
+"animal"
+],
+"nfk/2022-10-21": [
+"tech"
+],
+"nfk/2022-10-24": [
+"people",
+"travel"
+],
+"nfk/2022-10-25": [
+"animal",
+"science"
+],
+"nfk/2022-10-26": [
+"space"
+],
+"nfk/2022-10-27": [
+"science"
+],
+"nfk/2022-10-28": [
+"space"
+],
+"nfk/2022-10-31": [
+"people",
+"sport"
+],
+"nfk/2022-11-01": [
+"people"
+],
+"nfk/2022-11-02": [
+"health",
+"money"
+],
+"nfk/2022-11-03": [
+"science"
+],
+"nfk/2022-11-04": [
+"culture",
+"safety"
+],
+"nfk/2022-11-07": [
+"animal",
+"science"
+],
+"nfk/2022-11-08": [
+"money"
+],
+"nfk/2022-11-09": [
+"people"
+],
+"nfk/2022-11-10": [
+"nature"
+],
+"nfk/2022-11-11": [
+"people"
+],
+"nfk/2022-11-14": [
+"people",
+"food"
+],
+"nfk/2022-11-15": [
+"animal",
+"health"
+],
+"nfk/2022-11-16": [
+"space",
+"people"
+],
+"nfk/2022-11-17": [
+"travel"
+],
+"nfk/2022-11-18": [
+"food"
+],
+"nfk/2022-11-21": [
+"school",
+"food"
+],
+"nfk/2022-11-22": [
+"animal",
+"science"
+],
+"nfk/2022-11-23": [
+"animal"
+],
+"nfk/2022-11-24": [
+"culture",
+"animal"
+],
+"nfk/2022-11-25": [
+"animal",
+"science"
+],
+"nfk/2022-11-28": [
+"nature"
+],
+"nfk/2022-11-29": [
+"animal"
+],
+"nfk/2022-11-30": [
+"food",
+"nature"
+],
+"nfk/2022-12-01": [
+"nature"
+],
+"nfk/2022-12-02": [
+"tech",
+"health"
+],
+"nfk/2022-12-05": [
+"animal",
+"nature"
+],
+"nfk/2022-12-06": [
+"people"
+],
+"nfk/2022-12-07": [
+"science",
+"nature"
+],
+"nfk/2022-12-08": [
+"safety",
+"sport"
+],
+"nfk/2022-12-09": [
+"space"
+],
+"nfk/2022-12-12": [
+"nature"
+],
+"nfk/2022-12-13": [
+"animal",
+"science"
+],
+"nfk/2022-12-14": [
+"travel"
+],
+"nfk/2022-12-15": [
+"science",
+"tech"
+],
+"nfk/2022-12-16": [
+"culture"
+],
+"nfk/2022-12-19": [
+"money",
+"health"
+],
+"nfk/2022-12-20": [
+"sport",
+"people"
+],
+"nfk/2022-12-21": [
+"animal",
+"money"
+],
+"nfk/2022-12-22": [
+"travel"
+],
+"nfk/2022-12-23": [
+"school",
+"culture"
+],
+"nfk/2022-12-26": [
+"science"
+],
+"nfk/2022-12-27": [
+"animal"
+],
+"nfk/2022-12-28": [
+"animal"
+],
+"nfk/2022-12-29": [
+"sport",
+"people"
+],
+"nfk/2022-12-30": [
+"culture"
+],
+"nfk/2023-01-02": [
+"culture"
+],
+"nfk/2023-01-03": [
+"tech"
+],
+"nfk/2023-01-04": [
+"nature",
+"animal"
+],
+"nfk/2023-01-05": [
+"tech",
+"people"
+],
+"nfk/2023-01-06": [
+"tech",
+"art"
+],
+"nfk/2023-01-07": [
+"travel"
+],
+"nfk/2023-01-09": [
+"nature",
+"tech"
+],
+"nfk/2023-01-10": [
+"food"
+],
+"nfk/2023-01-11": [
+"animal",
+"safety"
+],
+"nfk/2023-01-12": [
+"food",
+"people"
+],
+"nfk/2023-01-13": [
+"school",
+"world"
+],
+"nfk/2023-01-16": [
+"culture",
+"people"
+],
+"nfk/2023-01-17": [
+"people"
+],
+"nfk/2023-01-18": [
+"nature",
+"animal"
+],
+"nfk/2023-01-19": [
+"culture"
+],
+"nfk/2023-02-13": [
+"art",
+"tech"
+],
+"nfk/2023-02-14": [
+"people"
+],
+"nfk/2023-02-15": [
+"animal"
+],
+"nfk/2023-02-16": [
+"animal"
+],
+"nfk/2023-02-17": [
+"sport",
+"culture"
+],
+"nfk/2023-02-18": [
+"culture",
+"people"
+],
+"nfk/2023-02-20": [
+"nature"
+],
+"nfk/2023-02-21": [
+"people",
+"safety"
+],
+"nfk/2023-02-22": [
+"tech",
+"people"
+],
+"nfk/2023-02-23": [
+"nature"
+],
+"nfk/2023-02-24": [
+"people",
+"travel"
+],
+"nfk/2023-03-01": [
+"animal"
+],
+"nfk/2023-03-02": [
+"people",
+"art"
+],
+"nfk/2023-03-03": [
+"animal",
+"tech"
+],
+"nfk/2023-03-06": [
+"science"
+],
+"nfk/2023-03-07": [
+"nature",
+"culture"
+],
+"nfk/2023-03-08": [
+"space",
+"people"
+],
+"nfk/2023-03-09": [
+"animal"
+],
+"nfk/2023-03-10": [
+"people",
+"health"
+],
+"nfk/2023-03-13": [
+"animal",
+"science"
+],
+"nfk/2023-03-14": [
+"health",
+"tech"
+],
+"nfk/2023-03-15": [
+"world",
+"money"
+],
+"nfk/2023-03-16": [
+"sport"
+],
+"nfk/2023-03-17": [
+"culture"
+],
+"nfk/2023-03-20": [
+"art",
+"people"
+],
+"nfk/2023-03-21": [
+"art"
+],
+"nfk/2023-03-22": [
+"nature"
+],
+"nfk/2023-03-23": [
+"travel",
+"nature"
+],
+"nfk/2023-03-24": [
+"nature"
+],
+"nfk/2023-03-25": [
+"art",
+"nature"
+],
+"nfk/2023-03-27": [
+"science"
+],
+"nfk/2023-03-28": [
+"world",
+"people"
+],
+"nfk/2023-03-29": [
+"science"
+],
+"nfk/2023-03-30": [
+"sport",
+"culture"
+],
+"nfk/2023-03-31": [
+"art"
+],
+"nfk/2023-04-06": [
+"school"
+],
+"nfk/2023-04-07": [
+"space",
+"travel"
+],
+"nfk/2023-04-10": [
+"people"
+],
+"nfk/2023-04-11": [
+"animal"
+],
+"nfk/2023-04-12": [
+"sport"
+],
+"nfk/2023-04-13": [
+"culture"
+],
+"nfk/2023-04-14": [
+"nature"
+],
+"nfk/2023-04-17": [
+"world"
+],
+"nfk/2023-04-18": [
+"food",
+"culture"
+],
+"nfk/2023-04-19": [
+"food"
+],
+"nfk/2023-04-20": [
+"health"
+],
+"nfk/2023-04-21": [
+"school",
+"animal"
+],
+"nfk/2023-04-24": [
+"space"
+],
+"nfk/2023-04-25": [
+"tech",
+"health"
+],
+"nfk/2023-04-26": [
+"art"
+],
+"nfk/2023-04-27": [
+"school",
+"people"
+],
+"nfk/2023-04-28": [
+"people",
+"health"
+],
+"nfk/2023-05-01": [
+"animal"
+],
+"nfk/2023-05-02": [
+"animal",
+"food"
+],
+"nfk/2023-05-03": [
+"animal"
+],
+"nfk/2023-05-04": [
+"safety",
+"food"
+],
+"nfk/2023-05-05": [
+"tech"
+],
+"nfk/2023-05-08": [
+"safety",
+"tech"
+],
+"nfk/2023-05-09": [
+"tech",
+"health"
+],
+"nfk/2023-05-10": [
+"nature"
+],
+"nfk/2023-05-11": [
+"culture",
+"sport"
+],
+"nfk/2023-05-12": [
+"animal",
+"science"
+],
+"nfk/2023-05-15": [
+"animal",
+"health"
+],
+"nfk/2023-05-16": [
+"safety",
+"travel"
+],
+"nfk/2023-05-17": [
+"science"
+],
+"nfk/2023-05-18": [
+"sport",
+"culture"
+],
+"nfk/2023-05-19": [
+"animal",
+"people"
+],
+"nfk/2023-05-22": [
+"art"
+],
+"nfk/2023-05-23": [
+"people",
+"sport"
+],
+"nfk/2023-05-24": [
+"animal"
+],
+"nfk/2023-05-25": [
+"travel"
+],
+"nfk/2023-05-26": [
+"animal"
+],
+"nfk/2023-05-29": [
+"culture"
+],
+"nfk/2023-05-30": [
+"animal"
+],
+"nfk/2023-05-31": [
+"sport",
+"people"
+],
+"nfk/2023-06-01": [
+"nature",
+"science"
+],
+"nfk/2023-06-02": [
+"animal"
+],
+"nfk/2023-06-05": [
+"space",
+"tech"
+],
+"nfk/2023-06-06": [
+"animal"
+],
+"nfk/2023-06-07": [
+"school",
+"sport"
+],
+"nfk/2023-06-08": [
+"travel",
+"health"
+],
+"nfk/2023-06-09": [
+"nature"
+],
+"nfk/2023-06-12": [
+"safety"
+],
+"nfk/2023-06-13": [
+"money",
+"food"
+],
+"nfk/2023-06-14": [
+"school"
+],
+"nfk/2023-06-15": [
+"health"
+],
+"nfk/2023-06-16": [
+"science",
+"animal"
+],
+"nfk/2023-06-17": [
+"nature"
+],
+"nfk/2023-06-19": [
+"food"
+],
+"nfk/2023-06-20": [
+"animal"
+],
+"nfk/2023-06-21": [
+"art",
+"school"
+],
+"nfk/2023-06-26": [
+"nature"
+],
+"nfk/2023-06-27": [
+"science"
+],
+"nfk/2023-06-28": [
+"school"
+],
+"nfk/2023-06-29": [
+"science",
+"animal"
+],
+"nfk/2023-06-30": [
+"animal"
+],
+"nfk/2023-08-30": [
+"nature",
+"tech"
+],
+"nfk/2023-08-31": [
+"animal"
+],
+"nfk/2023-09-01": [
+"art"
+],
+"nfk/2023-09-04": [
+"animal"
+],
+"nfk/2023-09-05": [
+"tech"
+],
+"nfk/2023-09-06": [
+"science"
+],
+"nfk/2023-09-07": [
+"sport",
+"health"
+],
+"nfk/2023-09-08": [
+"science",
+"nature"
+],
+"nfk/2023-09-11": [
+"health"
+],
+"nfk/2023-09-12": [
+"animal"
+],
+"nfk/2023-09-13": [
+"nature"
+],
+"nfk/2023-09-14": [
+"animal"
+],
+"nfk/2023-09-15": [
+"animal",
+"health"
+],
+"nfk/2023-09-18": [
+"art",
+"culture"
+],
+"nfk/2023-09-20": [
+"people",
+"travel"
+],
+"nfk/2023-09-21": [
+"school",
+"tech"
+],
+"nfk/2023-09-23": [
+"sport",
+"people"
+],
+"nfk/2023-09-25": [
+"animal"
+],
+"nfk/2023-09-26": [
+"animal"
+],
+"nfk/2023-09-28": [
+"school",
+"world"
+],
+"nfk/2023-09-29": [
+"animal"
+],
+"nfk/2023-10-02": [
+"nature",
+"people"
+],
+"nfk/2023-10-04": [
+"health",
+"travel"
+],
+"nfk/2023-10-05": [
+"culture"
+],
+"nfk/2023-10-06": [
+"people"
+],
+"nfk/2023-10-09": [
+"school",
+"money"
+],
+"nfk/2023-10-10": [
+"culture"
+],
+"nfk/2023-10-11": [
+"art",
+"money"
+],
+"nfk/2023-10-12": [
+"art",
+"money"
+],
+"nfk/2023-10-13": [
+"culture"
+],
+"nfk/2023-10-16": [
+"nature"
+],
+"nfk/2023-10-17": [
+"animal"
+],
+"nfk/2023-10-18": [
+"sport"
+],
+"nfk/2023-10-19": [
+"animal"
+],
+"nfk/2023-10-20": [
+"space"
+],
+"nfk/2023-10-23": [
+"school"
+],
+"nfk/2023-10-24": [
+"art"
+],
+"nfk/2023-10-25": [
+"science"
+],
+"nfk/2023-10-26": [
+"food",
+"animal"
+],
+"nfk/2023-10-27": [
+"health",
+"science"
+],
+"nfk/2023-10-30": [
+"science"
+],
+"nfk/2023-10-31": [
+"culture",
+"animal"
+],
+"nfk/2023-11-01": [
+"animal",
+"food"
+],
+"nfk/2023-11-02": [
+"space"
+],
+"nfk/2023-11-03": [
+"animal"
+],
+"nfk/2023-11-06": [
+"art"
+],
+"nfk/2023-11-07": [
+"school",
+"people"
+],
+"nfk/2023-11-08": [
+"safety",
+"nature"
+],
+"nfk/2023-11-09": [
+"nature",
+"people"
+],
+"nfk/2023-11-10": [
+"science"
+],
+"nfk/2023-11-13": [
+"animal",
+"safety"
+],
+"nfk/2023-11-14": [
+"animal"
+],
+"nfk/2023-11-15": [
+"animal",
+"art"
+],
+"nfk/2023-11-16": [
+"nature"
+],
+"nfk/2023-11-17": [
+"culture"
+],
+"nfk/2023-11-20": [
+"people"
+],
+"nfk/2023-11-21": [
+"people",
+"travel"
+],
+"nfk/2023-11-22": [
+"space"
+],
+"nfk/2023-11-23": [
+"animal",
+"science"
+],
+"nfk/2023-11-24": [
+"animal"
+],
+"nfk/2023-11-27": [
+"tech",
+"sport"
+],
+"nfk/2023-11-28": [
+"school",
+"people"
+],
+"nfk/2023-11-29": [
+"travel",
+"health"
+],
+"nfk/2023-11-30": [
+"animal"
+],
+"nfk/2023-12-01": [
+"people",
+"sport"
+],
+"nfk/2023-12-04": [
+"art"
+],
+"nfk/2023-12-05": [
+"people",
+"sport"
+],
+"nfk/2023-12-06": [
+"people",
+"safety"
+],
+"nfk/2023-12-07": [
+"animal"
+],
+"nfk/2023-12-08": [
+"space"
+],
+"nfk/2023-12-11": [
+"culture",
+"art"
+],
+"nfk/2023-12-12": [
+"animal",
+"culture"
+],
+"nfk/2023-12-13": [
+"people",
+"art"
+],
+"nfk/2023-12-14": [
+"animal"
+],
+"nfk/2023-12-15": [
+"travel",
+"tech"
+],
+"nfk/2023-12-18": [
+"animal",
+"travel"
+],
+"nfk/2023-12-19": [
+"science"
+],
+"nfk/2023-12-20": [
+"animal"
+],
+"nfk/2023-12-21": [
+"animal"
+],
+"nfk/2023-12-22": [
+"culture"
+],
+"nfk/2023-12-25": [
+"culture"
+],
+"nfk/2023-12-26": [
+"art",
+"people"
+],
+"nfk/2023-12-27": [
+"people",
+"money"
+],
+"nfk/2023-12-28": [
+"space"
+],
+"nfk/2023-12-29": [
+"culture"
+],
+"nfk/2024-01-02": [
+"culture"
+],
+"nfk/2024-01-03": [
+"food",
+"people"
+],
+"nfk/2024-01-04": [
+"science"
+],
+"nfk/2024-01-05": [
+"tech",
+"travel"
+],
+"nfk/2024-01-08": [
+"nature"
+],
+"nfk/2024-01-09": [
+"safety"
+],
+"nfk/2024-01-10": [
+"travel"
+],
+"nfk/2024-01-11": [
+"health"
+],
+"nfk/2024-01-15": [
+"school",
+"nature"
+],
+"nfk/2024-01-16": [
+"school"
+],
+"nfk/2024-01-17": [
+"animal"
+],
+"nfk/2024-01-18": [
+"animal"
+],
+"nfk/2024-01-19": [
+"animal"
+],
+"nfk/2024-02-16": [
+"tech",
+"food"
+],
+"nfk/2024-02-17": [
+"health",
+"science"
+],
+"nfk/2024-02-19": [
+"science"
+],
+"nfk/2024-02-20": [
+"food"
+],
+"nfk/2024-02-22": [
+"animal"
+],
+"nfk/2024-02-23": [
+"space",
+"science"
+],
+"nfk/2024-02-26": [
+"science"
+],
+"nfk/2024-02-27": [
+"travel",
+"nature"
+],
+"nfk/2024-02-28": [
+"art"
+],
+"nfk/2024-02-29": [
+"culture"
+],
+"nfk/2024-03-01": [
+"animal"
+],
+"nfk/2024-03-04": [
+"travel",
+"people"
+],
+"nfk/2024-03-05": [
+"animal"
+],
+"nfk/2024-03-06": [
+"food"
+],
+"nfk/2024-03-07": [
+"art"
+],
+"nfk/2024-03-08": [
+"culture",
+"animal"
+],
+"nfk/2024-03-11": [
+"animal"
+],
+"nfk/2024-03-12": [
+"sport",
+"nature"
+],
+"nfk/2024-03-13": [
+"animal",
+"nature"
+],
+"nfk/2024-03-14": [
+"animal"
+],
+"nfk/2024-03-15": [
+"animal"
+],
+"nfk/2024-03-18": [
+"science"
+],
+"nfk/2024-03-19": [
+"art"
+],
+"nfk/2024-03-20": [
+"art"
+],
+"nfk/2024-03-21": [
+"animal",
+"tech"
+],
+"nfk/2024-03-22": [
+"people"
+],
+"nfk/2024-03-25": [
+"people"
+],
+"nfk/2024-03-26": [
+"animal",
+"safety"
+],
+"nfk/2024-03-27": [
+"animal",
+"nature"
+],
+"nfk/2024-03-28": [
+"animal",
+"food"
+],
+"nfk/2024-03-29": [
+"animal",
+"safety"
+],
+"nfk/2024-04-01": [
+"people"
+],
+"nfk/2024-04-02": [
+"nature",
+"science"
+],
+"nfk/2024-04-03": [
+"money"
+],
+"nfk/2024-04-04": [
+"health"
+],
+"nfk/2024-04-05": [
+"safety"
+],
+"nfk/2024-04-08": [
+"safety"
+],
+"nfk/2024-04-09": [
+"sport"
+],
+"nfk/2024-04-10": [
+"tech",
+"science"
+],
+"nfk/2024-04-11": [
+"culture",
+"art"
+],
+"nfk/2024-04-12": [
+"space",
+"science"
+],
+"nfk/2024-04-15": [
+"animal",
+"food"
+],
+"nfk/2024-04-16": [
+"school",
+"tech"
+],
+"nfk/2024-04-17": [
+"animal",
+"travel"
+],
+"nfk/2024-04-18": [
+"animal",
+"travel"
+],
+"nfk/2024-04-19": [
+"art",
+"people"
+],
+"nfk/2024-04-22": [
+"nature",
+"tech"
+],
+"nfk/2024-04-23": [
+"nature",
+"science"
+],
+"nfk/2024-04-24": [
+"science",
+"animal"
+],
+"nfk/2024-04-25": [
+"space",
+"nature"
+],
+"nfk/2024-04-26": [
+"nature",
+"tech"
+],
+"nfk/2024-04-29": [
+"animal",
+"art"
+],
+"nfk/2024-04-30": [
+"nature",
+"school"
+],
+"nfk/2024-05-01": [
+"sport",
+"culture"
+],
+"nfk/2024-05-02": [
+"nature",
+"science"
+],
+"nfk/2024-05-03": [
+"space",
+"science"
+],
+"nfk/2024-05-06": [
+"health"
+],
+"nfk/2024-05-07": [
+"animal",
+"nature"
+],
+"nfk/2024-05-08": [
+"health",
+"tech"
+],
+"nfk/2024-05-09": [
+"art",
+"school"
+],
+"nfk/2024-05-10": [
+"school",
+"people"
+],
+"nfk/2024-05-13": [
+"food",
+"people"
+],
+"nfk/2024-05-14": [
+"animal",
+"nature"
+],
+"nfk/2024-05-15": [
+"sport",
+"travel"
+],
+"nfk/2024-05-16": [
+"animal",
+"money"
+],
+"nfk/2024-05-17": [
+"space",
+"science"
+],
+"nfk/2024-05-20": [
+"science"
+],
+"nfk/2024-05-21": [
+"art",
+"sport"
+],
+"nfk/2024-05-22": [
+"health"
+],
+"nfk/2024-05-23": [
+"animal",
+"art"
+],
+"nfk/2024-05-24": [
+"animal"
+],
+"nfk/2024-05-27": [
+"health",
+"people"
+],
+"nfk/2024-05-28": [
+"travel",
+"nature"
+],
+"nfk/2024-05-29": [
+"animal",
+"nature"
+],
+"nfk/2024-05-30": [
+"food",
+"school"
+],
+"nfk/2024-05-31": [
+"food",
+"nature"
+],
+"nfk/2024-06-03": [
+"space"
+],
+"nfk/2024-06-04": [
+"animal",
+"sport"
+],
+"nfk/2024-06-05": [
+"safety",
+"nature"
+],
+"nfk/2024-06-06": [
+"animal",
+"money"
+],
+"nfk/2024-06-07": [
+"art",
+"people"
+],
+"nfk/2024-06-10": [
+"sport",
+"culture"
+],
+"nfk/2024-06-11": [
+"people",
+"sport"
+],
+"nfk/2024-06-12": [
+"space",
+"safety"
+],
+"nfk/2024-06-14": [
+"animal"
+],
+"nfk/2024-06-17": [
+"school",
+"people"
+],
+"nfk/2024-06-18": [
+"safety",
+"animal"
+],
+"nfk/2024-06-19": [
+"money",
+"people"
+],
+"nfk/2024-06-20": [
+"sport",
+"nature"
+],
+"nfk/2024-06-21": [
+"safety",
+"people"
+],
+"nfk/2024-06-24": [
+"school",
+"health"
+],
+"nfk/2024-06-25": [
+"school",
+"tech"
+],
+"nfk/2024-06-26": [
+"world",
+"people"
+],
+"nfk/2024-06-27": [
+"animal",
+"nature"
+],
+"nfk/2024-06-28": [
+"nature",
+"science"
+],
+"nfk/2024-07-01": [
+"sport"
+],
+"nfk/2024-07-02": [
+"health",
+"sport"
+],
+"nfk/2024-07-03": [
+"space",
+"science"
+],
+"nfk/2024-07-04": [
+"science",
+"nature"
+],
+"nfk/2024-07-05": [
+"nature",
+"tech"
+],
+"nfk/2024-07-08": [
+"health",
+"school"
+],
+"nfk/2024-07-09": [
+"nature"
+],
+"nfk/2024-07-10": [
+"space",
+"tech"
+],
+"nfk/2024-07-11": [
+"nature",
+"money"
+],
+"nfk/2024-08-30": [
+"culture"
+],
+"nfk/2024-09-02": [
+"animal"
+],
+"nfk/2024-09-03": [
+"nature",
+"science"
+],
+"nfk/2024-09-04": [
+"health",
+"school"
+],
+"nfk/2024-09-05": [
+"food",
+"tech"
+],
+"nfk/2024-09-06": [
+"art",
+"people"
+],
+"nfk/2024-09-09": [
+"culture",
+"art"
+],
+"nfk/2024-09-10": [
+"nature",
+"tech"
+],
+"nfk/2024-09-11": [
+"world",
+"tech"
+],
+"nfk/2024-09-12": [
+"health",
+"school"
+],
+"nfk/2024-09-13": [
+"school",
+"food"
+],
+"nfk/2024-09-17": [
+"sport"
+],
+"nfk/2024-09-18": [
+"tech",
+"art"
+],
+"nfk/2024-09-23": [
+"animal",
+"safety"
+],
+"nfk/2024-09-24": [
+"science",
+"culture"
+],
+"nfk/2024-09-25": [
+"space",
+"travel"
+],
+"nfk/2024-09-26": [
+"animal",
+"food"
+],
+"nfk/2024-09-27": [
+"animal",
+"travel"
+],
+"nfk/2024-09-30": [
+"nature",
+"science"
+],
+"nfk/2024-10-01": [
+"people",
+"school"
+],
+"nfk/2024-10-02": [
+"tech",
+"travel"
+],
+"nfk/2024-10-04": [
+"health"
+],
+"nfk/2024-10-07": [
+"people",
+"school"
+],
+"nfk/2024-10-08": [
+"tech",
+"nature"
+],
+"nfk/2024-10-09": [
+"animal",
+"nature"
+],
+"nfk/2024-10-10": [
+"culture",
+"world"
+],
+"nfk/2024-10-11": [
+"sport",
+"art"
+],
+"nfk/2024-10-14": [
+"culture",
+"art"
+],
+"nfk/2024-10-15": [
+"sport",
+"school"
+],
+"nfk/2024-10-16": [
+"sport",
+"nature"
+],
+"nfk/2024-10-17": [
+"food",
+"nature"
+],
+"nfk/2024-10-18": [
+"nature",
+"people"
+],
+"nfk/2024-10-21": [
+"tech",
+"nature"
+],
+"nfk/2024-10-22": [
+"science"
+],
+"nfk/2024-10-23": [
+"people",
+"health"
+],
+"nfk/2024-10-24": [
+"art",
+"culture"
+],
+"nfk/2024-10-25": [
+"animal",
+"nature"
+],
+"nfk/2024-10-28": [
+"nature",
+"school"
+],
+"nfk/2024-10-29": [
+"food",
+"culture"
+],
+"nfk/2024-10-30": [
+"animal",
+"science"
+],
+"nfk/2024-10-31": [
+"culture",
+"food"
+],
+"nfk/2024-11-01": [
+"science",
+"health"
+],
+"nfk/2024-11-04": [
+"culture",
+"art"
+],
+"nfk/2024-11-05": [
+"animal",
+"money"
+],
+"nfk/2024-11-06": [
+"nature"
+],
+"nfk/2024-11-07": [
+"sport"
+],
+"nfk/2024-11-08": [
+"space",
+"tech"
+],
+"nfk/2024-11-12": [
+"tech",
+"science"
+],
+"nfk/2024-11-13": [
+"animal"
+],
+"nfk/2024-11-14": [
+"culture"
+],
+"nfk/2024-11-18": [
+"money",
+"travel"
+],
+"nfk/2024-11-19": [
+"tech",
+"health"
+],
+"nfk/2024-11-20": [
+"sport",
+"travel"
+],
+"nfk/2024-11-21": [
+"nature",
+"science"
+],
+"nfk/2024-11-22": [
+"animal",
+"science"
+],
+"nfk/2024-11-25": [
+"space",
+"science"
+],
+"nfk/2024-11-26": [
+"people",
+"culture"
+],
+"nfk/2024-11-27": [
+"animal"
+],
+"nfk/2024-11-28": [
+"travel",
+"money"
+],
+"nfk/2024-11-29": [
+"travel",
+"tech"
+],
+"nfk/2024-12-02": [
+"school",
+"people"
+],
+"nfk/2024-12-03": [
+"animal",
+"science"
+],
+"nfk/2024-12-04": [
+"animal",
+"science"
+],
+"nfk/2024-12-05": [
+"animal",
+"safety"
+],
+"nfk/2024-12-06": [
+"people"
+],
+"nfk/2024-12-09": [
+"art"
+],
+"nfk/2024-12-10": [
+"sport",
+"people"
+],
+"nfk/2024-12-11": [
+"animal",
+"health"
+],
+"nfk/2024-12-12": [
+"travel"
+],
+"nfk/2024-12-13": [
+"tech",
+"travel"
+],
+"nfk/2024-12-16": [
+"animal",
+"money"
+],
+"nfk/2024-12-17": [
+"animal",
+"nature"
+],
+"nfk/2024-12-18": [
+"food",
+"nature"
+],
+"nfk/2024-12-19": [
+"money",
+"art"
+],
+"nfk/2024-12-20": [
+"food",
+"culture"
+],
+"nfk/2024-12-23": [
+"animal",
+"travel"
+],
+"nfk/2024-12-24": [
+"sport",
+"people"
+],
+"nfk/2024-12-25": [
+"culture"
+],
+"nfk/2024-12-26": [
+"animal",
+"nature"
+],
+"nfk/2024-12-27": [
+"sport"
+],
+"nfk/2024-12-30": [
+"space"
+],
+"nfk/2024-12-31": [
+"travel",
+"tech"
+],
+"nfk/2025-01-01": [
+"culture"
+],
+"nfk/2025-01-02": [
+"culture"
+],
+"nfk/2025-01-03": [
+"food",
+"culture"
+],
+"nfk/2025-01-06": [
+"animal",
+"nature"
+],
+"nfk/2025-01-07": [
+"tech",
+"animal"
+],
+"nfk/2025-01-08": [
+"science",
+"school"
+],
+"nfk/2025-01-09": [
+"space",
+"food"
+],
+"nfk/2025-01-10": [
+"health"
+],
+"nfk/2025-01-13": [
+"nature",
+"art"
+],
+"nfk/2025-01-14": [
+"health",
+"science"
+],
+"nfk/2025-01-15": [
+"money",
+"science"
+],
+"nfk/2025-01-16": [
+"science",
+"nature"
+],
+"nfk/2025-01-20": [
+"animal"
+],
+"nfk/2025-02-11": [
+"art",
+"health"
+],
+"nfk/2025-02-12": [
+"money",
+"people"
+],
+"nfk/2025-02-13": [
+"nature",
+"food"
+],
+"nfk/2025-02-14": [
+"culture",
+"art"
+],
+"nfk/2025-02-17": [
+"food",
+"culture"
+],
+"nfk/2025-02-18": [
+"food",
+"culture"
+],
+"nfk/2025-02-19": [
+"animal",
+"nature"
+],
+"nfk/2025-02-20": [
+"food",
+"money"
+],
+"nfk/2025-02-21": [
+"animal",
+"safety"
+],
+"nfk/2025-02-24": [
+"art",
+"school"
+],
+"nfk/2025-02-25": [
+"nature",
+"science"
+],
+"nfk/2025-02-26": [
+"safety",
+"people"
+],
+"nfk/2025-02-27": [
+"travel"
+],
+"nfk/2025-02-28": [
+"health",
+"art"
+],
+"nfk/2025-03-03": [
+"animal",
+"nature"
+],
+"nfk/2025-03-04": [
+"people",
+"school"
+],
+"nfk/2025-03-05": [
+"food",
+"culture"
+],
+"nfk/2025-03-06": [
+"sport",
+"people"
+],
+"nfk/2025-03-07": [
+"science",
+"culture"
+],
+"nfk/2025-03-10": [
+"food",
+"money"
+],
+"nfk/2025-03-11": [
+"health",
+"school"
+],
+"nfk/2025-03-12": [
+"nature"
+],
+"nfk/2025-03-13": [
+"food",
+"travel"
+],
+"nfk/2025-03-14": [
+"safety",
+"food"
+],
+"nfk/2025-03-17": [
+"food",
+"money"
+],
+"nfk/2025-03-18": [
+"art",
+"science"
+],
+"nfk/2025-03-19": [
+"travel",
+"nature"
+],
+"nfk/2025-03-20": [
+"school",
+"culture"
+],
+"nfk/2025-03-21": [
+"safety",
+"animal"
+],
+"nfk/2025-03-24": [
+"health",
+"food"
+],
+"nfk/2025-03-25": [
+"animal",
+"nature"
+],
+"nfk/2025-03-27": [
+"school",
+"nature"
+],
+"nfk/2025-03-28": [
+"sport"
+],
+"nfk/2025-03-31": [
+"animal",
+"science"
+],
+"nfk/2025-04-01": [
+"culture",
+"people"
+],
+"nfk/2025-04-02": [
+"travel",
+"people"
+],
+"nfk/2025-04-03": [
+"nature",
+"money"
+],
+"nfk/2025-04-07": [
+"food",
+"art"
+],
+"nfk/2025-04-08": [
+"nature",
+"art"
+],
+"nfk/2025-04-09": [
+"tech",
+"health"
+],
+"nfk/2025-04-10": [
+"science",
+"culture"
+],
+"nfk/2025-04-11": [
+"tech",
+"safety"
+],
+"nfk/2025-04-14": [
+"animal",
+"nature"
+],
+"nfk/2025-04-15": [
+"tech"
+],
+"nfk/2025-04-16": [
+"art",
+"people"
+],
+"nfk/2025-04-17": [
+"nature",
+"school"
+],
+"nfk/2025-04-18": [
+"sport"
+],
+"nfk/2025-04-21": [
+"health"
+],
+"nfk/2025-04-22": [
+"animal",
+"money"
+],
+"nfk/2025-04-23": [
+"sport"
+],
+"nfk/2025-04-24": [
+"tech",
+"nature"
+],
+"nfk/2025-04-25": [
+"animal",
+"food"
+],
+"nfk/2025-04-28": [
+"nature",
+"money"
+],
+"nfk/2025-04-29": [
+"animal"
+],
+"nfk/2025-04-30": [
+"school",
+"sport"
+],
+"nfk/2025-05-01": [
+"art",
+"travel"
+],
+"nfk/2025-05-05": [
+"sport",
+"people"
+],
+"nfk/2025-05-06": [
+"animal"
+],
+"nfk/2025-05-07": [
+"art",
+"culture"
+],
+"nfk/2025-05-08": [
+"animal"
+],
+"nfk/2025-05-09": [
+"sport",
+"people"
+],
+"nfk/2025-05-12": [
+"animal",
+"health"
+],
+"nfk/2025-05-13": [
+"animal",
+"sport"
+],
+"nfk/2025-05-14": [
+"art",
+"food"
+],
+"nfk/2025-05-15": [
+"food",
+"nature"
+],
+"nfk/2025-05-16": [
+"art",
+"culture"
+],
+"nfk/2025-05-19": [
+"safety",
+"travel"
+],
+"nfk/2025-05-20": [
+"animal",
+"nature"
+],
+"nfk/2025-05-22": [
+"nature",
+"travel"
+],
+"nfk/2025-05-23": [
+"science",
+"nature"
+],
+"nfk/2025-05-26": [
+"travel",
+"people"
+],
+"nfk/2025-05-27": [
+"food",
+"people"
+],
+"nfk/2025-05-28": [
+"travel",
+"money"
+],
+"nfk/2025-05-29": [
+"tech",
+"nature"
+],
+"nfk/2025-06-02": [
+"space",
+"science"
+],
+"nfk/2025-06-03": [
+"safety",
+"travel"
+],
+"nfk/2025-06-04": [
+"nature",
+"science"
+],
+"nfk/2025-06-05": [
+"animal",
+"travel"
+],
+"nfk/2025-06-06": [
+"science",
+"world"
+],
+"nfk/2025-06-09": [
+"food",
+"culture"
+],
+"nfk/2025-06-10": [
+"school",
+"food"
+],
+"nfk/2025-06-12": [
+"school",
+"money"
+],
+"nfk/2025-06-13": [
+"nature",
+"animal"
+],
+"nfk/2025-06-16": [
+"space",
+"tech"
+],
+"nfk/2025-06-17": [
+"travel",
+"science"
+],
+"nfk/2025-06-18": [
+"tech",
+"school"
+],
+"nfk/2025-06-19": [
+"animal",
+"travel"
+],
+"nfk/2025-06-20": [
+"science",
+"sport"
+],
+"nfk/2025-06-23": [
+"culture"
+],
+"nfk/2025-06-24": [
+"sport",
+"culture"
+],
+"nfk/2025-06-25": [
+"animal",
+"nature"
+],
+"nfk/2025-06-27": [
+"culture",
+"sport"
+],
+"nfk/2025-06-30": [
+"space"
+],
+"nfk/2025-09-01": [
+"health",
+"school"
+],
+"nfk/2025-09-02": [
+"animal",
+"science"
+],
+"nfk/2025-09-03": [
+"safety",
+"people"
+],
+"nfk/2025-09-04": [
+"space",
+"science"
+],
+"nfk/2025-09-05": [
+"health"
+],
+"nfk/2025-09-08": [
+"tech",
+"school"
+],
+"nfk/2025-09-09": [
+"animal",
+"safety"
+],
+"nfk/2025-09-10": [
+"food",
+"nature"
+],
+"nfk/2025-09-11": [
+"animal",
+"money"
+],
+"nfk/2025-09-12": [
+"nature",
+"money"
+],
+"nfk/2025-09-15": [
+"nature"
+],
+"nfk/2025-09-16": [
+"culture",
+"food"
+],
+"nfk/2025-09-17": [
+"sport"
+],
+"nfk/2025-09-18": [
+"space",
+"science"
+],
+"nfk/2025-09-19": [
+"tech",
+"nature"
+],
+"nfk/2025-09-22": [
+"animal",
+"sport"
+],
+"nfk/2025-09-24": [
+"animal"
+],
+"nfk/2025-09-25": [
+"school",
+"people"
+],
+"nfk/2025-09-26": [
+"tech",
+"health"
+],
+"nfk/2025-09-30": [
+"space",
+"science"
+],
+"nfk/2025-10-01": [
+"travel"
+],
+"nfk/2025-10-02": [
+"space",
+"science"
+],
+"nfk/2025-10-03": [
+"travel",
+"people"
+],
+"nfk/2025-10-07": [
+"school",
+"money"
+],
+"nfk/2025-10-08": [
+"culture"
+],
+"nfk/2025-10-09": [
+"sport",
+"culture"
+],
+"nfk/2025-10-10": [
+"nature",
+"animal"
+],
+"nfk/2025-10-13": [
+"safety",
+"animal"
+],
+"nfk/2025-10-14": [
+"tech",
+"nature"
+],
+"nfk/2025-10-15": [
+"tech",
+"sport"
+],
+"nfk/2025-10-16": [
+"culture",
+"art"
+],
+"nfk/2025-10-17": [
+"travel",
+"safety"
+],
+"nfk/2025-10-20": [
+"school",
+"nature"
+],
+"nfk/2025-10-21": [
+"animal"
+],
+"nfk/2025-10-22": [
+"health",
+"food"
+],
+"nfk/2025-10-23": [
+"food",
+"tech"
+],
+"nfk/2025-10-24": [
+"travel",
+"art"
+],
+"nfk/2025-10-27": [
+"animal",
+"travel"
+],
+"nfk/2025-10-28": [
+"travel",
+"people"
+],
+"nfk/2025-10-29": [
+"people"
+],
+"nfk/2025-10-30": [
+"travel",
+"tech"
+],
+"nfk/2025-10-31": [
+"culture",
+"food"
+],
+"nfk/2025-11-03": [
+"animal",
+"food"
+],
+"nfk/2025-11-04": [
+"sport",
+"culture"
+],
+"nfk/2025-11-05": [
+"animal",
+"nature"
+],
+"nfk/2025-11-06": [
+"food",
+"culture"
+],
+"nfk/2025-11-07": [
+"food",
+"nature"
+],
+"nfk/2025-11-10": [
+"animal"
+],
+"nfk/2025-11-11": [
+"people",
+"health"
+],
+"nfk/2025-11-12": [
+"safety",
+"people"
+],
+"nfk/2025-11-13": [
+"food",
+"travel"
+],
+"nfk/2025-11-14": [
+"money",
+"food"
+],
+"nfk/2025-11-17": [
+"people",
+"travel"
+],
+"nfk/2025-11-18": [
+"science",
+"sport"
+],
+"nfk/2025-11-19": [
+"safety",
+"people"
+],
+"nfk/2025-11-20": [
+"animal"
+],
+"nfk/2025-11-21": [
+"food",
+"travel"
+],
+"nfk/2025-11-24": [
+"culture",
+"travel"
+],
+"nfk/2025-11-25": [
+"safety",
+"people"
+],
+"nfk/2025-11-26": [
+"animal",
+"nature"
+],
+"nfk/2025-11-27": [
+"school",
+"people"
+],
+"nfk/2025-11-28": [
+"art",
+"tech"
+],
+"nfk/2025-12-01": [
+"food",
+"travel"
+],
+"nfk/2025-12-02": [
+"safety",
+"people"
+],
+"nfk/2025-12-04": [
+"animal",
+"food"
+],
+"nfk/2025-12-05": [
+"school",
+"people"
+],
+"nfk/2025-12-08": [
+"health",
+"science"
+],
+"nfk/2025-12-09": [
+"safety",
+"money"
+],
+"nfk/2025-12-10": [
+"animal",
+"school"
+],
+"nfk/2025-12-11": [
+"tech",
+"health"
+],
+"nfk/2025-12-12": [
+"sport"
+],
+"nfk/2025-12-15": [
+"animal",
+"safety"
+],
+"nfk/2025-12-16": [
+"school",
+"culture"
+],
+"nfk/2025-12-17": [
+"animal"
+],
+"nfk/2025-12-18": [
+"school",
+"money"
+],
+"nfk/2025-12-19": [
+"nature",
+"science"
+],
+"nfk/2025-12-22": [
+"animal"
+],
+"nfk/2025-12-23": [
+"people",
+"sport"
+],
+"nfk/2025-12-24": [
+"animal",
+"nature"
+],
+"nfk/2025-12-25": [
+"people",
+"culture"
+],
+"nfk/2025-12-26": [
+"animal",
+"school"
+],
+"nfk/2025-12-29": [
+"safety",
+"health"
+],
+"nfk/2025-12-30": [
+"money",
+"food"
+],
+"nfk/2025-12-31": [
+"culture"
+],
+"nfk/2026-01-01": [
+"people"
+],
+"nfk/2026-01-02": [
+"school",
+"tech"
+],
+"nfk/2026-01-05": [
+"animal"
+],
+"nfk/2026-01-06": [
+"travel",
+"nature"
+],
+"nfk/2026-01-07": [
+"safety",
+"tech"
+],
+"nfk/2026-01-08": [
+"culture",
+"school"
+],
+"nfk/2026-01-09": [
+"safety"
+],
+"nfk/2026-01-12": [
+"animal"
+],
+"nfk/2026-01-13": [
+"sport",
+"people"
+],
+"nfk/2026-01-14": [
+"animal",
+"culture"
+],
+"nfk/2026-01-15": [
+"art",
+"tech"
+],
+"nfk/2026-01-16": [
+"tech",
+"animal"
+],
+"nfk/2026-01-19": [
+"people",
+"school"
+],
+"nfk/2026-01-20": [
+"animal",
+"science"
+],
+"nfk/2026-01-21": [
+"people",
+"school"
+],
+"nfk/2026-01-22": [
+"animal",
+"art"
+],
+"nfk/2026-01-23": [
+"nature",
+"people"
+],
+"nfk/2026-01-26": [
+"art",
+"people"
+],
+"nfk/2026-01-27": [
+"science",
+"nature"
+],
+"nfk/2026-01-28": [
+"safety",
+"people"
+],
+"nfk/2026-01-29": [
+"nature"
+],
+"nfk/2026-01-30": [
+"science",
+"money"
+],
+"nfk/2026-02-02": [
+"sport",
+"people"
+],
+"nfk/2026-02-03": [
+"tech",
+"school"
+],
+"nfk/2026-02-04": [
+"tech",
+"nature"
+],
+"nfk/2026-02-05": [
+"health",
+"tech"
+],
+"nfk/2026-02-06": [
+"tech",
+"culture"
+],
+"nfk/2026-02-09": [
+"animal",
+"sport"
+],
+"nfk/2026-02-10": [
+"people",
+"nature"
+],
+"nfk/2026-02-23": [
+"tech",
+"food"
+],
+"nfk/2026-02-24": [
+"people"
+],
+"nfk/2026-02-26": [
+"animal",
+"sport"
+],
+"nfk/2026-03-02": [
+"animal",
+"nature"
+],
+"nfk/2026-03-03": [
+"culture"
+],
+"nfk/2026-03-04": [
+"tech",
+"food"
+],
+"nfk/2026-03-05": [
+"people"
+],
+"nfk/2026-03-06": [
+"money",
+"world"
+],
+"nfk/2026-03-09": [
+"travel",
+"people"
+],
+"nfk/2026-03-10": [
+"animal",
+"art"
+],
+"nfk/2026-03-11": [
+"animal",
+"people"
+],
+"nfk/2026-03-12": [
+"animal"
+],
+"nfk/2026-03-13": [
+"money",
+"culture"
+],
+"nfk/2026-03-16": [
+"animal",
+"nature"
+],
+"nfk/2026-03-17": [
+"health",
+"food"
+],
+"nfk/2026-03-18": [
+"food",
+"culture"
+],
+"nfk/2026-03-19": [
+"tech",
+"animal"
+],
+"nfk/2026-03-20": [
+"money",
+"world"
+],
+"nfk/2026-03-23": [
+"nature",
+"safety"
+],
+"nfk/2026-03-24": [
+"tech",
+"school"
+],
+"nfk/2026-03-25": [
+"animal",
+"science"
+],
+"nfk/2026-03-26": [
+"animal",
+"travel"
+],
+"nfk/2026-03-27": [
+"culture",
+"school"
+],
+"nfk/2026-03-30": [
+"animal",
+"people"
+],
+"nfk/2026-03-31": [
+"travel",
+"culture"
+],
+"nfk/2026-04-01": [
+"animal",
+"nature"
+],
+"nfk/2026-04-02": [
+"health"
+],
+"nfk/2026-04-03": [
+"animal",
+"people"
+],
+"nfk/2026-04-06": [
+"animal",
+"food"
+],
+"nfk/2026-04-07": [
+"school",
+"food"
+],
+"nfk/2026-04-08": [
+"animal",
+"nature"
+],
+"nfk/2026-04-09": [
+"space"
+],
+"nfk/2026-04-10": [
+"people"
+],
+"nfk/2026-04-13": [
+"animal",
+"nature"
+],
+"nfk/2026-04-15": [
+"tech",
+"money"
+],
+"nfk/2026-04-16": [
+"food",
+"travel"
+],
+"nfk/2026-04-17": [
+"school",
+"nature"
+],
+"nfk/2026-04-20": [
+"space",
+"travel"
+],
+"nfk/2026-04-21": [
+"art",
+"people"
+],
+"nfk/2026-04-22": [
+"animal"
+],
+"nfk/2026-04-24": [
+"nature",
+"safety"
+],
+"nfk/2026-04-27": [
+"art",
+"school"
+],
+"nfk/2026-04-28": [
+"animal",
+"science"
+],
+"nfk/2026-04-29": [
+"food",
+"nature"
+],
+"nfk/2026-04-30": [
+"nature"
+],
+"nfk/2026-05-01": [
+"money",
+"culture"
+],
+"nfk/2026-05-04": [
+"food"
+],
+"nfk/2026-05-05": [
+"travel",
+"money"
+],
+"nfk/2026-05-06": [
+"animal"
+],
+"nfk/2026-05-07": [
+"travel",
+"culture"
+],
+"nfk/2026-05-08": [
+"culture",
+"travel"
+],
+"nfk/2026-05-11": [
+"tech"
+],
+"nfk/2026-05-12": [
+"science",
+"animal"
+],
+"nfk/2026-05-13": [
+"sport",
+"people"
+],
+"nfk/2026-05-14": [
+"school"
+],
+"nfk/2026-05-15": [
+"animal",
+"travel"
+],
+"nfk/2026-05-18": [
+"animal",
+"safety"
+],
+"nfk/2026-05-19": [
+"school",
+"money"
+],
+"nfk/2026-05-20": [
+"culture",
+"travel"
+],
+"nfk/2026-05-21": [
+"money",
+"science"
+],
+"nfk/2026-05-22": [
+"safety",
+"nature"
+],
+"nfk/2026-05-25": [
+"travel"
+],
+"nfk/2026-05-26": [
+"safety",
+"people"
+],
+"nfk/2026-05-27": [
+"culture",
+"safety"
+],
+"nfk/2026-05-28": [
+"animal"
+],
+"nfk/2026-05-29": [
+"travel",
+"people"
+],
+"nfk/2026-06-01": [
+"culture"
+],
+"nfk/2026-06-02": [
+"art",
+"nature"
+],
+"nfk/2026-06-04": [
+"money",
+"people"
+],
+"nfk/2026-06-05": [
+"space",
+"science"
+],
+"nfk/2026-06-08": [
+"animal"
+],
+"nfk/2026-06-09": [
+"animal",
+"science"
+],
+"nfk/2026-06-10": [
+"people",
+"nature"
+],
+"nfk/2026-06-11": [
+"animal"
+],
+"nfk/2026-06-12": [
+"sport",
+"food"
+],
+"nfk/2026-06-15": [
+"school",
+"culture"
+],
+"nfk/2026-06-16": [
+"nature",
+"art"
+],
+"nfk/2026-06-17": [
+"art",
+"safety"
+],
+"nfk/2026-06-18": [
+"animal",
+"people"
+],
+"nfk/2026-06-19": [
+"sport",
+"culture"
+],
+"nfk/2026-06-22": [
+"animal"
+],
+"nfk/2026-06-23": [
+"safety",
+"travel"
+],
+"nfk/2026-06-24": [
+"animal",
+"people"
+],
+"nfk/2026-06-25": [
+"art",
+"culture"
+],
+"nfk/2026-06-26": [
+"tech",
+"food"
+],
+"nfk/2026-06-29": [
+"animal",
+"travel"
+],
+"nfk/2026-06-30": [
+"people",
+"nature"
+],
+"nfk/2026-07-02": [
+"travel",
+"people"
+],
+"nfk/2026-07-03": [
+"safety",
+"travel"
+],
+"nfk/2026-07-06": [
+"health",
+"food"
+],
+"nfk/2026-07-07": [
+"science",
+"tech"
+],
+"nfk/2026-07-08": [
+"food",
+"people"
+],
+"nfk/2026-07-09": [
+"people",
+"health"
+],
+"nfk/2026-07-10": [
+"animal",
+"money"
+],
+"nfk/2026-07-13": [
+"culture"
+],
+"nfk/2026-07-14": [
+"culture",
+"food"
+],
+"nfk/2026-07-15": [
+"culture",
+"art"
+],
+"nfk/2026-07-16": [
+"sport"
+],
+"nfk/2026-07-17": [
+"art",
+"people"
+],
+"nfk/2026-07-21": [
+"nature",
+"travel"
+],
+"nfk/2026-07-22": [
+"sport",
+"people"
+],
+"nfk/2026-07-23": [
+"sport",
+"people"
+],
+"nfk/2026-07-24": [
+"sport"
+],
+"nfk/2026-07-27": [
+"safety",
+"nature"
+],
+"nfk/2026-07-28": [
+"nature",
+"sport"
+],
+"nfk/2026-08-31": [
+"travel",
+"people"
+],
+"nfk/2026-09-01": [
+"science",
+"nature"
+],
+"nfk/2026-09-03": [
+"people",
+"sport"
+],
+"nfk/2026-09-04": [
+"animal",
+"food"
+],
+"nfk/2026-09-07": [
+"culture"
+],
+"nfk/2026-09-08": [
+"safety",
+"people"
+],
+"nfk/2026-09-09": [
+"food",
+"culture"
+],
+"nfk/2026-09-10": [
+"tech",
+"science"
+],
+"nfk/2026-09-11": [
+"space",
+"health"
+],
+"nfk/2026-09-14": [
+"travel",
+"people"
+],
+"nfk/2026-09-15": [
+"animal",
+"travel"
+],
+"nfk/2026-09-16": [
+"science",
+"school"
+],
+"nfk/2026-09-17": [
+"animal"
+],
+"nfk/2026-09-18": [
+"travel"
+],
+"nfk/2026-09-21": [
+"animal",
+"travel"
+],
+"nfk/2026-09-22": [
+"tech",
+"nature"
+],
+"nfk/2026-09-23": [
+"food",
+"science"
+],
+"nfk/2026-09-24": [
+"culture",
+"school"
+],
+"nfk/2026-09-25": [
+"money",
+"tech"
+],
+"nfk/2026-09-28": [
+"travel",
+"people"
+],
+"nfk/2026-09-29": [
+"nature",
+"people"
+],
+"nfk/2026-09-30": [
+"animal",
+"science"
+],
+"nfk/2026-10-01": [
+"travel",
+"culture"
+],
+"nfk/2026-10-02": [
+"food",
+"culture"
+],
+"nfk/2026-10-05": [
+"food"
+],
+"nfk/2026-10-06": [
+"sport",
+"food"
+],
+"nfk/2026-10-07": [
+"culture",
+"money"
+],
+"nfk/2026-10-08": [
+"health",
+"nature"
+],
+"nfk/2026-10-09": [
+"animal",
+"safety"
+],
+"nfk/2026-10-12": [
+"tech",
+"food"
+],
+"nfk/2026-10-13": [
+"animal",
+"safety"
+],
+"nfk/2026-10-14": [
+"travel",
+"culture"
+],
+"nfk/2026-10-15": [
+"animal"
+],
+"nfk/2026-10-16": [
+"sport",
+"school"
+],
+"nfk/2026-10-19": [
+"food",
+"science"
+],
+"nfk/2026-10-20": [
+"sport",
+"culture"
+],
+"nfk/2026-10-21": [
+"money"
+],
+"nfk/2026-10-22": [
+"tech",
+"travel"
+],
+"nfk/2026-10-23": [
+"nature",
+"food"
+],
+"nfk/2026-10-26": [
+"money",
+"culture"
+],
+"nfk/2026-10-27": [
+"school",
+"money"
+],
+"nfk/2026-10-28": [
+"nature",
+"travel"
+],
+"nfk/2026-10-29": [
+"tech",
+"nature"
+],
+"nfk/2026-10-30": [
+"animal",
+"nature"
+],
+"nfk/2026-11-02": [
+"sport"
+],
+"nfk/2026-11-03": [
+"tech",
+"nature"
+],
+"nfk/2026-11-04": [
+"people",
+"school"
+],
+"nfk/2026-11-05": [
+"animal",
+"science"
+],
+"nfk/2026-11-06": [
+"animal",
+"culture"
+],
+"nfk/2026-11-09": [
+"school",
+"health"
+],
+"nfk/2026-11-10": [
+"safety",
+"people"
+],
+"nfk/2026-11-11": [
+"animal",
+"school"
+],
+"nfk/2026-11-12": [
+"people",
+"art"
+],
+"nfk/2026-11-13": [
+"animal"
+],
+"nfk/2026-11-16": [
+"culture",
+"food"
+],
+"nfk/2026-11-17": [
+"tech",
+"sport"
+],
+"nfk/2026-11-18": [
+"culture",
+"health"
+],
+"nfk/2026-11-19": [
+"science",
+"art"
+],
+"nfk/2026-11-20": [
+"animal",
+"science"
+],
+"nfk/2026-11-23": [
+"nature",
+"people"
+],
+"nfk/2026-11-24": [
+"space",
+"tech"
+],
+"nfk/2026-11-25": [
+"sport",
+"tech"
+],
+"nfk/2026-11-26": [
+"tech",
+"nature"
+],
+"nfk/2026-11-27": [
+"nature",
+"people"
+],
+"nfk/2026-11-30": [
+"animal",
+"nature"
+],
+"nfk/2026-12-01": [
+"food",
+"culture"
+],
+"nfk/2026-12-02": [
+"safety",
+"school"
+],
+"nfk/2026-12-03": [
+"people"
+],
+"nfk/2026-12-04": [
+"travel",
+"culture"
+],
+"nfk/2026-12-07": [
+"safety",
+"money"
+],
+"nfk/2026-12-08": [
+"travel",
+"sport"
+]
+}

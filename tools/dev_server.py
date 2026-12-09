@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""本機預覽：伺服 site/，並用本機的 bge-m3 模擬 /api/search（線上是 Cloudflare Workers AI）。
+"""本機預覽：伺服 site/，並用本機的 bge-m3 模擬 /api/search（線上是 Cloudflare Workers AI），
+/api/clip 模擬跟讀用的原音片段（線上是 functions/api/clip.js；這裡整個音檔抓下來照位元率切，只認 CBR）。
 用法：python3 tools/dev_server.py [port]"""
 import json, sys, urllib.parse
 from functools import partial
@@ -28,9 +29,37 @@ def as_query(q):  # 和 functions/api/search.js 的 asQuery 一樣
     return f"關於{q}的新聞" if re.search(r"[\u3400-\u9fff]", q) else f"news about {q}"
 
 
+MP3 = {}
+
+
+def clip(qs):
+    import urllib.request
+    show, d = qs["show"][0], qs["d"][0]
+    t0, t1 = float(qs["t0"][0]), float(qs["t1"][0])
+    src = json.loads((SITE / "data" / show / "ep" / f"{d}.json").read_text())["audio"]
+    if src not in MP3:
+        MP3[src] = urllib.request.urlopen(urllib.request.Request(src, headers={"User-Agent": "earbud-dev"})).read()
+    b = MP3[src]
+    i = 0
+    while not (b[i] == 0xFF and (b[i + 1] & 0xE0) == 0xE0):
+        i += 1
+    bps = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320][b[i + 2] >> 4] * 1000 / 8
+    a, e = max(0, t0 - 0.35), t1 + 0.35
+    o0, o1 = int(i + a * bps), int(i + e * bps)
+    return b[o0:o1], round((o0 - i) / bps, 3)
+
+
 class H(SimpleHTTPRequestHandler):
     def do_GET(self):
         u = urllib.parse.urlparse(self.path)
+        if u.path == "/api/clip":
+            body, start = clip(urllib.parse.parse_qs(u.query))
+            self.send_response(200)
+            self.send_header("content-type", "audio/mpeg")
+            self.send_header("x-clip-start", str(start))
+            self.end_headers()
+            self.wfile.write(body)
+            return
         if u.path != "/api/search":
             return super().do_GET()
         qs = urllib.parse.parse_qs(u.query)
