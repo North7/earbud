@@ -1381,7 +1381,7 @@ function update() {
   // 跟讀：原音播到這句結尾就停，換小朋友念
   if (sd.on && sd.ph === "listen" && cur_d === sd.d) { const s = sd.list[sd.i]; if (s && t >= s.e - .03) { au.pause(); sdListened(); } }
   // 單句重複：螢幕關掉、面板收起來也照樣重複
-  else if (st.rep && marksD === cur_d && marks.length) {
+  else if (!sd.on && st.rep && marksD === cur_d && marks.length) {
     if (lockSent < 0) lockSent = lockAt(t);
     const m = marks[lockSent];
     if (m && (t >= Math.min(m.e, D || 1e9) - .05 || t < m.t - 1.2)) { au.currentTime = m.t; }
@@ -1391,12 +1391,12 @@ function update() {
     $("#t-cur").textContent = fmt(t); $("#t-left").textContent = "-" + fmt(D - t);
     highlight(t);
   }
-  persist(false);
+  if (!sd.on) persist(false);  // 跟讀時播放位置會被拉來拉去，不算收聽進度
 }
 // 畫面在前景時每格由 tick() 更新；螢幕鎖了 requestAnimationFrame 會停，改靠 timeupdate
 au.addEventListener("timeupdate", () => { if (au.paused || document.hidden) update(); });
 // 切到背景就關麥克風（回來要錄時再開）
-document.addEventListener("visibilitychange", () => { if (document.hidden && sd.on) { if (sd.ph === "rec") sdStopRec(true), sdPhase("idle"); SP?.releaseMic(); } });
+document.addEventListener("visibilitychange", () => { if (document.hidden && sd.on && sd.ph !== "rec") SP?.releaseMic(); });
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) { persist(true); if (newVer) applyVer(); }
   else { if (!au.paused) tick(); if (newVer) applyVer(); else checkVer(true); }
@@ -1653,7 +1653,9 @@ function sentAt(t) {
 }
 let followUntil = 0;
 function highlight(t) {
-  if (!marks.length) return;
+  // 跟讀時字稿由跟讀自己捲（只亮正在練的那句）。開麥克風時 iPhone 會打斷播放器、播放位置可能跳掉，
+  // 不擋的話這裡會跟著播放位置把頁面捲走
+  if (!marks.length || sd.on) return;
   const i = markAt(t);
   if (i === activeMark) return;
   const prevEl = marks[activeMark]?.el;
@@ -1885,7 +1887,7 @@ async function sdEnter() {
   if (!d || !ep?.aligned) { toast("這一集還沒有句子時間，暫時不能跟讀"); return; }
   sd.list = sdSentences(ep);
   if (!sd.list.length) { toast("這一集沒有可以跟讀的句子"); return; }
-  sd.on = true; sd.d = d; sd.refs = new Map(); sd.last = null;
+  sd.on = true; sd.d = d; sd.refs = new Map(); sd.last = null; sd.tries = {}; sd.lastTot = {};
   if (!au.paused) au.pause();
   rateMenu(false);
   $("#sheet").classList.add("shadow");
@@ -1929,6 +1931,8 @@ window.addEventListener("online", () => { if (sd.on && sd.model === "none" && SP
 function sdExit(quiet) {
   if (!sd.on) return;
   sdStopRec(true); SP?.stopBuf(); SP?.releaseMic();
+  // 回到播放：從剛才練的那一句接著聽
+  const cur = sd.list[sd.i]; if (cur && cur_d === sd.d) au.currentTime = cur.t;
   if (sd.ph === "listen") au.pause();
   sd.on = false; sd.ph = "idle";
   au.playbackRate = au.defaultPlaybackRate = st.rate;
@@ -1999,6 +2003,8 @@ function sdPhase(ph, lab) {
 async function sdListen() {
   const s = sd.list[sd.i]; if (!s) return;
   SP?.stopBuf();
+  // 再念一次：上一次的分數卡先收掉，這次念完會長出新的
+  $$("#sh-in .fb").forEach(x => x.remove());
   sdPhase("listen");
   const rate = st.sd.slow ? .75 : 1;
   if (cur_d !== sd.d) await play(sd.d, {at: s.t}); else { seekTo(s.t); }
@@ -2109,6 +2115,9 @@ async function sdScore() {
     L.F = SP.feedback(words, user, ref?.res || null);
     const best = sdBest(), prev = best[s.k];
     L.prev = prev;
+    L.try = (sd.tries[L.i] = (sd.tries[L.i] || 0) + 1);
+    L.prevTry = sd.lastTot[L.i];
+    sd.lastTot[L.i] = L.F.total;
     if (prev == null || L.F.total > prev) { best[s.k] = L.F.total; save(true); sdBadges(); }
     sdPhase("done");
     sdCard(L.F);
@@ -2130,7 +2139,12 @@ function sdCard(F, failed) {
       ${failed ? `<div class="dl-btns"><button class="pri press" data-sp="dl">再試一次</button></div>` : ""}`;
   } else {
     const b = SP.band(F.total), cls = b === "low" ? "low" : b === "ok" ? "ok" : "";
-    const up = L.prev != null ? (F.total > L.prev ? `<span class="up">比上次多 ${F.total - L.prev} 分！</span>` : `<span class="up" style="color:var(--mt)">這句最高 ${L.prev} 分</span>`) : "";
+    // 同一次跟讀裡念第二次以上：寫第幾次、和上一次差幾分；再加上這句的最高分
+    let up = "";
+    if (L.prevTry != null) {
+      const d = F.total - L.prevTry;
+      up = `<span class="up"${d < 0 ? ' style="color:var(--mt)"' : ""}>第 ${L.try} 次：${d > 0 ? `比上一次多 ${d} 分！` : d < 0 ? `比上一次少 ${-d} 分` : "和上一次一樣"}${L.prev != null && L.prev > F.total ? `（這句最高 ${L.prev} 分）` : ""}</span>`;
+    } else if (L.prev != null) up = F.total > L.prev ? `<span class="up">比之前最高多 ${F.total - L.prev} 分！</span>` : `<span class="up" style="color:var(--mt)">這句最高 ${L.prev} 分</span>`;
     const sub = [["發音", F.pron], ["流暢", F.flu], ["語調", F.into], ["完整", F.complete < 100 ? F.complete : null]].filter(x => x[1] != null);
     h += `<div class="fb-top"><div class="fb-big ${cls}">${F.total}<small>分</small></div><div class="fb-v">${SP.verdict(F.total)}${up}</div></div>
       <div class="fb-sub">${sub.map(([k, v]) => `<div><b class="${v < 60 ? "low" : ""}">${v}</b><span>${k}</span></div>`).join("")}</div>
