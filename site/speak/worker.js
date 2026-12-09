@@ -296,8 +296,18 @@ async function analyze({pcm: raw, sr, words, full}) {
         alts[k] = midLL(E, T, V, A, B, S, k, {from: f, to: tt, start: i === 0});
       }
       alts[NP] = delLL(E, T, V, A, B, S, z, i, N);
+      // 念對的機率：念對、念成別的音、沒念，三種比。但「念成別的」「沒念」要明顯比念對更像才算：
+      // 模型是用美國人的朗讀訓練的，口音、語速、連音都會讓別的音的機率冒出來。
+      // 先驗上認定大部分音是念對的（別的音打 e^-3、沒念打 e^-4 的折扣）；
+      // 和旁邊同一個音連在一起時（help people 的 p）本來就會併成一個，沒念幾乎不算。
+      // 用 macOS 的英文語音（美、英、澳、印度口音）和故意念錯的句子校過：念對的字大多 80 分以上，念錯的字 50 分以下
+      const same = (i > 0 && seq[i - 1] === seq[i]) || (i < N - 1 && seq[i + 1] === seq[i]);
       let tot = base, bk = -1, bv = NEG;
-      for (let k = 0; k <= NP; k++) { if (alts[k] === NEG) continue; tot = lae(tot, alts[k]); if (alts[k] > bv) { bv = alts[k]; bk = k; } }
+      for (let k = 0; k <= NP; k++) {
+        if (alts[k] === NEG) continue;
+        tot = lae(tot, alts[k] - (k === NP ? (same ? 8 : 4) : 3));
+        if (alts[k] > bv) { bv = alts[k]; bk = k; }
+      }
       p.post = Math.exp(base - tot);
       p.alt = bk === NP ? "-" : PH[bk];
       p.gap = bv - base;  // >0：念成別的（或沒念）比念對更像
