@@ -633,6 +633,14 @@ def write_index(data, eps):
             if k:
                 row["k"] = k
         index.append(row)
+    # RSS 偶爾拿到快取的舊版（少了最新一集）：上一版清單有、這次 RSS 沒有的集數照留，集數不會從網站上消失
+    old = data / "index.json"
+    if old.exists():
+        seen = {r["d"] for r in index}
+        kept = [r for r in json.loads(old.read_text("utf-8"))["episodes"] if r["d"] not in seen]
+        if kept:
+            print(f"  RSS 少了 {len(kept)} 集（{', '.join(r['d'] for r in kept[:5])}），沿用上一版清單")
+            index = sorted(index + kept, key=lambda r: r["d"], reverse=True)
     (data / "index.json").write_text(json.dumps(
         {"updated": (datetime.utcnow() + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M"),
          "episodes": index}, ensure_ascii=False, separators=(",", ":")), "utf-8")
