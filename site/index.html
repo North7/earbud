@@ -1868,6 +1868,7 @@ function fly({t: src, a: art}) {
   const off = sY * $("#sheet").offsetHeight;  // 面板還在下面：目標要用它停好之後的位置
   const at = (el, b = el.getBoundingClientRect()) => ({x: b.left, y: b.top - off, w: b.width, h: b.height});
   const ease = "cubic-bezier(.22,1,.36,1)", dur = 540;
+  flyEnd = Date.now() + dur;
   const tgt = $("#sh-title"), a = src.getBoundingClientRect(), b = at(tgt), cs = getComputedStyle(tgt);
   const c = document.createElement("div");
   c.className = "fly"; c.textContent = tgt.textContent;
@@ -2094,7 +2095,11 @@ function showFollow(on) {
   if (on) { f.style.top = ($("#sh-body").getBoundingClientRect().bottom - 54) + "px"; f.lastElementChild.textContent = sd.on ? "回到正在練的句子" : "回到正在播的句子"; }
   f.classList.toggle("show", !!on);
 }
+let flyEnd = 0, flyT = 0;
 function scrollToEl(el) {
+  // 標題還在飛：先等它落到播放畫面上方，再捲到正在念的句子（不然標題區收起來，飛的東西會落空）
+  const wait = flyEnd - Date.now();
+  if (wait > 0) { clearTimeout(flyT); flyT = setTimeout(() => { const n = $("#sh-in .now"); if (n) scrollToEl(n); }, wait + 60); return; }
   const body = $("#sh-body");
   const r = el.getBoundingClientRect(), br = body.getBoundingClientRect();
   const target = body.scrollTop + (r.top - br.top) - br.height * .3;
