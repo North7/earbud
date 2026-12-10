@@ -262,7 +262,7 @@ body.playing .pp .i-pause{display:block}
 .back{height:40px;padding:0 10px 0 2px;margin-left:-6px;border-radius:99px;color:var(--fg);display:flex;align-items:center;gap:2px;font-size:14.5px;font-weight:600;flex:none}
 .back svg{width:19px;height:19px;color:var(--mt)}
 .sh-bar{position:relative}
-.sh-mini{position:absolute;left:96px;right:0;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .12s,transform .3s;pointer-events:none}
+.sh-mini{position:absolute;left:96px;right:48px;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .12s,transform .3s;pointer-events:none}
 /* 節目名和縮小的標題輪流出現（先淡出一個再淡入另一個），不會疊在一起 */
 .sh-src{transition:opacity .2s .12s}
 .fold{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s cubic-bezier(.3,1.15,.5,1),opacity .25s}
@@ -272,6 +272,9 @@ body.playing .pp .i-pause{display:block}
 .sheet.compact .sh-src{opacity:0;transition:opacity .12s}
 .sheet.compact .sh-mini{opacity:1;transform:none;pointer-events:auto;transition:opacity .2s .12s,transform .4s .12s cubic-bezier(.3,1.5,.5,1)}
 .sh-src{font-size:12.5px;font-weight:600;color:var(--acc-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sh-r{display:flex;align-items:center;gap:10px;min-width:0}
+.ib.sm{width:36px;height:36px;flex:none}
+.ib.sm svg{width:17px;height:17px}
 .seg{display:flex;gap:6px;margin-top:12px;align-items:center;transition:margin .45s cubic-bezier(.3,1.15,.5,1)}
 .seg button{height:34px;padding:0 13px;border-radius:99px;font-size:14px;font-weight:600;color:var(--mt);white-space:nowrap}
 .seg button b{font-family:var(--head);font-weight:800}
@@ -380,6 +383,10 @@ body.playing .pp .i-pause{display:block}
 .rates button{min-width:48px;height:40px;padding:0 8px;border-radius:99px;font:800 15px var(--head);color:var(--fg);transition:background .2s,color .2s}
 .rates button small{font-size:.75em;margin-left:1px;color:inherit;opacity:.7}
 .rates button.on{background:var(--acc);color:var(--on-acc)}
+#b-sleep #sleep-l{font-variant-numeric:tabular-nums}
+.sleeps{width:max-content}
+.sleeps button{min-width:44px;white-space:nowrap}
+.sleeps button.ep{font:700 13.5px var(--en);padding:0 12px}
 .rates .cap{align-self:center;font-size:11.5px;font-weight:700;color:var(--mt);padding:0 6px 0 10px;white-space:nowrap}
 @media (max-width:370px){.rates .cap{display:none}.rates button{min-width:0;padding:0 7px;font-size:14px}}
 .next-up{font-size:12px;color:var(--mt);text-align:center;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -832,7 +839,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <div class="grab"></div>
     <div class="sh-bar">
       <button class="back press" id="sh-close" aria-label="回到全部集數"><svg><use href="#i-back"/></svg>全部集數</button>
-      <span class="sh-src" id="sh-src"></span>
+      <span class="sh-r"><span class="sh-src" id="sh-src"></span><button class="ib sm press" id="sh-share" aria-label="分享這一集"><svg><use href="#i-share"/></svg></button></span>
       <button class="sh-mini" id="sh-mini" tabindex="-1"></button>
     </div>
     <div class="fold"><div>
@@ -856,6 +863,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
   <button class="follow" id="follow" style="bottom:auto;top:0"><svg><use href="#i-down"/></svg><span>回到正在播的句子</span></button>
   <div class="ctl">
     <div class="rates" id="rates" role="menu" aria-label="播放速度"><span class="cap">速度</span></div>
+    <div class="rates sleeps" id="sleeps" role="menu" aria-label="睡眠定時"><span class="cap">定時</span></div>
     <div class="pl">
     <div class="scrub" id="scrub"><div class="tr"><i id="sc-fill"></i></div><div class="kn" id="sc-kn"></div></div>
     <div class="times"><span id="t-cur">0:00</span><span id="t-left">-0:00</span></div>
@@ -869,6 +877,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <div class="opts-row">
       <button class="tg press" id="b-rep" aria-pressed="false"><svg><use href="#i-loop1"/></svg>單句重複</button>
       <button class="tg press" id="b-cont" aria-pressed="true"><svg><use href="#i-cont"/></svg>連續播放</button>
+      <button class="tg press" id="b-sleep" aria-pressed="false" aria-label="睡眠定時"><svg><use href="#i-moon"/></svg><span id="sleep-l">定時</span></button>
     </div>
     <div class="next-up" id="next-up"></div>
     </div>
@@ -1529,6 +1538,7 @@ au.addEventListener("ended", () => {
   if (sd.on) { if (sd.ph === "listen") sdListened(); return; }
   if (st.rep && marksD === d && marks[lockSent]) { au.currentTime = marks[lockSent].t; au.play(); return; } const p = prog(d); p.done = 1; p.t = 0; save(true);
   refreshRow(d); if (d === EPS[0]?.d) renderToday();
+  if (sleep.ep) { sleepOff(); toast("這一集播完了，晚安"); return; }
   const n = nextEp(d);
   if (st.cont && n) { toast(`接著播：${md(n)} ${epTitle(n).slice(0, 26)}`); play(n, {at: 0}).then(() => { if (sheetOpen && view_d === d) openSheet(n, true); }); }
 });
@@ -2037,7 +2047,7 @@ $("#b-pp").onclick = () => { if (view_d && view_d !== cur_d) play(view_d); else 
 $("#rates").insertAdjacentHTML("beforeend", RATES.map(r => `<button class="press" role="menuitemradio" data-r="${r}">${r}<small>×</small></button>`).join(""));
 function rateMenu(on) {
   $("#rates").classList.toggle("open", on); $("#b-rate").setAttribute("aria-expanded", on);
-  if (on) showFollow(false);
+  if (on) { showFollow(false); $("#sleeps")?.classList.remove("open"); }
   $$("#rates [data-r]").forEach(b => { const y = +b.dataset.r === st.rate; b.classList.toggle("on", y); b.setAttribute("aria-checked", y); });
 }
 $("#b-rate").onclick = ev => { ev.stopPropagation(); rateMenu(!$("#rates").classList.contains("open")); };
@@ -2048,6 +2058,68 @@ $("#rates").onclick = ev => {
   setTimeout(() => rateMenu(false), reduce ? 0 : 260);
 };
 document.addEventListener("click", () => { if ($("#rates").classList.contains("open")) rateMenu(false); });
+// 睡眠定時：10～45 分鐘後聲音慢慢變小再停，或「這集播完就停」（不接下一集）。只在這次打開有效，不記下來
+const SLEEP = [10, 20, 30, 45];
+const sleep = {end: 0, ep: false, iv: 0, fading: false};
+$("#sleeps").insertAdjacentHTML("beforeend", SLEEP.map(m => `<button class="press" role="menuitemradio" data-m="${m}">${m}<small>分</small></button>`).join("") +
+  `<button class="press ep" role="menuitemradio" data-m="ep">播完這集</button>`);
+function sleepLabel() {
+  const on = !!(sleep.end || sleep.ep);
+  $("#b-sleep").classList.toggle("on", on); $("#b-sleep").setAttribute("aria-pressed", on);
+  if (sleep.ep) $("#sleep-l").textContent = "播完停";
+  else if (sleep.end) { const r = Math.max(0, Math.ceil((sleep.end - Date.now()) / 1000)); $("#sleep-l").textContent = `${Math.floor(r / 60)}:${String(r % 60).padStart(2, "0")}`; }
+  else $("#sleep-l").textContent = "定時";
+}
+function sleepOff() { sleep.end = 0; sleep.ep = false; clearInterval(sleep.iv); if (!sleep.fading) au.volume = 1; sleepLabel(); }
+function sleepTick() {
+  sleepLabel();
+  if (!sleep.end || Date.now() < sleep.end || sleep.fading) return;
+  // 時間到：6 秒內聲音慢慢變小，再暫停，音量放回來
+  sleep.fading = true; clearInterval(sleep.iv);
+  const t0 = performance.now();
+  const step = now => {
+    const x = Math.min(1, (now - t0) / 6000);
+    au.volume = Math.max(0, 1 - x);
+    if (x < 1 && !au.paused) return requestAnimationFrame(step);
+    au.pause(); au.volume = 1; sleep.fading = false; sleepOff(); toast("定時到了，晚安");
+  };
+  requestAnimationFrame(step);
+}
+function sleepMenu(on) {
+  $("#sleeps").classList.toggle("open", on); $("#b-sleep").setAttribute("aria-expanded", on);
+  if (on) { showFollow(false); rateMenu(false); }
+  $$("#sleeps [data-m]").forEach(b => { const y = b.dataset.m === "ep" ? sleep.ep : !sleep.ep && sleep.m === +b.dataset.m && !!sleep.end; b.classList.toggle("on", y); b.setAttribute("aria-checked", y); });
+}
+$("#b-sleep").onclick = ev => {
+  ev.stopPropagation();
+  // 已經在定時：點一下就關掉；沒有：打開選單
+  if (sleep.end || sleep.ep) { sleepOff(); sleepMenu(false); toast("睡眠定時關了"); return; }
+  sleepMenu(!$("#sleeps").classList.contains("open"));
+};
+$("#sleeps").onclick = ev => {
+  ev.stopPropagation();
+  const b = ev.target.closest("[data-m]"); if (!b) return;
+  sleepOff();
+  if (b.dataset.m === "ep") { sleep.ep = true; toast("這一集播完就停，不接下一集"); }
+  else { sleep.m = +b.dataset.m; sleep.end = Date.now() + sleep.m * 60e3; sleep.iv = setInterval(sleepTick, 1000); toast(`${sleep.m} 分鐘後慢慢停下來`); }
+  sleepLabel(); sleepMenu(true);
+  setTimeout(() => sleepMenu(false), reduce ? 0 : 260);
+};
+document.addEventListener("click", () => { if ($("#sleeps").classList.contains("open")) sleepMenu(false); });
+
+// 分享這一集：連到這一集的網頁（貼到 LINE 會帶標題和摘要），手機用系統分享，電腦複製連結
+$("#sh-share").onclick = async () => {
+  const d = view_d || cur_d; if (!d) return;
+  const url = `${location.origin}/${d}`;
+  const title = `${epTitle(d)}｜${label(showOf(d))} ${md(d)}`;
+  if (navigator.share) {
+    try { await navigator.share({title, text: `${title}，在小耳朵聽`, url}); return; }
+    catch (e) { if (e.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(url); toast("連結複製好了，貼給朋友就能聽這一集"); }
+  catch { prompt("複製這個連結", url); }
+};
+
 $("#b-rep").onclick = () => {
   st.rep = !st.rep; save(true); lockSent = st.rep && marksD === cur_d ? lockAt(au.currentTime) : -1; updateCtl();
   toast(st.rep ? "單句重複：點一句就一直重複那一句" : "單句重複關了");
