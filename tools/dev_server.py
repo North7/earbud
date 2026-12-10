@@ -51,6 +51,14 @@ def clip(qs):
 
 
 class H(SimpleHTTPRequestHandler):
+    # /api/push、/api/err：線上存進 KV，本機只印出來看
+    def do_POST(self):
+        n = int(self.headers.get("content-length") or 0)
+        print(self.path, self.rfile.read(n)[:300].decode("utf-8", "replace"), flush=True)
+        self.send_response(204)
+        self.end_headers()
+    do_DELETE = do_POST
+
     def do_GET(self):
         u = urllib.parse.urlparse(self.path)
         if u.path == "/api/clip":
@@ -60,6 +68,24 @@ class H(SimpleHTTPRequestHandler):
             self.send_header("x-clip-start", str(start))
             self.end_headers()
             self.wfile.write(body)
+            return
+        if u.path == "/api/audio":  # 線上是 functions/api/audio.js：離線收聽下載整集
+            qs = urllib.parse.parse_qs(u.query)
+            show, d = qs["show"][0], qs["d"][0]
+            src = next(e["a"] for e in json.loads((SITE / "data" / show / "index.json").read_text())["episodes"] if e["d"] == d)
+            if src not in MP3:
+                MP3[src] = urllib.request.urlopen(urllib.request.Request(src, headers={"User-Agent": "earbud-dev"})).read()
+            self.send_response(200)
+            self.send_header("content-type", "audio/mpeg")
+            self.send_header("content-length", str(len(MP3[src])))
+            self.end_headers()
+            self.wfile.write(MP3[src])
+            return
+        if u.path == "/api/push":
+            self.send_response(200)
+            self.send_header("content-type", "application/json")
+            self.end_headers()
+            self.wfile.write(b'{"ready": true}')
             return
         if u.path == "/api/say":
             w = urllib.parse.parse_qs(u.query).get("w", [""])[0][:240]

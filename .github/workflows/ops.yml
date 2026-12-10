@@ -1,0 +1,60 @@
+name: Deploy earbud-ops
+
+# Cloudflare 上的定時小程式（ops/worker.js）：準時觸發每日更新、發每天的提醒、出狀況開 issue。
+# 需要倉庫 Secrets：
+#   CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID（已經有；Token 要另外加 Workers Scripts › Edit、Workers KV Storage › Edit）
+#   OPS_GH_TOKEN：GitHub fine-grained token，只給這個 repo 的 Actions（寫）和 Issues（寫）
+#   VAPID_JWK：推播簽名用的私鑰（JWK）；公鑰寫在 site/index.html 的 VAPID
+#   OPS_KEY：手動檢查 /run 用的通關字串（隨便一串）
+
+on:
+  push:
+    branches: [main]
+    paths: ["ops/**", ".github/workflows/ops.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 準備 KV（earbud-ops，沒有就建立）
+        id: kv
+        run: |
+          API="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/storage/kv/namespaces"
+          AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          ID=$(curl -sS "$API?per_page=100" -H "$AUTH" | python3 -c 'import sys,json; r=json.load(sys.stdin); print(next((x["id"] for x in (r.get("result") or []) if x["title"]=="earbud-ops"),""))')
+          if [ -z "$ID" ]; then
+            ID=$(curl -sS -X POST "$API" -H "$AUTH" -H "Content-Type: application/json" --data '{"title":"earbud-ops"}' | python3 -c 'import sys,json; r=json.load(sys.stdin); print((r.get("result") or {}).get("id",""))')
+          fi
+          [ -n "$ID" ] || { echo "建不了 KV：Token 要加 Workers KV Storage › Edit"; exit 1; }
+          sed -i "s/__KV_ID__/$ID/" ops/wrangler.toml
+          echo "KV $ID"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 部署
+        working-directory: ops
+        run: npx -y wrangler@4 deploy
+
+      - name: 設定 secrets
+        working-directory: ops
+        env:
+          GH_TOKEN_V: ${{ secrets.OPS_GH_TOKEN }}
+          VAPID_V: ${{ secrets.VAPID_JWK }}
+          OPS_KEY_V: ${{ secrets.OPS_KEY }}
+        run: |
+          put() { if [ -n "$2" ]; then printf %s "$2" | npx -y wrangler@4 secret put "$1"; else echo "$1 沒設定，略過"; fi; }
+          put GH_TOKEN "$GH_TOKEN_V"
+          put VAPID_JWK "$VAPID_V"
+          put OPS_KEY "$OPS_KEY_V"

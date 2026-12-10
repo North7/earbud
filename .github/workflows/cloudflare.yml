@@ -90,6 +90,15 @@ jobs:
           echo "{\"v\":\"$V\"}" > site/version.json
           echo "版本 $V"
 
+      # 推播訂閱、錯誤回報存在 KV（earbud-ops，由 ops.yml 建立）；找得到就綁給網站的 functions，找不到就先不綁
+      - name: 綁 KV
+        if: env.HAS_TOKEN == 'true'
+        continue-on-error: true
+        run: |
+          ID=$(curl -sS "https://api.cloudflare.com/client/v4/accounts/${{ secrets.CLOUDFLARE_ACCOUNT_ID }}/storage/kv/namespaces?per_page=100" \
+            -H "Authorization: Bearer ${{ secrets.CLOUDFLARE_API_TOKEN }}" | python3 -c 'import sys,json; r=json.load(sys.stdin); print(next((x["id"] for x in (r.get("result") or []) if x["title"]=="earbud-ops"),""))')
+          if [ -n "$ID" ]; then printf '\n[[kv_namespaces]]\nbinding = "OPS"\nid = "%s"\n' "$ID" >> wrangler.toml; echo "KV $ID"; else echo "還沒有 KV，先不綁"; fi
+
       - name: 部署
         if: env.HAS_TOKEN == 'true'
         uses: cloudflare/wrangler-action@v3

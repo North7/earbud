@@ -1,0 +1,13 @@
+# earbud-ops：每 30 分鐘醒來一次的 Cloudflare Worker（見 worker.js）。由 .github/workflows/ops.yml 部署，
+# KV 的 id 部署時才填進來（和網站 functions 共用同一個 KV：earbud-ops）。
+name = "earbud-ops"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+[[kv_namespaces]]
+binding = "OPS"
+id = "__KV_ID__"

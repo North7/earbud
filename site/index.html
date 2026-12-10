@@ -368,6 +368,16 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .sh-r{display:flex;align-items:center;gap:10px;min-width:0}
 .ib.sm{width:36px;height:36px;flex:none}
 .ib.sm svg{width:17px;height:17px}
+/* 離線收聽：下載時外圈是進度，下載好變成綠色打勾 */
+#sh-dl{position:relative}
+#sh-dl .ring{position:absolute;inset:-1px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--dp,0) * 1%),transparent 0);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 2.5px),#000 0);mask:radial-gradient(farthest-side,transparent calc(100% - 2.5px),#000 0);opacity:0;transition:opacity .2s}
+#sh-dl.ing .ring{opacity:1}
+#sh-dl.ing svg{animation:dl-bob 1s ease-in-out infinite}
+@keyframes dl-bob{50%{transform:translateY(2px)}}
+#sh-dl.ok{color:var(--acc-ink);background:var(--hi)}
+#sh-dl.arm{color:var(--bad)}
+.row .m .dl{display:inline-flex;color:var(--acc-ink)}
+.row .m .dl svg{width:13px;height:13px}
 .seg{display:flex;gap:6px;margin-top:12px;align-items:center;transition:margin .45s cubic-bezier(.3,1.15,.5,1)}
 .seg button{height:34px;padding:0 13px;border-radius:99px;font-size:var(--f3);font-weight:600;color:var(--mt);white-space:nowrap}
 .seg button b{font-family:var(--head);font-weight:800}
@@ -689,6 +699,15 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .a2hs .tx span{display:block;font-size:var(--f2);color:var(--mt)}
 .a2hs .go{flex:none;height:36px;padding:0 14px;border-radius:99px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:var(--f3);display:flex;align-items:center;gap:4px}
 .a2hs .go svg{width:16px;height:16px;transform:rotate(180deg)}
+/* 每天的提醒：和「放到手機桌面」同一種條；圖示的鈴鐺輕輕晃一下 */
+.nt .ic{display:grid;place-items:center;background:var(--card);color:var(--acc-ink);box-shadow:none}
+.nt .ic svg{width:19px;height:19px;transform-origin:50% 15%;animation:bell 2.4s 1s ease-in-out 2}
+@keyframes bell{0%,30%,100%{transform:none}5%{transform:rotate(16deg)}12%{transform:rotate(-13deg)}19%{transform:rotate(8deg)}25%{transform:rotate(-4deg)}}
+.nt .ntx{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--mt);flex:none}
+.nt .ntx svg{width:15px;height:15px}
+.nt-set{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.nt-set button{height:34px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:700;font-size:var(--f3);color:var(--mt)}
+.nt-set button.on{background:var(--fg);border-color:var(--fg);color:var(--bg)}
 .guide-scrim{position:fixed;inset:0;z-index:50;background:rgba(10,10,12,.42);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .guide-scrim.open{opacity:1;visibility:visible}
 .guide{position:fixed;left:50%;bottom:0;z-index:51;width:min(100%,520px);max-height:92svh;overflow-y:auto;background:var(--card);border-radius:28px 28px 0 0;padding:10px 22px calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,105%);visibility:hidden;transition:transform .55s cubic-bezier(.3,1.25,.5,1),visibility .55s}
@@ -859,7 +878,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
   .sh-top{touch-action:auto;padding-top:14px}
   .sh-bar{justify-content:flex-end}
   footer{padding-bottom:60px}
-  .row.viewing{background:linear-gradient(90deg,var(--hi),transparent 80%);border-radius:16px;border-bottom-color:transparent;margin:0 calc(var(--pad)*-1);padding-left:var(--pad);padding-right:var(--pad)}
+  .row.viewing{width:auto;background:linear-gradient(90deg,var(--hi),transparent 80%);border-radius:16px;border-bottom-color:transparent;margin:0 calc(var(--pad)*-1);padding-left:var(--pad);padding-right:var(--pad)}
 }
 </style>
 </head>
@@ -889,6 +908,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <symbol id="i-more" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></g></symbol>
     <symbol id="i-kebab" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></g></symbol>
     <symbol id="i-say" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18.3 6.5a8 8 0 0 1 0 11"/></g></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 21h4"/></g></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></g></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><path d="M9 8h6M9 11.5h4"/></g></symbol>
@@ -946,6 +966,12 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <span class="tx"><b>放到手機桌面</b></span>
     <span class="go">怎麼放<svg><use href="#i-back"/></svg></span>
   </button>
+  <div class="a2hs nt" id="nt" hidden>
+    <span class="ic"><svg><use href="#i-bell"/></svg></span>
+    <span class="tx"><b>新的一集到了提醒我</b></span>
+    <button class="go press" id="nt-on" type="button">開啟</button>
+    <button class="ntx press" id="nt-x" type="button" aria-label="不用了"><svg><use href="#i-x"/></svg></button>
+  </div>
 
   <button class="wbh press" id="wbh" hidden>
     <span class="ic"><svg><use href="#i-book"/></svg></span>
@@ -962,6 +988,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
       <button class="chip" data-f="todo"><svg><use href="#i-half"/></svg>還沒聽完</button>
       <button class="chip" data-f="done"><svg><use href="#i-ok"/></svg>聽完的</button>
       <button class="chip" data-f="text"><svg><use href="#i-doc"/></svg>有字稿</button>
+      <button class="chip" data-f="dl" hidden><svg><use href="#i-dl"/></svg>已下載</button>
     </div></div>
     <div class="chips-w"><div class="chips" id="topics"></div></div>
     <div class="lv-note" id="lv-note" hidden></div>
@@ -1001,7 +1028,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <div class="grab"></div>
     <div class="sh-bar">
       <button class="back press" id="sh-close" aria-label="回到全部集數"><svg><use href="#i-back"/></svg>全部集數</button>
-      <span class="sh-r"><span class="sh-src" id="sh-src"></span><button class="ib sm press" id="sh-share" aria-label="分享這一集"><svg><use href="#i-share"/></svg></button></span>
+      <span class="sh-r"><span class="sh-src" id="sh-src"></span><button class="ib sm press" id="sh-dl" aria-label="下載這集，沒網路也能聽"><svg><use href="#i-dl"/></svg><i class="ring"></i></button><button class="ib sm press" id="sh-share" aria-label="分享這一集"><svg><use href="#i-share"/></svg></button></span>
       <button class="sh-mini" id="sh-mini" tabindex="-1"></button>
     </div>
     <div class="fold"><div>
@@ -1081,6 +1108,19 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
 <script>
 (() => {
 "use strict";
+/* 出錯自動回報到 /api/err（一個頁面最多 5 筆，同樣的只送一次；本機預覽不送） */
+{
+  const seen = new Set(); let n = 0;
+  const send = (m, s, l, c, st) => {
+    if (location.hostname === "localhost" || n >= 5 || !m) return;
+    const k = m + s + l; if (seen.has(k)) return; seen.add(k); n++;
+    try { navigator.sendBeacon("/api/err", new Blob([JSON.stringify({m, s, l, c, st, v: BUILD, p: location.hash.slice(0, 40)})], {type: "application/json"})); } catch (e) {
+      try { navigator.sendBeacon("/api/err", new Blob([JSON.stringify({m, s, l, c, st, p: location.hash.slice(0, 40)})], {type: "application/json"})); } catch (e2) {}
+    }
+  };
+  addEventListener("error", ev => send(ev.message, ev.filename, ev.lineno, ev.colno, ev.error?.stack));
+  addEventListener("unhandledrejection", ev => { const r = ev.reason; send(String(r?.message || r || "").slice(0, 300), "", 0, 0, r?.stack); });
+}
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const au = $("#au");
@@ -1215,7 +1255,7 @@ async function switchShow(sid) {
   if (!reduce) await Promise.all(els.map(el => el.animate(
     [{opacity: 1, transform: "none"}, {opacity: 0, transform: `translateX(${-dir * 24}px)`}],
     {duration: 150, easing: "ease-in", fill: "forwards"}).finished));
-  SHOW = sid; st.show = sid; save(true);
+  SHOW = sid; st.show = sid; save(true); ntResync();
   EPS = EPS_BY[sid] || [];
   FT = null; ftLoad = null; sem = {q: null, show: null, r: null};
   query = ""; $("#q").value = ""; $("#search").classList.remove("has");
@@ -1399,6 +1439,7 @@ function passFilter(e) {
   if (filter === "todo" && p.done) return false;
   if (filter === "done" && !p.done) return false;
   if (filter === "text" && !e.n) return false;
+  if (filter === "dl" && !dlUrl[e.d]) return false;
   if (level && e.lv !== level) return false;
   if (topic != null && !(e.tp || []).includes(topic)) return false;
   return true;
@@ -1508,7 +1549,7 @@ function rowHTML(e) {
   const where = [p.done ? "聽完了" : pct > 2 ? `剩 ${mins(e.s - p.t)}` : e.s ? mins(e.s) : "", e.n ? "" : "只有音檔"].filter(Boolean).join(" · ");
   const isNew = e === EPS[0];
   return `<div class="row${cur ? " playing" : ""}${p.done ? " fin" : ""}${justDone === e.d ? " just" : ""}${desk() && view_d === e.d ? " viewing" : ""}" data-d="${e.d}" role="button" tabindex="0">
-    <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)}<span class="wk"> ${wd(e.d)}</span></span>${e.lv ? `<span>·</span>${lvHTML(e)}` : ""}${where ? `<span>· ${where}</span>` : ""}</div>
+    <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)}<span class="wk"> ${wd(e.d)}</span></span>${e.lv ? `<span>·</span>${lvHTML(e)}` : ""}${where ? `<span>· ${where}</span>` : ""}${dlUrl[e.d] ? `<span class="dl" title="已下載，沒網路也能聽"><svg><use href="#i-dl"/></svg></span>` : ""}</div>
     <div class="t">${esc(e.t)}</div>
     ${hits.get(e.d)?.snip ? `<div class="z hit">${snippetHTML(hits.get(e.d).snip, e)}</div>` : hits.get(e.d)?.sem ? `<div class="z hit"><span class="where">意思相近</span>${esc(e.zh || "")}</div>` : e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}
     <span class="pr press${on ? " now" : ""}" data-play="${e.d}" role="button" aria-label="${on ? "暫停" : p.t > 5 && !p.done ? "繼續播" : "播放"}" style="--pc:${p.done ? 100 : pct}">${on ? `<span class="eq"><i></i><i></i><i></i></span>` : `<svg><use href="#${p.done ? "i-tick" : "i-play"}"/></svg>`}</span>
@@ -1651,7 +1692,7 @@ async function play(d, opt = {}) {
   if (cur_d !== d) {
     const prev = cur_d;
     cur_d = d; st.last = d;
-    au.src = e.a;
+    au.src = dlUrl[d] || e.a;  // 下載過的直接從手機裡播，不用網路
     au.playbackRate = st.rate;
     const p = st.p[d] || {};
     const at = opt.at ?? (p.t > 5 && !p.done ? p.t - 1.5 : 0);
@@ -1666,6 +1707,136 @@ async function play(d, opt = {}) {
   if (opt.open) openSheet(d);
 }
 function toggle() { if (!cur_d) return play(EPS[0].d); au.paused ? au.play().catch(() => {}) : au.pause(); }
+
+/* ---------- 離線收聽 ----------
+   播放畫面右上的下載鈕：整集音檔經過 /api/audio 存進這支手機（Cache Storage "earbud-audio"），
+   字稿和時間軸由 service worker 順便留一份。之後播這集都直接讀手機裡的，沒網路也能聽。 */
+const AUD = "earbud-audio", dlKey = d => `/offline/${d}.mp3`, dlUrl = {}, dlBusy = {};
+let dlArm = 0;
+async function dlInit() {
+  if (!("caches" in window)) { $("#sh-dl").hidden = true; return; }
+  try {
+    const c = await caches.open(AUD);
+    for (const r of await c.keys()) {
+      const d = decodeURIComponent(new URL(r.url).pathname.slice(9, -4));
+      if (!BY[d]) { c.delete(r); continue; }
+      dlUrl[d] = URL.createObjectURL(await (await c.match(r)).blob());
+    }
+  } catch (e) {}
+  dlChip();
+  if (!Object.keys(dlUrl).length) return;
+  renderList();
+  // 上次聽到一半的那集如果下載過，迷你播放條改成從手機裡播
+  if (cur_d && dlUrl[cur_d] && au.paused && !au.played.length) { au.src = dlUrl[cur_d]; au.playbackRate = st.rate; }
+}
+function dlChip() { $('#filters [data-f="dl"]').hidden = !Object.keys(dlUrl).length; chipEdges(); }
+function dlSync() {
+  const b = $("#sh-dl"), d = view_d; if (!b || !d) return;
+  const ok = !!dlUrl[d], ing = d in dlBusy;
+  b.classList.toggle("ok", ok); b.classList.toggle("ing", ing); b.classList.toggle("arm", ok && dlArm > Date.now());
+  b.style.setProperty("--dp", (dlBusy[d] || 0).toFixed(1));
+  b.querySelector("use").setAttribute("href", ok ? "#i-tick" : "#i-dl");
+  b.setAttribute("aria-label", ing ? "下載中" : ok ? "已下載，沒網路也能聽（再按兩下從手機刪掉）" : "下載這集，沒網路也能聽");
+}
+async function dlEp(d) {
+  dlBusy[d] = 0; dlSync();
+  try {
+    const r = await fetch(`/api/audio?show=${sidOf(d)}&d=${dateOf(d)}`);
+    if (!r.ok || !r.body) throw new Error(r.status);
+    const total = +r.headers.get("content-length") || (BY[d].s || 300) * 16000;
+    const rd = r.body.getReader(), parts = []; let got = 0;
+    for (;;) {
+      const {done, value} = await rd.read(); if (done) break;
+      parts.push(value); got += value.length;
+      dlBusy[d] = Math.min(99, got / total * 100); if (view_d === d) dlSync();
+    }
+    const blob = new Blob(parts, {type: "audio/mpeg"});
+    await (await caches.open(AUD)).put(dlKey(d), new Response(blob, {headers: {"content-type": "audio/mpeg"}}));
+    dlUrl[d] = URL.createObjectURL(blob);
+    // 字稿、時間軸、跟讀的音標也拿一次，service worker 會留一份
+    loadEp(d).catch(() => {}); fetch(`data/${sidOf(d)}/ph/${dateOf(d)}.json`).catch(() => {});
+    toast("下載好了，沒網路也能聽", CHECK_I); buzz(10);
+  } catch (e) {
+    toast(navigator.onLine ? "下載失敗，等一下再試試看" : "現在沒有網路，連上網再下載");
+  }
+  delete dlBusy[d]; dlSync(); dlChip(); refreshRow(d);
+}
+async function dlRemove(d) {
+  try { await (await caches.open(AUD)).delete(dlKey(d)); } catch (e) {}
+  if (cur_d !== d) URL.revokeObjectURL(dlUrl[d]);
+  delete dlUrl[d]; dlArm = 0;
+  dlSync(); dlChip(); refreshRow(d);
+  if (filter === "dl") renderList();
+  toast("已經從這支手機刪掉");
+}
+$("#sh-dl").onclick = () => {
+  const d = view_d; if (!d || d in dlBusy) return;
+  if (!dlUrl[d]) return dlEp(d);
+  // 刪掉要按兩下：第一下先變紅提醒
+  if (dlArm > Date.now()) return dlRemove(d);
+  dlArm = Date.now() + 3000; dlSync(); toast("再按一下，就從這支手機刪掉");
+  setTimeout(dlSync, 3100);
+};
+addEventListener("offline", () => toast(Object.keys(dlUrl).length ? "沒有網路了：下載過的集數照樣能聽" : "沒有網路了：聽過、看過的頁面還在"));
+
+/* service worker：離線、每天的提醒。點通知時如果 App 已經開著，就在原地打開那一集 */
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  navigator.serviceWorker.addEventListener("message", ev => {
+    const h = ev.data?.open && decodeURIComponent(new URL(ev.data.open).hash.slice(1));
+    if (h && BY[h]) openSheet(h);
+  });
+}
+
+/* ---------- 每天的提醒（推播） ----------
+   iPhone 要先放到桌面、從桌面打開才收得到；Android、電腦的瀏覽器直接可以。
+   訂閱資料送到 /api/push，ops/worker.js 照選的時間（早上 7 點／傍晚 6 點）在有新集數的日子發。 */
+const VAPID = "BFaIpGsDtvppYiFZWDmy7FVUWhbRF7XbXbTZwMVTwbKKcwGVzCnWKXyNYK7wO8ZHjQ-pYKMfSPrHEbhijDMPbGI";
+let pushReady = false;
+const pushOK = () => pushReady && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window && (standalone || !isIOS) && Notification.permission !== "denied";
+const ntH = () => { try { return JSON.parse(localStorage.getItem("earbud.push") || "null")?.h || 0; } catch (e) { return 0; } };
+function ntSync() {
+  // 首頁那一條：還沒開、沒說不要、而且「放到手機桌面」那條沒在顯示時才出現
+  $("#nt").hidden = !pushOK() || !!ntH() || !!localStorage.getItem("earbud.nt-x") || !$("#a2hs").hidden;
+  $$("[data-nt]").forEach(b => b.classList.toggle("on", +b.dataset.nt === ntH()));
+}
+const u8 = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - s.length % 4) % 4)), c => c.charCodeAt(0));
+async function ntSubmit(h) {
+  const reg = await navigator.serviceWorker.ready;
+  const sub = await reg.pushManager.getSubscription() || await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: u8(VAPID)});
+  const r = await fetch("/api/push", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({sub: sub.toJSON(), show: SHOW, h})});
+  if (!r.ok) throw new Error("push " + r.status);
+}
+async function ntOn(h = 7) {
+  // 一定要在按下去的那一刻問，不能先 await 別的（iPhone 會擋）
+  const perm = await Notification.requestPermission();
+  if (perm !== "granted") { toast(perm === "denied" ? "通知被關掉了，要到手機設定裡打開" : "沒有開啟通知"); ntSync(); return; }
+  try {
+    await ntSubmit(h);
+    localStorage.setItem("earbud.push", JSON.stringify({h}));
+    toast(`好了，有新的一集${h === 7 ? "早上 7 點" : "傍晚 6 點"}提醒你`, CHECK_I); buzz(10);
+  } catch (e) { toast("提醒沒開成功，等一下再試試看"); }
+  ntSync();
+}
+async function ntOff() {
+  localStorage.removeItem("earbud.push"); ntSync();
+  try {
+    const sub = await (await navigator.serviceWorker.ready).pushManager.getSubscription();
+    if (sub) { fetch("/api/push", {method: "DELETE", headers: {"content-type": "application/json"}, body: JSON.stringify({endpoint: sub.endpoint})}).catch(() => {}); await sub.unsubscribe(); }
+  } catch (e) {}
+  toast("提醒關掉了");
+}
+// 換了節目：提醒跟著換成那個節目的新集數
+// 後台（KV）還沒準備好就不顯示提醒的選項
+if ("PushManager" in window) fetch("/api/push").then(r => r.ok ? r.json() : {}).then(j => { pushReady = !!j.ready; ntSync(); }).catch(() => {});
+function ntResync() { if (ntH() && pushOK() && Notification.permission === "granted") ntSubmit(ntH()).catch(() => {}); }
+$("#nt-on").onclick = () => ntOn(7);
+$("#nt-x").onclick = () => { localStorage.setItem("earbud.nt-x", "1"); ntSync(); toast("之後想開，在生字本最下面可以設定"); };
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-nt]"); if (!b) return;
+  const h = +b.dataset.nt; if (h === ntH()) return;
+  h ? ntOn(h) : ntOff();
+});
 
 /* ---------- 放到手機桌面 ---------- */
 const UA = navigator.userAgent;
@@ -1683,6 +1854,7 @@ addEventListener("appinstalled", () => { installEvt = null; $("#a2hs").hidden = 
 function showA2hs() {
   // 已經從桌面打開的不顯示；電腦上只有瀏覽器能直接安裝時才顯示
   $("#a2hs").hidden = standalone || !(isIOS || isAndroid || installEvt);
+  ntSync();
 }
 const K = (icon, text = "") => `<span class="k">${icon ? `<svg><use href="#${icon}"/></svg>` : ""}${text}</span>`;
 function guideHTML(os) {
@@ -1773,7 +1945,7 @@ au.addEventListener("ended", () => {
   if (!(st.cont && n)) toast("這一集聽完了！", CHECK_I);
   if (st.cont && n) { toast(`聽完了！接著播 ${md(n)} ${epTitle(n).slice(0, 22)}`, CHECK_I); play(n, {at: 0}).then(() => { if (sheetOpen && view_d === d) openSheet(n, true); }); }
 });
-au.addEventListener("error", () => { if (au.src) toast("音檔載入失敗，等一下再試試看"); });
+au.addEventListener("error", () => { if (au.src) toast(navigator.onLine ? "音檔載入失敗，等一下再試試看" : "現在沒有網路，這集還沒下載。下載過的集數照樣能聽"); });
 
 function persist(now) {
   // 還沒真的播過（只是把上次的位置擺好）就不記，免得每開一次頁面就往回退 1.5 秒
@@ -1891,7 +2063,7 @@ async function openSheet(d, replace) {
   view_d = d; showFollow(false); markViewing();
   $("#sh-art").innerHTML = thumb(d);
   $("#sh-date").textContent = `${dateOf(d).slice(0, 4)} · ${md(d)} ${wd(d)}`;
-  $("#sh-src").textContent = label(showOf(d));
+  $("#sh-src").textContent = label(showOf(d)); dlArm = 0; dlSync();
   $("#sh-title").textContent = e.t; $("#sh-mini").textContent = e.t; $("#sheet").classList.remove("compact");
   sheetTags(e);
   $("#n-s").textContent = e.n || ""; $("#n-v").textContent = e.v || ""; $("#n-q").textContent = e.q || "";
@@ -3248,7 +3420,9 @@ function wbRender() {
     </div>`).join("") + `</div>` + wbBackupHTML();
   box.innerHTML = h;
 }
-const wbBackupHTML = () => `<div class="wb-bk"><h4>換手機、怕不見</h4>
+const wbBackupHTML = () => (pushOK() ? `<div class="wb-bk"><h4>新的一集到了提醒我</h4>
+  <p>週一到週五有新的一集時，手機跳一則通知。</p>
+  <div class="nt-set">${[[0, "不用"], [7, "早上 7 點"], [18, "傍晚 6 點"]].map(([h, t]) => `<button class="press${(ntH() || 0) === h ? " on" : ""}" data-nt="${h}">${t}</button>`).join("")}</div></div>` : "") + `<div class="wb-bk"><h4>換手機、怕不見</h4>
   <p>生字本、聽過的集數、分數都只存在這支手機的瀏覽器裡，不用帳號。換手機前先備份成一個小檔案，到新手機再還原。</p>
   <div class="wr-acts"><button class="wb-b press" data-a="backup"><svg><use href="#i-dl"/></svg>備份成檔案</button><button class="wb-b press" data-a="restore"><svg><use href="#i-ul"/></svg>從檔案還原</button></div></div>`;
 
@@ -3437,6 +3611,7 @@ function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt
   }
   let h = decodeURIComponent(location.hash.slice(1));
   if (/^\d{4}-\d\d-\d\d$/.test(h)) h = "nfk/" + h;
+  restIdx.then(dlInit);
   if (BY[h]) { history.replaceState(null, "", location.pathname); openSheet(h); }
   else if (h === "words") { history.replaceState(null, "", location.pathname); openWB(); }
   // 電腦版雙欄：右邊先放上次聽的那集，沒有就放最新一集

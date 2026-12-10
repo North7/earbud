@@ -14,3 +14,5 @@
   Cache-Control: public, max-age=2592000
 /speak/*.js
   Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
