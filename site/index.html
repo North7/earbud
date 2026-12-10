@@ -214,6 +214,10 @@ body.playing .today.cur .art .dot{animation:beat-on .75s ease-in-out infinite}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;height:34px;padding:0 14px;border-radius:99px;border:1px solid var(--line);font-size:var(--f3);font-weight:600;color:var(--mt);white-space:nowrap}
 .chip.on{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.chip{display:inline-flex;align-items:center}
+.chip>svg{width:14px;height:14px;margin-right:4px;flex:none}
+.chip:has(>svg){padding:0 12px 0 10px}
+.sh-tags button svg{width:14px;height:14px;margin-right:4px;flex:none}
 .months{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
 .months::-webkit-scrollbar{display:none}
 .months button{flex:none;font:600 var(--f2) var(--mono);letter-spacing:.04em;color:var(--mt);padding:7px 10px;border-radius:10px}
@@ -333,6 +337,10 @@ body.playing .pp .i-pause{display:block}
 .seg{display:flex;gap:6px;margin-top:12px;align-items:center;transition:margin .45s cubic-bezier(.3,1.15,.5,1)}
 .seg button{height:34px;padding:0 13px;border-radius:99px;font-size:var(--f3);font-weight:600;color:var(--mt);white-space:nowrap}
 .seg button b{font-family:var(--head);font-weight:800}
+.seg button[data-sec]{display:inline-flex;align-items:center;gap:5px}
+.seg button[data-sec] svg{width:15px;height:15px;flex:none}
+@media (max-width:440px){#seg{gap:3px}#seg button{padding:0 9px}#seg button[data-sec]{gap:4px}#seg button[data-sec] svg{width:14px;height:14px}#seg .zh-t{padding:0 10px;gap:5px}}
+@media (max-width:359px){#seg{gap:2px}#seg button{padding:0 8px}#seg .zh-t{padding:0 9px;gap:4px}#seg button[data-sec]:not(.on) svg{display:none}.top .ib{width:36px;height:36px}}
 .seg button.on{background:var(--fg);color:var(--bg)}
 .seg .sp{flex:1}
 .seg .zh-t{border:1px solid var(--line);color:var(--fg);display:flex;align-items:center;gap:6px}
@@ -763,7 +771,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
 .wb-b .eq,.rv-play .eq{display:none}
 .wb-b.playing svg,.rv-play.playing svg{display:none}
 .wb-b.playing .eq,.rv-play.playing .eq{display:inline-flex;height:13px}
-.wb-b.del{color:var(--bad)}
+.wb-b.del{color:var(--mt);background:none;box-shadow:inset 0 0 0 1px var(--line)}
 .wr-x{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.3,1.2,.5,1)}
 .wr-x>div{overflow:hidden}
 .wr.sel .wr-x{grid-template-rows:1fr}
@@ -789,7 +797,8 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
 .rv-ans.on{animation:rv-pop .5s cubic-bezier(.3,1.5,.5,1) both}
 @keyframes rv-pop{from{transform:translateY(10px);opacity:0}}
 .rv-btns{display:flex;gap:10px;margin-top:20px}
-.rv-btns button{flex:1;height:56px;border-radius:99px;font-weight:800;font-size:var(--f5)}
+.rv-btns button{flex:1;height:56px;border-radius:99px;font-weight:800;font-size:var(--f5);display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.rv-btns svg{width:20px;height:20px;flex:none}
 .rv-yes{background:var(--acc);color:var(--on-acc)}
 .rv-no{background:var(--bad-hi);color:var(--fg)}
 .rv-done{padding-top:10px}
@@ -842,6 +851,32 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></g></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></g></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><path d="M9 8h6M9 11.5h4"/></g></symbol>
+    <symbol id="t-animal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17.4c0-2.5 1.8-4.4 4-4.4s4 1.9 4 4.4c0 1.6-1.2 2.6-2.5 2.6-.7 0-1-.4-1.5-.4s-.8.4-1.5.4C9.2 20 8 19 8 17.4z"/><circle cx="5.6" cy="11.4" r="1.7"/><circle cx="9.2" cy="6.8" r="1.8"/><circle cx="14.8" cy="6.8" r="1.8"/><circle cx="18.4" cy="11.4" r="1.7"/></g></symbol>
+    <symbol id="t-space" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c3 2.2 4.5 5.4 4.5 9.2v4h-9v-4c0-3.8 1.5-7 4.5-9.2z"/><circle cx="12" cy="10" r="1.6"/><path d="M7.5 13.2 5 15.8V19l2.5-1.6M16.5 13.2l2.5 2.6V19l-2.5-1.6M10.5 19l1.5 2.4 1.5-2.4"/></g></symbol>
+    <symbol id="t-science" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10.2 3v6.2L5 18.3A1.8 1.8 0 0 0 6.6 21h10.8a1.8 1.8 0 0 0 1.6-2.7l-5.2-9.1V3M7.6 15h8.8"/></g></symbol>
+    <symbol id="t-tech" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/><rect x="10" y="10" width="4" height="4" rx=".8"/><path d="M9.5 3v3.5M14.5 3v3.5M9.5 17.5V21M14.5 17.5V21M3 9.5h3.5M3 14.5h3.5M17.5 9.5H21M17.5 14.5H21"/></g></symbol>
+    <symbol id="t-nature" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.2 19.5h10.3a3.6 3.6 0 0 0 .4-7.2 5.2 5.2 0 0 0-9.9-1.2 4.2 4.2 0 0 0-.8 8.4z"/><path d="M4.4 9.8a3.6 3.6 0 0 1 5.8-4.1M7.2 2.6v1.2M2.6 7.4h1.2M3.7 3.9l.8.8M11 3.9l-.8.8"/></g></symbol>
+    <symbol id="t-health" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3s-8-4.6-8-10.4A4.4 4.4 0 0 1 12 7.4a4.4 4.4 0 0 1 8 2.5c0 5.8-8 10.4-8 10.4z"/><path d="M12 10.6v5M9.5 13.1h5"/></g></symbol>
+    <symbol id="t-sport" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2v17.6M5.8 5.8c3.4 3.4 3.4 9 0 12.4M18.2 5.8c-3.4 3.4-3.4 9 0 12.4"/></g></symbol>
+    <symbol id="t-food" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11.5h17c0 4.7-3.8 8.5-8.5 8.5s-8.5-3.8-8.5-8.5zM9 8.2c0-1.6 1.2-1.6 1.2-3.4M13.8 8.2c0-1.6 1.2-1.6 1.2-3.4"/></g></symbol>
+    <symbol id="t-school" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.6L15.4 5a2.1 2.1 0 0 1 3 3L8 18.6z"/><path d="M13.4 7l3.1 3.1"/></g></symbol>
+    <symbol id="t-culture" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4.5" rx="1"/><path d="M5 12.5V20h14v-7.5M12 8v12M12 8c-1.2-3-5-3.8-5-1.6S10 8 12 8zM12 8c1.2-3 5-3.8 5-1.6S14 8 12 8z"/></g></symbol>
+    <symbol id="t-art" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5.6l11-2.1V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
+    <symbol id="t-travel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c.8 0 1.5.7 1.5 1.5V10l7 4.6v2.1l-7-2.4V18l2 1.5V21L12 20l-3.5 1v-1.5l2-1.5v-3.7l-7 2.4v-2.1l7-4.6V4.3c0-.8.7-1.5 1.5-1.5z"/></g></symbol>
+    <symbol id="t-money" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M14.6 9.4c-.4-.9-1.4-1.5-2.6-1.5-1.5 0-2.6.8-2.6 2s1.1 1.7 2.6 2 2.6.8 2.6 2-1.1 2-2.6 2c-1.2 0-2.2-.6-2.6-1.5M12 6.3v1.6M12 16.1v1.6"/></g></symbol>
+    <symbol id="t-safety" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.6c0 4.4 3.2 7.9 7.5 9.4 4.3-1.5 7.5-5 7.5-9.4V6z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></g></symbol>
+    <symbol id="t-world" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.4 3.7 5.4 3.7 8.8s-1.3 6.4-3.7 8.8c-2.4-2.4-3.7-5.4-3.7-8.8S9.6 5.6 12 3.2z"/></g></symbol>
+    <symbol id="t-people" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5c.8-3.8 3.6-6 7-6s6.2 2.2 7 6"/></g></symbol>
+    <symbol id="i-half" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></g></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.2 2.6 2.6 5-5.2"/></g></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></g></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M7.5 9h4M7.5 12.5h9M7.5 16h9"/></g></symbol>
+    <symbol id="i-quiz" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.8"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.5"/><circle cx="12" cy="16.9" r=".4" fill="currentColor"/></g></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></g></symbol>
+    <symbol id="i-ul" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 19.5h14"/></g></symbol>
+    <symbol id="i-go" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5"/></g></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15M9.5 6.5v-2h5v2M6.5 6.5l1 13h9l1-13M10 10.5v5.5M14 10.5v5.5"/></g></symbol>
+    <symbol id="i-aa" viewBox="0 0 24 24"><text x="12" y="18" text-anchor="middle" font-size="16" font-weight="800" fill="currentColor" font-family="Archivo,sans-serif" letter-spacing="-.6">Aa</text></symbol>
   </defs>
 </svg>
 
@@ -881,9 +916,9 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <label class="search" id="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="想聽什麼？森林大火、熊、bear、12/8" autocomplete="off" enterkeyhint="search"><button class="x" id="q-x" type="button">清除</button></label>
     <div class="chips" id="filters">
       <button class="chip on" data-f="all">全部</button>
-      <button class="chip" data-f="todo">還沒聽完</button>
-      <button class="chip" data-f="done">聽完的</button>
-      <button class="chip" data-f="text">有字稿</button>
+      <button class="chip" data-f="todo"><svg><use href="#i-half"/></svg>還沒聽完</button>
+      <button class="chip" data-f="done"><svg><use href="#i-ok"/></svg>聽完的</button>
+      <button class="chip" data-f="text"><svg><use href="#i-doc"/></svg>有字稿</button>
     </div>
     <div class="chips" id="topics"></div>
     <div class="lv-note" id="lv-note" hidden></div>
@@ -932,9 +967,9 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     </div>
     </div></div>
     <div class="seg" id="seg">
-      <button class="on" data-sec="story">故事 <b id="n-s"></b></button>
-      <button data-sec="vocab">單字 <b id="n-v"></b></button>
-      <button data-sec="quiz">測驗 <b id="n-q"></b></button>
+      <button class="on" data-sec="story"><svg><use href="#i-news"/></svg>故事 <b id="n-s"></b></button>
+      <button data-sec="vocab"><svg><use href="#i-aa"/></svg>單字 <b id="n-v"></b></button>
+      <button data-sec="quiz"><svg><use href="#i-quiz"/></svg>測驗 <b id="n-q"></b></button>
       <span class="sp"></span>
       <button class="zh-t" id="zh-t" aria-pressed="false"><svg width="15" height="15"><use href="#i-eye"/></svg>中文</button>
     </div>
@@ -1175,7 +1210,7 @@ function todayArt(d) {
 }
 let todayW = 0;
 addEventListener("resize", () => {
-  const a = $("#today .art"); if (!a || !EPS[0]) return;
+  const a = $("#today .art"); if (!a?.firstElementChild || !EPS[0]) return;
   const w = $("#today").clientWidth; if (Math.abs(w - todayW) < 8) return;
   todayW = w; a.firstElementChild.outerHTML = todayArt(EPS[0].d);
 });
@@ -1234,6 +1269,7 @@ let filter = "all", query = "", shown = [], rendered = 0;
 const PAGE = 40;
 /* ---------- 主題、難度 ----------
    主題：每集 1–3 個（tools/derive.py 標的）。難度：說話速度、少見的字、句子長度，和同一個節目的其他集比，分三等份。 */
+const tpI = t => t.id ? `<svg><use href="#t-${t.id}"/></svg>` : "";
 let TOPICS = [], topic = null, level = 0, topicsFor = null;
 const LV = ["", "簡單", "中等", "較難"];
 const lvHTML = (e, word = true) => e.lv ? `<span class="lv l${e.lv}"><i></i><i></i><i></i>${word ? `<b>${LV[e.lv]}</b>` : ""}</span>` : "";
@@ -1246,7 +1282,7 @@ function renderTopics() {
   if (topic != null && !n[topic]) topic = null;
   // 第二排：難度三顆在前，後面接主題；再按一次同一顆就取消
   $("#topics").innerHTML = [1, 2, 3].map(l => `<button class="chip${level === l ? " on" : ""}" data-lv="${l}"><span class="lv l${l}"><i></i><i></i><i></i></span>${LV[l]}</button>`).join("") + `<span class="sep"></span>` +
-    TOPICS.map((t, k) => n[k] ? `<button class="chip${topic === k ? " on" : ""}" data-tp="${k}">${esc(t.zh)}<small>${n[k]}</small></button>` : "").join("");
+    TOPICS.map((t, k) => n[k] ? `<button class="chip${topic === k ? " on" : ""}" data-tp="${k}">${tpI(t)}${esc(t.zh)}<small>${n[k]}</small></button>` : "").join("");
 }
 function setTopic(k) {
   topic = k;
@@ -1775,7 +1811,7 @@ async function openSheet(d, replace) {
 function sheetTags(e) {
   if (!e) return;
   $("#sh-tags").innerHTML = (e.lv ? `<span>${lvHTML(e)}</span>` : "") + (e.wpm ? `<span>每分鐘 ${e.wpm} 字</span>` : "") +
-    (e.tp || []).map(k => TOPICS[k] ? `<button class="press" data-tp="${k}">${esc(TOPICS[k].zh)}</button>` : "").join("");
+    (e.tp || []).map(k => TOPICS[k] ? `<button class="press" data-tp="${k}">${tpI(TOPICS[k])}${esc(TOPICS[k].zh)}</button>` : "").join("");
 }
 $("#sh-tags").onclick = ev => {
   const b = ev.target.closest("[data-tp]"); if (!b) return;
@@ -2580,13 +2616,13 @@ async function sdScore() {
     sdPhase("idle", "評分失敗，再念一次試試看");
   }
 }
-const PLAYI = `<svg><use href="#i-play"/></svg>`;
+const PLAYI = `<svg><use href="#i-play"/></svg>`, MICI = `<svg><use href="#i-mic"/></svg>`;
 function sdCard(F, failed) {
   $$("#sh-in .fb").forEach(x => x.remove());
   const s = sd.list[sd.i], L = sd.last;
   let h = "";
   if (!F) {
-    h = `<div class="fb-act" style="margin-top:0"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${PLAYI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
+    h = `<div class="fb-act" style="margin-top:0"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${MICI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
       <div class="fb-h" style="margin-top:16px"><span>幫你打分數</span></div>
       <div class="dl"><div class="pc"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="24" stroke="var(--line)"/><circle class="fg" cx="27" cy="27" r="24" stroke="var(--acc)" stroke-dasharray="151" stroke-dashoffset="${151 * (1 - (sd.pct || 0))}"/></svg><em style="font-style:normal">${failed ? "!" : Math.round((sd.pct || 0) * 100) + "%"}</em></div>
       <div>${failed ? `<b>評分模型沒有下載成功</b><span>網路好一點再按一次。</span>` : `<b>正在準備發音評分</b><span>第一次用要下載一次（約 60MB），之後每個音念得對不對、哪裡要改，都在這支手機上算，錄音不會上傳。</span>`}</div></div>
@@ -2602,7 +2638,7 @@ function sdCard(F, failed) {
     const sub = [["發音", F.pron], ["流暢", F.flu], ["語調", F.into], ["完整", F.complete < 100 ? F.complete : null]].filter(x => x[1] != null);
     h += `<div class="fb-top"><div class="fb-big ${cls}">${F.total}<small>分</small></div><div class="fb-v">${SP.verdict(F.total)}${up}</div></div>
       <div class="fb-sub">${sub.map(([k, v]) => `<div><b class="${v < 60 ? "low" : ""}">${v}</b><span>${k}</span></div>`).join("")}</div>
-      <div class="fb-act"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${PLAYI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
+      <div class="fb-act"><button class="press" data-sp="ref">${PLAYI}原音</button><button class="press me" data-sp="me">${MICI}我念的</button><button class="press" data-sp="again"><svg><use href="#i-again"/></svg>再念一次</button></div>
       <div class="fb-h"><span>每個字</span><em>點一個字看細節</em></div>
       <div class="fb-sent">${F.words.map((w, i) => {
         const c = !w.scored || !w.phones.length ? "na" : w.omit ? "omit" : w.score < 50 ? "low" : w.score < 70 ? "ok" : "";
@@ -2632,7 +2668,7 @@ function sdCard(F, failed) {
 function sdWordBtns(F, i) {
   const L = sd.last, w = F.words[i];
   return (L.ref && w.rsp ? `<button class="press" data-sp="rw" data-wi="${i}">${PLAYI}原音的 ${esc(w.key)}</button>` : "") +
-    (w.sp ? `<button class="press me" data-sp="mw" data-wi="${i}">${PLAYI}我念的</button>` : "");
+    (w.sp ? `<button class="press me" data-sp="mw" data-wi="${i}">${MICI}我念的</button>` : "");
 }
 /* 節奏：原音和你念的，每個字一塊，排在同一條時間軸上，停頓和快慢一眼看得出來 */
 function sdRhythm(F) {
@@ -3054,14 +3090,14 @@ function wbRender() {
       <div class="wr-x"><div>
         ${it.zv ? `<div class="lk-v"><span>那集的單字</span>${esc(it.zv)}</div>` : ""}
         ${it.z?.length ? `<ul class="lk-z">${it.z.map(posLi).join("")}</ul>` : ""}
-        <div class="wr-acts">${BY[it.d] ? `<button class="wb-b press" data-a="ep">去這一集</button>` : ""}<button class="wb-b del press" data-a="del">從生字本拿掉</button></div>
+        <div class="wr-acts">${BY[it.d] ? `<button class="wb-b press" data-a="ep"><svg><use href="#i-go"/></svg>去這一集</button>` : ""}<button class="wb-b del press" data-a="del"><svg><use href="#i-trash"/></svg>從生字本拿掉</button></div>
       </div></div>
     </div>`).join("") + `</div>` + wbBackupHTML();
   box.innerHTML = h;
 }
 const wbBackupHTML = () => `<div class="wb-bk"><h4>換手機、怕不見</h4>
   <p>生字本、聽過的集數、分數都只存在這支手機的瀏覽器裡，不用帳號。換手機前先備份成一個小檔案，到新手機再還原。</p>
-  <div class="wr-acts"><button class="wb-b press" data-a="backup">備份成檔案</button><button class="wb-b press" data-a="restore">從檔案還原</button></div></div>`;
+  <div class="wr-acts"><button class="wb-b press" data-a="backup"><svg><use href="#i-dl"/></svg>備份成檔案</button><button class="wb-b press" data-a="restore"><svg><use href="#i-ul"/></svg>從檔案還原</button></div></div>`;
 
 function openWB(go) {
   if (!wbOpen) {
@@ -3127,7 +3163,7 @@ function rvRender(autoplay) {
     <div class="rv-ans${rv.shown ? " on" : ""}">
       ${rv.shown ? `${it.zv ? `<div class="lk-v"><span>那集的單字</span>${esc(it.zv)}</div>` : ""}${it.z?.length ? `<ul class="lk-z">${it.z.map(posLi).join("")}</ul>` : (it.zv ? "" : `<p class="lk-none">字典裡沒有這個字。</p>`)}` : `<p class="rv-ask">想一想，它是什麼意思？</p>`}
     </div>
-    <div class="rv-btns">${rv.shown ? `<button class="rv-no press" data-r="no">還不熟</button><button class="rv-yes press" data-r="yes">記得</button>` : `<button class="rv-yes press" data-r="show">看答案</button>`}</div>
+    <div class="rv-btns">${rv.shown ? `<button class="rv-no press" data-r="no"><svg><use href="#i-x"/></svg>還不熟</button><button class="rv-yes press" data-r="yes"><svg><use href="#i-tick"/></svg>記得</button>` : `<button class="rv-yes press" data-r="show"><svg><use href="#i-eye"/></svg>看答案</button>`}</div>
   </div>`;
   requestAnimationFrame(() => { const bar = box.querySelector(".rv-bar i"); if (bar) bar.style.width = ((rv.i + (rv.shown ? .5 : 0)) / total) * 100 + "%"; });
   if (autoplay) playClip(it, box.querySelector(".rv-play"));
