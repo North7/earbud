@@ -156,7 +156,7 @@ def main():
     ap.add_argument("--shard", default="", help="i/n：只做第 i 份（GitHub 上好幾台一起回補）")
     ap.add_argument("files", nargs="*")
     a = ap.parse_args()
-    files = a.files or sorted((ROOT / "site" / "data").glob("*/ep/*.json"), key=lambda p: p.stem, reverse=True)
+    files = a.files or sorted((ROOT / "site" / "data").glob("*/ep/*.json"), key=lambda p: (p.stem, str(p)), reverse=True)  # 同一天兩個節目都有：連路徑一起排，每台機器切出來的份才一樣
     todo = []
     for p in files:
         ep = json.loads(Path(p).read_text("utf-8"))
