@@ -3,6 +3,7 @@
 iOS 只吃「和螢幕一模一樣大」的圖，所以每種螢幕各一張，淺色、深色各一套，存在 site/splash/（進 git，很少改）。
 畫面：底色中間一個 logo，下面 Earbud 小耳朵，和打開後頂列的樣子接得上。
 跑完會印出要貼進 index.html <head> 的 <link>。
+注意：iOS 在「加入主畫面」那一刻把啟動畫面存起來，換了圖要把桌面圖示刪掉重加才看得到。
 
 用法：python3 tools/splash.py
 """
@@ -53,11 +54,14 @@ def main():
                 png = base64.b64decode(t.cmd("Page.captureScreenshot", format="png")["data"])
                 name = f"{theme}-{w * r}x{h * r}.png"
                 (OUT / name).write_bytes(png)
-                links.append(f'<link rel="apple-touch-startup-image" href="splash/{name}" media="(device-width: {w}px) and (device-height: {h}px) and '
-                             f'(-webkit-device-pixel-ratio: {r}) and (orientation: portrait) and (prefers-color-scheme: {theme})">')
+                # 深色的帶 prefers-color-scheme、排前面；淺色的不帶，當作一定對得上的預設
+                # （iOS 挑第一個對得上的；萬一它不認 prefers-color-scheme，至少還有淺色，不會一片白）
+                cs = " and (prefers-color-scheme: dark)" if theme == "dark" else ""
+                links.append((theme != "dark", f'<link rel="apple-touch-startup-image" href="splash/{name}" media="(device-width: {w}px) and (device-height: {h}px) and '
+                                               f'(-webkit-device-pixel-ratio: {r}) and (orientation: portrait){cs}">'))
     finally:
         t.close()
-    print("\n".join(links))
+    print("\n".join(l for _, l in sorted(links, key=lambda x: x[0])))
 
 
 if __name__ == "__main__":
