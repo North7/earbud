@@ -245,8 +245,18 @@ body.playing .today.cur .art .dot{animation:beat-on .75s ease-in-out infinite}
 .pr::before{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--sunk)}
 .pr svg{position:relative;width:16px;height:16px}
 .pr:not(.now) use[href="#i-play"]{transform:translateX(1.5px)}
-.pr.now{background:var(--acc);color:var(--on-acc)}
+/* 正在播：綠色圓鈕裡三條聲波在跳，外圈跟著播放即時往前走 */
+.pr.now{background:conic-gradient(var(--acc-ink) calc(var(--pc,0) * 1%),color-mix(in srgb,var(--acc) 45%,var(--bg)) 0);color:var(--on-acc)}
 .pr.now::before{background:var(--acc)}
+.pr .eq{position:relative;height:16px;gap:2.5px}
+.pr .eq{height:18px}
+.pr .eq i{width:3.5px;background:var(--on-acc)}
+.pr .eq i:nth-child(1){height:55%}
+.row.just .pr{animation:fin-pop .6s cubic-bezier(.3,1.6,.5,1)}
+.row.just .pr::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--acc);animation:fin-ring .9s .15s cubic-bezier(.2,.7,.3,1) both;pointer-events:none}
+.row.just .pr svg{stroke-dasharray:21;animation:draw2 .5s .25s cubic-bezier(.4,0,.2,1) both}
+@keyframes draw2{from{stroke-dashoffset:21}}
+@keyframes fin-pop{0%{transform:scale(.85)}60%{transform:scale(1.12)}100%{transform:none}}
 .row.fin .pr::before{background:var(--bg)}
 .row.playing .t{color:var(--acc-ink)}
 .empty{padding:40px 0;text-align:center;color:var(--mt)}
@@ -298,7 +308,9 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 /* ---------- 迷你播放條 ---------- */
 .mini{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,calc(100% + 40px + env(safe-area-inset-bottom)));visibility:hidden;width:min(calc(100% - 24px),720px);z-index:30;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;padding:9px 10px 9px 9px;transition:transform .6s cubic-bezier(.3,1.4,.5,1),visibility 0s .6s}
 .mini.show{transform:translate(-50%,0);visibility:visible;transition:transform .6s cubic-bezier(.3,1.4,.5,1),visibility 0s}
-.mini .th{width:46px;height:46px;border-radius:11px;overflow:hidden;flex:none}
+.mini .th{width:46px;height:46px;border-radius:11px;flex:none;position:relative}
+.mini .th>*{border-radius:11px;overflow:hidden}
+.mini .th .pg{position:absolute;inset:0;transform-origin:50% 0;backface-visibility:hidden}
 .mini .tx{flex:1;min-width:0;text-align:left}
 .mini .tx b{display:block;font-size:var(--f3);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .mini .tx span{font-size:var(--f2);color:var(--mt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
@@ -466,7 +478,7 @@ body.playing .pp .i-pause{display:block}
    分數卡長在那一句的段落下面，不另開視窗、不在卡片裡捲。 */
 .btns .sk.mic{color:var(--acc-ink)}
 .btns .sk.mic svg{width:25px;height:25px}
-.btns .sk .rate{font:800 var(--f5) var(--head);letter-spacing:-.02em;line-height:26px}
+.btns .sk .rate{display:inline-block;font:800 var(--f5) var(--head);letter-spacing:-.02em;line-height:26px}
 .ctl .pl,.ctl .sd{transition:opacity .2s,transform .5s cubic-bezier(.3,1.5,.5,1)}
 .ctl .sd{display:none}
 .sheet.shadow .ctl .pl{display:none}
@@ -616,6 +628,17 @@ body.playing .pp .i-pause{display:block}
 
 .toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translate(-50%,-20px);opacity:0;z-index:60;background:var(--fg);color:var(--bg);font-size:var(--f3);font-weight:600;padding:10px 16px;border-radius:99px;transition:all .45s cubic-bezier(.3,1.5,.5,1);pointer-events:none;white-space:nowrap}
 .toast.show{opacity:1;transform:translate(-50%,0)}
+.toast{display:flex;align-items:center;gap:8px}
+.toast .t-ic,.toast .t-ck{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:none;position:relative}
+.toast .t-ic{background:color-mix(in srgb,var(--bg) 16%,transparent)}
+.toast .t-ic svg{width:15px;height:15px}
+.toast .t-n{display:inline-block;font-weight:800}
+/* 聽完了：綠圈裡一筆畫出打勾，外面擴散一圈細環 */
+.toast .t-ck{background:var(--acc);color:var(--on-acc)}
+.toast .t-ck svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:19;animation:draw .5s .2s cubic-bezier(.4,0,.2,1) both}
+.toast .t-ck::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--acc);animation:fin-ring .9s .2s cubic-bezier(.2,.7,.3,1) both}
+@keyframes draw{from{stroke-dashoffset:19}}
+@keyframes fin-ring{from{transform:scale(1);opacity:.9}to{transform:scale(2);opacity:0}}
 
 /* 手機：今天這一集整張卡（含「開始聽」）要在第一屏看得到 */
 @media (max-width:759px){
@@ -1094,7 +1117,10 @@ const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 let toastT;
 // 輕輕震一下（Android；iPhone 的瀏覽器不支援，會直接略過）
 const buzz = p => { try { navigator.vibrate?.(p); } catch (e) {} };
-function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2200); }
+// toastH：要在字裡放會動的東西（生字本的數字）時用，內容必須是自己組的 HTML
+function toastH(html) { const t = $("#toast"); const was = t.classList.contains("show"); t.innerHTML = html; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2400); return was; }
+const CHECK_I = `<span class="t-ck"><svg viewBox="0 0 24 24"><path d="m6 12.5 4 4L18 8"/></svg></span>`;
+function toast(msg, ic = "") { const t = $("#toast"); t.innerHTML = ic; t.append(msg); t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("show"), 2200); }
 
 /* 每一集的封面：薄荷綠底、從角落散開的聲波、大大的日期。用日期當種子，每集不一樣但固定。 */
 function art(d, opt = {}) {
@@ -1287,7 +1313,7 @@ function renderTopics() {
     TOPICS.map((t, k) => n[k] ? `<button class="chip${topic === k ? " on" : ""}" data-tp="${k}">${tpI(t)}${esc(t.zh)}<small>${n[k]}</small></button>` : "").join("");
 }
 function setTopic(k) {
-  topic = k;
+  topic = k; dropIn = true;
   $$("#topics [data-tp]").forEach(x => x.classList.toggle("on", k != null && x.dataset.tp === String(k)));
   renderList();
 }
@@ -1295,13 +1321,23 @@ function setTopic(k) {
 function fBadge() {
   const n = (filter !== "all") + (level ? 1 : 0) + (topic != null ? 1 : 0);
   $("#f-n").hidden = !n; $("#f-n").textContent = n;
+  if (n && n !== fPrev && !reduce) $("#f-n").animate([{transform: "scale(.4)"}, {transform: "scale(1.25)"}, {transform: "none"}], {duration: 460, easing: "cubic-bezier(.3,1.5,.5,1)"});
+  fPrev = n;
 }
-function fOpen(on) { $("#fpanel").classList.toggle("on", on); $("#f-btn").setAttribute("aria-expanded", on); }
+function fOpen(on) {
+  const was = $("#fpanel").classList.contains("on");
+  $("#fpanel").classList.toggle("on", on); $("#f-btn").setAttribute("aria-expanded", on);
+  // 打開時標籤從左到右一顆顆彈出來（每一排只演看得到的前幾顆）
+  if (on && !was && !reduce) ["#filters", "#topics"].forEach((sel, r) => [...$(sel).children].slice(0, 8).forEach((x, i) =>
+    x.animate([{transform: "translateY(10px) scale(.86)", opacity: 0}, {transform: "none", opacity: 1}],
+      {duration: 520, delay: 60 + r * 70 + i * 32, easing: "cubic-bezier(.3,1.5,.5,1)", fill: "backwards"})));
+}
+let fPrev = 0, dropIn = false;
 $("#f-btn").onclick = ev => { ev.preventDefault(); fOpen(!$("#fpanel").classList.contains("on")); };
 $("#topics").onclick = ev => {
   const b = ev.target.closest(".chip"); if (!b) return;
   if (b.dataset.lv) {
-    level = level === +b.dataset.lv ? 0 : +b.dataset.lv;
+    level = level === +b.dataset.lv ? 0 : +b.dataset.lv; dropIn = true;
     $$("#topics [data-lv]").forEach(x => x.classList.toggle("on", +x.dataset.lv === level));
     lvNote(); renderList(); return;
   }
@@ -1429,11 +1465,11 @@ function rowHTML(e) {
   // 聽到哪寫在最上面那行小字，播放鈕外圈畫出進度，聽完了就打勾
   const where = [p.done ? "聽完了" : pct > 2 ? `剩 ${mins(e.s - p.t)}` : e.s ? mins(e.s) : "", e.n ? "" : "只有音檔"].filter(Boolean).join(" · ");
   const isNew = e === EPS[0];
-  return `<div class="row${cur ? " playing" : ""}${p.done ? " fin" : ""}${desk() && view_d === e.d ? " viewing" : ""}" data-d="${e.d}" role="button" tabindex="0">
+  return `<div class="row${cur ? " playing" : ""}${p.done ? " fin" : ""}${justDone === e.d ? " just" : ""}${desk() && view_d === e.d ? " viewing" : ""}" data-d="${e.d}" role="button" tabindex="0">
     <div class="m">${isNew ? '<span class="new">最新</span>' : ""}<span>${md(e.d)}<span class="wk"> ${wd(e.d)}</span></span>${e.lv ? `<span>·</span>${lvHTML(e)}` : ""}${where ? `<span>· ${where}</span>` : ""}</div>
     <div class="t">${esc(e.t)}</div>
     ${hits.get(e.d)?.snip ? `<div class="z hit">${snippetHTML(hits.get(e.d).snip, e)}</div>` : hits.get(e.d)?.sem ? `<div class="z hit"><span class="where">意思相近</span>${esc(e.zh || "")}</div>` : e.zh ? `<div class="z">${esc(e.zh)}</div>` : ""}
-    <span class="pr press${on ? " now" : ""}" data-play="${e.d}" role="button" aria-label="${on ? "暫停" : p.t > 5 && !p.done ? "繼續播" : "播放"}" style="--pc:${p.done ? 100 : pct}"><svg><use href="#${on ? "i-pause" : p.done ? "i-tick" : "i-play"}"/></svg></span>
+    <span class="pr press${on ? " now" : ""}" data-play="${e.d}" role="button" aria-label="${on ? "暫停" : p.t > 5 && !p.done ? "繼續播" : "播放"}" style="--pc:${p.done ? 100 : pct}">${on ? `<span class="eq"><i></i><i></i><i></i></span>` : `<svg><use href="#${p.done ? "i-tick" : "i-play"}"/></svg>`}</span>
   </div>`;
 }
 /* 意思相近：問 /api/search（Cloudflare Workers AI，bge-m3）。拿不到就只用上面的字面比對 */
@@ -1502,6 +1538,10 @@ function moreRows(untilIdx = 0) {
     html += rowHTML(e);
   }
   box.insertAdjacentHTML("beforeend", html);
+  // 換了篩選：新的清單一列一列落下來
+  if (dropIn && !rendered && !reduce) [...box.querySelectorAll(".row")].slice(0, 8).forEach((r, i) =>
+    r.animate([{transform: "translateY(-12px)", opacity: 0}, {transform: "none", opacity: 1}], {duration: 480, delay: i * 45, easing: "cubic-bezier(.3,1.4,.5,1)", fill: "backwards"}));
+  dropIn = false;
   rendered = end;
   if (rendered < shown.length) { box.insertAdjacentHTML("beforeend", `<div class="more-sentinel" id="more"></div>`); io.observe($("#more")); }
 }
@@ -1526,7 +1566,7 @@ $("#months").onclick = ev => {
 };
 $("#filters").onclick = ev => {
   const b = ev.target.closest(".chip"); if (!b) return;
-  filter = b.dataset.f;
+  filter = b.dataset.f; dropIn = true;
   $$("#filters [data-f]").forEach(x => x.classList.toggle("on", x === b));
   renderList();
 };
@@ -1552,6 +1592,7 @@ $("#rows").addEventListener("keydown", ev => { if (ev.key === "Enter") { const r
 function refreshRow(d) {
   const el = document.querySelector(`.row[data-d="${d}"]`);
   const e = BY[d];
+  if (el?.classList.contains("just") && justDone === d) return;  // 聽完的小慶祝還在演，別把它換掉
   if (el && e) el.outerHTML = rowHTML(e);
 }
 
@@ -1652,13 +1693,24 @@ au.playbackRate = au.defaultPlaybackRate = st.rate;
 // 今天卡片還在畫面上、而且迷你條放的就是今天這集（還沒在播）時，迷你條先收起來，不重複也不蓋住卡片
 let todayVisible = false;
 new IntersectionObserver(es => { todayVisible = es[0].isIntersecting; updateMini(); }, {threshold: 0.15}).observe($("#today"));
+let miniD = null;
 function updateMini() {
   if (!cur_d) return;
   const e = BY[cur_d];
   const dup = todayVisible && EPS[0] && cur_d === EPS[0].d && au.paused;
   $("#mini").classList.toggle("show", !dup);
   if (dup) return;
-  $("#mini-art").innerHTML = thumb(e.d);
+  const th = $("#mini-art");
+  if (miniD !== e.d) {
+    // 換集：舊的日曆小卡像撕日曆一樣往上翻走，露出底下新的一頁
+    if (miniD && !reduce && $("#mini").classList.contains("show")) {
+      const pg = document.createElement("div"); pg.className = "pg"; pg.innerHTML = th.innerHTML;
+      th.innerHTML = thumb(e.d); th.append(pg);
+      pg.animate([{transform: "perspective(220px) rotateX(0)", filter: "brightness(1)"}, {transform: "perspective(220px) rotateX(-105deg)", filter: "brightness(.7)"}],
+        {duration: 520, easing: "cubic-bezier(.5,0,.6,1)"}).finished.then(() => pg.remove());
+    } else th.innerHTML = thumb(e.d);
+    miniD = e.d;
+  }
   $("#mini-t").textContent = e.t;
   $("#mini-s").textContent = `${label(showOf(e.d))} · ${md(e.d)} ${wd(e.d)}`;
 }
@@ -1666,14 +1718,18 @@ $("#mini").onclick = ev => { if (ev.target.closest("#mini-pp")) { ev.stopPropaga
 
 au.addEventListener("play", () => { document.body.classList.add("playing"); refreshRow(cur_d); updateMini(); tick(); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing"; });
 au.addEventListener("pause", () => { document.body.classList.remove("playing"); refreshRow(cur_d); updateMini(); persist(true); if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused"; });
+let justDone = null, justT = 0;
 au.addEventListener("ended", () => {
   const d = cur_d;
   if (sd.on) { if (sd.ph === "listen") sdListened(); return; }
   if (st.rep && marksD === d && marks[lockSent]) { au.currentTime = marks[lockSent].t; au.play(); return; } const p = prog(d); p.done = 1; p.t = 0; save(true);
+  // 聽完一集：清單那顆圓鈕外圈補滿、畫出打勾，上面的提示也是一個畫出來的勾，手機輕震
+  justDone = d; clearTimeout(justT); justT = setTimeout(() => { justDone = null; refreshRow(d); }, 1500); buzz([12, 50, 18]);
   refreshRow(d); if (d === EPS[0]?.d) renderToday();
-  if (sleep.ep) { sleepOff(); toast("這一集播完了，晚安"); return; }
+  if (sleep.ep) { sleepOff(); toast("這一集聽完了，晚安", CHECK_I); return; }
   const n = nextEp(d);
-  if (st.cont && n) { toast(`接著播：${md(n)} ${epTitle(n).slice(0, 26)}`); play(n, {at: 0}).then(() => { if (sheetOpen && view_d === d) openSheet(n, true); }); }
+  if (!(st.cont && n)) toast("這一集聽完了！", CHECK_I);
+  if (st.cont && n) { toast(`聽完了！接著播 ${md(n)} ${epTitle(n).slice(0, 22)}`, CHECK_I); play(n, {at: 0}).then(() => { if (sheetOpen && view_d === d) openSheet(n, true); }); }
 });
 au.addEventListener("error", () => { if (au.src) toast("音檔載入失敗，等一下再試試看"); });
 
@@ -1694,6 +1750,7 @@ function nextEp(d) {
 
 /* 每一格更新：進度條、正在播的句子、單句重複 */
 let raf = 0;
+let prEl = null;
 function tick() {
   cancelAnimationFrame(raf);
   const loop = () => {
@@ -1706,6 +1763,10 @@ function update() {
   const t = au.currentTime, D = au.duration || BY[cur_d]?.s || 0;
   const pct = D ? t / D * 100 : 0;
   $("#mini-line").style.width = pct + "%";
+  // 清單裡正在播的那顆圓鈕、今天卡片的按鈕：進度跟著走
+  if (!prEl?.isConnected || prEl.dataset.play !== cur_d) prEl = document.querySelector(`.pr[data-play="${cur_d}"]`);
+  prEl?.style.setProperty("--pc", pct.toFixed(1));
+  if (cur_d === EPS[0]?.d) $("#today-play")?.style.setProperty("--pg", pct.toFixed(1) + "%");
   // 跟讀：原音播到這句結尾就停，換小朋友念
   if (sd.on && sd.ph === "listen" && cur_d === sd.d) { const s = sd.list[sd.i]; if (s && t >= s.e - .03) { au.pause(); sdListened(); } }
   // 單句重複：螢幕關掉、面板收起來也照樣重複
@@ -2201,7 +2262,16 @@ function scoreLine(d, ep) {
 /* ---------- 控制列 ---------- */
 function updateCtl() {
   const same = view_d && view_d === cur_d;
-  $("#rate").textContent = (st.rate === 1 ? "1" : st.rate) + "×";
+  const rt = (st.rate === 1 ? "1" : st.rate) + "×", rEl = $("#rate");
+  if (rEl.textContent && rEl.textContent !== rt && !reduce) {
+    // 換速度：數字像里程表一樣滾，變快往上、變慢往下
+    const up = st.rate > parseFloat(rEl.textContent) ? 1 : -1;
+    rEl.getAnimations().forEach(a => a.cancel());
+    rEl.animate([{transform: "none", opacity: 1}, {transform: `translateY(${-60 * up}%)`, opacity: 0}], {duration: 130, easing: "ease-in"}).finished.then(() => {
+      rEl.textContent = rt;
+      rEl.animate([{transform: `translateY(${60 * up}%)`, opacity: 0}, {transform: "none", opacity: 1}], {duration: 420, easing: "cubic-bezier(.3,1.6,.5,1)"});
+    }).catch(() => {});
+  } else rEl.textContent = rt;
   $("#b-rate").classList.toggle("on", st.rate !== 1);
   $("#b-rep").classList.toggle("on", st.rep); $("#b-rep").setAttribute("aria-pressed", st.rep);
   $("#b-cont").classList.toggle("on", st.cont); $("#b-cont").setAttribute("aria-pressed", st.cont);
@@ -2980,6 +3050,7 @@ $("#lk").addEventListener("click", ev => {
   const ad = ev.target.closest(".lk-add");
   if (ad && lk.r) {
     const {hw} = lk.r;
+    const wEl = $("#lk .lk-w"), from = wEl?.getBoundingClientRect(), wasIn = !!st.wb[hw];
     if (st.wb[hw]) { delete st.wb[hw]; save(true); toast(`${hw} 從生字本拿掉了`); }
     else {
       const {e, lem, k} = lk.r, ep = epCache[view_d];
@@ -2988,7 +3059,7 @@ $("#lk").addEventListener("click", ev => {
       st.wb[hw] = {w: hw, c: lk.r.disp || undefined, f: k, z, zv: v?.zh || "", d: view_d, s: lk.ctx?.s || "", t: lk.ctx?.t, e: lk.ctx?.e, wt: lk.ctx?.wt || undefined, a: Date.now(), b: 0, n: today(1), r: 0};
       save(true);
       const left = Object.keys(st.wb).length;
-      toast(`收進生字本了（${left} 個字）`);
+      wbFly(wEl, from, left);
     }
     lkRender(); wbMark(); wbHome();
     const b = $("#lk .lk-add"); if (b && !reduce) b.animate([{transform: "scale(.9)"}, {transform: "scale(1.04)"}, {transform: "none"}], {duration: 450, easing: "cubic-bezier(.3,1.6,.5,1)"});
@@ -2996,6 +3067,33 @@ $("#lk").addEventListener("click", ev => {
 });
 // 碰到小卡以外的地方就收起來（按住另一個字會直接換成那個字）
 document.addEventListener("pointerdown", ev => { if (lk.open && !ev.target.closest("#lk")) lkClose(!ev.target.closest("#sh-in .s, [data-seek], .ctl")); }, true);
+
+/* 收進生字本：那個字從小卡沿著弧線飛進上方提示裡的書本，書本彈一下、數字往上滾成新的數 */
+function wbFly(wEl, from, n) {
+  const ic = `<span class="t-ic"><svg><use href="#i-book"/></svg></span>`;
+  if (reduce || !wEl || !from) { toastH(`${ic}收進生字本了（<b class="t-n">${n}</b> 個字）`); return; }
+  const was = toastH(`${ic}收進生字本了（<b class="t-n">${n - 1}</b> 個字）`);
+  const tgt = $("#toast .t-ic").getBoundingClientRect(), cs = getComputedStyle(wEl);
+  const c = document.createElement("div");
+  c.className = "fly"; c.textContent = wEl.textContent;
+  Object.assign(c.style, {left: from.left + "px", top: from.top + "px", font: cs.font, letterSpacing: cs.letterSpacing, color: cs.color, whiteSpace: "nowrap"});
+  document.body.append(c);
+  const sc = .3, tx = tgt.left + tgt.width / 2 - from.left - from.width * sc / 2, ty = tgt.top + (was ? 0 : 20) + tgt.height / 2 - from.top - from.height * sc / 2;
+  c.animate([{transform: "none", opacity: 1},
+             {transform: `translate(${tx * .45}px,${ty * .45 - 70}px) scale(.75)`, opacity: 1, offset: .5},
+             {transform: `translate(${tx}px,${ty}px) scale(${sc})`, opacity: .15}],
+    {duration: 680, easing: "cubic-bezier(.45,0,.25,1)"}).finished.then(() => {
+    c.remove();
+    const t = $("#toast"); if (!t.classList.contains("show")) return;
+    t.querySelector(".t-ic")?.animate([{transform: "none"}, {transform: "scale(1.45) rotate(-10deg)"}, {transform: "scale(.92)"}, {transform: "none"}], {duration: 520, easing: "cubic-bezier(.3,1.5,.5,1)"});
+    const nb = t.querySelector(".t-n"); if (!nb) return;
+    nb.animate([{transform: "none", opacity: 1}, {transform: "translateY(-70%)", opacity: 0}], {duration: 140, easing: "ease-in"}).finished.then(() => {
+      nb.textContent = n;
+      nb.animate([{transform: "translateY(70%)", opacity: 0}, {transform: "none", opacity: 1}], {duration: 420, easing: "cubic-bezier(.3,1.6,.5,1)"});
+    });
+    buzz(10);
+  });
+}
 
 /* 按住查字：手指不動按住 0.4 秒；動了就是在捲動，放開得早就是普通的點一下 */
 (() => {
