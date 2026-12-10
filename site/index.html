@@ -329,9 +329,14 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .mini .line{position:absolute;left:18px;right:18px;bottom:0;height:2.5px;border-radius:2px;overflow:hidden}
 .mini .line i{display:block;height:100%;background:var(--acc);width:0}
 .pp svg{width:20px;height:20px}
-.pp .i-pause{display:none}
-body.playing .pp .i-play{display:none}
-body.playing .pp .i-pause{display:block}
+/* 播放⇄暫停：三角形剖成左右兩半，各自變形成兩條直線（clip-path 補間，iPhone 也能動），中間輕輕彈一下 */
+.ppi{position:relative;display:inline-block;width:20px;height:20px;flex:none}
+.ppi i{position:absolute;inset:0;background:currentColor;transition:clip-path .38s cubic-bezier(.55,0,.2,1)}
+.ppi i:first-child{clip-path:polygon(31.25% 18.75%,56.5% 34.5%,56.5% 65.5%,31.25% 81.25%)}
+.ppi i:last-child{clip-path:polygon(56.25% 34.375%,81.25% 50%,81.25% 50%,56.25% 65.625%)}
+.ppi.on i:first-child{clip-path:polygon(22.9% 16.7%,42.1% 16.7%,42.1% 83.3%,22.9% 83.3%)}
+.ppi.on i:last-child{clip-path:polygon(57.9% 16.7%,77.1% 16.7%,77.1% 83.3%,57.9% 83.3%)}
+.btns .pp .ppi{width:30px;height:30px}
 
 /* ---------- 播放畫面（全螢幕面板） ---------- */
 .sheet{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column;transform:translateY(100%);visibility:hidden;will-change:transform}
@@ -987,7 +992,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
 <button class="mini" id="mini" aria-label="打開播放畫面">
   <div class="th" id="mini-art"></div>
   <div class="tx"><b id="mini-t"></b><span id="mini-s"></span></div>
-  <span class="pp press" id="mini-pp" role="button" aria-label="播放或暫停"><svg class="i-play"><use href="#i-play"/></svg><svg class="i-pause"><use href="#i-pause"/></svg></span>
+  <span class="pp press" id="mini-pp" role="button" aria-label="播放或暫停"><span class="ppi" aria-hidden="true"><i></i><i></i></span></span>
   <div class="line"><i id="mini-line"></i></div>
 </button>
 
@@ -1027,7 +1032,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <div class="btns">
       <button class="sk mic press" id="b-shadow" aria-label="跟讀練習"><svg><use href="#i-mic"/></svg><small>跟讀</small></button>
       <button class="sk press" id="b-prev" aria-label="上一句"><svg><use href="#i-prev"/></svg><small>上一句</small></button>
-      <button class="pp press" id="b-pp" aria-label="播放或暫停"><svg class="i-play"><use href="#i-play"/></svg><svg class="i-pause"><use href="#i-pause"/></svg></button>
+      <button class="pp press" id="b-pp" aria-label="播放或暫停"><span class="ppi" aria-hidden="true"><i></i><i></i></span></button>
       <button class="sk press" id="b-next" aria-label="下一句"><svg><use href="#i-next"/></svg><small>下一句</small></button>
       <button class="sk press" id="b-rate" aria-label="播放速度"><span class="rate" id="rate">1×</span><small>速度</small></button>
     </div>
@@ -1234,14 +1239,25 @@ function loadEp(d) {
 }
 
 /* ---------- 今天這一集 ---------- */
-function todayCta(e) {
-  if (cur_d === e.d && !au.paused) return `<svg><use href="#i-pause"/></svg>暫停`;
-  const p = st.p[e.d] || {};
-  return `<svg><use href="#i-play"/></svg>${p.done ? "再聽一次" : p.t > 5 ? `繼續 ${fmt(p.t)}` : "開始聽"}`;
+// 換狀態時才演：形狀補間交給 CSS，這裡再讓整顆縮一下、彈回來
+function ppSet(el, on) {
+  if (!el || el.classList.contains("on") === on) return;
+  el.classList.toggle("on", on);
+  if (!reduce) el.animate([{transform: "none"}, {transform: `scale(.78) rotate(${on ? 8 : -8}deg)`, offset: .35}, {transform: "none"}], {duration: 520, easing: "cubic-bezier(.3,1.4,.5,1)"});
 }
+const PPI = on => `<span class="ppi${on ? " on" : ""}" aria-hidden="true"><i></i><i></i></span>`;
+function todayLabel(e) {
+  if (cur_d === e.d && !au.paused) return "暫停";
+  const p = st.p[e.d] || {};
+  return p.done ? "再聽一次" : p.t > 5 ? `繼續 ${fmt(p.t)}` : "開始聽";
+}
+function todayCta(e) { return PPI(cur_d === e.d && !au.paused) + `<span class="lb">${todayLabel(e)}</span>`; }
 function syncToday() {
   const b = $("#today-play"); if (!b || !EPS[0]) return;
-  b.innerHTML = todayCta(EPS[0]);
+  // 圖示留在原地只換形狀，才看得到三角形變成兩條線
+  const ic = b.querySelector(".ppi"), lb = b.querySelector(".lb");
+  if (ic && lb) { ppSet(ic, cur_d === EPS[0].d && !au.paused); lb.textContent = todayLabel(EPS[0]); }
+  else b.innerHTML = todayCta(EPS[0]);
   $("#today").classList.toggle("cur", cur_d === EPS[0].d);
   if (cur_d === EPS[0].d) b.classList.remove("invite");
 }
@@ -2318,8 +2334,8 @@ function updateCtl() {
 }
 function syncPP() {
   const same = view_d && view_d === cur_d;
-  $("#b-pp").querySelector(".i-play").style.display = same && !au.paused ? "none" : "block";
-  $("#b-pp").querySelector(".i-pause").style.display = same && !au.paused ? "block" : "none";
+  ppSet($("#b-pp .ppi"), !!(same && !au.paused));
+  ppSet($("#mini-pp .ppi"), !au.paused);
 }
 au.addEventListener("play", syncPP); au.addEventListener("pause", syncPP);
 au.addEventListener("play", syncToday); au.addEventListener("pause", syncToday);
