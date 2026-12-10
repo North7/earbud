@@ -1712,9 +1712,12 @@ function slideSheet(open) {
 
 function renderNoText(e) {
   $("#seg").style.display = "none";
+  // 三天內的新集數：多半是字稿還沒貼（自動更新會再抓）；更舊的是真的找不到
+  const fresh = (Date.now() - Date.parse(dateOf(e.d) + "T00:00:00+08:00")) / 864e5 < 4;
   $("#sh-in").innerHTML = `<div class="nots">
     ${e.zh ? `<p class="zh-sum">${esc(e.zh)}</p>` : ""}
-    這一集還沒有逐句字稿。舊的集數每天會慢慢補上，現在可以先聽${showOf(e.d).link ? `，或到 ${esc(showOf(e.d).by)} 網站看文字稿` : ""}。
+    ${fresh ? `${esc(showOf(e.d).by || "節目")} 還沒貼這一集的字稿，中午或傍晚會自動補上，到時候查字、單字、測驗、跟讀都會一起出現。現在可以先聽。`
+      : `這一集找不到逐句字稿，可以先聽${showOf(e.d).link ? `，或到 ${esc(showOf(e.d).by)} 網站看文字稿` : ""}。`}
     ${showOf(e.d).link ? `<div class="src"><a href="${srcLink(e.d)}" target="_blank" rel="noopener">在 ${esc(showOf(e.d).by)} 網站看這一集 →</a></div>` : ""}</div>`;
   marks = []; sentIdx = []; marksD = null;
 }
