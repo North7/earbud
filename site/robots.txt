@@ -1,0 +1,9 @@
+# Earbud 小耳朵：歡迎搜尋引擎和 AI 助理讀取、引用（search、ai-input）。
+# 節目內容版權屬 ICRT，不是我們能授權的，所以不開放拿來訓練模型（ai-train=no）。
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://earbud.aronlab.dev/sitemap.xml

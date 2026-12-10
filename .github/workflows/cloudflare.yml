@@ -49,6 +49,11 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages project create ${{ env.PROJECT }} --production-branch=main
 
+      # 給搜尋引擎和 AI 助理讀的靜態頁、sitemap、llms.txt（不進 git，每次部署照最新資料重做）
+      - name: 產生靜態頁
+        if: env.HAS_TOKEN == 'true'
+        run: python3 tools/seo.py
+
       # 版本號：頁面和每個節目的 index.json 一起算，任何一個變了，已經打開的桌面 App 回到前景就會換新
       - name: 寫入版本號
         if: env.HAS_TOKEN == 'true'

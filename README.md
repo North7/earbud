@@ -35,6 +35,7 @@
 5. `tools/words.py`：每個字的秒數。在 align.py 給的每一句裡，用英文 CTC 模型（torchaudio `WAV2VEC2_ASR_BASE_960H`）做強制對齊，存在故事每一句旁邊的 `w`（[開始, 結束, …]，0.01 秒，從那一句的 `t` 算起；切字方式和網頁一樣：拿掉中文小註解後用空白切）。每天只做新集數；舊集數用 `words-backfill.yml` 切 20 份同時補。
 6. `tools/derive.py`：難度（每集的 `lv`、`wpm`，寫回 `index.json`）、主題（`tp`；舊集數照 `tools/topic_labels.json`，新集數照意思最像的 9 集投票）、相關新聞（`rel.json`）、跟讀用的發音表（`ph/日期.json`：CMU 發音字典，查不到的字用 g2p_en 猜）。
 7. 有新資料才提交，`cloudflare.yml` 接著部署到 Cloudflare Pages。
+8. 部署前 `tools/seo.py` 產生給搜尋引擎和 AI 助理讀的純 HTML（GEO）：每一集一頁（`/nfk/2026-12-10`：標題、中文摘要、開頭一段、單字、相關集數，能直接聽，也能一鍵打開 App）、每個節目的年份清單（`/nfk/`、`/nfk/2026`）、主題頁（`/topic/animal`）、`sitemap.xml`、`llms.txt`、`llms-full.txt`。這些不進 git，每次部署照最新資料重做。完整逐句字稿不放進靜態頁（版權屬 ICRT）。`robots.txt` 開放搜尋和 AI 引用、不開放訓練；`404.html` 讓打錯的網址回 404，不再一律回首頁。首頁底部的「關於・常見問題」要和 `seo.py` 的 `FAQ` 一致。
 
 查字用的字典 `site/data/dict/<字首>.json` 不在每日流程裡：`tools/dict.py` 從 [ECDICT](https://github.com/skywind3000/ECDICT)（MIT）的 `ecdict.csv` 做出來，用 OpenCC 轉台灣用字，收常用的 3 萬字、考試字、兩個節目所有字稿裡的字和它們的變化形（約 6.5 萬筆、3.7 MB，分 26 份）。新集數偶爾有字查不到（多半是人名地名），想補就重跑：`pip install opencc && python3 tools/dict.py /path/to/ecdict.csv`。
 

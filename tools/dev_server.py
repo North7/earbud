@@ -73,6 +73,10 @@ class H(SimpleHTTPRequestHandler):
             self.wfile.write(body)
             return
         if u.path != "/api/search":
+            # 和 Cloudflare Pages 一樣：/nfk/2026-12-10 找 nfk/2026-12-10.html
+            f = SITE / u.path.lstrip("/")
+            if u.path != "/" and not f.suffix and not f.is_dir() and f.with_suffix(".html").exists():
+                self.path = u.path + ".html"
             return super().do_GET()
         qs = urllib.parse.parse_qs(u.query)
         q = qs.get("q", [""])[0].strip()[:80]

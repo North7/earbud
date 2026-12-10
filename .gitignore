@@ -2,3 +2,10 @@
 __pycache__/
 .DS_Store
 *.tmp
+# tools/seo.py 部署前產生的靜態頁
+site/nfk/
+site/nb/
+site/topic/
+site/sitemap.xml
+site/llms.txt
+site/llms-full.txt

@@ -4,12 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Earbud 小耳朵 · 每天聽一點英文</title>
-<meta name="description" content="給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites，用手機每天聽一點：自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
+<meta name="description" content="免費的 ICRT 兒童英文新聞播放器：國小 News for Kids、國中 News Bites 兩千多集，每天自動更新。逐句字稿、逐字亮起、按住查字、單字、小測驗、跟讀打分，不用登入。非官方。">
 <meta property="og:title" content="Earbud 小耳朵 · 每天聽一點英文">
-<meta property="og:description" content="給小朋友的英文節目，像 ICRT 的 News for Kids、News Bites，用手機每天聽一點：自動更新，逐句字稿、調速度、單字和小測驗。非官方。">
+<meta property="og:description" content="免費的 ICRT 兒童英文新聞播放器：國小 News for Kids、國中 News Bites 兩千多集，每天自動更新。逐句字稿、逐字亮起、按住查字、單字、小測驗、跟讀打分，不用登入。非官方。">
 <meta property="og:image" content="https://earbud.aronlab.dev/icon-512.png">
 <meta property="og:url" content="https://earbud.aronlab.dev/">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://earbud.aronlab.dev/">
+<link rel="alternate" type="text/plain" title="給 AI 助理的網站說明" href="/llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Earbud 小耳朵", "alternateName": ["小耳朵", "Earbud"], "url": "https://earbud.aronlab.dev/", "inLanguage": "zh-Hant"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Earbud 小耳朵", "url": "https://earbud.aronlab.dev/", "description": "免費的非官方 ICRT 兒童英文新聞播放器：News for Kids（國小）和 News Bites（國中）兩千多集，逐句字稿、逐字亮起、按住查字、生字本、單字卡、小測驗、跟讀打分。", "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, Android, Windows, macOS（瀏覽器）", "browserRequirements": "需要 JavaScript", "inLanguage": ["zh-Hant", "en"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "audience": {"@type": "EducationalAudience", "educationalRole": "student", "audienceType": "國小、國中學生和家長"}, "featureList": ["逐句字稿、逐字亮起", "按住查字，聽主播原音念單字", "生字本和間隔複習", "跟讀打分：發音、流暢、語調", "單字卡和小測驗", "用中文找英文集數，照難度和主題挑", "調慢速度、單句重複、連續播放"], "author": {"@type": "Person", "name": "Aron", "url": "https://aronlab.dev/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "小耳朵是什麼？", "acceptedAnswer": {"@type": "Answer", "text": "一個免費網站，把 ICRT 給小朋友的英文新聞節目（國小的 News for Kids、國中的 News Bites）整理成每天聽一點的樣子：逐句字稿、逐字亮起、按住查字、生字本、單字卡、小測驗和跟讀打分。不是 ICRT 官方網站。"}}, {"@type": "Question", "name": "要錢嗎？要登入或下載嗎？", "acceptedAnswer": {"@type": "Answer", "text": "免費，不用登入，也不用下載。用手機瀏覽器打開就能聽，可以加到手機桌面，像 App 一樣一點就開。聽到哪裡、生字本都存在自己的手機裡。"}}, {"@type": "Question", "name": "適合幾年級？", "acceptedAnswer": {"@type": "Answer", "text": "News for Kids 適合國小，一集約 5 分鐘，一則新聞、4 個單字、3 題小測驗；News Bites 適合國中，一集約 8 分鐘，兩三則新聞和一個今日單字。每集都標了簡單、中等、較難，是和同一個節目的其他集比。"}}, {"@type": "Question", "name": "多久更新一次？", "acceptedAnswer": {"@type": "Answer", "text": "ICRT 週一到週五早上發新的一集，小耳朵每天自動抓。字稿通常當天中午或傍晚補上，補上之前可以先聽。"}}, {"@type": "Question", "name": "跟讀打分怎麼算？錄音會上傳嗎？", "acceptedAnswer": {"@type": "Answer", "text": "聽一句原音、自己念一句，念完就打發音、流暢、語調三項分數，並指出哪個字沒念清楚。分數在手機上算，錄音不會上傳。"}}, {"@type": "Question", "name": "可以用中文找英文的集數嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。搜尋會找意思相近的集數，例如打「森林大火」會找到講澳洲 Bushfires 的那一集；也可以照難度和動物、太空、科學等 16 個主題挑。"}}]}</script>
 <meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#060607" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -212,7 +217,18 @@ body.playing .today.cur .art .dot{animation:beat-on .75s ease-in-out infinite}
 .sheet.shadow .rel{display:none}
 .more-sentinel{height:40px}
 
-footer{margin:46px 0 0;padding:22px 0 150px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mt);line-height:1.7}
+/* 關於・常見問題：給第一次來的人和搜尋引擎、AI 助理讀的純文字，預設收起 */
+.about{margin-top:46px;border-top:1px solid var(--line);padding-top:6px;font-size:14px;color:var(--mt);line-height:1.7}
+.about summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:12px 0}
+.about summary::-webkit-details-marker{display:none}
+.about summary::after{content:"";width:7px;height:7px;border:solid var(--mt);border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px);transition:transform .25s}
+.about details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.about h2{font:700 15px var(--en);color:var(--fg)}
+.about h3{font:700 14px var(--en);color:var(--fg);margin-top:14px}
+.about p{margin-top:4px}
+.about .tp{margin-top:16px}
+.about a{color:var(--acc-ink);font-weight:600;text-decoration:none}
+footer{margin:6px 0 0;padding:22px 0 150px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mt);line-height:1.7}
 footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 
 /* ---------- 迷你播放條 ---------- */
@@ -784,6 +800,19 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <div id="rows"></div>
   </section>
 
+  <section class="about" id="about">
+    <details>
+      <summary><h2>關於小耳朵・常見問題</h2></summary>
+      <p>Earbud 小耳朵是免費的 ICRT 兒童英文新聞播放器，給國小、國中的小朋友每天聽一點英文。收錄 ICRT 的 <a href="/nfk/">News for Kids（國小）</a>和 <a href="/nb/">News Bites（國中）</a>從 2021 年 9 月到現在兩千多集，每天自動更新。</p>
+      <h3>小耳朵是什麼？</h3><p>一個免費網站，把 ICRT 給小朋友的英文新聞節目（國小的 News for Kids、國中的 News Bites）整理成每天聽一點的樣子：逐句字稿、逐字亮起、按住查字、生字本、單字卡、小測驗和跟讀打分。不是 ICRT 官方網站。</p>
+      <h3>要錢嗎？要登入或下載嗎？</h3><p>免費，不用登入，也不用下載。用手機瀏覽器打開就能聽，可以加到手機桌面，像 App 一樣一點就開。聽到哪裡、生字本都存在自己的手機裡。</p>
+      <h3>適合幾年級？</h3><p>News for Kids 適合國小，一集約 5 分鐘，一則新聞、4 個單字、3 題小測驗；News Bites 適合國中，一集約 8 分鐘，兩三則新聞和一個今日單字。每集都標了簡單、中等、較難，是和同一個節目的其他集比。</p>
+      <h3>多久更新一次？</h3><p>ICRT 週一到週五早上發新的一集，小耳朵每天自動抓。字稿通常當天中午或傍晚補上，補上之前可以先聽。</p>
+      <h3>跟讀打分怎麼算？錄音會上傳嗎？</h3><p>聽一句原音、自己念一句，念完就打發音、流暢、語調三項分數，並指出哪個字沒念清楚。分數在手機上算，錄音不會上傳。</p>
+      <h3>可以用中文找英文的集數嗎？</h3><p>可以。搜尋會找意思相近的集數，例如打「森林大火」會找到講澳洲 Bushfires 的那一集；也可以照難度和動物、太空、科學等 16 個主題挑。</p>
+      <p class="tp">依主題找：<a href="/topic/animal">動物</a>、<a href="/topic/space">太空</a>、<a href="/topic/science">科學</a>、<a href="/topic/tech">科技</a>、<a href="/topic/nature">環境天氣</a>、<a href="/topic/health">健康</a>、<a href="/topic/sport">運動</a>、<a href="/topic/food">食物</a>、<a href="/topic/school">學校</a>、<a href="/topic/culture">節日文化</a>、<a href="/topic/art">藝術娛樂</a>、<a href="/topic/travel">交通旅遊</a>、<a href="/topic/money">錢與工作</a>、<a href="/topic/safety">安全</a>、<a href="/topic/world">國際</a>、<a href="/topic/people">人物</a></p>
+    </details>
+  </section>
   <footer>
     <span id="credit"></span><br>
     <span id="updated"></span>
