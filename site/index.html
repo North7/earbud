@@ -6,7 +6,7 @@
 <title>Earbud 小耳朵 · 每天聽一點英文</title>
 <meta name="description" content="免費的 ICRT 兒童英文新聞播放器：國小 News for Kids、國中 News Bites 兩千多集，每天自動更新。逐句字稿、逐字亮起、按住查字、單字、小測驗、跟讀打分，不用登入。非官方。">
 <meta property="og:title" content="Earbud 小耳朵 · 每天聽一點英文">
-<meta property="og:description" content="免費的 ICRT 兒童英文新聞播放器：國小 News for Kids、國中 News Bites 兩千多集，每天自動更新。逐句字稿、逐字亮起、按住查字、單字、小測驗、跟讀打分，不用登入。非官方。">
+<meta property="og:description" content="ICRT 國小、國中英文新聞，兩千多集。逐句字稿、按住查字、跟讀打分，免費不用登入。">
 <meta property="og:image" content="https://earbud.aronlab.dev/icon-512.png">
 <meta property="og:url" content="https://earbud.aronlab.dev/">
 <meta property="og:type" content="website">
@@ -583,20 +583,20 @@ body.playing .pp .i-pause{display:block}
 @keyframes eq{50%{transform:scaleY(.35)}}
 .eq i{transform-origin:bottom}
 /* 載入中的骨架：和真的內容同樣的位置和大小，淡淡地一呼一吸（不是掃光），資料到了直接換上 */
-.sk{display:block;height:13px;border-radius:7px;background:var(--sunk);margin-top:11px;animation:sk 1.5s ease-in-out infinite}
-.sk:first-child{margin-top:0}
-.sk.h{height:24px;margin-top:12px;border-radius:9px}
-.sk.p{height:22px;margin-top:14px;border-radius:8px}
-.sk.btn{height:52px;border-radius:99px;margin-top:20px;width:60%}
-.sk.w30{width:30%}.sk.w40{width:40%}.sk.w60{width:60%}.sk.w62{width:62%}.sk.w70{width:70%}.sk.w80{width:80%}.sk.w90{width:90%}.sk.w94{width:94%}.sk.w96{width:96%}.sk.w98{width:98%}.sk.w100{width:100%}
+.skl{display:block;height:13px;border-radius:7px;background:var(--sunk);margin-top:11px;animation:sk 1.5s ease-in-out infinite}
+.skl:first-child{margin-top:0}
+.skl.h{height:24px;margin-top:12px;border-radius:9px}
+.skl.p{height:22px;margin-top:14px;border-radius:8px}
+.skl.btn{height:52px;border-radius:99px;margin-top:20px;width:60%}
+.skl.w30{width:30%}.skl.w40{width:40%}.skl.w60{width:60%}.skl.w62{width:62%}.skl.w70{width:70%}.skl.w80{width:80%}.skl.w90{width:90%}.skl.w94{width:94%}.skl.w96{width:96%}.skl.w98{width:98%}.skl.w100{width:100%}
 .sk-art{background:color-mix(in srgb,var(--acc) 22%,var(--card));animation:sk 1.5s ease-in-out infinite}
 .sk-row{padding:16px 0 15px;border-bottom:1px solid var(--line)}
-.sk-row .sk:nth-child(2){margin-top:9px}
-.sk-row:nth-child(2) .sk{animation-delay:.15s}.sk-row:nth-child(3) .sk{animation-delay:.3s}
+.sk-row .skl:nth-child(2){margin-top:9px}
+.sk-row:nth-child(2) .skl{animation-delay:.15s}.sk-row:nth-child(3) .skl{animation-delay:.3s}
 .sk-para{padding:8px 0}
 .sk-para b{display:block;height:18px}
 @keyframes sk{0%,100%{opacity:1}50%{opacity:.45}}
-@media (prefers-reduced-motion:reduce){.sk,.sk-art{animation:none}}
+@media (prefers-reduced-motion:reduce){.skl,.sk-art{animation:none}}
 .loading{display:flex;justify-content:center;align-items:center;gap:12px;padding:60px 0;color:var(--mt);font-size:var(--f3)}
 
 .toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translate(-50%,-20px);opacity:0;z-index:60;background:var(--fg);color:var(--bg);font-size:var(--f3);font-weight:600;padding:10px 16px;border-radius:99px;transition:all .45s cubic-bezier(.3,1.5,.5,1);pointer-events:none;white-space:nowrap}
@@ -862,7 +862,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
 <main class="wrap" id="home">
   <section class="show" id="show"></section>
 
-  <section class="today" id="today" aria-busy="true"><div class="art sk-art"></div><div class="body" aria-label="正在拿今天這一集"><i class="sk w40"></i><i class="sk h w90"></i><i class="sk h w60"></i><i class="sk w100"></i><i class="sk w80"></i><i class="sk btn"></i></div></section>
+  <section class="today" id="today" aria-busy="true"><div class="art sk-art"></div><div class="body" aria-label="正在拿今天這一集"><i class="skl w40"></i><i class="skl h w90"></i><i class="skl h w60"></i><i class="skl w100"></i><i class="skl w80"></i><i class="skl btn"></i></div></section>
   <button class="a2hs press" id="a2hs" hidden>
     <img class="ic" src="icon-192.png" alt="">
     <span class="tx"><b>放到手機桌面</b><span>一點就打開，像 App 一樣</span></span>
@@ -887,7 +887,7 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
     <div class="chips" id="topics"></div>
     <div class="lv-note" id="lv-note" hidden></div>
     <div class="months" id="months"></div>
-    <div id="rows"><div class="sk-row"><i class="sk w30"></i><i class="sk h w80"></i><i class="sk w100"></i></div><div class="sk-row"><i class="sk w30"></i><i class="sk h w60"></i><i class="sk w90"></i></div><div class="sk-row"><i class="sk w30"></i><i class="sk h w70"></i><i class="sk w80"></i></div></div>
+    <div id="rows"><div class="sk-row"><i class="skl w30"></i><i class="skl h w80"></i><i class="skl w100"></i></div><div class="sk-row"><i class="skl w30"></i><i class="skl h w60"></i><i class="skl w90"></i></div><div class="sk-row"><i class="skl w30"></i><i class="skl h w70"></i><i class="skl w80"></i></div></div>
   </section>
 
   <section class="about" id="about">
@@ -1750,7 +1750,7 @@ async function openSheet(d, replace) {
   $("#seg [data-sec=vocab]").hidden = !e.v; $("#seg [data-sec=quiz]").hidden = !e.q;
   $("#seg").style.display = "";
   // 載入中：先擺出段落的骨架（和真的字稿同樣的行高），字稿到了直接換上，畫面不跳
-  $("#sh-in").innerHTML = `<div class="sk-para" aria-label="拿字稿中"><i class="sk w30"></i>${[100, 94, 98, 62, 0, 100, 96, 90, 70].map(w => w ? `<i class="sk p w${w}"></i>` : "<b></b>").join("")}</div>`;
+  $("#sh-in").innerHTML = `<div class="sk-para" aria-label="拿字稿中"><i class="skl w30"></i>${[100, 94, 98, 62, 0, 100, 96, 90, 70].map(w => w ? `<i class="skl p w${w}"></i>` : "<b></b>").join("")}</div>`;
   $("#sh-body").scrollTop = 0;
   if (!sheetOpen) {
     sheetOpen = true;

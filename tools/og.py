@@ -56,8 +56,16 @@ html,body{width:1200px;height:630px;overflow:hidden;background:var(--bg);-webkit
 .m span{background:#E7E3D9;border-radius:99px;padding:3px 13px}
 .b{margin-top:auto;display:flex;align-items:center;gap:12px;font:800 27px Archivo,sans-serif;padding-top:18px}
 .b small{font:700 23px "Noto Sans TC",sans-serif;color:var(--mt);margin-left:2px}
-.home .t{font:900 92px/1.12 "Noto Sans TC",sans-serif;letter-spacing:.01em;margin-top:18px}
-.home .zh{color:var(--fg);-webkit-line-clamp:3}
+.home{justify-content:center;padding:0 56px 30px 60px}
+.home .wm{display:flex;align-items:center;gap:14px;font:800 40px Archivo,sans-serif}
+.home .wm small{font:700 26px "Noto Sans TC",sans-serif;color:var(--mt);margin-left:4px}
+.home .h{font:900 84px/1.12 "Noto Sans TC",sans-serif;letter-spacing:.01em;margin-top:26px}
+.home .s{font:500 30px/1.4 "Noto Sans TC",sans-serif;color:#5D5B55;margin-top:20px}
+.home .s b{color:#0A8563;font-weight:700}
+.home .m{font-size:24px;gap:10px;margin-top:28px}
+.home .m span{padding:8px 18px}
+.home .u{position:absolute;right:56px;bottom:40px;font:600 22px "JetBrains Mono",monospace;color:var(--mt);letter-spacing:.02em}
+.l .big{position:absolute;left:115px;top:215px;width:200px;height:200px;border-radius:48px;box-shadow:0 30px 60px -20px rgba(5,35,26,.55)}
 .sq{position:absolute;left:0;top:0;width:512px;height:512px;background:var(--acc);color:var(--on);overflow:hidden}
 .sq svg{position:absolute;inset:0}
 .sq .mo{position:absolute;left:50px;top:52px;font:600 44px "JetBrains Mono",monospace;letter-spacing:.04em;opacity:.72}
@@ -111,10 +119,18 @@ def sq_card(c):
 
 
 def home_card(c):
-    return (f'<div class="l">{waves("home")}</div>'
-            f'<div class="r home"><div class="k">ICRT 兒童英文新聞 · 非官方</div><div class="t">每天聽一點<br>英文</div>'
-            f'<div class="zh">國小 News for Kids、國中 News Bites，{c["total"]} 集。逐句字稿、按住查字、跟讀打分，免費、不用登入。</div>'
-            f'<div class="b">{LOGO}Earbud<small>小耳朵 · earbud.aronlab.dev</small></div></div>')
+    """首頁（官網）分享圖：左邊大大的 App 圖示在一圈圈聲波中間，右邊品牌、一句話、四個特色。
+    在 LINE 裡會縮得很小，所以字只留大的三層。"""
+    rings = "".join(f'<circle cx="215" cy="315" r="{i * 78}" fill="none" stroke="#05231A" stroke-width="8" opacity="{max(.05, .26 - i * .03):.2f}"/>'
+                    for i in range(1, 9))
+    icon = (SITE / "icon-512.png").as_uri()
+    logo = LOGO.replace('width="36" height="36"', 'width="58" height="58"')
+    return (f'<div class="l"><svg width="430" height="630">{rings}</svg><img class="big" src="{icon}"></div>'
+            f'<div class="r home"><div class="wm">{logo}Earbud<small>小耳朵</small></div>'
+            f'<div class="h">每天聽一點<br>英文新聞</div>'
+            f'<div class="s">ICRT <b>國小</b> News for Kids、<b>國中</b> News Bites<br>{c["total"]}，每天更新</div>'
+            '<div class="m"><span>逐句字稿</span><span>按住查字</span><span>跟讀打分</span><span>免費</span></div>'
+            '<div class="u">earbud.aronlab.dev</div></div>')
 
 
 def cards():
@@ -131,7 +147,8 @@ def cards():
                         "zh": clean(ep.get("zhSum") or ep.get("zh") or r.get("zh"), 90), "lv": r.get("lv"),
                         "min": mins(r.get("s")), "v": v if sid == "nfk" else 0, "q": len(ep.get("quiz") or [])})
             out.append({"path": f'sq/{sid}/{r["d"]}.png', "sq": True, "sid": sid, "d": r["d"]})
-    out.append({"path": "home.png", "home": True, "total": f"{total // 100 * 100:,}+".replace(",", "")})
+    zh = "一兩三四五六七八九"[total // 1000 - 1] + "千多集" if 1000 <= total < 10000 else f"{total} 集"
+    out.append({"path": "home.png", "home": 2, "total": zh})  # home 的數字＝樣子的版本，改了樣子就加 1（只重做這一張）
     return out
 
 
@@ -197,6 +214,9 @@ def main():
         key = hashlib.sha1(json.dumps([VERSION, c], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
         if done.get(c["path"]) != key or not (OUT / c["path"]).exists():
             todo.append((c, key))
+    # 時間不夠時先做重要的：首頁那張最先，再來從最新一集往回做
+    todo.sort(key=lambda x: x[0].get("d", ""), reverse=True)
+    todo.sort(key=lambda x: not x[0].get("home"))
     if limit:
         todo = todo[:limit]
     print(f"分享卡片：{len(todo)} 張要做")
