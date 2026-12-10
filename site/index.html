@@ -703,6 +703,10 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .nt .ic{display:grid;place-items:center;background:var(--card);color:var(--acc-ink);box-shadow:none}
 .nt .ic svg{width:19px;height:19px;transform-origin:50% 15%;animation:bell 2.4s 1s ease-in-out 2}
 @keyframes bell{0%,30%,100%{transform:none}5%{transform:rotate(16deg)}12%{transform:rotate(-13deg)}19%{transform:rotate(8deg)}25%{transform:rotate(-4deg)}}
+.nt.is-on{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+.nt.is-on .ic svg{animation:none}
+.nt [hidden]{display:none}
+.nt .ntoff{flex:none;height:34px;padding:0 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);color:var(--mt);font-weight:700;font-size:var(--f3)}
 .nt .ntx{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--mt);flex:none}
 .nt .ntx svg{width:15px;height:15px}
 .nt-set{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
@@ -968,8 +972,9 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
   </button>
   <div class="a2hs nt" id="nt" hidden>
     <span class="ic"><svg><use href="#i-bell"/></svg></span>
-    <span class="tx"><b>新的一集到了提醒我</b></span>
+    <span class="tx"><b id="nt-t">新的一集到了提醒我</b></span>
     <button class="go press" id="nt-on" type="button">開啟</button>
+    <button class="ntoff press" id="nt-off" type="button" hidden>關閉</button>
     <button class="ntx press" id="nt-x" type="button" aria-label="不用了"><svg><use href="#i-x"/></svg></button>
   </div>
 
@@ -1793,11 +1798,17 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
    訂閱資料送到 /api/push，ops/worker.js 照選的時間（早上 7 點／傍晚 6 點）在有新集數的日子發。 */
 const VAPID = "BFaIpGsDtvppYiFZWDmy7FVUWhbRF7XbXbTZwMVTwbKKcwGVzCnWKXyNYK7wO8ZHjQ-pYKMfSPrHEbhijDMPbGI";
 let pushReady = false;
-const pushOK = () => pushReady && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window && (standalone || !isIOS) && Notification.permission !== "denied";
+// 每天的提醒先不開放：改成 true 就會出現（首頁那一條、生字本最下面的設定）
+const PUSH = false;
+const pushOK = () => PUSH && pushReady && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window && (standalone || !isIOS) && Notification.permission !== "denied";
 const ntH = () => { try { return JSON.parse(localStorage.getItem("earbud.push") || "null")?.h || 0; } catch (e) { return 0; } };
 function ntSync() {
-  // 首頁那一條：還沒開、沒說不要、而且「放到手機桌面」那條沒在顯示時才出現
-  $("#nt").hidden = !pushOK() || !!ntH() || !!localStorage.getItem("earbud.nt-x") || !$("#a2hs").hidden;
+  // 首頁那一條：還沒開時是「開啟」，說過不要就收起來；開著時留著當狀態，旁邊一顆「關閉」
+  const h = ntH(), on = !!h && pushOK();
+  $("#nt").hidden = !pushOK() || !$("#a2hs").hidden || (!on && !!localStorage.getItem("earbud.nt-x"));
+  $("#nt").classList.toggle("is-on", on);
+  $("#nt-t").textContent = on ? `有新的一集，${h === 7 ? "早上 7 點" : "傍晚 6 點"}提醒你` : "新的一集到了提醒我";
+  $("#nt-on").hidden = $("#nt-x").hidden = on; $("#nt-off").hidden = !on;
   $$("[data-nt]").forEach(b => b.classList.toggle("on", +b.dataset.nt === ntH()));
 }
 const u8 = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/") + "=".repeat((4 - s.length % 4) % 4)), c => c.charCodeAt(0));
@@ -1828,9 +1839,10 @@ async function ntOff() {
 }
 // 換了節目：提醒跟著換成那個節目的新集數
 // 後台（KV）還沒準備好就不顯示提醒的選項
-if ("PushManager" in window) fetch("/api/push").then(r => r.ok ? r.json() : {}).then(j => { pushReady = !!j.ready; ntSync(); }).catch(() => {});
+if (PUSH && "PushManager" in window) fetch("/api/push").then(r => r.ok ? r.json() : {}).then(j => { pushReady = !!j.ready; ntSync(); }).catch(() => {});
 function ntResync() { if (ntH() && pushOK() && Notification.permission === "granted") ntSubmit(ntH()).catch(() => {}); }
 $("#nt-on").onclick = () => ntOn(7);
+$("#nt-off").onclick = () => ntOff();
 $("#nt-x").onclick = () => { localStorage.setItem("earbud.nt-x", "1"); ntSync(); toast("之後想開，在生字本最下面可以設定"); };
 document.addEventListener("click", ev => {
   const b = ev.target.closest("[data-nt]"); if (!b) return;
