@@ -107,7 +107,15 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">')
 
 
-def page(path, title, desc, body, ld=None, right=""):
+def og_img(rel):
+    """有分享卡片（tools/og.py 做的）就用卡片，沒有就用 App 圖示"""
+    if (SITE / "og" / rel).exists():
+        return (f'<meta property="og:image" content="{BASE}/og/{rel}">\n<meta property="og:image:width" content="1200">\n'
+                f'<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">')
+    return f'<meta property="og:image" content="{BASE}/icon-512.png">'
+
+
+def page(path, title, desc, body, ld=None, right="", og="home.png"):
     url = BASE + path
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
     return f"""<!DOCTYPE html>
@@ -121,7 +129,7 @@ def page(path, title, desc, body, ld=None, right=""):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/icon-512.png">
+{og_img(og)}
 <meta property="og:site_name" content="Earbud 小耳朵">
 <meta property="og:locale" content="zh_TW">
 <meta name="theme-color" content="#F4F2EC" media="(prefers-color-scheme: light)">
@@ -275,7 +283,7 @@ def main():
             ld[0] = {k: v for k, v in ld[0].items() if v is not None}
             (SITE / sid / f"{d}.html").write_text(
                 page(path, f"{r['t']} · {name} {md(d)} · Earbud 小耳朵", desc, "\n".join(body), ld,
-                     f'<a href="/{sid}/">{e(sh["name"])}</a>'), "utf-8")
+                     f'<a href="/{sid}/">{e(sh["name"])}</a>', f"{sid}/{d}.png"), "utf-8")
             n_pages += 1
             urls.append((BASE + path, d))
             full.append(f"- {d} [{r['t']}]({BASE}{path})" + (f"：{zh}" if zh else "")
