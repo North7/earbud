@@ -1,0 +1,703 @@
+{
+ "date": "2026-12-10",
+ "title": "Man Gets Lost and Saves a Kind Family",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/130993424/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fca41178b-4334-4c07-8c9c-f6de138ba28c.mp3",
+ "dur": 338,
+ "zh": "有些孩子無家可歸，需要臨時照顧。有一對夫妻在過去15年，陸續照顧500多個兒童，現在家裡也有12個，他們真是好心腸！",
+ "en": "Sometimes kids need to stay with a new family. Some stay a long time. Some stay a short time. One kind family gives some of these kids a home. In 15 years, they took care of more than 500 kids! They take care of 12 now.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Sometimes kids need to stay with a new family.",
+     "Some stay a long time.",
+     "Some stay a short time.",
+     "One kind family gives some of these kids a home.",
+     "In 15 years, they took care of more than 500 kids!",
+     "They take care of 12 now."
+    ]
+   ],
+   "zh": "有些孩子無家可歸，需要臨時照顧。有一對夫妻在過去15年，陸續照顧500多個兒童，現在家裡也有12個，他們真是好心腸！",
+   "t": [
+    [
+     19.1,
+     24.54,
+     27.1,
+     31.92,
+     35.88,
+     42.2
+    ]
+   ],
+   "e": [
+    [
+     24.11,
+     26.97,
+     31.92,
+     35.47,
+     41.87,
+     44.55
+    ]
+   ],
+   "w": [
+    [
+     [
+      99,
+      164,
+      192,
+      234,
+      272,
+      290,
+      300,
+      312,
+      324,
+      354,
+      370,
+      388,
+      411,
+      413,
+      423,
+      439,
+      453,
+      507
+     ],
+     [
+      17,
+      47,
+      72,
+      102,
+      134,
+      136,
+      150,
+      182,
+      194,
+      235
+     ],
+     [
+      43,
+      79,
+      131,
+      163,
+      191,
+      193,
+      205,
+      229,
+      243,
+      382
+     ],
+     [
+      -25,
+      -15,
+      -13,
+      -5,
+      -3,
+      41,
+      104,
+      136,
+      160,
+      184,
+      194,
+      198,
+      210,
+      232,
+      248,
+      285,
+      307,
+      309,
+      317,
+      347
+     ],
+     [
+      27,
+      33,
+      61,
+      117,
+      133,
+      176,
+      228,
+      246,
+      260,
+      280,
+      290,
+      318,
+      328,
+      332,
+      360,
+      386,
+      394,
+      408,
+      438,
+      539,
+      559,
+      597
+     ],
+     [
+      31,
+      47,
+      62,
+      84,
+      94,
+      114,
+      122,
+      126,
+      142,
+      182,
+      197,
+      231
+     ]
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "Then one night, a man was driving home with his son.",
+     "They got lost.",
+     "They were on the wrong road!",
+     "And they saw a house on fire!",
+     "The man told his son to call for help.",
+     "But the man did not wait for the firefighters to come.",
+     "The fire was getting bigger!",
+     "He ran into the burning house."
+    ]
+   ],
+   "zh": "某天晚上，一對父子開車迷了路，卻意外看到一棟房屋著火了！他叫兒子馬上打電話給消防局，但是火勢越來越大，他自己趕快衝進房子救人。",
+   "t": [
+    [
+     62.04,
+     67.64,
+     69.56,
+     71.88,
+     77.14,
+     80.72,
+     85.98,
+     89.14
+    ]
+   ],
+   "e": [
+    [
+     67.39,
+     69.19,
+     71.88,
+     76.71,
+     80.65,
+     85.63,
+     88.55,
+     91.67
+    ]
+   ],
+   "w": [
+    [
+     [
+      53,
+      79,
+      124,
+      134,
+      144,
+      174,
+      236,
+      238,
+      250,
+      286,
+      300,
+      318,
+      336,
+      382,
+      394,
+      425,
+      439,
+      457,
+      465,
+      481,
+      493,
+      531
+     ],
+     [
+      38,
+      52,
+      64,
+      88,
+      108,
+      159
+     ],
+     [
+      43,
+      59,
+      67,
+      85,
+      111,
+      117,
+      130,
+      142,
+      160,
+      192,
+      208,
+      248
+     ],
+     [
+      140,
+      156,
+      216,
+      236,
+      250,
+      274,
+      296,
+      298,
+      308,
+      348,
+      401,
+      405,
+      433,
+      475
+     ],
+     [
+      19,
+      29,
+      35,
+      67,
+      104,
+      132,
+      144,
+      158,
+      176,
+      202,
+      224,
+      236,
+      248,
+      272,
+      285,
+      299,
+      309,
+      329
+     ],
+     [
+      51,
+      77,
+      111,
+      122,
+      130,
+      158,
+      176,
+      192,
+      204,
+      226,
+      242,
+      268,
+      286,
+      302,
+      314,
+      322,
+      336,
+      423,
+      429,
+      439,
+      449,
+      483
+     ],
+     [
+      19,
+      29,
+      45,
+      88,
+      124,
+      138,
+      154,
+      190,
+      215,
+      251
+     ],
+     [
+      15,
+      27,
+      49,
+      92,
+      108,
+      140,
+      150,
+      158,
+      164,
+      198,
+      211,
+      247
+     ]
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "It was the family's house!",
+     "The father, mother and 12 kids were sleeping!",
+     "The man said, \"Hey, you’ve got to get out of here!",
+     "Your house is on fire!\"",
+     "He helped everyone get out safely.",
+     "The fire burned the house and everything in it.",
+     "It burned two cars.",
+     "The family lost a lot..."
+    ]
+   ],
+   "zh": "那對善良夫妻就住在裡面！男子叫醒他們和12個小孩，並且幫助大家逃出去。雖然火災燒光了一切，幸好沒有人受傷。現在他們準備重建，繼續幫助兒童！",
+   "t": [
+    [
+     111.34,
+     114.14,
+     118.64,
+     124.56,
+     127.52,
+     131.98,
+     137.08,
+     139.78
+    ]
+   ],
+   "e": [
+    [
+     113.83,
+     118.64,
+     124.39,
+     126.89,
+     130.71,
+     136.93,
+     139.27,
+     142.71
+    ]
+   ],
+   "w": [
+    [
+     [
+      68,
+      72,
+      84,
+      106,
+      120,
+      130,
+      142,
+      200,
+      211,
+      247
+     ],
+     [
+      25,
+      37,
+      47,
+      91,
+      143,
+      177,
+      244,
+      258,
+      282,
+      324,
+      334,
+      376,
+      410,
+      428,
+      442,
+      476
+     ],
+     [
+      113,
+      125,
+      131,
+      156,
+      176,
+      206,
+      258,
+      282,
+      350,
+      376,
+      394,
+      418,
+      428,
+      438,
+      446,
+      463,
+      497,
+      507,
+      519,
+      523,
+      535,
+      565
+     ],
+     [
+      15,
+      43,
+      62,
+      102,
+      118,
+      124,
+      156,
+      162,
+      182,
+      223
+     ],
+     [
+      41,
+      55,
+      86,
+      116,
+      148,
+      200,
+      222,
+      242,
+      257,
+      269,
+      281,
+      339
+     ],
+     [
+      41,
+      53,
+      67,
+      109,
+      160,
+      200,
+      214,
+      232,
+      244,
+      282,
+      332,
+      342,
+      380,
+      435,
+      449,
+      455,
+      469,
+      479
+     ],
+     [
+      44,
+      48,
+      66,
+      108,
+      130,
+      150,
+      168,
+      215
+     ],
+     [
+      17,
+      27,
+      45,
+      102,
+      154,
+      194,
+      224,
+      226,
+      251,
+      287
+     ]
+    ]
+   ]
+  },
+  {
+   "paras": [
+    [
+     "But the family is very lucky.",
+     "Everyone is safe.",
+     "Now they are going to build a new house.",
+     "Then they can help more kids!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     163.2,
+     168.54,
+     172.14,
+     176.12
+    ]
+   ],
+   "e": [
+    [
+     168.54,
+     171.73,
+     175.59,
+     179.49
+    ]
+   ],
+   "w": [
+    [
+     [
+      209,
+      239,
+      290,
+      300,
+      312,
+      366,
+      418,
+      426,
+      452,
+      492,
+      520,
+      556
+     ],
+     [
+      128,
+      188,
+      238,
+      246,
+      281,
+      315
+     ],
+     [
+      31,
+      59,
+      112,
+      126,
+      132,
+      142,
+      150,
+      178,
+      192,
+      202,
+      210,
+      238,
+      264,
+      266,
+      274,
+      289,
+      303,
+      337
+     ],
+     [
+      25,
+      55,
+      122,
+      144,
+      154,
+      174,
+      192,
+      214,
+      244,
+      277,
+      291,
+      329
+     ]
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "陌生人在意外的情況下，救了好心腸的夫妻和他們照顧的孩子。",
+  "items": [
+   {
+    "word": "burn",
+    "zh": "燃燒",
+    "ex": [
+     {
+      "en": "Did you hear about the fire last night?",
+      "zh": "你有沒有聽到昨晚的火災？"
+     },
+     {
+      "en": "A house down the street was burning!",
+      "zh": "這條街上的房子起火！"
+     },
+     {
+      "en": "Oh, so that’s why I seemed to hear sirens!",
+      "zh": "難怪我好像聽到警笛聲。"
+     }
+    ],
+    "t": 189.14
+   },
+   {
+    "word": "night",
+    "zh": "夜晚",
+    "ex": [
+     {
+      "en": "Were you awake?",
+      "zh": "你醒著嗎？"
+     },
+     {
+      "en": "Awake?",
+      "zh": "醒著？ I ran out to see it! 我跑出去看！"
+     },
+     {
+      "en": "In the middle of the night?",
+      "zh": "半夜三更出去？"
+     },
+     {
+      "en": "Yeah.",
+      "zh": "對。"
+     }
+    ],
+    "t": 207.92
+   },
+   {
+    "word": "everyone",
+    "zh": "每個人",
+    "ex": [
+     {
+      "en": "So what happened?",
+      "zh": "所以出了什麼事？"
+     },
+     {
+      "en": "Police said the fire started when the father was cooking.",
+      "zh": "警察說那家的爸爸在煮東西時起火。"
+     },
+     {
+      "en": "But everyone got out safely.",
+      "zh": "但是大家都安全逃出。"
+     }
+    ],
+    "t": 223.76
+   },
+   {
+    "word": "father",
+    "zh": "父親",
+    "ex": [
+     {
+      "en": "I wonder what the father was cooking.",
+      "zh": "我想知道那個爸爸在煮什麼。"
+     },
+     {
+      "en": "Is that all you care about?",
+      "zh": "你就只關心那個？"
+     },
+     {
+      "en": "",
+      "zh": "你今天學到哪些單字？"
+     },
+     {
+      "en": "burn",
+      "zh": "燃燒    night夜晚    everyone每個人   father父親"
+     }
+    ],
+    "t": 241.48
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who was the man driving with?",
+   "opts": [
+    "His friend",
+    "His son",
+    "His father"
+   ],
+   "a": 1,
+   "t": 270.04
+  },
+  {
+   "q": "How many kids were in the burning house?",
+   "opts": [
+    "12",
+    "15",
+    "500"
+   ],
+   "a": 0,
+   "t": 279.04
+  },
+  {
+   "q": "What is the family going to do now?",
+   "opts": [
+    "Wait for the firefighters",
+    "Go to sleep",
+    "Build a new house"
+   ],
+   "a": 2,
+   "t": 289.05
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Man Gets Lost and Saves a Kind Family",
+ "aligned": 0.932,
+ "wv": 1
+}
