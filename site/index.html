@@ -718,6 +718,7 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .guide.open{transform:translate(-50%,0);visibility:visible}
 .guide .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 14px}
 .guide .home{position:relative;height:118px;border-radius:20px;background:var(--sunk);display:grid;grid-template-columns:repeat(4,52px);justify-content:center;align-content:center;gap:10px 18px;overflow:hidden}
+.guide .home[hidden]{display:none}
 .guide .home i{width:52px;height:52px;border-radius:13px;background:var(--line);opacity:.7}
 .guide .home .me{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:var(--f1);font-weight:600;color:var(--fg)}
 .guide .home .me img{width:52px;height:52px;border-radius:13px;box-shadow:0 8px 16px -8px rgba(0,0,0,.45)}
@@ -1096,9 +1097,9 @@ svg.hold .dot{fill:var(--acc-ink);stroke:none;animation:hold-dot 2.2s cubic-bezi
 <section class="guide" id="guide" role="dialog" aria-modal="true" aria-label="放到手機桌面">
   <div class="grab"></div>
   <div class="home" aria-hidden="true"><i></i><i></i><i></i><div class="me"><img src="icon-192.png" alt="">Earbud</div></div>
-  <h4>放到手機桌面</h4>
-  <p class="sub">加好之後，桌面會多一個 Earbud 圖示，點一下就打開，不用再找網址。</p>
-  <div class="seg" id="g-seg"><button data-os="ios">iPhone／iPad</button><button data-os="android">Android</button></div>
+  <h4 id="g-t">放到手機桌面</h4>
+  <p class="sub" id="g-sub">加好之後，桌面會多一個 Earbud 圖示，點一下就打開，不用再找網址。</p>
+  <div class="seg" id="g-seg"><button data-os="ios">iPhone／iPad</button><button data-os="android">Android</button><button data-os="desktop">Mac／電腦</button></div>
   <div id="g-body"></div>
   <div class="btns" id="g-btns"></div>
 </section>
@@ -1860,12 +1861,17 @@ const standalone = matchMedia("(display-mode: standalone)").matches || navigator
 // 在 LINE、FB、IG、微信裡打開的網頁沒有「加入主畫面」，要先換到瀏覽器
 const inApp = (UA.match(/\b(Line|FBAN|FBAV|Instagram|MicroMessenger)\b/) || [])[1];
 const inAppName = {Line: "LINE", FBAN: "Facebook", FBAV: "Facebook", Instagram: "Instagram", MicroMessenger: "微信"}[inApp];
-let installEvt = null, gOS = isAndroid ? "android" : "ios";
+const isMac = /Macintosh/.test(UA) && !isIOS;
+const isDesktop = !isIOS && !isAndroid;
+// Mac 的 Safari（macOS 14 起）可以「加入 Dock」
+const macSafari = isMac && /Safari/.test(UA) && !/Chrome|Chromium|Edg|Firefox|OPR/.test(UA);
+let installEvt = null, gOS = isAndroid ? "android" : isDesktop ? "desktop" : "ios";
 addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); installEvt = ev; showA2hs(); });
-addEventListener("appinstalled", () => { installEvt = null; $("#a2hs").hidden = true; closeGuide(); toast("裝好了！桌面上找 Earbud"); });
+addEventListener("appinstalled", () => { installEvt = null; $("#a2hs").hidden = true; closeGuide(); toast(isDesktop ? (isMac ? "裝好了！之後從 Launchpad 或 Dock 打開 Earbud" : "裝好了！之後從開始選單或桌面打開 Earbud") : "裝好了！桌面上找 Earbud"); });
 function showA2hs() {
-  // 已經從桌面打開的不顯示；電腦上只有瀏覽器能直接安裝時才顯示
-  $("#a2hs").hidden = standalone || !(isIOS || isAndroid || installEvt);
+  // 已經從桌面打開的不顯示；電腦上只有瀏覽器能直接安裝（或 Mac 的 Safari 能加入 Dock）時才顯示
+  $("#a2hs").hidden = standalone || !(isIOS || isAndroid || installEvt || macSafari);
+  if (isDesktop) $("#a2hs .tx b").textContent = PC;
   ntSync();
 }
 const K = (icon, text = "") => `<span class="k">${icon ? `<svg><use href="#${icon}"/></svg>` : ""}${text}</span>`;
@@ -1879,6 +1885,21 @@ function guideHTML(os) {
       <li><div>往下滑，點「加入主畫面」${K("i-addsq")}<small>沒看到就把選單再往下拉，或點「編輯動作」把它加進來。</small></div></li>
       <li><div>右上角點「新增」<small>回到桌面，就會看到 Earbud 了。</small></div></li>
     </ol>`;
+  } else if (os === "desktop") {
+    const where = isMac ? "之後從 Launchpad 或「應用程式」打開，也可以拖到 Dock" : "之後從開始選單或桌面打開";
+    h += installEvt
+      ? `<ol><li><div>點下面的「一鍵安裝」<small>跳出來的視窗再按「安裝」。</small></div></li><li><div>Earbud 會開在自己的視窗裡<small>${where}。</small></div></li></ol>`
+      : macSafari
+      ? `<ol>
+      <li><div>點螢幕最上面選單列的「檔案」<small>或點 Safari 工具列的分享鈕 ${K("i-share")}。</small></div></li>
+      <li><div>選「加入 Dock」<small>要 macOS Sonoma（14）以上才有。</small></div></li>
+      <li><div>按「加入」<small>Earbud 會出現在 Dock 上，點了就開在自己的視窗裡。</small></div></li>
+    </ol>`
+      : `<ol>
+      <li><div>用 Chrome 或 Edge 打開這個網站<small>${isMac ? "Mac 的 Safari 也可以，從「檔案」選「加入 Dock」。" : "Firefox 沒有安裝功能。"}</small></div></li>
+      <li><div>點網址列右邊的安裝圖示<small>沒看到的話，點右上角 ${K("i-kebab")}，在選單裡找「安裝」。</small></div></li>
+      <li><div>再按一次「安裝」<small>${where}。</small></div></li>
+    </ol>`;
   } else {
     h += installEvt
       ? `<ol><li><div>點下面的「一鍵安裝」<small>跳出來的視窗再按「安裝」。</small></div></li><li><div>回到桌面，就會看到 Earbud 了。</div></li></ol>`
@@ -1890,14 +1911,19 @@ function guideHTML(os) {
   }
   return h;
 }
+const PC = isMac ? "安裝到 Mac" : "安裝到電腦";
 function renderGuide() {
+  const pc = gOS === "desktop";
+  $("#g-t").textContent = pc ? PC : "放到手機桌面";
+  $("#g-sub").textContent = pc ? "裝好之後，Earbud 會有自己的視窗和圖示，點一下就打開，不用再找網址。" : "加好之後，桌面會多一個 Earbud 圖示，點一下就打開，不用再找網址。";
+  $("#guide .home").hidden = pc;
   document.querySelectorAll("#g-seg button").forEach(b => b.classList.toggle("on", b.dataset.os === gOS));
   $("#g-body").innerHTML = guideHTML(gOS);
-  $("#g-btns").innerHTML = gOS === "android" && installEvt
+  $("#g-btns").innerHTML = gOS !== "ios" && installEvt
     ? `<button class="sec press" data-g="close">等一下</button><button class="pri press" data-g="install">一鍵安裝</button>`
     : `<button class="pri press" data-g="close">知道了</button>`;
 }
-function openGuide() { if (!isIOS && installEvt) gOS = "android"; renderGuide(); $("#guide-scrim").classList.add("open"); $("#guide").classList.add("open"); }
+function openGuide() { renderGuide(); $("#guide-scrim").classList.add("open"); $("#guide").classList.add("open"); }
 function closeGuide() { $("#guide-scrim").classList.remove("open"); $("#guide").classList.remove("open"); }
 $("#a2hs").onclick = () => openGuide();
 $("#guide-scrim").onclick = closeGuide;
