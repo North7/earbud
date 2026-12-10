@@ -133,6 +133,7 @@ body.playing .today.cur .art .dot{animation:beat-on .75s ease-in-out infinite}
 .today .show-name{font-size:12.5px;font-weight:600;color:var(--acc-ink);letter-spacing:.01em}
 .today h2{font:800 27px/1.1 var(--head);letter-spacing:-.015em;margin-top:6px}
 .today .zh{font-size:15px;line-height:1.65;margin-top:10px;color:var(--fg);opacity:.78}
+.today .wait{font-size:13.5px;line-height:1.6;margin-top:10px;color:var(--mt)}
 .stats{display:flex;gap:0;margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stats div{flex:1;padding:12px 0 11px;text-align:center}
 .stats div+div{border-left:1px solid var(--line)}
@@ -1106,6 +1107,7 @@ async function renderToday() {
       <div class="show-name">${esc(label(showOf(e.d)))}</div>
       <h2>${esc(e.t)}</h2>
       ${e.zh ? `<p class="zh">${esc(e.zh)}</p>` : ""}
+      ${e.n ? "" : `<p class="wait">${(Date.now() - Date.parse(dateOf(e.d) + "T00:00:00+08:00")) / 864e5 < 4 ? "字稿中午或傍晚會自動補上，現在可以先聽。" : "這一集只有音檔，沒有逐句字稿。"}</p>`}
       ${e.n ? `<div class="stats">${[[e.n, "句"], [e.k, "則新聞"], [e.v, "個單字"], [e.q, "題測驗"], [Math.round(e.s / 60), "分鐘"]].filter(x => x[0]).map(([n, u]) => `<div><b>${n}</b><span>${u}</span></div>`).join("")}</div>` : ""}
       <div class="bar" style="${p.t && !p.done ? "display:block" : ""}"><i style="width:${e.s ? Math.min(100, (p.t || 0) / e.s * 100) : 0}%"></i></div>
       <div class="cta">
