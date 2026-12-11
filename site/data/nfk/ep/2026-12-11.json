@@ -1,0 +1,898 @@
+{
+ "date": "2026-12-11",
+ "title": "Nuclear Power Plant Stopped by Jellyfish",
+ "audio": "https://anchor.fm/s/fbf5f338/podcast/play/131073117/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F6337686a-e0ad-0617-b34a-90d8b327ac5a.mp3",
+ "dur": 330,
+ "zh": "",
+ "en": "Jellyfish are ocean animals. They are cool. Their soft bodies look like umbrellas. They open and close their umbrella bodies to swim. They have many tentacles. These look like long legs.",
+ "story": [
+  {
+   "paras": [
+    [
+     "Jellyfish are ocean animals.",
+     "They are cool.",
+     "Their soft bodies look like umbrellas.",
+     "They open and close their umbrella bodies to swim.",
+     "They have many tentacles.",
+     "These look like long legs."
+    ],
+    [
+     "Warmer water helps jellyfish have many more babies.",
+     "So climate change is good for them.",
+     "But in some places, warmer water is NOT from climate change."
+    ],
+    [
+     "Nuclear power plants make water warmer!",
+     "Many are near oceans.",
+     "These plants make electricity.",
+     "They get hot.",
+     "They need to cool down.",
+     "So they need a lot of cold water."
+    ],
+    [
+     "Oceans have lots of cold water!",
+     "The plants pull it in.",
+     "The water cools them down.",
+     "The water gets warm.",
+     "The warm water goes back into the ocean."
+    ],
+    [
+     "Jellyfish go to warm water.",
+     "Sometimes they get too close to a plant.",
+     "They are not strong swimmers.",
+     "Water pulls them easily…"
+    ],
+    [
+     "France has a big nuclear power plant.",
+     "One day, it pulled in cold water AND a lot of jellyfish!",
+     "Their bodies stopped all the water.",
+     "Workers stopped the plant.",
+     "It stayed safe."
+    ],
+    [
+     "Many nuclear power plants pull in jellyfish.",
+     "Sometimes these plants stop for days.",
+     "It costs a lot of money to stop them.",
+     "And they cannot make electricity."
+    ],
+    [
+     "Scientists want to help nuclear power plants stay safe.",
+     "They want to help jellyfish too.",
+     "They are making tools.",
+     "One tool tells plants when jellyfish are nearby.",
+     "Then fishers catch the jellyfish and take them far away.",
+     "That is easy.",
+     "The ocean is big!"
+    ]
+   ],
+   "zh": "",
+   "t": [
+    [
+     20.39,
+     23.75,
+     25.59,
+     29.27,
+     33.57,
+     36.39
+    ],
+    [
+     39.83,
+     45.27,
+     49.05
+    ],
+    [
+     56.21,
+     60.27,
+     62.95,
+     66.21,
+     68.21,
+     70.87
+    ],
+    [
+     75.15,
+     78.39,
+     80.85,
+     82.99,
+     86.23
+    ],
+    [
+     90.81,
+     94.07,
+     99.03,
+     101.69
+    ],
+    [
+     104.53,
+     108.87,
+     116.11,
+     119.45,
+     122.17
+    ],
+    [
+     124.19,
+     128.09,
+     132.69,
+     135.81
+    ],
+    [
+     139.77,
+     145.67,
+     148.67,
+     151.41,
+     157.41,
+     162.85,
+     164.71
+    ]
+   ],
+   "e": [
+    [
+     23.02,
+     24.92,
+     28.52,
+     32.94,
+     35.52,
+     39.12
+    ],
+    [
+     44.6,
+     48.56,
+     56.21
+    ],
+    [
+     59.92,
+     62.34,
+     65.44,
+     67.64,
+     70.4,
+     74.9
+    ],
+    [
+     78.06,
+     80.56,
+     82.99,
+     85.7,
+     90.32
+    ],
+    [
+     93.86,
+     98.5,
+     101.4,
+     103.84
+    ],
+    [
+     108.42,
+     115.56,
+     119.06,
+     121.7,
+     123.76
+    ],
+    [
+     127.92,
+     132.16,
+     135.81,
+     139.26
+    ],
+    [
+     145.38,
+     148.32,
+     150.8,
+     156.2,
+     162.5,
+     164.34,
+     166.5
+    ]
+   ],
+   "w": [
+    [
+     [
+      19,
+      94,
+      140,
+      150,
+      174,
+      204,
+      229,
+      269
+     ],
+     [
+      3,
+      26,
+      38,
+      48,
+      80,
+      123
+     ],
+     [
+      13,
+      29,
+      41,
+      74,
+      90,
+      136,
+      166,
+      182,
+      194,
+      208,
+      224,
+      285
+     ],
+     [
+      5,
+      19,
+      47,
+      77,
+      94,
+      102,
+      120,
+      158,
+      168,
+      186,
+      196,
+      238,
+      250,
+      293,
+      309,
+      319,
+      327,
+      369
+     ],
+     [
+      25,
+      42,
+      56,
+      86,
+      102,
+      128,
+      150,
+      221
+     ],
+     [
+      27,
+      68,
+      112,
+      130,
+      142,
+      162,
+      184,
+      214,
+      229,
+      275
+     ]
+    ],
+    [
+     [
+      43,
+      87,
+      103,
+      138,
+      186,
+      218,
+      230,
+      294,
+      322,
+      340,
+      362,
+      387,
+      399,
+      419,
+      431,
+      477
+     ],
+     [
+      11,
+      29,
+      65,
+      114,
+      122,
+      160,
+      194,
+      202,
+      226,
+      252,
+      265,
+      279,
+      289,
+      323
+     ],
+     [
+      31,
+      61,
+      119,
+      123,
+      151,
+      173,
+      181,
+      237,
+      305,
+      349,
+      366,
+      402,
+      462,
+      470,
+      496,
+      528,
+      560,
+      576,
+      596,
+      640,
+      648,
+      690
+     ]
+    ],
+    [
+     [
+      57,
+      112,
+      122,
+      158,
+      170,
+      206,
+      236,
+      254,
+      270,
+      307,
+      333,
+      379
+     ],
+     [
+      29,
+      56,
+      102,
+      112,
+      120,
+      144,
+      173,
+      221
+     ],
+     [
+      27,
+      60,
+      80,
+      134,
+      176,
+      200,
+      211,
+      279
+     ],
+     [
+      30,
+      46,
+      58,
+      82,
+      108,
+      141
+     ],
+     [
+      29,
+      46,
+      66,
+      94,
+      112,
+      124,
+      136,
+      160,
+      174,
+      215
+     ],
+     [
+      17,
+      39,
+      89,
+      112,
+      128,
+      156,
+      192,
+      194,
+      212,
+      242,
+      268,
+      272,
+      296,
+      339,
+      361,
+      395
+     ]
+    ],
+    [
+     [
+      33,
+      80,
+      114,
+      136,
+      150,
+      178,
+      188,
+      192,
+      212,
+      239,
+      253,
+      283
+     ],
+     [
+      17,
+      25,
+      39,
+      90,
+      128,
+      154,
+      187,
+      193,
+      201,
+      205
+     ],
+     [
+      27,
+      37,
+      49,
+      89,
+      140,
+      174,
+      186,
+      200,
+      212,
+      240
+     ],
+     [
+      -15,
+      17,
+      126,
+      160,
+      178,
+      208,
+      225,
+      261
+     ],
+     [
+      31,
+      43,
+      57,
+      87,
+      104,
+      142,
+      182,
+      208,
+      224,
+      254,
+      302,
+      331,
+      337,
+      347,
+      365,
+      407
+     ]
+    ],
+    [
+     [
+      27,
+      106,
+      150,
+      170,
+      196,
+      210,
+      222,
+      247,
+      259,
+      293
+     ],
+     [
+      53,
+      126,
+      170,
+      186,
+      198,
+      218,
+      264,
+      292,
+      314,
+      355,
+      371,
+      383,
+      395,
+      397,
+      409,
+      449
+     ],
+     [
+      27,
+      43,
+      54,
+      64,
+      84,
+      112,
+      132,
+      172,
+      186,
+      235
+     ],
+     [
+      39,
+      76,
+      110,
+      138,
+      146,
+      160,
+      191,
+      239
+     ]
+    ],
+    [
+     [
+      41,
+      90,
+      130,
+      156,
+      186,
+      188,
+      210,
+      238,
+      256,
+      306,
+      317,
+      345,
+      357,
+      391
+     ],
+     [
+      39,
+      49,
+      59,
+      79,
+      139,
+      143,
+      164,
+      196,
+      212,
+      218,
+      246,
+      282,
+      296,
+      326,
+      408,
+      424,
+      480,
+      482,
+      508,
+      541,
+      565,
+      569,
+      591,
+      665
+     ],
+     [
+      29,
+      51,
+      70,
+      116,
+      142,
+      188,
+      216,
+      228,
+      234,
+      243,
+      247,
+      281
+     ],
+     [
+      29,
+      78,
+      112,
+      158,
+      170,
+      178,
+      189,
+      229
+     ],
+     [
+      36,
+      42,
+      54,
+      90,
+      106,
+      137
+     ]
+    ],
+    [
+     [
+      25,
+      57,
+      69,
+      120,
+      130,
+      162,
+      172,
+      210,
+      232,
+      258,
+      270,
+      280,
+      299,
+      365
+     ],
+     [
+      43,
+      120,
+      164,
+      190,
+      206,
+      250,
+      272,
+      310,
+      327,
+      345,
+      367,
+      413
+     ],
+     [
+      53,
+      59,
+      79,
+      117,
+      147,
+      149,
+      172,
+      196,
+      202,
+      206,
+      224,
+      246,
+      258,
+      270,
+      280,
+      306,
+      316,
+      330
+     ],
+     [
+      104,
+      118,
+      166,
+      178,
+      188,
+      238,
+      250,
+      270,
+      285,
+      359
+     ]
+    ],
+    [
+     [
+      61,
+      150,
+      202,
+      222,
+      232,
+      244,
+      254,
+      272,
+      288,
+      336,
+      346,
+      378,
+      388,
+      426,
+      451,
+      479,
+      501,
+      535
+     ],
+     [
+      15,
+      35,
+      53,
+      76,
+      88,
+      98,
+      108,
+      128,
+      146,
+      212,
+      229,
+      263
+     ],
+     [
+      35,
+      62,
+      88,
+      98,
+      112,
+      152,
+      174,
+      225
+     ],
+     [
+      51,
+      63,
+      75,
+      110,
+      156,
+      188,
+      206,
+      252,
+      286,
+      312,
+      338,
+      407,
+      431,
+      439,
+      447,
+      499
+     ],
+     [
+      -21,
+      5,
+      65,
+      118,
+      154,
+      188,
+      202,
+      210,
+      218,
+      276,
+      324,
+      336,
+      350,
+      374,
+      382,
+      399,
+      427,
+      459,
+      473,
+      505
+     ],
+     [
+      50,
+      76,
+      90,
+      96,
+      120,
+      157
+     ],
+     [
+      13,
+      23,
+      48,
+      80,
+      108,
+      116,
+      144,
+      177
+     ]
+    ]
+   ]
+  }
+ ],
+ "vocab": {
+  "intro": "水母不大會游泳，所以常常被海風或是洋流帶著走。",
+  "items": [
+   {
+    "word": "jellyfish",
+    "zh": "水母",
+    "ex": [
+     {
+      "en": "My son once got stung by a jellyfish.",
+      "zh": "我兒子有一次被水母螫了。"
+     },
+     {
+      "en": "Oh, no! That really hurts!",
+      "zh": "那很痛呢！"
+     },
+     {
+      "en": "It does!",
+      "zh": "是啊！"
+     },
+     {
+      "en": "He was swimming happily, but then started crying!",
+      "zh": "他正游得開心，忽然大哭起來！"
+     }
+    ],
+    "t": 174.81
+   },
+   {
+    "word": "pull",
+    "zh": "拉",
+    "ex": [
+     {
+      "en": "Poor kid!",
+      "zh": "可憐的小孩！"
+     },
+     {
+      "en": "We quickly pulled him out of the water.",
+      "zh": "我們趕快把他拉起來。"
+     },
+     {
+      "en": "He had red marks all over his arm!",
+      "zh": "他手臂上都是紅點點！"
+     }
+    ],
+    "t": 198.11
+   },
+   {
+    "word": "nearby",
+    "zh": "附近",
+    "ex": [
+     {
+      "en": "Was there a nurse nearby?",
+      "zh": "附近有護理師嗎？"
+     },
+     {
+      "en": "Yeah, and she said there were more jellyfish because the water was warmer.",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "有，她說水母變多是因為海水比較溫暖。"
+     }
+    ],
+    "t": 211.83
+   },
+   {
+    "word": "swim",
+    "zh": "游泳",
+    "ex": [
+     {
+      "en": "Was your son okay?",
+      "zh": "你兒子還好嗎？"
+     },
+     {
+      "en": "He was fine.",
+      "zh": "他還好。"
+     },
+     {
+      "en": "But he said, \"Mom, next time we go swimming, you go in first!\"",
+      "zh": ""
+     },
+     {
+      "en": "",
+      "zh": "但是他說，媽媽，下次我們去游泳，你先下水！"
+     },
+     {
+      "en": "",
+      "zh": "今天學到哪些單字？"
+     },
+     {
+      "en": "jellyfish",
+      "zh": "水母 pull拉 nearby附近 swim游泳"
+     }
+    ],
+    "t": 231.23
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What do jellyfish bodies look like?",
+   "opts": [
+    "Umbrellas",
+    "Fish",
+    "Tentacles"
+   ],
+   "a": 0,
+   "t": 260.91
+  },
+  {
+   "q": "What do nuclear power plants make?",
+   "opts": [
+    "Climate change",
+    "Electricity",
+    "Tools"
+   ],
+   "a": 1,
+   "t": 271.63
+  },
+  {
+   "q": "Where is the nuclear power plant that was stopped by jellyfish?",
+   "opts": [
+    "Finland",
+    "France",
+    "Spain"
+   ],
+   "a": 1,
+   "t": 282.24
+  }
+ ],
+ "show": "nfk",
+ "rssTitle": "Nuclear Power Plant Stopped by Jellyfish",
+ "aligned": 0.947,
+ "wv": 1
+}
