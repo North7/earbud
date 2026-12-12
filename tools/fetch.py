@@ -233,10 +233,12 @@ def parse_vocab(lines):
 
 
 def parse_quiz(lines):
-    """題號有「1.」「1)」「Q1:」；選項有「a.」「a)」「A:」；答案有「1. b」「1: C」，也有只寫一排字母的。
-    少數集數題目和選項都沒編號：問號結尾的是題目，後面幾行是選項。"""
+    """題號有「1.」「1)」「Q1:」；選項有「a.」「a)」「A:」；答案有「1. b」「1: C」「1 C」，也有一行寫完「1. C 2. C 3. C」
+    或只寫一排字母的。少數集數題目和選項都沒編號（前面是「o」項目符號）：問號結尾的是題目，後面幾行是選項。
+    答案寫不出合法選項（「None of the above」、漏寫）時記 -1，網頁上這題不計分。"""
     qs, answers, seq, cur, in_ans = [], {}, [], None, False
-    clean = [ln.strip() for ln in lines if ln.strip() and ln.strip().lower().rstrip(":") != "quiz"]
+    clean = [re.sub(r"^[o•·]\s+", "", ln.strip()) for ln in lines]
+    clean = [s for s in clean if s and s.lower().rstrip(":") != "quiz"]
     numbered = any(re.match(r"^(?:Q\s?)?\d+\s?[.):：]", s, re.I) for s in clean if not s.lower().startswith("answer"))
     for s in clean:
         if s.lower().startswith("answer"):
@@ -245,9 +247,10 @@ def parse_quiz(lines):
             if not s:
                 continue
         if in_ans:
-            m = re.match(r"^(?:Q\s?)?(\d+)\s?[.):：]\s*([a-dA-D])\b", s)
-            if m:
-                answers[int(m.group(1))] = "abcd".index(m.group(2).lower())
+            pairs = re.findall(r"(?:^|\s)(?:Q\s?)?(\d+)\s*[.):：]?\s*([a-dA-D])\b", s)
+            if pairs and re.match(r"^(?:Q\s?)?\d", s):
+                for n, x in pairs:
+                    answers[int(n)] = "abcd".index(x.lower())
             elif re.fullmatch(r"[a-dA-D]", s):
                 seq.append("abcd".index(s.lower()))
             continue
@@ -258,6 +261,11 @@ def parse_quiz(lines):
             continue
         m = re.match(r"^([a-dA-D])\s?[.)：:]\s*(.+)$", s)  # 選項「a.」「a)」，2021–2023 年是「A:」
         if m and cur is not None:
+            cur["opts"].append(m.group(2))
+            continue
+        # 漏了標點的選項「B You don't…」：只在前面已經有選項、而且字母剛好是下一個時才認
+        m = re.match(r"^([a-dA-D])\s+(.+)$", s)
+        if m and cur is not None and cur["opts"] and "abcd".index(m.group(1).lower()) == len(cur["opts"]):
             cur["opts"].append(m.group(2))
             continue
         if not numbered:

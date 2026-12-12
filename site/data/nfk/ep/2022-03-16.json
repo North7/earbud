@@ -889,6 +889,7 @@
    "q": "What happens if you don't get enough sleep?",
    "opts": [
     "You don't eat as much food.",
+    "You don't eat healthy food.",
     "You are hungrier."
    ],
    "a": 2,

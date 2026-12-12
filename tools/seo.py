@@ -296,6 +296,8 @@ def main():
         years = sorted({r["d"][:4] for r in idx}, reverse=True)
         ycount = {y: sum(1 for r in idx if r["d"][:4] == y) for y in years}
         ylinks = '<div class="tags">' + "".join(f'<a href="/{sid}/{y}">{y} 年（{ycount[y]} 集）</a>' for y in years) + "</div>"
+        # 只有節目真的有測驗（News for Kids）才寫；News Bites 沒有測驗
+        qz = "，還有每集的小測驗" if any(r.get("q") for r in idx) else ""
         for y in years:
             rows, cur = [], None
             for r in (r for r in idx if r["d"][:4] == y):
@@ -307,7 +309,7 @@ def main():
                     cur = m
                 rows.append(ep_row(sid, r))
             rows.append("</ol>")
-            intro = f"{name} {y} 年的 {ycount[y]} 集，每集都能在小耳朵裡免費聽，有逐句字稿、按住查字、跟讀打分和小測驗。"
+            intro = f"{name} {y} 年的 {ycount[y]} 集，每集都能在小耳朵裡免費聽，有逐句字稿、按住查字和跟讀打分{qz}。"
             body = [crumb(("小耳朵", "/"), (name, f"/{sid}/"), (f"{y} 年", None)), f'<p class="k">{e(name)} · {AGE[sid]}</p>',
                     f"<h1>{y}</h1>", f'<p class="lead">{e(intro)}</p>', ylinks, *rows]
             (SITE / sid / f"{y}.html").write_text(
@@ -315,7 +317,7 @@ def main():
                      [crumb_ld(("小耳朵", "/"), (name, f"/{sid}/"), (f"{y} 年", None))], f'<a href="/{sid}/">{e(sh["name"])}</a>'), "utf-8")
             urls.append((BASE + f"/{sid}/{y}", max(r["d"] for r in idx if r["d"][:4] == y)))
         intro = (f"{sh['desc']}從 {first[:4]} 年 {int(first[5:7])} 月到現在，一共 {len(idx)} 集，每集都能在小耳朵裡免費聽，"
-                 "有逐句字稿、逐字亮起、按住查字、跟讀打分和小測驗。")
+                 f"有逐句字稿、逐字亮起、按住查字和跟讀打分{qz}。")
         body = [crumb(("小耳朵", "/"), (name, None)), f'<p class="k">{e(sh["by"])} · {e(sh["tag"])}</p>',
                 f"<h1>{e(sh['name'])}</h1>", f'<p class="lead">{e(intro)}</p>',
                 f'<div class="cta"><a class="btn p" href="/#{sid}/{last}">聽最新一集</a><a class="btn s" href="{e(sh["home"])}" rel="noopener">ICRT 節目頁</a></div>',

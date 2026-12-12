@@ -355,7 +355,7 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .back{height:40px;padding:0 10px 0 2px;margin-left:-6px;border-radius:99px;color:var(--fg);display:flex;align-items:center;gap:2px;font-size:var(--f3);font-weight:600;flex:none}
 .back svg{width:19px;height:19px;color:var(--mt)}
 .sh-bar{position:relative}
-.sh-mini{position:absolute;left:96px;right:48px;font-size:var(--f3);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .12s,transform .3s;pointer-events:none}
+.sh-mini{position:absolute;left:96px;right:92px;font-size:var(--f3);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;opacity:0;transform:translateY(6px);transition:opacity .12s,transform .3s;pointer-events:none}
 /* 節目名和縮小的標題輪流出現（先淡出一個再淡入另一個），不會疊在一起 */
 .sh-src{transition:opacity .2s .12s}
 .fold{display:grid;grid-template-rows:1fr;transition:grid-template-rows .45s cubic-bezier(.3,1.15,.5,1),opacity .25s}
@@ -389,6 +389,22 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .seg .sp{flex:1}
 .seg .zh-t{border:1px solid var(--line);color:var(--fg);display:flex;align-items:center;gap:6px}
 .seg .zh-t.on{background:var(--hi);border-color:var(--acc);color:var(--acc-ink)}
+/* 矮的畫面（iPhone SE 一代、手機橫放）：封面和大標題一開始就收起來（標題縮在頂列），
+   控制列拿掉「播完接著播」、橫放時選項排到播放鍵旁邊，字稿至少留三四行 */
+@media (max-height:600px){
+  .sh-top .grab{margin:2px auto 4px}
+  .next-up{display:none}
+  .opts-row{margin-top:6px}
+}
+@media (max-width:359px){.tg{padding:0 11px}.opts-row .tg svg{display:none}}  /* 320 寬：三顆選項排得下一排 */
+@media (max-height:600px) and (min-width:560px){
+  .sh-top .grab{display:none}
+  .sh-top{padding-top:calc(4px + env(safe-area-inset-top))}
+  .pl{display:grid;grid-template-columns:auto auto;justify-content:center;column-gap:clamp(16px,4vw,40px);align-items:center}
+  .pl .scrub,.pl .times{grid-column:1/-1}
+  .pl .opts-row{margin-top:0;flex-wrap:nowrap}
+  .ctl{padding-top:4px;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+}
 .sh-body{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;position:relative;border-top:1px solid var(--line);margin-top:10px}
 .sh-in{max-width:calc(720px + var(--pad)*2);margin:0 auto;padding:6px var(--pad) 40px}
 .sec-h{font:600 var(--f2) var(--mono);letter-spacing:.14em;color:var(--mt);margin:28px 0 12px;display:flex;justify-content:space-between;align-items:center}
@@ -446,6 +462,9 @@ footer a{color:var(--acc-ink);font-weight:600;text-decoration:none}
 .opt.right .k{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
 .opt.wrong{background:var(--bad-hi);border-color:var(--bad)}
 .opt.wrong .k{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt.pick{border-color:var(--fg)}
+.opt.pick .k{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.qz .qnote{margin:10px 2px 0;font-size:var(--f3);line-height:1.5;color:var(--mt)}
 .opt.shake{animation:shake .4s}
 @keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
 .opt.pop{animation:pop .5s cubic-bezier(.34,1.8,.5,1)}
@@ -1266,6 +1285,8 @@ async function switchShow(sid) {
   FT = null; ftLoad = null; sem = {q: null, show: null, r: null};
   query = ""; $("#q").value = ""; $("#search").classList.remove("has");
   renderShow(); renderToday(); renderList(); lvNote(); updateMini();
+  // 電腦版右邊如果只是閒著的預覽（不是正在播的那集），換成這個節目的最新一集
+  if (desk() && EPS[0] && view_d && sidOf(view_d) !== sid && (au.paused || cur_d !== view_d)) openSheet(EPS[0].d, true);
   els.forEach(el => { el.getAnimations().forEach(a => a.cancel()); $("#today").classList.remove("enter"); });
   if (!reduce) els.forEach((el, k) => el.animate(
     [{opacity: 0, transform: `translateX(${dir * 32}px)`}, {opacity: 1, transform: "none"}],
@@ -1276,10 +1297,21 @@ async function switchShow(sid) {
 /* ---------- 資料 ---------- */
 let EPS = [], BY = {}, epCache = {};
 let epLoading = {};
+// 拿資料：先上網；網路不通（或 service worker 還沒接管）時，直接找手機裡存過的那份
+async function getJSON(url, nc) {
+  try {
+    const r = await fetch(url, nc ? {cache: "no-cache"} : undefined);
+    if (!r.ok) throw new Error(r.status);
+    return await r.json();
+  } catch (err) {
+    const c = "caches" in window && await caches.match(new URL(url, location.href).href).catch(() => null);
+    if (c) return c.json();
+    throw err;
+  }
+}
 function loadEp(d) {
   if (epCache[d]) return Promise.resolve(epCache[d]);
-  return epLoading[d] || (epLoading[d] = fetch(`data/${sidOf(d)}/ep/${dateOf(d)}.json`)
-    .then(r => { if (!r.ok) throw new Error("no ep"); return r.json(); })
+  return epLoading[d] || (epLoading[d] = getJSON(`data/${sidOf(d)}/ep/${dateOf(d)}.json`)
     .then(j => (epCache[d] = j))
     .finally(() => { delete epLoading[d]; }));
 }
@@ -1336,10 +1368,11 @@ async function renderToday() {
   const e = EPS[0]; if (!e) return;
   const p = st.p[e.d] || {};
   const cta = todayCta(e);
-  const isNew = (Date.now() - new Date(e.date + "T06:00:00+08:00")) < 36 * 3600e3;
+  // 台北的今天才寫 TODAY；週末、假日看到的是上一集，寫 LATEST。沒網路、只列出下載的集數時寫「已下載」
+  const isNew = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10) === e.date;
   $("#today").removeAttribute("aria-busy");
   $("#today").innerHTML = `
-    <div class="art">${todayArt(e.d)}<span class="tag"><i></i>${isNew ? "TODAY" : "LATEST"} · ${md(e.d)} ${wd(e.d)}</span></div>
+    <div class="art">${todayArt(e.d)}<span class="tag"><i></i>${offIdx.has(SHOW) ? "已下載" : isNew ? "TODAY" : "LATEST"} · ${md(e.d)} ${wd(e.d)}</span></div>
     <div class="body">
       <div class="show-name">${esc(label(showOf(e.d)))}${e.k > 1 ? ` · ${e.k} 則` : ""}${e.s ? ` · ${mins(e.s)}` : ""}</div>
       <h2>${esc(e.t)}</h2>
@@ -1723,10 +1756,11 @@ async function dlInit() {
   if (!("caches" in window)) { $("#sh-dl").hidden = true; return; }
   try {
     const c = await caches.open(AUD);
+    // 清單暫時拿不到（沒網路、那個節目的清單讀取失敗）時也不刪：只有使用者自己按兩下才刪
     for (const r of await c.keys()) {
       const d = decodeURIComponent(new URL(r.url).pathname.slice(9, -4));
-      if (!BY[d]) { c.delete(r); continue; }
       dlUrl[d] = URL.createObjectURL(await (await c.match(r)).blob());
+      if (BY[d] && !OFF.eps[d]) { offKeep(d); dlData(d).catch(() => {}); }  // 這版以前下載的：補存離線要用的資料
     }
   } catch (e) {}
   dlChip();
@@ -1735,6 +1769,30 @@ async function dlInit() {
   // 上次聽到一半的那集如果下載過，迷你播放條改成從手機裡播
   if (cur_d && dlUrl[cur_d] && au.paused && !au.played.length) { au.src = dlUrl[cur_d]; au.playbackRate = st.rate; }
 }
+// 離線要用的資料：節目清單、這個節目的集數清單、這集的字稿、跟讀音標，直接存進 service worker 用的快取
+// （第一次打開網站時 service worker 還沒接管，那時拿的東西不會自動留一份）
+const DATA_C = "earbud-data-v1";
+async function dlData(d) {
+  const c = await caches.open(DATA_C), sid = sidOf(d), e = BY[d];
+  const keep = async (url, must) => {
+    try {
+      const r = await fetch(url, {cache: "no-cache"});
+      if (!r.ok) throw new Error(r.status);
+      await c.put(new URL(url, location.href).href, r);
+    } catch (err) {
+      if (must && !await c.match(new URL(url, location.href).href)) throw err;
+    }
+  };
+  await keep("data/shows.json"); await keep(`data/${sid}/index.json`);
+  await keep(`data/${sid}/ph/${dateOf(d)}.json`);
+  if (e?.n) await keep(`data/${sid}/ep/${dateOf(d)}.json`, true);
+  return true;
+}
+// 下載過的集數另外記一份清單資料（標題、長度…），清單拿不到時照樣列得出來、播得了
+const OFF_KEY = "earbud.off";
+const OFF = (() => { try { return Object.assign({shows: null, eps: {}}, JSON.parse(localStorage.getItem(OFF_KEY) || "{}")); } catch (e) { return {shows: null, eps: {}}; } })();
+function offSave() { try { localStorage.setItem(OFF_KEY, JSON.stringify(OFF)); } catch (e) {} }
+function offKeep(d) { if (!BY[d]) return; OFF.eps[d] = BY[d]; OFF.shows = SHOWS; offSave(); }
 function dlChip() { $('#filters [data-f="dl"]').hidden = !Object.keys(dlUrl).length; chipEdges(); }
 function dlSync() {
   const b = $("#sh-dl"), d = view_d; if (!b || !d) return;
@@ -1759,9 +1817,9 @@ async function dlEp(d) {
     const blob = new Blob(parts, {type: "audio/mpeg"});
     await (await caches.open(AUD)).put(dlKey(d), new Response(blob, {headers: {"content-type": "audio/mpeg"}}));
     dlUrl[d] = URL.createObjectURL(blob);
-    // 字稿、時間軸、跟讀的音標也拿一次，service worker 會留一份
-    loadEp(d).catch(() => {}); fetch(`data/${sidOf(d)}/ph/${dateOf(d)}.json`).catch(() => {});
-    toast("下載好了，沒網路也能聽", CHECK_I); buzz(10);
+    offKeep(d);
+    const textOK = await dlData(d).catch(() => false);
+    toast(textOK ? "下載好了，沒網路也能聽" : "音檔下載好了，字稿沒存到：連上網再打開這集一次", CHECK_I); buzz(10);
   } catch (e) {
     toast(navigator.onLine ? "下載失敗，等一下再試試看" : "現在沒有網路，連上網再下載");
   }
@@ -1769,6 +1827,7 @@ async function dlEp(d) {
 }
 async function dlRemove(d) {
   try { await (await caches.open(AUD)).delete(dlKey(d)); } catch (e) {}
+  delete OFF.eps[d]; offSave();
   if (cur_d !== d) URL.revokeObjectURL(dlUrl[d]);
   delete dlUrl[d]; dlArm = 0;
   dlSync(); dlChip(); refreshRow(d);
@@ -2095,6 +2154,8 @@ function setMediaSession(e) {
 
 /* ---------- 播放畫面 ---------- */
 let sheetOpen = false;
+const TIGHT = matchMedia("(max-height: 600px)");
+TIGHT.addEventListener?.("change", () => { if (sheetOpen) $("#sheet").classList.toggle("compact", TIGHT.matches || $("#sh-body").scrollTop > 48); });
 async function openSheet(d, replace) {
   const e = BY[d]; if (!e) return;
   if (sd.on) sdExit(true);
@@ -2102,7 +2163,7 @@ async function openSheet(d, replace) {
   $("#sh-art").innerHTML = thumb(d);
   $("#sh-date").textContent = `${dateOf(d).slice(0, 4)} · ${md(d)} ${wd(d)}`;
   $("#sh-src").textContent = label(showOf(d)); dlArm = 0; dlSync();
-  $("#sh-title").textContent = e.t; $("#sh-mini").textContent = e.t; $("#sheet").classList.remove("compact");
+  $("#sh-title").textContent = e.t; $("#sh-mini").textContent = e.t; $("#sheet").classList.toggle("compact", TIGHT.matches);
   sheetTags(e);
   $("#n-s").textContent = e.n || ""; $("#n-v").textContent = e.v || ""; $("#n-q").textContent = e.q || "";
   $("#seg [data-sec=vocab]").hidden = !e.v; $("#seg [data-sec=quiz]").hidden = !e.q;
@@ -2114,20 +2175,32 @@ async function openSheet(d, replace) {
     sheetOpen = true;
     if (!replace && !desk()) history.pushState({sheet: d}, "", "#" + d); else history.replaceState({sheet: d}, "", "#" + d);
     slideSheet(1);
-    if (flyFrom) fly(flyFrom);
+    if (flyFrom && !TIGHT.matches) fly(flyFrom);  // 矮的畫面標題一開始就收起來了，不飛
   } else history.replaceState({sheet: d}, "", "#" + d);
   flyFrom = null;
   document.title = `${e.t} · Earbud`;
   updateCtl();
+  // ICRT 本來就沒字稿 → 說明；有字稿但這次拿不到（沒網路、伺服器錯、檔案壞掉）→ 說是拿不到，可以重試
+  if (!e.n) return renderNoText(e);
   try {
-    if (!e.n) throw new Error("no text");
     const ep = await loadEp(d);
     if (view_d !== d) return;
     renderEp(e, ep);
   } catch (err) {
     if (view_d !== d) return;
-    renderNoText(e);
+    renderLoadFail(e);
   }
+}
+function renderLoadFail(e) {
+  $("#seg").style.display = "none";
+  const off = !navigator.onLine;
+  $("#sh-in").innerHTML = `<div class="nots">
+    ${e.zh ? `<p class="zh-sum">${esc(e.zh)}</p>` : ""}
+    ${off ? "現在沒有網路，這一集的字稿沒有存在這支手機裡，可以先聽。下載過的集數，字稿會一起存好。"
+      : "這一集有字稿，但這次沒拿到，可能是網路不穩。可以先聽，或再試一次。"}
+    <div class="src"><button class="btn-sub press" type="button" id="ld-retry">再試一次</button></div></div>`;
+  $("#ld-retry").onclick = () => openSheet(e.d, true);
+  marks = []; sentIdx = []; marksD = null;
 }
 function sheetTags(e) {
   if (!e) return;
@@ -2250,7 +2323,7 @@ function renderNoText(e) {
   const fresh = (Date.now() - Date.parse(dateOf(e.d) + "T00:00:00+08:00")) / 864e5 < 4;
   $("#sh-in").innerHTML = `<div class="nots">
     ${e.zh ? `<p class="zh-sum">${esc(e.zh)}</p>` : ""}
-    ${fresh ? `${esc(showOf(e.d).by || "節目")} 還沒貼這一集的字稿，中午或傍晚會自動補上，到時候查字、單字、測驗、跟讀都會一起出現。現在可以先聽。`
+    ${fresh ? `${esc(showOf(e.d).by || "節目")} 還沒貼這一集的字稿，中午或傍晚會自動補上，到時候查字、單字${(EPS_BY[sidOf(e.d)] || []).some(x => x.q) ? "、測驗" : ""}、跟讀都會一起出現。現在可以先聽。`
       : `這一集找不到逐句字稿，可以先聽${showOf(e.d).link ? `，或到 ${esc(showOf(e.d).by)} 網站看文字稿` : ""}。`}
     ${showOf(e.d).link ? `<div class="src"><a href="${srcLink(e.d)}" target="_blank" rel="noopener">在 ${esc(showOf(e.d).by)} 網站看這一集 →</a></div>` : ""}</div>`;
   marks = []; sentIdx = []; marksD = null;
@@ -2285,6 +2358,7 @@ function renderEp(e, ep) {
       <div class="qz" data-qi="${i}" ${aligned && q.t != null ? `data-t="${q.t}"` : ""}>
         <div class="q"><i>${i + 1}</i><span>${esc(q.q)}</span></div>
         <div class="opts">${q.opts.map((o, j) => `<button class="opt" data-j="${j}"><span class="k">${"abcd"[j]}</span><span>${esc(o)}</span></button>`).join("")}</div>
+        ${qOK(q) ? "" : `<p class="qnote">ICRT 沒有給這題的答案，這題不計分，聽完可以自己想想看。</p>`}
         ${aligned && q.t != null ? `<button class="qlisten" data-seek="${q.t}"><svg><use href="#i-play"/></svg>聽這一題</button>` : ""}
       </div>`).join("") + `</div><div id="score-box"></div>`;
   }
@@ -2295,7 +2369,7 @@ function renderEp(e, ep) {
   box.classList.toggle("zh-off", !st.zh);
   box.classList.toggle("noclick", !aligned);
   // 回填測驗
-  ep.quiz?.forEach((q, i) => { if (qs_get(e.d, i) != null) markQuiz(i, qs_get(e.d, i), q.a, true); });
+  ep.quiz?.forEach((q, i) => { if (qs_get(e.d, i) != null) markQuiz(i, qs_get(e.d, i), q, true); });
   scoreLine(e.d, ep);
   renderRel(e.d);
   bindMarks();
@@ -2429,7 +2503,7 @@ let autoScrolling = false, asT;
 $("#sh-body").addEventListener("scroll", () => {
   const y = $("#sh-body").scrollTop, sh = $("#sheet");
   if (y > 48 && !sh.classList.contains("compact")) sh.classList.add("compact");
-  else if (y < 6 && sh.classList.contains("compact")) sh.classList.remove("compact");
+  else if (y < 6 && sh.classList.contains("compact") && !TIGHT.matches) sh.classList.remove("compact");
   // 對著「目前位置」那個膠囊：放在控制列上面
   if (!autoScrolling && Date.now() < followUntil && (!au.paused || sd.on) && view_d === cur_d) showFollow(true);
   // 分段切換跟著捲動位置亮
@@ -2438,7 +2512,11 @@ $("#sh-body").addEventListener("scroll", () => {
   let on = "story"; secs.forEach(s => { if (s.getBoundingClientRect().top < top) on = s.id.slice(4); });
   $$("#seg [data-sec]").forEach(b => b.classList.toggle("on", b.dataset.sec === on));
 }, {passive: true});
-$("#sh-mini").onclick = () => $("#sh-body").scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
+// 矮的畫面：點縮小的標題暫時展開封面和標題，一捲動字稿就再收起來
+$("#sh-mini").onclick = () => {
+  if (TIGHT.matches) { $("#sheet").classList.remove("compact"); return; }
+  $("#sh-body").scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"});
+};
 // 跟讀時回到正在練的那一句（播放位置在跟讀時會被拉來拉去，不準）
 $("#follow").onclick = () => { followUntil = 0; showFollow(false); const el = sd.on ? sd.list[sd.i]?.el : marks[activeMark]?.el; if (el) scrollToEl(el); };
 
@@ -2485,26 +2563,29 @@ function answer(op) {
   const qz = op.closest(".qz"), i = +qz.dataset.qi, j = +op.dataset.j;
   const p = prog(view_d); p.quiz = p.quiz || {};
   if (p.quiz[i] != null) return;
-  const ep = epCache[view_d]; const a = ep.quiz[i].a;
+  const ep = epCache[view_d];
   p.quiz[i] = j; save(true);
-  markQuiz(i, j, a);
+  markQuiz(i, j, ep.quiz[i]);
   scoreLine(view_d, ep);
 }
-function markQuiz(i, j, a, quiet) {
+// 題目有沒有合法的答案：ICRT 偶爾漏寫答案、或答案不在選項裡。這種題目照樣可以選，但不判對錯、不算分
+const qOK = q => !!q && Number.isInteger(q.a) && Array.isArray(q.opts) && q.opts.length >= 2 && q.a >= 0 && q.a < q.opts.length;
+function markQuiz(i, j, q, quiet) {
   const qz = document.querySelector(`.qz[data-qi="${i}"]`); if (!qz) return;
-  const ops = qz.querySelectorAll(".opt");
+  const ops = qz.querySelectorAll(".opt"), a = q.a;
   ops.forEach(o => o.disabled = true);
-  if (a < 0) { ops[j].classList.add("right"); return; }
+  if (!qOK(q)) { ops[j]?.classList.add("pick"); return; }
   ops[a]?.classList.add("right");
   if (!quiet) ops[a]?.classList.add("pop");
   if (j !== a) { ops[j].classList.add("wrong"); if (!quiet) ops[j].classList.add("shake"); }
   if (!quiet) buzz(j === a ? 14 : [24, 60, 24]);
 }
 function scoreLine(d, ep) {
-  const qz = prog(d).quiz || {}, n = ep.quiz?.length || 0;
-  const done = Object.keys(qz).length;
-  const ok = ep.quiz?.filter((q, i) => qz[i] != null && (q.a < 0 || qz[i] === q.a)).length || 0;
-  if ($("#qscore")) $("#qscore").textContent = done ? `答對 ${ok} / ${n}` : "";
+  // 只算有合法答案的題目；整份都沒有答案時不顯示分數（不出現 0 / 0）
+  const qz = prog(d).quiz || {}, valid = (ep.quiz || []).map((q, i) => [q, i]).filter(([q]) => qOK(q)), n = valid.length;
+  const done = valid.filter(([, i]) => qz[i] != null).length;
+  const ok = valid.filter(([q, i]) => qz[i] === q.a).length;
+  if ($("#qscore")) $("#qscore").textContent = done && n ? `答對 ${ok} / ${n}` : "";
   if (done === n && n && $("#score-box")) {
     const msg = ok === n ? "全部答對，太厲害了！" : ok >= n - 1 ? "差一點點就全對！" : "再聽一次，答案都在新聞裡。";
     $("#score-box").innerHTML = `<div class="score"><b>${ok}<small> /${n}</small></b><span>${msg}</span></div>`;
@@ -3419,7 +3500,14 @@ const lvBars = b => `<span class="wl" aria-label="熟悉度 ${b} / 6">${[1, 2, 3
 function wbHome() {
   const n = Object.keys(st.wb).length, due = wbDue().length, row = $("#wbh");
   const bd = $("#b-wb .bd"); bd.textContent = due; bd.hidden = !due;
-  if (!n) { row.hidden = true; return; }
+  // 還沒收字：只在全新的手機（還沒真的聽過一集）顯示，讓換手機的人找得到「從備份還原」；聽過東西以後就收起來
+  if (!n) {
+    row.hidden = Object.values(st.p).some(p => p.t > 60 || p.done);
+    row.querySelector(".tx span").textContent = "換手機了？可以從備份還原";
+    row.querySelector(".go").firstChild.textContent = "打開";
+    row.classList.remove("due");
+    return;
+  }
   row.hidden = false;
   row.querySelector(".tx span").textContent = due ? `${n} 個字，今天要複習 ${due} 個` : `${n} 個字，今天的都複習完了`;
   row.querySelector(".go").firstChild.textContent = due ? "複習" : "打開";
@@ -3584,40 +3672,68 @@ async function backup() {
 }
 $("#wb-file").addEventListener("change", async ev => {
   const f = ev.target.files?.[0]; ev.target.value = ""; if (!f) return;
+  // 先檢查整份格式、合併在一份複本上，全部成功才換上去：壞掉的檔案不會留下半套資料；同一份匯入兩次也不會重複
+  const isObj = x => !!x && typeof x === "object" && !Array.isArray(x);
   try {
     const j = JSON.parse(await f.text());
-    if (j.app !== "earbud" || !j.st) throw new Error("not ours");
-    const o = j.st; let nw = 0, ne = 0;
+    if (j.app !== "earbud" || !isObj(j.st)) throw new Error("not ours");
+    const o = j.st;
+    if ((o.wb != null && !isObj(o.wb)) || (o.p != null && !isObj(o.p))) throw new Error("bad shape");
+    if (![...Object.values(o.wb || {}), ...Object.values(o.p || {})].every(isObj)) throw new Error("bad item");
+    const fresh = !Object.keys(st.wb).length && !Object.keys(st.p).length;
+    const nx = {wb: structuredClone(st.wb), p: structuredClone(st.p)};
+    let nw = 0, ne = 0;
     for (const [k, it] of Object.entries(o.wb || {})) {
-      const cur = st.wb[k];
-      if (!cur) { st.wb[k] = it; nw++; }
-      else if ((it.r || 0) > (cur.r || 0)) st.wb[k] = it;
+      const cur = nx.wb[k];
+      if (!cur) { nx.wb[k] = it; nw++; }
+      else if ((it.r || 0) > (cur.r || 0)) nx.wb[k] = it;
     }
     for (const [k, p] of Object.entries(o.p || {})) {
-      const cur = st.p[k];
-      if (!cur) { st.p[k] = p; ne++; continue; }
+      const cur = nx.p[k];
+      if (!cur) { nx.p[k] = p; ne++; continue; }
       if (p.done) cur.done = 1;
       if (!cur.t && p.t) cur.t = p.t;
       if (p.quiz) cur.quiz = Object.assign({}, p.quiz, cur.quiz || {});
       if (p.sd) { cur.sd = cur.sd || {}; for (const [i, v] of Object.entries(p.sd)) if (!(cur.sd[i] >= v)) cur.sd[i] = v; }
     }
+    st.wb = nx.wb; st.p = nx.p;
+    // 全新的手機：設定（速度、中文、跟讀選項…）也跟著搬過來；已經在用的手機保留自己的設定
+    if (fresh) for (const k of ["rate", "zh", "cont", "rep", "sd", "sdSeen"]) if (o[k] != null) st[k] = o[k];
     save(true); wbRender(); wbHome(); renderList?.();
-    toast(`還原好了：多了 ${nw} 個生字、${ne} 集紀錄`);
+    toast(nw || ne ? `還原好了：多了 ${nw} 個生字、${ne} 集紀錄` : "這份備份的內容，這支手機裡都已經有了");
   } catch (e) { toast("這不是 Earbud 的備份檔"); }
 });
 
 /* ---------- 開始 ---------- */
 let restIdx = Promise.resolve(), updatedAt = "";
+// 清單拿不到、只能先列出下載過那幾集的節目
+const offIdx = new Set();
 async function loadIndex(x) {
-  const j = await fetch(`data/${x.id}/index.json`, {cache: "no-cache"}).then(r => r.json());
+  let j;
+  try { j = await getJSON(`data/${x.id}/index.json`, true); }
+  catch (err) {
+    // 沒網路、也沒存過清單：下載過的集數照樣列出來
+    const mine = Object.values(OFF.eps).filter(e => e.sid === x.id).sort((a, b) => b.date < a.date ? -1 : 1);
+    if (!mine.length) throw err;
+    EPS_BY[x.id] = mine; mine.forEach(e => BY[e.d] = e); offIdx.add(x.id);
+    return;
+  }
   EPS_BY[x.id] = j.episodes.map(e => Object.assign(e, {date: e.d, sid: x.id, d: `${x.id}/${e.d}`}));
   EPS_BY[x.id].forEach(e => BY[e.d] = e);
+  offIdx.delete(x.id);
   if (j.updated > updatedAt) updatedAt = j.updated;
 }
-function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt}（台北時間）`; }
+// 用下載的集數開起來以後，網路回來了：重新拿完整清單
+addEventListener("online", async () => {
+  if (!offIdx.size) return;
+  await Promise.all(SHOWS.filter(x => offIdx.has(x.id)).map(x => loadIndex(x).catch(() => {})));
+  if (offIdx.has(SHOW)) return;
+  EPS = EPS_BY[SHOW]; showUpdated(); renderToday(); renderList();
+});
+function showUpdated() { if (updatedAt) $("#updated").textContent = `資料更新：${updatedAt}（台北時間）`; }
 (async () => {
   try {
-    SHOWS = await fetch("data/shows.json", {cache: "no-cache"}).then(r => r.json());
+    SHOWS = await getJSON("data/shows.json", true).catch(err => { if (OFF.shows) return OFF.shows; throw err; });
     SHOWS.forEach(x => SHOW_BY[x.id] = x);
     // 網址帶著某一集（#nfk/2026-12-08，舊的 #2026-12-08 也認得）：先切到那個節目
     let h = decodeURIComponent(location.hash.slice(1));
@@ -3627,12 +3743,22 @@ function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt
     // 先只拿畫面要用的清單（這個節目，和上次聽到一半那集的節目），其他節目等畫面出來再拿
     const need = new Set([SHOW]);
     if (st.last && SHOW_BY[sidOf(st.last)]) need.add(sidOf(st.last));
-    await Promise.all(SHOWS.filter(x => need.has(x.id)).map(loadIndex));
+    await Promise.all(SHOWS.filter(x => need.has(x.id)).map(x => loadIndex(x).catch(() => {})));
+    if (!EPS_BY[SHOW]) {
+      // 這個節目的清單拿不到：沒網路時換到有下載集數的那個節目
+      await Promise.all(SHOWS.filter(x => !EPS_BY[x.id]).map(x => loadIndex(x).catch(() => {})));
+      const alt = SHOWS.find(x => EPS_BY[x.id]?.length);
+      if (!alt) throw new Error("no index");
+      SHOW = alt.id;
+    }
     EPS = EPS_BY[SHOW];
     showUpdated();
-    restIdx = Promise.all(SHOWS.filter(x => !need.has(x.id)).map(loadIndex)).then(showUpdated).catch(() => {});
+    // 一個節目的清單失敗，不影響其他節目
+    restIdx = Promise.all(SHOWS.filter(x => !need.has(x.id)).map(x => loadIndex(x).catch(() => {}))).then(showUpdated);
+    if (offIdx.has(SHOW)) toast(navigator.onLine ? "集數清單暫時拿不到，先列出下載過的集數" : "現在沒有網路：先列出下載過的集數");
   } catch (err) {
-    $("#today").innerHTML = `<div class="loading">資料載入失敗，請重新整理。</div>`;
+    $("#today").removeAttribute("aria-busy");
+    $("#today").innerHTML = `<div class="loading" style="flex-direction:column;text-align:center;line-height:1.6">${navigator.onLine ? "資料載入失敗，請重新整理。" : "現在沒有網路。下載過的集數，沒網路也打得開；這支手機還沒下載過，連上網再打開。"}<br><button class="btn-sub press" type="button" onclick="location.reload()">重新整理</button></div>`;
     return;
   }
   renderShow();
@@ -3655,8 +3781,9 @@ function showUpdated() { $("#updated").textContent = `資料更新：${updatedAt
   // 電腦版雙欄：右邊先放上次聽的那集，沒有就放最新一集
   const deskInit = () => { if (desk() && !sheetOpen) openSheet(cur_d || EPS[0].d, true); else slideSheet(sheetOpen ? 1 : 0); markViewing(); };
   deskInit(); DESK.addEventListener("change", deskInit);
-  // 跟讀的評分模型：每次打開網站，畫面出來、閒下來以後先檢查手機裡的模型還在不在（瀏覽器可能過幾天清掉），
-  // 不在才在背景下載。順便請瀏覽器把這個網站的資料當成「不要自動清除」（Firefox 會跳詢問，所以不在 Firefox 問）
+  // 跟讀的評分模型：不用等使用者按「跟讀」，每次打開網站，畫面出來、閒下來以後先檢查手機裡的模型還在不在
+  // （瀏覽器可能過幾天清掉），不在就在背景下載，使用者不會察覺。順便請瀏覽器把這個網站的資料當成「不要自動清除」
+  // （Firefox 會跳詢問，所以不在 Firefox 問）
   setTimeout(() => (window.requestIdleCallback || (f => f()))(() => {
     if (!/Firefox\//.test(navigator.userAgent)) navigator.storage?.persisted?.().then(p => p || navigator.storage.persist()).catch(() => {});
     speakMod().then(M => M.prefetch()).catch(() => {});

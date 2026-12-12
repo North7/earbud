@@ -668,7 +668,7 @@
     "Purple",
     "Blue"
    ],
-   "a": -1,
+   "a": 2,
    "t": 232.77
   },
   {
@@ -678,7 +678,7 @@
     "They didn't have air conditioning",
     "They didn't have windows"
    ],
-   "a": -1,
+   "a": 1,
    "t": 246.77
   },
   {
@@ -688,7 +688,7 @@
     "They are pink and yellow.",
     "Taiwan doesn't have trains anymore!"
    ],
-   "a": -1,
+   "a": 0,
    "t": 263.22
   }
  ],

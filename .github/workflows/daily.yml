@@ -79,6 +79,10 @@ jobs:
       - name: 難度、主題、相關新聞、跟讀用的發音表
         run: python tools/derive.py
 
+      - name: 資料檢查（測驗答案、時間、清單和集數檔對不對得上）
+        continue-on-error: true  # 只是提醒：網頁會略過壞掉的題目和時間，不擋每天的更新
+        run: python tools/check.py
+
       - name: 有變動才提交
         run: |
           git config user.name "earbud-bot"

@@ -673,33 +673,33 @@
  },
  "quiz": [
   {
-   "q": "o What kind of game was played?",
+   "q": "What kind of game was played?",
    "opts": [
-    "o Basketball",
-    "o Baseball",
-    "o Soccer"
+    "Basketball",
+    "Baseball",
+    "Soccer"
    ],
-   "a": -1,
+   "a": 2,
    "t": 247.19
   },
   {
-   "q": "o What team does the man like?",
+   "q": "What team does the man like?",
    "opts": [
-    "o The Bears",
-    "o The Wolves",
-    "o The Lions"
+    "The Bears",
+    "The Wolves",
+    "The Lions"
    ],
-   "a": -1,
+   "a": 1,
    "t": 259.06
   },
   {
-   "q": "o What do referees do?",
+   "q": "What do referees do?",
    "opts": [
-    "o Keep the game fair",
-    "o Cheer for a team",
-    "o Play in the game"
+    "Keep the game fair",
+    "Cheer for a team",
+    "Play in the game"
    ],
-   "a": -1,
+   "a": 0,
    "t": 272.17
   }
  ],
